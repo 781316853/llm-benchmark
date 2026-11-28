@@ -19,7 +19,7 @@ window.PRICING = {
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'updated': '2026-11-28',
-  'refreshedAt': '2026-11-28 16:13',
+  'refreshedAt': '2026-11-29 04:25',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -28,8 +28,8 @@ window.PRICING = {
   'formula': '综合成本(¥/百万token) = cacheHitRate×缓存输入价 + (1−cacheHitRate−outputRatio)×输入价 + outputRatio×输出价',
   'stats': {
     'planModels': 2716,
-    'withPricing': 1953,
-    'comparable': 1266,
+    'withPricing': 1965,
+    'comparable': 1278,
     'models': 121,
     'unresolved': 16,
     'ranked': 42,

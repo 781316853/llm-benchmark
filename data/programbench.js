@@ -9,7 +9,7 @@ window.PROGRAMBENCH = {
   'url': 'https://programbench.com/',
   'officialUrl': 'https://programbench.com/',
   'updated': '2026-11-28',
-  'refreshedAt': '2026-11-28 16:13',
+  'refreshedAt': '2026-11-29 04:25',
   'stats': {
     'tasks': 200,
     'entries': 79

@@ -6,11 +6,11 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-11-28',
-  'refreshedAt': '2026-11-28 16:13',
+  'refreshedAt': '2026-11-29 04:25',
   'stats': {
     'months': 21,
-    'afterToolDedupe': 3500,
-    'afterMerge': 3482,
+    'afterToolDedupe': 3506,
+    'afterMerge': 3488,
     'needsZh': 2028,
     'translated': 2028,
     'untranslated': 0
@@ -2049,7 +2049,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-11',
       'label': '2026年11月',
-      'count': 343,
+      'count': 349,
       'toolCount': 12,
       'multi': [
         {
@@ -2133,7 +2133,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -3479,6 +3479,41 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
           'items': [
             {
+              'key': '36cffb68-53',
+              'text': '添加 Office 桌面原生预览插件（实验性），可在侧栏或浮窗中预览文档、缩放和选取内容，也可全屏放映幻灯片。 @yudshj',
+              'date': '2026-11-28',
+              'version': '0.2.3-alpha.3',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3'
+            },
+            {
+              'key': '9e283c9d-53',
+              'text': '添加 IM 即时通讯插件（实验性），可在群聊和私聊中向智能体发起任务并接收回复。 @shigma, @std-microblock',
+              'date': '2026-11-28',
+              'version': '0.2.3-alpha.3',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3'
+            },
+            {
+              'key': 'ea1b5618-43',
+              'text': '添加语音朗读插件（实验性），可用 DeepSeek 语音合成朗读已完成的助手回复。 @LegGasai',
+              'date': '2026-11-28',
+              'version': '0.2.3-alpha.3',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3'
+            },
+            {
+              'key': 'f4a50efc-63',
+              'text': '插件管理页新增「连接器」标签，可管理官方连接器、添加和测试自定义 MCP 服务器；官方连接器也可从推荐卡片安装。 @grllll, @ZiyaZhang',
+              'date': '2026-11-28',
+              'version': '0.2.3-alpha.3',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3'
+            },
+            {
+              'key': 'fe2d068c-28',
+              'text': '添加语音输入 DeepSeek 云端识别能力。 @LegGasai',
+              'date': '2026-11-28',
+              'version': '0.2.3-alpha.3',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3'
+            },
+            {
               'key': '37e6acb0-45',
               'text': '插件市场支持添加 Git 仓库作为插件来源，私有仓库中的插件也能浏览和安装。 @acehinnnqru',
               'date': '2026-11-22',
@@ -3612,7 +3647,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-alpha.3'
             }
           ],
-          'count': 19
+          'count': 24
         },
         {
           'id': 'qoder-cn',
@@ -4508,6 +4543,13 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
           'items': [
             {
+              'key': 'cde6d448-25',
+              'text': '新增「发现」入口插件引导气泡，「+」菜单以更新标识提示插件能力',
+              'date': '2026-11-27',
+              'version': '5.12.1',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-12-1-版本发布-🚀-2026-11-27-灰度中'
+            },
+            {
               'key': '3cddd19d-22',
               'text': '新增海外版 PC 端支持通过邮箱验证注销个人账号',
               'date': '2026-11-23',
@@ -4627,7 +4669,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-11-0-版本发布-🚀-2026-11-03-灰度中'
             }
           ],
-          'count': 17
+          'count': 18
         }
       ]
     },
@@ -5018,7 +5060,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -7422,7 +7464,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -10121,7 +10163,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -11749,7 +11791,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -13144,7 +13186,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -15046,7 +15088,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -15965,7 +16007,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -17374,7 +17416,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
