@@ -17,7 +17,7 @@ window.AICODINGDAILY = {
   },
   'updated': '',
   'refreshNote': '源站按周更新',
-  'refreshedAt': '2026-11-29 15:47',
+  'refreshedAt': '2026-11-30 04:45',
   'stats': {
     'entries': 63,
     'models': 41
@@ -429,7 +429,7 @@ window.AICODINGDAILY = {
       'model': 'MiMo-V2.6 Pro',
       'effort': 'High',
       'score': 68.37,
-      'costUsd': 0.09,
+      'costUsd': 0.08,
       'timeSec': 904,
       'timeStr': '15:04',
       'harness': 'OpenCode',
@@ -1302,7 +1302,7 @@ window.AICODINGDAILY = {
       'model': 'MiMo-V2.6 Pro',
       'effort': 'High',
       'score': 68.37,
-      'costUsd': 0.09,
+      'costUsd': 0.08,
       'timeSec': 904,
       'timeStr': '15:04',
       'harness': 'OpenCode',

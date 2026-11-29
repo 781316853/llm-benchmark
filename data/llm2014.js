@@ -14,7 +14,7 @@ window.LLM2014 = {
   source: "llm2014 Agentic",
   url: "https://llm2014.github.io/llm_benchmark/#category=code_v3&dataset=code_v3%7C2026-11%7C0",
   updated: "2026-11-29",
-  refreshedAt: "2026-11-29 15:47",
+  refreshedAt: "2026-11-30 04:45",
   desc: "个人私有滚动题库的长期跟踪评测,要求从零构建实际应用(MacOS/Flutter/Web/Game/Rust 等)并按通过情况评级。",
   // 官方说明文案(源站 i18n.js):grades=档位说明,projects=项目说明(字母代号 -> 项目构成)
   notes: {
@@ -1799,13 +1799,13 @@ window.LLM2014 = {
         'model': 'Opus 5.5 (max)',
         'cells': [
           'Pass',
-          '4/A+(369.62)',
-          'Perfect(230.70)',
-          '6/A(320.75)',
-          '2/A+(1448.79)',
+          '4/A+($53.57)',
+          'Perfect($33.44)',
+          '6/A($46.49)',
+          '2/A+($209.97)',
           'Skip',
-          '6/A(201.71)',
-          '18/B(985.92)'
+          '6/A($29.23)',
+          '18/B($142.89)'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
@@ -1817,11 +1817,11 @@ window.LLM2014 = {
           'Pass',
           'Pass',
           'Pass',
-          '8/B+(53.22)',
-          '10/A(58.11)',
+          '8/B+($7.71)',
+          '10/A($8.42)',
           'Skip',
-          '8/B+(39.61)',
-          '30/C+(39.8)'
+          '8/B+($5.74)',
+          '30/C+($5.77)'
         ],
         'unprompted': 0,
         'ide': 'Codex CLI',
@@ -1830,11 +1830,11 @@ window.LLM2014 = {
       {
         'model': 'GPT-6 Astra (max)',
         'cells': [
-          '5/A+(41.53)',
-          '4/A+(75.84)',
-          '5/A(61.32)',
-          '8/B+(114.59)',
-          '10/A(91.22)',
+          '5/A+($6.02)',
+          '4/A+($10.99)',
+          '5/A($8.89)',
+          '8/B+($16.61)',
+          '10/A($13.22)',
           'Skip',
           'Skip',
           'Skip'
@@ -1847,12 +1847,12 @@ window.LLM2014 = {
         'model': 'GPT-6.1 Sol (max)',
         'cells': [
           'Pass',
-          '10/A(16.90)',
-          '6/A(46.00)',
+          '10/A($2.45)',
+          '6/A($6.67)',
           'Skip',
-          '9/A(18.70)',
-          '16/B(70.74)',
-          '12/B(15.94)',
+          '9/A($2.71)',
+          '16/B($10.25)',
+          '12/B($2.31)',
           'Skip'
         ],
         'unprompted': 0,
@@ -1862,14 +1862,14 @@ window.LLM2014 = {
       {
         'model': 'Gemini 4 Hydrogen (high)',
         'cells': [
-          '6/B+(6.12)',
-          '10/B(8.46)',
+          '6/B+($0.89)',
+          '10/B($1.23)',
           'Pass',
           'Skip',
-          '10/B(8.51)',
-          '13/B(16.43)',
-          '13/B(23.75)',
-          '36/C(7.82)'
+          '10/B($1.23)',
+          '13/B($2.38)',
+          '13/B($3.44)',
+          '36/C($1.13)'
         ],
         'unprompted': 0,
         'ide': 'OpenCode CLI',
@@ -1878,12 +1878,12 @@ window.LLM2014 = {
       {
         'model': 'Gemini 4 Argon (high)',
         'cells': [
-          '10/B(5.87)',
-          '11/B(8.46)',
-          '5/A(20.88)',
-          '13/C+(33.58)',
+          '10/B($0.85)',
+          '11/B($1.23)',
+          '5/A($3.03)',
+          '13/C+($4.87)',
           'Skip',
-          '13/B(24.52)',
+          '13/B($3.55)',
           'Skip',
           'Skip'
         ],
@@ -1974,9 +1974,9 @@ window.LLM2014 = {
       {
         'model': 'Grok 4.7 (high)',
         'cells': [
-          '8/B(53.87)',
-          '14/C+(32.91)',
-          '12/C+(139.47)',
+          '8/B($7.81)',
+          '14/C+($4.77)',
+          '12/C+($20.21)',
           'Skip',
           'Skip',
           'Skip',
@@ -2017,22 +2017,6 @@ window.LLM2014 = {
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
-        'think': 1
-      },
-      {
-        'model': 'Gemini 3.7 Flash (high)',
-        'cells': [
-          '14/B(9.38)',
-          '14/B(14.28)',
-          '34/D(28.93)',
-          'Skip',
-          'Skip',
-          'Skip',
-          'Skip',
-          'Skip'
-        ],
-        'unprompted': 0,
-        'ide': 'OpenCode CLI',
         'think': 1
       },
       {
@@ -2086,9 +2070,9 @@ window.LLM2014 = {
       {
         'model': 'Haiku 5.5 (xhigh)',
         'cells': [
-          '14/B(8.45)',
+          '14/B($1.22)',
           'Failed',
-          '28/D+(19.15)',
+          '28/D+($2.78)',
           'Skip',
           'Skip',
           'Skip',
@@ -2182,7 +2166,7 @@ window.LLM2014 = {
       {
         'model': 'Muse Spark 1.2 (xhigh)',
         'cells': [
-          '26/C(15.82)',
+          '26/C($2.29)',
           'Failed',
           'Skip',
           'Skip',
@@ -2198,7 +2182,7 @@ window.LLM2014 = {
       {
         'model': 'GPT-5.6 Luna (max)',
         'cells': [
-          '27/C(3.84)',
+          '27/C($0.55)',
           'Failed',
           'Skip',
           'Skip',

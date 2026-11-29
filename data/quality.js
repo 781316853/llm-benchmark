@@ -276,7 +276,7 @@ window.QUALITY = {
       'id': 'llm2014',
       'name': 'llm2014',
       'status': 'ok',
-      'modelCount': 135,
+      'modelCount': 134,
       'updated': '2026-11-29',
       'ageDays': 0,
       'completeness': 0,
@@ -2020,11 +2020,11 @@ window.QUALITY = {
     },
     'llm2014': {
       'rate': 0,
-      'total': 135,
+      'total': 134,
       'complete': 0,
-      'modelCount': 135,
+      'modelCount': 134,
       'missingFields': {
-        'score': 135
+        'score': 134
       },
       'flag': 'warn'
     },

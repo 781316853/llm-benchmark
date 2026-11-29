@@ -6,13 +6,13 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-11-29',
-  'refreshedAt': '2026-11-29 15:47',
+  'refreshedAt': '2026-11-30 04:45',
   'stats': {
     'months': 21,
-    'afterToolDedupe': 3506,
-    'afterMerge': 3488,
-    'needsZh': 2028,
-    'translated': 2028,
+    'afterToolDedupe': 3507,
+    'afterMerge': 3489,
+    'needsZh': 2029,
+    'translated': 2029,
     'untranslated': 0
   },
   'zh': {
@@ -417,6 +417,7 @@ window.CHANGELOG_MONTHLY = {
     '3affcb9c-60': '增加更多上下文溢出场景，并移除过度纠正的场景',
     '3b0abb46-50': '在记忆文件 frontmatter 中新增 ISO 格式的修改时间戳',
     '3b2463d-82': '在会话记录视图的压缩摘要中添加了之前调用的工具的名称（ Ctrl + O ）',
+    '3b333f24-165': '桌面版中的自动化：从侧边栏或“主页”打开“自动化”，查看所有服务器上的定时和事件驱动型自动化，了解每个自动化唤醒的会话，并暂停、恢复或删除它们。',
     '3b5b168-52': '隐藏了 OpenRouter 推理显示中的 [REDACTED] 片段',
     '3baafc4-122': '当您的组织的远程管理设置尚未为会话加载时，在Claude Desktop的代码选项卡中添加了一个通知，并在加载后添加了另一个通知',
     '3bc0f1e0-65': '支持 PreToolUse 钩子向模型返回 additionalContext',
@@ -730,7 +731,6 @@ window.CHANGELOG_MONTHLY = {
     '5f1d354c-104': '多智能体 v2 让每个线程保留自己的运行时选择，并为派生的智能体提供更清晰的后续交互和元数据默认值',
     '5f3cf820-71': '读取 Ctrl+V 图像粘贴时，页脚显示「Pasting…」提示',
     '5f9be810-56': '为长时间运行的操作新增双击 Esc 中断机制',
-    '5fa892b4-53': 'TUI 新增用户偏好持久化键值存储',
     '5fbd8c16-135': '新增组织默认模型支持——管理员在组织控制台设置；当你尚未自行选择时，/model 中会显示为「组织默认」（或「角色默认」）',
     '5fd27f98-59': '避免进程退出时剪贴板操作报错',
     '5fd301e0-124': '新增 claude self-hosted-runner --defer-shutdown-max-min ：收到 SIGTERM 后继续服务已连接的会话，在该分钟数后将剩余部分挂起，然后退出',
@@ -866,7 +866,6 @@ window.CHANGELOG_MONTHLY = {
     '6e171414-27': '应用的布局改进',
     '6e18c118-35': '在会话导出中添加助手元数据',
     '6e1fb2d0-121': '新增对嵌入 Claude Code 的应用的支持，以便启用策略插件的 allowManagedModsOnly 选项；管理员的管理设置仍具有优先权',
-    '6ec7fa30-47': 'TUI 新增 /session 命令以列出可用会话',
     '6ed4634-55': '添加错误提示，引导用户重新通过 Copilot 认证',
     '6ef1b922-38': '在 ! 命令中启用 shell 别名展开',
     '6efb1990-92': '新增循环切换最近使用模型的快捷键（F2 向前，Shift+F2 向后）',
@@ -1187,6 +1186,7 @@ window.CHANGELOG_MONTHLY = {
     '94d5171c-87': '安装便携式 Agent Plugins，并在本地、个人、workspace 和远程插件目录中搜索',
     '94deabf8-41': '为搜索弹窗中的命令项添加左内边距',
     '95058944-91': '当 TUI 通过远程传输连接时，/status 显示远程连接详情和服务器版本',
+    '9513a478-187': '11 个新主题和对比度校准：桌面版新增了 Modus、Alabaster、VS Code、Cyberdream、Poimandres、Oxocarbon、Sakura、Espresso、Witch Hazel、E-Ink 和 Dune，并对所有 35 个现有非默认主题进行了 WCAG 2.2 对比度校准',
     '951c441c-40': '新增支持推理的 Mistral Medium 3.5',
     '954a7a3c-31': '将 Gemini 3 Flash 添加到快速模型列表',
     '9573bf02-31': '新会话使用代理的模型和变体',
@@ -1392,6 +1392,7 @@ window.CHANGELOG_MONTHLY = {
     'acb1747c-79': '新增顶层 lsp: false 和 formatter: false 选项，可一次性禁用所有格式化器或 LSP',
     'acb580e8-60': '启用 Windows 构建并修复 Windows 上的安装失败问题',
     'acba1af9-122': '在 /cost 中新增按会话的提示缓存行（命中率、未命中、重新缓存的 token、热/冷），并为状态行脚本提供对应的 prompt_cache 对象',
+    'acdeff4-145': 'OpenMono 默认字体：桌面版中的代码块和内置终端现在默认使用 OpenMono，并附带 Nerd Font 图标。现有的自定义字体设置保持不变',
     'ad0b6080-23': '添加 bash shell 补全',
     'ad155ce0-38': '新增在 TUI 中禁用终端标题的选项',
     'ad41fba0-10': '新增 MCP 界面',
@@ -2049,7 +2050,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-11',
       'label': '2026年11月',
-      'count': 349,
+      'count': 352,
       'toolCount': 12,
       'multi': [
         {
@@ -3130,6 +3131,27 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
+              'key': '3b333f24-165',
+              'text': 'Automations in Desktop: Open Automations from the sidebar or Home to view scheduled and event-driven automations across your servers, see which session each one wakes, and pause, resume, or delete them',
+              'date': '2026-11-29',
+              'version': '2.4.3',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.3'
+            },
+            {
+              'key': '9513a478-187',
+              'text': '11 New Themes and Contrast Calibration: Desktop adds Modus, Alabaster, VS Code, Cyberdream, Poimandres, Oxocarbon, Sakura, Espresso, Witch Hazel, E-Ink, and Dune, and calibrates all 35 existing non-default themes for WCAG 2.2 contrast',
+              'date': '2026-11-29',
+              'version': '2.4.3',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.3'
+            },
+            {
+              'key': 'acdeff4-145',
+              'text': 'OpenMono Default Font: Code blocks and the built-in terminal in Desktop now use OpenMono with bundled Nerd Font icons by default. Existing custom font settings stay unchanged',
+              'date': '2026-11-29',
+              'version': '2.4.3',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.3'
+            },
+            {
               'key': 'a240f4b8-86',
               'text': 'GPT-6.2 System Prompt: GPT-6.2 Sol and Astra, and the gpt-latest aliases, use a system prompt written for GPT-6.2',
               'date': '2026-11-26',
@@ -3326,7 +3348,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.2.6'
             }
           ],
-          'count': 28
+          'count': 31
         },
         {
           'id': 'kimi-code',
@@ -26832,7 +26854,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2025-10',
       'label': '2025年10月',
-      'count': 39,
+      'count': 37,
       'toolCount': 3,
       'multi': [],
       'tools': [
@@ -26858,13 +26880,6 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.3'
             },
             {
-              'key': '5fa892b4-53',
-              'text': 'Added persistent key-value storage for user preferences in TUI',
-              'date': '2025-10-31',
-              'version': '1.0.1',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.1'
-            },
-            {
               'key': '5fd27f98-59',
               'text': 'Prevented clipboard operations from throwing errors on process exit',
               'date': '2025-10-31',
@@ -26877,13 +26892,6 @@ window.CHANGELOG_MONTHLY = {
               'date': '2025-10-31',
               'version': '1.0.2',
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.2'
-            },
-            {
-              'key': '6ec7fa30-47',
-              'text': 'Added /session command to list available sessions in TUI',
-              'date': '2025-10-31',
-              'version': '1.0.1',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.1'
             },
             {
               'key': '6efb1990-92',
@@ -26921,7 +26929,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.3'
             }
           ],
-          'count': 11
+          'count': 9
         },
         {
           'id': 'traecode',
