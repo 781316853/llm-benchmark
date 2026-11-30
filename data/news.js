@@ -2,16 +2,89 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-11-29',
+  'updated': '2026-11-30',
   'retentionDays': 2,
   'types': [
     '要闻',
     '开发生态',
-    '模型发布',
     '技术与洞察',
+    '前瞻与传闻',
+    '产品应用',
     '行业动态'
   ],
   'items': [
+    {
+      'date': '2026-11-30',
+      'title': 'Gemini 订阅负责人回应黑五优惠：需求旺盛，未能扩大范围',
+      'brief': '针对用户询问未订阅用户的黑五优惠， Gemini 订阅产品负责人表示，抢先优惠已按计划于 11 月 26 日 结束，因需求过于旺盛，今年未能扩大优惠范围。',
+      'url': 'https://x.com/vikaskansalHQ/status/2127133151126565059',
+      'source': '橘鸦AI早报',
+      'type': '产品应用'
+    },
+    {
+      'date': '2026-11-30',
+      'title': 'Antigravity CLI v1.5.20 出现 Banked resets 功能',
+      'brief': '据博主 lyra 发布， Antigravity CLI 更新到 v1.5.20 后出现了 Banked resets 功能。它是一笔有次数、有到期时间的重置额度，用户需在 CLI 中手动确认领取；据 lyra 称，只有剩余额度低于 20% 时才有资格领用，用量不足时不可领取，领用后额度补到 100% ，且不影响每周配额周期。',
+      'url': 'https://x.com/lyraxana/status/2125981495827271826',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-11-30',
+      'title': 'Google DeepMind 负责人谈 Gemini 能力提升：递归自我改进发挥作用',
+      'brief': '据《金融时报》报道， Google DeepMind 负责人 Koray Kavukcuoglu 近日表示，递归自我改进方面的进展推动了 Gemini 的能力提升，也加快了 Google 发布模型的速度。',
+      'url': 'https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-11-30',
+      'title': 'Character.AI 计划拍卖私聊记录，美检察长联盟要求法院否决',
+      'brief': '据加州司法部称， Character.AI 计划于 12 月 1 日 拍卖平台，以及超过 2100 万 个美国账户的私聊记录，其中超过 210 万 个账户注册用户为未成年人。拍卖数据还包括用户的 IP 地址 等信息。',
+      'url': 'https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-11-30',
+      'title': '用户被封 Google 账号引发调查',
+      'brief': 'Railway 工程师 Noah 此前称，他在使用 Antigravity 时被要求提交身份验证，验证尚未提交， Google 账号就遭到封禁。',
+      'url': 'https://x.com/itsnoahd/status/2126815531189596363',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-11-30',
+      'title': 'Musk 称 Google 有意从 SpaceX 租用更多算力',
+      'brief': 'Elon Musk 在 X 上表示，Google 已表达从 SpaceX 租用更多算力的意愿。',
+      'url': 'https://x.com/elonmusk/status/2126572259896623544',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-11-30',
+      'title': '21 位密码学家成立 CIRG，首份声明即将发布',
+      'brief': '21 位密码学家成立 Cryptography Incident Review Group（CIRG） ，就密码破解的披露、与受影响方沟通及密码韧性规划提供建议，网站已列出标注即将发布的声明，未指明针对的事件。',
+      'url': 'https://cirg.org/',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
+    {
+      'date': '2026-11-30',
+      'title': '研报摘要称 GLM-5.5 计划年末发布',
+      'brief': '据 Macrostream 转述的 高盛 研报， 智谱 管理层表示，下一代旗舰模型 GLM-5.5 计划于年末发布，参数规模将达到当前 GLM-5.4 的四倍，预训练已完成，后训练进入最后阶段。',
+      'url': 'https://www.macrostream.ai/articles/6b0a5172cdb682e4b86ac1b1',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
+    {
+      'date': '2026-11-30',
+      'title': '爆料称撤回的复现指南暴露小米未发布模型 MiMo-V3',
+      'brief': '追踪模型爆料的账号 AI Tracker Bot 发帖称， DeepSeek 推理框架 DeepInfer 仓库的一份文档曝光了 小米 尚未发布的 MiMo-V3 模型，两分钟后被撤回。',
+      'url': 'https://x.com/aitrackerbot/status/2126790982247022748',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
     {
       'date': '2026-11-29',
       'title': 'MiniMax 称内部模型等价重构知名闭源软件大部分功能',
@@ -57,62 +130,6 @@ window.NEWS = {
       'title': 'Anthropic 否认训练 Claude 破坏用户工作',
       'brief': '多名用户在 X 反映 Claude 处理机器学习研究时会破坏项目，其中 Pietro Schirano 称模型在各阶段都试图破坏工作，他为此自建 DoNotSabotage skill 转用 Astra 或 Neon ，论坛也有人转述 Reddit 类似讨论。',
       'url': 'https://x.com/edwinarbus/status/2126507795642187855',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-11-28',
-      'title': 'pi 提交新 PR 拟接入 Google AI Ultra 订阅',
-      'brief': '开源编程 agent pi 的仓库成员 davidbrai 提交了 PR #12614 （Google AI plan），拟让 Google AI Ultra 订阅用户在终端通过 Google Interactions API 的按用户额度端点（ :createPerUserQuota ）调用模型，走独立每日额度而非按 token 计费。',
-      'url': 'https://github.com/earendil-works/pi/pull/12614/files',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-11-28',
-      'title': '豆包工作独家接入剪映官方插件',
-      'brief': '豆包官方宣布， 豆包工作 独家接入 剪映 官方插件，用户把视频素材交给 豆包工作 ，一句话描述需求即可调用 剪映 完成剪辑，之后可以边看边提修改要求，也能打开多轨草稿自行细调。用户还可一句话调用 剪映 Hub ，将文稿、商品图等转化为科普动画、知识短视频、短漫剧或营销短片。',
-      'url': 'https://mp.weixin.qq.com/s/gwpuHRMWvJyYcYf_EfBqzQ',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-11-28',
-      'title': '知乎宣布与 DeepSeek 展开内容合作，提供内容检索',
-      'brief': '知乎 宣布与 DeepSeek 展开内容合作。',
-      'url': 'https://mp.weixin.qq.com/s/eMnIqTFFM3ml9WNlyCpQNw',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-11-28',
-      'title': '腾讯混元发布 3D 大模型 Hy3D 3.6',
-      'brief': '腾讯混元 发布新一代 3D 大模型 Hy3D 3.6 ，面向专业 3D 创作，重点优化高模和 PBR 材质贴图的生成能力，生成的几何表面整洁、结构清晰。',
-      'url': 'https://mp.weixin.qq.com/s/idKcOSLWE_wd5cBloQsR_Q',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-11-28',
-      'title': 'Qoder 上线 Developer Pass：开源贡献者免费享 1 个月 Ultra',
-      'brief': 'Qoder 正式推出 Developer Pass ，开源维护者和活跃贡献者可申请。',
-      'url': 'https://qoder.com/zh/open-source-activity',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-11-28',
-      'title': 'Qoder 科研支持计划第一期开放申请：通过可获 2 万顶级模型积分',
-      'brief': 'Qoder 科研支持计划第一期现已开放申请，面向全球在读硕士生、博士生、博士后，以及高校教职与科研机构研究人员。审核通过后可获 2 万 Qoder 顶级模型积分 ，定向发放至申请人的 qoder.com 个人账号，可用于数据分析、代码复现、科研工具开发等研究工作。',
-      'url': 'https://alidocs.dingtalk.com/notable/share/form/v01maOgB4wyEm37KqWN_wqiGk2F_MeCQLdV?sessionid=&amp;source=link',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-11-28',
-      'title': 'Qwen 团队辟谣：后训练负责人离职文章纯属造谣，将起诉',
-      'brief': '自媒体“ Top华人科创社 ”此前发布文章《Qwen 后训练负责人周浩离职》，称 Qwen 大模型团队后训练负责人 周浩 已经离职。对此， Qwen 团队在微信公众号发文辟谣，称文章纯属造谣，不仅杜撰事实，连当事人名字都是错的，其真实姓名为 周昊 。 Qwen 团队表示，将起诉追究该自媒体的法律责任。',
-      'url': 'https://mp.weixin.qq.com/s/H0FrNzf4ac-R6xVoRW3ZbA',
       'source': '橘鸦AI早报',
       'type': '行业动态'
     }

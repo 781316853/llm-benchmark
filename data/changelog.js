@@ -7,8 +7,8 @@
 //   h=英文原文哈希(仅已翻译条目携带):title/body 为中文译文,原文见 url 指向的源站页面
 // 同目录 changelog-monthly.js 由本模块派生:按月份汇总各工具的新增功能(单工具跨版本去重、同月跨工具合并)
 window.CHANGELOG = {
-  'updated': '2026-11-29',
-  'refreshedAt': '2026-11-30 04:45',
+  'updated': '2026-11-30',
+  'refreshedAt': '2026-11-30 16:48',
   'uiWindowDays': 14,
   'desc': '12 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -1490,7 +1490,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-11-30 04:45',
+      'lastOkAt': '2026-11-30 16:48',
       'entries': [
         {
           'version': '2.1.332',
@@ -3941,7 +3941,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-11-30 04:45',
+      'lastOkAt': '2026-11-30 16:48',
       'entries': [
         {
           'version': '2.4.3',
@@ -9516,7 +9516,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-11-30 04:45',
+      'lastOkAt': '2026-11-30 16:48',
       'entries': [
         {
           'version': '2.8.1',
@@ -10816,7 +10816,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-11-30 04:45',
+      'lastOkAt': '2026-11-30 16:48',
       'entries': [
         {
           'version': '0.2.3-alpha.3',
@@ -11500,7 +11500,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-11-30 04:45',
+      'lastOkAt': '2026-11-30 16:48',
       'entries': [
         {
           'version': '0.5.21',
@@ -12016,7 +12016,7 @@ window.CHANGELOG = {
             '核心能力'
           ],
           'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
-          'body': '你好，世界！\n全新 Qoder，今天正式发布。Qoder 是一个面向所有人、以编程智能体为核心引擎的智能体平台，从想法到实现，轻松搞定。 自 2025 年 8 月 Qoder IDE 首发以来，Qoder 全球用户已超 600 万，服务超 10 万家企业。过去一年，我们看到越来越清晰的趋势： Coding 正在成为数字世界的通用能力。用软件解决问题的人，不再只是开发者，已经扩展到每一个想把想法变成现实的人。与此同时，人与智能体协作的方式也在改变：工作的对象从代码工程变为智能体任务，工作的姿势从亲手生产变为委派与验收。 人们需要的，是一个常驻自己机器、以任务为中心，并且可观察、可干预的操作界面。全新 Qoder，就是我们给出的答案。 核心能力\n- SOTA 模型与多模型策略 ：内置全球顶尖模型，不绑定单一模型。你可以按任务自主选择，也可以交给 Auto 智能调度引擎，在效果、速度和成本之间自动匹配更合适的模型。\n- Harness，把“想得到”变成“做得到” ：Qoder 的 Harness 支持规划、执行、验证与纠错的持续循环。面对长任务和复杂任务，它能记住上下文、根据真实结果调整策略，必要时重试或回滚，并通过分级权限与工具白名单守住安全边界。\n- 在真实任务环境里，把事情做完 ：智能体的工作环境不局限于对话框和代码工程。通过 Browser Use 和 Computer Use 能力，Qoder 可以像你一样操作网页与桌面应用，让智能体在真实环境里把事情做完。\n- 生态扩展与连接器，把智能体的触角伸远 ：原生集成 30+ 插件、20,000+ 技能与 20+ 连接器，把工作台接进你真实的工作环境：代码托管、文档与数据源、协作沟通工具，以及数据库、内部 API、工单与监控这些真正跑着业务的系统，端到端把事情办成。\n- 主动式，从“你驱动它”到“它提醒你” ：没人处理的报错、缺少测试的改动、前后不一致的逻辑，Qoder 会主动带到你面前，由你决定做不做。你依然是做决定的人，但不必再是想起一切的人。\n这只是开始。 我们的方向很清楚：让人必须介入的次数越来越少，同时让结果越来越可信。当 Coding 成为数字世界的通用能力，拥有一个 Coding Agent，就等于拥有把想法变成现实的能力。 我们希望这个能力，属于每一个人。\nQoder CN 更新日志 home page\nzh\nQoder CN\n- 更新日志'
+          'body': '你好，世界！\n全新 Qoder，今天正式发布。Qoder 是一个面向所有人、以编程智能体为核心引擎的智能体平台，从想法到实现，轻松搞定。 自 2025 年 8 月 Qoder IDE 首发以来，Qoder 全球用户已超 600 万，服务超 10 万家企业。过去一年，我们看到越来越清晰的趋势： Coding 正在成为数字世界的通用能力。用软件解决问题的人，不再只是开发者，已经扩展到每一个想把想法变成现实的人。与此同时，人与智能体协作的方式也在改变：工作的对象从代码工程变为智能体任务，工作的姿势从亲手生产变为委派与验收。 人们需要的，是一个常驻自己机器、以任务为中心，并且可观察、可干预的操作界面。全新 Qoder，就是我们给出的答案。 核心能力\n- SOTA 模型与多模型策略 ：内置全球顶尖模型，不绑定单一模型。你可以按任务自主选择，也可以交给 Auto 智能调度引擎，在效果、速度和成本之间自动匹配更合适的模型。\n- Harness，把“想得到”变成“做得到” ：Qoder 的 Harness 支持规划、执行、验证与纠错的持续循环。面对长任务和复杂任务，它能记住上下文、根据真实结果调整策略，必要时重试或回滚，并通过分级权限与工具白名单守住安全边界。\n- 在真实任务环境里，把事情做完 ：智能体的工作环境不局限于对话框和代码工程。通过 Browser Use 和 Computer Use 能力，Qoder 可以像你一样操作网页与桌面应用，让智能体在真实环境里把事情做完。\n- 生态扩展与连接器，把智能体的触角伸远 ：原生集成 30+ 插件、20,000+ 技能与 20+ 连接器，把工作台接进你真实的工作环境：代码托管、文档与数据源、协作沟通工具，以及数据库、内部 API、工单与监控这些真正跑着业务的系统，端到端把事情办成。\n- 主动式，从“你驱动它”到“它提醒你” ：没人处理的报错、缺少测试的改动、前后不一致的逻辑，Qoder 会主动带到你面前，由你决定做不做。你依然是做决定的人，但不必再是想起一切的人。\n这只是开始。 我们的方向很清楚：让人必须介入的次数越来越少，同时让结果越来越可信。当 Coding 成为数字世界的通用能力，拥有一个 Coding Agent，就等于拥有把想法变成现实的能力。 我们希望这个能力，属于每一个人。\nQoder CN 更新日志 home page\n简体中文\nQoder CN\n- 更新日志'
         }
       ]
     },
@@ -12028,7 +12028,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-11-30 04:45',
+      'lastOkAt': '2026-11-30 16:48',
       'entries': [
         {
           'version': '1.42.1',
@@ -12735,7 +12735,7 @@ window.CHANGELOG = {
             '功能更新'
           ],
           'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log',
-          'body': '功能更新\n- 模型重磅升级 Qwen-Coder-Qoder：为提升端到端编程体验而打造的深度定制模型，该模型基于 Qwen-Coder，并针对 Agent 框架、工具和场景进行了大规模强化学习。在我们的真实软件工程任务评测中，其任务解决率表现优异，尤其在 Windows 系统下的终端命令准确率方面高出 50%\n- Lingma IDE 支持 Quest 自主编程，开放 Beta 体验：\n- 自主编程智能体：Agent 自主完成高质量、端到端、可交付的结果，无需持续人工介入\n- 需求对齐机制：意图识别、需求澄清、共创 Spec，执行前把任务交代清楚\n- 长程任务能力：大幅提升长时间持续执行能力，Agent 监督任务运行完毕\n- 质量自主保障：集成结果验证能力，自主验证、修复交付物质量\n- 持续自主进化：不只是执行，更会主动进化。记住你的风格，持续学习新技术\n- 支持更多应用场景：Quest 对用户输入进行意图识别，自动路由最适配的能力\n- Spec 驱动开发：先对齐需求与约束，再执行并验收，确保结果清晰、可追溯\n- 从想法到产品：支持 0-1 创建网站和原型，集成顶尖视觉模型，大幅提升设计质量和可用性\n- Agentic Chat：多智能体并行执行，内置规划智能体与自定义扩展能力全面升级：\n- 新增内置规划智能体：在处理复杂任务时，用户可通过人机协同模式提前制定可落地的执行规划。可显著提升任务执行的效率，避免重复返工，增强 Agent 代码生成质量以及结果的高度可控性\n- 自定义扩展能力再升级：支持自定义智能体（subagents）、技能（Skills）、指令（Commands），打造专属于您的智能工作流\n- 多智能体并行会话：支持多会话窗口并行运行，同时处理不同任务，显著提升多任务处理效率\nQoder CN 更新日志 home page\nzh\nIDE\n- 更新日志\nself.__next_f.push([1,\'b5:[\\\'$\\\',\\\'$L1a\\\',null,{\\\'id\\\':\\\'2026年03月18日\\\',\\\'label\\\':\\\'2026年03月18日\\\',\\\'description\\\':\\\'0.6.0\\\',\\\'tags\\\':\\\'$undefined\\\',\\\'isVisible\\\':true,\\\'children\\\':[[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'feature-updates-15\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h4\\\',null,{\\\'children\\\':\\\'功能更新\\\'}],[\\\'$\\\',\\\'ul\\\',null,{\\\'children\\\':[\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'支持自定义模型：Qoder CN 个人专业版支持通过 API 密钥接入阿里云百炼、智谱、Kimi、MiniMax 供应商的 Coding Plan，以使用第三方模型\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'Agent 模式支持 Workspace 跨不同工程检索和文件编辑\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'VS Code 内核升级至 1.106.3\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'Repo wiki 升级：\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\''
+          'body': '功能更新\n- 模型重磅升级 Qwen-Coder-Qoder：为提升端到端编程体验而打造的深度定制模型，该模型基于 Qwen-Coder，并针对 Agent 框架、工具和场景进行了大规模强化学习。在我们的真实软件工程任务评测中，其任务解决率表现优异，尤其在 Windows 系统下的终端命令准确率方面高出 50%\n- Lingma IDE 支持 Quest 自主编程，开放 Beta 体验：\n- 自主编程智能体：Agent 自主完成高质量、端到端、可交付的结果，无需持续人工介入\n- 需求对齐机制：意图识别、需求澄清、共创 Spec，执行前把任务交代清楚\n- 长程任务能力：大幅提升长时间持续执行能力，Agent 监督任务运行完毕\n- 质量自主保障：集成结果验证能力，自主验证、修复交付物质量\n- 持续自主进化：不只是执行，更会主动进化。记住你的风格，持续学习新技术\n- 支持更多应用场景：Quest 对用户输入进行意图识别，自动路由最适配的能力\n- Spec 驱动开发：先对齐需求与约束，再执行并验收，确保结果清晰、可追溯\n- 从想法到产品：支持 0-1 创建网站和原型，集成顶尖视觉模型，大幅提升设计质量和可用性\n- Agentic Chat：多智能体并行执行，内置规划智能体与自定义扩展能力全面升级：\n- 新增内置规划智能体：在处理复杂任务时，用户可通过人机协同模式提前制定可落地的执行规划。可显著提升任务执行的效率，避免重复返工，增强 Agent 代码生成质量以及结果的高度可控性\n- 自定义扩展能力再升级：支持自定义智能体（subagents）、技能（Skills）、指令（Commands），打造专属于您的智能工作流\n- 多智能体并行会话：支持多会话窗口并行运行，同时处理不同任务，显著提升多任务处理效率\nQoder CN 更新日志 home page\n简体中文\nIDE\n- 更新日志\nself.__next_f.push([1,\'\\\'id\\\':\\\'2026年03月25日\\\',\\\'label\\\':\\\'2026年03月25日\\\',\\\'description\\\':\\\'0.7.1\\\',\\\'tags\\\':\\\'$undefined\\\',\\\'isVisible\\\':true,\\\'children\\\':[[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'fixes-11\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h4\\\',null,{\\\'children\\\':\\\'修复\\\'}],[\\\'$\\\',\\\'ul\\\',null,{\\\'children\\\':[\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'修复问题上报的相关缺陷\\\'}],\\\'\\\\n\\\']}]]}]\\nad:[\\\'$\\\',\\\'div\\\',null,{\\\'id\\\':\\\'v070-2026-03-25\\\'}]\\nae:[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'0.7.0\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'8rem\\\'}}]\\naf:[\\\'$\\\',\\\'$L1a\\\',null,{\\\'id\\\':\\\'2026年03月25日-2\\\',\\\'label\\\':\\\'2026年03月25日\\\',\\\'description\\\':\\\'0.7.0\\\',\\\'tags\\\':\\\'$undefined\\\',\\\'isVisible\\\':true,\\\'children\\\':[[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'feature-updates-14\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h4\\\',null,{\\\'children\\\':\\\'功能更新\\\'}],[\\\'$\\\',\\\'ul\\\',null,{\\\'children\\\':[\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'Quest 模式产物区内文件支持通过 Add to chat 精细修改，选中部分内容，添加到对话；对代码文件和 Spec 文件都生效\\\'}],\\\'\\\\n\\\']}],[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'experience-improvements-10\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h4\\\',null,{\\\'children\\\':\\\'体验优化\\\'}],[\\\'$\\\',\\\'ul\\\',null,{\\\'children\\\':[\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'Quest 模式优化任务列表排序，按最近对话倒序排列\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'Qoder CN 专属企业版优化 IDE 插件市场网络连通性\\\'}],\\\'\\\\n\\\']}]]}]\\nb0:[\\\'$\\\',\\\'div\\\',null,{\\\'id\\\':\\\'v061-2026-03-19\\\'}]\\nb1:[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'0.6.1\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'8rem\\\'}}]\\nb2:[\\\'$\\\',\\\'$L1a\\\',null,{\\\'id\\\':\\\'2026年03月19日\\\',\\\'label\\\':\\\'2026年03月19日\\\',\\\'description\\\':\\\'0.6.1\\\',\\\'tags\\\':\\\'$undefined\\\',\\\'isVisible\\\':true,\\\'children\\\':[[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'experience-improvements-11\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\''
         }
       ]
     },
@@ -12747,7 +12747,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-11-30 04:45',
+      'lastOkAt': '2026-11-30 16:48',
       'entries': [
         {
           'version': '3.4.21',
@@ -15038,7 +15038,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-11-30 04:45',
+      'lastOkAt': '2026-11-30 16:48',
       'entries': [
         {
           'version': '4.0.0',
@@ -15253,7 +15253,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-11-30 04:45',
+      'lastOkAt': '2026-11-30 16:48',
       'entries': [
         {
           'version': '4.12.4',
@@ -16150,7 +16150,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-11-30 04:45',
+      'lastOkAt': '2026-11-30 16:48',
       'entries': [
         {
           'version': '5.12.1',

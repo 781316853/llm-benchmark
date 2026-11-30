@@ -12,9 +12,9 @@
 // 为旧评分制(原始分钟数 + "总扣分",无字母等级),口径不兼容,已排除。
 window.LLM2014 = {
   source: "llm2014 Agentic",
-  url: "https://llm2014.github.io/llm_benchmark/#category=code_v3&dataset=code_v3%7C2026-11%7C0",
-  updated: "2026-11-29",
-  refreshedAt: "2026-11-30 04:45",
+  url: "https://llm2014.github.io/llm_benchmark/#category=code_v3&dataset=code_v3%7C2026-12%7C0",
+  updated: "2026-11-30",
+  refreshedAt: "2026-11-30 16:48",
   desc: "个人私有滚动题库的长期跟踪评测,要求从零构建实际应用(MacOS/Flutter/Web/Game/Rust 等)并按通过情况评级。",
   // 官方说明文案(源站 i18n.js):grades=档位说明,projects=项目说明(字母代号 -> 项目构成)
   notes: {
@@ -1784,6 +1784,420 @@ window.LLM2014 = {
     ]
   },
   '2026-11': {
+    'projects': [
+      'Simple Model(H)',
+      'Animation(J)',
+      'Data Process(K)',
+      'Metal(L)',
+      'Science(M)',
+      'Rust App(N)',
+      'Debug(O)',
+      'Layout(P)'
+    ],
+    'rows': [
+      {
+        'model': 'Opus 5.5 (max)',
+        'cells': [
+          'Pass',
+          '4/A+($53.57)',
+          'Perfect($33.44)',
+          '6/A($46.49)',
+          '2/A+($209.97)',
+          'Skip',
+          '6/A($29.23)',
+          '18/B($142.89)'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'GPT-6.2 Astra (max)',
+        'cells': [
+          'Pass',
+          'Pass',
+          'Pass',
+          '8/B+($7.71)',
+          '10/A($8.42)',
+          'Skip',
+          '8/B+($5.74)',
+          '30/C+($5.77)'
+        ],
+        'unprompted': 0,
+        'ide': 'Codex CLI',
+        'think': 1
+      },
+      {
+        'model': 'GPT-6 Astra (max)',
+        'cells': [
+          '5/A+($6.02)',
+          '4/A+($10.99)',
+          '5/A($8.89)',
+          '8/B+($16.61)',
+          '10/A($13.22)',
+          'Skip',
+          'Skip',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Codex CLI',
+        'think': 1
+      },
+      {
+        'model': 'GPT-6.1 Sol (max)',
+        'cells': [
+          'Pass',
+          '10/A($2.45)',
+          '6/A($6.67)',
+          'Skip',
+          '9/A($2.71)',
+          '16/B($10.25)',
+          '12/B($2.31)',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Codex CLI',
+        'think': 1
+      },
+      {
+        'model': 'Gemini 4 Hydrogen (high)',
+        'cells': [
+          '6/B+($0.89)',
+          '10/B($1.23)',
+          'Pass',
+          'Skip',
+          '10/B($1.23)',
+          '13/B($2.38)',
+          '13/B($3.44)',
+          '36/C($1.13)'
+        ],
+        'unprompted': 0,
+        'ide': 'OpenCode CLI',
+        'think': 1
+      },
+      {
+        'model': 'Gemini 4 Argon (high)',
+        'cells': [
+          '10/B($0.85)',
+          '11/B($1.23)',
+          '5/A($3.03)',
+          '13/C+($4.87)',
+          'Skip',
+          '13/B($3.55)',
+          'Skip',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'OpenCode CLI',
+        'think': 1
+      },
+      {
+        'model': 'DeepSeek V4.1 Flash 1017 (max)',
+        'cells': [
+          '10/B+(5.88)',
+          '17/B(10.77)',
+          '4/A+(21.83)',
+          '14/C+(12.01)',
+          '13/B(6.21)',
+          '12/B(12.32)',
+          '19/D+(6.07)',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'DSH',
+        'think': 1
+      },
+      {
+        'model': 'GLM-5.4 (max)',
+        'cells': [
+          '6/B+(72.76)',
+          '14/B(222.77)',
+          'Failed',
+          'Skip',
+          '22/B(309.51)',
+          'Skip',
+          '22/D(168.09)',
+          '30/C+(144.04)'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'Hy4 (high)',
+        'cells': [
+          '10/B(11.21)',
+          '14/B(21.38)',
+          '3/A+(41.46)',
+          '13/C(37.37)',
+          '18/B(65.68)',
+          '15/C+(88.78)',
+          '18/C(31.23)',
+          '58/D(25.48)'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'Kimi-K3.1-Pro (max)',
+        'cells': [
+          '5/B+(12.60)',
+          '17/B(38.77)',
+          '11/B(80.81)',
+          '13/D+(110.89)',
+          '16/B(25.80)',
+          '23/C(221.21)',
+          '26/D(213.92)',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Kimi Code',
+        'think': 1
+      },
+      {
+        'model': 'Qwen4-Max(xhigh)',
+        'cells': [
+          '10/B(8.91)',
+          '20/C(21.68)',
+          '8/B(15.71)',
+          'Skip',
+          '19/C(23.31)',
+          'Skip',
+          '20/C(23.96)',
+          '46/C(5.91)'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'Grok 4.7 (high)',
+        'cells': [
+          '8/B($7.81)',
+          '14/C+($4.77)',
+          '12/C+($20.21)',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Grok Build',
+        'think': 1
+      },
+      {
+        'model': 'GLM-5.3 (max)',
+        'cells': [
+          '8/B+(11.48)',
+          '20/C+(90.76)',
+          '30/D(83.29)',
+          '24/D(343.68)',
+          'Failed',
+          '34/C(252.10)',
+          'Skip',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'Qwen3.8-Max-0902 (xhigh)',
+        'cells': [
+          '8/B(28.26)',
+          '21/C(102.71)',
+          '13/D(211.18)',
+          'Skip',
+          '26/D(347.42)',
+          'Skip',
+          'Skip',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'Hy4 preview (high)',
+        'cells': [
+          '12/B(4.23)',
+          '18/C+(37.80)',
+          '20/D(33.23)',
+          'Failed',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'MiMo-V2.6-Pro (high)',
+        'cells': [
+          '16/C(10.11)',
+          '14/B(7.23)',
+          'Failed',
+          'Skip',
+          'Failed',
+          'Skip',
+          'Skip',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'Hy4 flash (high)',
+        'cells': [
+          '8/B(0.37)',
+          '22/C(0.94)',
+          'Skip',
+          'Skip',
+          '21/C(2.18)',
+          'Skip',
+          'Failed',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'Haiku 5.5 (xhigh)',
+        'cells': [
+          '14/B($1.22)',
+          'Failed',
+          '28/D+($2.78)',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'Seed-2.1-Pro 0915 (high)',
+        'cells': [
+          '11/B(20.89)',
+          'Failed',
+          '30/D(71.77)',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'ERNIE-5.5-Flash-Preview (high)',
+        'cells': [
+          '8/B(6.91)',
+          'Failed',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'Step 5 Preview',
+        'cells': [
+          '8/B(31.46)',
+          'Failed',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip',
+          '20/C(54.37)',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'GLM-5.3-Flash (max)',
+        'cells': [
+          '9/B(4.21)',
+          'Failed',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'MiniMax-M3.1-Flash (max)',
+        'cells': [
+          '15/C(3.84)',
+          'Failed',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Failed',
+          'Skip',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'Muse Spark 1.2 (xhigh)',
+        'cells': [
+          '26/C($2.29)',
+          'Failed',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'GPT-5.6 Luna (max)',
+        'cells': [
+          '27/C($0.55)',
+          'Failed',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Codex',
+        'think': 1
+      }
+    ]
+  },
+  '2026-12': {
     'projects': [
       'Simple Model(H)',
       'Animation(J)',
