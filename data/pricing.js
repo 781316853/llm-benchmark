@@ -19,7 +19,7 @@ window.PRICING = {
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'updated': '2026-12-01',
-  'refreshedAt': '2026-12-01 10:49',
+  'refreshedAt': '2026-12-01 22:28',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -30,12 +30,12 @@ window.PRICING = {
     'planModels': 2743,
     'withPricing': 2013,
     'comparable': 1278,
-    'models': 121,
+    'models': 122,
     'unresolved': 16,
     'ranked': 41,
     'supplemented': 0,
     'carriedOver': 0,
-    'seeded': 0,
+    'seeded': 1,
     'missingRanked': 1
   },
   'missingRanked': [
@@ -582,6 +582,15 @@ window.PRICING = {
       'outputCnyPerM': 30.6,
       'costPerM': 1.0965,
       'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'Step 5',
+      'slug': 'step-5',
+      'inputCnyPerM': 7,
+      'cacheCnyPerM': 0.7,
+      'outputCnyPerM': 20,
+      'costPerM': 1.08,
+      'priceSource': 'official:stepfun'
     },
     {
       'id': 'Nemotron 3 Ultra',

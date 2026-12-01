@@ -81,7 +81,12 @@ window.MODEL_MAP = {
     { id: "MiMo-V2.6-Flash",  vendor: "Xiaomi",    color: "#FF6E14", aliases: ["MiMo-V2.6-Flash", "mimo-v2.6-flash", "mimo-v2-6-flash", "MiMo V2.6 Flash"] },
     { id: "MiMo-V2.5-Pro",    vendor: "Xiaomi",    color: "#FF6900", aliases: ["MiMo-V2.5-Pro"] },
     { id: "MiMo-V2.5",        vendor: "Xiaomi",    color: "#FF831A", aliases: ["MiMo-V2.5"] },
-    { id: "Step 5 Preview",   vendor: "StepFun",   color: "#7E5BEA", aliases: ["Step 5 Preview", "step-5-preview", "Step 5", "StepFun-Step-5-Preview"] },
+    // 2026-12-01 阶跃星辰发布 Step 5 正式版(官方模型 ID step-5),与 Preview(step-5-preview)是不同模型,
+    // 单独建档。此前 Preview 时期 "Step 5" 是它的简称,故把该别名从 Preview 条目移除、
+    // 归给正式版 —— 否则 ModelDial 的 step-5 / llm2014 的 "Step 5 (max)" 会被误并进 Preview。
+    // 官方定价 step-5 与 step-5-preview 同价(输入 ¥7 / 缓存 ¥0.70 / 输出 ¥20)。
+    { id: "Step 5",           vendor: "StepFun",   color: "#5B3BC4", aliases: ["Step 5", "step-5", "Step5", "StepFun-Step-5", "阶跃 Step 5", "Step 5 正式版"] },
+    { id: "Step 5 Preview",   vendor: "StepFun",   color: "#7E5BEA", aliases: ["Step 5 Preview", "step-5-preview", "StepFun-Step-5-Preview"] },
     { id: "Meta Muse Spark 1.1",  vendor: "Meta",      color: "#0866FF", aliases: ["Muse Spark", "meta/muse_spark", "Muse Spark 1.1", "Meta Muse Spark", "Meta Muse Spark 1.1"] },
     { id: "MAI-Thinking-1",   vendor: "Microsoft", color: "#0078D4", aliases: ["MAI-Thinking-1"] },
     { id: "MAI-Code-1-Flash", vendor: "Microsoft", color: "#2A9DE8", aliases: ["MAI-Code-1-Flash"] },

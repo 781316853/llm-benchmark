@@ -68,6 +68,18 @@ const OFFICIAL_PRICE_SEEDS = [
     outputPerM: 68,
     priceSource: "official:moonshot",
     note: "Moonshot 标准 API 价 ¥13 / 缓存命中 ¥1.30 / 输出 ¥68 每百万 token(2026-10-24;Highspeed 双倍不采用)"
+  },
+  {
+    // 阶跃星辰 Step 5 正式版(2026-12-01 发布,模型 ID step-5);官方定价页 step-5 与
+    // step-5-preview 同价,Preview 条目已在主源收录,正式版由本种子补齐「性价比」列所需价格。
+    id: "Step 5",
+    slug: "step-5",
+    currency: "CNY",
+    inputPerM: 7,
+    cachePerM: 0.7,
+    outputPerM: 20,
+    priceSource: "official:stepfun",
+    note: "阶跃星辰开放平台标准 API 价 ¥7 / 缓存命中 ¥0.70 / 输出 ¥20 每百万 token(2026-12-01,与 step-5-preview 同价)"
   }
 ];
 
