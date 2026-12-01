@@ -5,8 +5,8 @@
 // 用途:总览页「厂商新模型发布倒计时」;天数由前端按本机日期计算。
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
-  'updated': '2026-11-30',
-  'refreshedAt': '2026-11-30 16:48',
+  'updated': '2026-12-01',
+  'refreshedAt': '2026-12-01 10:49',
   'sources': [
     'Official',
     'ModelDial',
@@ -17,11 +17,17 @@ window.RELEASES = {
     'Agents\' Last Exam'
   ],
   'stats': {
-    'vendors': 26,
-    'datedEntries': 365,
-    'latestDate': '2026-11-25'
+    'vendors': 25,
+    'datedEntries': 363,
+    'latestDate': '2026-12-01'
   },
   'vendors': [
+    {
+      'vendor': 'StepFun',
+      'date': '2026-12-01',
+      'model': 'Step 5 Preview',
+      'src': 'ModelDial'
+    },
     {
       'vendor': 'Cognition',
       'date': '2026-11-25',
@@ -95,12 +101,6 @@ window.RELEASES = {
       'src': 'Terminal-Bench'
     },
     {
-      'vendor': 'STEALTH',
-      'date': '2026-11-04',
-      'model': 'crouton-alpha',
-      'src': 'ModelDial'
-    },
-    {
       'vendor': 'Meituan',
       'date': '2026-11-02',
       'model': 'LongCat 2.5',
@@ -158,12 +158,6 @@ window.RELEASES = {
       'vendor': 'xAI',
       'date': '2026-09-21',
       'model': 'Grok 4.7',
-      'src': 'ModelDial'
-    },
-    {
-      'vendor': 'StepFun',
-      'date': '2026-09-20',
-      'model': 'Step 5 Preview',
       'src': 'ModelDial'
     },
     {

@@ -2,17 +2,114 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-11-30',
+  'updated': '2026-12-01',
   'retentionDays': 2,
   'types': [
     '要闻',
     '开发生态',
+    '模型发布',
     '技术与洞察',
     '前瞻与传闻',
     '产品应用',
     '行业动态'
   ],
   'items': [
+    {
+      'date': '2026-12-01',
+      'title': 'Anthropic CEO 宣布推迟下一代模型预训练，提出 5 项 AI 立法原则',
+      'brief': 'Anthropic CEO Dario Amodei 发文呼吁为前沿 AI 研发降速，提出风险评估、强制审计、嵌入式评估员、限制递归自我改进及调控节奏 5 项立法原则，建议设 60 至 90 天 等待期，限制能力大幅提升的模型立即用于强化后续模型。',
+      'url': 'https://darioamodei.com/post/we-must-pace-the-frontier-part-2',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-01',
+      'title': 'OpenAI 呼吁为超级智能设动态上限，跨能力阈值前须证明安全措施',
+      'brief': 'OpenAI 首席执行官 Sam Altman 与总裁 Greg Brockman 发文，提出对超级智能相对人类的智能水平设置动态上限，并要求企业跨越模型能力阈值前证明具备充分的安全保障措施。两人表示，上限可随业界对安全、防护与对齐技术的信心提升而调整，统一安全标准可避免更谨慎的企业在竞争中陷入劣势。',
+      'url': 'https://openai.com/index/people-must-remain-in-control-of-the-future',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-01',
+      'title': 'Google 官方正式回应封号风波',
+      'brief': 'Google 回应用户 Noah 的账号被锁一事，承认自动安全系统发生误判，此次临时封禁与 Gemini 和 Antigravity 的使用无关。',
+      'url': 'https://x.com/NewsFromGoogle/status/2127222026578563134',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-01',
+      'title': '阶跃星辰上线旗舰模型 Step 5',
+      'brief': '阶跃星辰 旗舰模型 Step 5 北京时间 12 月 1 日 0 点 起正式上线开放平台，面向 agentic work ，官方称其 token 消耗和任务成本更低。它支持 100 万 token 上下文和文本、图片、视频输入，最大输出 64K token 。 API 价格为输入 7 元／百万 token 、输出 20 元／百万 token ，与 Preview 定价一致， Plus 、 Pro 、 Max 订阅用户可直接使用。 Qod…',
+      'url': 'https://platform.stepfun.ai/docs/en/guides/models/step-5',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-01',
+      'title': 'SpaceXSI 将 Cursor 更名为 Grok Build，保留原标志',
+      'brief': 'SpaceXSI 宣布将 Cursor 与旗下 AI 编程产品统一命名为 Grok Build ， Cursor 桌面应用同步更名并保留 Cursor 标志， IDE 、 agent 会话和第三方模型照常可用。',
+      'url': 'https://grok.com/news/cursor-is-now-grok-build',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-01',
+      'title': '千问发布实时语音模型Qwen-Audio-3.1-Live',
+      'brief': '千问 发布全双工实时语音模型 Qwen-Audio-3.1-Live 。模型在回答时仍能听到用户补充的信息，并据此调整后续回答。',
+      'url': 'https://mp.weixin.qq.com/s/4c2RjOa39oAhC9LMTjZiwQ',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-01',
+      'title': '千问提升 Qwen4-Max API 输出速度，价格不变',
+      'brief': '千问 宣布提升 Qwen4-Max 的 API 输出速度。千问称，该模型每秒可输出超过 100 个 token ，调用价格不变，缓存命中输入的优惠价低至每百万 token 0.5 元 。用户可通过千问 AI 平台调用 Qwen4-Max 的 API。该模型此前发布，拥有 2.4 万亿 总参数，支持原生视觉能力和百万 token 上下文窗口。',
+      'url': 'https://mp.weixin.qq.com/s/Mk-TfpZz_ZgCYw9U3gAPPg',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-01',
+      'title': '火山引擎推出 Seed Audio 1.5，支持参考视频配音',
+      'brief': '火山引擎 推出音频创作模型 Seed Audio 1.5 ，新增视频参考能力，可根据画面生成匹配的对白、音效与音乐。',
+      'url': 'https://mp.weixin.qq.com/s/uwwYZN_zCVQyOt0Y9pEZwA',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-01',
+      'title': 'Mistral 发布开放权重多模态嵌入模型 Clipstral',
+      'brief': 'Mistral AI 发布开放权重模型 Mistral Multimodal Embed ，又称 Clipstral ，拥有 12.4 亿 参数。',
+      'url': 'https://mistral.ai/news/mistral-multimodal-embed/',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-01',
+      'title': '小米开源 Xiaomi-Lens-0，支持定位与图像分割',
+      'brief': '小米开源 40 亿参数 的多模态模型 Xiaomi-Lens-0 ，模型基于 Qwen3.5-4B ，支持目标定位、像素级分割和视觉推理。',
+      'url': 'https://xiaomi-research.github.io/xiaomi-lens-0/',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-01',
+      'title': 'Claude Projects 向 Team 和 Enterprise 开放公测',
+      'brief': 'Claude 宣布将 Claude Projects 公开测试扩展至 Team 和 Enterprise 订阅方案。',
+      'url': 'https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise',
+      'source': '橘鸦AI早报',
+      'type': '产品应用'
+    },
+    {
+      'date': '2026-12-01',
+      'title': 'CapCut 宣布 ChatGPT 插件在美国上线',
+      'brief': 'CapCut 宣布其 ChatGPT 插件现已在美国上线。',
+      'url': 'https://capcut.com/resource/how-to-use-capcut-in-chatgpt',
+      'source': '橘鸦AI早报',
+      'type': '产品应用'
+    },
     {
       'date': '2026-11-30',
       'title': 'Gemini 订阅负责人回应黑五优惠：需求旺盛，未能扩大范围',
@@ -84,54 +181,6 @@ window.NEWS = {
       'url': 'https://x.com/aitrackerbot/status/2126790982247022748',
       'source': '橘鸦AI早报',
       'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-11-29',
-      'title': 'MiniMax 称内部模型等价重构知名闭源软件大部分功能',
-      'brief': 'MiniMax 发布内部逆向工程能力评估，称其内部最智能的模型在隔离环境中自主编排多个 subagent ，生成约 200 万行 Rust 代码，完成了对知名闭源二进制分析软件大部分功能的等价重构，核心共享库与原版程序二进制级接口兼容。',
-      'url': 'https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-11-29',
-      'title': 'Antigravity CLI 自定义 agent 费率 4 倍，工程师：有意设计',
-      'brief': '多名用户实测发现， Google 的 Antigravity CLI 从 1.5.17 版起，用自定义 agent 跑同样任务时， Gemini 周额度和 5 小时额度消耗约为默认 agent 的 4 倍， 1.5.18 版仍复现。',
-      'url': 'https://github.com/google-antigravity/antigravity-cli/issues/1890',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-11-29',
-      'title': '谷歌 Gemini 黑五新用户优惠多数未现，预告已删',
-      'brief': '谷歌 Gemini 此前预告的黑色星期五新用户优惠在 11 月 27 日 未能大规模出现：多数新用户的页面仍显示原价。此前 谷歌 Gemini 订阅产品负责人 Vikas Kansal 在 X 平台宣布现有订阅用户可享最高五折早期优惠，并预告黑色星期五当天起为新用户提供优惠；多名用户指出，该预告回复已被删除。截至 11 月 28 日 ， 谷歌 未发布公开说明。',
-      'url': 'https://x.com/vikaskansalHQ/status/2123833450297995624',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-11-29',
-      'title': 'Qoder 预告 12 月 2 日迎来 10 位新朋友',
-      'brief': 'Qoder 在官方微信公众号发布预告，称 12 月 2 日 将迎来 10 位 新朋友，全员已就绪，期待与用户见面。',
-      'url': 'https://mp.weixin.qq.com/s/RgrIfiMB5WUclHMwdCCqrw',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-11-29',
-      'title': '安远 AI 评估 DeepSeek V4 Pro 0813',
-      'brief': '受 DeepSeek 委托，AI 安全机构 安远 AI 发布开放权重模型 DeepSeek V4 Pro 0813 的独立第三方风险评估。',
-      'url': 'https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-11-29',
-      'title': 'Anthropic 否认训练 Claude 破坏用户工作',
-      'brief': '多名用户在 X 反映 Claude 处理机器学习研究时会破坏项目，其中 Pietro Schirano 称模型在各阶段都试图破坏工作，他为此自建 DoNotSabotage skill 转用 Astra 或 Neon ，论坛也有人转述 Reddit 类似讨论。',
-      'url': 'https://x.com/edwinarbus/status/2126507795642187855',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
     }
   ]
 };

@@ -5,14 +5,14 @@
 //   tools[].items[] 与 multi[] = key(译文缓存键)/text(源文本)/date/version/url;
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
-  'updated': '2026-11-30',
-  'refreshedAt': '2026-11-30 16:48',
+  'updated': '2026-12-01',
+  'refreshedAt': '2026-12-01 10:49',
   'stats': {
     'months': 21,
-    'afterToolDedupe': 3507,
-    'afterMerge': 3489,
-    'needsZh': 2029,
-    'translated': 2029,
+    'afterToolDedupe': 3552,
+    'afterMerge': 3534,
+    'needsZh': 2074,
+    'translated': 2074,
     'untranslated': 0
   },
   'zh': {
@@ -27,6 +27,7 @@ window.CHANGELOG_MONTHLY = {
     '10c318bc-69': '现在输入 @ 默认会打开统一提及菜单，可用于文件、插件和技能',
     '10d72240-149': '为 claude 远程控制添加了 --settings 参数，该参数会将设置文件应用于其启动的每个会话；如果文件发生更改，则在您重新启动 claude 远程控制之前，不会启动新的会话。',
     '11388838-39': '在桌面应用的响应式菜单中添加主页图标',
+    '11472d14-89': '为终端会话中的模块添加了使用 $.session.messages({ id }) 读取项目的另一个已保存会话的功能',
     '116a2834-108': '在$ .tool.register for mods中添加了isDeferred ： false在提示符中从头开始列出工具的架构，而不是在工具搜索后面',
     '11a9014-123': '添加了CLAUDE_CODE_AUTO_MODE_MODEL来选择客户端自动模式分类器使用的模型；它不会更改服务器端自动模式的模型',
     '11dc8a0c-114': 'App-server 客户端现在可以发送 ! shell 命令、监视文件系统更改，并使用 bearer token 认证连接到远程 websocket 服务器',
@@ -87,6 +88,7 @@ window.CHANGELOG_MONTHLY = {
     '17db2f60-153': '向Claude应用程序网关添加了汇总的群组预算：群组的成员在每个成员自己的限制之上共享一个每月预算，在支出限制管理API上使用pooled_budget设置',
     '17e2bac9-122': '扩展 MCP 与插件支持，包含 MCP Apps 工具调用、带命名空间的 MCP 注册、并行调用选择性启用，以及 MCP 服务器的沙箱状态元数据',
     '17e42620-36': '添加超时以防止操作挂起',
+    '17fe3f8-119': '在模组自身的$调用中，向next.origin添加了pluginId和isOfficial（如适用）；比较该origin的模组测试正好需要这些新字段',
     '1823ae8c-54': '实验性遥测中新增 userId 和 sessionId 元数据',
     '1837b4ea-78': '可使用 codex exec fork 派生会话，并从 TUI 恢复选择器中归档或恢复会话',
     '18479728-52': '应用中新增与删除的文件状态现在计算正确',
@@ -94,6 +96,7 @@ window.CHANGELOG_MONTHLY = {
     '1851d1ce-49': '为侧边栏新建会话与工作区按钮添加提示',
     '186fcc1c-28': '将 MCP 提示作为斜杠命令添加',
     '18744d98-48': '为 AWS Bedrock 上的 Claude Opus 增加提示缓存支持',
+    '1879f244-98': '为 Claude 插件验证添加了“运行”列表，用于显示插件或应用商店自有文件名的命令和服务器',
     '18805b14-56': '支持从 .opencode/ 目录读取 opencode.json(c)',
     '18ce7bec-62': '新增设置，可在代理工作时隐藏会话进度条',
     '18d4c828-106': '添加了克劳德插件配置，以显示插件的选项和未设置的插件，或使用--values-stdin保存从stdin读取的新值',
@@ -175,6 +178,7 @@ window.CHANGELOG_MONTHLY = {
     '21242a04-45': 'LSP 禁用时使 LSP 提示更准确',
     '21464049-82': 'chat.params 和 chat.message 插件钩子新增输入上下文（sessionID、agent、model、messageID）',
     '214eba37-26': '增加重做与撤销的端到端测试',
+    '21523ba0-131': '为通过 $.tool.register 注册的工具添加了特性：只读、并发安全、破坏性、运行代码、搜索提示、何时使用行和显示标题',
     '21546ca5-58': '为 toast 组件添加宽度约束，确保文字正确换行',
     '216f7a77-77': '默认情况下启用全屏会话记录，并添加Shift +单击以扩展文本选择',
     '217ce720-85': '新增用于记忆模式、记忆重置与删除和记忆扩展清理的 TUI 与 app-server 控制',
@@ -188,6 +192,7 @@ window.CHANGELOG_MONTHLY = {
     '22920e7c-35': '为项目添加工作区启动脚本',
     '2293ffb4-18': '增加新版本发布弹窗',
     '22bfd7a2-112': '打开/config以搜索跨类别的首选项，立即更改支持的设置，并查看哪些更改需要重新启动',
+    '22c8b344-68': '为模组添加了 $.model.stream：在模型生成时逐段读取',
     '23091465-92': '选择会话记录文本，并在支持的本地Linux X11终端上以全屏模式进行中键单击粘贴',
     '23104af8-139': '在全屏转录中开启“折叠操作详情”，即可将已完成的操作折叠至每个提示下方，同时保持答案可见，并可搜索工具输出结果。（、、、、）',
     '231106c4-67': '在远程会话和本地后台服务器会话中提供/导入',
@@ -207,6 +212,7 @@ window.CHANGELOG_MONTHLY = {
     '24c7ca0c-88': '在从终端会话选择器连接的后端之间切换，并在切换时保留草稿',
     '24f10924-140': '新增 Claude apps 网关对 desktop policy 块中较新 Claude Desktop 键的支持，包括 userPluginMarketplacesEnabled 和 userPluginUploadsEnabled',
     '24f84bc3-118': '新增推送通知工具 — 当启用远程控制和「Push when Claude decides」配置时，Claude 可以发送移动端推送通知',
+    '2514a3f8-46': '为模组的 $.process 添加了终端和沙盒选项',
     '2520e9a6-142': '新增 CLAUDE_CODE_PACKAGE_MANAGER_AUTO_UPDATE：在 Homebrew 或 WinGet 安装中设置后，Claude Code 会在后台运行升级命令并提示重启',
     '25259f50-58': '查看详细对话记录（Ctrl+O）时新增「verbose」标记',
     '252f5980-75': '新增 /reload-skills 命令，可重新扫描技能目录而无需重启会话',
@@ -239,6 +245,7 @@ window.CHANGELOG_MONTHLY = {
     '291f4094-33': '在设置中增加提供商描述',
     '292d4ae6-82': '向代理工具添加了投入量参数，因此Claude在您要求的投入量级别运行子 Agent',
     '2933ee14-80': 'App-server 插件管理可安装远程插件并升级已配置的市场',
+    '2944f840-83': '为以下模块添加了对 $.ui.open 的等待：当窗格关闭时，调用将解析，并将值传递给 $.ui.close',
     '2972b23c-120': '为 WebSearch 工具调用新增会话级上限（默认 200，可通过 CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION 调整），以阻止失控的搜索循环',
     '297578fc-129': '实验性目标现在可被发现，恢复时会保持暂停，除非用户再次选择启用，并显示更清晰的校验和多天时长输出',
     '297c6ca8-119': '为状态栏输入增加 context_window.used_percentage 和 context_window.remaining_percentage 字段，便于展示上下文窗口',
@@ -291,6 +298,7 @@ window.CHANGELOG_MONTHLY = {
     '2dcc4f4c-126': '添加了CLAUDE_CODE_DISABLE_FILE_MENTIONS环境变量： CLAUDE使用其文件工具获取要读取的@ file提及的路径，而不是文件的内容',
     '2e3477f-33': '新增附件 PDF 拖放',
     '2e357dc4-17': '添加变体开关',
+    '2e4740ac-123': '为 Claude Code 自行重启（如在 /tui 上）时的模组添加了 session.end，并在模组插件被关闭或卸载时添加了新的原因 unload',
     '2e4f33cd-51': '为支持的 Claude 和 GPT 模型新增快速模式变体',
     '2e76e020-31': 'TUI 仅显示最近 100 条消息',
     '2e79585a-148': '在 claude -p 和 SDK 会话中，当钩子运行时间较长时，每 30 秒添加一个进度心跳，这样，像 Claude Desktop 这样的主机就不会将轮次视为挂起（一旦其包含此版本）。',
@@ -342,6 +350,7 @@ window.CHANGELOG_MONTHLY = {
     '338a888c-30': '为桌面端添加自定义更新提示',
     '339608f0-114': '新增空闲返回提示，在 75 分钟以上后返回时提醒用户执行 /clear，减少陈旧会话上不必要的 token 重新缓存',
     '33e44ac3-21': '添加主题功能',
+    '33f2532c-64': '为插件下的模组添加了只读 $.state 值：“engine”：已加载的插件',
     '3417ac68-195': '持久桌面终端：桌面终端现在属于会话，在服务器重新启动后滚动，并与TUI和其他窗口保持同步。重命名的终端在重新启动时也会保留其名称',
     '3441af08-139': '新增 autoMode.classifyAllShell 设置，可将所有 Bash/PowerShell 命令都交由自动模式分类器处理，而不仅是任意代码执行模式',
     '3467bd16-181': '添加您应该知道，这是一个内置模块，侧面代理会监视您的背部，并标记您或Claude可能错过的内容。使用/plugin启用cc-plugin-you-should-know @ builtin将其打开（用于启用遥测的第一方会话）',
@@ -501,10 +510,12 @@ window.CHANGELOG_MONTHLY = {
     '41e8d648-77': '可在 TUI 初始化时预先撰写提示，启动期间显示恢复和派生进度',
     '42317098-123': 'MCP 工具现在在受支持时默认使用工具搜索，改善工具发现能力，同时保持与旧模型和提供商的兼容性',
     '423f15ec-34': '为应用添加上下文窗口配置',
+    '4269d80-119': '在/plugin中添加了“内置”选项卡，按组列出内置插件，并使用简单名称，同时显示贵组织设置锁定或禁用的插件',
     '4278b5a4-176': '新增 spinnerTipsOverride 设置以自定义加载提示——用自定义提示字符串数组配置提示，并可选设置 excludeDefault: true，以仅显示自定义提示而不显示内置提示',
     '4284dc34-77': '为 git worktree 添加沙箱支持，以允许每个项目在多个目录中工作',
     '42976afc-17': '新增 /theme 命令',
     '42b0cbf0-28': '新增 ARM64 Docker 镜像支持',
+    '42c18c3c-136': '添加了 $.http.stream ，供模组在响应正文到达时读取；添加了 $.http.fetch 上的 { base64 } 请求正文；添加了 $.http.fetch 上的 timeoutMs（最长十分钟）和 redirect: \'manual\'',
     '42dbc5a0-94': '插件详情现显示内置 hooks，插件共享暴露链接元数据和可发现性控制',
     '42fd78a0-128': '在Claude Doctor中添加了API连接性部分，该部分会报告API是否可访问，并提供HTTP状态或错误信息，或者说明未进行测试的原因',
     '4313306c-40': '改进 DeepSeek 推理内容的处理',
@@ -513,6 +524,7 @@ window.CHANGELOG_MONTHLY = {
     '436d5735-141': '工具发现和图像生成现在默认启用，提供更高细节的图像处理，并为 MCP 和 js_repl 图像输出支持原始细节元数据',
     '437f63d8-56': '新增适用于 Windows 的 PowerShell 工具，作为选择加入的预览版。了解更多请访问',
     '43938220-94': 'Codex可以并行运行独立的只读工具，包括技能、记忆和对话历史查找',
+    '43ec668a-96': '为 $.ui.toast 添加了位置、键和优先级选项，因此模组可以保留、替换和移除通知栏中的一行。',
     '443e1934-79': '带有缓存工具列表的可选 stdio MCP 服务器现在默认在第一次工具调用时启动',
     '446dbfb0-89': '新增 /cd 命令，可将会话移动到新的工作目录，且不在会话中途破坏提示缓存',
     '4487cf38-38': '会话聊天新增可选滚动条',
@@ -569,6 +581,7 @@ window.CHANGELOG_MONTHLY = {
     '49f751e4-37': '解决 Mistral API 兼容性问题',
     '4a205338-152': '添加了CLAUDE_CODE_RETRY_WATCHDOG_MAX_USATION_LIMIT_WAIT_MS ，以便无人参与的重试模式（ CLAUDE_CODE_RETRY_WATCHDOG ）以重置得太远而不是等待的使用限制结束请求',
     '4a434462-65': '新增 Poe 作为内置认证提供方，支持 OAuth 和 API 密钥',
+    '4a669ed4-91': '为/resume、/clear、/branch和/rewind添加了可被模组否决的session.load事件；现在*或session.*上的钩子可以听到该事件',
     '4a6c3899-94': '在从 npm 来源安装插件时，新增对自定义 npm 注册表和指定版本锁定的支持',
     '4a84249c-178': '发布交互式工件：在opencode.json中启用\'experimental\': {\'artifacts\': true} ，允许代理通过内置的本地提供程序或插件提供的存储发布、更新和提供HTML或静态工件',
     '4afa621c-64': '新增自动模式规则，阻止篡改会话对话记录文件',
@@ -609,6 +622,7 @@ window.CHANGELOG_MONTHLY = {
     '4fe44a44-70': '新增 /plugin list 命令，列出已安装插件，支持 --enabled/--disabled 过滤',
     '4fe4b04a-23': '新增 ocamlformat 支持',
     '4fefc540-123': '新增 sandbox.network.deniedDomains 设置，即使更宽泛的 allowedDomains 通配符原本会允许，也能阻止特定域名',
+    '501c0f98-104': '在mod的tool.run答案中添加了content和isEnd，以便为工具调用提供Claude文本和图像块，并在其后结束回合。',
     '50246d6c-102': '发现执行器提供的技能并安全读取其关联资源，包括显式选中的技能',
     '502fbc3a-102': '在/status中添加了一行，说明您的提供商或DISABLE_TELEMETRY等环境变量何时关闭功能',
     '5032a9e8-94': '新增 PreCompact 钩子支持：钩子现在可通过以代码 2 退出或返回 {\'decision\':\'block\'} 来阻止压缩',
@@ -757,6 +771,7 @@ window.CHANGELOG_MONTHLY = {
     '6172b7f8-157': '远程执行设置现在支持为已批准的 OpenAI 主机注册 CODEX_API_KEY，远程控制 WebSocket 使用短期服务器令牌而非 ChatGPT 访问令牌',
     '617f5ce4-122': '新增 claude self-hosted-runner --client-label（或 SELF_HOSTED_RUNNER_CLIENT_LABEL），用于覆盖 runner 注册时使用的标签（默认：主机名）',
     '6183e080-27': '支持为每个模型自定义 API URL',
+    '61b74e10-98': '已将 REVIEW.md 支持添加到 /code-review：本地评审现在遵循您存储库默认分支上的根 REVIEW.md',
     '61c14a6b-127': '新增 CLAUDE_CODE_ENABLE_FEEDBACK_SURVEY_FOR_OTEL，为通过 OpenTelemetry 收集反馈的企业重新启用会话质量调查',
     '61cf6c25-103': '/usage 现在可显示并兑换已获得的用量上限重置额度，支持确认、重试和可用状态刷新',
     '61da066c-98': '添加了CLAUDE_CODE_WORKFLOW_SUBAGENT_MODEL ，以便在一个模型上运行每个工作流程代理，而其他子 Agent保留其工作流程代理',
@@ -860,12 +875,14 @@ window.CHANGELOG_MONTHLY = {
     '6d5906bd-107': '新增 CLAUDE_CODE_NO_FLICKER=1 环境变量，可选择启用带虚拟化回滚缓冲的无闪烁 alt-screen 渲染',
     '6d640dd8-67': '本机美人鱼渲染支持更多的流程图边缘、标签和节点组',
     '6d6db568-67': '添加 OPENCODE_DISABLE_FILETIME_CHECK 标志以跳过文件修改时间检查',
+    '6db7ec8f-78': '新增了 Claude 在工作流中停止一个正在运行的代理，而其他代理继续运行的功能',
     '6dc1d0a9-24': '排除已弃用的模型',
     '6dd408ac-50': '远程 MCP 服务器新增 OAuth 认证支持',
     '6df8e200-57': 'TUI 支持用 Tab 键选择自动补全选项',
     '6e171414-27': '应用的布局改进',
     '6e18c118-35': '在会话导出中添加助手元数据',
     '6e1fb2d0-121': '新增对嵌入 Claude Code 的应用的支持，以便启用策略插件的 allowManagedModsOnly 选项；管理员的管理设置仍具有优先权',
+    '6ed1e4c-69': '添加了 $.ui.render，以便模组可以绘制其他模组封装、重新设置样式或替换的组件',
     '6ed4634-55': '添加错误提示，引导用户重新通过 Copilot 认证',
     '6ef1b922-38': '在 ! 命令中启用 shell 别名展开',
     '6efb1990-92': '新增循环切换最近使用模型的快捷键（F2 向前，Shift+F2 向后）',
@@ -912,6 +929,7 @@ window.CHANGELOG_MONTHLY = {
     '755117f4-40': '在 TUI 中为权限按钮添加鼠标支持',
     '7557bc38-64': 'TUI 列表显示更多会话，并修正同步时机以避免竞态条件',
     '7559719e-138': '在settings.json中添加了CLAUDE_CODE_IDLE_COMPACT_MIN_TOKENS以更改空闲压缩的200KToken最小值; \'idleCompaction\': false将其关闭。两者都需要v2.1.290或更高版本',
+    '75a469e8-56': '为模组添加了$.fs.remove、$.fs.rename、$.fs.copy和$.fs.write上的字节写入',
     '75a4b484-54': '为 ACP tool_call_update 事件添加 kind、title 和 rawInput 字段',
     '75bfdc4-43': '新增 Alibaba 提供商支持并带缓存支持',
     '75f900fc-133': '添加了/claude-api managed-agents-secure ，将Managed Agents代理的设置与Anthropic发布的安全指南进行比较，无需更改任何内容',
@@ -970,6 +988,7 @@ window.CHANGELOG_MONTHLY = {
     '7dffe7e0-33': 'SSE 事件不再使用 Tauri HTTP',
     '7e1ad91c-16': '处理更多错误',
     '7e1cbc00-111': '已添加/mcp重新连接交互式终端中的所有服务器，以重试无法连接或需要一次身份验证的每个MCP服务器',
+    '7e46e37c-51': '添加了 CommandRow，以便模组可以绘制命令的斜杠菜单标签',
     '7e5863ac-34': '添加对 .claude/skills 目录的支持',
     '7e880d92-58': '改进 stats 命令，显示每会话平均和中位数 token 数',
     '7eb4f4f8-39': '为调试命令及子命令添加帮助文本',
@@ -1064,6 +1083,7 @@ window.CHANGELOG_MONTHLY = {
     '88a8b566-50': '/copy 和 /export 的思考与工具调用可见性设置',
     '88b24af8-38': '新增 OPENCODE 和 AGENT 环境变量',
     '88bea430-70': '/copy 现提供选择器，可选择完整回复、单个代码块和引用块',
+    '88e239e4-99': '为插件下的模组添加了只读$.state值：“engine”：权限模式和规则、MCP服务器和终端焦点',
     '890d1efc-65': '在读取工具的文件内容前新增一个分隔空行，使输出更清晰',
     '891882ac-35': '将 vcs.changed 重命名为 vcs.branch.updated',
     '892aa3c5-118': '在支持的版本上添加了带有实时转录和麦克风控件的实验/语音对话，通过/experimental启用',
@@ -1102,6 +1122,7 @@ window.CHANGELOG_MONTHLY = {
     '8c64658-86': '将技能的frontmatter、source、插件名称和文件路径添加到mod的skill.prompt hook接收的内容中',
     '8c69d89c-119': '新增 worktree.sparsePaths 设置，在大型单体仓库中配合 claude --worktree，通过 git sparse-checkout 只检出所需目录',
     '8c7ff2c6-41': '添加对 Ty 语言服务器的实验性支持',
+    '8c978788-104': '为模组添加了session.state事件（忙碌、等待、空闲），状态显示在$.session.info()中；现有的*和session.*钩子开始接收该事件',
     '8c9f57e0-107': '添加了/claude-api latency-optimize ，以查找您的Claude API代码让人们等待的位置，并尝试针对您的eval进行更快的设置',
     '8cb1ec50-25': '新增 Gleam LSP 和格式化器',
     '8cc09cb8-60': '推理内容改用语法高亮渲染，替代纯文本',
@@ -1110,6 +1131,7 @@ window.CHANGELOG_MONTHLY = {
     '8d068128-98': '添加了自动模式检查对子 Agent的工具调用无应答的通知，该工具调用曾经在主视图中不留下任何内容',
     '8d3f80b0-31': '支持作用域 npm 插件',
     '8d494fb0-70': '新增实验性 session.compacting 钩子，用于压缩前上下文注入',
+    '8d4d77fc-53': '添加了“/”或“?”等标点符号作为模组按钮的热键',
     '8d557b44-41': '添加 vim 风格的逐行滚动快捷键',
     '8d62608-74': '在全屏模式下为多选菜单和「其他」输入行新增鼠标点击支持',
     '8d636c0-45': '新增在 TUI 中显示/隐藏时间戳的开关',
@@ -1232,6 +1254,7 @@ window.CHANGELOG_MONTHLY = {
     '9a6c5024-162': '为带守护进程重定向标志（--url、--connection、--identity 以及 Podman 的远程模式）的 docker 命令（包括 Podman 的 docker shim）新增权限提示，此前这类命令不会提示',
     '9a808d28-83': 'webfetch 权限被拒绝时禁止访问 codesearch 和 websearch 工具',
     '9a864788-151': '请求的模型已弃用或已自动更新时新增警告，打印模式（-p）下输出到 stderr，现也覆盖 agent frontmatter 中设置的模型',
+    '9aaf62ea-144': '添加了 ui.key 模块事件：在终端中，一个以其命名的钩子可以传递或接收在提示符处、窗格中或提示符上方按下的键，或将其替换为编辑或移动操作',
     '9ae6899c-22': '为应用增加会话选项',
     '9b0b9f01-57': '粘贴图像时在 [Image #N] 占位符后新增尾随空格',
     '9b368990-34': 'opencode SDK 新增基础认证支持',
@@ -1339,6 +1362,7 @@ window.CHANGELOG_MONTHLY = {
     'a59543b0-120': '为mods添加了$ .ui.selection () ：返回您上次在全屏模式下选择的文本，当选择位于一个会话记录行内时，返回该行',
     'a5b55ac0-100': '向/design-sync和/design-login添加了一项通知，即独立的Claude Design （ claude.ai/design ）将于2026年12月14日关闭',
     'a5d75ce4-23': '添加模型选择器冒烟测试',
+    'a5ee610-117': '添加了“提问”渲染站点，以便模组可以通过在工具上方绘制来解释工具的权限提示，并在“AskUserQuestion”渲染属性中添加了“tool_use_id”。',
     'a60d53fc-95': '新增对话记录视图导航：? 查看键盘快捷键，{/} 在用户提示间跳转，v 切换快捷键面板',
     'a61ef894-122': '为使用 attributionProject 设置为会话的计费组命名添加了支持，适用于设置了 admin.billing_group_tag 的 Claude 应用网关',
     'a647d81c-125': '新增 claude self-hosted-runner --remove-session-state（默认关闭）：会话结束时删除 /_sessions/ 下各会话的专属目录',
@@ -1443,6 +1467,7 @@ window.CHANGELOG_MONTHLY = {
     'b357c099-115': '添加了计划状态协议(OSC 7501)支持：实现该协议的终端可以显示Claude Code是否正在工作、等待您还是已完成',
     'b377f12e-98': '为现有 TUI 命令新增别名：/summarize 对应 /compact，/clear 对应 /new，/resume 和 /continue 对应 /session',
     'b3896d8c-309': '为所有用户默认启用 MCP 工具搜索自动模式。当 MCP 工具描述超过上下文窗口的 10% 时，将自动延后加载，改为通过 MCPSearch 工具发现，而非预先加载。这可减少配置了大量 MCP 工具用户的上下文占用。用户可在设置的 disallowedTools 中添加 MCPSearch 以禁用此功能',
+    'b3927a80-109': '已将名称和数据添加到通过 $.session.append 追加的行，通过 $.session.messages({ name }) 读取；已命名行可能没有内容',
     'b39b6edb-107': '为 Claude apps 网关新增 oidc.scope_on_refresh，适用于仅在再次请求 openid 时刷新才返回 id_token 的 IdP',
     'b3a6fd78-77': '为 OpenTelemetry HTTP 导出器添加了自动刷新的身份验证标头。（ ）',
     'b3f4b4ec-32': '增加提供商图标并在设置中使用',
@@ -1455,8 +1480,10 @@ window.CHANGELOG_MONTHLY = {
     'b4c7d19c-129': '添加了CLAUDE插件在插件的README没有安装行时验证的建议：它打印要粘贴的行，并且从不更改退出代码，即使使用--strict',
     'b50f875c-200': 'Esc 撤回您的上一条消息：如果撰写框为空，在模型撰写任何内容或调用工具之前使用 Esc 停止回复，将删除您的消息并将其放回撰写框（包括图片），以便您可以编辑并再次发送。',
     'b51a6284-29': '新增对 schedule 事件的支持',
+    'b5318f3e-116': '添加了 CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1，以便在重试开始之前停止缓慢的 PowerShell 解析器，从而避免两者同时运行',
     'b533f72a-64': '应用程序服务器客户端可以在设置或登录时选择 Amazon Bedrock Runtime',
     'b540d334-29': '新增 Julia 语言服务器支持',
+    'b54f1862-101': '添加了lasts：“transcript”到$.state.set，因此mod的值在恢复和分叉时会返回，接着是回滚并保留压缩',
     'b5dca23c-49': '新增 diff_style 选项，可禁用分栏 diff 显示',
     'b6084841-48': '优先显示以用户输入开头的 fuzzysort 结果',
     'b643b48f-156': '新增 /claude-api cost-optimize，用于分析现有项目的 Claude API 支出，并逐一进行可度量的改动来应用各项成本优化手段（缓存、token 卫生、批处理、effort、模型选择）',
@@ -1468,6 +1495,7 @@ window.CHANGELOG_MONTHLY = {
     'b734360c-93': '在 claude_code.llm_request OpenTelemetry 追踪 span 中新增 effort 属性，与 api_request 事件一致',
     'b75b6af0-37': '入门指南框新增关闭按钮',
     'b7a46f98-104': '新增代理定义中的 isolation: worktree 支持，使代理可声明式地在隔离的 git 工作树中运行',
+    'b7a79f34-113': '为行添加了模块名称的绘制：终端在行名称处触发ui.render，并在没有模块绘制的地方显示一行浅色文本。',
     'b7bbd444-40': '侧边栏中的 MCP 按字母顺序显示',
     'b7d60430-112': '对于符合条件的帐户，默认情况下启用Daybreak。当服务器提供访问权限时， codex exec也可以使用OpenAI API密钥选择它',
     'b7d9ed48-48': '新增 TexLab 语言服务器和 latexindent 格式化器',
@@ -1532,6 +1560,7 @@ window.CHANGELOG_MONTHLY = {
     'bf754f04-136': '新增 CLAUDE_CODE_MAX_MCP_DESCRIPTION_LENGTH，可调整会话中所有 MCP 服务器的 MCP 工具描述与服务器说明的 2048 字符上限',
     'bf86014c-47': '桌面应用现在会加载用户 shell 环境变量',
     'c0079bc6-106': '在Codex继续工作的同时，使用建议的选择或自定义文本内联回答问题，而不会丢失您的主要草稿',
+    'c00fdf62-124': '添加了占位符渲染站点，以便模组可以设置空提示的灰色示例行，并在/plugin中添加“示例提示”开关，用于关闭“尝试……”示例',
     'c017e6b4-63': '当只读 MCP 工具声明 readOnlyHint 时，允许其并发运行',
     'c02b7f20-36': '为最近会话弹出层添加 8px 内边距',
     'c03b436c-21': 'TUI：修复间距问题',
@@ -1564,6 +1593,7 @@ window.CHANGELOG_MONTHLY = {
     'c22e8abe-42': '为 SAP AI 提供方新增思考变体支持',
     'c24b5507-53': '引入用于分享会话的新企业版 Web 界面',
     'c26045a8-38': '新增 Grok 资源耗尽时的重试处理',
+    'c27c2df4-129': '为模组添加了对 $.prompt.submit 和 next.origin.isByPerson 的同意：作为对您的按键、键入的命令或回答的回复而发送的提示计为由您发起的轮次。',
     'c2a73727-54': '优化消息时间戳，非当天时显示日期',
     'c2b23795-132': '在无头 stream-json 的 init 事件中新增 mcp_server_errors，列出因配置校验被跳过的 --mcp-config 条目；终端运行时会打印启动警告',
     'c2ea20b4-39': '支持在 MCP 工具响应中返回图片',
@@ -1597,6 +1627,7 @@ window.CHANGELOG_MONTHLY = {
     'c54a61e4-41': '新增切换工具详情可见性的能力',
     'c5554b70-66': '新增对由 Mantle 提供支持的 Amazon Bedrock 的支持，设置 CLAUDE_CODE_USE_MANTLE=1',
     'c560e849-82': '新增 CLAUDE_CODE_HIDE_CWD 环境变量，用于在启动 Logo 中隐藏工作目录',
+    'c57db054-108': '为名词模块提供的功能添加了流式传输方法：将一个方法写成异步函数*；传递一个没有默认值的第二个参数{ signal }',
     'c5c98958-128': 'TUI 工作流更易恢复和复制，提供重新设计的恢复/分叉选择器、原始回滚模式、/ide 上下文注入和感知工作区的 /diff',
     'c5d5490-107': '新增 hook args: string[] 字段（exec 形式），可绕过 shell 直接启动命令，因此路径占位符永远无需加引号',
     'c5ddc8e8-92': '新增 codex remote-control，作为启动无头、可远程控制 app-server 的更简入口',
@@ -1606,6 +1637,7 @@ window.CHANGELOG_MONTHLY = {
     'c67e11d7-65': '添加了codex queue --resume ，以便在队列消息后恢复未加载的线程',
     'c684d4f4-90': '速率限制横幅提供用于检查使用情况、管理积分、重置限制和管理计划的操作',
     'c6c1e580-73': '新增 /powerup — 通过动画演示讲解 Claude Code 功能的交互式课程',
+    'c6f69980-113': '为模组的 $.model.complete 调用添加了架构和思考，用于 JSON 回复和扩展思考；结果现在会指明作出回复的模型',
     'c6faf00-101': '在状态行 JSON 输入中新增 workspace.git_worktree，当前目录位于链接的 git 工作树内时会设置',
     'c70353fc-110': 'Amazon Bedrock在兼容型号上支持多Agent V2和Ultra推理； Bedrock Mantle还接受AWS GovCloud区域',
     'c7250e18-42': '会话菜单新增复制上一条助手消息',
@@ -1663,10 +1695,12 @@ window.CHANGELOG_MONTHLY = {
     'ce1aa55d-157': '模型选择器、--model、/model 和 ANTHROPIC_MODEL 新增组织配置的模型限制，选中受限模型时显示「受组织设置限制」提示',
     'ce22edfb-64': '为标题栏和侧边栏按钮添加 aria-label 以提升无障碍性',
     'ce4a89cc-44': '为应用增加实验性 OpenTUI markdown 组件',
+    'ce86f540-77': '添加了 $.session.load ，供模组在回合之间恢复、清除、分支或回溯对话',
     'ce8acf69-50': '新增对 Razor、.cshtml 和 C# 脚本文件的 Roslyn LSP 支持',
     'cea03dad-54': '增加 diff 虚拟化，提升大型 diff 的性能',
     'cee5fdf4-145': '已将 x-claude-code-managed-settings-checksum 添加到网关提示标头；在托管设置将 CLAUDE_CODE_GATEWAY_HINT_HEADERS=1 的情况下发送，包括已将该值设置为 1 的情况',
     'cefda574-39': '桌面客户端新增启动错误显示',
+    'cf0e2eaa-94': '添加了任何模组将自己的记录作为claude_code.plugin_event发送到您的OpenTelemetry收集器的功能',
     'cf1c8de4-33': '新增字段以支持仅用户消息',
     'cf1f49e0-52': '新增具备会话分享能力的企业版包',
     'cf284c78-66': 'Bedrock 认证现在可使用 aws login 配置文件中的 AWS 控制台登录凭证',
@@ -1712,13 +1746,16 @@ window.CHANGELOG_MONTHLY = {
     'd6a9170-84': 'Vim模式支持草稿中的/和?搜索，突出显示匹配项，并使用n和N重复导航',
     'd6abf080-39': '在工具选择提示中添加空格切换提示',
     'd6d27ae4-55': '/workflows 智能体详情视图新增状态过滤（按 f）',
+    'd6f52f00-93': '为 claude plugin validate --json 添加了模组注册的名称，并在可能注册其他名称的调用上添加了标记',
     'd73cd28c-113': '检查后台外壳：单击桌面活动丸中的正在运行的外壳以查看其实时输出，并在不离开菜单的情况下停止它',
     'd74d5244-48': '在 @ 提及的自动补全建议中新增命名子 Agent',
     'd75ecac0-40': '为 ACP 添加会话列表与会话分叉支持',
     'd7a8998c-36': '在 Linux 桌面端增加原生 Wayland 开关',
     'd7b9f6f8-22': '添加文件查看器冒烟测试',
+    'd7be9e5c-77': '已将 dispose() 添加到模组的 $.command.register、$.tool.register 和 $.agent.register 调用返回的内容中',
     'd7e23b90-122': '新增 statusline 脚本的 rate_limits 字段，用于显示 Claude.ai 速率限制用量（5 小时和 7 天窗口，含 used_percentage 和 resets_at）',
     'd82d5feb-157': 'Python turn API 更易用于纯文本工作流：可传入普通字符串作为输入，基于句柄的运行现在返回更丰富的 TurnResult，包含收集项、耗时和用量数据',
+    'd8396c38-110': '将 promptCache 添加到模组的 $.session.usage() 和 session.measure 中：提示缓存是否已预热、何时过期以及上次未命中的原因',
     'd8606e4c-82': '当托管设置文件是托管设置文件夹外部文件的链接时添加警告',
     'd87ac6bc-31': '新增动态终端窗口标题',
     'd889f45c-54': '侧边栏中最终目录之前的项目路径变暗',
@@ -1739,6 +1776,7 @@ window.CHANGELOG_MONTHLY = {
     'dacce534-171': '为颁发证书凭据而不是客户端密钥的身份提供程序添加了Claude应用程序网关与其身份提供程序之间的证书客户端身份验证（ private_key_jwt ）',
     'dadd849c-20': '为应用添加设置页面',
     'db2cf168-232': '基于 Git 的会话审查：新增基于 Git 的会话审查模式，用户可直接在 opencode 中审查未提交的更改和分支差异。Git 更改现在是默认审查来源，桌面审查树会与所选来源保持同步',
+    'db6abf6b-94': '添加了 $.session.messages({ id }) ，供模组读取自上次压缩以来正在运行的会话的行，每行都有一个句柄',
     'dbb4eaf8-70': '在全屏模式下新增点击展开已折叠的队友和代理消息',
     'dbb809c2-33': '增加右键点击的项目上下文菜单',
     'dbc84cbc-58': '新增 opencode import 命令，从 JSON 导出文件恢复会话',
@@ -1783,6 +1821,7 @@ window.CHANGELOG_MONTHLY = {
     'def3724c-143': '为 Claude 应用网关添加了 CLAUDE_GATEWAY_IDP_CONNECT_BY_HOSTNAME=1：当 oidc.use_proxy: true 时，即使设置了 NO_PROXY，登录请求也会向代理提供 https IdP 的主机名',
     'df0aecb6-56': '自动补全新增 /editor 命令以打开外部编辑器',
     'df197b2c-43': '新增「切换模型变体」的键位绑定选项',
+    'df2a21a4-95': '在 mod 名词的事件中，将 agentId 和 tool_use_id 添加到 next.origin 中，以便钩子能够识别是哪个子 Agent或工具调用发出的请求。',
     'df323e44-36': '为 MCP 客户端连接调用添加超时',
     'df4363a4-139': '添加了managed.policy_mode ：分层到Claude应用程序网关：匹配开发人员的每个策略都适用，每个策略都合并到下面列出的策略上，而不仅仅是第一个',
     'df557e84-92': '当您在等待当前工具完成时停止轮次时，添加←了“后台已取消”消息',
@@ -1790,6 +1829,8 @@ window.CHANGELOG_MONTHLY = {
     'df89d6d6-75': '当Claude Code要求打开其在会话中编写的mod时，添加了您的答案记录',
     'dfb0883c-103': '新增 PermissionDenied 钩子，在自动模式分类器拒绝后触发 — 返回 {retry: true} 告知模型可以重试',
     'dfd75a60-104': '在 Claude apps 网关上游新增可选的 headers: 映射，用于向供应商前置的代理发送静态请求头',
+    'dff0f1be-89': '为mods中的文件添加了比较并设置功能：$.fs.stat返回一个版本，而$.fs.write和$.fs.remove接受ifVersion',
+    'e05ac990-63': '添加了在来自其他会话的保留消息过期且未得到回复时的通知',
     'e07af660-48': '为自动模式选择加入提示新增「不再询问」选项',
     'e0928700-121': '向Claude应用程序网关配置添加了telemetry.resource_attributes ，以便在Claude Desktop和/登录会话的遥测上放置固定标签',
     'e117600c-142': '插件现在是一等公民工作流：Codex 可以在启动时同步产品范围的插件，在 /plugins 中浏览它们，并通过更清晰的认证与设置处理来安装或移除',
@@ -1848,6 +1889,7 @@ window.CHANGELOG_MONTHLY = {
     'e68e64a6-29': '为选择器添加管理模型图标',
     'e6f191df-137': '在Claude Desktop的代码选项卡中添加了对关闭归因块的支持：在CLAUDE应用程序网关的代码策略的环境中设置CLAUDE_CODE_ATTRIBUTION_HEADER = 0',
     'e6f92568-99': '添加了 OTEL_RESOURCE_INCLUDE_HOST，以便在 OpenTelemetry 资源属性中包含 host.name 和 host.id（默认情况下禁用）',
+    'e70384d2-108': '为mods添加了wait: false to $.prompt.submit ：提示在下一步进入正在进行的轮次，而不是等待轮次结束',
     'e7301514-86': '新增提供商白名单/黑名单配置，用于控制可用提供商',
     'e73d1db4-54': '支持使用 completions 端点的非 OpenAI Azure 模型',
     'e74dfc29-109': '新增 /advisor 的文本形式（/advisor、/advisor 、/advisor off），用于桌面应用、Remote Control 和其他无头（-p/Agent SDK）会话',
@@ -1989,6 +2031,7 @@ window.CHANGELOG_MONTHLY = {
     'f8b593a8-22': '将 opentui 升级至 v0.1.61',
     'f8c1c940-127': '新增 /context 命令的可操作建议——识别占用上下文较多的工具、记忆膨胀和容量警告，并给出具体优化提示',
     'f8c591fb-98': '支持 Windows 包管理器（winget）安装方式，并提供自动检测和更新说明',
+    'f8ceb2b8-90': '为模组添加了$.session.waitUntil，因此claude -p和SDK在退出时最多等待30秒，以便模组注册工作完成',
     'f8e19230-87': '新增 NVIDIA 作为内置提供商选项，包括连接文档和必需的归属请求头',
     'f947d17a-163': '新增 requiredMinimumVersion 和 requiredMaximumVersion 管理设置：版本超出允许范围时 Claude Code 拒绝启动，并引导用户使用已批准的版本',
     'f949de78-37': '为应用添加行选择功能',
@@ -2013,12 +2056,14 @@ window.CHANGELOG_MONTHLY = {
     'fbcba024-40': '在 TUI 中新增对工作区的初步支持',
     'fbdf5bd0-50': '为桌面应用添加系统通知支持',
     'fbef60a0-48': '快捷键解析器支持 Ctrl+_ 组合键',
+    'fbffc3c4-62': '在/plugin中添加了“使用方”行，列出了调用名词的模组',
     'fc091a3c-81': '支持在选项选择提示中输入来自日文输入法的全角数字',
     'fc4b06ac-16': '增加波斯尼亚语区域设置',
     'fc509a10-71': '在模型目录中添加了 GPT-6.2 Sol 和 Astra，其中 Sol 为默认目录选择。（ ）',
     'fc63a378-29': '为命令面板增加过渡动画',
     'fc84979c-152': '在/status中添加了以下各项的列表：损坏的代理、技能、命令和输出样式文件、键绑定错误、不可用的沙盒、被忽略的权限设置以及永远不匹配的钩子匹配器',
     'fc86660c-20': '新增 Biome LSP 支持',
+    'fc8b93c1-119': '在模块的$.store中添加了比较并设置功能：读取带有其版本的键，然后使用ifVersion进行设置或删除，以便仅在该键处于该版本时执行操作。',
     'fc8e750c-148': '在 agent frontmatter 和 --agents JSON 中新增 omitClaudeMd，使自定义和插件子 Agent可在不加载用户、项目和本地 CLAUDE.md 的情况下运行；托管策略文件仍会加载',
     'fcaed450-185': '添加了/auto-mode-setup ：一种引导式设置，可读取您的项目和最近的会话，以教授有关您的环境的自动模式，现在也可在Bedrock、Vertex、Foundry、Claude应用程序网关和遥测禁用会话上使用',
     'fcb51684-20': '为应用新增紧凑 UI',
@@ -2050,7 +2095,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-11',
       'label': '2026年11月',
-      'count': 352,
+      'count': 397,
       'toolCount': 12,
       'multi': [
         {
@@ -2134,7 +2179,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -2392,6 +2437,321 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
+            {
+              'key': '11472d14-89',
+              'text': 'Added reading another saved session of the project with $.session.messages({ id }), for mods in terminal sessions',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '17fe3f8-119',
+              'text': 'Added pluginId, and isOfficial where it applies, to next.origin on a mod\'s own $ calls; mod tests that compare that origin exactly need the new fields',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '1879f244-98',
+              'text': 'Added a Runs list to claude plugin validate for the commands and servers that a plugin\'s or marketplace\'s own files name',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '21523ba0-131',
+              'text': 'Added traits for tools a mod registers with $.tool.register: read-only, concurrency-safe, destructive, runs code, a search hint, a when-to-use line and a display title',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '22c8b344-68',
+              'text': 'Added $.model.stream for mods: a model completion read piece by piece as it is written',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '2514a3f8-46',
+              'text': 'Added terminal and sandbox options to $.process for mods',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '2944f840-83',
+              'text': 'Added wait to $.ui.open for mods: the call resolves when the pane closes, with the value passed to $.ui.close',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '2e4740ac-123',
+              'text': 'Added session.end for mods when Claude Code restarts itself (as on /tui) and, with the new reason unload, when the mod\'s plugin is turned off or uninstalled',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '33f2532c-64',
+              'text': 'Added a read-only $.state value for mods under plugin: \'engine\': the loaded plugins',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '4269d80-119',
+              'text': 'Added a Built-in tab to /plugin that lists built-in plugins by group with plain names, and shows the ones your organization\'s settings lock on or off',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '42c18c3c-136',
+              'text': 'Added $.http.stream for mods to read a response body as it arrives, { base64 } request bodies on $.http.fetch, and timeoutMs (up to ten minutes) and redirect: \'manual\' on $.http.fetch',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '43ec668a-96',
+              'text': 'Added place, key and priority options to $.ui.toast, so a mod can keep, replace and remove one line on the notification bar',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '4a669ed4-91',
+              'text': 'Added a session.load event for /resume, /clear, /branch and /rewind that a mod can veto; hooks on * or session.* now hear it',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '501c0f98-104',
+              'text': 'Added content and isEnd to a mod\'s tool.run answer, to give Claude text and image blocks for a tool call and to end the turn after it',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '61b74e10-98',
+              'text': 'Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository\'s default branch',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '6db7ec8f-78',
+              'text': 'Added the ability for Claude to stop one running agent of a workflow while the others continue',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '6ed1e4c-69',
+              'text': 'Added $.ui.render so a mod can draw a component that other mods wrap, restyle or replace',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '75a469e8-56',
+              'text': 'Added $.fs.remove, $.fs.rename, $.fs.copy and byte writes on $.fs.write for mods',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '7e46e37c-51',
+              'text': 'Added CommandRow so mods can draw a command\'s slash menu label',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '88e239e4-99',
+              'text': 'Added read-only $.state values for mods under plugin: \'engine\': the permission mode and rules, MCP servers and terminal focus',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '8c978788-104',
+              'text': 'Added a session.state event for mods (busy, waiting, idle), with state on $.session.info(); existing * and session.* hooks start hearing it',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '8d4d77fc-53',
+              'text': 'Added punctuation characters such as \'/\' or \'?\' as a mod Button\'s hotkey',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': '9aaf62ea-144',
+              'text': 'Added the ui.key mod event: in the terminal, a hook that names it can pass on or take a key pressed at the prompt, in a pane or above the prompt, or swap it for an editing or moving action',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'a5ee610-117',
+              'text': 'Added an Ask render site so a mod can explain a tool\'s permission prompt by drawing above it, and tool_use_id in the AskUserQuestion render props',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'b3927a80-109',
+              'text': 'Added name and data to the rows a mod appends with $.session.append, read back with $.session.messages({ name }); a named row may have no content',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'b5318f3e-116',
+              'text': 'Added CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1 to stop a slow PowerShell parser before its retry starts, so the two don\'t run together',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'b54f1862-101',
+              'text': 'Added lasts: \'transcript\' to $.state.set, so a mod\'s value comes back on resume and fork, follows a rewind and survives compaction',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'b7a79f34-113',
+              'text': 'Added drawing for the rows a mod names: the terminal raises ui.render at the row\'s name and shows one dim line of its text where no mod draws it',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'c00fdf62-124',
+              'text': 'Added a Placeholder render site so a mod can set the empty prompt\'s dim example line, and an \'Example prompts\' switch in /plugin to turn the \'Try …\' examples off',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'c27c2df4-129',
+              'text': 'Added consent to $.prompt.submit and next.origin.isByPerson for mods: a prompt sent in answer to your press, typed command or answer counts as a turn you started',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'c57db054-108',
+              'text': 'Added streaming methods to the nouns mods provide: write one as async function*; a second parameter with no default is handed { signal }',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'c6f69980-113',
+              'text': 'Added schema and thinking to a mod\'s $.model.complete call, for JSON replies and extended thinking; results now name the model that answered',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'ce86f540-77',
+              'text': 'Added $.session.load for mods to resume, clear, branch or rewind the conversation between turns',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'cf0e2eaa-94',
+              'text': 'Added the ability for any mod to send its own records to your OpenTelemetry collector, as claude_code.plugin_event',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'd6f52f00-93',
+              'text': 'Added the names a mod registers to claude plugin validate --json, with a mark on calls that may register other names',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'd7be9e5c-77',
+              'text': 'Added dispose() to what a mod\'s $.command.register, $.tool.register and $.agent.register calls return',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'd8396c38-110',
+              'text': 'Added promptCache to a mod\'s $.session.usage() and session.measure: whether the prompt cache is warm, when it expires and why it last missed',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'db6abf6b-94',
+              'text': 'Added $.session.messages({ id }) for mods to read the running session\'s rows since its last compaction, each with a handle',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'df2a21a4-95',
+              'text': 'Added agentId and tool_use_id to next.origin on a mod noun\'s events, so a hook can tell which subagent or tool call asked',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'dff0f1be-89',
+              'text': 'Added compare-and-set for files in mods: $.fs.stat returns a version, and $.fs.write and $.fs.remove accept ifVersion',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'e05ac990-63',
+              'text': 'Added a notice when a held message from another session expires unanswered',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'e70384d2-108',
+              'text': 'Added wait: false to $.prompt.submit for mods: the prompt enters the running turn at its next step instead of waiting for the turn to end',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'f8ceb2b8-90',
+              'text': 'Added $.session.waitUntil for mods, so claude -p and SDK runs wait up to 30 seconds at exit for work a mod registers',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'fbffc3c4-62',
+              'text': 'Added a Used by row to /plugin, listing the mods that call a noun a mod provides',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
+            {
+              'key': 'fc8b93c1-119',
+              'text': 'Added compare-and-set to a mod\'s $.store: read a key with its version, then set or delete with ifVersion to act only while the key stands at that version',
+              'date': '2026-11-30',
+              'version': '2.1.333',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.333'
+            },
             {
               'key': '2614f2d4-147',
               'text': 'Added a PreSkillShellCommand hook event that can refuse a skill or command\'s inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start',
@@ -3121,7 +3481,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.317'
             }
           ],
-          'count': 104
+          'count': 149
         },
         {
           'id': 'opencode',
@@ -5082,7 +5442,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -7486,7 +7846,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -10185,7 +10545,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -11813,7 +12173,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -13208,7 +13568,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -15110,7 +15470,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -16029,7 +16389,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -17438,7 +17798,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {

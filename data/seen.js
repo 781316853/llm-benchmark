@@ -4,7 +4,7 @@
 // 判定:isNew = 记录存在 且 firstSeen>since 且 0<=(updated-firstSeen)<=7 天。
 window.SEEN = {
   'since': '2026-07-09',
-  'updated': '2026-11-30',
+  'updated': '2026-12-01',
   'entries': {
     'deepswe|claude-fable-5': '2026-07-09',
     'deepswe|gpt-5-5': '2026-07-09',
@@ -388,6 +388,7 @@ window.SEEN = {
     'datalearner|MAI Code 2': '2026-11-18',
     'llm|GPT-6.2 Astra (max)': '2026-11-18',
     'tbench|Gemini 4 Neon': '2026-11-19',
-    'llm|GLM-5.4 (max)': '2026-11-25'
+    'llm|GLM-5.4 (max)': '2026-11-25',
+    'llm|Step 5 (max)': '2026-12-01'
   }
 };

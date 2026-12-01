@@ -1,4 +1,4 @@
-// 数据源:套餐与月价 codingplan.fyi(开源 MIT);额度补充 realapipricing.com(开源 MIT,https://github.com/Fei2411/real-api-pricing),更新于 2026-11-30
+// 数据源:套餐与月价 codingplan.fyi(开源 MIT);额度补充 realapipricing.com(开源 MIT,https://github.com/Fei2411/real-api-pricing),更新于 2026-12-01
 // 来源:https://www.codingplan.fyi/plans.json(内嵌 planModels)、config.json、models.json、platforms.json;补充:https://realapipricing.com/data/points.json
 // 字段说明:groups[]=精选模型分组比价行(旧视图);plans[]=全部在售/受限套餐目录
 //   (slug/name/platform/status/billing/origin/fee/currency/feeCny/models[]);
@@ -12,25 +12,25 @@ window.CODINGPLAN = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'supplementUrl': 'https://realapipricing.com/data/points.json',
-  'updated': '2026-11-30',
+  'updated': '2026-12-01',
   'siteUpdated': '2026.11.26',
-  'refreshedAt': '2026-11-30 16:48',
+  'refreshedAt': '2026-12-01 10:49',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
-    'rows': 352,
-    'points': 1861,
+    'rows': 367,
+    'points': 1909,
     'aliasMatched': 17,
     'addedPlans': 50,
-    'rowsFromRealapi': 139,
+    'rowsFromRealapi': 135,
     'priceMismatch': 0,
-    'skippedTiered': 18,
+    'skippedTiered': 22,
     'duplicates': 0,
-    'emptyPlans': 54,
-    'plans': 146,
-    'fromCodingplan': 96,
+    'emptyPlans': 51,
+    'plans': 149,
+    'fromCodingplan': 99,
     'fromRealapi': 50,
-    'plansRows': 2046,
+    'plansRows': 2094,
     'realapi': {
       'points': 388,
       'plans': 67,
@@ -378,6 +378,16 @@ window.CODINGPLAN = {
           'featured': true
         },
         {
+          'platform': 'WorkBuddy CodeBuddy',
+          'model': 'DeepSeek-V4.1-Flash',
+          'plan': '旗舰版',
+          'qualifier': '',
+          'price': '¥700 / 月',
+          'unit': '¥4.2563 / 亿',
+          'usage': '164.5亿',
+          'featured': false
+        },
+        {
           'platform': 'OpenCode',
           'model': 'GLM-5.3-Flash',
           'plan': 'Go',
@@ -396,6 +406,16 @@ window.CODINGPLAN = {
           'unit': '¥4.6588 / 亿',
           'usage': '8.37亿',
           'featured': true
+        },
+        {
+          'platform': 'WorkBuddy CodeBuddy',
+          'model': 'DeepSeek-V4.1-Flash',
+          'plan': '高级版',
+          'qualifier': '',
+          'price': '¥140 / 月',
+          'unit': '¥4.7292 / 亿',
+          'usage': '29.6亿',
+          'featured': false
         },
         {
           'platform': 'Command Code',
@@ -445,6 +465,16 @@ window.CODINGPLAN = {
           'price': '¥122.4 / 月',
           'unit': '¥5.2308 / 亿',
           'usage': '23.4亿',
+          'featured': false
+        },
+        {
+          'platform': 'WorkBuddy CodeBuddy',
+          'model': 'DeepSeek-V4.1-Flash',
+          'plan': '标准版',
+          'qualifier': '',
+          'price': '¥70 / 月',
+          'unit': '¥5.3203 / 亿',
+          'usage': '13.2亿',
           'featured': false
         },
         {
@@ -808,6 +838,16 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
+          'platform': 'WorkBuddy CodeBuddy',
+          'model': 'GLM-5.3-Flash',
+          'plan': '旗舰版',
+          'qualifier': '',
+          'price': '¥700 / 月',
+          'unit': '¥8.7237 / 亿',
+          'usage': '80.2亿',
+          'featured': false
+        },
+        {
           'platform': '阿里·百炼 Token Plan',
           'model': 'DeepSeek-V4-Flash-0731',
           'plan': 'Lite',
@@ -816,6 +856,16 @@ window.CODINGPLAN = {
           'unit': '¥9.3176 / 亿',
           'usage': '4.19亿',
           'featured': true
+        },
+        {
+          'platform': 'WorkBuddy CodeBuddy',
+          'model': 'GLM-5.3-Flash',
+          'plan': '高级版',
+          'qualifier': '',
+          'price': '¥140 / 月',
+          'unit': '¥9.693 / 亿',
+          'usage': '14.4亿',
+          'featured': false
         },
         {
           'platform': '字节·方舟 Agent Plan',
@@ -915,6 +965,16 @@ window.CODINGPLAN = {
           'price': '¥122.4 / 月',
           'unit': '¥10.4616 / 亿',
           'usage': '11.7亿',
+          'featured': false
+        },
+        {
+          'platform': 'WorkBuddy CodeBuddy',
+          'model': 'GLM-5.3-Flash',
+          'plan': '标准版',
+          'qualifier': '',
+          'price': '¥70 / 月',
+          'unit': '¥10.9047 / 亿',
+          'usage': '6.42亿',
           'featured': false
         },
         {
@@ -1111,7 +1171,7 @@ window.CODINGPLAN = {
           'platform': 'OpenCode',
           'model': 'GPT-6-Luna',
           'plan': 'Go',
-          'qualifier': '',
+          'qualifier': '[>272K]',
           'price': '¥68 / 月',
           'unit': '¥14.7809 / 亿',
           'usage': '4.6亿',
@@ -1121,7 +1181,7 @@ window.CODINGPLAN = {
           'platform': 'OpenCode',
           'model': 'GPT-6-Luna',
           'plan': 'Go Plus',
-          'qualifier': '',
+          'qualifier': '[>272K]',
           'price': '¥272 / 月',
           'unit': '¥14.7809 / 亿',
           'usage': '18.4亿',
@@ -1291,7 +1351,7 @@ window.CODINGPLAN = {
           'platform': 'OpenCode',
           'model': 'GPT-6-Luna',
           'plan': 'Go Teams',
-          'qualifier': '',
+          'qualifier': '[>272K]',
           'price': '¥136 / 月',
           'unit': '¥22.1714 / 亿',
           'usage': '6.13亿',
@@ -1758,6 +1818,16 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
+          'platform': 'WorkBuddy CodeBuddy',
+          'model': 'Kimi-K2.8-Preview',
+          'plan': '旗舰版',
+          'qualifier': '',
+          'price': '¥700 / 月',
+          'unit': '¥82.0463 / 亿',
+          'usage': '8.53亿',
+          'featured': false
+        },
+        {
           'platform': '百度·千帆',
           'model': 'DeepSeek-V4.1-Flash',
           'plan': 'Max',
@@ -1815,6 +1885,16 @@ window.CODINGPLAN = {
           'price': '¥200 / 月',
           'unit': '¥86.9565 / 亿',
           'usage': '2.3亿',
+          'featured': false
+        },
+        {
+          'platform': 'WorkBuddy CodeBuddy',
+          'model': 'Kimi-K2.8-Preview',
+          'plan': '高级版',
+          'qualifier': '',
+          'price': '¥140 / 月',
+          'unit': '¥91.1626 / 亿',
+          'usage': '1.54亿',
           'featured': false
         },
         {
@@ -1996,6 +2076,16 @@ window.CODINGPLAN = {
           'unit': '¥99.7909 / 亿',
           'usage': '0.992亿',
           'featured': true
+        },
+        {
+          'platform': 'WorkBuddy CodeBuddy',
+          'model': 'Kimi-K2.8-Preview',
+          'plan': '标准版',
+          'qualifier': '',
+          'price': '¥70 / 月',
+          'unit': '¥102.5579 / 亿',
+          'usage': '0.683亿',
+          'featured': false
         },
         {
           'platform': '天翼云 · 旧 Token 套餐',
@@ -2606,6 +2696,16 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
+          'platform': 'WorkBuddy CodeBuddy',
+          'model': 'GLM-5.3',
+          'plan': '旗舰版',
+          'qualifier': '',
+          'price': '¥700 / 月',
+          'unit': '¥80.5708 / 亿',
+          'usage': '8.69亿',
+          'featured': false
+        },
+        {
           'platform': 'Codex',
           'model': 'GPT-6-Astra',
           'plan': 'Plus',
@@ -2633,6 +2733,16 @@ window.CODINGPLAN = {
           'price': '¥200 / 月',
           'unit': '¥86.9565 / 亿',
           'usage': '2.3亿',
+          'featured': false
+        },
+        {
+          'platform': 'WorkBuddy CodeBuddy',
+          'model': 'GLM-5.3',
+          'plan': '高级版',
+          'qualifier': '',
+          'price': '¥140 / 月',
+          'unit': '¥89.5231 / 亿',
+          'usage': '1.56亿',
           'featured': false
         },
         {
@@ -2713,6 +2823,16 @@ window.CODINGPLAN = {
           'price': '¥9.9 / 月',
           'unit': '¥99 / 亿',
           'usage': '0.1亿',
+          'featured': false
+        },
+        {
+          'platform': 'WorkBuddy CodeBuddy',
+          'model': 'GLM-5.3',
+          'plan': '标准版',
+          'qualifier': '',
+          'price': '¥70 / 月',
+          'unit': '¥100.7135 / 亿',
+          'usage': '0.695亿',
           'featured': false
         },
         {
@@ -2946,6 +3066,16 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
+          'platform': 'WorkBuddy CodeBuddy',
+          'model': 'Kimi-K3',
+          'plan': '旗舰版',
+          'qualifier': '',
+          'price': '¥700 / 月',
+          'unit': '¥138.6855 / 亿',
+          'usage': '5.05亿',
+          'featured': false
+        },
+        {
           'platform': 'Kimi',
           'model': 'Kimi-K3',
           'plan': 'Plus',
@@ -2973,6 +3103,16 @@ window.CODINGPLAN = {
           'price': '¥1,360 / 月',
           'unit': '¥152.9615 / 亿',
           'usage': '8.89亿',
+          'featured': false
+        },
+        {
+          'platform': 'WorkBuddy CodeBuddy',
+          'model': 'Kimi-K3',
+          'plan': '高级版',
+          'qualifier': '',
+          'price': '¥140 / 月',
+          'unit': '¥154.095 / 亿',
+          'usage': '0.909亿',
           'featured': false
         },
         {
@@ -3053,6 +3193,16 @@ window.CODINGPLAN = {
           'price': '¥680 / 月',
           'unit': '¥172.6605 / 亿',
           'usage': '3.94亿',
+          'featured': false
+        },
+        {
+          'platform': 'WorkBuddy CodeBuddy',
+          'model': 'Kimi-K3',
+          'plan': '标准版',
+          'qualifier': '',
+          'price': '¥70 / 月',
+          'unit': '¥173.3568 / 亿',
+          'usage': '0.404亿',
           'featured': false
         },
         {
@@ -6272,7 +6422,7 @@ window.CODINGPLAN = {
         },
         {
           'm': 'Qwen-3.7-Plus',
-          't': '',
+          't': '[>256K]',
           'u': 0.223414,
           'q': [
             48,
@@ -6446,23 +6596,22 @@ window.CODINGPLAN = {
         },
         {
           'm': 'Grok-4.7',
-          't': '',
-          'u': 2.6984,
+          't': '[>200K]',
+          'u': 5.459266666666666,
           'q': [
-            7.4,
-            11.8,
-            25.2,
-            28
+            3.7,
+            5.8,
+            12.5,
+            13.9
           ],
-          's': 'r',
-          'w': 'standard',
+          's': 'c',
+          'w': null,
           'b': 'Grok',
           'p': [
             27.2,
             6.8,
             81.6
-          ],
-          'd': '2026-09-30'
+          ]
         },
         {
           'm': 'GPT-6-Luna',
@@ -6485,24 +6634,22 @@ window.CODINGPLAN = {
         },
         {
           'm': 'GPT-6-Luna',
-          't': '',
-          'u': 0.0666,
+          't': '[>272K]',
+          'u': 0.14780933333333338,
           'q': [
-            null,
-            null,
-            1020.4,
-            null
+            72,
+            129.5,
+            460.1,
+            595
           ],
-          's': 'r',
-          'w': 'standard',
+          's': 'c',
+          'w': null,
           'b': 'ChatGPT',
           'p': [
             1.36,
             0.136,
             5.1
-          ],
-          'x': 1,
-          'd': '2026-09-30'
+          ]
         },
         {
           'm': 'GPT-5.6-Luna',
@@ -6525,23 +6672,22 @@ window.CODINGPLAN = {
         },
         {
           'm': 'GPT-5.6-Luna',
-          't': '',
-          'u': 0.1541,
+          't': '[>272K]',
+          'u': 0.3024186666666668,
           'q': [
-            73.2,
-            130.4,
-            441.2,
-            559.7
+            35.9,
+            64.4,
+            224.9,
+            288.8
           ],
-          's': 'r',
-          'w': 'standard',
+          's': 'c',
+          'w': null,
           'b': 'ChatGPT',
           'p': [
             2.72,
             0.272,
             12.24
-          ],
-          'd': '2026-09-30'
+          ]
         },
         {
           'm': 'Claude Haiku 5.5',
@@ -6564,23 +6710,22 @@ window.CODINGPLAN = {
         },
         {
           'm': 'Claude Haiku 5.5',
-          't': '',
-          'u': 0.0748,
+          't': '[>100K]',
+          'u': 0.38369000000000003,
           'q': [
-            147.1,
-            263.2,
-            909.1,
-            1162.8
+            28.7,
+            51.3,
+            177.2,
+            226.7
           ],
-          's': 'r',
-          'w': 'standard',
+          's': 'c',
+          'w': null,
           'b': 'Claude',
           'p': [
             3.4,
             0.34,
             17
-          ],
-          'd': '2026-09-30'
+          ]
         },
         {
           'm': 'Gemini 4 Argon',
@@ -7197,7 +7342,7 @@ window.CODINGPLAN = {
         },
         {
           'm': 'Qwen-3.7-Plus',
-          't': '',
+          't': '[>256K]',
           'u': 0.2978853333333334,
           'q': [
             143.9,
@@ -7368,7 +7513,7 @@ window.CODINGPLAN = {
         },
         {
           'm': 'Grok-4.7',
-          't': '',
+          't': '[>200K]',
           'u': 5.459266666666666,
           'q': [
             14.7,
@@ -7406,7 +7551,7 @@ window.CODINGPLAN = {
         },
         {
           'm': 'GPT-6-Luna',
-          't': '',
+          't': '[>272K]',
           'u': 0.14780933333333338,
           'q': [
             288.2,
@@ -7444,7 +7589,7 @@ window.CODINGPLAN = {
         },
         {
           'm': 'GPT-5.6-Luna',
-          't': '',
+          't': '[>272K]',
           'u': 0.3024186666666668,
           'q': [
             143.6,
@@ -7482,7 +7627,7 @@ window.CODINGPLAN = {
         },
         {
           'm': 'Claude Haiku 5.5',
-          't': '',
+          't': '[>100K]',
           'u': 0.38369000000000003,
           'q': [
             114.7,
@@ -7876,7 +8021,7 @@ window.CODINGPLAN = {
         },
         {
           'm': 'Qwen-3.7-Plus',
-          't': '',
+          't': '[>256K]',
           'u': 0.4124566153846154,
           'q': [
             52,
@@ -8047,7 +8192,7 @@ window.CODINGPLAN = {
         },
         {
           'm': 'Grok-4.7',
-          't': '',
+          't': '[>200K]',
           'u': 8.188899999999999,
           'q': [
             4.9,
@@ -8085,7 +8230,7 @@ window.CODINGPLAN = {
         },
         {
           'm': 'GPT-6-Luna',
-          't': '',
+          't': '[>272K]',
           'u': 0.22171400000000005,
           'q': [
             96.1,
@@ -8123,7 +8268,7 @@ window.CODINGPLAN = {
         },
         {
           'm': 'GPT-5.6-Luna',
-          't': '',
+          't': '[>272K]',
           'u': 0.45362800000000014,
           'q': [
             47.9,
@@ -8161,7 +8306,7 @@ window.CODINGPLAN = {
         },
         {
           'm': 'Claude Haiku 5.5',
-          't': '',
+          't': '[>100K]',
           'u': 0.5755350000000001,
           'q': [
             38.2,
@@ -27205,6 +27350,768 @@ window.CODINGPLAN = {
           's': 'c',
           'w': null,
           'b': 'Kimi',
+          'p': null
+        }
+      ]
+    },
+    {
+      'slug': 'workbuddy-standard',
+      'name': '标准版',
+      'platform': 'WorkBuddy CodeBuddy',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'codingplan',
+      'fee': 70,
+      'currency': '¥',
+      'feeCny': 70,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'GLM-5.3',
+          't': '',
+          'u': 1.007134530295892,
+          'q': [
+            20.4,
+            32.5,
+            69.5,
+            77.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.3-Flash',
+          't': '',
+          'u': 0.10904662882326703,
+          'q': [
+            221.1,
+            337.6,
+            641.9,
+            697.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.2',
+          't': '',
+          'u': 1.020156714946491,
+          'q': [
+            20.4,
+            32.4,
+            68.6,
+            76.2
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'MiniMax-M2.7',
+          't': '',
+          'u': 0.25064941897257303,
+          'q': [
+            72.6,
+            118.9,
+            279.3,
+            317.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
+        },
+        {
+          'm': 'Kimi-K3',
+          't': '',
+          'u': 1.7335683714092254,
+          'q': [
+            6.6,
+            11.8,
+            40.4,
+            51.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'DeepSeek-V4.1-Flash',
+          't': '',
+          'u': 0.053203167183998146,
+          'q': [
+            109.9,
+            212.4,
+            1315.7,
+            2444.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
+          'm': 'DeepSeek-V4-Pro-0813',
+          't': '',
+          'u': 0.25759618533412726,
+          'q': [
+            24.6,
+            47.2,
+            271.7,
+            470.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
+          'm': 'Kimi-K3.1-Pro',
+          't': '',
+          'u': 1.1147587057537698,
+          'q': [
+            10.2,
+            18.2,
+            62.8,
+            80.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'Hy4',
+          't': '',
+          'u': 0.29045376348808755,
+          'q': [
+            22.3,
+            42.7,
+            241,
+            410.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': '腾讯混元',
+          'p': null
+        },
+        {
+          'm': 'Hy4-Flash',
+          't': '',
+          'u': 0.026114786431899052,
+          'q': [
+            219.9,
+            425.5,
+            2680.5,
+            5067.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': '腾讯混元',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 0.9976442282656387,
+          'q': [
+            20.5,
+            32.6,
+            70.2,
+            78.2
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'Space Bunny',
+          't': '',
+          'u': 0.07946646995001964,
+          'q': [
+            216.8,
+            359.4,
+            880.9,
+            1011.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Space',
+          'p': null
+        },
+        {
+          'm': 'MiniMax-M3.1-Flash',
+          't': '',
+          'u': 0.09539852061881417,
+          'q': [
+            112.6,
+            203.1,
+            733.8,
+            955.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
+        },
+        {
+          'm': 'Kimi-K2.8-Preview',
+          't': '',
+          'u': 1.0255787894627237,
+          'q': [
+            20.7,
+            32.6,
+            68.3,
+            75.6
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'Step-5-Preview',
+          't': '',
+          'u': 0.39742589671369444,
+          'q': [
+            27,
+            48.8,
+            176.1,
+            229.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': '阶跃星辰',
+          'p': null
+        },
+        {
+          'm': 'MiMo-V2.6-Pro',
+          't': '',
+          'u': 0.120416327279553,
+          'q': [
+            36.2,
+            71.6,
+            581.3,
+            1585.2
+          ],
+          's': 'c',
+          'w': null,
+          'b': '小米 MiMo',
+          'p': null
+        }
+      ]
+    },
+    {
+      'slug': 'workbuddy-advanced',
+      'name': '高级版',
+      'platform': 'WorkBuddy CodeBuddy',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'codingplan',
+      'fee': 140,
+      'currency': '¥',
+      'feeCny': 140,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'GLM-5.3',
+          't': '',
+          'u': 0.8952306935963485,
+          'q': [
+            45.9,
+            73,
+            156.4,
+            174
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.3-Flash',
+          't': '',
+          'u': 0.09693033673179291,
+          'q': [
+            497.6,
+            759.7,
+            1444.3,
+            1570.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.2',
+          't': '',
+          'u': 0.9068059688413252,
+          'q': [
+            46,
+            72.9,
+            154.4,
+            171.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'MiniMax-M2.7',
+          't': '',
+          'u': 0.22279948353117598,
+          'q': [
+            163.4,
+            267.6,
+            628.4,
+            713.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
+        },
+        {
+          'm': 'Kimi-K3',
+          't': '',
+          'u': 1.5409496634748672,
+          'q': [
+            14.9,
+            26.6,
+            90.9,
+            115.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'DeepSeek-V4.1-Flash',
+          't': '',
+          'u': 0.0472917041635539,
+          'q': [
+            247.3,
+            477.8,
+            2960.4,
+            5501.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
+          'm': 'DeepSeek-V4-Pro-0813',
+          't': '',
+          'u': 0.22897438696366873,
+          'q': [
+            55.4,
+            106.2,
+            611.4,
+            1059
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
+          'm': 'Kimi-K3.1-Pro',
+          't': '',
+          'u': 0.9908966273366844,
+          'q': [
+            22.9,
+            40.9,
+            141.3,
+            180.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'Hy4',
+          't': '',
+          'u': 0.25818112310052227,
+          'q': [
+            50.2,
+            96,
+            542.3,
+            924
+          ],
+          's': 'c',
+          'w': null,
+          'b': '腾讯混元',
+          'p': null
+        },
+        {
+          'm': 'Hy4-Flash',
+          't': '',
+          'u': 0.023213143495021377,
+          'q': [
+            494.8,
+            957.3,
+            6031.1,
+            11402.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': '腾讯混元',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 0.8867948695694565,
+          'q': [
+            46,
+            73.4,
+            157.9,
+            175.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'Space Bunny',
+          't': '',
+          'u': 0.07063686217779525,
+          'q': [
+            487.8,
+            808.7,
+            1982,
+            2275.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Space',
+          'p': null
+        },
+        {
+          'm': 'MiniMax-M3.1-Flash',
+          't': '',
+          'u': 0.08479868499450147,
+          'q': [
+            253.3,
+            456.9,
+            1651,
+            2150.6
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
+        },
+        {
+          'm': 'Kimi-K2.8-Preview',
+          't': '',
+          'u': 0.9116255906335321,
+          'q': [
+            46.5,
+            73.4,
+            153.6,
+            170.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'Step-5-Preview',
+          't': '',
+          'u': 0.35326746374550616,
+          'q': [
+            60.8,
+            109.7,
+            396.3,
+            516.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': '阶跃星辰',
+          'p': null
+        },
+        {
+          'm': 'MiMo-V2.6-Pro',
+          't': '',
+          'u': 0.10703673535960267,
+          'q': [
+            81.5,
+            161,
+            1308,
+            3566.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': '小米 MiMo',
+          'p': null
+        }
+      ]
+    },
+    {
+      'slug': 'workbuddy-flagship',
+      'name': '旗舰版',
+      'platform': 'WorkBuddy CodeBuddy',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'codingplan',
+      'fee': 700,
+      'currency': '¥',
+      'feeCny': 700,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'GLM-5.3',
+          't': '',
+          'u': 0.8057076242367136,
+          'q': [
+            254.8,
+            405.8,
+            868.8,
+            966.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.3-Flash',
+          't': '',
+          'u': 0.08723730305861362,
+          'q': [
+            2764.4,
+            4220.4,
+            8024.1,
+            8722.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.2',
+          't': '',
+          'u': 0.8161253719571926,
+          'q': [
+            255.4,
+            405.2,
+            857.7,
+            952.2
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'MiniMax-M2.7',
+          't': '',
+          'u': 0.2005195351780584,
+          'q': [
+            907.7,
+            1486.7,
+            3490.9,
+            3966.2
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
+        },
+        {
+          'm': 'Kimi-K3',
+          't': '',
+          'u': 1.3868546971273805,
+          'q': [
+            82.7,
+            147.6,
+            504.7,
+            643
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'DeepSeek-V4.1-Flash',
+          't': '',
+          'u': 0.04256253374719851,
+          'q': [
+            1374.1,
+            2654.4,
+            16446.4,
+            30561.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
+          'm': 'DeepSeek-V4-Pro-0813',
+          't': '',
+          'u': 0.20607694826730186,
+          'q': [
+            307.7,
+            590.2,
+            3396.8,
+            5883.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
+          'm': 'Kimi-K3.1-Pro',
+          't': '',
+          'u': 0.8918069646030158,
+          'q': [
+            127.1,
+            227.3,
+            784.9,
+            1003.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'Hy4',
+          't': '',
+          'u': 0.23236301079047003,
+          'q': [
+            278.6,
+            533.4,
+            3012.5,
+            5133.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': '腾讯混元',
+          'p': null
+        },
+        {
+          'm': 'Hy4-Flash',
+          't': '',
+          'u': 0.020891829145519236,
+          'q': [
+            2749,
+            5318.6,
+            33505.9,
+            63348.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': '腾讯混元',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 0.7981153826125109,
+          'q': [
+            255.8,
+            407.8,
+            877.1,
+            977
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'Space Bunny',
+          't': '',
+          'u': 0.06357317596001572,
+          'q': [
+            2710,
+            4492.6,
+            11010.9,
+            12641.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Space',
+          'p': null
+        },
+        {
+          'm': 'MiniMax-M3.1-Flash',
+          't': '',
+          'u': 0.0763188164950513,
+          'q': [
+            1407.3,
+            2538.2,
+            9172,
+            11947.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
+        },
+        {
+          'm': 'Kimi-K2.8-Preview',
+          't': '',
+          'u': 0.820463031570179,
+          'q': [
+            258.3,
+            408,
+            853.2,
+            944.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'Step-5-Preview',
+          't': '',
+          'u': 0.3179407173709556,
+          'q': [
+            338,
+            609.5,
+            2201.7,
+            2867.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': '阶跃星辰',
+          'p': null
+        },
+        {
+          'm': 'MiMo-V2.6-Pro',
+          't': '',
+          'u': 0.0963330618236424,
+          'q': [
+            453,
+            894.4,
+            7266.5,
+            19814.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': '小米 MiMo',
           'p': null
         }
       ]
