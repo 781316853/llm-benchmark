@@ -1,8 +1,10 @@
 // 数据源:HLE-Diamond(Humanity's Last Exam 1,000 题精炼子集,更新于 2026-12-02)
-// 来源:https://benchlm.ai/benchmarks/hle-diamond(主源,内嵌 __NEXT_DATA__ 全量榜) · https://lastexam.ai/blog/hle-diamond(题集发布博文)
+// 主源:https://benchlm.ai/benchmarks/hle-diamond(内嵌 __NEXT_DATA__ 全量榜,无工具 · high reasoning)· https://lastexam.ai/blog/hle-diamond(题集发布博文)
+// 补充源(只补缺不覆盖):https://www.datalearner.com/api/get-benchmark-detail/hle-diamond(T2 转录,全档位) · https://www.benchleader.com/benchmarks/aa_hle_diamond(T3 AA 复测,前 60 配置)
 // 渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数
-// 口径:1,000 题(500 推理 + 500 知识),无工具、high reasoning;与 2500 题全量 HLE 不是同一题集,
-//   两者分数不可直接比较(原 HLE 表已降为备用文件 data/hle.js,前端不再加载)。
+// 口径:1,000 题(500 推理 + 500 知识),无工具;与 2500 题全量 HLE 不是同一题集,两者分数不可直接比较。
+// 合并纪律:主源为 high reasoning,补充条目档位可能为 max/xhigh/thinking,故只补缺、不覆盖已收录分数,
+//   否则同列会混入不同推理档位的分数(实测同模型 max 与 high 可差 5~6 个百分点)。
 // 字段:model=模型名;score=准确率(%);overallScore=榜内标准分(0-100);org=厂商;
 //   effort=推理档位;harness=工具口径;context=上下文;license=开源情况;src=数据来源渠道
 // 用途:「权威基准测试」页展示 + 总览矩阵计分列,计入综合分与命中数(2026-11-26 起)。
@@ -13,15 +15,19 @@ window.HLE_DIAMOND = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '1.0',
   'updated': '2026-12-02',
-  'refreshedAt': '2026-12-02 11:16',
+  'refreshedAt': '2026-12-02 19:52',
   'dataDate': 'October 5, 2026 source observation',
   'scoreLabel': 'Accuracy without tools at high reasoning effort',
   'stats': {
     'tasks': 1000,
-    'entries': 25
+    'entries': 34,
+    'mainEntries': 25,
+    'suppDatalearner': 7,
+    'suppAa': 2
   },
   'variantNote': 'This is a different question set from original HLE, HLE-Rolling, and HLE-Verified. Highest-effort no-tools and web-and-code runs have separate tables.',
-  'desc': 'HLE-Diamond:Humanity\'s Last Exam 的 1,000 题精炼子集(500 道推理题 + 500 道知识题),用作原 2500 题全量集饱和后的更高区分度版本;本表统一为无工具、high reasoning 口径。⚠️ 它与原 HLE(2500 题)、HLE-Rolling、HLE-Verified 是不同题集,分数不可直接比较;benchlm.ai 为目前唯一提供全量结构化榜单的渠道,数据源为 lastexam.ai 发布的题集榜。源站口径原文:This is a different question set from original HLE, HLE-Rolling, and HLE-Verified. Highest-effort no-tools and web-and-code runs have separate tables.',
+  'suppNote': '补充 9 个主源未收录的模型(datalearner 转录 7 · AA 复测 2),按只补缺规则入库,档位已在表内逐行标注',
+  'desc': 'HLE-Diamond:Humanity\'s Last Exam 的 1,000 题精炼子集(500 道推理题 + 500 道知识题),用作原 2500 题全量集饱和后的更高区分度版本;主源统一为无工具、high reasoning 口径。⚠️ 它与原 HLE(2500 题)、HLE-Rolling、HLE-Verified 是不同题集,分数不可直接比较。主源 benchlm.ai 只收录 25 个模型,故另接两路只补缺渠道(datalearner 转录、AA 复测),补入条目档位可能为 max/xhigh/thinking,已在表内逐行标注,不与主源 high 口径混算。',
   'models': [
     {
       'rank': 1,
@@ -212,6 +218,34 @@ window.HLE_DIAMOND = {
     },
     {
       'rank': 12,
+      'model': 'Muse Wonder Full',
+      'org': 'Meta',
+      'score': 48.5,
+      'effort': 'max',
+      'harness': 'No tools',
+      'context': null,
+      'license': null,
+      'src': 'aa',
+      'date': '2026-10-12',
+      'protocol': '无工具',
+      'protocolNote': 'No tools · max reasoning'
+    },
+    {
+      'rank': 13,
+      'model': 'GPT-6.1 Terra',
+      'org': 'OpenAI',
+      'score': 47.3,
+      'effort': 'max',
+      'harness': 'No tools',
+      'context': null,
+      'license': null,
+      'src': 'aa',
+      'date': '2026-10-26',
+      'protocol': '无工具',
+      'protocolNote': 'No tools · max reasoning'
+    },
+    {
+      'rank': 14,
       'model': 'Claude Opus 5',
       'org': 'Anthropic',
       'score': 38.1,
@@ -228,7 +262,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 13,
+      'rank': 15,
       'model': 'Muse Wonder',
       'org': 'Meta',
       'score': 34.7,
@@ -245,7 +279,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 14,
+      'rank': 16,
       'model': 'Gemini 3.8 Flash',
       'org': 'Google',
       'score': 33.3,
@@ -262,7 +296,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 15,
+      'rank': 17,
       'model': 'Claude Sonnet 5.5',
       'org': 'Anthropic',
       'score': 33.1,
@@ -279,7 +313,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 16,
+      'rank': 18,
       'model': 'GPT-6 Sol',
       'org': 'OpenAI',
       'score': 32.8,
@@ -296,7 +330,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 17,
+      'rank': 19,
       'model': 'GPT-5.6 Sol',
       'org': 'OpenAI',
       'score': 30.4,
@@ -313,7 +347,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 18,
+      'rank': 20,
       'model': 'Kimi K3.1 Pro',
       'org': 'Moonshot AI',
       'score': 29.5,
@@ -330,7 +364,21 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 19,
+      'rank': 21,
+      'model': 'Inkling 2 Small',
+      'org': 'Thinking Machines Lab',
+      'score': 28.7,
+      'effort': 'xhigh',
+      'harness': 'No tools',
+      'context': null,
+      'license': null,
+      'src': 'datalearner',
+      'date': '2026-11-05',
+      'protocol': '无工具',
+      'protocolNote': 'No tools · xhigh reasoning'
+    },
+    {
+      'rank': 22,
       'model': 'Muse Spark Open',
       'org': 'Meta',
       'score': 24.9,
@@ -347,7 +395,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 20,
+      'rank': 23,
       'model': 'Muse Spark 1.3',
       'org': 'Meta',
       'score': 24.6,
@@ -364,7 +412,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 21,
+      'rank': 24,
       'model': 'Grok 4.7',
       'org': 'xAI',
       'score': 22.8,
@@ -381,7 +429,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 22,
+      'rank': 25,
       'model': 'GLM 5.3',
       'org': 'Z.AI',
       'score': 22.3,
@@ -398,7 +446,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 23,
+      'rank': 26,
       'model': 'Kimi K3',
       'org': 'Moonshot AI',
       'score': 21.7,
@@ -415,7 +463,21 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 24,
+      'rank': 27,
+      'model': 'DeepSeek-V4.1-Flash-1017',
+      'org': 'DeepSeek-AI',
+      'score': 21.6,
+      'effort': 'max',
+      'harness': 'No tools',
+      'context': null,
+      'license': null,
+      'src': 'datalearner',
+      'date': '2026-10-17',
+      'protocol': '无工具',
+      'protocolNote': 'No tools · max reasoning'
+    },
+    {
+      'rank': 28,
       'model': 'Claude Haiku 5.5',
       'org': 'Anthropic',
       'score': 20.8,
@@ -432,7 +494,35 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 25,
+      'rank': 29,
+      'model': 'Qwen3.8-27B',
+      'org': '阿里巴巴',
+      'score': 15.3,
+      'effort': 'thinking',
+      'harness': 'No tools',
+      'context': null,
+      'license': null,
+      'src': 'datalearner',
+      'date': '2026-08-14',
+      'protocol': '无工具',
+      'protocolNote': 'No tools · thinking reasoning'
+    },
+    {
+      'rank': 30,
+      'model': 'Inkling 2 Mini',
+      'org': 'Thinking Machines Lab',
+      'score': 15.2,
+      'effort': 'thinking',
+      'harness': 'No tools',
+      'context': null,
+      'license': null,
+      'src': 'datalearner',
+      'date': '2026-11-20',
+      'protocol': '无工具',
+      'protocolNote': 'No tools · thinking reasoning'
+    },
+    {
+      'rank': 31,
       'model': 'DeepSeek V4 Pro',
       'org': 'DeepSeek',
       'score': 13.4,
@@ -447,6 +537,48 @@ window.HLE_DIAMOND = {
       'srcUrl': 'https://lastexam.ai/blog/hle-diamond',
       'protocol': '无工具',
       'protocolNote': 'No tools · high reasoning'
+    },
+    {
+      'rank': 32,
+      'model': 'Muse Glimmer-30B',
+      'org': 'Facebook AI研究实验室',
+      'score': 9.1,
+      'effort': 'thinking',
+      'harness': 'No tools',
+      'context': null,
+      'license': null,
+      'src': 'datalearner',
+      'date': '2026-08-10',
+      'protocol': '无工具',
+      'protocolNote': 'No tools · thinking reasoning'
+    },
+    {
+      'rank': 33,
+      'model': 'Nemotron 3.5 Super VL',
+      'org': 'NVIDIA',
+      'score': 8.8,
+      'effort': 'thinking',
+      'harness': 'No tools',
+      'context': null,
+      'license': null,
+      'src': 'datalearner',
+      'date': '2026-10-15',
+      'protocol': '无工具',
+      'protocolNote': 'No tools · thinking reasoning'
+    },
+    {
+      'rank': 34,
+      'model': 'Gemma 4 31B',
+      'org': 'Google DeepMind',
+      'score': 7.2,
+      'effort': 'thinking',
+      'harness': 'No tools',
+      'context': null,
+      'license': null,
+      'src': 'datalearner',
+      'date': '2026-04-02',
+      'protocol': '无工具',
+      'protocolNote': 'No tools · thinking reasoning'
     }
   ]
 };

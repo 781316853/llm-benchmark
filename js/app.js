@@ -2614,18 +2614,24 @@
     // 9) HLE-Diamond(1000 题子集;2026-11-26 起接替原全量 HLE 的计分位)
     var hl = S.hleDiamond || {};
     var hlMs = D.hleDiamond();
+    // 主源 benchlm 为 high reasoning,补充条目档位可能为 max/xhigh/thinking:逐行标注档位,
+    // 并在混合渠道时显示来源徽标(否则看不出这行来自哪一路)
+    var hlMixed = mixedSrc(hlMs);
     var hlRows = hlMs.map(function (m, i) {
-      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.model) + srcBadge(m.src) + '</td>' +
+      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.model) +
+          (m.effort ? ' <span class="cell-cost">' + esc(m.effort) + '</span>' : "") +
+          (hlMixed ? srcBadge(m.src) : "") + '</td>' +
         '<td>' + (m.org ? vname(m.canon.vendor, m.org) : "—") + '</td>' +
         '<td class="num">' + bvSpan("hle", fmtHle(m.score)) + '</td>' +
         '<td class="num">' + esc(m.overallScore != null ? m.overallScore : "—") + '</td>' +
         '<td class="num">' + esc(m.context || "—") + '</td></tr>';
     });
-    html += authSectionHtml("HLE-Diamond", "无工具 · high reasoning · 计分", hl.officialUrl || hl.url,
+    html += authSectionHtml("HLE-Diamond", "无工具 · 计分 · 档位逐行标注", hl.officialUrl || hl.url,
       '<div class="table-wrap"><table id="authHleTable" class="data-table"></table></div>',
       '来源:' + esc(hl.url || "") + ' · 更新 ' + esc(hl.updated || "") +
-      ' · Humanity’s Last Exam 的 1000 题精炼子集(500 推理 + 500 知识),无工具 high reasoning;' + esc(hl.variantNote || "") +
+      ' · Humanity’s Last Exam 的 1000 题精炼子集(500 推理 + 500 知识),无工具;' + esc(hl.variantNote || "") +
       '。⚠ 与原 2500 题全量 HLE 是不同题集、分数不可直接比较(原全量 HLE 表已降为备用文件,前端不再加载)。' +
+      (hl.suppNote ? esc(hl.suppNote) + ';' : '') +
       '本榜计入总览综合分与命中数(2026-11-26 起)。');
     // 9.5) GPQA Diamond(研究生级科学问答;2026-11-26 新增,2026-12-02 起退出综合分与总览矩阵,仅本页展示)
     var gq = S.gpqa || {};

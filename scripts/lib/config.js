@@ -279,7 +279,17 @@ module.exports = {
       url: "https://benchlm.ai/benchmarks/hle-diamond",
       host: "benchlm.ai", src: "benchlm",
       officialUrl: "https://lastexam.ai/blog/hle-diamond",
-      version: "1.0", tasks: 1000
+      version: "1.0", tasks: 1000,
+      // 补充源(2026-12-02 起):主源 benchlm 只覆盖 25 个模型,下列两源按
+      // createTierMerger 的 fillOnly 只补主源缺失的模型 —— 已收录模型一律不动(不覆盖分数、不回填字段)。
+      supp: {
+        // datalearner HLE-Diamond 详情 API:同题集、全档位(max/xhigh/high/medium/low/thinking),
+        // 带 evidence 与发布日期;转录自发布方成绩(T2)。
+        datalearnerUrl: "https://www.datalearner.com/api/get-benchmark-detail/hle-diamond",
+        // BenchLeader 的 AA 复测榜页:服务端只渲染前 60 个配置(按模型取最高档),
+        // 口径为 Artificial Analysis 自家 harness 的复测分(T3);只作最后补缺。
+        aaUrl: "https://www.benchleader.com/benchmarks/aa_hle_diamond"
+      }
     },
     gpqa_diamond: {
       // GPQA Diamond:研究生级科学问答(物理/化学/生物),无工具口径。
