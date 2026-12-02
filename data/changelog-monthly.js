@@ -5,19 +5,20 @@
 //   tools[].items[] 与 multi[] = key(译文缓存键)/text(源文本)/date/version/url;
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
-  'updated': '2026-12-01',
-  'refreshedAt': '2026-12-01 10:49',
+  'updated': '2026-12-02',
+  'refreshedAt': '2026-12-02 15:41',
   'stats': {
-    'months': 21,
-    'afterToolDedupe': 3190,
-    'afterMerge': 3173,
-    'needsZh': 2074,
-    'translated': 2074,
-    'untranslated': 0
+    'months': 22,
+    'afterToolDedupe': 3403,
+    'afterMerge': 3375,
+    'needsZh': 2240,
+    'translated': 2170,
+    'untranslated': 70
   },
   'zh': {
     '100a7310-42': '增加在外部应用中打开文件的按钮',
     '100d3190-45': '新增对话框文本域占位符的主题配色',
+    '10265b38-164': '[Claude Code网页版] 添加了Git提供商设置（默认关闭），使团队和企业所有者能够限制哪些GitHub组织和个人账户可以关联到他们的组织',
     '103cea04-112': '图像生成和编辑可以明确请求透明背景，编辑现在接受文件支持的对话图像',
     '10529cb8-119': '为 Bedrock 新增 ANTHROPIC_BEDROCK_REGION_PREFIX 环境变量，用于优先使用特定的跨区域推理配置文件，而非由 AWS_REGION 推导出的配置文件',
     '106132d0-193': '为 LLM 网关新增 x-claude-code-request-class、x-claude-code-agent-type、x-claude-code-prev-tool-durations、x-claude-code-compaction 和 x-claude-code-context-compacted 请求头；通过 CLAUDE_CODE_GATEWAY_HINT_HEADERS=1 启用',
@@ -27,6 +28,7 @@ window.CHANGELOG_MONTHLY = {
     '10c318bc-69': '现在输入 @ 默认会打开统一提及菜单，可用于文件、插件和技能',
     '10d72240-149': '为 claude 远程控制添加了 --settings 参数，该参数会将设置文件应用于其启动的每个会话；如果文件发生更改，则在您重新启动 claude 远程控制之前，不会启动新的会话。',
     '11388838-39': '在桌面应用的响应式菜单中添加主页图标',
+    '1142ef0-158': '[Claude Code网页版] 修复了新云会话的分支列表：现在，Enter键将选择您输入的内容或唯一匹配项，并且您的选择将在Anthropic托管环境中的一个代码仓库中保持不变。',
     '11472d14-89': '为终端会话中的模块添加了使用 $.session.messages({ id }) 读取项目的另一个已保存会话的功能',
     '116a2834-108': '在$ .tool.register for mods中添加了isDeferred ： false在提示符中从头开始列出工具的架构，而不是在工具搜索后面',
     '11a9014-123': '添加了CLAUDE_CODE_AUTO_MODE_MODEL来选择客户端自动模式分类器使用的模型；它不会更改服务器端自动模式的模型',
@@ -77,9 +79,11 @@ window.CHANGELOG_MONTHLY = {
     '15f70ac4-77': '在轮次结束的耗时行中新增该轮次的完成时间，例如 ✻ Sautéed for 23s · done 6:05 PM',
     '16014620-96': 'macOS 12 会话修复：OpenCode 可以再次在 macOS 12 随附的旧版 SQLite 上保存助手消息',
     '162af8d4-125': '添加了prompt.change mod钩子，当提示框的文本在没有键入编辑的情况下更改时引发：回调历史记录条目、清除、撤消或插件的填充',
+    '16653d88-97': '[VSCode] 改进了新外观中的命令权限卡：现在许多卡片会说明为什么无法选中某个命令或需要注意的事项',
     '166defa0-33': '提交详情（哈希、作者、消息等）',
     '16b90ec7-113': '通过保留本地 $ref/$defs 结构并在暴露前压缩超大 schema，使连接器工具 schema 更可靠',
     '16fecdb8-102': '在/status和Claude Doctor中添加了通知，用于提示OpenTelemetry导出器没有端点且其数据可能丢失的情况',
+    '1737afe-119': '[VSCode] 在新外观的 Claude 回复中添加了 Mermaid 图表，其中包含“显示源代码”以阅读其文本，以及一个在编辑器标签页中打开图表的按钮',
     '1749ca64-192': '默认情况下的图像生成：当连接的提供程序支持图像模型时，代理现在可以使用EXPERIMENT_IMAGE_GENERATE ，而无需通过experimental.image_generate.model设置其首选模型',
     '176310-48': '在外观下拉菜单中悬停时显示配色方案预览',
     '17781218-158': '新增可选的 CLAUDE_CODE_PROJECT_DIR_NAME 环境变量：为每个会话提供独立配置目录的主机可选择按项目会话记录目录的短名称',
@@ -106,6 +110,7 @@ window.CHANGELOG_MONTHLY = {
     '19014ebf-24': '向插件暴露服务器 URL',
     '19185fd0-140': '新增 worktree.bgIsolation: \'none\' 设置，让后台会话可直接编辑工作副本而无需 EnterWorktree，适用于 worktree 不实用的仓库',
     '1938eaa8-294': '内置桌面浏览器：从 Chrome、Edge、Firefox 或 Safari 导入您的登录信息和浏览历史记录，并从 Chromium 浏览器或 Chrome 和 Edge 应用商店添加扩展。所有内容都保存在一个持久的桌面配置文件中：聊天链接在登录状态下打开，您的标签页在重启后仍会保留，并且代理可以读取和操作相同的页面，而无需您切换应用程序。',
+    '1959fb38-141': '[Claude Code网页版] 已更改存储库中的新云会话，使其无需等待描述性分支名称即可启动；如果没有分支名称就绪，则分支将获得一个随机单词名称。',
     '196a17a0-100': '新增 claude auto-mode reset 命令，用于恢复默认的自动模式配置，并带确认提示（传 --yes 可跳过）',
     '1a0bce98-102': '将agentId添加到插件挂钩的tool.check事件中，以便挂钩可以从主会话的',
     '1a52d060-32': '为桌面应用添加 UI 包',
@@ -118,6 +123,7 @@ window.CHANGELOG_MONTHLY = {
     '1ade5cc7-36': '调整无效目录错误提示',
     '1b0305b0-52': '桌面应用新增自定义命令支持',
     '1b040524-44': 'TUI 状态对话框新增格式化器状态显示',
+    '1b0bf0e0-128': '[VSCode] 新外观中的后台工作得到改进：“显示输出”链接可打开实时输出和“停止”；行名为命令；监视事件显示捕获的行',
     '1b140918-136': '新增了在启用OpenTelemetry事件和指标时开启代码模式的支持；每个工具调用代码都会发送其事件；跟踪仍会将其关闭',
     '1b14e720-46': '添加键盘图标，并将其用于快捷键设置标签页',
     '1b155200-57': '新增 cron 调度工具，用于会话内的周期性提示',
@@ -126,6 +132,7 @@ window.CHANGELOG_MONTHLY = {
     '1b24db04-98': '新增通知：MCP 服务器在会话中途断开且自动重连放弃时提示，并指向 /mcp',
     '1b386a34-35': '添加max和ultra reasoning-effort值',
     '1b3f14c0-55': '桌面应用增加原生剪贴板图片粘贴，并修复文本粘贴',
+    '1b40c4c4-139': '[VSCode] 已将打开文件的路径更改为在 VS Code 启动或重新加载后立即随您的下一条消息一起显示，而不仅仅是在其中点击后才显示；claudeCode.attachOpenFile 可将其关闭',
     '1bd35f04-32': '将 GPT-5.4 加入 Codex 允许模型列表',
     '1bfd19c6-37': '支持记住侧边栏位置',
     '1c00d7a6-49': '在 git 根目录缓存项目 ID 以提升性能',
@@ -143,11 +150,13 @@ window.CHANGELOG_MONTHLY = {
     '1dce3cec-144': '新增 /claude-api upgrade，用于将 Python 项目从 anthropic 0.x 迁移到 1.x，并更新该技能的 Python 参考以适配 1.x（超时使用 anthropic.Timeout，而非 httpx.Timeout）',
     '1df406c6-170': '新增 crossSessionInbound 和 dialogExpiry 设置：发送到以绕过权限运行的会话的跨会话消息会暂存等待你批准，发送到其他会话的消息则自动投递',
     '1df4cb1e-82': '为 Bash 允许规则添加了启动警告，该规则在变量的值中包含 *，例如 Bash(PORT=* npm run dev)',
+    '1df7d8e2-143': '[网页版Claude Code] 修复了在上传失败时向云会话发送消息而不附带文件的问题；现在，消息和文件都会保留在框中，以便您重试。',
     '1e130518-75': 'SDK 用户现可传入精确的 CLI 配置覆盖，并选择 max 或 ultra 推理 effort',
     '1e16abcc-43': '调整 Minimax m2 的 topK，并添加 Minimax m2.1 的 topP',
     '1e3d3324-36': '向自定义工具暴露 Instance.directory',
     '1e61f00a-75': '新增对日语输入法全角空格输入的支持，用于复选框选择',
     '1e8c97c5-47': '在/config中添加了一条备注，说明其他设置覆盖某行的情况',
+    '1efe1ed4-95': '[VSCode] 更改了 MCP 服务器对话框，以便对于无法连接的服务器提供“在身份验证前重新连接”选项',
     '1f0aa070-54': '添加单实例插件以避免多个桌面窗口',
     '1f0b47a0-245': '默认情况下，转录内容更简洁：TUI 现在将每次运行的工具调用和思考内容汇总到一个可折叠的活动行中，因此答案更容易理解。要再次查看每个步骤，请在设置中将“详细程度”设置为“中”或“高”，或在 TUI 配置中设置 session.verbosity；现有设置将保留。',
     '1f13fff8-31': '为应用添加日语翻译',
@@ -169,6 +178,7 @@ window.CHANGELOG_MONTHLY = {
     '202d1cbd-65': '使用新的 --approve-for-me CLI 标志启用自动审核的批准',
     '203f3be8-100': '为claude-api技能添加了OpenTelemetry跟踪指南，包括使用ANT CLI设置跟踪目标',
     '2042ab94-49': '添加密码认证并提升服务器安全性',
+    '20766701-147': '[Claude Code网页版] 修复了云环境变量值中出现未加引号的#（例如COLOR=#fff ）时，在保存时会被静默截断的问题；现在保存操作会停止并提示您需要修复哪一行',
     '2096e33c-133': 'Codex 现在默认在 Google Cloud Vertex AI 上以增量方式发送工具更新。要选择退出，请在 config.toml 的 [features] 下将 incremental_tools_legacy_gcp 设置为 false。( , )',
     '20a98057-80': 'view_image 可通过所选环境解析文件，适用于多环境会话',
     '20b19acc-44': '支持为桌面端配置默认服务器 URL',
@@ -182,6 +192,7 @@ window.CHANGELOG_MONTHLY = {
     '21546ca5-58': '为 toast 组件添加宽度约束，确保文字正确换行',
     '216f7a77-77': '默认情况下启用全屏会话记录，并添加Shift +单击以扩展文本选择',
     '217ce720-85': '新增用于记忆模式、记忆重置与删除和记忆扩展清理的 TUI 与 app-server 控制',
+    '217ff978-111': '[Claude Code网页版] 修复了环境菜单中云环境行上的设置按钮对屏幕阅读器隐藏的问题',
     '21e433b0-89': '使用 @ 提及引用其他 Codex 任务，并可让代理从终端读取、创建或向任务发送消息',
     '21e64520-140': '向Claude应用网关的推理审计事件添加了upstream_request_id ：来自Amazon Bedrock、Anthropic API或其他上游的请求ID ，用于支持案例',
     '22266d68-123': '在 Claude apps 网关登录中新增已登录账号：当网关指定该账号时，保存凭据前需先确认，/status 也会显示它',
@@ -203,9 +214,11 @@ window.CHANGELOG_MONTHLY = {
     '2355a778-99': '为Agent SDK钩子回调添加了onFailure: \'block\' ，因此失败的回调会阻止操作，而不是让它运行',
     '236409aa-48': '添加了Claude Mods ：插件现在可以修改更深层次的行为',
     '237fc4f0-50': '为自定义 Amazon Bedrock 提供方启用令牌缓存',
+    '2380138c-117': '[VSCode]在 Pro 和 Max 方案中，在未安装任何插件的情况下，改进了在远程窗口（SSH、WSL、容器）中加载长对话的速度。',
     '23be2910-65': '在 /effort 中新增 s，仅更改当前会话的 effort，与 /model 一致',
     '2406c764-84': '新增 /team-onboarding 命令，可根据本地 Claude Code 使用情况生成团队成员上手指南',
     '2436f9a2-92': '终端UI和codex exec显示凭据刷新进度，包括Amazon Bedrock重新身份验证',
+    '2458d245-116': '受支持的同步命令和 MCP 工具钩子可以将 onFailure 设置为 block 。PreToolUse 检查失败后，工具将无法运行。( )',
     '2470af4a-34': '增加 Trinity 模型系统提示支持',
     '24877f5d-102': '现在可以直接列出和读取远程插件市场，详情查询更可靠，结果页也更大',
     '249f7590-86': '为 /stats 命令增加日期范围筛选，按 r 可在最近 7 天、最近 30 天和全部时间之间切换',
@@ -230,11 +243,14 @@ window.CHANGELOG_MONTHLY = {
     '264e490c-20': '新增 TUI 插件支持',
     '26b32188-71': '添加了 /tui classic 作为非全屏渲染器的名称；/tui default 仍然有效',
     '26c260d4-68': '为 Docker 镜像补充缺失的系统库，使 agent 能正常启动',
+    '2704f148-147': '[Claude Code网页版] 修复了“文件”窗格在正在运行的云会话未及时响应搜索时显示“无匹配文件”的问题；现在它会显示搜索失败，并提供“重试”选项。',
     '27113b98-126': 'Windows 管理员获得 alpha 版 codex sandbox setup --elevated 配置路径，以及对允许的 Windows 沙箱实现的需求支持',
     '27321d2c-116': '在 Claude Desktop 和 Cowork 通过 Claude apps 网关发送的遥测中新增 user.email 和 user.groups，与终端会话一致',
+    '275515a1-158': '[VSCode] 新外观中的命令行已改进： Git 状态中的已更改文件、Python 追溯中的出错行、PowerShell 列表中的文件名以及内联脚本之后的命令均保持可见',
     '27daf91-69': '新增 claude auth login、claude auth status 和 claude auth logout CLI 子命令',
     '281ba1e4-22': '新增 Haskell LSP 支持',
     '281e0754-43': '删除会话失败时保持会话对话框打开',
+    '282a3349-162': '[Claude 标签] 已修复丢失的编辑内容：离开支出限额页面时，若未保存全组织或默认限额，系统会先询问；长按退格键以清空文本时，已保存的“已屏蔽频道模式”将保留。',
     '286084f4-36': '为初始化 Promise 添加重试',
     '287c1430-39': '主题支持思考文本透明度',
     '28999254-33': '新增 bash-language-server LSP 支持',
@@ -252,6 +268,7 @@ window.CHANGELOG_MONTHLY = {
     '29831400-116': '在 Amazon Bedrock、Google Cloud 的 Agent Platform、Microsoft Foundry 和 AWS 上的 Claude Platform 的终端会话中新增了代码模式支持',
     '298c704c-189': '交互式更新流程：主要和次要更新现在会在升级前显示确认对话框，方便你在更新前查看变更。如果希望留在当前版本，也可以跳过特定版本',
     '2997e623-59': '新增 alt-y yank-pop，可在 ctrl-y yank 后循环浏览 kill ring 历史',
+    '299b5d8-128': '[Claude Code网页版] 在自托管环境的会话中，将环境和机器名称及ID添加到/status，并为每个ID添加了复制按钮',
     '29abf6fc-54': '在终端界面中为问题添加标签页导航支持',
     '29ae41a0-29': '为 Nix 文件添加 nixfmt 格式化器',
     '2a0025a4-115': '新增 MCP 征询支持——MCP 服务器现在可在任务中途通过交互式对话框（表单字段或浏览器 URL）请求结构化输入',
@@ -261,6 +278,7 @@ window.CHANGELOG_MONTHLY = {
     '2a4d9fd8-127': '将实验图像和决策生成API添加到插件和sdk ，允许图像生成或决策模型（例如typesafe、clef等）工作流程',
     '2a5f832c-23': '新增 Linux ARM64 构建',
     '2a700d88-34': '为应用增加全局配置支持',
+    '2ac4397e-133': 'Terminal Markdown 现在可以在 Mermaid 流程图箭头、显示公式中的带标签下大括号以及单个字符上方的 \\widetilde 上渲染多行标签。（ 、 、 ）',
     '2afde679-72': '避免并发安装 Bun 包导致损坏或冲突',
     '2b2803f8-114': '新增数字小键盘支持，可在 Claude 的提问中选择选项（此前仅支持 QWERTY 上方的数字行）',
     '2b28bb9c-170': '生成视频：当已连接的提供商拥有视频模型时，代理可以使用 generate_video 生成视频。在视频渲染期间，它会持续工作，并在文件准备就绪后将其保存到您的工作区中。',
@@ -274,11 +292,13 @@ window.CHANGELOG_MONTHLY = {
     '2b800fa0-107': '在stream-json system/init plugin_errors中添加了--plugin-dir load-failure条目的路径，命名未加载的目录',
     '2ba350c0-36': '新增 tool_details 快捷键绑定，默认未绑定',
     '2bc815c8-28': '优雅处理配置错误',
+    '2bd3bf48-102': '[VSCode] 修复了新外观中回复和计划中的 Windows 路径丢失 .claude 或 __tests__ 等文件夹前面的反斜杠的问题',
     '2be2bc8-84': '新增 disableDeepLinkRegistration 设置，用于阻止注册 claude-cli:// 协议处理器',
     '2c29c7ea-40': '主题选择器中新增语法高亮信息',
     '2c4851fc-56': '从/experimental选择macOS或Windows系统代理设置',
     '2c53161b-139': '向网关提示标头添加了x-claude-code-prompt-id ，以便LLM网关可以对服务于一个用户提示的请求进行分组；选择加入CLAUDE_CODE_GATEWAY_HINT_HEADERS = 1',
     '2c620e08-40': '支持通过 well-known RFC 从 URL 发现技能',
+    '2c671238-132': '添加了放置位置：“full”和Client autoFocus，因此在您按Esc之前，模组的窗格可以全屏模式填充终端，其Client从一开始就接收按键输入',
     '2c85e4b8-289': 'GPT-6.2提示缓存：GPT-6.2模型不会缓存“回复”指令字段中发送的系统提示，因此每个步骤都会将其重新计费为未缓存输入。OpenCode 现在会在每个“回复”路由上将其作为首个开发者消息发送，包括 OpenAI（API 密钥和 ChatGPT 登录）、GitHub Copilot、Zen、Azure 和 OpenRouter，因此从第二步开始就会被缓存。',
     '2c91ab3c-130': '默认新增操作系统 CA 证书存储信任，因此企业 TLS 代理无需额外配置即可工作（设置 CLAUDE_CODE_CERT_STORE=bundled 可仅使用捆绑 CA）',
     '2cb2bdf0-89': '新增 CLAUDE_CODE_DISABLE_CRON 环境变量，可在会话中途立即停止已计划的 cron 任务',
@@ -309,10 +329,12 @@ window.CHANGELOG_MONTHLY = {
     '2eb8fe54-85': '选择 Ultra 推理时，若高多智能体并发可能使用量快速增长，现在会给出警告',
     '2ed66d6f-32': '刷新了桌面应用体验',
     '2ef21cd0-184': 'MCP Apps 和自定义 MCP 服务器获得更丰富的支持，包括资源读取、工具调用元数据、自定义服务器工具搜索、服务器驱动的引导请求、文件参数上传，以及更可靠的插件缓存刷新',
+    '2f0c5214-122': '[Claude 标签] 修复了 Slack 频道线程中的“固定停止”功能，该功能在 Claude 仍在启动时被按下时，有时会导致频道中 Claude 的其他工作停止。',
     '2f1ae7e4-105': '按状态筛选任务并从Agent 命令中心创建工作树会话；工作树支持现已默认启用',
     '2f21fa8c-68': '优化会话选择界面，使当前活动会话始终在列表中可见',
     '2f2866f8-83': '在支持 OSC 8 的终端（如 iTerm）中，工具输出里的文件路径可点击为超链接',
     '2f3887f8-78': '新增 autoMemoryDirectory 设置，可为自动记忆存储配置自定义目录',
+    '2f40074-140': '[Claude Code网页版] 修复了归档云会话有时会在不询问的情况下停止其后台任务的问题；现在，当后台任务仍在运行时，归档通常会先询问用户。',
     '2f4229b0-65': '新增可点击的 [Image #N] 链接，可在默认查看器中打开附件图片',
     '2f4c31f0-95': '新增 Claude Fable 5.1（claude-fable-5-1），现为默认 Fable 模型 —— 1M 上下文，$10/$50 每 Mtok，缓存读取 $0.25/Mtok',
     '2f543464-63': '新增 /rewind 支持，可从 /clear 执行之前的时点恢复对话',
@@ -323,7 +345,9 @@ window.CHANGELOG_MONTHLY = {
     '2f9fb89c-23': '提交哈希和消息',
     '2fbf9252-81': '新增内存使用达到临界时的可见警告，并给出释放内存或安全重启的步骤',
     '2fcfc29c-34': '暂时移除撤销/重做快捷键',
+    '30074644-81': '[VSCode] 在新外观中，在每个计划任务轮次的开头添加了一个框，其中包含时间与提示',
     '3014fce0-38': '为应用添加国际化支持',
+    '304a2e28-147': '[VSCode] 修复了新外观中的差异：最初为空，第二次点击时关闭；在某些主题中，已删除的行显示为浅色；docstring 下方的字符串颜色；-> 或 --force 内的代码换行。',
     '305184a4-42': '消息接口允许不指定 limit',
     '305692e8-69': '在帮助菜单中增加外部编辑器快捷键（Ctrl+G），提升可发现性',
     '30936c08-38': '为应用增加翻译支持',
@@ -336,6 +360,7 @@ window.CHANGELOG_MONTHLY = {
     '316892a8-116': '新增 --channels 权限中继——声明了权限能力的频道服务器可将工具审批提示转发到你的手机',
     '31817528-119': '新增 agent 视图（研究预览）：以单一列表展示所有 Claude Code 会话——运行中、等待你处理或已完成。运行 claude agents 即可开始',
     '31cfea58-90': '在 subagentStatusLine 载荷中新增推理强度，使自定义智能体行可展示模型和强度',
+    '31ec58-134': '[VSCode] 当Claude单独位于一个宽度为800像素或更宽的本地窗口中时，将差异更改为在对话旁边打开，这样它们就不会再隐藏请求',
     '323962a4-23': '补充应用中缺失的工具提示',
     '3246dc48-106': '远程插件现已默认启用，目录条目更丰富，支持 npm 市场来源，并显示远程/本地版本',
     '3264fb90-34': '对提示中的文件引用去重',
@@ -345,18 +370,21 @@ window.CHANGELOG_MONTHLY = {
     '33223cf8-117': '向Claude应用程序网关的登录审批页面添加了“拒绝”按钮：它结束挂起的登录，因此等待的终端在几秒钟内停止',
     '33430eb8-131': '权限配置新增列表 API、继承、管理的 requirements.toml 支持、运行时刷新行为，以及更强的 Windows 沙盒集成',
     '33483c28-33': '在模型选择器中增加「连接提供商」',
+    '334f1d7c-108': '[Claude 标签] 为无法在 Slack 频道“配置”页面编辑列表的用户，在该页面添加了 GitHub 仓库的只读列表。',
     '33670ae0-37': '新增更清晰的会话忙碌指示',
     '33719d2c-41': '新建会话时保留提示输入 ✓',
     '338a888c-30': '为桌面端添加自定义更新提示',
     '339608f0-114': '新增空闲返回提示，在 75 分钟以上后返回时提醒用户执行 /clear，减少陈旧会话上不必要的 token 重新缓存',
     '33e44ac3-21': '添加主题功能',
     '33f2532c-64': '为插件下的模组添加了只读 $.state 值：“engine”：已加载的插件',
+    '340a4c32-127': '[VSCode] 在聊天标题中添加了已更改行数，并添加了“查看会话更改”命令，该命令在一个差异选项卡中打开 Claude 在会话中编辑的文件',
     '3417ac68-195': '持久桌面终端：桌面终端现在属于会话，在服务器重新启动后滚动，并与TUI和其他窗口保持同步。重命名的终端在重新启动时也会保留其名称',
     '3441af08-139': '新增 autoMode.classifyAllShell 设置，可将所有 Bash/PowerShell 命令都交由自动模式分类器处理，而不仅是任意代码执行模式',
     '3467bd16-181': '添加您应该知道，这是一个内置模块，侧面代理会监视您的背部，并标记您或Claude可能错过的内容。使用/plugin启用cc-plugin-you-should-know @ builtin将其打开（用于启用遥测的第一方会话）',
     '34682e0-44': '为评论卡片增加带悬停状态的 shadow-xs-border',
     '3486b764-117': '在 /usage 中新增 Spend limit 栏，并为位于设有消费上限的 Claude apps 网关之后的开发者提供 rate_limits.spend_limit 状态行字段',
     '348e948-50': '为 Google Vertex Anthropic 提供方添加思考预设',
+    '349e86d8-153': '[VSCode] 添加了 Ctrl+Shift+Enter（macOS 上为 Cmd+Shift+Enter），用于在权限提示要求点击时选择“允许更多”的答案，并使其忽略键通知更快地传达给 VoiceOver',
     '34b090b8-116': '新增了在启用代理团队时开启代码模式的支持；如果您已经开启了该模式，那么现在启用团队的会话将以代码模式开始。',
     '34bf937c-140': '新增 --system-prompt-snapshot off，使每次请求都重新生成系统提示，而不复用会话已记录的提示（便于迭代提示文本）',
     '34c39e48-142': '为不支持动态客户端注册的 MCP 服务器（如 Slack）新增预配置的 OAuth 客户端凭据。可在 claude mcp add 中使用 --client-id 和 --client-secret',
@@ -381,6 +409,7 @@ window.CHANGELOG_MONTHLY = {
     '36fcf0d8-160': '添加了 CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION，用于在屏蔽压缩响应的代理后请求未压缩的模型响应；目前不建议在自托管 Runner 或远程控制中使用',
     '37007cb4-88': '新增 prUrlTemplate 设置，可将页脚的 PR 徽标指向自定义代码审查 URL，而不是 github.com',
     '37055c65-40': '新增对 D 语言文件的 dfmt 格式化器支持',
+    '370eb5d0-87': '[Claude Code网页版] 在重新生成或删除计划任务的API令牌之前添加了确认步骤',
     '371375a3-93': '新增 codex doctor，可在运行时、认证、终端、网络、配置和本地状态方面提供支持就绪的诊断',
     '3715cb90-39': '为 Windows 用户优化默认滚动速度',
     '3748a810-149': '为 Claude Code 的用量警告新增网关消费上限支持；达到上限的消息现会给出上限值、重置时间和运营者留言（需网关为 2.1.225）',
@@ -443,6 +472,7 @@ window.CHANGELOG_MONTHLY = {
     '3cd0e5b8-79': '新增 CwdChanged 和 FileChanged 钩子事件，用于响应式环境管理（如 direnv）',
     '3cfce4e8-34': '优化 Windows 默认滚动速度',
     '3d0e7228-146': '新增内置 Concise 输出样式：Claude 先给结果，省略前言和叙述，但同样彻底地完成工作。可在 /config 的 Output style 中选择',
+    '3d5583b4-151': '[Claude Code网页版] 修复了在贵组织的默认自托管环境被删除后，新会话页面切换到Anthropic托管环境的问题；现在它会要求您进行选择',
     '3d65cbe1-120': '向/insights添加了自动模式建议，以估计自动模式在最近会话中可以处理的权限提示数量',
     '3da80498-37': '新增禁用加载动画的能力',
     '3dac965d-30': '在设置中显示应用版本',
@@ -491,6 +521,7 @@ window.CHANGELOG_MONTHLY = {
     '409bcd96-34': '新增可覆盖的 review 斜杠命令',
     '40b70580-44': '增加重试逻辑以处理某些提供商问题',
     '40bfcdab-70': '新增可配置的宽限期，用于从可选 MCP 服务器发现工具',
+    '40ce4b30-145': '[网页版 Claude Code] 修复了在自托管环境中显示为 API 或登录错误的某些崩溃和启动失败问题；卡片现在显示 Claude Code 已停止或无法启动',
     '40d1a35c-123': 'opentui 升级到 v0.1.46，Windows 支持括号粘贴，修复中日韩字符换行，并支持配置滚动速度',
     '41148e28-44': '支持 ChatGPT/Codex 的无头认证',
     '41331008-53': '向应用服务器API添加了实验性附加线程分叉',
@@ -508,6 +539,7 @@ window.CHANGELOG_MONTHLY = {
     '41c246a7-42': '重构 Sidebar 组件以支持滚动',
     '41e89f10-66': '新增 /scroll-speed 命令，可带实时预览调整鼠标滚轮滚动速度',
     '41e8d648-77': '可在 TUI 初始化时预先撰写提示，启动期间显示恢复和派生进度',
+    '4216b054-97': '遥控器：修复了在 /config 中关闭遥控器后，遥控器在显示登录失败时自行重新开启的问题。',
     '42317098-123': 'MCP 工具现在在受支持时默认使用工具搜索，改善工具发现能力，同时保持与旧模型和提供商的兼容性',
     '423f15ec-34': '为应用添加上下文窗口配置',
     '4269d80-119': '在/plugin中添加了“内置”选项卡，按组列出内置插件，并使用简单名称，同时显示贵组织设置锁定或禁用的插件',
@@ -546,6 +578,7 @@ window.CHANGELOG_MONTHLY = {
     '465f75c-113': '新增 DISABLE_UPDATES 环境变量，可完全阻止所有更新路径，包括手动 claude update — 比 DISABLE_AUTOUPDATER 更严格',
     '46602e10-90': '在工作树中运行脚本：运行opencode run -w以在新的git工作树中启动会话，或--worktree =将其命名',
     '46672da0-112': '在全屏模式下添加了对“N更多”行列表的鼠标支持：单击一个可跳转到列表的末尾，具有悬停和按下状态',
+    '4673302c-78': '[VSCode] 修复了在新外观中，权限请求上的“是”选项在鼠标移动之前不响应点击的问题',
     '4686043b-140': '本地图片附件和独立图像生成现在会向模型暴露其保存的文件路径，使后续编辑和文件引用更可靠',
     '468b766b-137': '新增识别 glab mr create/merge/close/reopen/note/update，使 GitLab 合并请求在折叠的工具摘要中显示为 MR !N，并刷新页脚 MR 徽标',
     '4697510-59': '添加对 LSP workspace/didChangeWatchedFiles 通知的支持',
@@ -553,10 +586,12 @@ window.CHANGELOG_MONTHLY = {
     '46ddf018-158': '新增 /usage-credits，适用于通过 AWS Marketplace 计费的企业组织、自助式企业和企业试用版，使成员可向管理员申请更高用量限额',
     '46e707b4-62': '为会话视图添加顶部间距，并移除过时的文档提示',
     '46fb3ebc-32': '提高 LSP 服务器默认超时',
+    '470c40c8-143': '[VSCode] 修复了“在终端中打开 Claude”在显示更新后的条款时缺少屏幕阅读器模式的问题，以及屏幕阅读器在新外观中停在横幅的分隔点上的问题',
     '470d5418-106': '新增启动警告：配置的 otelHeadersHelper 失败时提示，以便发现静默不上报遥测的会话',
     '47225210-123': '在Codex响应并立即引导时发送跟进。中断轮次也会停止活动代码模式单元格及其嵌套工具调用',
     '472ba0c8-75': '在计划模式中增加 Shift+Tab 快捷键，可快速选择「自动接受编辑」选项',
     '474c20e8-152': '添加了permissions.denyInsteadOfPrompting设置：将等待权限提示的工具调用被拒绝，并在终端会话、子 Agent和队友中继续轮次',
+    '474dd9b6-106': '[VSCode] 修复了在新外观下编辑文件时“是”选项的问题，该问题会导致通过“全部替换”或其他扩展在只读差异选项卡中进行的更改被丢弃。',
     '4750f218-94': '新增 sandbox.filesystem.disabled 设置，可在保留网络出站控制的同时跳过文件系统隔离',
     '4774337a-137': '新增 ANTHROPIC_BEDROCK_SERVICE_TIER 环境变量，用于选择 Bedrock 服务层级（default、flex 或 priority），以 X-Amzn-Bedrock-Service-Tier 请求头发送',
     '477deeec-30': '新增 YAML 语言服务器支持',
@@ -564,6 +599,7 @@ window.CHANGELOG_MONTHLY = {
     '47bae977-40': '服务端将 /init 设为默认斜杠命令',
     '47c7583c-56': '在系统菜单中添加堆快照选项以调试内存使用',
     '47d0f4d4-114': '新增 CLAUDE_CODE_PLUGIN_PREFER_HTTPS，可通过 HTTPS 而非 SSH 克隆 GitHub 插件源，适用于没有 GitHub SSH 密钥的环境',
+    '47ed4448-137': '[VSCode] 修复了插件绘图：链接在每次重绘时失去键盘焦点和点击，并且绘图未在新外观的/compact 输出或已取消的压缩中显示',
     '47f86d69-37': '为应用增加更多端到端测试',
     '47fc8468-128': '添加了CLAUDE_CODE_OVERLOADED_RETRY_BASE_DELAY_MS环境变量，以在重试重载(529)请求时为回退设置更长的基本延迟',
     '480a4188-190': 'GitLab Agent Platform：现已全面支持 GitLab Agent Platform，可自动从你的 GitLab 实例发现工作流模型。工作流模型可通过 WebSocket 使用 opencode 的本地工具（文件读写、shell 等）',
@@ -596,6 +632,7 @@ window.CHANGELOG_MONTHLY = {
     '4c185482-45': '为 TUI 添加系统主题解析与事件处理',
     '4c3c3bcd-95': '使用内联/模型和/权限参数直接设置模型、推理工作量、速度和权限配置文件',
     '4c4015b4-40': 'agents 弹窗中新增子 agent（不可选中）',
+    '4cb21c6c-152': '[Claude Code网页版] 修复了云会话在查看GitHub拉取请求时，当审核者留下内联评论但未提供摘要时，经常会收到第二次更新但其中没有任何新内容的问题。',
     '4cbb2c80-144': '新增 includeGitInstructions 设置（以及 CLAUDE_CODE_DISABLE_GIT_INSTRUCTIONS 环境变量），可从 Claude 的系统提示中移除内置的提交和 PR 工作流说明',
     '4ce21e38-70': '向/copy选取器添加了引用文本，因此草稿消息复制时没有>标记',
     '4d12d528-69': '增加 showTurnDuration 设置，可隐藏回合耗时消息（如「Cooked for 1m 6s」）',
@@ -610,6 +647,7 @@ window.CHANGELOG_MONTHLY = {
     '4e968f7e-63': '在 /doctor 中新增对被杀会话遗留的过期沙箱掩码文件的警告',
     '4eada1ad-74': '新增任务管理系统，包含依赖跟踪等新能力',
     '4ebee864-138': '新增 claude project purge [path]，可删除项目的所有 Claude Code 状态（对话记录、任务、文件历史、配置项）——支持 --dry-run、-y/--yes、-i/--interactive 和 --all',
+    '4f0e81ac-147': '自托管 Runner：修复了 Runner 或编排器在永远不会结束的调用中无限期挂起以及已停止的 Runner 保持活动状态的问题：现在，每个调用默认在 60 秒后结束。',
     '4f42d790-34': '新增对挪威语翻译的支持',
     '4f436498-84': '添加了一个检查，在Web或shell工具调用将您的帐户电子邮件地址发送到网络之前询问',
     '4f47ef9c-200': '使用codex exec --cyber-access-program或TypeScript SDK的cyberAccessProgram选项，每回合选择一个网络访问计划。显式exec覆盖在cli_daybreak禁用时仍然可用，并保持保存的选择不变',
@@ -624,6 +662,7 @@ window.CHANGELOG_MONTHLY = {
     '4fefc540-123': '新增 sandbox.network.deniedDomains 设置，即使更宽泛的 allowedDomains 通配符原本会允许，也能阻止特定域名',
     '501c0f98-104': '在mod的tool.run答案中添加了content和isEnd，以便为工具调用提供Claude文本和图像块，并在其后结束回合。',
     '50246d6c-102': '发现执行器提供的技能并安全读取其关联资源，包括显式选中的技能',
+    '502b3d40-141': '[VSCode] 新外观中的工具行已改进：记录的 JSON 列表显示为表格，计划显示其标题，Chrome 中的 Claude 步骤占一行，git diff 将更改的行换行显示',
     '502fbc3a-102': '在/status中添加了一行，说明您的提供商或DISABLE_TELEMETRY等环境变量何时关闭功能',
     '5032a9e8-94': '新增 PreCompact 钩子支持：钩子现在可通过以代码 2 退出或返回 {\'decision\':\'block\'} 来阻止压缩',
     '507f5e2c-113': '新增 --append-subagent-system-prompt-file，用于从文件读取子 Agent系统提示，适用于无法在命令行传递的超大提示',
@@ -669,6 +708,7 @@ window.CHANGELOG_MONTHLY = {
     '549ea6c4-46': '为 Ripgrep.files() 和 GlobTool 增加 AbortSignal 支持',
     '54a21d0f-113': '向OpenTelemetry api_request事件添加了cache_creation_5m_tokens和cache_creation_1h_tokens ，按生存期拆分缓存写入',
     '54d348cc-35': 'TUI 现在仅显示活跃 MCP 服务器数量',
+    '54e01a64-149': '[网页版Claude Code] 改进了在未运行的云会话中打开文件的功能：聊天中的文件链接和“更改”窗格中的“打开文件”现在可以启动会话，然后打开文件。',
     '54e9edf0-109': '新增 sandbox.credentials 设置，阻止沙盒命令读取凭证文件和密钥环境变量',
     '54ef77e4-149': '在终端中添加了对MCP任务的支持：当MCP服务器作为任务运行工具调用时， Claude Code立即将其移至后台，并在完成时告诉Claude结果',
     '550fae64-67': '用户名与时间戳之间新增视觉分隔符，提升可读性',
@@ -678,10 +718,12 @@ window.CHANGELOG_MONTHLY = {
     '558a47d0-137': '支持从 --add-dir 标志指定的其他目录加载 CLAUDE.md 文件（需设置 CLAUDE_CODE_ADDITIONAL_DIRECTORIES_CLAUDE_MD=1）',
     '558bcf6c-144': '新增 /remote-control 和 claude remote-control 的可选名称参数（/remote-control My Project 或 --name \'My Project\'），可设置显示在 claude.ai/code 中的自定义会话标题',
     '559c4300-129': 'Python SDK 现支持一等公民式认证，包括 API 密钥登录、ChatGPT 浏览器和设备码流程、账户检查和登出 API',
+    '559fb984-139': '[Claude 标签] 修复了 Claude 从频道中启动任务并在开始时立即失败时，Slack 线程有时保持静默的问题；Claude 现在会发布失败通知。',
     '55a65079-85': '添加了CODEX DOCTOR --network-only ，用于重点配置、连接和WebSocket诊断',
     '55c4cd30-128': '已将 oidc.groups_jsonpath 添加到 Claude 应用网关，以便使用 JSONPath（RFC 9535）的一个小子集从对象列表的匹配条目中读取组。',
     '55c8d1f4-64': '为内联任务工具的 ASCII 字符添加代理颜色并高亮代理名称',
     '55da2878-70': '当计划任务（/loop、CronCreate）触发时，在对话记录中新增时间戳标记',
+    '563dd545-116': '[Claude 标签] 在 Claude 标签管理设置中，将个人连接器从带有“编辑”对话框的行更改为“Claude 的访问权限”下单独的选项卡。',
     '56517bd7-99': '当OTEL_LOG_TOOL_CONTENT = 1时，向tool.output OpenTelemetry span事件添加了MCP工具、WebFetch和WebSearch输出',
     '567bebe4-21': '优化快捷键提示',
     '56ea704c-25': '在 TUI 中显示当前 git 分支',
@@ -702,6 +744,7 @@ window.CHANGELOG_MONTHLY = {
     '5871beec-144': '新增 AGENTS.md 支持：在没有 CLAUDE.md 的项目中，Claude Code 改为读取 AGENTS.md；可在 /config 的 Project instructions 中更改（Bedrock、Vertex 和 Foundry 上尚不支持）',
     '58da9dcc-89': 'Opt-in INSTANT_INTERRUPT让新的输入在模型响应或长时间运行的代码模式调用期间引导Codex',
     '58dad2f0-32': '新增 Cloudflare AI Gateway 提供方',
+    '58f79994-138': '[远程控制] 修复了在通过 claude 远程控制（v2.1.321 或更高版本）启动的会话中，等待消息结束时“立即发送”会终止后台子 Agent的问题；现在它们将继续运行',
     '58fc89e0-44': '新增 /effort 斜杠命令，用于设置模型努力级别',
     '5902b08-53': '在关闭图标前增加 8px 间距，并在应用中截断过长文件名',
     '592e5b02-36': '通过选择加入在桌面中还原待办事项工具',
@@ -709,12 +752,14 @@ window.CHANGELOG_MONTHLY = {
     '597a4b25-47': '为 /config 增加发布通道（stable 或 latest）切换',
     '5980194a-41': '添加查看按钮以从审查侧边栏打开文件',
     '59c17314-36': '为应用添加无障碍翻译',
+    '59ef5510-116': '[Claude Tag] 在 Claude Tag 管理设置的顶部添加了“已关联的应用程序”部分，其中显示您的 Slack 关联，并提供一个用于管理该关联的按钮',
     '5a08c388-124': '实时 V2 现在可以在任务仍在运行时流式传输后台代理进度，并将后续响应排队，直到当前响应完成',
     '5a113d9c-57': '应用服务器客户端可以从特定项目分页线程历史记录',
     '5a391fc-153': '跨平台远程执行现在会保留执行器原生的工作目录和 shell，包括跨 app-server 和 exec-server 边界的文件系统权限路径',
     '5a713d00-126': '在提示输入框中新增 emoji 短代码自动补全：输入 :heart: 可插入对应表情，输入 :hea 可获得建议——可通过 emojiCompletionEnabled 设置禁用',
     '5ab51afc-26': '新增实验性 batch 工具',
     '5ad34418-45': '添加检查，以处理提供方不存在于模型列表的情况',
+    '5ad99b30-132': '[VSCode] 改进了 Bedrock 新外观中的模型菜单：应用程序推理配置文件 ARN 显示为模型系列或短 ID，完整 ARN 显示在工具提示中',
     '5b481934-53': '支持从 .agents/skills 目录读取技能',
     '5b7418a8-29': '模型选择器新增收藏功能',
     '5b82897e-80': '新增 ${CLAUDE_SKILL_DIR} 变量，使技能可在 SKILL.md 内容中引用自身目录',
@@ -722,7 +767,9 @@ window.CHANGELOG_MONTHLY = {
     '5b9342ce-31': 'TUI 新增 /export 和 /copy 命令',
     '5bd29354-42': '摘要优化以提升性能',
     '5bf88168-28': '新增智能体颜色配置',
+    '5c0bdd79-131': '[Claude Code网页版] 改进了计划任务状态：列表可以显示云任务的上次运行失败、未运行或需要输入，而“历史记录”可以显示运行失败的原因',
     '5c346b99-143': '添加了CLAUDE_CODE_DISABLE_NESTED_SESSION_ID ：在自托管运行器上将其设置为1 ，以便使用该会话的ID和会话记录在会话中运行claude -p ，与早期版本一样',
+    '5c37bcdc-136': '[Claude Code网页版] 修复了使用网络密钥的API调用在API超过30秒才开始响应时出现502错误的问题；现在响应时间最长可达5分钟。',
     '5cbe16c0-115': 'Windows 沙箱运行现在可以通过操作系统级出站规则强制仅代理网络，而不再仅依赖环境变量',
     '5cec1900-60': '刷新了捆绑的模型元数据，包括当前的 gpt-5.4 默认值',
     '5cf2c024-34': '终端面板功能（跳过 — 已回滚）',
@@ -735,6 +782,7 @@ window.CHANGELOG_MONTHLY = {
     '5e23bc2a-153': '为插件市场新增 GitLab 支持：裸 gitlab.com 仓库 URL（包括嵌套子组）现可像 github.com URL 一样克隆，克隆认证失败提示会给出你实际的 git 主机',
     '5e5ec588-125': '仅配置提供商显示其模型：您仅在配置中设置的提供商（例如 Ollama）现在会在 /models 中显示其模型，而无需 /connect 登录',
     '5e65e800-63': 'GPT-6-Astra现已在型号选择器和Amazon Bedrock目录中提供',
+    '5e6b042a-146': '[网页版 Claude Code] 在自托管环境的管理详情中添加了警告，提示某些 Runner 对于某个模型来说版本过旧；警告中指明了模型名称和最低 Claude Code 版本',
     '5e7499e4-94': '新增技能和斜杠命令的 effort frontmatter 支持，可在调用时覆盖模型努力级别',
     '5e7c7f6c-22': '为桌面端添加 shell 模式',
     '5e827fdc-142': '向claude插件validate添加了MCP服务器检查：它报告将在加载时静默丢弃的.mcp.json条目、未声明的$ {user_config. *}引用和不安全的URL',
@@ -744,6 +792,7 @@ window.CHANGELOG_MONTHLY = {
     '5f0e4e5c-40': '为评论卡片悬停状态增加 transition-all',
     '5f1d354c-104': '多智能体 v2 让每个线程保留自己的运行时选择，并为派生的智能体提供更清晰的后续交互和元数据默认值',
     '5f3cf820-71': '读取 Ctrl+V 图像粘贴时，页脚显示「Pasting…」提示',
+    '5f94ed54-151': '[Claude Code网页版] 改进了包含多个代码仓库的云会话：“更改”窗格会显示代码仓库的名称，并且可以切换代码仓库；现在，差异注释通常会告知Claude是哪个代码仓库。',
     '5f9be810-56': '为长时间运行的操作新增双击 Esc 中断机制',
     '5fbd8c16-135': '新增组织默认模型支持——管理员在组织控制台设置；当你尚未自行选择时，/model 中会显示为「组织默认」（或「角色默认」）',
     '5fd27f98-59': '避免进程退出时剪贴板操作报错',
@@ -753,18 +802,21 @@ window.CHANGELOG_MONTHLY = {
     '6002d930-53': '为组织订阅添加 ChatGPT-Account-Id 请求头',
     '6004aafc-37': '复制 /share URL 时新增 toast 通知',
     '6005f8a2-79': '新增 Claude Opus 5（claude-opus-5），现为默认 Opus 模型——1M 上下文，快速模式每百万 token 输入 10 美元、输出 50 美元',
+    '60099e64-155': '[Claude 标签] 改进了 Slack 中 Claude 的“您的 Claude 连接已过期”消息：在链接过期后，按下“重新连接 Claude 账户”现在也可以让您收到一条包含新链接的私信回复。',
     '600d8918-106': '新增了提示，当轻触模式语音听写在15秒内未识别到语音或达到2分钟的限制后自行停止时，会显示此提示。',
     '6013b67c-67': '为 transform 新增 topK 函数，并为 GLM 和 Minimax 设置默认 temperature',
     '6032ae78-156': '新增到 Claude apps 网关：在 gateway.yaml 中设置 pricing: 后，已登录的 Claude Code 客户端通过托管设置获得相同费率，使 /cost 和遥测与消费计量一致',
     '6053e60c-119': '新增对 type: \'http\' 的 WorktreeCreate 钩子支持 — 在响应 JSON 中通过 hookSpecificOutput.worktreePath 返回已创建的工作树路径',
     '605a2b80-134': '通过在 macOS 和 Linux 上启用云连接，您可以发送图像、选择模型和推理工作量，以及从终端存档或恢复云对话。（ 、 、 、 ）',
     '606288a4-200': '新增对 GitLab 令牌系列的密钥脱敏（glrt-、gloas-、glptt-、glagent-、glimt-、glsoat-、glcbt-、glft-、glffct-），并对可路由的 glpat-/gldt- 令牌完全脱敏；glab CLI 配置存储获得与 gh 相同的沙箱和凭据路径保护',
+    '607b94a4-102': 'Codex 默认共享 MCP 连接，并支持需要将初始化作为其第一个请求的旧版本地服务器。（ ）',
     '6083f04-211': '新增 CLAUDE_CODE_ACCOUNT_UUID、CLAUDE_CODE_USER_EMAIL 和 CLAUDE_CODE_ORGANIZATION_UUID 环境变量，使 SDK 调用方可同步提供账号信息，消除早期遥测事件缺少账号元数据的竞态条件',
     '6091b70-46': '将文件图标资源从桌面端迁移到 UI 包',
     '60b40e0a-124': '默认启用 TUI 工作区，在主对话旁边提供可搜索的文档预览、图片预览和子 Agent转录。（、、、、）',
     '60f37a2-152': '新增立即发送键（ctrl+enter，或 ctrl+x ctrl+s），可中断当前轮次并一次性发送所有排队消息；已发送和排队的消息在模型收到前显示为灰色',
     '60fa0a90-44': '为 GitLab AI Gateway 请求增加 User-Agent 请求头',
     '60feace4-35': '增加带元数据引用的 SubtaskPart',
+    '610ab4aa-115': '[Claude Code网页版] 更改了对计划任务的Cloud Run重命名操作，使其仅重命名该次运行；之前，该操作也可能重命名计划任务本身。',
     '61244b55-53': '添加 /compact 会话命令以压缩对话历史',
     '615b93ea-118': '新增了代码模式，这是一种实验性的选择加入功能，其中 Claude 会编写 JavaScript 来调用其工具；请参阅以启用该功能，或为组织禁用该功能。',
     '6166a184-197': '新增服务器托管设置的诊断：设置加载失败时的启动警告，以及 /doctor 和 /status 中说明加载失败或未拉取原因（Bedrock/Vertex/第三方供应商、自定义 ANTHROPIC_BASE_URL）的一行',
@@ -775,7 +827,9 @@ window.CHANGELOG_MONTHLY = {
     '61c14a6b-127': '新增 CLAUDE_CODE_ENABLE_FEEDBACK_SURVEY_FOR_OTEL，为通过 OpenTelemetry 收集反馈的企业重新启用会话质量调查',
     '61cf6c25-103': '/usage 现在可显示并兑换已获得的用量上限重置额度，支持确认、重试和可用状态刷新',
     '61da066c-98': '添加了CLAUDE_CODE_WORKFLOW_SUBAGENT_MODEL ，以便在一个模型上运行每个工作流程代理，而其他子 Agent保留其工作流程代理',
+    '61e55ac8-122': '[Claude 标签] 修复了 Claude 的 Slack 通知，该通知显示其环境不可用，但链接到没有该设置的页面；现在它链接到 Claude 标签设置',
     '61f6a35f-86': '添加 chat.headers 钩子，并更新 codex 与 copilot 插件以使用该钩子（感谢 @ananas-viber 发现）',
+    '61fce264-156': '[VSCode] 改进了新外观中的工作行：它会显示已用时间，并提示Claude正在思考、Claude Code正在启动、慢速停止钩子正在运行，或者服务器过载或无响应',
     '620f11d8-29': '为提供方测试添加插件模拟',
     '62330f80-56': '使用 claude --agent 时，在终端标题中显示代理名称',
     '6270c5f4-70': '添加了内置的Google Cloud Vertex AI提供程序，配置为model_provider = \'gcp\'',
@@ -800,6 +854,7 @@ window.CHANGELOG_MONTHLY = {
     '641a0f20-29': '在 TUI 中为变体切换添加提示',
     '6433e2e0-35': '增加侧边栏导航的端到端测试',
     '643e94e4-140': '选择加入的终端工作区支持多个侧边聊天选项卡。使用键盘或鼠标在它们之间切换，并在重启 Codex 后重新打开已保存的本地侧边聊天。（ 、 、 ）',
+    '64477ad6-136': '[远程控制] 修复了将非主分支的默认分支与主分支进行比较的一些会话，这些会话可能会列出该会话从未进行的更改，并提供“创建 PR”选项。',
     '6452af98-93': 'app-server 客户端可以检查环境、列出后代线程，并在指定轮次处对历史分叉',
     '6459f057-105': '受特性开关控制的独立图像生成扩展可通过原生 Codex 图像产物完成流程运行',
     '64a34d76-70': '让插件 MCP 加载同时接受 .mcp.json 中的 mcpServers 和顶层服务器映射',
@@ -809,20 +864,25 @@ window.CHANGELOG_MONTHLY = {
     '65008520-100': '支持将插件固定到指定 git commit SHA，使市场条目可安装确切版本',
     '6503529c-30': '新增对 models.dev 系列的支持',
     '657a0df9-121': '为符合条件的交互会话启用了自动后台服务器启动，并在服务器设置不兼容时提供恢复选择',
+    '658ad686-139': '[Claude Code网页版] 修复了计划任务在保存的GitHub令牌刚好在任务到期时过期，导致有时会跳过运行的问题；现在令牌会得到续期并再次进行检查。',
     '65c1b168-80': '使用 /export 将完整 TUI 对话导出为 Markdown，可导出到剪贴板或新文件',
     '65d20af8-68': '按下 Ctrl/Meta 键时不再触发权限快捷键',
     '65da4a08-146': '在 Claude Code Remote 会话（云端和自托管 runner）中新增快速模式：主机的快速模式设置或会话中输入 /fast 会在组织允许的范围内生效',
+    '6642e044-50': '[VSCode] 修复了窗口重新加载后会话列表关闭的问题',
     '665b3754-33': '为 markdown 元素增加 streaming 属性',
     '666e867c-49': 'TUI：切换会话时自动滚动到底部',
     '668246c8-141': '钩子现已稳定，可在 config.toml 和受管 requirements.toml 中内联配置，并且可以观测 MCP 工具以及 apply_patch 和长时间运行的 Bash 会话',
     '66a9ab98-148': '向镜像没有GitHub CLI的云会话添加了内置gh api ，修复了从文件名、jq过滤器或GitHub错误到终端的内置发送控制字符',
+    '66bc848c-149': '[代码评审] 修复了代码评审的“添加代码仓库”对话框，该对话框允许您选择列表中已存在的代码仓库，即使其GitHub名称中包含大写字母；现在，该代码仓库已被选中并显示为灰色。',
     '66bfe193-64': 'TUI 自动补全支持命令别名',
     '66eb9f50-122': 'TUI 可以打开 /side 会话进行快速旁问，排队输入现在支持斜杠命令和 ! shell 提示，即使任务正在运行',
     '66fb8bc0-146': '在 claude_code.tool OTEL span 中新增 agent_id 和 parent_agent_id 属性，并修复 trace 父子关系，使后台子智能体 span 嵌套在派发的 Agent 工具 span 下',
     '67037bc-37': '将 Gemini 思考级别默认设为 high',
+    '671b93d6-95': '[VSCode] 改进了新外观中的权限卡：其上方的行占用的空间更少，因此可以显示更多 Claude 的推理过程。',
     '671c96d8-89': '桌面中更快的长会话：流式回复和长对话现在可以大大减少渲染工作',
     '672d6088-111': '新增对插件的后台监控支持，通过顶层 monitors 清单键实现，在会话开始时或技能调用时自动启用',
     '67329b5c-92': 'app-server 主机可在运行时提供 Codex 身份验证，并将成功登录重定向到托管页面',
+    '67626e84-129': '[网页版Claude Code] 改进了管理设置中的默认环境列表：环境被归入“Anthropic托管”和“自托管”标题下',
     '6762e1ea-60': '为 Select 组件添加 triggerStyle 属性，并应用于字体选择器',
     '67784eb0-100': '新增 claude agents --json，可将活动 Claude 会话以 JSON 列出，便于脚本使用（tmux-resurrect、状态栏、会话选择器）',
     '67827b2e-50': '新增 ExitWorktree 工具，用于退出 EnterWorktree 会话',
@@ -838,6 +898,7 @@ window.CHANGELOG_MONTHLY = {
     '6882fbfc-109': 'TUI 中的钩子活动更易浏览，正在运行的钩子会单独显示，已完成的钩子输出仅在有用时保留',
     '688b0305-64': '插件CLI可以从远程市场中列出、安装和删除插件',
     '68992d24-135': '新增 keybindingFlavor 设置：设为 \'readline\' 后，提示中的 Ctrl+W 会像 Bash 一样删除到上一个空白符；默认值（\'classic\'）不变',
+    '68aa6380-117': '[Claude Code网页版] 修复了在云会话中，gh api --paginate 在 github.com 仓库列表（例如其“问题”）的第一页之后出现故障的问题。',
     '6929b34d-165': 'TUI 现提供更丰富的会话控制和显示：数据驱动的服务层级命令、混合 token 用量、权限/审批模式、生效的工作区根目录以及自适应 Markdown 表格',
     '693292a8-103': '从“设置”更新插件：打开“设置”›“扩展”，点击“检查更新”，然后点击任何有新版本的插件旁的“更新”。',
     '693511bc-95': '新增 Elicitation 和 ElicitationResult 钩子，可在响应发送回之前拦截并覆盖',
@@ -849,12 +910,15 @@ window.CHANGELOG_MONTHLY = {
     '69d252f0-34': '在 Codex 插件中为 GPT 5.2 Codex 添加 family',
     '69e80390-24': '新增 Kilo 作为原生提供方',
     '69e8d26c-27': '不再隐藏 write 工具的输出',
+    '6a1ae2d6-147': '[VSCode] 修复了新外观中的显示问题：插件栏和图片在窄面板和宽选项卡中被截断，聊天窗口跳到插件行下方，长聊天窗口在打开时看起来是空的',
     '6a2c13d4-97': '打包的 Codex 构建可在受支持的 macOS 和 Linux 目标上发现并使用内置的修补版 zsh 助手',
+    '6a3cb700-108': '为/code-review添加了文件夹级REVIEW.md支持：本地评审也会遵循已提交更改上方文件夹中的REVIEW.md文件',
     '6a5996b4-239': '新增沙箱凭据掩码选项：针对结构化环境值的 extract 和 onExtractNoMatch，支持 JWT 感知掩码的 decode: \'jwt\' 与 maskClaims，以及用于 AWS SigV4 重新签名的 awsPairs/sigv4；这些需要 network.tlsTerminate，且仅从用户、托管或 --settings 设置中生效',
     '6a77e420-71': '在支持的Mac上为本地TUI会话中的MCP请求添加了Touch ID验证',
     '6a7bb30-31': '添加按项目覆盖 MCP 配置',
     '6a9dc2cc-50': 'AUR 构建时检查 glibc 与 musl 系统兼容性',
     '6af30b18-98': '新增 TUI 提示历史改进，包括 Ctrl+R 反向搜索和对已接受斜杠命令的本地回溯',
+    '6b132b20-160': '[代码评审] 改进了代码评审设置中的“代码仓库”表：该表显示通过其 GitHub 组织评审的代码仓库的评审级别，并可打开您添加的代码仓库',
     '6b357d1b-66': '支持从使用它的 LSP 服务器（包括 C# 和 Kotlin）拉取诊断',
     '6b735fec-154': '新增插件市场命令源：本地命令（例如 IDE）打印插件目录，每个会话重新解析并应用，无需重启；mode: \'link\' 则就地使用',
     '6b75c520-42': '新增实验性 chat.messages.transform 钩子',
@@ -867,6 +931,7 @@ window.CHANGELOG_MONTHLY = {
     '6c5f2708-184': '新增堆快照功能，用户可通过“Write heap snapshot”命令捕获 TUI 和服务器进程的内存快照。快照保存到 tui.heapsnapshot 和 server.heapsnapshot 文件',
     '6c616628-136': '将存储库筛选器添加到会话选择器，将目录分组添加到Agent 命令中心，从而更轻松地在链接的工作树中导航会话',
     '6c6e8720-146': '新增支持在发现的 /model 选择器条目上显示网关提供的描述（CLAUDE_CODE_ENABLE_GATEWAY_MODEL_DISCOVERY）；没有描述的条目仍显示 From gateway',
+    '6c71ad2c-71': '[VSCode] 修复了在延迟响应更多使用请求时打断输入的问题',
     '6cc121cc-73': 'app-server 客户端可分页查看大型线程，可选择未加载、摘要或完整轮次项视图',
     '6cde4edc-47': '在 OAuth 流程中添加键盘快捷键 \'c\' 以复制设备代码',
     '6cfb43b3-28': '调整浅色/深色主题切换',
@@ -887,6 +952,7 @@ window.CHANGELOG_MONTHLY = {
     '6ef1b922-38': '在 ! 命令中启用 shell 别名展开',
     '6efb1990-92': '新增循环切换最近使用模型的快捷键（F2 向前，Shift+F2 向后）',
     '6f18a3e0-121': '在云端和自托管 Runner 会话中添加了通知，用于提示无法获取插件市场，因为其代码仓库不是会话的代码仓库之一。',
+    '6f5bb088-105': '[VSCode] 修复了“了解 Claude Code”清单中要求处于“自动”模式的用户自动切换到“编辑”模式的问题，并重命名了该步骤',
     '6f679006-49': 'TUI：修复时长计算中 user.time 的空值检查',
     '6fce0ce-62': '为 zhipuai-coding-plan 启用思考，并修复韩语输入法截断问题',
     '7027c3cc-16': '新增 Vercel 主题',
@@ -907,12 +973,14 @@ window.CHANGELOG_MONTHLY = {
     '714fd705-192': '新增插件依赖强制检查：当另一个已启用插件依赖目标插件时，claude plugin disable 会拒绝执行（附可粘贴的禁用链提示），claude plugin enable 会强制启用传递依赖',
     '71dde670-113': '新增 parentSettingsBehavior 管理员层级键（\'first-wins\' | \'merge\'），让管理员可将 SDK managedSettings（父层级）纳入策略合并',
     '71f298e4-62': '未连接时隐藏模型对话框中的收藏快捷键，以避免报错',
+    '7207f3c4-70': '[VSCode] 改进了模式菜单中“手动”、“自动编辑”和“自动”的描述',
     '7240c17c-20': '新增提示槽位功能',
     '72769cac-42': '为自动补全添加鼠标悬停与点击支持',
     '72867374-80': '添加了 /rc 和 /remote，用于管理本地遥控器，并从 TUI 显示设备配对码。（ ）',
     '72897498-35': '在 macOS 上添加重启与重新加载菜单项',
     '72e905b8-149': '在Bedrock、Vertex和Foundry上添加了监视器工具和插件监视器，以及禁用遥测或非必要流量时；长前景睡眠现在也被阻止',
     '72fff132-26': '为压缩添加输入限制',
+    '7302c108-109': '[VSCode] 将每个项目的分组会话限制从 1,000 个更改为 10,000 个，并在添加到分组时会话数超过该限制时添加了通知',
     '7309cc1a-115': '新增持久化的 /goal 工作流，包含 app-server API、模型工具、运行时续跑，以及用于创建、暂停、恢复和清除的 TUI 控制',
     '73257100-169': '/app 命令现在可在 macOS 和原生 Windows 上将当前 CLI 线程移交给 Codex Desktop，Windows 工作区启动也可直接打开 Desktop，而不再停在手动提示处',
     '73734d80-116': '添加了CLAUDE_CODE_RETRY_WATCHDOG_MAX_WAIT_MS ，以限制无人参与重试模式（ CLAUDE_CODE_RETRY_WATCHDOG ）等待429和529错误的时间',
@@ -925,6 +993,7 @@ window.CHANGELOG_MONTHLY = {
     '744b50b9-71': '新增 /timeline 命令，快速跳转到会话历史中的特定消息',
     '74564c4e-333': 'Daybreak是通过--enable cli_daybreak或features.cli_daybreak = true选择加入的； daybreak = true本身是不够的。默认情况下，控件和指示器被隐藏，/daybreak不可用，自动网络路由被省略，即使对于已保存的Daybreak线程也是如此。已保存的偏好设置将保持不变。选择加入路由需要符合条件的ChatGPT登录、OpenAI提供商和广告模式/计划支持',
     '746648-100': '点击搜索结果和转录文本中的会话链接，即可在终端中打开已保存的会话和嵌套的代理。',
+    '74dded50-74': '[VSCode]修复了浮动编辑器窗口重新打开速度较慢时扩展无法启动的问题',
     '7532a748-77': '在聊天中新增可点击的文件附件——Cmd/Ctrl 点击可在 Finder/资源管理器中显示文件',
     '755117f4-40': '在 TUI 中为权限按钮添加鼠标支持',
     '7557bc38-64': 'TUI 列表显示更多会话，并修正同步时机以避免竞态条件',
@@ -942,6 +1011,7 @@ window.CHANGELOG_MONTHLY = {
     '7742554-77': '添加了在插件的语言服务器无法启动时的警告，指明了服务器的名称以及需要检查的内容',
     '77553bb1-35': '为选择提供商对话框增加过渡动画',
     '77558e94-32': '为 copilot 添加适当的变体支持',
+    '775aee6c-154': '[VSCode] 新外观下的改进版代理：行中显示代理名称及其任务，代理映射显示每个正在工作的代理的最新步骤并折叠较早的步骤，已完成代理的卡片显示其报告',
     '778e51b4-48': '新增 macOS 受管偏好设置，用于 MDM 强制配置',
     '779829e4-62': '新增 /usage 视图，可查看按日、按周和累计的账户 token 活动',
     '77b21fd4-26': '新增 VS Code Insiders 支持',
@@ -973,9 +1043,11 @@ window.CHANGELOG_MONTHLY = {
     '7abd74df-88': '新增测试版桌面设置，可隐藏导航、搜索、终端、状态和文件树等标题栏工具',
     '7ae2ae4c-44': '/export 命令改为输出到当前工作目录',
     '7af582c8-72': '新增内置 amazon-bedrock 模型提供商，支持可配置的 AWS 配置文件',
+    '7b83fee8-142': '[VSCode] 修复了在启用 GitHub Copilot Chat 且禁用 OpenTelemetry 导出时，在 Claude Code 聊天中重新打开窗口会导致聊天丢失 Shell 的 OTEL_EXPORTER_OTLP_ENDPOINT 的问题',
     '7b8ec7c8-42': '新增 claude plugins 作为 claude plugin 的别名',
     '7bb01ab8-35': '为 zen 功能新增速率限制',
     '7bd24bcc-82': 'bash.ts 中的 MAX_OUTPUT_LENGTH 可由 OPENCODE_EXPERIMENTAL_BASH_MAX_OUTPUT_LENGTH 覆盖',
+    '7bd92fcc-156': '[网页版Claude Code] 解决了在云会话中，当消息框中已存在草稿时，点击等待中消息的“X”或“编辑”按钮被拒绝的问题；现在，消息的文本通常会加入草稿。',
     '7bfffb39-136': '新增 /less-permission-prompts 技能 — 扫描对话记录中的常见只读 Bash 和 MCP 工具调用，并为 .claude/settings.json 提出按优先级排序的允许列表',
     '7c475806-29': '新增 Laravel Pint 作为 PHP 格式化工具',
     '7cc656f6-35': '确保安装命令使用 .quiet',
@@ -983,9 +1055,11 @@ window.CHANGELOG_MONTHLY = {
     '7cf8aaaf-73': '新增 teammateMode: \'iterm2\' 设置，自动模式找不到 it2 CLI 时给出警告',
     '7d1716d6-22': '非企业风格加载动画',
     '7d6509d0-125': '在 --ax-screen-reader 模式下，为按词和按行删除（Option+Delete、Ctrl+W、Cmd+Backspace、Ctrl+U、Ctrl+K）新增已删除文本的屏幕阅读器播报',
+    '7ddb31a8-89': '[VSCode] 修复了新外观中忽略用户settings.json中chat.editor.fontSize值为12和14的问题',
     '7de13a63-46': '对话框打开时阻止快捷键执行',
     '7df35168-82': '新增仅限 Windows 的保护，使 window.getComputedStyle 回退到 document.documentElement',
     '7dffe7e0-33': 'SSE 事件不再使用 Tauri HTTP',
+    '7e087aef-88': '[VSCode] 修复了代理的转录文本问题，该问题导致在自动模式下，子 Agent的报告周围显示了本应显示给 Claude 的文本。',
     '7e1ad91c-16': '处理更多错误',
     '7e1cbc00-111': '已添加/mcp重新连接交互式终端中的所有服务器，以重试无法连接或需要一次身份验证的每个MCP服务器',
     '7e46e37c-51': '添加了 CommandRow，以便模组可以绘制命令的斜杠菜单标签',
@@ -994,15 +1068,18 @@ window.CHANGELOG_MONTHLY = {
     '7eb4f4f8-39': '为调试命令及子命令添加帮助文本',
     '7ebc9a54-78': '在异步问题、选择、答案和会话记录回复中始终如一地呈现Markdown',
     '7ed92349-167': '快速选择一个基本分支：在创建工作树时，在macOS上打开选择基本分支，在Windows和Linux上打开Ctrl + Alt +。该命令也可在命令面板和设置中找到›快捷方式',
+    '7eee4438-49': 'Windows：在 Arm 电脑上添加了 /desktop 和 claude --desktop',
     '7f1d55b-216': '无需等待的压缩：当会话即将进行自动压缩时，摘要现在会在后台写入，因此您的下一个提示不会因此而暂停。将 compaction.background 设置为 false 以将其关闭；最终未使用的后台摘要仍会消耗Token。',
     '7f3b7284-46': '新增 Windows ARM64（win32-arm64）原生二进制支持',
     '7f4e2abd-94': '默认情况下为全新配置文件启用了内存v2 ，并添加了对导入外部代理内存的支持',
     '7f625865-51': '恢复了 websearch/codesearch 工具的实验性开关',
     '7f6575dc-99': '/goal 现在会保留超长文本、大段粘贴内容和图片附件，包括在远程 app-server 会话中',
+    '7f86cb40-127': '[远程控制] 已将存档正在进行、已连接的会话的操作从其菜单更改为先询问；该问题指出会话可能会在您的计算机上继续运行',
     '7fcc01f7-150': '为工作流派生的智能体所发出的遥测新增 workflow.run_id 和 workflow.name OpenTelemetry 属性，从而可从 OTel 数据还原某次工作流运行的活动',
     '7ffcaecc-91': '使用p在Agent 命令中心中固定任务，并在服务器支持时将其保留在已固定的共享组中',
     '80351418-48': '在会话列表中显示进行中对话的指示',
     '804dd698-84': '处于手动权限模式时在页脚新增灰色徽标，使当前生效模式始终可见',
+    '805090b0-80': '[VSCode] 修复了 Cmd/Ctrl+Esc 在欢迎页面、空窗口中或退出登录时无反应的问题',
     '80745bc4-30': '为应用添加西班牙语翻译',
     '80ab100-161': '可从 /hooks 浏览和切换 hooks，可在压缩前后运行，并可添加 PreToolUse 上下文；Codex Apps 认证和符合条件的 MCP elicitations 现通过 TUI/Guardian 流程呈现',
     '80fc5b07-129': '新增将前台子 Agent的工具调用和结果实时流式传输到 Remote Control 客户端（默认的后台子 Agent仍只显示状态）',
@@ -1013,6 +1090,7 @@ window.CHANGELOG_MONTHLY = {
     '8182b4c5-89': '在符合条件的 workspace 中，可在 /status、状态行和终端标题中查看预估的线程额度或费用',
     '81e0486c-100': '新增 CLAUDE_CODE_DISABLE_MOUSE_CLICKS，可在全屏模式下禁用鼠标点击/拖拽/悬停，同时保留滚轮滚动',
     '81e37aa5-94': '新增了 Claude Fable 5.2（claude-fable-5-2），现在是默认的 Fable 模型——100 万上下文，每百万个 token 8 美元/40 美元，每百万个 token 缓存读取 0.20 美元',
+    '81fe72c0-148': '[Claude 标签] 改进了在管理员设置中向 Slack 频道或工作区添加插件和技能的功能：所有者和部分管理员现在可以在此处搜索组织的其他库。',
     '8226a77d-147': '新增 ConfigChange 钩子事件，当会话期间配置文件发生变化时触发，可支持企业安全审计并可选阻止设置变更',
     '8229efda-85': '新增 /dataviz 技能，提供图表与仪表盘设计指导，并附带可运行的调色板校验器',
     '8246d648-102': 'Mobile Composer Dock ：在手机和平板电脑上，作曲家操作现在位于键盘上方的触摸底座中，按钮较大',
@@ -1024,6 +1102,7 @@ window.CHANGELOG_MONTHLY = {
     '829019c4-61': '为 MCP 工具调用添加可配置超时，防止请求挂起',
     '82929e0-85': '用量上限重置额度现在会显示其类型和到期时间，并允许你选择要兑换哪一个',
     '82c59b64-23': '规范化 Esc 快捷键',
+    '82c8a1e0-119': '[Claude Tag] 修复了 Claude Tag 的支出限额页面上的限额框中输入的逗号丢失的问题，因此 62,50 变成了 6250；62,50 现在显示错误，无法保存',
     '82df7c46-145': '在 MCP OAuth 认证期间新增手动粘贴 URL 的备用方案。如果自动 localhost 重定向不生效，可粘贴回调 URL 完成认证',
     '83229571-168': '百分比压缩缓冲区：在opencode.json中设置\'compaction\': {\'buffer\': \'20%\'} ，以保持每个模型的上下文窗口份额自由，因此一个设置适合具有小窗口和大窗口的模型。令牌计数仍然有效',
     '8322fd60-23': '启用 exa 代码/网络搜索',
@@ -1051,15 +1130,19 @@ window.CHANGELOG_MONTHLY = {
     '8511d808-120': '扩展可观察更多生命周期事件，包括子智能体启动/停止、工具执行、轮次元数据和异步审批/轮次处理',
     '85261594-130': '向跟踪跨度添加了OpenTelemetry GenAI语义约定属性，例如gen_ai.provider.name、gen_ai.conversation.id、gen_ai.tool.name和error.type',
     '8528e916-42': '将工具调用失败和拒绝记录到调试日志',
+    '8557716c-93': 'Windows：修复了当另一个程序短暂占用官方插件市场的一个文件时，更新失败的问题',
     '855be58-29': '为应用增加自定义提供商支持',
+    '856f61b3-139': '[VSCode] 新外观下的阅读体验得到改善：/菜单显示每个命令的作用，链接显示其指向的位置，消息中的代码以及Claude的问题中的代码均以代码形式显示',
     '85902c78-95': '新增 /tui 命令和 tui 设置 — 运行 /tui fullscreen 可在同一会话中切换到无闪烁渲染',
     '859f150c-24': '增加网页输入框聚焦快捷键',
     '85a3ae9c-107': '扩展 /import，可迁移 Cursor 和 Claude Code 的设置、MCP 服务器、插件、会话、命令以及项目级记忆',
     '85a8b21c-52': '新增用于 MCP 服务器状态的实验性 HTTP API 端点',
     '85d590f0-86': '在关闭提示中添加了指向差异面板的 /diff，并在“?”快捷键指南中添加了用于聚焦和关闭面板的按键',
+    '85db1cda-98': '[VSCode] 在新界面中，在因服务器错误、过载或连接丢失而失败的回复下方添加了“重试”按钮',
     '8636c9a4-49': '为 GitHub Copilot GPT-5 模型增加 xhigh 推理强度',
     '864f57cb-82': '全屏模式下菜单（权限提示、/model、/config 等）新增鼠标点击选择支持',
     '865c630c-154': '新增 --permission-prompts none，适用于无人值守的无头主机：任何本会弹出的询问都会被自动拒绝，同时当前权限模式（包括 auto 模式）继续决策',
+    '86a0be18-100': '[VSCode] 将使用情况重置时间更改为在时间格式设置保留为默认值时遵循 VS Code 的显示语言',
     '86d1d36c-44': '允许压缩钩子完全替换提示',
     '871f5386-42': '/plugin 已安装标签页新增「Skills」分区',
     '8727e5c-99': '在 VS Code 和 Desktop 的“代码”选项卡中添加了警告，提示当会话的某一部分无法保存时，如何使用 /compact 进行保存。',
@@ -1093,6 +1176,7 @@ window.CHANGELOG_MONTHLY = {
     '89892d10-31': '在子 Agent会话中增加返回按钮',
     '898c1bcd-47': '在管理模型对话框中增加「连接提供商」按钮',
     '89907b20-90': '为 claude agents 新增针对不受信任目录的工作区信任提示，与 claude 的行为一致',
+    '89afd938-154': '[Claude Tag] 修复了“添加频道规则”和“自动加入频道”中的捆绑包摘要，其中未包含连接器和域；现在，它们会统计捆绑包的连接器、代码仓库和允许的域。',
     '89baf660-134': '新增 gatewayInternalNetworks 托管设置，允许管理员允许 /login 登录位于组织自有公网 IPv4 网段的 Claude apps 网关',
     '89c03358-81': '新增 Interrupt 钩子，可在活动顶层轮次被中断时运行命令或 MCP 处理器',
     '89c0ff0-100': '新增 CLAUDE_CODE_OTEL_CONTENT_MAX_LENGTH，用于配置 OpenTelemetry 内容属性 60 KB 的截断上限',
@@ -1105,6 +1189,7 @@ window.CHANGELOG_MONTHLY = {
     '8a60df80-63': '为应用新增侧边栏展开动画、悬停预览浮层和更弱的分隔线',
     '8a7859b5-83': '/permissions 现在能识别命名权限配置，并显示已配置的自定义配置',
     '8ab0ac98-142': '在 /status 和 claude doctor 中新增 Organization policy 一行，说明组织策略无法加载的原因，例如代理未放行该端点',
+    '8ace5b2a-156': '[Claude Code网页版] 已更改取消关联GitHub账户的操作，不再关闭其代码仓库中成员自己的定时任务；以Claude代理身份运行的任务仍处于关闭状态。',
     '8ae0d5c8-111': '添加了一个maxProseWidth设置，该设置在宽端子中限制Claude散文的宽度，而表格和代码块保持全宽',
     '8b440e99-80': '为 /skills 新增输入即过滤的搜索框，让你无需滚动即可在长列表中找到技能',
     '8b67e041-73': '添加了最大努力、工作流程、始终在线上下文和大型工具结果的/使用警告',
@@ -1146,6 +1231,7 @@ window.CHANGELOG_MONTHLY = {
     '8e9e67c4-90': '新增 CLAUDE_STREAM_IDLE_TIMEOUT_MS 环境变量，用于配置流式空闲看门狗阈值（默认 90s）',
     '8eb11606-133': '共享MCP连接：为MCP服务器启用池，以便在具有相同设置的项目之间共享一个连接，这样您就可以运行更少的流程并更快地启动',
     '8ec35978-66': '为 claude plugin validate 新增 --json，提供机器可读的校验报告',
+    '8ec49ccc-132': '[Claude Code网页版] 改进了计划任务：大多数云运行都会链接回其任务，并且任务页面会标记需要连接或已被移除的连接器。',
     '8ece19d0-17': '为应用添加新音效',
     '8ee2cd08-115': '为 claude-api 技能新增 prompt-audit 子命令，用于审查提示和工具描述中是否为较旧模型编写的模式',
     '8f10a584-43': '新增社交分享图片，优化链接预览',
@@ -1163,6 +1249,7 @@ window.CHANGELOG_MONTHLY = {
     '8ffc41e4-25': '新增完整的 HTTP 代理支持',
     '8fff9a3c-45': '为代理的静态资源新增 Content-Type 请求头',
     '9006c05f-42': '内置 AI SDK 包以提升性能',
+    '901054bc-152': '[Claude Code网页版] 修复了从上传的本地仓库启动的某些云会话在添加另一个仓库后在其外部恢复的问题；现在，它们会在上传的仓库中恢复。',
     '902311bc-24': '为 run 命令增加 --dir 选项',
     '9092aed9-76': '为Mantle和Runtime全球/美国航线的Amazon Bedrock模型选择器添加了GPT-6-Astra',
     '90faf1e0-31': '从标题中过滤子会话',
@@ -1174,6 +1261,7 @@ window.CHANGELOG_MONTHLY = {
     '91b24534-48': '增加会话加载上限以防止内存过度占用',
     '91ea5a70-85': 'SessionStart 钩子可以区分由 /clear 创建的会话与全新启动或恢复的会话',
     '91fdc048-111': '从/daemon重新启动托管后台服务器。Codex警告重新启动可能会中断的工作，然后自动重新连接',
+    '91fdd9d7-103': '[VSCode] 在从会话列表中打开的聊天中添加了“打开差异”链接，用于编辑和写入权限卡片，新界面除外',
     '920b1534-83': '添加了一个f快捷方式，以便在另一个应用程序中打开分叉对话，保留草稿和排队提示',
     '92441a48-97': '新增 /config 行：Dialog expiry 和 Messages from your other sessions（跨会话入站接受/保持/拒绝）',
     '924433f9-109': '新增 /config key=value 语法，可在提示框中设置任意配置（例如 /config thinking=false），适用于交互模式、-p 和远程控制',
@@ -1200,8 +1288,10 @@ window.CHANGELOG_MONTHLY = {
     '93f517bc-49': 'TypeScript 语言服务器支持改用 vtsls',
     '93f67548-69': '插件提示中新增 CLI 工具使用检测，在文件模式匹配之外提供额外判断',
     '93ff76e3-117': 'Codex 可通过 macOS 和 Windows 系统代理路由身份验证和 Responses API 流量，包括 PAC 和 WPAD 配置',
+    '9434a9a8-150': '[远程控制] 修复了在子文件夹中启动 Claude Code 时，会话的“更改”窗格中某些文件无法打开或打开错误文件的问题；需要 Claude Code v2.1.292 或更高版本',
     '943cefe4-74': '选择对话框选项时阻止 Enter 默认行为以避免冲突',
     '94849c7b-39': '为对话框增加可选的过渡动画',
+    '949c5b98-131': '[Claude Code网页版] 改进了云环境设置中的“允许的域名”框：该框会变大以显示更多列表内容，而不是在显示几行后就要滚动。',
     '949c8744-142': '添加了--marketplace到claude插件安装：根据需要添加市场，根据与claude插件市场添加相同的策略检查，然后从中安装插件',
     '94b50abc-52': '新增 claude agents CLI 命令，用于列出所有已配置的代理',
     '94cd6014-88': '在终端报告编辑器中按 Ctrl+S，即可将诊断 ZIP 文件保存到本地，即使上传功能被禁用也可以。（ ）',
@@ -1271,6 +1361,7 @@ window.CHANGELOG_MONTHLY = {
     '9d06833c-41': 'opentui 发布后重新加入 nightowl 主题',
     '9d157c30-48': '增加 Ctrl+G 时编辑器启动失败的错误提示',
     '9d2192d8-136': '/plugins 现在将远程插件组织为 OpenAI 精选、工作区和共享给我三个分区，同时符合条件的轮次可推荐并安装相关插件',
+    '9d47b300-155': '[Claude Tag] 在 Claude Tag 管理设置中的 Slack 工作区和频道页面菜单中添加了“将设置复制到……”，以便将其中附加的访问权限包分享给其他工作区和频道',
     '9d559aa8-92': '使用Unicode项目符号、复选框、对齐方程和优化表示法改进了终端渲染',
     '9d567e6c-81': '新增 chat:newline 键位绑定动作，可配置多行输入（anthropics/claude-code',
     '9d658508-20': '将 Warp 添加到打开菜单',
@@ -1284,6 +1375,7 @@ window.CHANGELOG_MONTHLY = {
     '9e1715d4-111': '为下次启动选择带有/tui的可选全屏UI ，包括会话记录搜索、鼠标选择和右键单击复制',
     '9e42ef28-100': '添加了/claude-api managed-agents-onboard ，以使用ANT CLI构建控制台快速启动模板，例如深度研究者',
     '9e470a80-112': '将会话的附加工作目录加入 MCP roots/list，并在集合变化时发送 notifications/roots/list_changed',
+    '9e496285-148': '[VSCode] 修复了在低速计算机上打开长时间会话时图表隐藏一分钟的问题，以及在绘制图表后立即使用“全选”功能后，按住 Shift 键并单击或拖动选区失败的问题。',
     '9e5b3ceb-43': '为 Bedrock 添加 AWS Web Identity Token 文件支持',
     '9e8a8f54-150': '在Claude应用程序网关基岩上游添加了护栏： {id, version} ，以将亚马逊基岩护栏应用于通过其发送的每个请求（将其设置在所有基岩上游或无）',
     '9ed40384-37': '准备写入时不再显示 \'1\'',
@@ -1291,6 +1383,7 @@ window.CHANGELOG_MONTHLY = {
     '9efdd240-47': '文件位于当前工作目录之外时改为询问，而非抛出工具错误',
     '9f0709dd-159': '在2025-11-25协议上添加了MCP服务器的URL提示，例如登录。如果服务器在此更新后不再连接，请添加“bareElicitationCapability” ：对其MCP配置条目为true',
     '9f12ac6-43': 'TUI 新增 readline 风格自动补全快捷键',
+    '9f13d8ba-135': '[Claude Code网页版] 修复了图像、非常大的差异和仅重命名的文件有时会从云会话的“更改”窗格中消失的问题；它们现在会列出，但不会显示差异。',
     '9f16191a-72': '新增 --channels（研究预览）——允许 MCP 服务器向你的会话推送消息',
     '9f453534-148': '将成本报告添加到Claude应用程序网关管理API ， GET/v1/organizations/analytics/cost ，用于读取总计、每个开发人员、每天或每个IdP组的日期范围内的过去支出',
     '9f5d844d-55': '新增 claude plugin init，可在 .claude/skills 中脚手架生成新插件',
@@ -1494,6 +1587,7 @@ window.CHANGELOG_MONTHLY = {
     'b70d48c-74': '新增 web 命令，启动无头 opencode 服务器并打开 Web 界面',
     'b734360c-93': '在 claude_code.llm_request OpenTelemetry 追踪 span 中新增 effort 属性，与 api_request 事件一致',
     'b75b6af0-37': '入门指南框新增关闭按钮',
+    'b775a1b8-133': '管理员可以通过在托管 requirements.toml 或本地 MDM 策略中设置 features.daemon_updates = false 来阻止计划更新和手动守护进程更新。（ ）',
     'b7a46f98-104': '新增代理定义中的 isolation: worktree 支持，使代理可声明式地在隔离的 git 工作树中运行',
     'b7a79f34-113': '为行添加了模块名称的绘制：终端在行名称处触发ui.render，并在没有模块绘制的地方显示一行浅色文本。',
     'b7bbd444-40': '侧边栏中的 MCP 按字母顺序显示',
@@ -1564,6 +1658,7 @@ window.CHANGELOG_MONTHLY = {
     'c017e6b4-63': '当只读 MCP 工具声明 readOnlyHint 时，允许其并发运行',
     'c02b7f20-36': '为最近会话弹出层添加 8px 内边距',
     'c03b436c-21': 'TUI：修复间距问题',
+    'c069ed78-81': '自定义状态行可以将项目左对齐、居中对齐或右对齐，也可以将它们分散在终端宽度上。（ 、 ）',
     'c06fb878-32': '新增 agent 循环结束时间显示',
     'c0734a5c-85': '配置了 awsAuthRefresh 时，/login 新增「Claude Platform on AWS - refresh credentials」选项',
     'c07a2a28-30': '数据库打开时执行 WAL checkpoint',
@@ -1733,6 +1828,7 @@ window.CHANGELOG_MONTHLY = {
     'd3b6cc54-83': '为 UserPromptSubmit 钩子新增 hookSpecificOutput.sessionTitle，用于设置会话标题',
     'd4282c10-84': '现在可检测全局 pnunen 安装，使诊断和更新使用正确的包管理器',
     'd42c48-75': '改进安装脚本：优化视觉效果、自定义进度条和后续步骤指引',
+    'd45e8c3c-95': '当省略 config_server.oauth 时，Codex 会自动发现由配置服务器发布的 OAuth 端点。（ ）',
     'd4989110-65': '新增 prompt_async 功能，接收提示后立即返回',
     'd4eced74-64': '将GPT-6.1 Terra添加到捆绑、Vertex AI和Amazon Bedrock模型目录中',
     'd54ee478-55': '为 Kimi K2.5 模型增加推荐的 topP 和 temperature 设置',
@@ -2093,11 +2189,1483 @@ window.CHANGELOG_MONTHLY = {
   },
   'months': [
     {
+      'month': '2026-12',
+      'label': '2026年12月',
+      'count': 189,
+      'toolCount': 4,
+      'multi': [],
+      'tools': [
+        {
+          'id': 'codex',
+          'name': 'Codex',
+          'vendor': 'OpenAI',
+          'status': 'ok',
+          'changelogUrl': 'https://github.com/openai/codex/releases',
+          'items': [
+            {
+              'key': '2458d245-116',
+              'text': 'Supported synchronous command and MCP tool hooks can set onFailure to block . A failed PreToolUse check then prevents the tool from running. ( )',
+              'date': '2026-12-02',
+              'version': '0.173.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
+            },
+            {
+              'key': '2ac4397e-133',
+              'text': 'Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and \\widetilde over a single character. ( , , )',
+              'date': '2026-12-02',
+              'version': '0.173.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
+            },
+            {
+              'key': '607b94a4-102',
+              'text': 'Codex shares MCP connections by default and supports older local servers that require initialize as their first request. ( )',
+              'date': '2026-12-02',
+              'version': '0.173.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
+            },
+            {
+              'key': 'b775a1b8-133',
+              'text': 'Administrators can block both scheduled and manual daemon updates by setting features.daemon_updates = false in managed requirements.toml or local MDM policy. ( )',
+              'date': '2026-12-02',
+              'version': '0.173.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
+            },
+            {
+              'key': 'c069ed78-81',
+              'text': 'Custom status lines can align items left, center, or right, or spread them across the terminal width. ( , )',
+              'date': '2026-12-02',
+              'version': '0.173.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
+            },
+            {
+              'key': 'd45e8c3c-95',
+              'text': 'Codex automatically discovers OAuth endpoints published by a config server when config_server.oauth is omitted. ( )',
+              'date': '2026-12-02',
+              'version': '0.173.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
+            }
+          ],
+          'count': 6
+        },
+        {
+          'id': 'claude-code',
+          'name': 'Claude Code',
+          'vendor': 'Anthropic',
+          'status': 'ok',
+          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
+          'items': [
+            {
+              'key': '10265b38-164',
+              'text': '[Claude Code on the web] Added a Git providers setting, off by default, that lets Team and Enterprise Owners limit which GitHub organizations and personal accounts can be linked to their organization',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '1142ef0-158',
+              'text': '[Claude Code on the web] Fixed the branch list for a new cloud session: Enter now picks what you typed or the only match, and your pick stays across Anthropic-hosted environments on one repository',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '16653d88-97',
+              'text': '[VSCode] Improved permission cards for commands in the new look: many now say why a command can\'t be checked or needs care',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '1737afe-119',
+              'text': '[VSCode] Added Mermaid diagrams in Claude\'s replies in the new look, with Show source to read their text and a button that opens them in an editor tab',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '1959fb38-141',
+              'text': '[Claude Code on the web] Changed new cloud sessions on a repository to start without waiting for a descriptive branch name; if none is ready, the branch gets a random-word name',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '1b0bf0e0-128',
+              'text': '[VSCode] Improved background work in the new look: a Show output link opens live output and Stop, rows name the command, and monitor events show the line caught',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '1b40c4c4-139',
+              'text': '[VSCode] Changed the open file\'s path to go with your next message right after VS Code starts or reloads, not only after a click in it; claudeCode.attachOpenFile turns it off',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '1df7d8e2-143',
+              'text': '[Claude Code on the web] Fixed a message to a cloud session being sent without an attached file when its upload failed; the message and file now stay in the box so you can try again',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '1efe1ed4-95',
+              'text': '[VSCode] Changed the MCP servers dialog to offer Reconnect before Authenticate for a server that failed to connect',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '20766701-147',
+              'text': '[Claude Code on the web] Fixed cloud environment variable values that run into an unquoted #, such as COLOR=#fff, being silently cut on save; Save now stops and tells you which line to fix',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '217ff978-111',
+              'text': '[Claude Code on the web] Fixed the settings button on a cloud environment\'s row in the environment menu being hidden from screen readers',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '2380138c-117',
+              'text': '[VSCode] Improved how fast long conversations finish loading in remote windows (SSH, WSL, containers) on Pro and Max plans with no mods installed',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '2704f148-147',
+              'text': '[Claude Code on the web] Fixed the Files pane saying \'No matching files\' when a running cloud session didn\'t answer the search in time; it now says the search failed and offers Try again',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '275515a1-158',
+              'text': '[VSCode] Improved command rows in the new look: changed files in git status , the failing line of a Python traceback, file names in PowerShell lists and commands after an inline script stay in view',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '282a3349-162',
+              'text': '[Claude Tag] Fixed lost edits: leaving the spend limits page with an unsaved organization-wide or default limit asks first, and holding Backspace to clear text keeps saved Blocked channel patterns',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '299b5d8-128',
+              'text': '[Claude Code on the web] Added the environment and machine names and IDs to /status in your sessions on self-hosted environments, with a copy button for each ID',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '2bd3bf48-102',
+              'text': '[VSCode] Fixed Windows paths in replies and plans losing the backslash before folders such as .claude or __tests__ in the new look',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '2c671238-132',
+              'text': 'Added placement: \'full\' and Client autoFocus so a mod\'s pane can fill the terminal in fullscreen mode until you press Esc, with its Client taking keys from the start',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '2f0c5214-122',
+              'text': '[Claude Tag] Fixed Stop in a Slack channel thread sometimes stopping Claude\'s other work in the channel when pressed while Claude was still starting',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '2f40074-140',
+              'text': '[Claude Code on the web] Fixed archiving a cloud session sometimes stopping its background tasks without asking; Archive now usually asks first when one is still running',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '30074644-81',
+              'text': '[VSCode] Added a box at the start of each scheduled task round in the new look, with its time and prompt',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '304a2e28-147',
+              'text': '[VSCode] Fixed diffs in the new look: blank at first and closed by a second click, removed lines faint in some themes, string colors below a docstring, and code wrapping inside -> or --force',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '31ec58-134',
+              'text': '[VSCode] Changed diffs to open beside the conversation when Claude is alone in a local window of its own that is 800 px or wider, so that they no longer hide the request',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '334f1d7c-108',
+              'text': '[Claude Tag] Added a read-only list of GitHub repositories to a Slack channel\'s Configure page for people who can\'t edit the list there',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '340a4c32-127',
+              'text': '[VSCode] Added a count of changed lines in the chat header and a \'Review Session Changes\' command that open the files Claude edited in a session in one diff tab',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '349e86d8-153',
+              'text': '[VSCode] Added Ctrl+Shift+Enter (Cmd+Shift+Enter on macOS) for the \'allow more\' answer of a permission prompt where it asked for a click, and made its ignored-key notices reach VoiceOver sooner',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '370eb5d0-87',
+              'text': '[Claude Code on the web] Added a confirmation before regenerating or deleting a scheduled task\'s API token',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '3d5583b4-151',
+              'text': '[Claude Code on the web] Fixed the new session page switching to an Anthropic-hosted environment after your organization\'s default self-hosted one was deleted; it now asks you to choose',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '40ce4b30-145',
+              'text': '[Claude Code on the web] Fixed some crashes and failed starts in a self-hosted environment showing as an API or sign-in error; the card now says Claude Code stopped or couldn\'t start',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '4216b054-97',
+              'text': 'Remote Control: Fixed it turning back on by itself after you switched it off in /config while it showed a sign-in failure',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '4673302c-78',
+              'text': '[VSCode] Fixed Yes on a permission request ignoring clicks until the mouse moved in the new look',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '470c40c8-143',
+              'text': '[VSCode] Fixed \'Open Claude in Terminal\' missing screen reader mode when showing the updated terms, and screen readers stopping on the separator dots of banners in the new look',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '474dd9b6-106',
+              'text': '[VSCode] Fixed Yes on a file edit in the new look dropping changes made in a read-only diff tab by Replace All or by another extension',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '47ed4448-137',
+              'text': '[VSCode] Fixed plugin drawings: links lost keyboard focus and clicks at each redraw, and drawings did not show on /compact output or a canceled compaction in the new look',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '4cb21c6c-152',
+              'text': '[Claude Code on the web] Fixed cloud sessions watching a GitHub pull request often getting a second update with nothing new in it after a reviewer left inline comments without a summary',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '4f0e81ac-147',
+              'text': 'Self-hosted runner: Fixed a runner or orchestrator hanging forever on a call that never finishes, and a stopped runner staying alive: each call now ends after 60 seconds by default',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '502b3d40-141',
+              'text': '[VSCode] Improved tool rows in the new look: JSON lists of records show as tables, plans show their titles, Claude in Chrome steps take one line, and git diff wraps changed lines',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '54e01a64-149',
+              'text': '[Claude Code on the web] Improved opening files in a cloud session that isn\'t running: file links in the chat and Open file in the Changes pane can now start the session, then open the file',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '559fb984-139',
+              'text': '[Claude Tag] Fixed a Slack thread sometimes staying silent when Claude starts a task there from the channel and fails right at the start; Claude now posts a failure notice',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '563dd545-116',
+              'text': '[Claude Tag] Changed Personal connectors in Claude Tag admin settings from a row with an Edit dialog to a tab of their own under Claude\'s access',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '58f79994-138',
+              'text': '[Remote Control] Fixed Send now on a waiting message ending background subagents in sessions started with claude remote-control (v2.1.321 or later); they now keep running',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '59ef5510-116',
+              'text': '[Claude Tag] Added a Connected apps section at the top of Claude Tag admin settings that shows your Slack connection, with a button to manage it',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '5ad99b30-132',
+              'text': '[VSCode] Improved the model menu in the new look on Bedrock: application inference profile ARNs show as a model family or a short ID, with the full ARN in the tooltip',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '5c0bdd79-131',
+              'text': '[Claude Code on the web] Improved scheduled task status: the list can say a cloud task\'s last run failed, didn\'t run or needs input, and History can say why a run failed',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '5c37bcdc-136',
+              'text': '[Claude Code on the web] Fixed API calls that use a network secret failing with a 502 error when the API took over 30 seconds to start responding; it now has up to 5 minutes',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '5e6b042a-146',
+              'text': '[Claude Code on the web] Added a warning in a self-hosted environment\'s admin details when some runners are too old for a model; it names the model and the minimum Claude Code version',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '5f94ed54-151',
+              'text': '[Claude Code on the web] Improved cloud sessions with several repositories: the Changes pane names the repository and can switch it, and diff comments now usually tell Claude which one',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '60099e64-155',
+              'text': '[Claude Tag] Improved Claude\'s \'Your Claude connection expired\' message in Slack: pressing Reconnect Claude account after its link expired can now also get you a private reply with a new link',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '610ab4aa-115',
+              'text': '[Claude Code on the web] Changed renaming a cloud run of a scheduled task to rename only that run; before, it could rename the scheduled task too',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '61e55ac8-122',
+              'text': '[Claude Tag] Fixed Claude\'s Slack notice that its environment isn\'t available linking to a page without that setting; it now links Claude Tag settings',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '61fce264-156',
+              'text': '[VSCode] Improved the working line in the new look: it shows the elapsed time and says when Claude is thinking, Claude Code is starting, a slow Stop hook runs or the server is overloaded or silent',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '64477ad6-136',
+              'text': '[Remote Control] Fixed some sessions on a default branch other than main being compared with main, which could list changes the session never made and offer Create PR',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '658ad686-139',
+              'text': '[Claude Code on the web] Fixed scheduled tasks sometimes skipping a run when a saved GitHub token expired just as the run was due; the token is now renewed and checked again',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '6642e044-50',
+              'text': '[VSCode] Fixed the session list closing after a window reload',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '66bc848c-149',
+              'text': '[Code Review] Fixed Code Review\'s Add a repository dialog letting you select a repository already on your list when its GitHub name has capital letters; it\'s now checked and grayed out',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '671b93d6-95',
+              'text': '[VSCode] Improved the permission card in the new look: the row above it takes less room, so more of Claude\'s reason shows',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '67626e84-129',
+              'text': '[Claude Code on the web] Improved the Default environment list in admin settings: environments are grouped under Anthropic-hosted and Self-hosted headings',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '68aa6380-117',
+              'text': '[Claude Code on the web] Fixed gh api --paginate failing after the first page of a github.com repository\'s list, such as its issues, in cloud sessions',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '6a1ae2d6-147',
+              'text': '[VSCode] Fixed display in the new look: plugin bars and pictures cut off in short panels and wide tabs, the chat jumping under plugin rows, and long chats looking empty while they open',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '6a3cb700-108',
+              'text': 'Added folder-level REVIEW.md support to /code-review : local reviews also follow REVIEW.md files in folders above a committed change',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '6b132b20-160',
+              'text': '[Code Review] Improved the Repositories table in Code Review settings: it shows the review level for repositories reviewed through their GitHub organization, and opens to repositories you add',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '6c71ad2c-71',
+              'text': '[VSCode] Fixed typing being interrupted when a request for more usage is answered late',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '6f5bb088-105',
+              'text': '[VSCode] Fixed the Learn Claude Code checklist asking people in Auto mode to switch to Edit automatically, and renamed that step',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '7207f3c4-70',
+              'text': '[VSCode] Improved the mode menu\'s descriptions of Manual, Edit automatically and Auto',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '7302c108-109',
+              'text': '[VSCode] Changed the limit on grouped sessions from 1,000 to 10,000 per project, and added a notice when adding to a group would exceed it',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '74dded50-74',
+              'text': '[VSCode] Fixed the extension not starting when a floating editor window was slow to reopen',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '775aee6c-154',
+              'text': '[VSCode] Improved agents in the new look: rows name the agent and its task, the agent map shows each working one\'s latest step and folds earlier ones, and a finished agent\'s card shows its report',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '7b83fee8-142',
+              'text': '[VSCode] Fixed chats losing your shell\'s OTEL_EXPORTER_OTLP_ENDPOINT when a window reopens on a Claude Code chat with GitHub Copilot Chat on and its OpenTelemetry export off',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '7bd92fcc-156',
+              'text': '[Claude Code on the web] Fixed clicking the X or Edit on a waiting message in a cloud session being refused when the message box already had a draft; the message\'s text now usually joins the draft',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '7ddb31a8-89',
+              'text': '[VSCode] Fixed chat.editor.fontSize values of 12 and 14 in the user settings.json being ignored in the new look',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '7e087aef-88',
+              'text': '[VSCode] Fixed an agent\'s transcript showing text meant for Claude around its subagent\'s report in auto mode',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '7eee4438-49',
+              'text': 'Windows: Added /desktop and claude --desktop on Arm computers',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '7f86cb40-127',
+              'text': '[Remote Control] Changed archiving a working, connected session from its menu to ask first; the question says the session may keep running on your computer',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '805090b0-80',
+              'text': '[VSCode] Fixed Cmd/Ctrl+Esc doing nothing on the Welcome page, in an empty window, or while signed out',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '81fe72c0-148',
+              'text': '[Claude Tag] Improved adding plugins and skills to a Slack channel or workspace in admin settings: Owners and some admins can now search the rest of the organization\'s library there',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '82c8a1e0-119',
+              'text': '[Claude Tag] Fixed limit boxes on Claude Tag\'s spend limits page dropping a typed comma, so 62,50 became 6250; 62,50 now shows an error and can\'t be saved',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '8557716c-93',
+              'text': 'Windows: Fixed official plugin marketplace updates failing when another program briefly held one of its files',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '856f61b3-139',
+              'text': '[VSCode] Improved reading in the new look: the / menu shows what each command does, links show where they lead, and code in your messages and in Claude\'s questions shows as code',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '85db1cda-98',
+              'text': '[VSCode] Added a Try again button under replies that failed on a server error, overload or lost connection, in the new look',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '86a0be18-100',
+              'text': '[VSCode] Changed usage reset times to follow VS Code\'s display language when the time format setting is left at its default',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '89afd938-154',
+              'text': '[Claude Tag] Fixed bundle summaries in Add a channel rule and Auto-join channels leaving out connectors and domains; they now count a bundle\'s connectors, repositories and allowed domains',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '8ace5b2a-156',
+              'text': '[Claude Code on the web] Changed unlinking a GitHub account to no longer turn off members\' own scheduled tasks on its repositories; those run under Claude\'s agent identity are still turned off',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '8ec49ccc-132',
+              'text': '[Claude Code on the web] Improved scheduled tasks: most cloud runs link back to their task, and a task\'s page labels a connector that needs connecting or was removed',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '901054bc-152',
+              'text': '[Claude Code on the web] Fixed some cloud sessions started from an uploaded local repository resuming outside it after another repository was added; they now resume in the uploaded one',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '91fdd9d7-103',
+              'text': '[VSCode] Added an \'Open diff\' link to edit and write permission cards in chats opened from the session list, except in the new look',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '9434a9a8-150',
+              'text': '[Remote Control] Fixed some files in a session\'s Changes pane failing to open, or opening the wrong file, when Claude Code was started in a subfolder; requires Claude Code v2.1.292 or later',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '949c5b98-131',
+              'text': '[Claude Code on the web] Improved the Allowed domains box in cloud environment settings: it grows to show more of your list instead of scrolling after a few lines',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '9d47b300-155',
+              'text': '[Claude Tag] Added \'Copy settings to…\' to the menu on Slack workspace and channel pages in Claude Tag admin settings, to share access bundles attached there with other workspaces and channels',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '9e496285-148',
+              'text': '[VSCode] Fixed charts staying hidden for a minute when a long session opens on a slow computer, and Shift+click or drag selection failing after Select All just after a chart was drawn',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '9f13d8ba-135',
+              'text': '[Claude Code on the web] Fixed images, very large diffs and files only renamed sometimes missing from a cloud session\'s Changes pane; they are now listed without a diff',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'a00249d4-144',
+              'text': '[Claude Tag] Fixed a custom connector\'s page in Claude Tag admin settings showing \'This connector isn\'t connected any more\' after you changed its hosts; it now opens at its new host',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'a032645e-108',
+              'text': '[Claude Code on the web] Fixed typing a new date for a one-time scheduled task clearing the whole date as soon as you started on the year',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'a13c7178-87',
+              'text': '[VSCode] Added a button in the new look that jumps back to the bottom of the conversation after scrolling up',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'a4925a98-75',
+              'text': 'Added an Auto-compact window row to /config to see and change the size that /autocompact sets',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'a59f8b50-137',
+              'text': 'Gateway: Added claude gateway --config --check config to check a config file without starting, and a start now reports a bad managed policy before it connects to Postgres',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'a76d7735-131',
+              'text': '[Claude Code on the web] Fixed a false HTTP 403 error sometimes appearing in cloud sessions when git rejected a push because the remote branch had newer commits',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'a8d12b54-127',
+              'text': '[Claude Tag] Fixed Slack still showing \'Working…\' and Stop after a thread\'s first message was deleted, and the Home tab\'s model menu listing some models by raw ID',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'a8ef83d3-159',
+              'text': '[Claude Code on the web] Fixed scheduled tasks: Save grayed out while typing GitHub filter names, a one-time task\'s name or instructions not saving after it ran, and some notifications opening Home',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'a8f65300-141',
+              'text': '[Claude Tag] Fixed the Configure page not offering channel managers a way to create the channel\'s own access bundle when another bundle was already attached to the channel',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'aad62950-114',
+              'text': '[Claude Code on the web] Fixed choosing Private for a session showing an error when you had already stopped sharing it, such as in another tab',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'ab42b782-130',
+              'text': '[VSCode] Improved your messages in the new look: deeply nested @-mentioned files show by name, and prompts from plugins, /loop or a scheduled task name their sender',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'ae92eeb6-139',
+              'text': '[Claude Tag] Fixed OAuth client-credentials and JWT-bearer connections failing when the provider\'s token response gives the token\'s lifetime as text instead of a number',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'b04fd1b4-81',
+              'text': '[VSCode] Added a row in the new look that shows when Claude is still writing a file, an edit or a command',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'b3316df0-158',
+              'text': '[VSCode] Improved how failures show in the new look: failed slash commands, edits, reads and MCP calls, blocked tool calls and crashes now say plainly what went wrong, and steps that never ran say so',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'b8ee1fb0-152',
+              'text': '[VSCode] Improved lists in the new look: older models fold under \'More models\', claude.ai connectors you never connected fold behind one row, and low, wide panels and questions show more rows',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'ba7cc780-130',
+              'text': '[Claude Code on the web] Fixed Add repository in a cloud session saying no repositories were found when GitHub isn\'t connected; it now asks you to connect GitHub',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'bab26a78-65',
+              'text': '[VSCode] Fixed raw tags showing in prompts after forking or rewinding a session',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'bdda3e8c-140',
+              'text': '[Claude Code on the web] Fixed a new cloud session sometimes starting without environment variables or a setup script you saved after you began typing your first message',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'be068f8c-135',
+              'text': '[Claude Code on the web] Fixed some background tasks in a self-hosted session still counting as running after the session lost its runner; most now show \'Not connected\'',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'be487c98-106',
+              'text': '[Claude Code on the web] Fixed the browser\'s Back button opening a not-found page after you delete a scheduled task from its own page',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'bf091af8-108',
+              'text': '[Claude Tag] Fixed headings in a Slack message from Claude sometimes turning into plain text when Claude edited that message later',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'c1d352be-121',
+              'text': '[VSCode] Fixed the extension\'s background helper process counting as a session in the claude_code.session.count metric and admins\' usage analytics',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'c1d6b920-140',
+              'text': '[Claude Code on the web] Fixed the Archived tab of your sessions sometimes listing only the cloud session you had just archived, with your older archived sessions missing',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'c3cedbbc-127',
+              'text': '[Claude Code on the web] Fixed Free accounts being sent to the plans page on the web when opening a session someone shared by link; they can now usually read it',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'c47d610-53',
+              'text': '[VSCode] Added \'Turn off new look…\' to the command menu of the new look',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'c7380f40-151',
+              'text': '[Claude Tag] Fixed a channel\'s or workspace\'s Environment setting naming your organization\'s default when the workspace or Slack page sets another; it now says where it\'s inherited from',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'c86b20c4-77',
+              'text': '[VSCode] Fixed \'Edit prompt and retry\' on a paused response replacing the text in the message box',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'c8f666d4-133',
+              'text': '[Claude Code on the web] Added One-time and Custom to the frequency menu in the New scheduled task dialog, so a cloud Claude Code task can run once or on a cron schedule',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'ca5e51ac-102',
+              'text': '[Claude Code on the web] Fixed some cloud sessions not offering Create PR for commits pushed after their pull request merged',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'cb9286c0-105',
+              'text': '[Claude Tag] Fixed MCP_TOOL_TIMEOUT set in a cloud environment\'s variables being ignored in nearly all sessions Anthropic hosts',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'cbad2349-144',
+              'text': 'Added cacheWrite5m , cacheWrite1h and, for Haiku 5.5, longPrompt to modelPricing , and cache_write_5m , cache_write_1h , long_prompt to gateway pricing.overrides ; old keys still work',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'cd1d8008-132',
+              'text': '[VSCode] Added a dot on the Session history button and a \'Needs input\' label in the history, in the new look, for a session you switched away from that is waiting for you',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'cf96fc1c-116',
+              'text': '[VSCode] Added Quote and Side question for text selected in a reply, as buttons, in the right-click menu and in the Command Palette, in the new look',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'd1017c9c-117',
+              'text': 'macOS: Fixed git failing certificate checks in sandboxed commands when a corporate CA is trusted through the keychain or NODE_EXTRA_CA_CERTS',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'd1ff8598-135',
+              'text': '[Claude Code on the web] Fixed the browser\'s Back button dropping unsaved changes in the scheduled task dialog without asking; for Claude Code tasks it now asks first',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'd2b0108c-81',
+              'text': 'Self-hosted runner: Added --health-host 127.0.0.1 to the orchestrator, for its health and metrics pages',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'd304cbcf-98',
+              'text': '[VSCode] Fixed the mode button in the new look saying \'Manual\' during a slow start when the session then ran in another mode',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'd3788b6c-139',
+              'text': '[Claude Code on the web] Fixed most cases of an open cloud or Remote Control session switching back to the model picked there after the model was changed on another device',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'd3cf8190-104',
+              'text': '[Claude Code on the web] Added a confirmation before Rewind in a cloud session, where there\'s no Undo, with a \'Don\'t show again\' option',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'd612f0a0-128',
+              'text': '[VSCode] Fixed the usage limit banner in the new look still saying the limit was hit after it had reset, and added a note to its warning when usage credits are on',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'd8b4250b-136',
+              'text': '[Claude Code on the web] Fixed a one-time scheduled task\'s time resetting to 9:00 AM when you edit it to repeat daily or weekly; the form now starts from the task\'s saved time',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'dcb438d9-98',
+              'text': 'Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( ) ( )',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'dcfc9768-140',
+              'text': '[Claude Code on the web] Fixed an open cloud session sometimes looking idle with no Stop button after a message from another device, or being marked read while you were away',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'df9e7b64-149',
+              'text': '[Claude Tag] Removed the earlier Claude in Slack app\'s remaining answers in workspaces not connected to Claude Tag, Pro and Max accounts included; most people now get a notice instead',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'e0392de3-90',
+              'text': '[VSCode] Fixed unanswered Consumer Terms showing as a crash: the panel now says what to do and how to answer them',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'e11626ed-149',
+              'text': '[Claude Code on the web] Changed cloud scheduled tasks you set up manually on claude.ai/code without a repository: most new ones are now Claude Code tasks that open there, not Chat tasks',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'e34919f0-154',
+              'text': '[Claude Code on the web] Fixed the Enable notifications prompt opening while you type in a session, which could lose some of your words; it now waits until you pause with the message box empty',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'e3a8a4b4-143',
+              'text': '[VSCode] Improved the speed of opening chats with very long turns, of replies with many code blocks, tables or formulas, and of copying long chats with a dark theme in the new look',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'e541c3c8-119',
+              'text': '[Claude Code on the web] Improved revoking a self-hosted session\'s or runner\'s token in admin settings: a message now says that the token was revoked',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'e7801d7d-124',
+              'text': '[VSCode] Changed the panel to say \'session\' instead of \'conversation\' or \'chat\' in menus, dialogs and notices, and the \'New Conversation\' command to \'New Session\'',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'e891e94f-145',
+              'text': '[Claude Code on the web] Fixed paused self-hosted sessions left open in the browser not resuming when you click or type in the message box, and Rewind to here failing in some of them',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'ea08736-90',
+              'text': '[Claude Code on the web] Fixed connectors failing to connect in some older cloud sessions when you reopen them',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'ed27456d-159',
+              'text': '[Claude Code on the web] Improved asking Claude in a cloud session which repositories you can add: the list can now include GitHub Enterprise Server ones once you\'ve connected your account there',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'ed3c87c0-95',
+              'text': '[VSCode] Fixed Accept and Reject Proposed Changes doing nothing from the command palette with more than one window',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'ef0cf230-142',
+              'text': '[Claude Code on the web] Improved a self-hosted environment\'s admin details: any session\'s row opens to show its ID and any runner, and runner IDs now wrap instead of being cut off',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'ef97c7f8-91',
+              'text': '[VSCode] Fixed a session\'s automatic title replacing the name being typed while renaming it in the session list',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'f30a1134-111',
+              'text': '[VSCode] Fixed failed tests, builds, type checks and linters piped through commands such as head or tail showing as passed in the new look',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'f33dc799-103',
+              'text': '[VSCode] Fixed the limit-reached banner in the panel calling the weekly limit \'weekly Sonnet limit\' on Pro and Enterprise plans',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'f3f9d392-154',
+              'text': '[Claude Tag] Fixed untagged replies in a channel thread sometimes never reaching Claude while its session was restarting after a self-hosted runner failed; they now reach the next runner',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'f43c6c48-134',
+              'text': '[Claude Tag] Fixed typing a date in the Hour field on the Network events tab of Claude Tag\'s Activity page; each keystroke was rewritten and could leave the wrong date',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'f4f8eec-143',
+              'text': '[VSCode] Improved command answers in the new look: /code-review findings get a row each with a file link, plain confirmations read as notes, and /skill-doctor columns stay lined up',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'f5179dbc-161',
+              'text': '[Claude Code on the web] Improved the scheduled task dialog: templates on the Scheduled tasks page usually open it filled in, and the repository usually sits below Trigger, not in Advanced settings',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'f9f0d3f0-60',
+              'text': '[VSCode] Added Remove, Edit and Send now for queued messages in the new look',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'fa4bcac4-80',
+              'text': '[VSCode] Fixed the sign-in screen briefly appearing over a working sign-in after a settings change',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'fb54c94c-121',
+              'text': '[VSCode] Fixed messages looking sent while they waited behind a plugin\'s question in the new look; they now show as queued and can be edited or removed',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'fbcce5c0-156',
+              'text': '[Claude Code on the web] Fixed some new cloud sessions failing to start because the branch you last picked had since been deleted on GitHub; they now start from the repository\'s default branch',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'fc5d27cc-125',
+              'text': '[Remote Control] Fixed the Stop button coming back in some sessions, with nothing running, after you press Stop at claude.ai/code while Claude is replying',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'ff079f94-88',
+              'text': '[VSCode] Improved MCP results in the new look: one or two pictures now show first instead of behind a long text',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'ff2be1d2-66',
+              'text': '[VSCode] Fixed the diff tab for a proposed edit opening over a chat in an editor tab',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'ffab42a0-139',
+              'text': '[Claude Code on the web] Fixed a scheduled task losing the GitHub trigger you had just added when saved with a blank filter condition; Save now stops at the blank condition',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            }
+          ],
+          'count': 160
+        },
+        {
+          'id': 'qoder-cn',
+          'name': 'Qoder CN',
+          'vendor': '阿里巴巴',
+          'status': 'ok',
+          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
+          'items': [
+            {
+              'key': '75da6a2c-67',
+              'text': 'QBot ：可创建全天候在线的 AI 团队。你在对话中交代任务，QBot 可在云电脑上执行、主动跟进，也可将工作委派给已授权的本地设备，并在对话中交付成果',
+              'date': '2026-12-01',
+              'version': '0.6.1',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': 'b2e5f883-36',
+              'text': '统一工作台 ：编程与通用任务共用一个工作台，无需切换模式。常用入口可固定到导航栏',
+              'date': '2026-12-01',
+              'version': '0.6.1',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': 'c0bcbb08-42',
+              'text': 'Cursor 导入 ：可从 Cursor 导入本机对话、定时任务，以及用户级技能、插件和 MCP 连接器',
+              'date': '2026-12-01',
+              'version': '0.6.1',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': 'd22f3624-70',
+              'text': 'Forge（Beta） ：可按需选择研发阶段，为每个阶段指定模型。智能体分工完成开发、测试和评审，你可以在主任务中查看各阶段结果，对照验收标准决定是否接受变更',
+              'date': '2026-12-01',
+              'version': '0.6.1',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': 'eff92912-41',
+              'text': '回答风格 ：可为内置 Qoder 的新对话设置默认的回答详略和表达方式。已有对话保留原有风格',
+              'date': '2026-12-01',
+              'version': '0.6.1',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            }
+          ],
+          'count': 5
+        },
+        {
+          'id': 'zcode',
+          'name': 'ZCode',
+          'vendor': '智谱',
+          'status': 'ok',
+          'changelogUrl': 'https://zcode.z.ai/changelog',
+          'items': [
+            {
+              'key': '227d752e-17',
+              'text': '内置浏览器的「最近访问」显示页面预览图',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '23c2ecc0-22',
+              'text': 'MCP 设置新增开关，同项目的会话可共用一个进程',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '30066830-25',
+              'text': '后台子智能体回复后可继续执行自身任务，状态显示更准确',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '31da4ecc-26',
+              'text': '文本、PDF、视频和 Office 附件可直接在右侧面板预览',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '49d9c726-21',
+              'text': 'JS 代码引用了跨调用的变量时，结果会附加提示',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '53fc90e0-42',
+              'text': '主智能体选择 GLM-5.4 模型，内置子智能体选择「默认」时自动组合采用 GLM-5.3-Flash 模型',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '65e27e98-20',
+              'text': '停止或删除分享前会提示附件访问的剩余时限',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '6c18df52-24',
+              'text': '远程项目支持工作树，并可在设置的「工作树」页面统一管理',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '89d68a48-22',
+              'text': '智能体最新一轮的文件改动会保留，可直接进入审查',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '8b8fb9e8-16',
+              'text': '并行任务显示各阶段数量与失败汇总',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '975a3f4-24',
+              'text': '大文本预览上限提升到 512 KB，超出时可打开原文件',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'b63d304e-22',
+              'text': '超过 10 页的 PDF 改为分页引用，由模型按需读取',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'b70227ee-14',
+              'text': '优化图标、间距、滚动条等界面细节',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'bda110a4-21',
+              'text': '目录和「变更」区新增 Git 菜单，可快速提交和推送',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'c0fb1b38-31',
+              'text': '浏览器任务可操控你的 Chrome 或 Edge，并支持设置默认浏览器',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'c5f6e7c0-17',
+              'text': '新增西班牙语、巴西葡语等五种界面语言',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'dd3bb99b-12',
+              'text': '对话注释不再限制最多 8 条',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'e9da4f1c-33',
+              'text': '右侧面板新建标签页时新增搜索和访问，可快速访问浏览器或查找文件和功能',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            }
+          ],
+          'count': 18
+        }
+      ]
+    },
+    {
       'month': '2026-11',
       'label': '2026年11月',
-      'count': 387,
+      'count': 400,
       'toolCount': 10,
       'multi': [
+        {
+          'key': '19d01998-48',
+          'text': '支持从历史会话打开关联工作区或转到 Agent Window；macOS Dock 菜单同步展示最近工作区',
+          'date': '2026-11-10',
+          'version': '3.4.18',
+          'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-10',
+              'version': '3.4.18',
+              'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-10',
+              'version': '3.4.17',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
+        },
+        {
+          'key': '262a9983-38',
+          'text': '支持在宿主弹窗中浏览完整插件详情，并可进入 Skill 详情后返回原页面和滚动位置',
+          'date': '2026-11-17',
+          'version': '3.4.21',
+          'url': 'https://docs.trae.cn/ide_changelog#hhBwN7toE',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-17',
+              'version': '3.4.21',
+              'url': 'https://docs.trae.cn/ide_changelog#hhBwN7toE'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-17',
+              'version': '3.4.21',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
+        },
+        {
+          'key': '3745c230-70',
+          'text': '支持在浏览器预览中模拟 iPhone 17、iPhone 17 Pro、iPhone 17 Pro Max、iPhone 18 Pro 和 iPhone 18 Pro Max',
+          'date': '2026-11-17',
+          'version': '3.4.21',
+          'url': 'https://docs.trae.cn/ide_changelog#hhBwN7toE',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-17',
+              'version': '3.4.21',
+              'url': 'https://docs.trae.cn/ide_changelog#hhBwN7toE'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-17',
+              'version': '3.4.21',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
+        },
+        {
+          'key': '3e62434e-21',
+          'text': '支持在文档产物中查看代码与表格的结构化差异',
+          'date': '2026-11-10',
+          'version': '3.4.18',
+          'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-10',
+              'version': '3.4.18',
+              'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-10',
+              'version': '3.4.17',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
+        },
         {
           'key': '40c86e40-36',
           'text': '支持在首次启动时完成登录、迁移 IDE 配置与快捷键，并通过示例灵感快速开始任务',
@@ -2149,8 +3717,58 @@ window.CHANGELOG_MONTHLY = {
           ]
         },
         {
+          'key': '87c06c78-51',
+          'text': '支持在 Agent 窗口中检测本地项目所需的 Python、Node.js、Java 和 Go 运行时，并引导完成环境配置',
+          'date': '2026-11-17',
+          'version': '3.4.21',
+          'url': 'https://docs.trae.cn/ide_changelog#hhBwN7toE',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-17',
+              'version': '3.4.21',
+              'url': 'https://docs.trae.cn/ide_changelog#hhBwN7toE'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-17',
+              'version': '3.4.21',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
+        },
+        {
+          'key': '8a6efd1c-35',
+          'text': '支持 CN 版本用户在子任务卡片悬停或键盘聚焦时查看该子任务的完整积分消耗',
+          'date': '2026-11-10',
+          'version': '3.4.18',
+          'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-10',
+              'version': '3.4.18',
+              'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-10',
+              'version': '3.4.17',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
+        },
+        {
           'key': '982a0dab-30',
-          'text': '支持在消息中查看已完成后台命令的末尾输出，并可在读取失败后重试',
+          'text': '支持在消息中查看已完成后台命令的末尾输出，并可在读取\u0000\u0000失败后重试',
           'date': '2026-11-08',
           'version': '3.4.16',
           'url': 'https://docs.trae.cn/ide_changelog#hcZpjJtDM',
@@ -2168,7 +3786,132 @@ window.CHANGELOG_MONTHLY = {
               'name': 'TRAE',
               'vendor': '字节跳动',
               'date': '2026-11-08',
-              'version': '3.4.15',
+              'version': '3.4.16',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
+        },
+        {
+          'key': 'a26bea04-51',
+          'text': '支持在打开或创建项目时确认目录信任；未信任目录中的项目规则、技能、命令和 Hooks 不会加载，终端命令也不会运行',
+          'date': '2026-11-10',
+          'version': '3.4.18',
+          'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-10',
+              'version': '3.4.18',
+              'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-10',
+              'version': '3.4.17',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
+        },
+        {
+          'key': 'c4acfc1e-47',
+          'text': '支持在 Agent Window 中持续保存会话输入草稿和处理中图片，切换会话或重启后可继续编辑与处理',
+          'date': '2026-11-12',
+          'version': '3.4.19-3.4.20',
+          'url': 'https://docs.trae.cn/ide_changelog#hMhasMaZE',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-12',
+              'version': '3.4.19-3.4.20',
+              'url': 'https://docs.trae.cn/ide_changelog#hMhasMaZE'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-12',
+              'version': '3.4.20',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
+        },
+        {
+          'key': 'd2d1c3cc-43',
+          'text': '支持从 HTML 产物分享入口直接部署站点，并查看部署进度、恢复部署状态、重新部署及进入站点详情',
+          'date': '2026-11-17',
+          'version': '3.4.21',
+          'url': 'https://docs.trae.cn/ide_changelog#hhBwN7toE',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-17',
+              'version': '3.4.21',
+              'url': 'https://docs.trae.cn/ide_changelog#hhBwN7toE'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-17',
+              'version': '3.4.21',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
+        },
+        {
+          'key': 'e98c15d8-44',
+          'text': '支持在 Agent Window 中直接编辑全局和项目 Hooks 配置，并可在读取或保存失败后重试',
+          'date': '2026-11-10',
+          'version': '3.4.18',
+          'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-10',
+              'version': '3.4.18',
+              'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-10',
+              'version': '3.4.17',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
+        },
+        {
+          'key': 'f9b37a00-51',
+          'text': '支持 CN 版企业租户按策略为新生成的 Word、Excel 和 PowerPoint 产物保留、移除或自定义可见水印',
+          'date': '2026-11-10',
+          'version': '3.4.18',
+          'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-10',
+              'version': '3.4.18',
+              'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-10',
+              'version': '3.4.17',
               'url': 'https://www.trae.cn/changelog'
             }
           ]
@@ -2180,7 +3923,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
               'key': '14b52b8-67',
@@ -2435,7 +4178,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
             {
               'key': '11472d14-89',
@@ -3488,7 +5231,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
               'key': '3b333f24-165',
@@ -3715,7 +5458,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Kimi Code',
           'vendor': 'Moonshot AI',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
           'items': [
             {
               'key': '4a5de490-66',
@@ -3858,7 +5601,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'DeepSeek Harness',
           'vendor': 'DeepSeek',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
           'items': [
             {
               'key': '36cffb68-53',
@@ -4036,7 +5779,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Qoder CN',
           'vendor': '阿里巴巴',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
           'items': [
             {
               'key': '6d6a95df-63',
@@ -4193,36 +5936,8 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
-            {
-              'key': '262a9983-38',
-              'text': '支持在宿主弹窗中浏览完整插件详情，并可进入 Skill 详情后返回原页面和滚动位置',
-              'date': '2026-11-17',
-              'version': '3.4.21',
-              'url': 'https://docs.trae.cn/ide_changelog#hhBwN7toE'
-            },
-            {
-              'key': '3745c230-70',
-              'text': '支持在浏览器预览中模拟 iPhone 17、iPhone 17 Pro、iPhone 17 Pro Max、iPhone 18 Pro 和 iPhone 18 Pro Max',
-              'date': '2026-11-17',
-              'version': '3.4.21',
-              'url': 'https://docs.trae.cn/ide_changelog#hhBwN7toE'
-            },
-            {
-              'key': '87c06c78-51',
-              'text': '支持在 Agent 窗口中检测本地项目所需的 Python、Node.js、Java 和 Go 运行时，并引导完成环境配置',
-              'date': '2026-11-17',
-              'version': '3.4.21',
-              'url': 'https://docs.trae.cn/ide_changelog#hhBwN7toE'
-            },
-            {
-              'key': 'd2d1c3cc-43',
-              'text': '支持从 HTML 产物分享入口直接部署站点，并查看部署进度、恢复部署状态、重新部署及进入站点详情',
-              'date': '2026-11-17',
-              'version': '3.4.21',
-              'url': 'https://docs.trae.cn/ide_changelog#hhBwN7toE'
-            },
             {
               'key': 'd56aba8c-46',
               'text': '【个人版】支持在本地项目选择器和项目编辑器中拖入单个或多个文件夹，并保留工作区信任与多根工作区流程',
@@ -4243,92 +5958,134 @@ window.CHANGELOG_MONTHLY = {
               'date': '2026-11-12',
               'version': '3.4.19-3.4.20',
               'url': 'https://docs.trae.cn/ide_changelog#hMhasMaZE'
-            },
-            {
-              'key': 'c4acfc1e-47',
-              'text': '支持在 Agent Window 中持续保存会话输入草稿和处理中图片，切换会话或重启后可继续编辑与处理',
-              'date': '2026-11-12',
-              'version': '3.4.19-3.4.20',
-              'url': 'https://docs.trae.cn/ide_changelog#hMhasMaZE'
-            },
-            {
-              'key': '19d01998-48',
-              'text': '支持从历史会话打开关联工作区或转到 Agent Window；macOS Dock 菜单同步展示最近工作区',
-              'date': '2026-11-10',
-              'version': '3.4.18',
-              'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9'
-            },
-            {
-              'key': '3e62434e-21',
-              'text': '支持在文档产物中查看代码与表格的结构化差异',
-              'date': '2026-11-10',
-              'version': '3.4.18',
-              'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9'
-            },
-            {
-              'key': '8a6efd1c-35',
-              'text': '支持 CN 版本用户在子任务卡片悬停或键盘聚焦时查看该子任务的完整积分消耗',
-              'date': '2026-11-10',
-              'version': '3.4.18',
-              'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9'
-            },
-            {
-              'key': 'a26bea04-51',
-              'text': '支持在打开或创建项目时确认目录信任；未信任目录中的项目规则、技能、命令和 Hooks 不会加载，终端命令也不会运行',
-              'date': '2026-11-10',
-              'version': '3.4.18',
-              'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9'
-            },
-            {
-              'key': 'e98c15d8-44',
-              'text': '支持在 Agent Window 中直接编辑全局和项目 Hooks 配置，并可在读取或保存失败后重试',
-              'date': '2026-11-10',
-              'version': '3.4.18',
-              'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9'
-            },
-            {
-              'key': 'f9b37a00-51',
-              'text': '支持 CN 版企业租户按策略为新生成的 Word、Excel 和 PowerPoint 产物保留、移除或自定义可见水印',
-              'date': '2026-11-10',
-              'version': '3.4.18',
-              'url': 'https://docs.trae.cn/ide_changelog#hWMca85H9'
             }
           ],
-          'count': 14
+          'count': 3
         },
         {
           'id': 'trae',
           'name': 'TRAE',
           'vendor': '字节跳动',
-          'status': 'stale',
-          'changelogUrl': '',
+          'status': 'ok',
+          'changelogUrl': 'https://www.trae.cn/changelog',
           'items': [
+            {
+              'key': '17240120-50',
+              'text': '支持在归档任务设置中按环境、项目和关键词筛选任务，并按项目批量删除归档任务；删除失败的任务可保留重试【灰度中】',
+              'date': '2026-11-24',
+              'version': '3.4.25',
+              'url': 'https://www.trae.cn/changelog'
+            },
+            {
+              'key': '2ab35839-29',
+              'text': '支持在 Windows 电脑操作任务中启用画中画实时预览。【灰度中】',
+              'date': '2026-11-19',
+              'version': '3.4.24',
+              'url': 'https://www.trae.cn/changelog'
+            },
+            {
+              'key': '6a634242-21',
+              'text': '支持在独立预览弹窗中查看 Mermaid 图表',
+              'date': '2026-11-19',
+              'version': '3.4.24',
+              'url': 'https://www.trae.cn/changelog'
+            },
+            {
+              'key': '83f86f76-37',
+              'text': '支持将长时间运行的命令转入后台，不阻塞新任务，并在命令完成后自动续接 Agent',
+              'date': '2026-11-19',
+              'version': '3.4.24',
+              'url': 'https://www.trae.cn/changelog'
+            },
+            {
+              'key': 'ad543ac4-28',
+              'text': '支持在部署结果卡片中切换访问范围，并与站点详情保持状态同步',
+              'date': '2026-11-19',
+              'version': '3.4.24',
+              'url': 'https://www.trae.cn/changelog'
+            },
+            {
+              'key': 'bcfbab18-31',
+              'text': '支持在 Agent 执行工具和生成文件时实时显示文件名与字符数进度',
+              'date': '2026-11-19',
+              'version': '3.4.24',
+              'url': 'https://www.trae.cn/changelog'
+            },
+            {
+              'key': 'd7e4aa3-30',
+              'text': '支持在全屏模式使用浮动对话输入框，并通过标签切换和恢复多个对话',
+              'date': '2026-11-19',
+              'version': '3.4.24',
+              'url': 'https://www.trae.cn/changelog'
+            },
+            {
+              'key': 'fc0fa486-39',
+              'text': '支持在 Agent 窗口打开文件、终端和工具标签，并在多工作区创建终端时选择目标工作区',
+              'date': '2026-11-19',
+              'version': '3.4.24',
+              'url': 'https://www.trae.cn/changelog'
+            },
+            {
+              'key': '9b1d58bd-46',
+              'text': '支持个人版在本地项目选择器和项目编辑器中拖入单个或多个文件夹，并保留工作区信任与多根工作区流程',
+              'date': '2026-11-17',
+              'version': '3.4.21',
+              'url': 'https://www.trae.cn/changelog'
+            },
+            {
+              'key': '5ee164a0-28',
+              'text': '支持置顶本地与远程项目，便于在侧边栏快速访问常用项目。\u0000【灰度中】',
+              'date': '2026-11-12',
+              'version': '3.4.19',
+              'url': 'https://www.trae.cn/changelog'
+            },
+            {
+              'key': 'b3281d18-34',
+              'text': '支持在侧边栏归档和恢复项目与任务，并按本地、远程环境筛选已归档内容。【灰度中】',
+              'date': '2026-11-12',
+              'version': '3.4.20',
+              'url': 'https://www.trae.cn/changelog'
+            },
+            {
+              'key': 'ba7b8488-39',
+              'text': '支持在 Agent 终端创建时选择本地或远程 Shell，并提供默认项和键盘操作。【灰度中】',
+              'date': '2026-11-10',
+              'version': '3.4.17',
+              'url': 'https://www.trae.cn/changelog'
+            },
+            {
+              'key': 'c0ed9938-40',
+              'text': '支持企业普通成员在智能体编辑页只读查看已绑定的 MCP，包括当前不可用的绑定项。【灰度中】',
+              'date': '2026-11-10',
+              'version': '3.4.17',
+              'url': 'https://www.trae.cn/changelog'
+            },
             {
               'key': '4752c35f-54',
               'text': '支持在“我的站点”和任务面板中管理一键部署站点，查看详情、历史、流量与日志，并执行重新部署、访问权限调整和删除等操作【灰度中】',
               'date': '2026-11-08',
-              'version': '3.4.15',
+              'version': '3.4.16',
               'url': 'https://www.trae.cn/changelog'
             },
             {
               'key': '96471cbf-43',
               'text': '支持从 HTML 分享界面发起一键部署，并自动带入来源会话与文件上下文供用户确认后发送【灰度中】',
               'date': '2026-11-08',
-              'version': '3.4.15',
+              'version': '3.4.16',
               'url': 'https://www.trae.cn/changelog'
             },
             {
               'key': 'ce0d64f4-47',
               'text': '支持【仅企业版】为企业智能体绑定当前成员的个人 MCP 服务，并按成员、智能体及企业策略隔离可用工具【灰度中】',
               'date': '2026-11-08',
-              'version': '3.4.15',
+              'version': '3.4.16',
               'url': 'https://www.trae.cn/changelog'
             },
             {
               'key': 'd3cf375c-55',
               'text': '支持为符合条件且从未安装过 Computer Use 的客户端自动完成首次安装，同时保留用户后续禁用或卸载的选择【灰度中】',
               'date': '2026-11-08',
-              'version': '3.4.15',
+              'version': '3.4.16',
               'url': 'https://www.trae.cn/changelog'
             },
             {
@@ -4360,14 +6117,14 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://www.trae.cn/changelog'
             }
           ],
-          'count': 8
+          'count': 21
         },
         {
           'id': 'zcode',
           'name': 'ZCode',
           'vendor': '智谱',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
             {
               'key': '25a396bc-22',
@@ -4832,7 +6589,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
           'items': [
             {
               'key': 'cde6d448-25',
@@ -5328,7 +7085,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
               'key': '55a65079-85',
@@ -5618,7 +7375,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
             {
               'key': '17db2f60-153',
@@ -6426,7 +8183,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
               'key': '12d121ac-121',
@@ -6597,7 +8354,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Kimi Code',
           'vendor': 'Moonshot AI',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
           'items': [
             {
               'key': '25c07093-63',
@@ -6705,7 +8462,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'DeepSeek Harness',
           'vendor': 'DeepSeek',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
           'items': [
             {
               'key': '12da18d8-41',
@@ -6988,7 +8745,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Qoder CN',
           'vendor': '阿里巴巴',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
           'items': [
             {
               'key': '4bd17e28-64',
@@ -7131,7 +8888,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': '286cb0ca-41',
@@ -7238,8 +8995,8 @@ window.CHANGELOG_MONTHLY = {
           'id': 'trae',
           'name': 'TRAE',
           'vendor': '字节跳动',
-          'status': 'stale',
-          'changelogUrl': '',
+          'status': 'ok',
+          'changelogUrl': 'https://www.trae.cn/changelog',
           'items': [
             {
               'key': '957f9dd-25',
@@ -7270,7 +9027,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'ZCode',
           'vendor': '智谱',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
             {
               'key': '18c37848-26',
@@ -7490,7 +9247,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
           'items': [
             {
               'key': '4a03d98c-30',
@@ -7677,7 +9434,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
               'key': 'c420ef24-97',
@@ -8093,7 +9850,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
             {
               'key': '46672da0-112',
@@ -8901,7 +10658,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Kimi Code',
           'vendor': 'Moonshot AI',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
           'items': [
             {
               'key': '26275218-25',
@@ -9079,7 +10836,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'DeepSeek Harness',
           'vendor': 'DeepSeek',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
           'items': [
             {
               'key': '20f07a80-59',
@@ -9495,7 +11252,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Qoder CN',
           'vendor': '阿里巴巴',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
           'items': [
             {
               'key': '60af5b9b-42',
@@ -9624,7 +11381,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': '25379f55-8',
@@ -9662,7 +11419,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'ZCode',
           'vendor': '智谱',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
             {
               'key': '29f3f084-23',
@@ -9882,7 +11639,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
           'items': [
             {
               'key': '17068510-35',
@@ -10209,7 +11966,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
               'key': '3e6fccc9-110',
@@ -10408,7 +12165,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
             {
               'key': '3486b764-117',
@@ -10810,7 +12567,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Kimi Code',
           'vendor': 'Moonshot AI',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
           'items': [
             {
               'key': '147302d8-66',
@@ -11051,7 +12808,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'DeepSeek Harness',
           'vendor': 'DeepSeek',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
           'items': [
             {
               'key': '22a5b910-29',
@@ -11222,7 +12979,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Qoder CN',
           'vendor': '阿里巴巴',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
           'items': [
             {
               'key': '49c1f2fc-14',
@@ -11274,7 +13031,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': 'daeb987d-28',
@@ -11312,7 +13069,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'ZCode',
           'vendor': '智谱',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
             {
               'key': '171a42c8-24',
@@ -11378,7 +13135,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
           'items': [
             {
               'key': '2e52af-40',
@@ -11677,7 +13434,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
               'key': '223e35cc-85',
@@ -11855,7 +13612,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
             {
               'key': '1ad3dae8-136',
@@ -12166,7 +13923,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Kimi Code',
           'vendor': 'Moonshot AI',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
           'items': [
             {
               'key': '41df04f0-24',
@@ -12393,7 +14150,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': '2e443ac8-22',
@@ -12431,7 +14188,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
           'items': [
             {
               'key': '48e66dc4-63',
@@ -12625,7 +14382,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
               'key': '42317098-123',
@@ -12943,7 +14700,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
             {
               'key': '5fbd8c16-135',
@@ -13240,7 +14997,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
               'key': '3c89a710-39',
@@ -13257,7 +15014,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Kimi Code',
           'vendor': 'Moonshot AI',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
           'items': [
             {
               'key': '7747bd84-104',
@@ -13694,7 +15451,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': 'ddcec28c-24',
@@ -13760,7 +15517,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
           'items': [
             {
               'key': '1749617d-29',
@@ -14122,7 +15879,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
               'key': '6a2c13d4-97',
@@ -14419,7 +16176,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
             {
               'key': '3fc506a4-103',
@@ -14709,7 +16466,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Kimi Code',
           'vendor': 'Moonshot AI',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
           'items': [
             {
               'key': '7a8b4e8-79',
@@ -14845,7 +16602,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': '910e2cac-17',
@@ -14883,7 +16640,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
           'items': [
             {
               'key': '1facd830-37',
@@ -14937,7 +16694,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
               'key': '31328cd4-116',
@@ -15276,7 +17033,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
             {
               'key': '35a7c2fc-111',
@@ -15699,7 +17456,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
               'key': '951c441c-40',
@@ -16003,7 +17760,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': '3a841e90-57',
@@ -16090,7 +17847,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
           'items': [
             {
               'key': '19a57a6c-25',
@@ -16214,7 +17971,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
               'key': '141d82f8-146',
@@ -16294,7 +18051,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
             {
               'key': 'c7bea0b8-104',
@@ -16843,7 +18600,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
               'key': 'c48ad100-38',
@@ -17259,7 +19016,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': '80a77ac0-27',
@@ -17325,7 +19082,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
           'items': [
             {
               'key': '3554e84c-21',
@@ -17953,7 +19710,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
             {
               'key': '51a1eaee-79',
@@ -18229,7 +19986,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
               'key': '2cce3268-28',
@@ -18904,7 +20661,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': 'da704b87-18',
@@ -18986,7 +20743,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
             {
               'key': '8528e916-42',
@@ -19290,7 +21047,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
               'key': '1501ce80-57',
@@ -21085,7 +22842,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': 'cbd81d74-11',
@@ -21216,7 +22973,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
             {
               'key': '13253be2-56',
@@ -21289,7 +23046,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
               'key': '186fcc1c-28',
@@ -22860,7 +24617,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': 'd926a6c4-18',
@@ -22970,7 +24727,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
               'key': 'b0acd350-37',
@@ -24583,7 +26340,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': '2437ecd4-25',
@@ -24679,7 +26436,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
               'key': '393e9e54-25',
@@ -24752,7 +26509,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': '8c5f0bec-26',
@@ -24855,7 +26612,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': '79c6bdf4-17',
@@ -24902,7 +26659,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': 'a0d8a258-29',
@@ -24984,7 +26741,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': '1461a090-21',
@@ -25122,7 +26879,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': '2522cb44-22',
@@ -25253,7 +27010,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': '405be7d8-25',
@@ -25321,7 +27078,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': 'b44a1a20-13',
@@ -25522,7 +27279,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': '',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
               'key': '54e65dac-16',
