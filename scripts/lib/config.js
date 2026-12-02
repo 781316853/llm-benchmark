@@ -559,6 +559,16 @@ module.exports = {
         automationbench: "automationbench",
         hle: "hle-no-tools"
       }
+    },
+    // ===== 第三方基准目录(BenchLeader,T3 元数据)=====
+    // 只取「榜单状态」(活跃/接近饱和/已饱和/已退役)、覆盖配置数与最近结果日期,用于权威页
+    // 章节标题旁的标注;目录不含分数,站内分数仍以各基准发布方(或已合并的主渠道)为准。
+    // 授权提醒:BenchLeader 的基准目录不受其 CC BY 4.0 覆盖(该许可只适用于它自己算出的
+    //   Index/排名/分类分),目录文案不可转载 —— 本源只存元数据,页面脚注署名来源与数据日期。
+    bench_catalog: {
+      url: "https://www.benchleader.com/data/benchmarks.json",
+      boardUrl: "https://www.benchleader.com/zh/benchmarks",
+      host: "www.benchleader.com", src: "aggregate"
     }
   },
 

@@ -789,6 +789,16 @@
         "NL2Repo-Bench moved from counted to display-only on 2026-09-19.",
       "某基准源站未发布新数据时,数字保持不变。":
         "When a benchmark's source publishes no new data, its numbers stay unchanged.",
+      // 榜单状态标注(BenchLeader 基准目录):章节标题旁的状态胶囊与页头脚注
+      "标题旁的状态(活跃 / 接近饱和 / 已饱和 / 已退役)参考":
+        "The status beside each title (Active / Near-saturated / Saturated / Retired) follows the",
+      "BenchLeader 基准目录": "BenchLeader benchmark catalogue",
+      "(data as of 2026-12-02),仅提示该榜是否还能区分模型;分数不取自该目录,仍以各基准发布方为准。":
+        "(data as of 2026-12-02) and only hints whether the board can still separate models; scores are not taken from that catalogue and remain those of each publisher.",
+      "活跃": "Active",
+      "接近饱和": "Near-saturated",
+      "已饱和": "Saturated",
+      "已退役": "Retired",
 
       // ===== 权威基准页:章节小标(大纲卡片) =====
       "长程软件工程": "Long-horizon software engineering",

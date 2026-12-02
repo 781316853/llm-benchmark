@@ -1963,10 +1963,72 @@
     return groups;
   }
 
+  // ----- 榜单状态标注(数据:BenchLeader 基准目录,仅提示「这条榜还能不能用」) -----
+  // 章节标题 → 目录条目 id。顺序敏感:更具体的前缀必须排在前(Terminal-Bench-Science 不能
+  // 落到 Terminal-Bench 上)。未登记的章节不显示标注 —— 目录里没有对应条目时宁可不标,
+  // 也不拿别的基准顶上(如 BenchCAD 与目录里的 CadEval 是不同评测,不能互相映射)。
+  var AUTH_BL_MAP = [
+    ["DeepSWE", "deepswe"],
+    ["Terminal-Bench-Science", "aa_terminalbench_science"],
+    ["Terminal-Bench", "terminal_bench"],
+    ["OSWorld 2.0", "osworld_2"],
+    ["AutomationBench", "aa_automationbench"],
+    ["ARC-AGI-3", "arc_agi_3"],
+    ["ARC-AGI-2", "arc_agi_2"],
+    ["HLE-Diamond", "scale_hle_diamond"],
+    ["GPQA Diamond", "gpqa_diamond"],
+    ["FrontierMath v2", "frontiermath_t1_3"],
+    ["CritPt", "aa_critpt"],
+    ["ProgramBench", "vals_programbench"],
+    ["Code Migration", "vals_code_migration"],
+    ["CursorBench", "cursorbench"],
+    ["FrontierCode", "frontiercode"],
+    ["FrontierSWE", "frontierswe"]
+  ];
+  // 状态 → 站内文案 + 样式后缀(颜色全部走 token,暗色主题自动跟随)
+  var AUTH_BL_STATUS = {
+    "Active": ["活跃", "ok"],
+    "Near-saturated": ["接近饱和", "warn"],
+    "Saturated": ["已饱和", "sat"],
+    "Retired": ["已退役", "ret"]
+  };
+  function authBenchStatus(head) {
+    var cat = window.BENCH_CATALOG;
+    if (!cat || !Array.isArray(cat.benchmarks)) return null;
+    var s = String(head || ""), id = null;
+    for (var i = 0; i < AUTH_BL_MAP.length; i++) {
+      if (s.indexOf(AUTH_BL_MAP[i][0]) === 0) { id = AUTH_BL_MAP[i][1]; break; }
+    }
+    if (!id) return null;
+    for (var j = 0; j < cat.benchmarks.length; j++) {
+      if (cat.benchmarks[j].id === id) return cat.benchmarks[j];
+    }
+    return null;
+  }
+  // 标题右侧的状态胶囊;无映射、无目录数据或无 status 时返回空串(页面与改动前一致)
+  function authStatusHtml(head) {
+    var b = authBenchStatus(head);
+    if (!b || !b.status) return "";
+    var lab = AUTH_BL_STATUS[b.status] || [b.status, "ok"];
+    var tip = "BenchLeader 基准目录:" + b.status +
+      (b.configs != null ? " · 该榜 " + b.configs + " 个模型×推理档位配置有结果" : "") +
+      (b.lastResult ? " · 最近结果 " + b.lastResult : "");
+    return ' <span class="auth-status as-' + esc(lab[1]) + '" title="' + esc(tip) + '">' + esc(lab[0]) + "</span>";
+  }
+
+  // 状态标注的来源说明(目录数据到位时才出现;署名与数据日期是使用该目录的条件)
+  function authStatusNote() {
+    var cat = window.BENCH_CATALOG;
+    if (!cat || !cat.total) return "";
+    return "<br>标题旁的状态(活跃 / 接近饱和 / 已饱和 / 已退役)参考 " +
+      '<a href="' + esc(cat.url) + '" target="_blank" rel="noopener">BenchLeader 基准目录</a>' +
+      "(data as of " + esc(cat.asOf || "—") + "),仅提示该榜是否还能区分模型;分数不取自该目录,仍以各基准发布方为准。";
+  }
+
   function authSectionHtml(head, tag, url, tableHtml, noteHtml) {
     authSecSeq += 1;
     return '<section class="auth-block" id="authSec' + authSecSeq + '" data-outline="' + esc(head) + '">' +
-      '<h3 class="auth-title">' + esc(head) + ' <span class="tag">' + esc(tag) + '</span>' +
+      '<h3 class="auth-title">' + esc(head) + ' <span class="tag">' + esc(tag) + '</span>' + authStatusHtml(head) +
       (url ? ' <a class="auth-link" href="' + esc(url) + '" target="_blank" rel="noopener">原站 ↗</a>' : '') +
       '</h3>' + tableHtml +
       (noteHtml ? '<p class="source-note">' + noteHtml + '</p>' : '') +
@@ -2848,7 +2910,8 @@
       "以下权威基准数据按渠道优先级合并:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像,低层级仅补缺不覆盖;AI Release Tracker 聚合页(T3)亦按此只补各基准缺失模型。其中 DeepSWE、Terminal-Bench(4.0/3.0/2.1,单章节内可切换版本查看,默认 4.0)、HLE-Diamond、GPQA Diamond 与 ModelDial 雷达计入总览综合分与命中数" +
       "(TB 优先以最高版本为代表,其中 2.1 为厂商发布/归一化自报分口径;HLE-Diamond 为 1000 题子集、GPQA Diamond 为研究生级科学问答;ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD)为展示型参考数据;NL2Repo-Bench 自 2026-09-19 起由计入改为仅展示。" +
       "各基准由本站每天 4 次自动抓取合并,当前快照刷新于 " +
-      (authRefAt || "—") + "(北京时间);某基准源站未发布新数据时,数字保持不变。");
+      (authRefAt || "—") + "(北京时间);某基准源站未发布新数据时,数字保持不变。") +
+      authStatusNote();
     authRendered = true; // 标记已渲染,后续切页仅复用(不再重建 DOM / 重init 图表)
   }
 
@@ -4111,6 +4174,9 @@
     arc_agi_2: { src: "data/arc_agi_2.js?v=20261127a", global: "ARC_AGI_2" },
     frontiermath_v2: { src: "data/frontiermath_v2.js?v=20261127a", global: "FRONTIERMATH_V2" },
     critpt: { src: "data/critpt.js?v=20261127a", global: "CRITPT" },
+    // 2026-12-02:BenchLeader 基准目录(T3 元数据,只含榜单状态/覆盖数/最近结果日期,不含分数),
+    // 权威页按需注入,仅用于章节标题旁的状态标注;未落地时页面与改动前完全一致。
+    bench_catalog: { src: "data/bench_catalog.js?v=20261202a", global: "BENCH_CATALOG" },
     modeldial: { src: "data/modeldial.js?v=20261116a", global: "MODELDIAL" },
     releases: { src: "data/releases.js?v=20261119b", global: "RELEASES" },
     aicodingdaily: { src: "data/aicodingdaily.js?v=20261110b", global: "AICODINGDAILY" },
@@ -4139,7 +4205,7 @@
   };
   // 各标签页渲染前必须就绪的数据
   var TAB_DATA = {
-    authority: ["tbscience", "osworld", "lastexam", "lastexamV10", "automationbench", "arcagi3", "benchcad", "apex", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontiercodeV11", "frontierswe", "vals_codemigration", "aa_coding_agents", "arc_agi_2", "frontiermath_v2", "critpt"],
+    authority: ["tbscience", "osworld", "lastexam", "lastexamV10", "automationbench", "arcagi3", "benchcad", "apex", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontiercodeV11", "frontierswe", "vals_codemigration", "aa_coding_agents", "arc_agi_2", "frontiermath_v2", "critpt", "bench_catalog"],
     plans: ["codingplan", "modeldialSubs"]
   };
 

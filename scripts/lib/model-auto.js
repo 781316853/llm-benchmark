@@ -20,7 +20,9 @@ const AUTO_FILE = "models-auto.js";
 const AUTO_VAR = "MODEL_MAP_AUTO";
 const SKIP_FILES = new Set([
   "models.js", "models-auto.js", "seen.js", "quality.js", "changelog.js", "news.js", "pricing.js",
-  "codingplan.js", "osworld.js", "vals_vibe_code.js"
+  "codingplan.js", "osworld.js", "vals_vibe_code.js",
+  // 基准目录(元数据,条目是基准名而非模型名;纵深防御,输出用 benchmarks 数组本已不会被扫到)
+  "bench_catalog.js"
 ]);
 
 // 源记录里的模型名变体:ModelDial 的 model 是 slug、displayName 是展示名;
