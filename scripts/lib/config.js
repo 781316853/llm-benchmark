@@ -389,15 +389,18 @@ module.exports = {
       officialUrl: "https://www.vals.ai/benchmarks/code-migration"
     },
     cursorbench: {
-      // CursorBench 4.0(Cursor 官方):在 Cursor 自家 agent harness 上评测「来自真实 Cursor 会话的
-      // 模糊、跨文件任务」,52 条 model×推理档位配置(2026-09 起为 4.0 版任务集)。
+      // CursorBench(Cursor 官方):在 Cursor 自家 agent harness 上评测「来自真实 Cursor 会话的
+      // 模糊、跨文件任务」,约 52 条 model×推理档位配置。
       // 官方页服务端渲染 HTML 表格(Model | Score% | Cost/task | Tokens/task | Steps/task),
       // 单请求即得全表;页面散点图为模型级视图(每模型取最优档),与表格是同一批数据的两种视图。
       // 渠道:唯一官方榜(T1),无更高优先级渠道可合并。仅展示,不计入综合分与命中数
       // (口径绑定 Cursor 自家 harness,与站内其他基准的 harness/协议不可比)。
+      // ⚠ 任务集版本随上游迭代(4.0 -> 4.1 为 2026-11-18 改指令跟随题并放宽 agent 时限),
+      //   版本号由页面正文标题/meta 自动探测(见 scripts/sources/cursorbench.js 的 detectVersion),
+      //   此处的 version 仅作探测失败时的兜底默认值。
       url: "https://cursor.com/cursorbench",
       host: "cursor.com",
-      version: "4.0",
+      version: "4.1",
       officialUrl: "https://cursor.com/cursorbench"
     },
     frontiercode: {

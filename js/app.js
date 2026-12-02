@@ -2820,7 +2820,7 @@
     authDeferTable("authNl2repoTable", ["#", "模型", "厂商", "Score", "参数量", "上下文", "API 价格"], n2Rows, ["", "", "", "num", "num", "num", "num"]);
     authDeferTable("authProgrambenchTable", ["#", "模型", "Agent", "Fully Resolved", "Almost", "Raw Pass Rate"], pbRows, ["", "", "", "num bv bv-programbench", "num", "num"]);
     authDeferTable("authCodeMigrationTable", ["#", "模型", "准确率", "成本/测试", "耗时/测试"], cmRows, ["", "", "num bv bv-valscodemigration", "num", "num"]);
-    authDeferTable("authCursorbenchTable", ["#", "模型", "档位", "CursorBench 4.0", "成本/任务", "Tokens/任务", "步数/任务"], cbRows, ["", "", "", "num bv bv-cursorbench", "num", "num", "num"]);
+    authDeferTable("authCursorbenchTable", ["#", "模型", "档位", "CursorBench " + (cb.version || ""), "成本/任务", "Tokens/任务", "步数/任务"], cbRows, ["", "", "", "num bv bv-cursorbench", "num", "num", "num"]);
     // CursorBench 档位明细(52 条 model×档位):折叠区内展示,同样懒填表
     var cbCfgMs = D.cursorbenchConfigs();
     var cbCfgRows = cbCfgMs.map(function (c) {
@@ -2839,7 +2839,7 @@
       cbDetails.addEventListener("toggle", function () {
         if (!cbDetails.open || cbCfgFilled) return;
         cbCfgFilled = true;
-        fillTable("authCursorbenchCfgTable", ["源站排名", "模型", "档位", "CursorBench 4.0", "成本/任务", "Tokens/任务", "步数/任务"], cbCfgRows, ["", "", "", "num", "num", "num", "num"]);
+        fillTable("authCursorbenchCfgTable", ["源站排名", "模型", "档位", "CursorBench " + (cb.version || ""), "成本/任务", "Tokens/任务", "步数/任务"], cbCfgRows, ["", "", "", "num", "num", "num", "num"]);
       });
     }
     authDeferTable("authFrontierSweTable", ["#", "模型", "厂商", "mean@5", "best@5", "worst@5", "成本/任务", "耗时/任务"], fsweRows, ["", "", "", "num bv bv-frontierswe", "num", "num", "num", "num"]);

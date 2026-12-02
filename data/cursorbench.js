@@ -1,20 +1,20 @@
-// 数据源:CursorBench(Cursor 官方 · 编码 Agent 实测,更新于 2026-12-01)
+// 数据源:CursorBench(Cursor 官方 · 编码 Agent 实测,更新于 2026-12-02)
 // 来源:https://cursor.com/cursorbench(官方:https://cursor.com/cursorbench)
 // 字段:models[]=模型级主榜(每模型取最优档位);configs[]=源站全表 model×档位配置
-//      score=CursorBench 4.0 分(%);costUsd=平均每任务成本(USD);tokens/steps=每任务平均
+//      score=CursorBench 4.1 分(%);costUsd=平均每任务成本(USD);tokens/steps=每任务平均
 // 用途:「权威基准测试」页完整展示;仅展示,不计入综合分与命中数(harness 绑定 Cursor 自家 agent,口径不可比)。
 window.CURSORBENCH = {
   'source': 'CursorBench',
   'url': 'https://cursor.com/cursorbench',
   'officialUrl': 'https://cursor.com/cursorbench',
-  'version': '4.0',
-  'updated': '2026-12-01',
-  'refreshedAt': '2026-12-01 10:49',
+  'version': '4.1',
+  'updated': '2026-12-02',
+  'refreshedAt': '2026-12-02 08:31',
   'stats': {
     'entries': 53,
     'models': 12
   },
-  'desc': 'CursorBench 4.0(Cursor 官方):在 Cursor 自家 agent harness 上评测来自真实 Cursor 会话的模糊、跨文件任务(编辑/重构/排查/意图理解/长任务管理/设计一致性),agentic grader 判定、允许多种正确答案;分数越高越好,成本/耗时越低越优。',
+  'desc': 'CursorBench 4.1(Cursor 官方):在 Cursor 自家 agent harness 上评测来自真实 Cursor 会话的模糊、跨文件任务(编辑/重构/排查/意图理解/长任务管理/设计一致性),agentic grader 判定、允许多种正确答案;分数越高越好,成本/耗时越低越优。',
   'models': [
     {
       'model': 'Gemini 4 Neon',

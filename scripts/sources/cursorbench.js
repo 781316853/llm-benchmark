@@ -3,7 +3,7 @@
 // 数据形态:服务端渲染 HTML 表格(rank | Model(+推理档位) | Score% | Cost/task | Tokens/task | Steps/task),
 //          单请求即得全表 52 条 model×档位配置;页面散点图与折线图为「模型级」视图(每模型取最优档),
 //          与表格是同一批数据的两种视图。
-// 口径:CursorBench 4.0(2026-09 起的任务集)任务取自真实 Cursor 会话中「模糊、跨文件」的编辑/重构/
+// 口径:CursorBench 任务集取自真实 Cursor 会话中「模糊、跨文件」的编辑/重构/
 //      排查/意图理解/长任务管理/设计一致性场景;分数为 agentic grader 判定(允许多种正确答案),
 //      绑定的 harness 即 Cursor 自家 agent,故与站内其他基准的协议不可比。
 // 性质:仅展示,不计入综合分与命中数(harness 口径不可比);模型级主榜 12 条 + 该模型最优档位,
@@ -33,6 +33,25 @@ function normKey(s) {
 // 注:此处只在尾部命中「档位词表」时剥离,不改用全局子串替换(会把品牌名里的 Max 一并吃掉)。
 const EFFORT_SUFFIX = /\s+(Extra High|Extra Low|Minimal|Max|High|Medium|Low)$/;
 
+// 从 CursorBench 页面探测当前任务集版本号。
+// 依据(2026-12 实测):页面正文标题为 "CursorBench 4.1",meta description 为
+// "Compare CursorBench 4.1 results..."。Changelog 里另有历史版本号(4.0/3.2/3.1/3.0),
+// 故不能全页搜"最大的数字" —— 只认正文标题与 meta 这两处,谁先命中用谁。
+// 解析失败返回 null,调用方回退配置值,绝不臆造版本号。
+function detectVersion(html) {
+  const s = String(html || "");
+  // 1) 正文标题(去标签后首次出现的 "CursorBench X.Y")
+  const text = s.replace(/<script[\s\S]*?<\/script>/gi, " ")
+                .replace(/<style[\s\S]*?<\/style>/gi, " ")
+                .replace(/<[^>]+>/g, " ");
+  const m1 = text.match(/CursorBench\s+v?(\d+(?:\.\d+)?)/i);
+  if (m1) return m1[1];
+  // 2) meta description
+  const m2 = s.match(/content="Compare\s+CursorBench\s+v?(\d+(?:\.\d+)?)\s+results/i);
+  if (m2) return m2[1];
+  return null;
+}
+
 // 解析官方表格:rank | Model(+档位) | Score% | Cost/task | Tokens/task | Steps/task
 // 注意:源站桌面端与移动端各渲染一份**完全相同的表格**,故按行内容去重(否则条数翻倍)。
 function parseRows(raw) {
@@ -57,7 +76,7 @@ function parseRows(raw) {
       rank: rank,
       model: name,
       effort: effort,
-      score: score,                 // CursorBench 4.0 分(%)
+      score: score,                 // CursorBench 分(%)
       costUsd: num(cells[3]),       // 平均每任务成本(美元,按各模型公布的分项 token 单价折算)
       tokens: num(cells[4]),        // 平均每任务 tokens
       steps: num(cells[5]),         // 平均每任务步数
@@ -73,12 +92,25 @@ class CursorBenchSource extends BaseSource {
       id: "cursorbench", name: "CursorBench", type: "html",
       url: CONFIG.sources.cursorbench.url, host: CONFIG.sources.cursorbench.host,
       officialUrl: CONFIG.sources.cursorbench.officialUrl,
+      // version 仅作页面探测失败时的兜底默认值(实际以 detectVersion 探测为准)
+      version: CONFIG.sources.cursorbench.version,
       outFile: "cursorbench.js", windowVar: "CURSORBENCH"
     });
   }
   parse(raw) {
     const configs = parseRows(raw);
     if (!configs.length) throw new Error("未解析到任何 CursorBench 行");
+    // 自动探测任务集版本号:命中则覆盖配置(配置值退化为兜底默认),未命中沿用配置并打日志
+    const detected = detectVersion(raw);
+    let ver = this.cfg.version;
+    if (detected) {
+      if (detected !== this.cfg.version) {
+        console.log("  [版本] 探测到 CursorBench 已从 " + this.cfg.version + " 变为 " + detected + ",本次按 " + detected + " 记录");
+      }
+      ver = detected;
+    } else {
+      console.log("  [版本] 未能从页面探测到 CursorBench 版本号,沿用配置值 " + this.cfg.version);
+    }
     // 模型级主榜:每模型取分数最高的配置(与源站散点图/折线图的模型级视图同口径);
     // 同分时保留源站排名更靠前者(严格大于才替换)
     const map = {};
@@ -101,7 +133,7 @@ class CursorBenchSource extends BaseSource {
     });
     models.sort(function (a, b) { return b.score - a.score || (a.costUsd || 0) - (b.costUsd || 0); });
     models.forEach(function (m, i) { m.rank = i + 1; });
-    return { version: CONFIG.sources.cursorbench.version, models: models, configs: configs };
+    return { version: ver, models: models, configs: configs };
   }
   toStandard(parsed) {
     return normalizer.fromArray(this.cfg.id, parsed.models, function (m, idx) {
