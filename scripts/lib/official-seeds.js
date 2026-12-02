@@ -33,7 +33,7 @@ const MS_BLOG_URL = "https://www.kimi.com/en/blog/kimi-k3-1-pro";
 const MS_CAVEAT = "Kimi 官方博客自测(K3.1 Pro,2026-10-24);官方标注 reasoning effort=max、temperature=1.0、top-p=0.95,TB 4.0 用 Claude Code 框架,与基准官方实测榜不保证可比";
 // 同页 BenchCAD(1,000-file subset,带工具/不带工具 Voxel IoU 92.7/72.8)与站内 BenchCAD
 // Vision2Code(全量 17,900 程序,64³ 体素 IoU×exec% 的 total)口径不同,不转录;
-// ProgramBench 只给了 Almost 口径(binary ≥95%)31.5、没给 Fully Resolved 主指标,故不入主表;
+// ProgramBench 只给了 Almost 口径(binary ≥95%)31.5;站点主指标已统一为 Almost,收录于下方 programbench 种子;
 // Agents' Last Exam 是官方 v1.1 的 122 题子集(站内为 1500+ 题版本)、OSWorld 是 V2.1 且用 Kimi Agent
 // harness(站内为 2.0/steel.dev)、APEX-Agents 与站内 APEX-1、Automation Bench-AA 与站内 Zapier
 // AutomationBench 均非同一榜单,口径不可比;Kimi Code Bench、Internal Finance、Hallu Bench、
@@ -123,20 +123,17 @@ const SEEDS = {
     // Anthropic 官方发布自测 74.6(highest-available effort;harness 未标注,与官方实测榜不保证可比)。
     { name: "Claude Fable 5.2", score: 74.6, date: "2026-11-10", src: "anthropic-official", note: ANTHROPIC_CAVEAT, sourceUrl: ANTHROPIC_RELEASE_URL }
   ],
-  // ProgramBench:博客只报 binary/Almost(≥95%)31.5,未给 Fully Resolved 主指标 → 只补一行 Almost,
-  // score 留空(前端 Fully Resolved 显示「—」),不参与主指标排序。
+  // ProgramBench:主指标已统一为 Almost resolved(≥95%),这里只收录厂商官方明确标注 Almost 的发布值,
+  // 只补官方榜/ datalearner 缺失的模型;未标注 Almost 的图表数字一律不转录(避免与主口径混排)。
   programbench: [
     { name: "Kimi K3.1 Pro", almost: 31.5, agent: "Claude Code", effort: "max", src: "moonshot-official",
-      note: "Kimi 官方博客 ProgramBench binary score(Almost,≥95%)31.5;未公布 Fully Resolved", sourceUrl: MS_BLOG_URL },
-    // 腾讯混元 Hy4 正式版官方只报 Almost(binary ≥95%)30.0,未公布 Fully Resolved。
+      note: "Kimi 官方博客 ProgramBench binary score(Almost,≥95%)31.5", sourceUrl: MS_BLOG_URL },
+    // 腾讯混元 Hy4 正式版官方只报 Almost(binary ≥95%)30.0。
     { name: "Hy4", almost: 30.0, src: "tencent-official",
-      note: "腾讯混元 Hy4 官方发布 ProgramBench Almost(≥95%)30.0;未公布 Fully Resolved", sourceUrl: HY4_URL },
-    // Qwen4-Max 官方图给出 ProgramBench 31.5(与竞品同图,未标 Almost,按主指标 Fully Resolved 转录)。
-    { name: "Qwen4-Max", score: 31.5, src: "qwen-official",
-      note: "Qwen 官方发布 ProgramBench 31.5,2026-11-16;官方图未标 Almost,按主指标转录,与官方实测榜不保证可比", sourceUrl: QWEN4MAX_URL },
-    // 腾讯混元 Hy4 flash 官方只报 Almost(almost solved)16.0,未公布 Fully Resolved。
+      note: "腾讯混元 Hy4 官方发布 ProgramBench Almost(≥95%)30.0", sourceUrl: HY4_URL },
+    // 腾讯混元 Hy4 flash 官方只报 Almost(almost solved)16.0。
     { name: "Hy4 flash", almost: 16.0, src: "tencent-official",
-      note: "腾讯混元 Hy4 flash 官方发布 ProgramBench Almost 16.0;未公布 Fully Resolved", sourceUrl: HY4FLASH_URL }
+      note: "腾讯混元 Hy4 flash 官方发布 ProgramBench Almost 16.0", sourceUrl: HY4FLASH_URL }
   ],
   // NL2Repo-Bench:官方 datalearner/llm-stats 已收录 Flash,通常命中「已存在跳过」;此条为前向兜底。
   nl2repo: [

@@ -2660,17 +2660,15 @@
     var pbMs = D.programbench();
     var pbMixed = mixedSrc(pbMs);
     var pbRows = pbMs.map(function (m, i) {
-      // 显示名用 canon.id:vals 镜像的 slug 转名(如 "Claude Fable 5 1")经别名归一后回显规范名
+      // 显示名用 canon.id:镜像 slug 经别名归一后回显规范名
       return '<tr><td class="rank">' + (m.score != null ? i + 1 : "—") + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) +
         (m.effort ? ' <span class="cell-cost">' + esc(m.effort) + '</span>' : "") + (pbMixed ? srcBadge(m.src) : "") + '</td>' +
-        '<td>' + esc(m.agent || "—") + '</td><td class="num">' + (m.score != null ? bvSpan("programbench", m.score + '%') : "—") + '</td>' +
-        '<td class="num">' + (m.almost != null ? m.almost + '%' : "—") + '</td>' +
-        '<td class="num">' + (m.rawPassRate != null ? m.rawPassRate + '%' : "—") + '</td></tr>';
+        '<td>' + esc(m.agent || "—") + '</td><td class="num">' + (m.score != null ? bvSpan("programbench", m.score + '%') : "—") + '</td></tr>';
     });
     html += authSectionHtml("ProgramBench", "cleanroom 程序重建 · 仅展示", pb.officialUrl || pb.url,
       '<div class="table-wrap"><table id="authProgrambenchTable" class="data-table"></table></div>',
-      '来源:' + esc(pb.url || "") + '(官方:' + esc(pb.officialUrl || "") + ',Meta Superintelligence Labs · Stanford · Harvard)· 补充镜像 vals.ai · 双源按模型合并取最高 · 更新 ' + esc(pb.updated || "") +
-      ' · 仅给编译后二进制与文档,智能体从零重建 200 个真实开源项目并复现原程序行为(行为级隐藏测试,不联网、禁止反编译);Fully Resolved 为主指标,Almost(≥95% 行为测试通过)与 Raw Pass Rate(vals 镜像)为辅助,均越高越好。本榜仅展示,不计入综合分与命中数(主指标整体 0-7 分,区分度极低)。');
+      '来源:' + esc(pb.url || "") + '(官方:' + esc(pb.officialUrl || "") + ',Meta Superintelligence Labs · Stanford · Harvard)· 补充:官方扩展页 programbench.com/extended/ 与 datalearner Almost 协议(仅补官方榜未收录模型)· 更新 ' + esc(pb.updated || "") +
+      ' · 仅给编译后二进制与文档,智能体从零重建 200 个真实开源项目并复现原程序行为(行为级隐藏测试,不联网、禁止反编译);主指标 Almost resolved(单个任务 ≥95% 隐藏行为测试通过即计入,取分任务通过率),越高越好。本榜仅展示,不计入综合分与命中数。');
     // 11b) Code Migration(Vals AI · 跨语言程序重写)
     var cm = S.vals_codemigration || {};
     var cmMs = D.valscodemigration();
@@ -2818,7 +2816,7 @@
     authDeferTable("authFrontierMathTable", ["#", "模型", "厂商", "FrontierMath v2", "上下文"], fmv2Rows, ["", "", "", "num bv bv-frontiermath", "num"]);
     authDeferTable("authCritptTable", ["#", "模型", "厂商", "CritPt", "上下文"], cpRows, ["", "", "", "num bv bv-critpt", "num"]);
     authDeferTable("authNl2repoTable", ["#", "模型", "厂商", "Score", "参数量", "上下文", "API 价格"], n2Rows, ["", "", "", "num", "num", "num", "num"]);
-    authDeferTable("authProgrambenchTable", ["#", "模型", "Agent", "Fully Resolved", "Almost", "Raw Pass Rate"], pbRows, ["", "", "", "num bv bv-programbench", "num", "num"]);
+    authDeferTable("authProgrambenchTable", ["#", "模型", "Agent", "Almost (≥95%)"], pbRows, ["", "", "", "num bv bv-programbench"]);
     authDeferTable("authCodeMigrationTable", ["#", "模型", "准确率", "成本/测试", "耗时/测试"], cmRows, ["", "", "num bv bv-valscodemigration", "num", "num"]);
     authDeferTable("authCursorbenchTable", ["#", "模型", "档位", "CursorBench " + (cb.version || ""), "成本/任务", "Tokens/任务", "步数/任务"], cbRows, ["", "", "", "num bv bv-cursorbench", "num", "num", "num"]);
     // CursorBench 档位明细(52 条 model×档位):折叠区内展示,同样懒填表
@@ -4128,7 +4126,7 @@
     benchcad: { src: "data/benchcad.js?v=20260912a", global: "BENCHCAD" },
     apex: { src: "data/apex.js?v=20261017a", global: "APEX" },
     nl2repo: { src: "data/nl2repo.js?v=20261017a", global: "NL2REPO" },
-    programbench: { src: "data/programbench.js?v=20261116b", global: "PROGRAMBENCH" },
+    programbench: { src: "data/programbench.js?v=20261202a", global: "PROGRAMBENCH" },
     cursorbench: { src: "data/cursorbench.js?v=20260923a", global: "CURSORBENCH" },
     frontiercode: { src: "data/frontiercode.js?v=20261120a", global: "FRONTIERCODE" },
     frontiercodeV11: { src: "data/frontiercode_v11.js?v=20261120a", global: "FRONTIERCODE_V11" },

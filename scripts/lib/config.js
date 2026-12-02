@@ -356,16 +356,18 @@ module.exports = {
     },
     programbench: {
       // ProgramBench(cleanroom 程序重建·编码 Agent,200 任务):官方 programbench.com 服务端渲染
-      // HTML 表格(rank/model(+effort)/agent/Resolved%/Almost%);vals.ai 为补充镜像源
-      // (45 模型,含 Raw Pass Rate / Almost / Fully 三指标),由 scripts/sources/programbench.js 双源合并取最高。
+      // HTML 表格(rank/model(+effort)/agent/Resolved%/Almost%/Cost/Samples);主指标只收 Almost,
+      // Fully Resolved 与 Raw Pass Rate 不再入库(区分度低/口径混杂)。官方扩展页同榜兜底。
       url: "https://programbench.com/",
+      extendedUrl: "https://programbench.com/extended/",
       host: "programbench.com",
       officialUrl: "https://programbench.com/"
     },
-    programbench_vals: {
-      // ProgramBench 补充源:vals.ai 镜像(Astro 服务端渲染 props 内嵌 benchmarkView JSON)。
-      url: "https://www.vals.ai/benchmarks/programbench",
-      host: "www.vals.ai"
+    programbench_datalearner: {
+      // ProgramBench 补充源(T2):datalearner 详情接口的 Almost resolved 协议
+      // (results[].evalResult 即 Almost %,含厂商官方发布成绩转录);只补官方榜缺失模型。
+      url: "https://www.datalearner.com/api/get-benchmark-detail/programbench?protocolCode=programbench-almost-resolved",
+      host: "www.datalearner.com", src: "datalearner"
     },
     vals_vibe_code: {
       // Vibe Code Bench v1.1(Vals AI):从零构建 Web 应用的真实编码 Agent 实测,每份规格配
@@ -548,7 +550,6 @@ module.exports = {
       // Vercel 会按 TLS 指纹做机器人挑战(Node 原生请求 429、curl 放行),该 UA 供 curl 请求头使用
       userAgent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
       slugs: {
-        programbench: "programbench",
         deepswe_v11: "deepswe-1.1",
         deepswe_v10: "deepswe-1.0",
         tbench: "terminal-bench-4.0",
@@ -577,7 +578,7 @@ module.exports = {
       //     (统一无工具闭卷),2026-11-15 起已计入综合分与命中数,但仍与编码基准原生量纲不可比;
       //   nl2repo 自 2026-09-19 起不再计入综合分与命中数(改为「权威基准测试」页仅展示),
       //     但独立量纲且整体偏低(0-75),仍保持排除;
-      //   programbench 仅展示,主指标 Fully Resolved 整体 0-7 分,与主基准混算会产生假告警;
+      //   programbench 仅展示,主指标 Almost(≥95%)整体 0-70 分,与主基准混算会产生假告警;
       //   cursorbench/frontiercode 同样仅展示:前者口径绑定 Cursor 自家 agent harness
       //     (模型级头名约 58 分、配置级 52 条),后者分数为 mergeability 端到端质量分(0-100 但整体偏低),
       //     均与主基准的原生量纲不可比;
