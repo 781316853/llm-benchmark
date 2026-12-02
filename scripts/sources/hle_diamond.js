@@ -3,7 +3,9 @@
 // 补充源(2026-12-02 起,只补缺不覆盖):
 //   1) datalearner HLE-Diamond 详情 API —— 同题集、全档位(max/xhigh/high/medium/low/thinking),
 //      带 evidence 与发布日期,转录自发布方成绩(T2);
-//   2) BenchLeader 的 AA 复测榜页 —— 服务端只渲染前 60 个配置,按模型取最高档(T3 AA 复测口径)。
+//   2) BenchLeader 的 AA 复测榜页 —— RSC payload 内含全量 201 个配置(119 个模型),
+//      页面表格只渲染前 60 行、翻页是前端状态而非请求;取每模型最高档,并只保留已登记 canon 的模型
+//      (未登记的多为榜单独有小模型,补进来也进不了总览矩阵),口径为 AA 自家 harness 复测(T3)。
 // 为何要补:主源只收录 25 个模型,缺的是 Grok 4.6 / DeepSeek V4.1 Flash 系列 / Qwen4-Max /
 //   Tencent Hy4 / Step 5 / GPT-5.5 等头部模型,总览矩阵该列曾大面积「—」。
 // 口径纪律:主源是 high reasoning,补充条目档位可能是 max/xhigh/thinking —— 故合并**只做补缺**,
@@ -21,8 +23,91 @@ const transport = require("../lib/transport");
 const CONFIG = require("../lib/config");
 const { parseBenchlmBoard } = require("../lib/parseBenchlmBoard");
 const { createTierMerger } = require("../lib/mergeByTier");
+const { keyCandidates, MODEL_MAP } = require("../lib/model-map");
 
 const EFFORT_WORDS = /^(max|xhigh|high|medium|low|none|minimal|thinking)$/i;
+
+// 已登记模型键集合(models.js + models-auto.js):用于「只补能进矩阵的模型」。
+// 甲案(2026-12-02 定)只补已登记 canon 的模型 —— 未登记的多是榜单独有的小模型
+// (Nemotron 3 Nano 4B / Granite 4.2 3B 之类),补进来只会在表里形成永远进不了矩阵的孤立行。
+let KNOWN_KEYS = null;
+function knownKeys() {
+  if (KNOWN_KEYS) return KNOWN_KEYS;
+  KNOWN_KEYS = new Set();
+  ((MODEL_MAP() || {}).canonical || []).forEach(function (c) {
+    [c.id].concat(c.aliases || []).forEach(function (raw) {
+      keyCandidates(raw).forEach(function (k) { if (k) KNOWN_KEYS.add(k); });
+    });
+  });
+  return KNOWN_KEYS;
+}
+function isKnownModel(name) {
+  if (!name) return false;
+  const keys = keyCandidates(name);
+  for (let i = 0; i < keys.length; i++) { if (keys[i] && knownKeys().has(keys[i])) return true; }
+  return false;
+}
+
+// BenchLeader 的 AA 榜页:RSC payload(self.__next_f)里嵌着**全部** 201 个配置,
+// 页面表格只渲染前 60 行、「Show 100 more」只是前端 visibleCount +100(不是请求)。
+// 这里把 rows 数组整段取出,每模型取最高档 —— 119 个模型一次 HTTP 拿全,无需浏览器。
+function rscPayload(html) {
+  const parts = [];
+  const re = /self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)/g;
+  let m;
+  while ((m = re.exec(html)) !== null) {
+    try { parts.push(JSON.parse(m[1])); } catch (e) { /* 跳过无法解析的片段 */ }
+  }
+  return parts.join("");
+}
+
+// 从 RSC 文本里取出 "rows":[...] 的完整数组(括号扫描,跳过字符串内的括号)
+function pickRowsArray(rsc) {
+  const key = '"rows":[';
+  const i = rsc.indexOf(key);
+  if (i < 0) return null;
+  const start = i + key.length - 1;
+  let depth = 0, inStr = false, esc = false;
+  for (let j = start; j < rsc.length; j++) {
+    const ch = rsc[j];
+    if (inStr) {
+      if (esc) esc = false;
+      else if (ch === "\\") esc = true;
+      else if (ch === "\"") inStr = false;
+      continue;
+    }
+    if (ch === "\"") { inStr = true; continue; }
+    if (ch === "[") depth++;
+    else if (ch === "]") { depth--; if (depth === 0) return rsc.slice(start, j + 1); }
+  }
+  return null;
+}
+
+function parseBenchleaderRsc(html) {
+  const arrText = pickRowsArray(rscPayload(html));
+  if (!arrText) return [];
+  let rows;
+  try { rows = JSON.parse(arrText); }
+  catch (e) { throw new Error("RSC rows 解析失败:" + e.message); }
+  if (!Array.isArray(rows) || !rows.length) return [];
+  const byModel = {};
+  rows.forEach(function (r) {
+    if (!r || !r.name || typeof r.value !== "number") return;
+    const k = String(r.modelId || r.name).toLowerCase();
+    if (!byModel[k] || r.value > byModel[k].value) byModel[k] = r;
+  });
+  return Object.keys(byModel).map(function (k) {
+    const r = byModel[k];
+    return {
+      model: r.name,
+      score: r.value,
+      effort: r.effort || null,
+      org: r.developer || null,
+      date: (r.extras && r.extras.Published) || null,
+      harness: "No tools"
+    };
+  });
+}
 
 // datalearner 详情 API → 统一记录(每模型取最高档;只要无工具口径,有工具的分数不可比)
 function parseDatalearner(text) {
@@ -125,8 +210,16 @@ class HleDiamond extends BaseSource {
       catch (e) { console.log("  [HLE-Diamond] datalearner 解析失败,本次跳过:" + e.message); }
     }
     if (raw.supp && raw.supp.aa) {
-      try { aaRows = parseBenchleaderAA(raw.supp.aa); }
-      catch (e) { console.log("  [HLE-Diamond] AA 榜解析失败,本次跳过:" + e.message); }
+      try { aaRows = parseBenchleaderRsc(raw.supp.aa); }
+      catch (e) { console.log("  [HLE-Diamond] AA RSC 解析失败,退回表格前 60 配置:" + e.message); }
+      if (!aaRows.length) {
+        try { aaRows = parseBenchleaderAA(raw.supp.aa); }
+        catch (e) { console.log("  [HLE-Diamond] AA 表格解析失败,本次跳过:" + e.message); }
+      }
+      // 甲案(2026-12-02):只保留已登记 canon 的模型 —— 未登记的补进来也进不了矩阵
+      const before = aaRows.length;
+      aaRows = aaRows.filter(function (m) { return isKnownModel(m.model); });
+      console.log("  [HLE-Diamond] AA 解析 " + before + " 个模型,其中已登记 " + aaRows.length + " 个");
     }
     // 主源先入库;两个补充源 fillOnly —— 只补主源缺失的模型,已收录的一律不动
     const merger = createTierMerger();
@@ -186,7 +279,7 @@ class HleDiamond extends BaseSource {
     const header =
       "// 数据源:HLE-Diamond(Humanity's Last Exam 1,000 题精炼子集,更新于 " + T + ")\n" +
       "// 主源:" + c.url + "(内嵌 __NEXT_DATA__ 全量榜,无工具 · high reasoning)· " + c.officialUrl + "(题集发布博文)\n" +
-      "// 补充源(只补缺不覆盖):" + c.supp.datalearnerUrl + "(T2 转录,全档位) · " + c.supp.aaUrl + "(T3 AA 复测,前 60 配置)\n" +
+      "// 补充源(只补缺不覆盖):" + c.supp.datalearnerUrl + "(T2 转录,全档位) · " + c.supp.aaUrl + "(T3 AA 复测,RSC 全量 201 配置,只取已登记模型)\n" +
       "// " + CONFIG.channelPolicy + "\n" +
       "// 口径:1,000 题(500 推理 + 500 知识),无工具;与 2500 题全量 HLE 不是同一题集,两者分数不可直接比较。\n" +
       "// 合并纪律:主源为 high reasoning,补充条目档位可能为 max/xhigh/thinking,故只补缺、不覆盖已收录分数,\n" +

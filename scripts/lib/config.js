@@ -286,8 +286,9 @@ module.exports = {
         // datalearner HLE-Diamond 详情 API:同题集、全档位(max/xhigh/high/medium/low/thinking),
         // 带 evidence 与发布日期;转录自发布方成绩(T2)。
         datalearnerUrl: "https://www.datalearner.com/api/get-benchmark-detail/hle-diamond",
-        // BenchLeader 的 AA 复测榜页:服务端只渲染前 60 个配置(按模型取最高档),
-        // 口径为 Artificial Analysis 自家 harness 的复测分(T3);只作最后补缺。
+        // BenchLeader 的 AA 复测榜页:页面表格只渲染前 60 行,但 RSC payload 里嵌着全量
+        // 201 个配置(119 个模型);「Show 100 more」是前端 visibleCount 展开,不是请求。
+        // 本源解析 RSC 取全量、每模型取最高档,并只保留已登记 canon 的模型(甲案)。
         aaUrl: "https://www.benchleader.com/benchmarks/aa_hle_diamond"
       }
     },
