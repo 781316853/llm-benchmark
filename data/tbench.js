@@ -8,7 +8,7 @@
 //          score=解决率(%);ci=95% 置信区间;date=模型发布日期;tokens=总 tokens;cost=总成本($);
 //          ver=该条目所属榜单版本(official 条目随官方榜自动更新;datalearner/种子/聚合补缺固定 4.0 口径);
 //          src=数据来源渠道(official=官方榜;datalearner=厂商官方发布补充条目;qwen-official/deepseek-official/tencent-official=厂商官方发布自测分种子,官方榜未收录,无 ci/cost;aireleasetracker=第三方聚合补缺)
-// 版本构成:v4.1:68 / v4.0:42(顶栏 version 为官方榜版本;补充源沿用其自身口径版本)
+// 版本构成:v4.1:68 / v4.0:41(顶栏 version 为官方榜版本;补充源沿用其自身口径版本)
 // 用途:计入总览页综合分(「榜单基准」组,权重 11%)与命中数;「权威基准测试」页完整展示 agent×model 条目。
 window.TBENCH = {
   'source': 'Terminal-Bench',
@@ -16,13 +16,13 @@ window.TBENCH = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '4.1',
   'updated': '2026-12-02',
-  'refreshedAt': '2026-12-02 08:11',
+  'refreshedAt': '2026-12-02 11:16',
   'stats': {
     'tasks': 66,
-    'entries': 110,
+    'entries': 109,
     'byVersion': {
       '4.1': 68,
-      '4.0': 42
+      '4.0': 41
     }
   },
   'desc': 'Terminal-Bench 4.1:在真实命令行环境中评测编码 Agent(66 个任务,校准了时间/CPU/内存资源并移除饱和任务),按 agent×model 组合计分,解决率越高越好。',
@@ -1442,19 +1442,6 @@ window.TBENCH = {
       'tokens': null,
       'cost': null,
       'src': 'datalearner',
-      'ver': '4.0'
-    },
-    {
-      'rank': null,
-      'model': 'Claude Haiku 4.5',
-      'agent': null,
-      'effort': null,
-      'score': 0,
-      'ci': null,
-      'date': null,
-      'tokens': null,
-      'cost': null,
-      'src': 'aireleasetracker',
       'ver': '4.0'
     }
   ]

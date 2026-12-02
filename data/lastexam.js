@@ -1,4 +1,4 @@
-// 数据源:Agents' Last Exam v1.1(UC Berkeley RDI 真实专业工作流评测,更新于 2026-12-01)
+// 数据源:Agents' Last Exam v1.1(UC Berkeley RDI 真实专业工作流评测,更新于 2026-12-02)
 // 主渠道:https://agents-last-exam.org/api/demo/leaderboard/v1.1(官方 API,T1;榜单页:https://agents-last-exam.org/leaderboard)
 // 补充:https://www.datalearner.com/benchmarks/agents-last-exam-v1-1(厂商官方发布 T2,只补缺)
 // 补充:https://llm-stats.com/benchmarks/agents-last-exam(llm-stats 聚合 T3,只补缺)
@@ -13,14 +13,14 @@ window.LASTEXAM = {
   'url': 'https://agents-last-exam.org/leaderboard',
   'officialUrl': 'https://agents-last-exam.org/leaderboard',
   'version': 'v1.1',
-  'updated': '2026-12-01',
-  'refreshedAt': '2026-12-01 10:49',
+  'updated': '2026-12-02',
+  'refreshedAt': '2026-12-02 11:16',
   'stats': {
     'tasks': 122,
     'entries': 39,
     'channels': {
       'official': 19,
-      'datalearner': 21,
+      'datalearner': 22,
       'llmStats': 33
     }
   },
@@ -36,8 +36,9 @@ window.LASTEXAM = {
       'effort': 'xhigh',
       'tasks': 122,
       'costUsd': 3.05,
-      'date': null,
+      'date': '2026-11-17',
       'src': 'official',
+      'license': '不开源',
       'size': '—',
       'context': '1.1M',
       'cost': '$ 8.00 / $ 40.00',

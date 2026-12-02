@@ -5,14 +5,14 @@
 //   tools[].items[] 与 multi[] = key(译文缓存键)/text(源文本)/date/version/url;
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
-  'updated': '2026-12-01',
-  'refreshedAt': '2026-12-01 10:49',
+  'updated': '2026-12-02',
+  'refreshedAt': '2026-12-02 11:16',
   'stats': {
-    'months': 21,
-    'afterToolDedupe': 3552,
-    'afterMerge': 3534,
-    'needsZh': 2074,
-    'translated': 2074,
+    'months': 22,
+    'afterToolDedupe': 3586,
+    'afterMerge': 3568,
+    'needsZh': 2085,
+    'translated': 2085,
     'untranslated': 0
   },
   'zh': {
@@ -206,6 +206,7 @@ window.CHANGELOG_MONTHLY = {
     '23be2910-65': '在 /effort 中新增 s，仅更改当前会话的 effort，与 /model 一致',
     '2406c764-84': '新增 /team-onboarding 命令，可根据本地 Claude Code 使用情况生成团队成员上手指南',
     '2436f9a2-92': '终端UI和codex exec显示凭据刷新进度，包括Amazon Bedrock重新身份验证',
+    '2458d245-116': '受支持的同步命令和 MCP 工具钩子可以将 onFailure 设置为 block 。PreToolUse 检查失败后，工具将无法运行。( )',
     '2470af4a-34': '增加 Trinity 模型系统提示支持',
     '24877f5d-102': '现在可以直接列出和读取远程插件市场，详情查询更可靠，结果页也更大',
     '249f7590-86': '为 /stats 命令增加日期范围筛选，按 r 可在最近 7 天、最近 30 天和全部时间之间切换',
@@ -261,6 +262,7 @@ window.CHANGELOG_MONTHLY = {
     '2a4d9fd8-127': '将实验图像和决策生成API添加到插件和sdk ，允许图像生成或决策模型（例如typesafe、clef等）工作流程',
     '2a5f832c-23': '新增 Linux ARM64 构建',
     '2a700d88-34': '为应用增加全局配置支持',
+    '2ac4397e-133': 'Terminal Markdown 现在可以在 Mermaid 流程图箭头上呈现多行标签，在显示公式中呈现带标签的下大括号，并在单个字符上方呈现 \\widetilde。（ 、 、 ）',
     '2afde679-72': '避免并发安装 Bun 包导致损坏或冲突',
     '2b2803f8-114': '新增数字小键盘支持，可在 Claude 的提问中选择选项（此前仅支持 QWERTY 上方的数字行）',
     '2b28bb9c-170': '生成视频：当已连接的提供商拥有视频模型时，代理可以使用 generate_video 生成视频。在视频渲染期间，它会持续工作，并在文件准备就绪后将其保存到您的工作区中。',
@@ -279,6 +281,7 @@ window.CHANGELOG_MONTHLY = {
     '2c4851fc-56': '从/experimental选择macOS或Windows系统代理设置',
     '2c53161b-139': '向网关提示标头添加了x-claude-code-prompt-id ，以便LLM网关可以对服务于一个用户提示的请求进行分组；选择加入CLAUDE_CODE_GATEWAY_HINT_HEADERS = 1',
     '2c620e08-40': '支持通过 well-known RFC 从 URL 发现技能',
+    '2c671238-132': '添加了放置位置：“full”和Client autoFocus，因此在您按Esc之前，模组的窗格可以全屏模式填充终端，其Client从一开始就接收按键输入',
     '2c85e4b8-289': 'GPT-6.2提示缓存：GPT-6.2模型不会缓存“回复”指令字段中发送的系统提示，因此每个步骤都会将其重新计费为未缓存输入。OpenCode 现在会在每个“回复”路由上将其作为首个开发者消息发送，包括 OpenAI（API 密钥和 ChatGPT 登录）、GitHub Copilot、Zen、Azure 和 OpenRouter，因此从第二步开始就会被缓存。',
     '2c91ab3c-130': '默认新增操作系统 CA 证书存储信任，因此企业 TLS 代理无需额外配置即可工作（设置 CLAUDE_CODE_CERT_STORE=bundled 可仅使用捆绑 CA）',
     '2cb2bdf0-89': '新增 CLAUDE_CODE_DISABLE_CRON 环境变量，可在会话中途立即停止已计划的 cron 任务',
@@ -416,6 +419,7 @@ window.CHANGELOG_MONTHLY = {
     '3a0fb87e-29': '新增 Dockerfile 语言服务器',
     '3a10b9dc-123': 'TUI 的 Markdown 现在通过 OSC 8 元数据保持网页链接可点击，空间局促的表格会切换为可读的键/值记录且不丢失链接目标',
     '3a2cdd84-121': '新增永久删除会话功能，可通过 codex delete、/delete 和 app-server thread/delete 使用，带确认保护并会清理子智能体',
+    '3a3025e7-138': '当列表包含超过 25 个模型时，在 /model 中添加了搜索框，可匹配名称和模型 ID；按 ↓ 可使用 s 和数字键（anthropics/claude-code (anthropics/claude-code',
     '3a6b0c10-110': '新增更丰富的扩展和 hook 上下文，包括扩展工具的对话历史和 hook 输入中的子智能体身份',
     '3a7ddee0-86': '从模型选择器中选择GPT-6 Sol或GPT-6 Luna。速率限制开关提示现在建议使用GPT-6 Luna',
     '3a82a5f0-46': '添加 debug agent 子命令，可隔离测试代理',
@@ -759,6 +763,7 @@ window.CHANGELOG_MONTHLY = {
     '6053e60c-119': '新增对 type: \'http\' 的 WorktreeCreate 钩子支持 — 在响应 JSON 中通过 hookSpecificOutput.worktreePath 返回已创建的工作树路径',
     '605a2b80-134': '通过在 macOS 和 Linux 上启用云连接，您可以发送图像、选择模型和推理工作量，以及从终端存档或恢复云对话。（ 、 、 、 ）',
     '606288a4-200': '新增对 GitLab 令牌系列的密钥脱敏（glrt-、gloas-、glptt-、glagent-、glimt-、glsoat-、glcbt-、glft-、glffct-），并对可路由的 glpat-/gldt- 令牌完全脱敏；glab CLI 配置存储获得与 gh 相同的沙箱和凭据路径保护',
+    '607b94a4-102': 'Codex 默认共享 MCP 连接，并支持需要将初始化作为其第一项请求的旧版本地服务器。（ ）',
     '6083f04-211': '新增 CLAUDE_CODE_ACCOUNT_UUID、CLAUDE_CODE_USER_EMAIL 和 CLAUDE_CODE_ORGANIZATION_UUID 环境变量，使 SDK 调用方可同步提供账号信息，消除早期遥测事件缺少账号元数据的竞态条件',
     '6091b70-46': '将文件图标资源从桌面端迁移到 UI 包',
     '60b40e0a-124': '默认启用 TUI 工作区，在主对话旁边提供可搜索的文档预览、图片预览和子 Agent转录。（、、、、）',
@@ -850,6 +855,7 @@ window.CHANGELOG_MONTHLY = {
     '69e80390-24': '新增 Kilo 作为原生提供方',
     '69e8d26c-27': '不再隐藏 write 工具的输出',
     '6a2c13d4-97': '打包的 Codex 构建可在受支持的 macOS 和 Linux 目标上发现并使用内置的修补版 zsh 助手',
+    '6a3cb700-108': '为 /code-review 添加了文件夹级 REVIEW.md 支持：本地评审也会遵循已提交更改上方文件夹中的 REVIEW.md 文件',
     '6a5996b4-239': '新增沙箱凭据掩码选项：针对结构化环境值的 extract 和 onExtractNoMatch，支持 JWT 感知掩码的 decode: \'jwt\' 与 maskClaims，以及用于 AWS SigV4 重新签名的 awsPairs/sigv4；这些需要 network.tlsTerminate，且仅从用户、托管或 --settings 设置中生效',
     '6a77e420-71': '在支持的Mac上为本地TUI会话中的MCP请求添加了Touch ID验证',
     '6a7bb30-31': '添加按项目覆盖 MCP 配置',
@@ -1348,6 +1354,7 @@ window.CHANGELOG_MONTHLY = {
     'a45a0d64-32': '新增单目标插件入口点',
     'a482480-49': '使用 --prompt CLI 标志时提示会自动提交',
     'a486e568-120': '在 strictKnownMarketplaces 中新增 pathPattern，可对文件或目录市场来源进行正则匹配，与 hostPattern 限制并存',
+    'a4925a98-75': '在 /config 中添加了“自动压缩”窗口行，用于查看和更改 /autocompact 设置的大小',
     'a4953280-78': '当多个权限请求堆叠时，向权限提示添加了计数，例如“2 of 5”',
     'a4aec1b4-62': '为自定义问题 API 主机暴露可复用的 question 处理器工厂',
     'a4c2bc94-75': '默认情况下，为支持的模型启用了会话期间的推理工作量更改',
@@ -1494,6 +1501,7 @@ window.CHANGELOG_MONTHLY = {
     'b70d48c-74': '新增 web 命令，启动无头 opencode 服务器并打开 Web 界面',
     'b734360c-93': '在 claude_code.llm_request OpenTelemetry 追踪 span 中新增 effort 属性，与 api_request 事件一致',
     'b75b6af0-37': '入门指南框新增关闭按钮',
+    'b775a1b8-133': '管理员可以通过在托管的 requirements.toml 或本地 MDM 策略中设置 features.daemon_updates = false 来阻止计划更新和手动守护进程更新。（ ）',
     'b7a46f98-104': '新增代理定义中的 isolation: worktree 支持，使代理可声明式地在隔离的 git 工作树中运行',
     'b7a79f34-113': '为行添加了模块名称的绘制：终端在行名称处触发ui.render，并在没有模块绘制的地方显示一行浅色文本。',
     'b7bbd444-40': '侧边栏中的 MCP 按字母顺序显示',
@@ -1564,6 +1572,7 @@ window.CHANGELOG_MONTHLY = {
     'c017e6b4-63': '当只读 MCP 工具声明 readOnlyHint 时，允许其并发运行',
     'c02b7f20-36': '为最近会话弹出层添加 8px 内边距',
     'c03b436c-21': 'TUI：修复间距问题',
+    'c069ed78-81': '自定义状态行可以将项目左对齐、居中对齐或右对齐，也可以将它们分散在终端宽度上。（ 、 ）',
     'c06fb878-32': '新增 agent 循环结束时间显示',
     'c0734a5c-85': '配置了 awsAuthRefresh 时，/login 新增「Claude Platform on AWS - refresh credentials」选项',
     'c07a2a28-30': '数据库打开时执行 WAL checkpoint',
@@ -1677,6 +1686,7 @@ window.CHANGELOG_MONTHLY = {
     'cb5efa98-93': '在 Claude Desktop 和 Cowork 通过 Claude apps 网关发送的遥测中新增 enduser.sub（IdP 主体）',
     'cb754a14-31': '为 Rust 文件添加 rustfmt 格式化器',
     'cb75b47b-61': '支持从 .opencode/themes 目录加载自定义主题',
+    'cbad2349-144': '已将 cacheWrite5m、cacheWrite1h 添加到 modelPricing，对于 Haiku 5.5，还添加了 longPrompt；已将 cache_write_5m、cache_write_1h、long_prompt 添加到 gateway pricing.overrides；旧键仍可使用',
     'cbbc0300-48': '增加可自定义的 spinner 动词设置（spinnerVerbs）',
     'cbdd5694-127': '为自托管 runner 的派生和会话失败新增结构化失败类别，可区分钩子错误、runner 崩溃和配置错误',
     'cbe13524-135': '新增 codex marketplace add 以及 app-server 支持，可从 GitHub、git URL、本地目录和直接的 marketplace.json URL 安装插件市场',
@@ -1733,6 +1743,7 @@ window.CHANGELOG_MONTHLY = {
     'd3b6cc54-83': '为 UserPromptSubmit 钩子新增 hookSpecificOutput.sessionTitle，用于设置会话标题',
     'd4282c10-84': '现在可检测全局 pnunen 安装，使诊断和更新使用正确的包管理器',
     'd42c48-75': '改进安装脚本：优化视觉效果、自定义进度条和后续步骤指引',
+    'd45e8c3c-95': '当省略 config_server.oauth 时，Codex 会自动发现配置服务器发布的 OAuth 端点。（ ）',
     'd4989110-65': '新增 prompt_async 功能，接收提示后立即返回',
     'd4eced74-64': '将GPT-6.1 Terra添加到捆绑、Vertex AI和Amazon Bedrock模型目录中',
     'd54ee478-55': '为 Kimi K2.5 模型增加推荐的 topP 和 temperature 设置',
@@ -2092,6 +2103,293 @@ window.CHANGELOG_MONTHLY = {
     'ffe04204-29': '为应用增加技能斜杠命令'
   },
   'months': [
+    {
+      'month': '2026-12',
+      'label': '2026年12月',
+      'count': 34,
+      'toolCount': 4,
+      'multi': [],
+      'tools': [
+        {
+          'id': 'codex',
+          'name': 'Codex',
+          'vendor': 'OpenAI',
+          'status': 'ok',
+          'changelogUrl': 'https://github.com/openai/codex/releases',
+          'items': [
+            {
+              'key': '2458d245-116',
+              'text': 'Supported synchronous command and MCP tool hooks can set onFailure to block . A failed PreToolUse check then prevents the tool from running. ( )',
+              'date': '2026-12-02',
+              'version': '0.173.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
+            },
+            {
+              'key': '2ac4397e-133',
+              'text': 'Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and \\widetilde over a single character. ( , , )',
+              'date': '2026-12-02',
+              'version': '0.173.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
+            },
+            {
+              'key': '607b94a4-102',
+              'text': 'Codex shares MCP connections by default and supports older local servers that require initialize as their first request. ( )',
+              'date': '2026-12-02',
+              'version': '0.173.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
+            },
+            {
+              'key': 'b775a1b8-133',
+              'text': 'Administrators can block both scheduled and manual daemon updates by setting features.daemon_updates = false in managed requirements.toml or local MDM policy. ( )',
+              'date': '2026-12-02',
+              'version': '0.173.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
+            },
+            {
+              'key': 'c069ed78-81',
+              'text': 'Custom status lines can align items left, center, or right, or spread them across the terminal width. ( , )',
+              'date': '2026-12-02',
+              'version': '0.173.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
+            },
+            {
+              'key': 'd45e8c3c-95',
+              'text': 'Codex automatically discovers OAuth endpoints published by a config server when config_server.oauth is omitted. ( )',
+              'date': '2026-12-02',
+              'version': '0.173.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
+            }
+          ],
+          'count': 6
+        },
+        {
+          'id': 'claude-code',
+          'name': 'Claude Code',
+          'vendor': 'Anthropic',
+          'status': 'ok',
+          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
+          'items': [
+            {
+              'key': '2c671238-132',
+              'text': 'Added placement: \'full\' and Client autoFocus so a mod\'s pane can fill the terminal in fullscreen mode until you press Esc, with its Client taking keys from the start',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '3a3025e7-138',
+              'text': 'Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (anthropics/claude-code (anthropics/claude-code',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': '6a3cb700-108',
+              'text': 'Added folder-level REVIEW.md support to /code-review: local reviews also follow REVIEW.md files in folders above a committed change',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'a4925a98-75',
+              'text': 'Added an Auto-compact window row to /config to see and change the size that /autocompact sets',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            },
+            {
+              'key': 'cbad2349-144',
+              'text': 'Added cacheWrite5m, cacheWrite1h and, for Haiku 5.5, longPrompt to modelPricing, and cache_write_5m, cache_write_1h, long_prompt to gateway pricing.overrides; old keys still work',
+              'date': '2026-12-01',
+              'version': '2.1.334',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
+            }
+          ],
+          'count': 5
+        },
+        {
+          'id': 'qoder-cn',
+          'name': 'Qoder CN',
+          'vendor': '阿里巴巴',
+          'status': 'ok',
+          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
+          'items': [
+            {
+              'key': '75da6a2c-67',
+              'text': 'QBot ：可创建全天候在线的 AI 团队。你在对话中交代任务，QBot 可在云电脑上执行、主动跟进，也可将工作委派给已授权的本地设备，并在对话中交付成果',
+              'date': '2026-12-01',
+              'version': '0.6.1',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': 'b2e5f883-36',
+              'text': '统一工作台 ：编程与通用任务共用一个工作台，无需切换模式。常用入口可固定到导航栏',
+              'date': '2026-12-01',
+              'version': '0.6.1',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': 'c0bcbb08-42',
+              'text': 'Cursor 导入 ：可从 Cursor 导入本机对话、定时任务，以及用户级技能、插件和 MCP 连接器',
+              'date': '2026-12-01',
+              'version': '0.6.1',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': 'd22f3624-70',
+              'text': 'Forge（Beta） ：可按需选择研发阶段，为每个阶段指定模型。智能体分工完成开发、测试和评审，你可以在主任务中查看各阶段结果，对照验收标准决定是否接受变更',
+              'date': '2026-12-01',
+              'version': '0.6.1',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': 'eff92912-41',
+              'text': '回答风格 ：可为内置 Qoder 的新对话设置默认的回答详略和表达方式。已有对话保留原有风格',
+              'date': '2026-12-01',
+              'version': '0.6.1',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            }
+          ],
+          'count': 5
+        },
+        {
+          'id': 'zcode',
+          'name': 'ZCode',
+          'vendor': '智谱',
+          'status': 'ok',
+          'changelogUrl': 'https://zcode.z.ai/changelog',
+          'items': [
+            {
+              'key': '227d752e-17',
+              'text': '内置浏览器的「最近访问」显示页面预览图',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '23c2ecc0-22',
+              'text': 'MCP 设置新增开关，同项目的会话可共用一个进程',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '30066830-25',
+              'text': '后台子智能体回复后可继续执行自身任务，状态显示更准确',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '31da4ecc-26',
+              'text': '文本、PDF、视频和 Office 附件可直接在右侧面板预览',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '49d9c726-21',
+              'text': 'JS 代码引用了跨调用的变量时，结果会附加提示',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '53fc90e0-42',
+              'text': '主智能体选择 GLM-5.4 模型，内置子智能体选择「默认」时自动组合采用 GLM-5.3-Flash 模型',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '65e27e98-20',
+              'text': '停止或删除分享前会提示附件访问的剩余时限',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '6c18df52-24',
+              'text': '远程项目支持工作树，并可在设置的「工作树」页面统一管理',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '89d68a48-22',
+              'text': '智能体最新一轮的文件改动会保留，可直接进入审查',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '8b8fb9e8-16',
+              'text': '并行任务显示各阶段数量与失败汇总',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '975a3f4-24',
+              'text': '大文本预览上限提升到 512 KB，超出时可打开原文件',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'b63d304e-22',
+              'text': '超过 10 页的 PDF 改为分页引用，由模型按需读取',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'b70227ee-14',
+              'text': '优化图标、间距、滚动条等界面细节',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'bda110a4-21',
+              'text': '目录和「变更」区新增 Git 菜单，可快速提交和推送',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'c0fb1b38-31',
+              'text': '浏览器任务可操控你的 Chrome 或 Edge，并支持设置默认浏览器',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'c5f6e7c0-17',
+              'text': '新增西班牙语、巴西葡语等五种界面语言',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'dd3bb99b-12',
+              'text': '对话注释不再限制最多 8 条',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'e9da4f1c-33',
+              'text': '右侧面板新建标签页时新增搜索和访问，可快速访问浏览器或查找文件和功能',
+              'date': '2026-12-01',
+              'version': '4.1.2',
+              'url': 'https://zcode.z.ai/changelog'
+            }
+          ],
+          'count': 18
+        }
+      ]
+    },
     {
       'month': '2026-11',
       'label': '2026年11月',

@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-11-27',
+  'updated': '2026-12-02',
   'stats': {
-    'total': 307,
-    'knownVendor': 301,
-    'otherVendor': 6,
-    'skippedManual': 2004,
+    'total': 309,
+    'knownVendor': 302,
+    'otherVendor': 7,
+    'skippedManual': 2020,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -27,6 +27,15 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Agnes 3.0 Flash',
         'agnes-3.0-flash'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Amazon Ergo',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'Amazon Ergo'
       ],
       'auto': true
     },
@@ -246,6 +255,16 @@ window.MODEL_MAP_AUTO = {
         'Claude Sonnet 4 (Thinking 1K)',
         'Claude Sonnet 4 (Thinking 8K)',
         'Claude-Sonnet-4'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Claude Sonnet 5.6（灰度）',
+      'vendor': 'Anthropic',
+      'color': '#E0855F',
+      'aliases': [
+        'Claude Sonnet 5.6（灰度）',
+        'claude-sonnet-5.6-gray'
       ],
       'auto': true
     },
@@ -866,6 +885,7 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Gemini 4 Neon',
         'Gemini 4 Neon (High)',
+        'Gemini 4 Neon (xhigh)',
         'gemini-4-neon'
       ],
       'auto': true

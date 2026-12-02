@@ -1,4 +1,4 @@
-// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-01
+// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-02
 // 来源:https://www.codingplan.fyi/plans.json + config.json(汇率;https://models.dev/api.json 仅补缺;官方:https://www.codingplan.fyi/?view=usage)
 // 字段说明:models[]=模型级标准价(id=canonical 模型名/slug=源站或 models.dev 键/
 //   inputCnyPerM·cacheCnyPerM·outputCnyPerM=输入·缓存输入·输出单价(人民币/百万 token)/
@@ -18,8 +18,8 @@ window.PRICING = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
-  'updated': '2026-12-01',
-  'refreshedAt': '2026-12-01 22:28',
+  'updated': '2026-12-02',
+  'refreshedAt': '2026-12-02 11:16',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -27,15 +27,15 @@ window.PRICING = {
   },
   'formula': '综合成本(¥/百万token) = cacheHitRate×缓存输入价 + (1−cacheHitRate−outputRatio)×输入价 + outputRatio×输出价',
   'stats': {
-    'planModels': 2743,
-    'withPricing': 2013,
-    'comparable': 1278,
+    'planModels': 2759,
+    'withPricing': 2051,
+    'comparable': 1277,
     'models': 122,
     'unresolved': 16,
-    'ranked': 41,
-    'supplemented': 0,
+    'ranked': 42,
+    'supplemented': 1,
     'carriedOver': 0,
-    'seeded': 1,
+    'seeded': 0,
     'missingRanked': 1
   },
   'missingRanked': [
@@ -586,11 +586,20 @@ window.PRICING = {
     {
       'id': 'Step 5',
       'slug': 'step-5',
-      'inputCnyPerM': 7,
-      'cacheCnyPerM': 0.7,
-      'outputCnyPerM': 20,
-      'costPerM': 1.08,
-      'priceSource': 'official:stepfun'
+      'inputCnyPerM': 6.8,
+      'cacheCnyPerM': 0.68,
+      'outputCnyPerM': 18.36,
+      'costPerM': 1.0438,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'Step 5 Preview',
+      'slug': 'stepfun/step-5-preview',
+      'inputCnyPerM': 6.8,
+      'cacheCnyPerM': 0.68,
+      'outputCnyPerM': 18.36,
+      'costPerM': 1.0438,
+      'priceSource': 'models.dev:openrouter'
     },
     {
       'id': 'Nemotron 3 Ultra',
@@ -653,15 +662,6 @@ window.PRICING = {
       'cacheCnyPerM': 0.34,
       'outputCnyPerM': 34,
       'costPerM': 0.799,
-      'priceSource': 'codingplan.fyi'
-    },
-    {
-      'id': 'Step 5 Preview',
-      'slug': 'step-5-preview',
-      'inputCnyPerM': 6.8,
-      'cacheCnyPerM': 0.34,
-      'outputCnyPerM': 18.36,
-      'costPerM': 0.7208,
       'priceSource': 'codingplan.fyi'
     },
     {

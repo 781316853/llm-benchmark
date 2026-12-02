@@ -2,18 +2,111 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-01',
+  'updated': '2026-12-02',
   'retentionDays': 2,
   'types': [
     '要闻',
     '开发生态',
     '模型发布',
-    '技术与洞察',
-    '前瞻与传闻',
-    '产品应用',
-    '行业动态'
+    '产品应用'
   ],
   'items': [
+    {
+      'date': '2026-12-02',
+      'title': 'Amazon 发布其首款自研开放权重模型 Ergo',
+      'brief': 'Amazon 发布其首款自研开放权重模型 Ergo ，主攻软件工程与长程 agent 工作流。模型采用混合专家架构，总参数 1.1 万亿 、每 token 激活 550 亿 ，支持 100 万 上下文与 128K 输出。',
+      'url': 'https://www.aboutamazon.com/amazon-ergo',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-02',
+      'title': 'Antigravity 重置 Gemini 配额，部分模型将退出',
+      'brief': 'Varun Mohan 在 X 上发帖宣布为所有用户重置 Antigravity（AGY） 的 Gemini 配额，目前此次重置已经完成。同时， Gemini 3.8 Flash 、 Argon 等部分模型将退出 Antigravity 。他表示，此举可以简化模型选择器中提供的选项，并把算力集中到 Neon 等受用户喜爱的模型上。帖末他写道：Keep swarming with Neon。',
+      'url': 'https://x.com/_mohansolo/status/2127648858826223888',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-02',
+      'title': 'Antigravity 更新条款，划清第三方调用边界',
+      'brief': 'Google Antigravity 宣布更新服务条款，成员 Varun Mohan 称此举旨在回应旧条款引发的困惑。',
+      'url': 'https://antigravity.google/terms/',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-02',
+      'title': 'OpenAI 发布网络安全模型 GPT-6.2 Cyber，扩大与 AWS 合作',
+      'brief': 'OpenAI 宣布扩大与 AWS 合作，推出网络安全模型 GPT-6.2 Cyber 。 OpenAI 称其具备前所未有的网络安全能力， token 使用效率更高。符合条件的客户将可通过 OpenAI API 、 Codex 和 Amazon Bedrock 抢先使用。',
+      'url': 'https://openai.com/business/partners/aws',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-02',
+      'title': '火山引擎推出豆包语音合成模型 Seed TTS 3.0',
+      'brief': '火山引擎 推出新一代豆包语音合成模型 Seed TTS 3.0 ，原生支持 80 多个 控制标签，用户在文本中写入方括号标签，即可控制每句话的情绪强度、气息状态、停顿节奏和发声方式。',
+      'url': 'https://mp.weixin.qq.com/s/WRy4-LvJyKC5DBqgYq0LdQ',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-02',
+      'title': '百度发布并开源 ERNIE Unlimited SVG，可本地运行',
+      'brief': '百度 发布并开源多模态模型 ERNIE Unlimited SVG 。它先识别图像中的对象、轮廓、颜色以及元素之间的关系，再逐笔重建为带有精确坐标和独立图层的 SVG ，每个元素都保持可编辑。',
+      'url': 'https://huggingface.co/baidu/Unlimited-SVG',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-02',
+      'title': 'Google DeepMind 发布并开源 CellGemma，预测细胞反应',
+      'brief': 'Google DeepMind 发布开放模型 CellGemma ，基于 Gemma 4 E4B 、以 Apache 2.0 开放权重，预测人体细胞对小分子药物、 CRISPR 干预、细胞因子和临床治疗的反应，可在单张工作站 GPU 上做虚拟筛选。',
+      'url': 'https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-02',
+      'title': 'AgentScope 发布并开源决策模型 Piccolo：27B 登顶视觉榜',
+      'brief': 'AgentScope 团队发布决策模型系列 Piccolo ，涵盖 0.8B 至 27B 的多模态模型。给定当前状态、问题和候选项，模型返回程序可直接使用的结构化判断与候选概率，用于工具审核、上下文筛选、数据工作流和交互游戏。',
+      'url': 'https://decisionplayground.agentscope.io/piccolo.html',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-02',
+      'title': '豆包工作发起医护专项计划，医生工作台全面上线',
+      'brief': '豆包工作 发起医护专项计划，面向全国执业医师、执业护士免费赠送专属会员，完成身份认证即可领取 6个月 权益。',
+      'url': 'https://mp.weixin.qq.com/s/cgx3JSGfSIy_H4oj9FajxA',
+      'source': '橘鸦AI早报',
+      'type': '产品应用'
+    },
+    {
+      'date': '2026-12-02',
+      'title': 'Google DeepMind 在 Antigravity 上线三项文献功能',
+      'brief': 'Google DeepMind 在 Antigravity 的 Scientific Literature 插件中推出 Dataset Curator 、 Citation Checker 和 Paper Finder 三项功能。',
+      'url': 'https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/',
+      'source': '橘鸦AI早报',
+      'type': '产品应用'
+    },
+    {
+      'date': '2026-12-02',
+      'title': 'Grok Bot 推出 1.4.0 版本：事件触发，立即开工',
+      'brief': 'Grok Bot 推出 1.4.0 版本，事件触发功能正向所有用户逐步开放。',
+      'url': 'https://docs.grok.com/grok-bot/routine-triggers',
+      'source': '橘鸦AI早报',
+      'type': '产品应用'
+    },
+    {
+      'date': '2026-12-02',
+      'title': '深度求索开源 DeepInfer 华为昇腾生产级推理代码',
+      'brief': '深度求索 宣布开源 DeepInfer 在 华为昇腾 平台上的生产级推理代码，对核心算子、通信与内存管理、推理流程与任务调度等做了系统性优化。',
+      'url': 'https://github.com/deepseek-ai/DeepInfer',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
     {
       'date': '2026-12-01',
       'title': 'Anthropic CEO 宣布推迟下一代模型预训练，提出 5 项 AI 立法原则',
@@ -32,70 +125,6 @@ window.NEWS = {
     },
     {
       'date': '2026-12-01',
-      'title': 'Google 官方正式回应封号风波',
-      'brief': 'Google 回应用户 Noah 的账号被锁一事，承认自动安全系统发生误判，此次临时封禁与 Gemini 和 Antigravity 的使用无关。',
-      'url': 'https://x.com/NewsFromGoogle/status/2127222026578563134',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-01',
-      'title': '阶跃星辰上线旗舰模型 Step 5',
-      'brief': '阶跃星辰 旗舰模型 Step 5 北京时间 12 月 1 日 0 点 起正式上线开放平台，面向 agentic work ，官方称其 token 消耗和任务成本更低。它支持 100 万 token 上下文和文本、图片、视频输入，最大输出 64K token 。 API 价格为输入 7 元／百万 token 、输出 20 元／百万 token ，与 Preview 定价一致， Plus 、 Pro 、 Max 订阅用户可直接使用。 Qod…',
-      'url': 'https://platform.stepfun.ai/docs/en/guides/models/step-5',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-01',
-      'title': 'SpaceXSI 将 Cursor 更名为 Grok Build，保留原标志',
-      'brief': 'SpaceXSI 宣布将 Cursor 与旗下 AI 编程产品统一命名为 Grok Build ， Cursor 桌面应用同步更名并保留 Cursor 标志， IDE 、 agent 会话和第三方模型照常可用。',
-      'url': 'https://grok.com/news/cursor-is-now-grok-build',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-01',
-      'title': '千问发布实时语音模型Qwen-Audio-3.1-Live',
-      'brief': '千问 发布全双工实时语音模型 Qwen-Audio-3.1-Live 。模型在回答时仍能听到用户补充的信息，并据此调整后续回答。',
-      'url': 'https://mp.weixin.qq.com/s/4c2RjOa39oAhC9LMTjZiwQ',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-01',
-      'title': '千问提升 Qwen4-Max API 输出速度，价格不变',
-      'brief': '千问 宣布提升 Qwen4-Max 的 API 输出速度。千问称，该模型每秒可输出超过 100 个 token ，调用价格不变，缓存命中输入的优惠价低至每百万 token 0.5 元 。用户可通过千问 AI 平台调用 Qwen4-Max 的 API。该模型此前发布，拥有 2.4 万亿 总参数，支持原生视觉能力和百万 token 上下文窗口。',
-      'url': 'https://mp.weixin.qq.com/s/Mk-TfpZz_ZgCYw9U3gAPPg',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-01',
-      'title': '火山引擎推出 Seed Audio 1.5，支持参考视频配音',
-      'brief': '火山引擎 推出音频创作模型 Seed Audio 1.5 ，新增视频参考能力，可根据画面生成匹配的对白、音效与音乐。',
-      'url': 'https://mp.weixin.qq.com/s/uwwYZN_zCVQyOt0Y9pEZwA',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-01',
-      'title': 'Mistral 发布开放权重多模态嵌入模型 Clipstral',
-      'brief': 'Mistral AI 发布开放权重模型 Mistral Multimodal Embed ，又称 Clipstral ，拥有 12.4 亿 参数。',
-      'url': 'https://mistral.ai/news/mistral-multimodal-embed/',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-01',
-      'title': '小米开源 Xiaomi-Lens-0，支持定位与图像分割',
-      'brief': '小米开源 40 亿参数 的多模态模型 Xiaomi-Lens-0 ，模型基于 Qwen3.5-4B ，支持目标定位、像素级分割和视觉推理。',
-      'url': 'https://xiaomi-research.github.io/xiaomi-lens-0/',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-01',
       'title': 'Claude Projects 向 Team 和 Enterprise 开放公测',
       'brief': 'Claude 宣布将 Claude Projects 公开测试扩展至 Team 和 Enterprise 订阅方案。',
       'url': 'https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise',
@@ -109,78 +138,6 @@ window.NEWS = {
       'url': 'https://capcut.com/resource/how-to-use-capcut-in-chatgpt',
       'source': '橘鸦AI早报',
       'type': '产品应用'
-    },
-    {
-      'date': '2026-11-30',
-      'title': 'Gemini 订阅负责人回应黑五优惠：需求旺盛，未能扩大范围',
-      'brief': '针对用户询问未订阅用户的黑五优惠， Gemini 订阅产品负责人表示，抢先优惠已按计划于 11 月 26 日 结束，因需求过于旺盛，今年未能扩大优惠范围。',
-      'url': 'https://x.com/vikaskansalHQ/status/2127133151126565059',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
-    },
-    {
-      'date': '2026-11-30',
-      'title': 'Antigravity CLI v1.5.20 出现 Banked resets 功能',
-      'brief': '据博主 lyra 发布， Antigravity CLI 更新到 v1.5.20 后出现了 Banked resets 功能。它是一笔有次数、有到期时间的重置额度，用户需在 CLI 中手动确认领取；据 lyra 称，只有剩余额度低于 20% 时才有资格领用，用量不足时不可领取，领用后额度补到 100% ，且不影响每周配额周期。',
-      'url': 'https://x.com/lyraxana/status/2125981495827271826',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-11-30',
-      'title': 'Google DeepMind 负责人谈 Gemini 能力提升：递归自我改进发挥作用',
-      'brief': '据《金融时报》报道， Google DeepMind 负责人 Koray Kavukcuoglu 近日表示，递归自我改进方面的进展推动了 Gemini 的能力提升，也加快了 Google 发布模型的速度。',
-      'url': 'https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-11-30',
-      'title': 'Character.AI 计划拍卖私聊记录，美检察长联盟要求法院否决',
-      'brief': '据加州司法部称， Character.AI 计划于 12 月 1 日 拍卖平台，以及超过 2100 万 个美国账户的私聊记录，其中超过 210 万 个账户注册用户为未成年人。拍卖数据还包括用户的 IP 地址 等信息。',
-      'url': 'https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-11-30',
-      'title': '用户被封 Google 账号引发调查',
-      'brief': 'Railway 工程师 Noah 此前称，他在使用 Antigravity 时被要求提交身份验证，验证尚未提交， Google 账号就遭到封禁。',
-      'url': 'https://x.com/itsnoahd/status/2126815531189596363',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-11-30',
-      'title': 'Musk 称 Google 有意从 SpaceX 租用更多算力',
-      'brief': 'Elon Musk 在 X 上表示，Google 已表达从 SpaceX 租用更多算力的意愿。',
-      'url': 'https://x.com/elonmusk/status/2126572259896623544',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-11-30',
-      'title': '21 位密码学家成立 CIRG，首份声明即将发布',
-      'brief': '21 位密码学家成立 Cryptography Incident Review Group（CIRG） ，就密码破解的披露、与受影响方沟通及密码韧性规划提供建议，网站已列出标注即将发布的声明，未指明针对的事件。',
-      'url': 'https://cirg.org/',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-11-30',
-      'title': '研报摘要称 GLM-5.5 计划年末发布',
-      'brief': '据 Macrostream 转述的 高盛 研报， 智谱 管理层表示，下一代旗舰模型 GLM-5.5 计划于年末发布，参数规模将达到当前 GLM-5.4 的四倍，预训练已完成，后训练进入最后阶段。',
-      'url': 'https://www.macrostream.ai/articles/6b0a5172cdb682e4b86ac1b1',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-11-30',
-      'title': '爆料称撤回的复现指南暴露小米未发布模型 MiMo-V3',
-      'brief': '追踪模型爆料的账号 AI Tracker Bot 发帖称， DeepSeek 推理框架 DeepInfer 仓库的一份文档曝光了 小米 尚未发布的 MiMo-V3 模型，两分钟后被撤回。',
-      'url': 'https://x.com/aitrackerbot/status/2126790982247022748',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
     }
   ]
 };

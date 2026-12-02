@@ -6,15 +6,15 @@
 // 口径:HLE 只收无工具行;GPQA 只认 GPQA(Diamond),SuperGPQA / MMLU 等不入。
 // 注:图表为图片、或表格结构非常规的发布页无法解析,其分数仍按 official-seeds.js 人工转录(T2)补充。
 window.OFFICIAL_RELEASES = {
-  'updated': '2026-11-27',
-  'refreshedAt': '2026-11-27 20:13',
+  'updated': '2026-12-02',
+  'refreshedAt': '2026-12-02 11:16',
   'sources': [
     'qwen-official',
     'tencent-official'
   ],
   'stats': {
-    'releases': 11,
-    'models': 10,
+    'releases': 10,
+    'models': 9,
     'gpqa': 40,
     'hle': 33
   },
@@ -74,14 +74,6 @@ window.OFFICIAL_RELEASES = {
       'date': '2026-09-18',
       'title': 'Qwen3.8-LiveTranslate：知其人，传其义',
       'url': 'https://qwen.ai/blog?id=qwen3.8-livetranslate'
-    },
-    {
-      'model': 'Qwen3.8-Max',
-      'vendor': 'Alibaba',
-      'src': 'qwen-official',
-      'date': '2026-08-03',
-      'title': 'Qwen3.8-Max：编程与办公，全面跃升',
-      'url': 'https://qwen.ai/blog?id=qwen3.8'
     },
     {
       'model': 'Qwen3.8-Omni-Flash',
@@ -364,56 +356,6 @@ window.OFFICIAL_RELEASES = {
         'https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.8-Flash-Next/qwen-work-cn.png#center'
       ],
       'scores': null
-    },
-    {
-      'src': 'qwen-official',
-      'vendor': 'Alibaba',
-      'title': 'Qwen3.8-Max：编程与办公，全面跃升',
-      'date': '2026-08-03',
-      'url': 'https://qwen.ai/blog?id=qwen3.8',
-      'models': [
-        'Qwen3.8-Max'
-      ],
-      'benchmarks': [
-        'DeepSWE',
-        'Terminal-Bench 4.0',
-        'HLE',
-        'OSWorld',
-        'Agents\' Last Exam',
-        'MMMU-Pro',
-        'ZeroBench',
-        'JobBench',
-        'HealthBench'
-      ],
-      'cover': 'https://img.alicdn.com/imgextra/i1/O1CN01ITn7j2cu9OF3E9bs_!!6000000000314-2-tps-1590-954.png',
-      'images': [
-        'https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen3.8/performance.png',
-        'https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen3.8/work_showcases/training-score-vs-envs-scale.png#center',
-        'https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen3.8/work_showcases/harness-generalization-3.8.png#center'
-      ],
-      'scores': {
-        'models': [
-          'Opus4.8',
-          'Fable5',
-          'GPT5.6 Sol',
-          'Qwen3.7-Max',
-          'Qwen3.8-Max'
-        ],
-        'gpqa': {
-          'Opus4.8': 92,
-          'Fable5': 92.6,
-          'GPT5.6 Sol': 94.1,
-          'Qwen3.7-Max': 92.4,
-          'Qwen3.8-Max': 92.6
-        },
-        'hle': {
-          'Opus4.8': 45.7,
-          'Fable5': 53.3,
-          'GPT5.6 Sol': 47.2,
-          'Qwen3.7-Max': 41.4,
-          'Qwen3.8-Max': 43.6
-        }
-      }
     }
   ],
   'scores': {

@@ -5,8 +5,8 @@
 // 用途:总览页「厂商新模型发布倒计时」;天数由前端按本机日期计算。
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
-  'updated': '2026-12-01',
-  'refreshedAt': '2026-12-01 10:49',
+  'updated': '2026-12-02',
+  'refreshedAt': '2026-12-02 11:16',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,14 +18,14 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 25,
-    'datedEntries': 363,
+    'datedEntries': 362,
     'latestDate': '2026-12-01'
   },
   'vendors': [
     {
       'vendor': 'StepFun',
       'date': '2026-12-01',
-      'model': 'Step 5 Preview',
+      'model': 'Step 5',
       'src': 'ModelDial'
     },
     {
