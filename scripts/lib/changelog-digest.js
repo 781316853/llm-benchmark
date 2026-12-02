@@ -1,7 +1,7 @@
 // Agent 工具更新日志的「月度新增功能」派生模块(data/changelog-monthly.js)
 //
 // 输入是 scripts/lib/changelog.js 本轮快照(tools[].entries[]),输出按月分组的
-// 新增功能条目。抽取规则按 12 个工具的真实正文结构适配,不依赖固定模板:
+// 新增功能条目。抽取规则按 10 个工具的真实正文结构适配,不依赖固定模板:
 //   - Markdown 小节(## New Features / ### Minor Changes / ### Highlights)
 //   - 扁平小节标签(新增功能 / 功能更新 / 新功能 / 体验优化 / 问题修复,可能带 "- " 前缀)
 //   - 无小节标签的扁平 bullet(WorkBuddy / TRAE),按行首动词排除修复/优化

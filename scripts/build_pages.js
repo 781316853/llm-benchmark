@@ -105,8 +105,8 @@ const PAGES = [
   },
   {
     id: "changelog", file: "changelog.html",
-    title: "Agent 工具更新日志 · 12 个工具的官方 Release",
-    desc: "Codex、Claude Code、OpenCode、Kimi Code、Qoder、Trae、ZCode、CodeBuddy 等 12 个 Agent 工具的官方更新日志汇总,只收正式版。"
+    title: "Agent 工具更新日志 · 10 个工具的官方 Release",
+    desc: "Codex、Claude Code、OpenCode、Kimi Code、Qoder、Trae、ZCode、WorkBuddy 等 10 个 Agent 工具的官方更新日志汇总,只收正式版。"
     // 不生成英文版:更新日志正文是抓取时由 MyMemory 中译的,英文原文未入库
   }
 ];

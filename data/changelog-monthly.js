@@ -5,14 +5,14 @@
 //   tools[].items[] 与 multi[] = key(译文缓存键)/text(源文本)/date/version/url;
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
-  'updated': '2026-12-02',
-  'refreshedAt': '2026-12-02 11:16',
+  'updated': '2026-12-01',
+  'refreshedAt': '2026-12-01 10:49',
   'stats': {
-    'months': 22,
-    'afterToolDedupe': 3586,
-    'afterMerge': 3568,
-    'needsZh': 2085,
-    'translated': 2085,
+    'months': 21,
+    'afterToolDedupe': 3190,
+    'afterMerge': 3173,
+    'needsZh': 2074,
+    'translated': 2074,
     'untranslated': 0
   },
   'zh': {
@@ -206,7 +206,6 @@ window.CHANGELOG_MONTHLY = {
     '23be2910-65': '在 /effort 中新增 s，仅更改当前会话的 effort，与 /model 一致',
     '2406c764-84': '新增 /team-onboarding 命令，可根据本地 Claude Code 使用情况生成团队成员上手指南',
     '2436f9a2-92': '终端UI和codex exec显示凭据刷新进度，包括Amazon Bedrock重新身份验证',
-    '2458d245-116': '受支持的同步命令和 MCP 工具钩子可以将 onFailure 设置为 block 。PreToolUse 检查失败后，工具将无法运行。( )',
     '2470af4a-34': '增加 Trinity 模型系统提示支持',
     '24877f5d-102': '现在可以直接列出和读取远程插件市场，详情查询更可靠，结果页也更大',
     '249f7590-86': '为 /stats 命令增加日期范围筛选，按 r 可在最近 7 天、最近 30 天和全部时间之间切换',
@@ -262,7 +261,6 @@ window.CHANGELOG_MONTHLY = {
     '2a4d9fd8-127': '将实验图像和决策生成API添加到插件和sdk ，允许图像生成或决策模型（例如typesafe、clef等）工作流程',
     '2a5f832c-23': '新增 Linux ARM64 构建',
     '2a700d88-34': '为应用增加全局配置支持',
-    '2ac4397e-133': 'Terminal Markdown 现在可以在 Mermaid 流程图箭头上呈现多行标签，在显示公式中呈现带标签的下大括号，并在单个字符上方呈现 \\widetilde。（ 、 、 ）',
     '2afde679-72': '避免并发安装 Bun 包导致损坏或冲突',
     '2b2803f8-114': '新增数字小键盘支持，可在 Claude 的提问中选择选项（此前仅支持 QWERTY 上方的数字行）',
     '2b28bb9c-170': '生成视频：当已连接的提供商拥有视频模型时，代理可以使用 generate_video 生成视频。在视频渲染期间，它会持续工作，并在文件准备就绪后将其保存到您的工作区中。',
@@ -281,7 +279,6 @@ window.CHANGELOG_MONTHLY = {
     '2c4851fc-56': '从/experimental选择macOS或Windows系统代理设置',
     '2c53161b-139': '向网关提示标头添加了x-claude-code-prompt-id ，以便LLM网关可以对服务于一个用户提示的请求进行分组；选择加入CLAUDE_CODE_GATEWAY_HINT_HEADERS = 1',
     '2c620e08-40': '支持通过 well-known RFC 从 URL 发现技能',
-    '2c671238-132': '添加了放置位置：“full”和Client autoFocus，因此在您按Esc之前，模组的窗格可以全屏模式填充终端，其Client从一开始就接收按键输入',
     '2c85e4b8-289': 'GPT-6.2提示缓存：GPT-6.2模型不会缓存“回复”指令字段中发送的系统提示，因此每个步骤都会将其重新计费为未缓存输入。OpenCode 现在会在每个“回复”路由上将其作为首个开发者消息发送，包括 OpenAI（API 密钥和 ChatGPT 登录）、GitHub Copilot、Zen、Azure 和 OpenRouter，因此从第二步开始就会被缓存。',
     '2c91ab3c-130': '默认新增操作系统 CA 证书存储信任，因此企业 TLS 代理无需额外配置即可工作（设置 CLAUDE_CODE_CERT_STORE=bundled 可仅使用捆绑 CA）',
     '2cb2bdf0-89': '新增 CLAUDE_CODE_DISABLE_CRON 环境变量，可在会话中途立即停止已计划的 cron 任务',
@@ -419,7 +416,6 @@ window.CHANGELOG_MONTHLY = {
     '3a0fb87e-29': '新增 Dockerfile 语言服务器',
     '3a10b9dc-123': 'TUI 的 Markdown 现在通过 OSC 8 元数据保持网页链接可点击，空间局促的表格会切换为可读的键/值记录且不丢失链接目标',
     '3a2cdd84-121': '新增永久删除会话功能，可通过 codex delete、/delete 和 app-server thread/delete 使用，带确认保护并会清理子智能体',
-    '3a3025e7-138': '当列表包含超过 25 个模型时，在 /model 中添加了搜索框，可匹配名称和模型 ID；按 ↓ 可使用 s 和数字键（anthropics/claude-code (anthropics/claude-code',
     '3a6b0c10-110': '新增更丰富的扩展和 hook 上下文，包括扩展工具的对话历史和 hook 输入中的子智能体身份',
     '3a7ddee0-86': '从模型选择器中选择GPT-6 Sol或GPT-6 Luna。速率限制开关提示现在建议使用GPT-6 Luna',
     '3a82a5f0-46': '添加 debug agent 子命令，可隔离测试代理',
@@ -763,7 +759,6 @@ window.CHANGELOG_MONTHLY = {
     '6053e60c-119': '新增对 type: \'http\' 的 WorktreeCreate 钩子支持 — 在响应 JSON 中通过 hookSpecificOutput.worktreePath 返回已创建的工作树路径',
     '605a2b80-134': '通过在 macOS 和 Linux 上启用云连接，您可以发送图像、选择模型和推理工作量，以及从终端存档或恢复云对话。（ 、 、 、 ）',
     '606288a4-200': '新增对 GitLab 令牌系列的密钥脱敏（glrt-、gloas-、glptt-、glagent-、glimt-、glsoat-、glcbt-、glft-、glffct-），并对可路由的 glpat-/gldt- 令牌完全脱敏；glab CLI 配置存储获得与 gh 相同的沙箱和凭据路径保护',
-    '607b94a4-102': 'Codex 默认共享 MCP 连接，并支持需要将初始化作为其第一项请求的旧版本地服务器。（ ）',
     '6083f04-211': '新增 CLAUDE_CODE_ACCOUNT_UUID、CLAUDE_CODE_USER_EMAIL 和 CLAUDE_CODE_ORGANIZATION_UUID 环境变量，使 SDK 调用方可同步提供账号信息，消除早期遥测事件缺少账号元数据的竞态条件',
     '6091b70-46': '将文件图标资源从桌面端迁移到 UI 包',
     '60b40e0a-124': '默认启用 TUI 工作区，在主对话旁边提供可搜索的文档预览、图片预览和子 Agent转录。（、、、、）',
@@ -855,7 +850,6 @@ window.CHANGELOG_MONTHLY = {
     '69e80390-24': '新增 Kilo 作为原生提供方',
     '69e8d26c-27': '不再隐藏 write 工具的输出',
     '6a2c13d4-97': '打包的 Codex 构建可在受支持的 macOS 和 Linux 目标上发现并使用内置的修补版 zsh 助手',
-    '6a3cb700-108': '为 /code-review 添加了文件夹级 REVIEW.md 支持：本地评审也会遵循已提交更改上方文件夹中的 REVIEW.md 文件',
     '6a5996b4-239': '新增沙箱凭据掩码选项：针对结构化环境值的 extract 和 onExtractNoMatch，支持 JWT 感知掩码的 decode: \'jwt\' 与 maskClaims，以及用于 AWS SigV4 重新签名的 awsPairs/sigv4；这些需要 network.tlsTerminate，且仅从用户、托管或 --settings 设置中生效',
     '6a77e420-71': '在支持的Mac上为本地TUI会话中的MCP请求添加了Touch ID验证',
     '6a7bb30-31': '添加按项目覆盖 MCP 配置',
@@ -1354,7 +1348,6 @@ window.CHANGELOG_MONTHLY = {
     'a45a0d64-32': '新增单目标插件入口点',
     'a482480-49': '使用 --prompt CLI 标志时提示会自动提交',
     'a486e568-120': '在 strictKnownMarketplaces 中新增 pathPattern，可对文件或目录市场来源进行正则匹配，与 hostPattern 限制并存',
-    'a4925a98-75': '在 /config 中添加了“自动压缩”窗口行，用于查看和更改 /autocompact 设置的大小',
     'a4953280-78': '当多个权限请求堆叠时，向权限提示添加了计数，例如“2 of 5”',
     'a4aec1b4-62': '为自定义问题 API 主机暴露可复用的 question 处理器工厂',
     'a4c2bc94-75': '默认情况下，为支持的模型启用了会话期间的推理工作量更改',
@@ -1501,7 +1494,6 @@ window.CHANGELOG_MONTHLY = {
     'b70d48c-74': '新增 web 命令，启动无头 opencode 服务器并打开 Web 界面',
     'b734360c-93': '在 claude_code.llm_request OpenTelemetry 追踪 span 中新增 effort 属性，与 api_request 事件一致',
     'b75b6af0-37': '入门指南框新增关闭按钮',
-    'b775a1b8-133': '管理员可以通过在托管的 requirements.toml 或本地 MDM 策略中设置 features.daemon_updates = false 来阻止计划更新和手动守护进程更新。（ ）',
     'b7a46f98-104': '新增代理定义中的 isolation: worktree 支持，使代理可声明式地在隔离的 git 工作树中运行',
     'b7a79f34-113': '为行添加了模块名称的绘制：终端在行名称处触发ui.render，并在没有模块绘制的地方显示一行浅色文本。',
     'b7bbd444-40': '侧边栏中的 MCP 按字母顺序显示',
@@ -1572,7 +1564,6 @@ window.CHANGELOG_MONTHLY = {
     'c017e6b4-63': '当只读 MCP 工具声明 readOnlyHint 时，允许其并发运行',
     'c02b7f20-36': '为最近会话弹出层添加 8px 内边距',
     'c03b436c-21': 'TUI：修复间距问题',
-    'c069ed78-81': '自定义状态行可以将项目左对齐、居中对齐或右对齐，也可以将它们分散在终端宽度上。（ 、 ）',
     'c06fb878-32': '新增 agent 循环结束时间显示',
     'c0734a5c-85': '配置了 awsAuthRefresh 时，/login 新增「Claude Platform on AWS - refresh credentials」选项',
     'c07a2a28-30': '数据库打开时执行 WAL checkpoint',
@@ -1686,7 +1677,6 @@ window.CHANGELOG_MONTHLY = {
     'cb5efa98-93': '在 Claude Desktop 和 Cowork 通过 Claude apps 网关发送的遥测中新增 enduser.sub（IdP 主体）',
     'cb754a14-31': '为 Rust 文件添加 rustfmt 格式化器',
     'cb75b47b-61': '支持从 .opencode/themes 目录加载自定义主题',
-    'cbad2349-144': '已将 cacheWrite5m、cacheWrite1h 添加到 modelPricing，对于 Haiku 5.5，还添加了 longPrompt；已将 cache_write_5m、cache_write_1h、long_prompt 添加到 gateway pricing.overrides；旧键仍可使用',
     'cbbc0300-48': '增加可自定义的 spinner 动词设置（spinnerVerbs）',
     'cbdd5694-127': '为自托管 runner 的派生和会话失败新增结构化失败类别，可区分钩子错误、runner 崩溃和配置错误',
     'cbe13524-135': '新增 codex marketplace add 以及 app-server 支持，可从 GitHub、git URL、本地目录和直接的 marketplace.json URL 安装插件市场',
@@ -1743,7 +1733,6 @@ window.CHANGELOG_MONTHLY = {
     'd3b6cc54-83': '为 UserPromptSubmit 钩子新增 hookSpecificOutput.sessionTitle，用于设置会话标题',
     'd4282c10-84': '现在可检测全局 pnunen 安装，使诊断和更新使用正确的包管理器',
     'd42c48-75': '改进安装脚本：优化视觉效果、自定义进度条和后续步骤指引',
-    'd45e8c3c-95': '当省略 config_server.oauth 时，Codex 会自动发现配置服务器发布的 OAuth 端点。（ ）',
     'd4989110-65': '新增 prompt_async 功能，接收提示后立即返回',
     'd4eced74-64': '将GPT-6.1 Terra添加到捆绑、Vertex AI和Amazon Bedrock模型目录中',
     'd54ee478-55': '为 Kimi K2.5 模型增加推荐的 topP 和 temperature 设置',
@@ -2104,297 +2093,10 @@ window.CHANGELOG_MONTHLY = {
   },
   'months': [
     {
-      'month': '2026-12',
-      'label': '2026年12月',
-      'count': 34,
-      'toolCount': 4,
-      'multi': [],
-      'tools': [
-        {
-          'id': 'codex',
-          'name': 'Codex',
-          'vendor': 'OpenAI',
-          'status': 'ok',
-          'changelogUrl': 'https://github.com/openai/codex/releases',
-          'items': [
-            {
-              'key': '2458d245-116',
-              'text': 'Supported synchronous command and MCP tool hooks can set onFailure to block . A failed PreToolUse check then prevents the tool from running. ( )',
-              'date': '2026-12-02',
-              'version': '0.173.0',
-              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
-            },
-            {
-              'key': '2ac4397e-133',
-              'text': 'Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and \\widetilde over a single character. ( , , )',
-              'date': '2026-12-02',
-              'version': '0.173.0',
-              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
-            },
-            {
-              'key': '607b94a4-102',
-              'text': 'Codex shares MCP connections by default and supports older local servers that require initialize as their first request. ( )',
-              'date': '2026-12-02',
-              'version': '0.173.0',
-              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
-            },
-            {
-              'key': 'b775a1b8-133',
-              'text': 'Administrators can block both scheduled and manual daemon updates by setting features.daemon_updates = false in managed requirements.toml or local MDM policy. ( )',
-              'date': '2026-12-02',
-              'version': '0.173.0',
-              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
-            },
-            {
-              'key': 'c069ed78-81',
-              'text': 'Custom status lines can align items left, center, or right, or spread them across the terminal width. ( , )',
-              'date': '2026-12-02',
-              'version': '0.173.0',
-              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
-            },
-            {
-              'key': 'd45e8c3c-95',
-              'text': 'Codex automatically discovers OAuth endpoints published by a config server when config_server.oauth is omitted. ( )',
-              'date': '2026-12-02',
-              'version': '0.173.0',
-              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
-            }
-          ],
-          'count': 6
-        },
-        {
-          'id': 'claude-code',
-          'name': 'Claude Code',
-          'vendor': 'Anthropic',
-          'status': 'ok',
-          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
-          'items': [
-            {
-              'key': '2c671238-132',
-              'text': 'Added placement: \'full\' and Client autoFocus so a mod\'s pane can fill the terminal in fullscreen mode until you press Esc, with its Client taking keys from the start',
-              'date': '2026-12-01',
-              'version': '2.1.334',
-              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
-            },
-            {
-              'key': '3a3025e7-138',
-              'text': 'Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (anthropics/claude-code (anthropics/claude-code',
-              'date': '2026-12-01',
-              'version': '2.1.334',
-              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
-            },
-            {
-              'key': '6a3cb700-108',
-              'text': 'Added folder-level REVIEW.md support to /code-review: local reviews also follow REVIEW.md files in folders above a committed change',
-              'date': '2026-12-01',
-              'version': '2.1.334',
-              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
-            },
-            {
-              'key': 'a4925a98-75',
-              'text': 'Added an Auto-compact window row to /config to see and change the size that /autocompact sets',
-              'date': '2026-12-01',
-              'version': '2.1.334',
-              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
-            },
-            {
-              'key': 'cbad2349-144',
-              'text': 'Added cacheWrite5m, cacheWrite1h and, for Haiku 5.5, longPrompt to modelPricing, and cache_write_5m, cache_write_1h, long_prompt to gateway pricing.overrides; old keys still work',
-              'date': '2026-12-01',
-              'version': '2.1.334',
-              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
-            }
-          ],
-          'count': 5
-        },
-        {
-          'id': 'qoder-cn',
-          'name': 'Qoder CN',
-          'vendor': '阿里巴巴',
-          'status': 'ok',
-          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
-          'items': [
-            {
-              'key': '75da6a2c-67',
-              'text': 'QBot ：可创建全天候在线的 AI 团队。你在对话中交代任务，QBot 可在云电脑上执行、主动跟进，也可将工作委派给已授权的本地设备，并在对话中交付成果',
-              'date': '2026-12-01',
-              'version': '0.6.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
-            },
-            {
-              'key': 'b2e5f883-36',
-              'text': '统一工作台 ：编程与通用任务共用一个工作台，无需切换模式。常用入口可固定到导航栏',
-              'date': '2026-12-01',
-              'version': '0.6.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
-            },
-            {
-              'key': 'c0bcbb08-42',
-              'text': 'Cursor 导入 ：可从 Cursor 导入本机对话、定时任务，以及用户级技能、插件和 MCP 连接器',
-              'date': '2026-12-01',
-              'version': '0.6.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
-            },
-            {
-              'key': 'd22f3624-70',
-              'text': 'Forge（Beta） ：可按需选择研发阶段，为每个阶段指定模型。智能体分工完成开发、测试和评审，你可以在主任务中查看各阶段结果，对照验收标准决定是否接受变更',
-              'date': '2026-12-01',
-              'version': '0.6.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
-            },
-            {
-              'key': 'eff92912-41',
-              'text': '回答风格 ：可为内置 Qoder 的新对话设置默认的回答详略和表达方式。已有对话保留原有风格',
-              'date': '2026-12-01',
-              'version': '0.6.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
-            }
-          ],
-          'count': 5
-        },
-        {
-          'id': 'zcode',
-          'name': 'ZCode',
-          'vendor': '智谱',
-          'status': 'ok',
-          'changelogUrl': 'https://zcode.z.ai/changelog',
-          'items': [
-            {
-              'key': '227d752e-17',
-              'text': '内置浏览器的「最近访问」显示页面预览图',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': '23c2ecc0-22',
-              'text': 'MCP 设置新增开关，同项目的会话可共用一个进程',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': '30066830-25',
-              'text': '后台子智能体回复后可继续执行自身任务，状态显示更准确',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': '31da4ecc-26',
-              'text': '文本、PDF、视频和 Office 附件可直接在右侧面板预览',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': '49d9c726-21',
-              'text': 'JS 代码引用了跨调用的变量时，结果会附加提示',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': '53fc90e0-42',
-              'text': '主智能体选择 GLM-5.4 模型，内置子智能体选择「默认」时自动组合采用 GLM-5.3-Flash 模型',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': '65e27e98-20',
-              'text': '停止或删除分享前会提示附件访问的剩余时限',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': '6c18df52-24',
-              'text': '远程项目支持工作树，并可在设置的「工作树」页面统一管理',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': '89d68a48-22',
-              'text': '智能体最新一轮的文件改动会保留，可直接进入审查',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': '8b8fb9e8-16',
-              'text': '并行任务显示各阶段数量与失败汇总',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': '975a3f4-24',
-              'text': '大文本预览上限提升到 512 KB，超出时可打开原文件',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': 'b63d304e-22',
-              'text': '超过 10 页的 PDF 改为分页引用，由模型按需读取',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': 'b70227ee-14',
-              'text': '优化图标、间距、滚动条等界面细节',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': 'bda110a4-21',
-              'text': '目录和「变更」区新增 Git 菜单，可快速提交和推送',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': 'c0fb1b38-31',
-              'text': '浏览器任务可操控你的 Chrome 或 Edge，并支持设置默认浏览器',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': 'c5f6e7c0-17',
-              'text': '新增西班牙语、巴西葡语等五种界面语言',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': 'dd3bb99b-12',
-              'text': '对话注释不再限制最多 8 条',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            },
-            {
-              'key': 'e9da4f1c-33',
-              'text': '右侧面板新建标签页时新增搜索和访问，可快速访问浏览器或查找文件和功能',
-              'date': '2026-12-01',
-              'version': '4.1.2',
-              'url': 'https://zcode.z.ai/changelog'
-            }
-          ],
-          'count': 18
-        }
-      ]
-    },
-    {
       'month': '2026-11',
       'label': '2026年11月',
-      'count': 397,
-      'toolCount': 12,
+      'count': 387,
+      'toolCount': 10,
       'multi': [
         {
           'key': '40c86e40-36',
@@ -2478,7 +2180,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/openai/codex/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '14b52b8-67',
@@ -2733,7 +2435,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '11472d14-89',
@@ -3786,7 +3488,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '3b333f24-165',
@@ -4013,7 +3715,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Kimi Code',
           'vendor': 'Moonshot AI',
           'status': 'ok',
-          'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
+          'changelogUrl': '',
           'items': [
             {
               'key': '4a5de490-66',
@@ -4156,7 +3858,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'DeepSeek Harness',
           'vendor': 'DeepSeek',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '36cffb68-53',
@@ -4334,7 +4036,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Qoder CN',
           'vendor': '阿里巴巴',
           'status': 'ok',
-          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
+          'changelogUrl': '',
           'items': [
             {
               'key': '6d6a95df-63',
@@ -4487,84 +4189,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 21
         },
         {
-          'id': 'qoder-cn-ide',
-          'name': 'Qoder CN IDE',
-          'vendor': '阿里巴巴',
-          'status': 'ok',
-          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log',
-          'items': [
-            {
-              'key': '938b1da8-66',
-              'text': '移动端远程控制 ：离开电脑后，可通过 Qoder 移动端查看任务进度、处理确认请求、追加指令或停止任务，也可为 IDE 中已打开的项目新建 Agent 任务',
-              'date': '2026-11-27',
-              'version': '1.42.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'ba88a4a8-71',
-              'text': '自定义会话布局 ：可通过拖拽或标签页菜单，将会话在侧栏与编辑区之间自由移动，草稿、附件、模型选择和会话状态均会保留，方便边看代码边对话，或为长会话扩大阅读区域',
-              'date': '2026-11-27',
-              'version': '1.42.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'b9bd8a1c-45',
-              'text': '会话内查找 ：按 Ctrl/Cmd+F 搜索当前会话，支持区分大小写、全词匹配和正则表达式，快速定位历史内容',
-              'date': '2026-11-20',
-              'version': '1.41.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'd6b83e74-37',
-              'text': '企业设备账号管控 ：企业 IT 可通过系统托管配置，限制设备仅允许登录指定企业的账号',
-              'date': '2026-11-20',
-              'version': '1.41.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '25be1fdc-46',
-              'text': '任务结束后展示耗时与用量 ：任务完成后可直接查看执行耗时、积分用量等信息，便于了解任务执行情况与成本',
-              'date': '2026-11-07',
-              'version': '1.39.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '3effa550-48',
-              'text': '设置页新增「保持此设备唤醒」开关 ：开启后可保持设备唤醒，避免长时间任务因设备休眠中断，无需单独调整系统设置',
-              'date': '2026-11-07',
-              'version': '1.39.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '47858540-72',
-              'text': 'qoder-ide-helper 支持设置与配置管理 ：通过 /qoder-ide-helper 获取产品咨询，也可直接调整回复语言、会话等常用设置，并管理规则、指令与插件',
-              'date': '2026-11-07',
-              'version': '1.39.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'd7438274-53',
-              'text': 'Plan 模式支持切换执行模型 ：方案生成后，可按任务需要切换模型执行，为规划与执行分别选择合适的模型，兼顾效果与成本',
-              'date': '2026-11-07',
-              'version': '1.39.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'e04d5b78-44',
-              'text': '企业管理员可禁用完全访问模式 ：管理员可在管理后台统一禁用成员的完全访问模式，加强组织权限管控',
-              'date': '2026-11-07',
-              'version': '1.39.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            }
-          ],
-          'count': 9
-        },
-        {
           'id': 'traecode',
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '262a9983-38',
@@ -4672,7 +4301,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TRAE',
           'vendor': '字节跳动',
           'status': 'stale',
-          'changelogUrl': 'https://www.trae.cn/changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '4752c35f-54',
@@ -4738,7 +4367,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'ZCode',
           'vendor': '智谱',
           'status': 'ok',
-          'changelogUrl': 'https://zcode.z.ai/changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '25a396bc-22',
@@ -5199,28 +4828,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 65
         },
         {
-          'id': 'codebuddy',
-          'name': 'CodeBuddy',
-          'vendor': '腾讯云',
-          'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
-          'items': [
-            {
-              'key': '52efae8-21',
-              'text': '更新自定义模型 Token Plan 的模型列表',
-              'date': '2026-11-06',
-              'version': '4.12.4',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-4-2026-11-06'
-            }
-          ],
-          'count': 1
-        },
-        {
           'id': 'workbuddy',
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': 'cde6d448-25',
@@ -5356,34 +4968,9 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-10',
       'label': '2026年10月',
-      'count': 340,
-      'toolCount': 12,
+      'count': 334,
+      'toolCount': 10,
       'multi': [
-        {
-          'key': '2aae0b30-30',
-          'text': 'Fast 模型 ：以更快的响应速度缩短等待时间，带来更流畅的对话体验',
-          'date': '2026-10-10',
-          'version': '0.4.4',
-          'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
-          'sources': [
-            {
-              'id': 'qoder-cn',
-              'name': 'Qoder CN',
-              'vendor': '阿里巴巴',
-              'date': '2026-10-10',
-              'version': '0.4.4',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
-            },
-            {
-              'id': 'qoder-cn-ide',
-              'name': 'Qoder CN IDE',
-              'vendor': '阿里巴巴',
-              'date': '2026-10-13',
-              'version': '1.33.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            }
-          ]
-        },
         {
           'key': '2b2b8392-43',
           'text': '支持在桌面悬浮球设置中选择默认打开的面板类型（助手面板或任务面板），并可自定义全局唤起快捷键',
@@ -5741,7 +5328,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/openai/codex/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '55a65079-85',
@@ -6031,7 +5618,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '17db2f60-153',
@@ -6839,7 +6426,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '12d121ac-121',
@@ -7010,7 +6597,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Kimi Code',
           'vendor': 'Moonshot AI',
           'status': 'ok',
-          'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
+          'changelogUrl': '',
           'items': [
             {
               'key': '25c07093-63',
@@ -7118,7 +6705,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'DeepSeek Harness',
           'vendor': 'DeepSeek',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '12da18d8-41',
@@ -7401,7 +6988,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Qoder CN',
           'vendor': '阿里巴巴',
           'status': 'ok',
-          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
+          'changelogUrl': '',
           'items': [
             {
               'key': '4bd17e28-64',
@@ -7528,47 +7115,23 @@ window.CHANGELOG_MONTHLY = {
               'date': '2026-10-14',
               'version': '0.4.7',
               'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
-            }
-          ],
-          'count': 18
-        },
-        {
-          'id': 'qoder-cn-ide',
-          'name': 'Qoder CN IDE',
-          'vendor': '阿里巴巴',
-          'status': 'ok',
-          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log',
-          'items': [
-            {
-              'key': '113b92a4-57',
-              'text': 'SSH 远程连接支持代理配置 ：可为 SSH 远程连接单独设置 Proxy，不影响本地网络环境，适合需要通过代理访问远程主机的场景',
-              'date': '2026-10-27',
-              'version': '1.37.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
             },
             {
-              'key': '6b895448-58',
-              'text': '内置 qoder-ide-helper 技能 ：可在对话中咨询产品功能、配置方法与扩展安装，并支持直接完成相关设置，降低上手与排障成本',
-              'date': '2026-10-27',
-              'version': '1.37.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '2708f12c-30',
-              'text': '模型选择器新增繁忙状态、上新标识和活动标识，帮助选择更合适的模型',
-              'date': '2026-10-23',
-              'version': '1.36.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
+              'key': '2aae0b30-30',
+              'text': 'Fast 模型 ：以更快的响应速度缩短等待时间，带来更流畅的对话体验',
+              'date': '2026-10-10',
+              'version': '0.4.4',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
             }
           ],
-          'count': 3
+          'count': 19
         },
         {
           'id': 'traecode',
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '286cb0ca-41',
@@ -7676,7 +7239,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TRAE',
           'vendor': '字节跳动',
           'status': 'stale',
-          'changelogUrl': 'https://www.trae.cn/changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '957f9dd-25',
@@ -7707,7 +7270,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'ZCode',
           'vendor': '智谱',
           'status': 'ok',
-          'changelogUrl': 'https://zcode.z.ai/changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '18c37848-26',
@@ -7923,42 +7486,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 30
         },
         {
-          'id': 'codebuddy',
-          'name': 'CodeBuddy',
-          'vendor': '腾讯云',
-          'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
-          'items': [
-            {
-              'key': '7f57a520-40',
-              'text': '插件市场新增企业套件：企业下发的套件可直接在插件市场与 Agents 的「企业」分类中查看',
-              'date': '2026-10-30',
-              'version': '4.12.3',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-3-2026-10-30'
-            },
-            {
-              'key': '2a809120-63',
-              'text': '工具输出过长时自动截断并把全文保存到对话目录，AI 需要时可按需读回：读取超大文件、抓取长网页或外部接入工具返回的超长内容不再占满对话',
-              'date': '2026-10-14',
-              'version': '4.12.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-2-2026-10-14'
-            },
-            {
-              'key': '5650ecb7-69',
-              'text': '模型选择器新增「上下文长度」档位选择：支持多档位的模型可以选择 200K / 1M 等档位，选择后真正影响对话可用空间，并按会话与模型记忆，新建对话沿用上次选择',
-              'date': '2026-10-14',
-              'version': '4.12.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-2-2026-10-14'
-            }
-          ],
-          'count': 3
-        },
-        {
           'id': 'workbuddy',
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '4a03d98c-30',
@@ -8136,8 +7668,8 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-09',
       'label': '2026年9月',
-      'count': 370,
-      'toolCount': 10,
+      'count': 349,
+      'toolCount': 8,
       'multi': [],
       'tools': [
         {
@@ -8145,7 +7677,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/openai/codex/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': 'c420ef24-97',
@@ -8561,7 +8093,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '46672da0-112',
@@ -9369,7 +8901,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Kimi Code',
           'vendor': 'Moonshot AI',
           'status': 'ok',
-          'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
+          'changelogUrl': '',
           'items': [
             {
               'key': '26275218-25',
@@ -9547,7 +9079,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'DeepSeek Harness',
           'vendor': 'DeepSeek',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '20f07a80-59',
@@ -9963,7 +9495,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Qoder CN',
           'vendor': '阿里巴巴',
           'status': 'ok',
-          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
+          'changelogUrl': '',
           'items': [
             {
               'key': '60af5b9b-42',
@@ -10088,63 +9620,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 17
         },
         {
-          'id': 'qoder-cn-ide',
-          'name': 'Qoder CN IDE',
-          'vendor': '阿里巴巴',
-          'status': 'ok',
-          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log',
-          'items': [
-            {
-              'key': '6452c14b-18',
-              'text': '首次打开项目时新增代码库索引创建说明',
-              'date': '2026-09-22',
-              'version': '1.31.2',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '7c1201cc-15',
-              'text': '提升 WSL 启动速度与连接稳定性',
-              'date': '2026-09-15',
-              'version': '1.30.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'd6f8ad64-25',
-              'text': 'Qoder CN IDE 启动时默认进入 Editor 视窗',
-              'date': '2026-09-15',
-              'version': '1.30.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '9205fcf1-53',
-              'text': '分组管理与自定义规则 ：管理员可按分组进行管理，并自定义 L1 正则规则及 L2、L3 扫描提示词，让扫描更贴合企业安全规范',
-              'date': '2026-09-08',
-              'version': '1.29.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'e5ca3c59-56',
-              'text': '云端全量扫描与漏洞看板 ：L4 全量扫描升级为云端异步执行，突破一万行代码限制；企业漏洞看板帮助管理员快速掌握整体安全风险',
-              'date': '2026-09-08',
-              'version': '1.29.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'c1da4078-148',
-              'text': 'Qoder CN 企业专属版新增私域智控能力（PDC）： 让Qoder 在客户 VPC 内将散落各处的出公网能力统一收敛到「安全」模块下「私域智控」之中，实现出网集中管控、企业按需放行、全程可审计。支持隔离级/受控级/增强级三级模式一键切换与逐项微调，策略经端侧强制下发、用户不可覆盖。目前该能力仅支持企业定向开启，详情请参阅 私域智控帮助文档',
-              'date': '2026-09-01',
-              'version': '1.28.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            }
-          ],
-          'count': 6
-        },
-        {
           'id': 'traecode',
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '25379f55-8',
@@ -10182,7 +9662,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'ZCode',
           'vendor': '智谱',
           'status': 'ok',
-          'changelogUrl': 'https://zcode.z.ai/changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '29f3f084-23',
@@ -10398,126 +9878,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 30
         },
         {
-          'id': 'codebuddy',
-          'name': 'CodeBuddy',
-          'vendor': '腾讯云',
-          'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
-          'items': [
-            {
-              'key': '1279384-34',
-              'text': '命令卡片的「自动运行」下拉新增「所有对话自动运行」，一次设置即可对所有对话生效',
-              'date': '2026-09-20',
-              'version': '4.12.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-1-2026-09-20'
-            },
-            {
-              'key': '5dcf9da0-29',
-              'text': '项目指引文件支持 @path 引用其他说明文件，可拆成多个文件维护',
-              'date': '2026-09-20',
-              'version': '4.12.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-1-2026-09-20'
-            },
-            {
-              'key': 'b610eba4-22',
-              'text': '项目记忆的存储位置与格式与命令行版本保持一致',
-              'date': '2026-09-20',
-              'version': '4.12.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-1-2026-09-20'
-            },
-            {
-              'key': 'c0f966c4-18',
-              'text': '长会话历史支持向上滚动加载更早的消息',
-              'date': '2026-09-20',
-              'version': '4.12.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-1-2026-09-20'
-            },
-            {
-              'key': 'd075facc-45',
-              'text': '企业来源的技能安装时可以选择「用户级」或「项目级」，项目级技能可随项目共享给团队成员，并支持更新与卸载',
-              'date': '2026-09-20',
-              'version': '4.12.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-1-2026-09-20'
-            },
-            {
-              'key': '480a7b25-30',
-              'text': '新增 Codebase Search（代码库检索）工具的启用 / 禁用开关',
-              'date': '2026-09-04',
-              'version': '4.12.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-0-2026-09-04'
-            },
-            {
-              'key': '522df5e4-31',
-              'text': '新增禅模式（Zen Mode），一键隐藏编辑区与底部面板，专注与 AI 对话',
-              'date': '2026-09-04',
-              'version': '4.12.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-0-2026-09-04'
-            },
-            {
-              'key': '52751530-47',
-              'text': '历史会话支持批量管理：可勾选多条一键导出为 zip 或删除，单个文件与 zip 包均可导入，常用会话支持置顶',
-              'date': '2026-09-04',
-              'version': '4.12.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-0-2026-09-04'
-            },
-            {
-              'key': '58011d0-33',
-              'text': '新增生图 / 生视频等高积分操作的前置确认，确认后才会执行，避免误触消耗积分',
-              'date': '2026-09-04',
-              'version': '4.12.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-0-2026-09-04'
-            },
-            {
-              'key': '5a7979d8-32',
-              'text': '自定义 Agent 支持单独配置思考强度与思考开关，不再受全局设置限制',
-              'date': '2026-09-04',
-              'version': '4.12.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-0-2026-09-04'
-            },
-            {
-              'key': '80201f98-28',
-              'text': '模型选择器新增「打开配置文件」入口，一键打开并编辑本地模型配置',
-              'date': '2026-09-04',
-              'version': '4.12.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-0-2026-09-04'
-            },
-            {
-              'key': '8d41be24-34',
-              'text': '新增统一的插件与 Skill 市场，浏览、搜索、安装、更新与卸载都在同一入口完成',
-              'date': '2026-09-04',
-              'version': '4.12.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-0-2026-09-04'
-            },
-            {
-              'key': 'aba26e85-56',
-              'text': '新增多根工作区支持：一个窗口可以同时打开多个项目目录，AI 能同时理解每个项目的规则、技能与自定义命令，不必再反复开关窗口',
-              'date': '2026-09-04',
-              'version': '4.12.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-0-2026-09-04'
-            },
-            {
-              'key': 'b3fe2efa-39',
-              'text': '新增 PostToolUse Hook 支持，Hook 改写后的工具结果能被 AI 正确读取',
-              'date': '2026-09-04',
-              'version': '4.12.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-0-2026-09-04'
-            },
-            {
-              'key': 'dbd2b68a-33',
-              'text': '新增 CloudStudio 已部署环境的查看与删除，部署记录可自助清理',
-              'date': '2026-09-04',
-              'version': '4.12.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-12-0-2026-09-04'
-            }
-          ],
-          'count': 15
-        },
-        {
           'id': 'workbuddy',
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '17068510-35',
@@ -10835,8 +10200,8 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-08',
       'label': '2026年8月',
-      'count': 217,
-      'toolCount': 10,
+      'count': 197,
+      'toolCount': 8,
       'multi': [],
       'tools': [
         {
@@ -10844,7 +10209,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/openai/codex/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '3e6fccc9-110',
@@ -11043,7 +10408,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '3486b764-117',
@@ -11445,7 +10810,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Kimi Code',
           'vendor': 'Moonshot AI',
           'status': 'ok',
-          'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
+          'changelogUrl': '',
           'items': [
             {
               'key': '147302d8-66',
@@ -11686,7 +11051,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'DeepSeek Harness',
           'vendor': 'DeepSeek',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '22a5b910-29',
@@ -11857,7 +11222,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Qoder CN',
           'vendor': '阿里巴巴',
           'status': 'ok',
-          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
+          'changelogUrl': '',
           'items': [
             {
               'key': '49c1f2fc-14',
@@ -11905,119 +11270,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 6
         },
         {
-          'id': 'qoder-cn-ide',
-          'name': 'Qoder CN IDE',
-          'vendor': '阿里巴巴',
-          'status': 'ok',
-          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log',
-          'items': [
-            {
-              'key': '47a79b70-30',
-              'text': '支持企业禁用内置浏览器的外网访问，满足组织级安全与运维管控要求',
-              'date': '2026-08-29',
-              'version': '1.27.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '4335dfa0-90',
-              'text': 'Linux： 软件包名称由 qoder-cn 调整为 qoder-cn-ide ，主程序路径由 /usr/share/qoder-cn/qoder-cn 调整为 /usr/share/qoder-cn-ide/qoder-cn-ide',
-              'date': '2026-08-25',
-              'version': '1.26.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '62db3d38-62',
-              'text': 'Windows： 安装目录由 QoderCN 调整为 Qoder CN IDE ，主程序由 QoderCN.exe 调整为 Qoder CN IDE.exe',
-              'date': '2026-08-25',
-              'version': '1.26.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '9b682af8-77',
-              'text': 'macOS： 应用路径由 Qoder CN.app/Contents/MacOS/Electron 调整为 Qoder CN IDE.app/Contents/MacOS/Qoder CN',
-              'date': '2026-08-25',
-              'version': '1.26.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '5b07267b-83',
-              'text': 'Windows 支持应用窗口快照： 双击 Ctrl 快速截取当前最前应用窗口，或在实时语音中提及屏幕内容时自动读取前台应用，将画面作为上下文提供给智能体，助其更快理解你正在查看的内容',
-              'date': '2026-08-19',
-              'version': '1.25.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '91411d34-50',
-              'text': 'Marketplace 中文适配： Marketplace 支持中文界面，插件浏览、搜索与使用在中文场景下更友好',
-              'date': '2026-08-19',
-              'version': '1.25.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'ae41bfd0-37',
-              'text': '代码评审默认范围调整为对话级： 通过内置指令触发评审时，默认评审当前会话相关改动',
-              'date': '2026-08-12',
-              'version': '1.24.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'b44d21f8-35',
-              'text': 'Spec 使用体验优化： 支持复制内容、便捷打开所在路径，并可跳转至下载后的路径',
-              'date': '2026-08-12',
-              'version': '1.24.1',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '2114c230-75',
-              'text': '支持 HTTP Hooks： 在工具调用、会话等关键节点，自动将事件发送到已配置的 HTTP 接口，并依据返回结果放行、拦截或注入上下文，便于集中实施安全策略、审计与外部集成',
-              'date': '2026-08-06',
-              'version': '1.23.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '273bc302-58',
-              'text': '定时任务能力全面升级： 支持通过会话或手动配置快速创建任务，支持更多定时任务类型；新增统一管理模块，让任务查看与管理更高效便捷',
-              'date': '2026-08-06',
-              'version': '1.23.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '4899efac-46',
-              'text': '支持侧边任务： 针对主任务中的细节或衍生问题，可发起关联侧边任务同步处理，不打断主线任务，提升处理效率',
-              'date': '2026-08-06',
-              'version': '1.23.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '57bce858-39',
-              'text': '支持通过 Deeplink 一键安装插件： 打开链接即可发起安装，插件的共享与分发更便捷',
-              'date': '2026-08-06',
-              'version': '1.23.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '964e4130-50',
-              'text': '实时语音支持声纹识别： 在“设置 > 语音 > 实时语音”中开启声纹识别，可以在多人或嘈杂环境中更精准地识别当前用户的声音',
-              'date': '2026-08-06',
-              'version': '1.23.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'ecb8b18a-61',
-              'text': 'Quest Live Voice 支持绑定工作区： 发起实时语音时支持选择所属工作区，语音任务将自动带入对应工程上下文，并归档到正确位置',
-              'date': '2026-08-06',
-              'version': '1.23.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            }
-          ],
-          'count': 14
-        },
-        {
           'id': 'traecode',
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': 'daeb987d-28',
@@ -12055,7 +11312,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'ZCode',
           'vendor': '智谱',
           'status': 'ok',
-          'changelogUrl': 'https://zcode.z.ai/changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '171a42c8-24',
@@ -12117,63 +11374,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 8
         },
         {
-          'id': 'codebuddy',
-          'name': 'CodeBuddy',
-          'vendor': '腾讯云',
-          'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
-          'items': [
-            {
-              'key': 'c710a424-28',
-              'text': '安全删除新增全局开关，批量删除确认阈值支持自定义（默认 500）',
-              'date': '2026-08-14',
-              'version': '4.11.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-11-1-2026-08-14'
-            },
-            {
-              'key': '48a3f6b8-36',
-              'text': '新增 Safe-Delete 安全删除能力，将文件删除操作自动转为移入系统回收站',
-              'date': '2026-08-06',
-              'version': '4.11.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-11-0-2026-08-06'
-            },
-            {
-              'key': 'd5941b00-25',
-              'text': '新增 LSP 语义工具，提升 Agent 代码理解与导航能力',
-              'date': '2026-08-06',
-              'version': '4.11.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-11-0-2026-08-06'
-            },
-            {
-              'key': 'd68405f8-13',
-              'text': '历史对话支持按提问内容搜索',
-              'date': '2026-08-06',
-              'version': '4.11.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-11-0-2026-08-06'
-            },
-            {
-              'key': 'ed5da5c8-22',
-              'text': '新增 Miora 素材库接入，支持将素材添加到对话',
-              'date': '2026-08-06',
-              'version': '4.11.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-11-0-2026-08-06'
-            },
-            {
-              'key': 'f77e1518-14',
-              'text': '历史对话支持 JSON 导入/导出',
-              'date': '2026-08-06',
-              'version': '4.11.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-11-0-2026-08-06'
-            }
-          ],
-          'count': 6
-        },
-        {
           'id': 'workbuddy',
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '2e52af-40',
@@ -12463,8 +11668,8 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-07',
       'label': '2026年7月',
-      'count': 188,
-      'toolCount': 7,
+      'count': 127,
+      'toolCount': 5,
       'multi': [],
       'tools': [
         {
@@ -12472,7 +11677,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/openai/codex/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '223e35cc-85',
@@ -12650,7 +11855,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '1ad3dae8-136',
@@ -12961,7 +12166,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Kimi Code',
           'vendor': 'Moonshot AI',
           'status': 'ok',
-          'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
+          'changelogUrl': '',
           'items': [
             {
               'key': '41df04f0-24',
@@ -13184,273 +12389,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 31
         },
         {
-          'id': 'qoder-cn-ide',
-          'name': 'Qoder CN IDE',
-          'vendor': '阿里巴巴',
-          'status': 'ok',
-          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log',
-          'items': [
-            {
-              'key': '16c6f174-37',
-              'text': '企业私有插件市场：支持浏览、安装和使用企业私有插件，实现企业内部插件的共享与分发',
-              'date': '2026-07-31',
-              'version': '1.9.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '48d940ca-87',
-              'text': 'Quest 模式支持插件市场管理： 新增插件分类、下载量等详情展示，支持按用户级或项目级设置安装范围，并提供启用、禁用管理能力。同时支持创建和导入自定义插件，帮助用户更高效地发现、管理和使用插件',
-              'date': '2026-07-31',
-              'version': '1.9.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '4a95ad32-50',
-              'text': 'Markdown 文件预览态支持编辑： 在 Quest 视窗中，预览 Markdown 文件时支持直接编辑，操作更便捷',
-              'date': '2026-07-31',
-              'version': '1.9.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '66560100-44',
-              'text': 'Qoder CN（全家桶）企业专属版新增支持 QoderWake CN 和 Qoder CN Mobile',
-              'date': '2026-07-31',
-              'version': '1.9.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '8a09f9ac-108',
-              'text': 'Better Harness 能力上线，打造更好的 harness 工程： 新增 Better Harness 能力，可从多个维度检查项目中的 harness 工程实践并提供针对性改进建议。支持一键发起修复，由 Agent 自动分析问题并生成修复方案',
-              'date': '2026-07-31',
-              'version': '1.9.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '8e0349e0-74',
-              'text': 'Canvas 支持分享和标注： 新增 Canvas 企业内分享能力，可便捷地将画布内容在企业内分享。同时新增 Canvas 标注能力，方便直接在画布内容上进行修改和优化',
-              'date': '2026-07-31',
-              'version': '1.9.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '8e552a0-34',
-              'text': '企业版能力更新： Qoder CN（全家桶）企业标准版/企业专属版还新增以下特性',
-              'date': '2026-07-31',
-              'version': '1.9.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '9acce3c0-34',
-              'text': '动口即开工：把想法直接说出来，直接转化为任务并持续推进，省去逐字输入的繁琐',
-              'date': '2026-07-31',
-              'version': '1.9.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'a23809c4-33',
-              'text': '像聊天一样推进：通过自然的对话讨论想法、梳理思路、澄清需求，轻盈不打断心流',
-              'date': '2026-07-31',
-              'version': '1.9.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'c4c629a8-48',
-              'text': '跨屏幕工作：悬浮球始终伴随在任何应用之上，可以把你正在看的内容变成上下文，让 Qoder 看见你的工作现场',
-              'date': '2026-07-31',
-              'version': '1.9.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'd4e66561-40',
-              'text': 'Qoder Voice —— 国内首个上线实时语音交互功能的 Agentic platform',
-              'date': '2026-07-31',
-              'version': '1.9.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'f3b19d84-43',
-              'text': '企业级 MCP 统一管控：企业管理员可统一管控成员对 MCP Server 的访问，保障企业数据安全',
-              'date': '2026-07-31',
-              'version': '1.9.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '318ed2fd-84',
-              'text': 'Qoder Security 正式发布： 聚焦 AI 编码时代的安全能力。支持 L1 / L2 / L3 三层渐进式扫描，将安全审查嵌入代码生成、对话、提交的每个环节，并支持一键快捷修复，让每行代码提交即安全',
-              'date': '2026-07-21',
-              'version': '1.8.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '7bcf5c70-40',
-              'text': '新增行为推荐卡片： 根据当前使用场景智能提供下一步行为推荐建议，提升操作效率与使用体验',
-              'date': '2026-07-21',
-              'version': '1.8.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '22601a4-43',
-              'text': '新增语音输入： 语音转文字后可自动优化口语化表达，让输入内容更清晰、自然，提升与智能体的对话质量',
-              'date': '2026-07-15',
-              'version': '1.7.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '5cd59908-40',
-              'text': '浏览器可视化标注： 浏览器操作过程中支持直接选中元素、圈选标注，辅助页面可视化调试与调整',
-              'date': '2026-07-15',
-              'version': '1.7.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'b700ba70-64',
-              'text': 'Workspace 支持添加文件夹： Quest 支持将多个文件夹添加到同一 Workspace，方便在一个工作区内灵活组织和管理多目录内容',
-              'date': '2026-07-15',
-              'version': '1.7.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'dc58ac5c-215',
-              'text': '支持 Qoder CN（全家桶）Enterprise 版订阅： Qoder CN（全家桶）Enterprise 版，包含 Teams 全部功能，还增加了基于群组的权限和计费管理、多维度模型策略管控、插件分享与下发管控、企业私有能力市场、操作审计、优先服务支持。同时，支持 Qoder CN（原灵码）企业标准版迁移到 Qoder CN（全家桶）Teams 版和 Enterprise 版，升级后企业成员登录新账号可将原实例账号下的 AI 数据（如会话历史、规则、记忆、智能体、代码索引）等迁移到新账号，历史记录不会丢失',
-              'date': '2026-07-15',
-              'version': '1.7.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'eb15f9a4-114',
-              'text': 'Hook 能力全面升级： 新增 SessionStart、SessionEnd、SubagentStart、SubagentStop、Notification 五类事件；新增 Hook 异步唤醒能力（asyncRewake）；工具事件支持 if 条件匹配指定工具',
-              'date': '2026-07-15',
-              'version': '1.7.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '42a9ee24-38',
-              'text': '单次定时任务 ：支持将目标（Goal）或 Spec 设置为单次定时任务，在指定时间启动执行',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '436967c8-30',
-              'text': 'Spec 设为目标执行 ：生成 Spec 后，可直接将其设为目标发起执行',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '46012708-38',
-              'text': 'HTML 文件预览 ：支持在 Quest 场景中直接预览 HTML 文件，查看页面效果更便捷',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '48646f44-13',
-              'text': '支持更高效地折叠冗长会话流',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '51ea4d48-34',
-              'text': 'Remote SSH 网络 ：优化网络代理路径，提升远程连接场景下的传输稳定性',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '54a22030-57',
-              'text': 'Worktree 协作 ：新增未提交变更处理与工作树清理能力，让任务分支管理更清晰、更可控。优化协作链路，支持 handoff 能力',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '5ae0fed0-46',
-              'text': '文件操作与交互： 丰富文件树右键菜单操作能力，常用文件操作更集中。支持拖拽等方式向文件树添加外部文件',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '6a078b14-45',
-              'text': '目标 (Goal) 驱动任务执行 ：支持在 Quest 视窗中设定目标，智能体将围绕目标持续执行，直至任务完成',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '6ca0ec70-24',
-              'text': '文件树样式： 优化文件树整体样式，与编辑区风格保持统一',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '74090b94-16',
-              'text': '桌面端架构 ：提升兼容性与运行稳定性',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '7aaa66d8-31',
-              'text': '任务侧栏升级 ：新增分组、排序、显隐自定义组件，提升多任务查看和切换效率',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '9782c808-38',
-              'text': 'Canvas 识别： 优化 Canvas 对项目配置的识别能力，提升代码理解与诊断准确性',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '9da1e65c-29',
-              'text': '知识卡导出： 优化知识卡导出结构，提升导出结果的清晰度与使用体验',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'a3dd5658-32',
-              'text': '文本文件处理： 优化手动引入文本文件的处理方式，避免内容截断与理解偏差',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'c05b8930-35',
-              'text': '插话（Steer） ：任务执行过程中可随时补充方向或修正要求，减少中断和重复开始',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'c349e188-37',
-              'text': '浏览器状态复用 ：同一工作区内切换会话时可复用浏览器状态，减少重复打开与重新加载',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'e277da00-64',
-              'text': 'Quest 批注可直接加入上下文： 支持在 Spec、代码与 Diff 视图中针对具体内容添加批注，并将反馈直接交给智能体，帮助其准确理解修改要求',
-              'date': '2026-07-07',
-              'version': '1.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            }
-          ],
-          'count': 36
-        },
-        {
           'id': 'traecode',
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '2e443ac8-22',
@@ -13484,196 +12427,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 4
         },
         {
-          'id': 'codebuddy',
-          'name': 'CodeBuddy',
-          'vendor': '腾讯云',
-          'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
-          'items': [
-            {
-              'key': '54a03738-26',
-              'text': '新增首轮问答完成后自动生成会话标题，并支持在设置中开关',
-              'date': '2026-07-17',
-              'version': '4.10.3',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-3-2026-07-17'
-            },
-            {
-              'key': 'f5b1a83c-19',
-              'text': '新增历史会话切换时思考强度继承上次选择',
-              'date': '2026-07-17',
-              'version': '4.10.3',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-3-2026-07-17'
-            },
-            {
-              'key': '3ab07d20-44',
-              'text': '新增 Agent 步数限制设置项，支持为主 Agent 与子 Agent 分别配置最大步数（0 表示不限制）',
-              'date': '2026-07-14',
-              'version': '4.10.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-2-2026-07-14'
-            },
-            {
-              'key': '6715969a-28',
-              'text': '新增会话 Tab 切换时 Max 模式状态继承前一个 Tab 的设置',
-              'date': '2026-07-14',
-              'version': '4.10.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-2-2026-07-14'
-            },
-            {
-              'key': '14cf537c-12',
-              'text': '新增终端命令静默执行模式',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': '14e69068-12',
-              'text': '新增无项目时的空状态引导',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': '2bd3fd18-21',
-              'text': '新增切换聊天 Tab 后恢复到切走前的滚动位置',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': '3c264f6c-24',
-              'text': '新增 IDE 输入框接入 Skills 和新建自定义模型',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': '468fd79c-18',
-              'text': '新增 md/html 文件默认进入源码模式',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': '49e76c-22',
-              'text': '新增支持 Remote SSH 远程连接 macOS',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': '564c979b-27',
-              'text': '新增源代码管理（SCM）支持 Git Worktree 管理功能',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': '5b005d6e-26',
-              'text': '新增高亮内置和自定义的危险命令，并差异化危险命令确认框',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': '68a77a7c-23',
-              'text': '新增工作区名置于窗口标题最前，优化多窗口区分体验',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': '772c6d7e-12',
-              'text': '新增模型响应状态提示体系',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': '7ac65c34-12',
-              'text': '新增对话面板内联搜索功能',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': '83f9f39c-26',
-              'text': '新增 AskUserQuestion 选项支持自定义输入',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': '89d630ec-29',
-              'text': '新增设置页滚动定位并高亮 Command Security 分组',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': '97e8d528-17',
-              'text': '新增模型思考强度选择与思考模式开关',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': '9a43e4c0-13',
-              'text': '新增对话框拖拽文件添加能力',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': '9ba670a8-14',
-              'text': '新增编辑后自动弹 Diff 开关',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': 'a40d8f90-19',
-              'text': '新增 SubAgents 子代理状态指示器',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': 'a415bba0-36',
-              'text': '新增 MCP 云端托管 OAuth 授权，信任连接的客户端为 CodeBuddy 应用',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': 'ac5a4702-18',
-              'text': '新增 autoRun 配置项并支持持久化',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': 'ce6adb84-43',
-              'text': '升级上游 VS Code 基线从 1.102 至 1.106（Electron 37 / Chromium 138）',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            },
-            {
-              'key': 'd7f76f47-26',
-              'text': '新增 自定义模型 Token Plan 多套餐及模型配置同步',
-              'date': '2026-07-10',
-              'version': '4.10.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-10-0-2026-07-10'
-            }
-          ],
-          'count': 25
-        },
-        {
           'id': 'workbuddy',
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '48e66dc4-63',
@@ -13858,8 +12616,8 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-06',
       'label': '2026年6月',
-      'count': 259,
-      'toolCount': 8,
+      'count': 204,
+      'toolCount': 6,
       'multi': [],
       'tools': [
         {
@@ -13867,7 +12625,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/openai/codex/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '42317098-123',
@@ -14185,7 +12943,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '5fbd8c16-135',
@@ -14482,7 +13240,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '3c89a710-39',
@@ -14499,7 +13257,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Kimi Code',
           'vendor': 'Moonshot AI',
           'status': 'ok',
-          'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
+          'changelogUrl': '',
           'items': [
             {
               'key': '7747bd84-104',
@@ -14932,175 +13690,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 61
         },
         {
-          'id': 'qoder-cn-ide',
-          'name': 'Qoder CN IDE',
-          'vendor': '阿里巴巴',
-          'status': 'ok',
-          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log',
-          'items': [
-            {
-              'key': '38b09450-46',
-              'text': 'Computer Use 支持 Windows ：在 Windows 设备上支持 Computer Use 能力',
-              'date': '2026-06-30',
-              'version': '1.5.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '78532936-22',
-              'text': '专家团新增支持 Qwen 3.7-Max 和 GLM-5.2',
-              'date': '2026-06-30',
-              'version': '1.5.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '7a9b51cc-41',
-              'text': 'Quest 支持无工作区会话 ：无需预先打开工作区也可直接发起会话，适合快速提问与轻量任务',
-              'date': '2026-06-30',
-              'version': '1.5.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '7b32e80c-99',
-              'text': 'RepoWiki 生成更可控： RepoWiki 生成支持前置干预，生成 RepoWiki 前可先指定分析范围与关注视角，支持对话交互式生成知识生成的计划文件，指导 RepoWiki 生成，支持人机结合的知识生成、修改和重写',
-              'date': '2026-06-30',
-              'version': '1.5.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'b2c32b00-53',
-              'text': '新增 Qoder CN 企业专属版 支持一个账号登录 Qoder CN IDE、Qoder CN CLI、QoderWork CN',
-              'date': '2026-06-30',
-              'version': '1.5.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'b4e92da8-43',
-              'text': 'Quest 任务支持快速定位对话 ：Quest 视窗新增侧边定位能力，方便快速跳转到目标对话片段',
-              'date': '2026-06-30',
-              'version': '1.5.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '11641700-125',
-              'text': '一号通用 Qoder CN（全家桶） ： 一个 Qoder CN 账号无缝登录 IDE / JetBrains 插件、QoderWork CN（桌面端）、Qoder CN CLI（终端）、QoderWake CN（数字员工）、Qoder CN Mobile（移动端）及 Cloud Agents（云端 Agent），无需分别注册',
-              'date': '2026-06-20',
-              'version': '1.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '2027f608-65',
-              'text': 'VSC 插件停止支持 ：原 Qoder CN（原灵码）VSC 插件已标记为 Deprecated，不再纳入全家桶产品矩阵。建议切换至 Qoder CN IDE',
-              'date': '2026-06-20',
-              'version': '1.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '38a1f878-53',
-              'text': '内置专家智能体支持自定义提示词： 内置专家智能体现已支持配置自定义提示词，让专家能力更贴合团队规范与个人使用习惯',
-              'date': '2026-06-20',
-              'version': '1.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '4714048-50',
-              'text': '限时模型福利 ： 升级后的用户可享受 Qwen3.7-Max 每日 200 次免费调用的限时活动（结束时间以官网公告为准）',
-              'date': '2026-06-20',
-              'version': '1.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '5ffd3218-58',
-              'text': 'Credits 资源池统一 ： 原账号的 Credits 余额将以 1:1 等价转换至新全家桶账号，且有效期自升级当日起重新计算为一个月',
-              'date': '2026-06-20',
-              'version': '1.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '736f020c-53',
-              'text': '登录入口切换 ：通过「阿里云账号登录」入口自动升级 ， 升级成功后请使用「Qoder CN 账号登录」入口登录，原登录方式不再可用',
-              'date': '2026-06-20',
-              'version': '1.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'b2d70b09-47',
-              'text': 'AI 数据完整保留 ： 历史会话记录、个性化规则、记忆、技能、智能体、代码索引及插件通用设置等，均无损迁移至新账号',
-              'date': '2026-06-20',
-              'version': '1.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'c820d9d1-47',
-              'text': '自定义子智能体支持模型配置： 创建自定义子智能体时可按需指定模型，方便为不同任务选择更匹配的模型能力',
-              'date': '2026-06-20',
-              'version': '1.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'd9f634b5-49',
-              'text': '订单自动退款 ：升级后原订阅的下个周期及之后费用将自动按原支付路径退款，自动续费订单同步取消，无需主动申请',
-              'date': '2026-06-20',
-              'version': '1.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '36f04984-93',
-              'text': '支持在 SSH Remote 中使用 Dev Container ：在 SSH Remote 场景下新增 Dev Container 支持，同时支持 attach 到任意 Docker 容器，提升远程开发环境的灵活性与一致性',
-              'date': '2026-06-10',
-              'version': '1.2.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '5119b810-24',
-              'text': '支持 Lingma IDE 升级到 Qoder CN IDE',
-              'date': '2026-06-10',
-              'version': '0.11.2',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '61e8e9e5-103',
-              'text': 'Mac 端上线 Computer Use 与窗口快照能力： 授权后 Agent 可在 macOS 调用计算机操作、后台操控 App 完成复杂自动化任务；双击 ⌘ Command 即可将最前窗口截图作为上下文交给智能体，理解更精准（仅支持 macOS）',
-              'date': '2026-06-10',
-              'version': '1.2.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '8c762a04-31',
-              'text': '无缝迁移，无需担心。 您的历史会话、规则、记忆、智能体及代码索引将自动保留',
-              'date': '2026-06-10',
-              'version': '0.11.2',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'a71610ad-99',
-              'text': '升级至 Qoder CN ，解锁全新体验。 Quest 独立视窗：沉浸式对话，工作流更专注。Editor 全面焕新：更流畅的人机协同编码体验。面向 Credits 订阅用户，新增Experts 专家团与GLM-5.1、Kimi-K2.6 等模型',
-              'date': '2026-06-10',
-              'version': '0.11.2',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'fd1ed847-81',
-              'text': 'Quest 视窗支持自定义布局和「My Quests」任务看板 ：Quest 视窗支持拖拽拆分窗格以并行处理多任务，并新增「My Quests」看板按状态汇总全部 Quest，进展一览无余',
-              'date': '2026-06-10',
-              'version': '1.2.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'fdd68fb4-51',
-              'text': '专家团支持自定义模型 ：灵活配置专家团及子智能体所使用的模型，可切换内置模型或使用自定义模型，适配更多任务场景',
-              'date': '2026-06-10',
-              'version': '1.2.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            }
-          ],
-          'count': 22
-        },
-        {
           'id': 'traecode',
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': 'ddcec28c-24',
@@ -15162,252 +13756,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 8
         },
         {
-          'id': 'codebuddy',
-          'name': 'CodeBuddy',
-          'vendor': '腾讯云',
-          'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
-          'items': [
-            {
-              'key': '23d36a8c-9',
-              'text': '新增会话 Tab 功能',
-              'date': '2026-06-26',
-              'version': '4.9.15',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-15-2026-06-26'
-            },
-            {
-              'key': '24faa913-38',
-              'text': '新增 Remote SSH 本地 Server SOCKS 数据面常驻，提升远程连接稳定性',
-              'date': '2026-06-26',
-              'version': '4.9.15',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-15-2026-06-26'
-            },
-            {
-              'key': '3ffc0d54-32',
-              'text': '新增 IDE 根据系统内存自适应调整预热池大小，优化低内存设备资源利用',
-              'date': '2026-06-26',
-              'version': '4.9.15',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-15-2026-06-26'
-            },
-            {
-              'key': '4e5e68b4-10',
-              'text': '新增对话消耗显示功能',
-              'date': '2026-06-26',
-              'version': '4.9.15',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-15-2026-06-26'
-            },
-            {
-              'key': '75291388-35',
-              'text': '新增 Stop Hook 通过 loop_limit 配置循环次数上限，避免无限续跑',
-              'date': '2026-06-26',
-              'version': '4.9.15',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-15-2026-06-26'
-            },
-            {
-              'key': '792e1478-30',
-              'text': '新增积分耗尽(credit_exhausted)等订阅/计费提醒类型',
-              'date': '2026-06-26',
-              'version': '4.9.15',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-15-2026-06-26'
-            },
-            {
-              'key': '79d8196c-10',
-              'text': '新增对话历史提问功能',
-              'date': '2026-06-26',
-              'version': '4.9.15',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-15-2026-06-26'
-            },
-            {
-              'key': 'a77ef6d7-10',
-              'text': '新增历史对话搜索功能',
-              'date': '2026-06-26',
-              'version': '4.9.15',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-15-2026-06-26'
-            },
-            {
-              'key': 'c0c705c4-53',
-              'text': '新增 Diff 并排(Side-by-Side)对比模式，支持在设置页切换偏好，文件变更列表新增「在 Diff 编辑器中打开」入口',
-              'date': '2026-06-26',
-              'version': '4.9.15',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-15-2026-06-26'
-            },
-            {
-              'key': 'c2230708-32',
-              'text': '新增命令执行结果块完成后默认折叠收起，减少对话流中长输出的视觉干扰',
-              'date': '2026-06-26',
-              'version': '4.9.15',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-15-2026-06-26'
-            },
-            {
-              'key': '21cee974-12',
-              'text': 'Windows（x64）： 下载',
-              'date': '2026-06-23',
-              'version': '4.9.14',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-14-2026-06-23'
-            },
-            {
-              'key': '3790f23c-18',
-              'text': '同步上游 VSCode 版本至 1.102.3',
-              'date': '2026-06-23',
-              'version': '4.9.14',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-14-2026-06-23'
-            },
-            {
-              'key': '5268c5c-18',
-              'text': 'Agents 页面模型列表显示积分倍率',
-              'date': '2026-06-23',
-              'version': '4.9.14',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-14-2026-06-23'
-            },
-            {
-              'key': '59488a7c-40',
-              'text': 'Agent 独立进程运行，降低 Extension Host 崩溃和内存溢出风险，提升稳定性',
-              'date': '2026-06-23',
-              'version': '4.9.14',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-14-2026-06-23'
-            },
-            {
-              'key': '5ac586a6-27',
-              'text': '新增 Diff 视图模式切换功能，支持差异模式与简单模式切换',
-              'date': '2026-06-23',
-              'version': '4.9.14',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-14-2026-06-23'
-            },
-            {
-              'key': '7d00a567-15',
-              'text': 'macOS（Intel / x64）： 下载',
-              'date': '2026-06-23',
-              'version': '4.9.14',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-14-2026-06-23'
-            },
-            {
-              'key': 'aef21f60-24',
-              'text': 'Agent 子代理模型选择支持继承主 Agent 配置',
-              'date': '2026-06-23',
-              'version': '4.9.14',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-14-2026-06-23'
-            },
-            {
-              'key': 'b5770018-13',
-              'text': 'Linux（x64 / deb）： 下载',
-              'date': '2026-06-23',
-              'version': '4.9.14',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-14-2026-06-23'
-            },
-            {
-              'key': 'bfea6ce8-15',
-              'text': 'Linux（arm64 / deb）： 下载',
-              'date': '2026-06-23',
-              'version': '4.9.14',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-14-2026-06-23'
-            },
-            {
-              'key': 'cf7de2ac-19',
-              'text': 'macOS（Apple 芯片 / arm64）： 下载',
-              'date': '2026-06-23',
-              'version': '4.9.14',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-14-2026-06-23'
-            },
-            {
-              'key': 'eb604f25-17',
-              'text': '新增 JCEF 渲染异常检测并提示升级',
-              'date': '2026-06-23',
-              'version': '4.9.14',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-14-2026-06-23'
-            },
-            {
-              'key': 'fca13c10-24',
-              'text': '新增 Skill 入口文件支持识别小写 skill.md',
-              'date': '2026-06-23',
-              'version': '4.9.14',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-14-2026-06-23'
-            },
-            {
-              'key': '23a89bba-44',
-              'text': '新增 PreToolUse Hook 行为对齐 Claude Code，支持更精细的工具执行权限控制',
-              'date': '2026-06-10',
-              'version': '4.9.13',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-13-2026-06-10'
-            },
-            {
-              'key': '3ec3b164-22',
-              'text': '新增登录时识别并展示 license 相关错误码',
-              'date': '2026-06-10',
-              'version': '4.9.13',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-13-2026-06-10'
-            },
-            {
-              'key': '57f4f160-28',
-              'text': '新增企业自定义模型 / Skill 上传策略，满足企业合规管控需求',
-              'date': '2026-06-10',
-              'version': '4.9.13',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-13-2026-06-10'
-            },
-            {
-              'key': '5d24fdcc-21',
-              'text': '新增自定义模型支持区分同 id 不同来源的模型',
-              'date': '2026-06-10',
-              'version': '4.9.13',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-13-2026-06-10'
-            },
-            {
-              'key': 'e9ec8e24-34',
-              'text': '新增支持 prompt/command/rules 三类 deeplink 导入',
-              'date': '2026-06-10',
-              'version': '4.9.13',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-13-2026-06-10'
-            },
-            {
-              'key': '1d33610-34',
-              'text': '新增 prompt/command/rules 三类 deeplink 导入能力',
-              'date': '2026-06-01',
-              'version': '4.9.12',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-12-2026-06-01'
-            },
-            {
-              'key': '88256dd0-30',
-              'text': '新增 Markdown 和 HTML 预览，支持 Mermaid 图表渲染',
-              'date': '2026-06-01',
-              'version': '4.9.12',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-12-2026-06-01'
-            },
-            {
-              'key': 'c17f244-31',
-              'text': '新增 AppShot 侧边栏捕获，支持快速截取应用画面用于对话上下文',
-              'date': '2026-06-01',
-              'version': '4.9.12',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-12-2026-06-01'
-            },
-            {
-              'key': 'd25441d5-31',
-              'text': '新增自定义模型 modelId 字段，区分同 id 不同来源的自定义模型',
-              'date': '2026-06-01',
-              'version': '4.9.12',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-12-2026-06-01'
-            },
-            {
-              'key': 'da0eca48-36',
-              'text': '新增复制请求 ID 时附带 conversationId，统一输出为 JSON 格式',
-              'date': '2026-06-01',
-              'version': '4.9.12',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-12-2026-06-01'
-            },
-            {
-              'key': 'e26c80b8-15',
-              'text': '新增元宝搜索导流入口整段可点击',
-              'date': '2026-06-01',
-              'version': '4.9.12',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-12-2026-06-01'
-            }
-          ],
-          'count': 33
-        },
-        {
           'id': 'workbuddy',
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '1749617d-29',
@@ -15760,8 +14113,8 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-05',
       'label': '2026年5月',
-      'count': 120,
-      'toolCount': 7,
+      'count': 108,
+      'toolCount': 5,
       'multi': [],
       'tools': [
         {
@@ -15769,7 +14122,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/openai/codex/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '6a2c13d4-97',
@@ -16066,7 +14419,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '3fc506a4-103',
@@ -16356,7 +14709,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Kimi Code',
           'vendor': 'Moonshot AI',
           'status': 'ok',
-          'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
+          'changelogUrl': '',
           'items': [
             {
               'key': '7a8b4e8-79',
@@ -16488,77 +14841,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 18
         },
         {
-          'id': 'qoder-cn-ide',
-          'name': 'Qoder CN IDE',
-          'vendor': '阿里巴巴',
-          'status': 'ok',
-          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log',
-          'items': [
-            {
-              'key': '1034ce5e-56',
-              'text': '新增 /canvas 可视化生成能力：支持通过 /canvas 触发生成可交互的 Canvas 视图，让内容整理、报告展示与分析更直观',
-              'date': '2026-05-30',
-              'version': '1.1.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '50c63e62-46',
-              'text': '为 Credits 的计费体系的企业标准订阅，增加资源包。同时支持企业管理员为成员配置资源包使用上限',
-              'date': '2026-05-30',
-              'version': '1.1.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'fc7d1128-55',
-              'text': '代码评审能力增强：新增支持 /ultra-review，提升代码评审的分析深度与建议质量，帮助你更快发现潜在问题并改进实现',
-              'date': '2026-05-30',
-              'version': '1.1.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '5676d0b4-37',
-              'text': '企业版存量订阅在当前合同周期内按原价格与权益执行，新增席位或续费按新定价执行',
-              'date': '2026-05-20',
-              'version': '1.0.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'a85f5780-59',
-              'text': 'Qoder CN（原灵码）升级为基于 Credits 的计费体系，所有版本订阅计划按实际使用量抵扣 Credits。详情请参考 计费说明',
-              'date': '2026-05-20',
-              'version': '1.0.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'b8f9eca8-38',
-              'text': '新增 GLM-5.1、Kimi-K2.6 等模型支持 ：为智能问答和智能体模式提供更多模型选择',
-              'date': '2026-05-20',
-              'version': '1.0.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'e057f610-163',
-              'text': 'Experts 专家团模式正式开放 ：多专家并行，高质量交付，覆盖从方案设计、编码、质量检查全链路，支持从方案设计到代码交付的端到端流水线；自演进 AI 团队，越用越懂你，持续学习你的代码风格，积累专属协作经验；规划、调研、编码、审查、测试五类专家正式入驻 Quest，以流水线方式完成端到端交付；支持自定义专家——配置领域知识、技能与工具，打造贴合业务场景的专属 Agent 团队',
-              'date': '2026-05-20',
-              'version': '1.0.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'ec595a88-138',
-              'text': 'Quest 独立视窗 & Editor 全面焕新 ：Quest 从 IDE 内模式升级为独立窗口，成为 Agent First 工作范式的指挥台，支持多个 Workspace 同时运行不同项目的 Agent 任务，统一面板实时追踪全局动态，任务完成后自动生成交付清单；Editor 视窗全面升级，带来更流畅的人机协同编码体验',
-              'date': '2026-05-20',
-              'version': '1.0.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            }
-          ],
-          'count': 8
-        },
-        {
           'id': 'traecode',
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '910e2cac-17',
@@ -16592,49 +14879,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 4
         },
         {
-          'id': 'codebuddy',
-          'name': 'CodeBuddy',
-          'vendor': '腾讯云',
-          'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
-          'items': [
-            {
-              'key': '282d9fdc-38',
-              'text': '新增 Agent Stop Hooks 支持，允许自定义 Agent 在停止时执行清理逻辑',
-              'date': '2026-05-25',
-              'version': '4.9.10',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-10-2026-05-25'
-            },
-            {
-              'key': '3b0e493a-25',
-              'text': '新增本地记忆功能开关，可在设置中控制是否启用会话记忆',
-              'date': '2026-05-25',
-              'version': '4.9.10',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-10-2026-05-25'
-            },
-            {
-              'key': 'aff97af2-60',
-              'text': '新增 Remote SSH native 连接模式，支持自定义远程服务器监听端口，SFTP 不可用时自动降级 exec channel 上传',
-              'date': '2026-05-25',
-              'version': '4.9.10',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-10-2026-05-25'
-            },
-            {
-              'key': 'bd1f825c-21',
-              'text': '新增自定义模型推理数据回传兼容 MiMo 格式',
-              'date': '2026-05-25',
-              'version': '4.9.10',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-10-2026-05-25'
-            }
-          ],
-          'count': 4
-        },
-        {
           'id': 'workbuddy',
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '1facd830-37',
@@ -16679,8 +14928,8 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-04',
       'label': '2026年4月',
-      'count': 190,
-      'toolCount': 7,
+      'count': 174,
+      'toolCount': 5,
       'multi': [],
       'tools': [
         {
@@ -16688,7 +14937,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/openai/codex/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '31328cd4-116',
@@ -17027,7 +15276,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '35a7c2fc-111',
@@ -17450,7 +15699,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '951c441c-40',
@@ -17750,84 +15999,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 42
         },
         {
-          'id': 'qoder-cn-ide',
-          'name': 'Qoder CN IDE',
-          'vendor': '阿里巴巴',
-          'status': 'ok',
-          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log',
-          'items': [
-            {
-              'key': '4b273aa2-132',
-              'text': 'Hook 机制：Agent 执行流引入全新 Hook 机制，允许在智能体执行的关键节点插入自定义逻辑，支持 UserPromptSubmit（用户提交）、PreToolUse（工具调用前）、PostToolUse（工具调用后）、PostToolUseFailure（工具调用失败）以及 Stop（停止）等事件',
-              'date': '2026-04-28',
-              'version': '0.11.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '9e7a27f0-59',
-              'text': 'Browser 智能体：支持 /browser，内置 Browser 智能体，在智能体模式下通过 /browser 命令访问网页、读取在线文档',
-              'date': '2026-04-28',
-              'version': '0.11.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'd72d2140-64',
-              'text': 'Code Review 智能体：支持 /code-review，内置 Code Review 智能体，在智能体模式下可在会话内触发指定范围内的代码评审',
-              'date': '2026-04-28',
-              'version': '0.11.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '629667d0-92',
-              'text': 'DevContainer 支持：新增开发容器（DevContainer）能力，支持通过 .devcontainer/devcontainer.json 配置文件定义标准化开发环境，帮助团队实现一致的开发体验',
-              'date': '2026-04-14',
-              'version': '0.10.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'f8ba5058-52',
-              'text': 'Agent 模式支持 Windows 终端沙箱：Agent 执行的命令现已支持在安全沙箱中运行，有效隔离潜在风险操作',
-              'date': '2026-04-14',
-              'version': '0.10.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '3678ec30-44',
-              'text': 'Qoder CN IDE 新增 AKSK 认证方式：支持通过 Access Key/Secret Key 登录',
-              'date': '2026-04-09',
-              'version': '0.9.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'cfdc52c0-61',
-              'text': 'Agent 会话支持独立窗口打开：支持将 Agent 会话以新窗口形式打开，便于在多会话并行场景下更高效地处理任务，进一步提升使用体验',
-              'date': '2026-04-09',
-              'version': '0.9.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'e10aa6ec-30',
-              'text': 'Spec/plan 预览面板新增文件检索功能，支持快速定位目标文件',
-              'date': '2026-04-09',
-              'version': '0.9.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'fc98688-60',
-              'text': 'Quest 模式支持已发送消息二次编辑：在 Quest 模式下，现已支持对已发送消息进行再次编辑，方便随时调整对话内容，提升交互灵活性',
-              'date': '2026-04-09',
-              'version': '0.9.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            }
-          ],
-          'count': 9
-        },
-        {
           'id': 'traecode',
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '3a841e90-57',
@@ -17910,70 +16086,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 11
         },
         {
-          'id': 'codebuddy',
-          'name': 'CodeBuddy',
-          'vendor': '腾讯云',
-          'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
-          'items': [
-            {
-              'key': '19ceffa7-21',
-              'text': '新增 IDE 设置页「帮助与反馈」页面及多语言支持',
-              'date': '2026-04-29',
-              'version': '4.9.8',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-8-2026-04-29'
-            },
-            {
-              'key': 'bca08e0c-11',
-              'text': '新增模型选择器视觉徽章',
-              'date': '2026-04-29',
-              'version': '4.9.8',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-8-2026-04-29'
-            },
-            {
-              'key': '96238186-27',
-              'text': '新增 Windows 安装目录防护机制，防止用户误删重要文件',
-              'date': '2026-04-15',
-              'version': '4.9.5',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-5-2026-04-15'
-            },
-            {
-              'key': 'a2593669-25',
-              'text': '新增 Automation 创建时支持选择 Skills',
-              'date': '2026-04-10',
-              'version': '4.9.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-0-2026-04-10'
-            },
-            {
-              'key': 'f5e39848-19',
-              'text': '新增系统托盘功能，支持后台常驻与快捷操作',
-              'date': '2026-04-10',
-              'version': '4.9.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-9-0-2026-04-10'
-            },
-            {
-              'key': '582b118c-30',
-              'text': '新增 IDE WebFetch 使用的模型自动跟随用户当前选中模型',
-              'date': '2026-04-05',
-              'version': '4.8.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-8-1-2026-04-05'
-            },
-            {
-              'key': 'e5587114-25',
-              'text': '新增 IDE 发送消息支持队列模式，多条消息自动排队执行',
-              'date': '2026-04-05',
-              'version': '4.8.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-8-1-2026-04-05'
-            }
-          ],
-          'count': 7
-        },
-        {
           'id': 'workbuddy',
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '19a57a6c-25',
@@ -18088,8 +16205,8 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-03',
       'label': '2026年3月',
-      'count': 305,
-      'toolCount': 7,
+      'count': 240,
+      'toolCount': 5,
       'multi': [],
       'tools': [
         {
@@ -18097,7 +16214,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Codex',
           'vendor': 'OpenAI',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/openai/codex/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '141d82f8-146',
@@ -18177,7 +16294,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': 'c7bea0b8-104',
@@ -18726,7 +16843,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': 'c48ad100-38',
@@ -19138,112 +17255,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 58
         },
         {
-          'id': 'qoder-cn-ide',
-          'name': 'Qoder CN IDE',
-          'vendor': '阿里巴巴',
-          'status': 'ok',
-          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log',
-          'items': [
-            {
-              'key': 'f72e5bbc-89',
-              'text': 'Skill UI 动态界面生成能力上线：Agent 执行 Skill 时可在对话中实时渲染交互式 HTML 组件，支持表单、图表、配置面板等富交互场景（首次使用时需要让 Agent 为对应 Skill 创建界面）',
-              'date': '2026-03-31',
-              'version': '0.8.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'a63b5746-56',
-              'text': 'Quest 模式产物区内文件支持通过 Add to chat 精细修改，选中部分内容，添加到对话；对代码文件和 Spec 文件都生效',
-              'date': '2026-03-25',
-              'version': '0.7.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '365df15c-30',
-              'text': 'Agent 模式支持 Workspace 跨不同工程检索和文件编辑',
-              'date': '2026-03-18',
-              'version': '0.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '5d69bcd8-10',
-              'text': 'Repo wiki 升级',
-              'date': '2026-03-18',
-              'version': '0.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '7c192401-38',
-              'text': '溯源更高效：关联 Git 的项目生成后自动展示 Commit ID、参考来源标注增加行号',
-              'date': '2026-03-18',
-              'version': '0.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '80e0888d-70',
-              'text': '支持自定义模型：Qoder CN 个人专业版支持通过 API 密钥接入阿里云百炼、智谱、Kimi、MiniMax 供应商的 Coding Plan，以使用第三方模型',
-              'date': '2026-03-18',
-              'version': '0.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'bda35387-16',
-              'text': 'VS Code 内核升级至 1.106.3',
-              'date': '2026-03-18',
-              'version': '0.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'd64e7b6c-46',
-              'text': '核心体验升级：生成进度可视化、操作引导优化区分生成和更新、双向同步增加导入导出说明、增加自动导出能力',
-              'date': '2026-03-18',
-              'version': '0.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'f8c84f90-42',
-              'text': '新用户活动透出：展示剩余免费生成次数（说明：目前 Repo Wiki 面向企业版开放 Beta 体验）',
-              'date': '2026-03-18',
-              'version': '0.6.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'db0ece90-51',
-              'text': '技能、自定义智能体支持可视化管理：提供面向技能、自定义智能体与指令的可视化管理界面，支持自动创建、导入等管理操作',
-              'date': '2026-03-10',
-              'version': '0.5.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '13ce613c-76',
-              'text': '内置 create-skill 和 create-agent 技能，以引导和简化用户创建技能和自定义 Agent。同时支持通过 / 快速唤起并使用 skills、subagents',
-              'date': '2026-03-05',
-              'version': '0.4.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '6ffc5f94-35',
-              'text': 'Quest 模式支持通过对话唤起 Vercel Skill，可快速部署应用上线',
-              'date': '2026-03-05',
-              'version': '0.4.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '7d43621-34',
-              'text': 'Quest 模式增加文件树，提升当前项目中文件查阅能力，可便捷添加到上下文',
-              'date': '2026-03-05',
-              'version': '0.4.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            }
-          ],
-          'count': 13
-        },
-        {
           'id': 'traecode',
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '80a77ac0-27',
@@ -19305,385 +17321,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 8
         },
         {
-          'id': 'codebuddy',
-          'name': 'CodeBuddy',
-          'vendor': '腾讯云',
-          'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
-          'items': [
-            {
-              'key': '43482a68-17',
-              'text': '新增文件交付工具，支持小程序产物回传',
-              'date': '2026-03-29',
-              'version': '4.7.5',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-5-2026-03-29'
-            },
-            {
-              'key': '51548f43-27',
-              'text': '新增 Skill 安全检测功能，低风险 Skill 支持自动安装',
-              'date': '2026-03-29',
-              'version': '4.7.5',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-5-2026-03-29'
-            },
-            {
-              'key': 'c222644c-10',
-              'text': '新增灵感专用免费模型',
-              'date': '2026-03-29',
-              'version': '4.7.5',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-5-2026-03-29'
-            },
-            {
-              'key': 'cf5e4612-19',
-              'text': '新增 /mr 命令支持安全工单自动指定处理人',
-              'date': '2026-03-29',
-              'version': '4.7.5',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-5-2026-03-29'
-            },
-            {
-              'key': '2a1d1b90-21',
-              'text': '新增用户意见反馈提交流程，支持图文及日志上传',
-              'date': '2026-03-27',
-              'version': '4.7.3',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-3-2026-03-27'
-            },
-            {
-              'key': '4208413f-24',
-              'text': '新增 Skill 安装后引导到输入框并提供示例提示词',
-              'date': '2026-03-27',
-              'version': '4.7.3',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-3-2026-03-27'
-            },
-            {
-              'key': '4f7f0750-17',
-              'text': '新增微信小程序入口，支持关闭/开启连通',
-              'date': '2026-03-27',
-              'version': '4.7.3',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-3-2026-03-27'
-            },
-            {
-              'key': '8b9c358c-8',
-              'text': '新增分享制品能力',
-              'date': '2026-03-27',
-              'version': '4.7.3',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-3-2026-03-27'
-            },
-            {
-              'key': 'd3751f18-18',
-              'text': '新增 Linux ARM64 平台构建支持',
-              'date': '2026-03-27',
-              'version': '4.7.3',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-3-2026-03-27'
-            },
-            {
-              'key': '205a0110-21',
-              'text': '新增 Skill 一键安装支持 Deeplink',
-              'date': '2026-03-26',
-              'version': '4.7.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-2-2026-03-26'
-            },
-            {
-              'key': '5b0a4c5c-18',
-              'text': '新增网络检测功能，支持诊断网络连接状态',
-              'date': '2026-03-26',
-              'version': '4.7.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-0-2026-03-26'
-            },
-            {
-              'key': '9073fe22-17',
-              'text': '新增反馈弹窗支持并优化隐私声明展示',
-              'date': '2026-03-26',
-              'version': '4.7.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-2-2026-03-26'
-            },
-            {
-              'key': '9267afcc-24',
-              'text': '新增 Claude 1M 上下文模型并默认开启思考模式',
-              'date': '2026-03-26',
-              'version': '4.7.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-2-2026-03-26'
-            },
-            {
-              'key': 'da3eb710-24',
-              'text': '新增专家召唤功能增强，支持名称召唤与快速提示词填充',
-              'date': '2026-03-26',
-              'version': '4.7.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-2-2026-03-26'
-            },
-            {
-              'key': 'f5bef120-26',
-              'text': '新增对接腾讯文档 Skill，支持内置预装及微信免登换票',
-              'date': '2026-03-26',
-              'version': '4.7.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-0-2026-03-26'
-            },
-            {
-              'key': '6042aabc-17',
-              'text': '新增微信 Claw 支持上传文件和图片',
-              'date': '2026-03-25',
-              'version': '4.7.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-1-2026-03-25'
-            },
-            {
-              'key': '6690d00-15',
-              'text': '新增临时任务支持打开文件夹功能',
-              'date': '2026-03-25',
-              'version': '4.7.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-1-2026-03-25'
-            },
-            {
-              'key': 'b6693cb0-21',
-              'text': '新增任务保存为工作空间后自动插入到列表首位',
-              'date': '2026-03-25',
-              'version': '4.7.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-1-2026-03-25'
-            },
-            {
-              'key': 'c39e03f2-16',
-              'text': '新增本地 Agents 支持归档管理',
-              'date': '2026-03-25',
-              'version': '4.7.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-1-2026-03-25'
-            },
-            {
-              'key': 'e1bb2f8a-22',
-              'text': '新增专家中心排行榜功能，支持查看和召唤热门专家',
-              'date': '2026-03-25',
-              'version': '4.7.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-1-2026-03-25'
-            },
-            {
-              'key': 'e7336445-14',
-              'text': '新增工作空间项目支持拖拽排序',
-              'date': '2026-03-25',
-              'version': '4.7.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-7-1-2026-03-25'
-            },
-            {
-              'key': '285858cc-8',
-              'text': '新增渠道解绑功能',
-              'date': '2026-03-22',
-              'version': '4.6.4',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-4-2026-03-22'
-            },
-            {
-              'key': '3222549b-22',
-              'text': '新增 Skill 添加优化，支持上传、创建和查找技能',
-              'date': '2026-03-22',
-              'version': '4.6.4',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-4-2026-03-22'
-            },
-            {
-              'key': '9f890c20-20',
-              'text': '新增召唤专家时自动填入默认提示词到输入框',
-              'date': '2026-03-22',
-              'version': '4.6.4',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-4-2026-03-22'
-            },
-            {
-              'key': 'a77e9fd8-21',
-              'text': '新增产物预览支持 CSV/TSV 格式的表格预览',
-              'date': '2026-03-22',
-              'version': '4.6.4',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-4-2026-03-22'
-            },
-            {
-              'key': 'c5a809e2-18',
-              'text': '新增自动任务支持将附件链接推送小程序',
-              'date': '2026-03-22',
-              'version': '4.6.4',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-4-2026-03-22'
-            },
-            {
-              'key': 'ceed3ac0-19',
-              'text': '新增小程序消息含图时自动切换多模态模型',
-              'date': '2026-03-22',
-              'version': '4.6.4',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-4-2026-03-22'
-            },
-            {
-              'key': 'ed77c9e5-16',
-              'text': '新增左侧栏工作空间项支持拖拽排序',
-              'date': '2026-03-22',
-              'version': '4.6.4',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-4-2026-03-22'
-            },
-            {
-              'key': '1eafacb1-15',
-              'text': '新增 Claw 输入框语音输入能力',
-              'date': '2026-03-20',
-              'version': '4.6.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-2-2026-03-20'
-            },
-            {
-              'key': '7308ebf4-25',
-              'text': '新增 HTML 格式文件支持在产物中展示，可点击跳转预览',
-              'date': '2026-03-20',
-              'version': '4.6.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-2-2026-03-20'
-            },
-            {
-              'key': '971b4ad0-22',
-              'text': '新增官网下载地址增加 Windows ARM 入口',
-              'date': '2026-03-20',
-              'version': '4.6.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-2-2026-03-20'
-            },
-            {
-              'key': 'a30a7ed8-19',
-              'text': '新增用户一键领取专属 Credits 功能',
-              'date': '2026-03-20',
-              'version': '4.6.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-2-2026-03-20'
-            },
-            {
-              'key': 'a593580-16',
-              'text': '新增带登录态调用 Skill 的能力',
-              'date': '2026-03-20',
-              'version': '4.6.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-2-2026-03-20'
-            },
-            {
-              'key': 'b366000a-33',
-              'text': '新增本地 Agents 归档功能，支持对已完成的 Agents 进行归档管理',
-              'date': '2026-03-20',
-              'version': '4.6.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-2-2026-03-20'
-            },
-            {
-              'key': 'b5754c2c-25',
-              'text': '新增 Claw 新建任务页体验优化，提升任务创建交互流程',
-              'date': '2026-03-20',
-              'version': '4.6.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-2-2026-03-20'
-            },
-            {
-              'key': 'bea62084-40',
-              'text': '新增 Skill 接入 SkillHub，支持从 SkillHub 搜索、安装和管理 Skill',
-              'date': '2026-03-20',
-              'version': '4.6.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-2-2026-03-20'
-            },
-            {
-              'key': 'c87923c0-26',
-              'text': '新增内网 IM 通信渠道精简，仅保留企业微信和微信两个渠道',
-              'date': '2026-03-20',
-              'version': '4.6.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-2-2026-03-20'
-            },
-            {
-              'key': 'd749ec28-31',
-              'text': '新增 IDE 内 Plugin 的 Hook 能力，支持通过钩子扩展插件行为',
-              'date': '2026-03-20',
-              'version': '4.6.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-2-2026-03-20'
-            },
-            {
-              'key': 'f9e49862-37',
-              'text': '新增 Connectors 能力，支持 Browser Operator 等连接器扩展',
-              'date': '2026-03-20',
-              'version': '4.6.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-2-2026-03-20'
-            },
-            {
-              'key': '6ee17b80-28',
-              'text': '新增发送图片到不支持图片的模型时，报错弹窗增加模型切换提示',
-              'date': '2026-03-18',
-              'version': '4.6.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-1-2026-03-18'
-            },
-            {
-              'key': 'c38b9118-19',
-              'text': '新增 Skill 描述的国际化（i18n）支持',
-              'date': '2026-03-18',
-              'version': '4.6.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-1-2026-03-18'
-            },
-            {
-              'key': 'fbd741b9-47',
-              'text': '新增根据端侧 Bot 是否支持 Markdown 自动判定系统提示词，优化 QQ 端 Markdown 格式适配',
-              'date': '2026-03-18',
-              'version': '4.6.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-1-2026-03-18'
-            },
-            {
-              'key': '3bed8ba8-27',
-              'text': '新增 Tool 渲染 compact 模式，优化工具调用过程展示',
-              'date': '2026-03-16',
-              'version': '4.6.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-0-2026-03-16'
-            },
-            {
-              'key': 'cb036ee4-29',
-              'text': '新增企业微信快速绑定功能，支持扫码一键绑定企业微信 AI Bot',
-              'date': '2026-03-16',
-              'version': '4.6.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-0-2026-03-16'
-            },
-            {
-              'key': 'd6fbac40-40',
-              'text': '新增 DisableTlsVerification 产品功能开关，满足特殊网络环境需求',
-              'date': '2026-03-16',
-              'version': '4.6.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-0-2026-03-16'
-            },
-            {
-              'key': 'd92a91cc-46',
-              'text': '新增 Skill 本地优先缓存及排序优化，提升 Skill 加载速度，并支持 MCP Hub 及服务器图标展示',
-              'date': '2026-03-16',
-              'version': '4.6.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-0-2026-03-16'
-            },
-            {
-              'key': 'e83fa42c-24',
-              'text': '新增微信自动续费，支持通过微信便捷完成会员自动续费',
-              'date': '2026-03-16',
-              'version': '4.6.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-6-0-2026-03-16'
-            },
-            {
-              'key': 'ac9e138-50',
-              'text': '新增专家板块（Inspire），提供场景运营中心，支持基于角色的提示词选择，让 AI 更专业地协助处理各类场景任务',
-              'date': '2026-03-14',
-              'version': '4.5.13',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-5-13-2026-03-14'
-            },
-            {
-              'key': '5614b916-47',
-              'text': '支持 Claw 模式链接 IM 机器人，通过 Agents 模式右上角菜单中 Claw Settings 进行配置',
-              'date': '2026-03-09',
-              'version': '4.5.5',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-5-5-2026-03-09'
-            },
-            {
-              'key': '7f5567e-20',
-              'text': '兼容自定义模型场景 kimi-k2.5 推理协议',
-              'date': '2026-03-09',
-              'version': '4.5.6',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-5-6-2026-03-09'
-            },
-            {
-              'key': '3ea5f93f-26',
-              'text': 'Agents 窗口新增快捷键支持，可通过 Cmd + W 快速关闭',
-              'date': '2026-03-05',
-              'version': '4.5.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-5-2-2026-03-05'
-            },
-            {
-              'key': '62b3ffac-77',
-              'text': '新增 Agents 模式，AI 自动规划执行并生成产物，涵盖代码开发、文档生成、网站搭建等多种场景，可在 IDE 侧边栏 Agents 入口体验，也可以在新窗口通过点击‘开始工作’进入',
-              'date': '2026-03-03',
-              'version': '4.5.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-5-1-2026-03-03'
-            }
-          ],
-          'count': 52
-        },
-        {
           'id': 'workbuddy',
           'name': 'WorkBuddy',
           'vendor': '腾讯云',
           'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '3554e84c-21',
@@ -20302,8 +17944,8 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-02',
       'label': '2026年2月',
-      'count': 159,
-      'toolCount': 5,
+      'count': 142,
+      'toolCount': 3,
       'multi': [],
       'tools': [
         {
@@ -20311,7 +17953,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '51a1eaee-79',
@@ -20587,7 +18229,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '2cce3268-28',
@@ -21258,119 +18900,11 @@ window.CHANGELOG_MONTHLY = {
           'count': 95
         },
         {
-          'id': 'qoder-cn-ide',
-          'name': 'Qoder CN IDE',
-          'vendor': '阿里巴巴',
-          'status': 'ok',
-          'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log',
-          'items': [
-            {
-              'key': '2d7e1b0-57',
-              'text': '自定义扩展能力再升级：支持自定义智能体（subagents）、技能（Skills）、指令（Commands），打造专属于您的智能工作流',
-              'date': '2026-02-05',
-              'version': '0.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '2e4481c-81',
-              'text': '新增内置规划智能体：在处理复杂任务时，用户可通过人机协同模式提前制定可落地的执行规划。可显著提升任务执行的效率，避免重复返工，增强 Agent 代码生成质量以及结果的高度可控性',
-              'date': '2026-02-05',
-              'version': '0.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '438e5944-34',
-              'text': '支持更多应用场景：Quest 对用户输入进行意图识别，自动路由最适配的能力',
-              'date': '2026-02-05',
-              'version': '0.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '4d46fc14-37',
-              'text': '从想法到产品：支持 0-1 创建网站和原型，集成顶尖视觉模型，大幅提升设计质量和可用性',
-              'date': '2026-02-05',
-              'version': '0.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '53432050-31',
-              'text': 'Spec 驱动开发：先对齐需求与约束，再执行并验收，确保结果清晰、可追溯',
-              'date': '2026-02-05',
-              'version': '0.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '7a28d33c-38',
-              'text': '多智能体并行会话：支持多会话窗口并行运行，同时处理不同任务，显著提升多任务处理效率',
-              'date': '2026-02-05',
-              'version': '0.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '7ede1298-32',
-              'text': '长程任务能力：大幅提升长时间持续执行能力，Agent 监督任务运行完毕',
-              'date': '2026-02-05',
-              'version': '0.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': '8e6f5795-25',
-              'text': '质量自主保障：集成结果验证能力，自主验证、修复交付物质量',
-              'date': '2026-02-05',
-              'version': '0.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'bc90045c-36',
-              'text': '自主编程智能体：Agent 自主完成高质量、端到端、可交付的结果，无需持续人工介入',
-              'date': '2026-02-05',
-              'version': '0.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'ca6f7890-38',
-              'text': 'Agentic Chat：多智能体并行执行，内置规划智能体与自定义扩展能力全面升级',
-              'date': '2026-02-05',
-              'version': '0.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'd6cf870c-28',
-              'text': 'Lingma IDE 支持 Quest 自主编程，开放 Beta 体验',
-              'date': '2026-02-05',
-              'version': '0.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'd99c95b0-30',
-              'text': '需求对齐机制：意图识别、需求澄清、共创 Spec，执行前把任务交代清楚',
-              'date': '2026-02-05',
-              'version': '0.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'f2e3ba8c-30',
-              'text': '持续自主进化：不只是执行，更会主动进化。记住你的风格，持续学习新技术',
-              'date': '2026-02-05',
-              'version': '0.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            },
-            {
-              'key': 'f62e96f4-131',
-              'text': '模型重磅升级 Qwen-Coder-Qoder：为提升端到端编程体验而打造的深度定制模型，该模型基于 Qwen-Coder，并针对 Agent 框架、工具和场景进行了大规模强化学习。在我们的真实软件工程任务评测中，其任务解决率表现优异，尤其在 Windows 系统下的终端命令准确率方面高出 50%',
-              'date': '2026-02-05',
-              'version': '0.3.0',
-              'url': 'https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log'
-            }
-          ],
-          'count': 14
-        },
-        {
           'id': 'traecode',
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': 'da704b87-18',
@@ -21437,45 +18971,14 @@ window.CHANGELOG_MONTHLY = {
             }
           ],
           'count': 9
-        },
-        {
-          'id': 'codebuddy',
-          'name': 'CodeBuddy',
-          'vendor': '腾讯云',
-          'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
-          'items': [
-            {
-              'key': '44fa10e6-45',
-              'text': '支持 Agent 并行，现在 Agent 在进行任务的时候，可以同步开启新的任务，同时运行多个 Agent',
-              'date': '2026-02-12',
-              'version': '4.5.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-5-0-2026-02-12'
-            },
-            {
-              'key': 'a612273d-55',
-              'text': '全新插件市场，在设置页里面可以安装开放社区的插件，插件支持 Agent，Rule，MCP，Skill，Command，Hook',
-              'date': '2026-02-12',
-              'version': '4.5.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-5-0-2026-02-12'
-            },
-            {
-              'key': 'cd238fb0-76',
-              'text': '新增 Agents 模式，AI 自动规划执行并生成产物，涵盖代码开发、文档生成、网站搭建等多种场景，可在 IDE 侧边 Agents 入口体验，也可以在新窗口通过点击‘开始工作’进入',
-              'date': '2026-02-12',
-              'version': '4.5.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-5-0-2026-02-12'
-            }
-          ],
-          'count': 3
         }
       ]
     },
     {
       'month': '2026-01',
       'label': '2026年1月',
-      'count': 332,
-      'toolCount': 4,
+      'count': 313,
+      'toolCount': 3,
       'multi': [],
       'tools': [
         {
@@ -21483,7 +18986,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '8528e916-42',
@@ -21787,7 +19290,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '1501ce80-57',
@@ -23582,7 +21085,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': 'cbd81d74-11',
@@ -23698,157 +21201,14 @@ window.CHANGELOG_MONTHLY = {
             }
           ],
           'count': 16
-        },
-        {
-          'id': 'codebuddy',
-          'name': 'CodeBuddy',
-          'vendor': '腾讯云',
-          'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
-          'items': [
-            {
-              'key': '1e3e31e4-25',
-              'text': 'Terminal 支持 Option + 方向键 快速移动光标',
-              'date': '2026-01-28',
-              'version': '4.4.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-4-0-2026-01-28'
-            },
-            {
-              'key': '921380-25',
-              'text': 'Preview 支持外部网站 DOM 元素选择，调试更便捷',
-              'date': '2026-01-28',
-              'version': '4.4.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-4-0-2026-01-28'
-            },
-            {
-              'key': '96fddd84-25',
-              'text': '图片交互优化：支持直接发送图片对话，@图片路径展示更清晰',
-              'date': '2026-01-28',
-              'version': '4.4.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-4-0-2026-01-28'
-            },
-            {
-              'key': 'b022a878-52',
-              'text': 'MCP 能力增强：支持 Prompts 斜杠指令、Resource 自定义指令、图片预览，并可禁用特定工具及限制工具总量',
-              'date': '2026-01-28',
-              'version': '4.4.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-4-0-2026-01-28'
-            },
-            {
-              'key': 'dd846b8e-26',
-              'text': 'Mermaid 图表支持自定义下载文件名，修复清晰度问题',
-              'date': '2026-01-28',
-              'version': '4.4.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-4-0-2026-01-28'
-            },
-            {
-              'key': 'e4b29307-32',
-              'text': '新增上下文窗口用量展示及额度用尽提示，实时掌握 Token 和配额状态',
-              'date': '2026-01-28',
-              'version': '4.4.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-4-0-2026-01-28'
-            },
-            {
-              'key': 'f7a4e268-19',
-              'text': 'Remote 连接支持跳板机密码鉴权方式',
-              'date': '2026-01-28',
-              'version': '4.4.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-4-0-2026-01-28'
-            },
-            {
-              'key': 'ff503c90-21',
-              'text': '支持数学公式渲染展示，LaTeX 公式完美呈现',
-              'date': '2026-01-28',
-              'version': '4.4.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-4-0-2026-01-28'
-            },
-            {
-              'key': '100bb798-76',
-              'text': '新增 Hooks 功能，可在 Agent 执行的关键节点插入自定义脚本，实现对 Agent 行为的精细控制，支持在 .codebuddy/settings.json 中配置 [ 了解更多 ]',
-              'date': '2026-01-16',
-              'version': '4.3.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-3-2-2026-01-16'
-            },
-            {
-              'key': '8f78f150-50',
-              'text': '新增 Max Mode 模式，对话过程中保留完整上下文信息，让 AI 更好地理解复杂任务，可在模型选择下拉列表中开启',
-              'date': '2026-01-16',
-              'version': '4.3.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-3-2-2026-01-16'
-            },
-            {
-              'key': '1a40780-36',
-              'text': '新增 IDE 深色主题，可在设置 Color Theme 中选择 IDE Night 体验',
-              'date': '2026-01-15',
-              'version': '4.3.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-3-0-2026-01-15'
-            },
-            {
-              'key': '1f19fab0-47',
-              'text': '新增 MCP Roots 和 Sampling 功能，支持 MCP 服务器访问文件系统目录及调用 LLM 生成响应',
-              'date': '2026-01-15',
-              'version': '4.3.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-3-0-2026-01-15'
-            },
-            {
-              'key': '2a679006-26',
-              'text': '新增 Plan 模式保存时支持 Design 和 Todo 部分',
-              'date': '2026-01-15',
-              'version': '4.3.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-3-0-2026-01-15'
-            },
-            {
-              'key': '5c073000-28',
-              'text': '新增 Dev Container 端口转发和 Ports 页签支持',
-              'date': '2026-01-15',
-              'version': '4.3.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-3-0-2026-01-15'
-            },
-            {
-              'key': '6bd6ac80-32',
-              'text': '新增 Dev Container Rebuild Container 功能',
-              'date': '2026-01-15',
-              'version': '4.3.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-3-0-2026-01-15'
-            },
-            {
-              'key': '94e55ed0-72',
-              'text': '新增 Hooks 功能，可在 Agent 执行的关键节点插入自定义脚本，实现对 Agent 行为的精细控制，支持在 .codebuddy/settings.json 中配置',
-              'date': '2026-01-15',
-              'version': '4.3.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-3-0-2026-01-15'
-            },
-            {
-              'key': 'e25be258-15',
-              'text': '新增 Agent 读取图片文件能力',
-              'date': '2026-01-15',
-              'version': '4.3.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-3-0-2026-01-15'
-            },
-            {
-              'key': 'e36a2b13-22',
-              'text': '新增 Plan 模式单选/多选问题 UI，便于需求澄清',
-              'date': '2026-01-15',
-              'version': '4.3.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-3-0-2026-01-15'
-            },
-            {
-              'key': 'ef9166a4-25',
-              'text': '新增 Plan 模式生成计划时的搜索功能，提升计划精确度',
-              'date': '2026-01-15',
-              'version': '4.3.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-3-0-2026-01-15'
-            }
-          ],
-          'count': 19
         }
       ]
     },
     {
       'month': '2025-12',
       'label': '2025年12月',
-      'count': 255,
-      'toolCount': 4,
+      'count': 245,
+      'toolCount': 3,
       'multi': [],
       'tools': [
         {
@@ -23856,7 +21216,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'Claude Code',
           'vendor': 'Anthropic',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '13253be2-56',
@@ -23929,7 +21289,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '186fcc1c-28',
@@ -25500,7 +22860,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': 'd926a6c4-18',
@@ -25595,94 +22955,14 @@ window.CHANGELOG_MONTHLY = {
             }
           ],
           'count': 13
-        },
-        {
-          'id': 'codebuddy',
-          'name': 'CodeBuddy',
-          'vendor': '腾讯云',
-          'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
-          'items': [
-            {
-              'key': '13811c0c-38',
-              'text': 'Agent 使用全新的 terminal 架构，支持静默执行模式，命令执行更加稳定可靠',
-              'date': '2025-12-19',
-              'version': '4.1.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-1-2-2025-12-19'
-            },
-            {
-              'key': '257ebe56-52',
-              'text': '新增支持 init command 和 CODEBUDDY.md，自动生成项目摘要，让模型更好地理解您的项目结构和需求',
-              'date': '2025-12-19',
-              'version': '4.1.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-1-2-2025-12-19'
-            },
-            {
-              'key': '971b3b01-34',
-              'text': '新增 Markdown 渲染支持 LaTeX 数学表达式展示，轻松展示复杂公式',
-              'date': '2025-12-18',
-              'version': '4.2.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-2-0-2025-12-18'
-            },
-            {
-              'key': 'b10b1afe-35',
-              'text': '新增 MCP 自定义指令支持，通过 / 快速调用 MCP 提供的自定义指令，扩展更多功能',
-              'date': '2025-12-18',
-              'version': '4.2.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-2-0-2025-12-18'
-            },
-            {
-              'key': '530eae0e-29',
-              'text': '自定义 Agent 列表页支持直接编辑，无需跳转即可快速调整配置',
-              'date': '2025-12-10',
-              'version': '4.1.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-1-0-2025-12-10'
-            },
-            {
-              'key': '59b6fc98-76',
-              'text': '新增计划模式（Plan Agent），用于规划用户需求，提供交互式的计划编辑器，深度集成 MCP、Skills 等能力生成完整执行方案，可在输入框选择 Plan Agent 体验',
-              'date': '2025-12-10',
-              'version': '4.1.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-1-0-2025-12-10'
-            },
-            {
-              'key': '2b07946c-43',
-              'text': '新增 Memory 功能，可自动记住你的偏好与重要信息，持续优化对话体验，可在对话设置中开启/关闭',
-              'date': '2025-12-02',
-              'version': '4.0.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-0-0-2025-12-02'
-            },
-            {
-              'key': '731bf834-60',
-              'text': '新增支持创建自定义 Agent，包含 Agentic（对话中自动调用）和 Manual（手动选择）两种模式，可在设置页统一管理配置[ 使用指引 ]',
-              'date': '2025-12-02',
-              'version': '4.0.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-0-0-2025-12-02'
-            },
-            {
-              'key': '83897bd2-30',
-              'text': '新增模型能力提示，悬停即可查看详细能力说明，更好地选择合适的模型',
-              'date': '2025-12-02',
-              'version': '4.0.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-0-0-2025-12-02'
-            },
-            {
-              'key': 'a493baa1-43',
-              'text': '新增项目级 MCP 支持，可在项目根目录中配置 .mcp.json 文件，实现更灵活的项目级别配置管理',
-              'date': '2025-12-02',
-              'version': '4.0.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_4-0-0-2025-12-02'
-            }
-          ],
-          'count': 10
         }
       ]
     },
     {
       'month': '2025-11',
       'label': '2025年11月',
-      'count': 256,
-      'toolCount': 3,
+      'count': 240,
+      'toolCount': 2,
       'multi': [],
       'tools': [
         {
@@ -25690,7 +22970,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': 'b0acd350-37',
@@ -27303,7 +24583,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '2437ecd4-25',
@@ -27384,136 +24664,14 @@ window.CHANGELOG_MONTHLY = {
             }
           ],
           'count': 11
-        },
-        {
-          'id': 'codebuddy',
-          'name': 'CodeBuddy',
-          'vendor': '腾讯云',
-          'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
-          'items': [
-            {
-              'key': '3caa4fbc-29',
-              'text': '自定义模型适配结尾为 \'/chat/completions\' 的 URL',
-              'date': '2025-11-25',
-              'version': '1.2.10',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-2-10-2025-11-25'
-            },
-            {
-              'key': '4c22d52f-36',
-              'text': '新增对 git 相关高危命令执行前需用户确认，避免模型执行此类命令导致代码丢失',
-              'date': '2025-11-25',
-              'version': '1.2.10',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-2-10-2025-11-25'
-            },
-            {
-              'key': '96e1557c-26',
-              'text': 'SSH 增强提示，针对不兼容的 glibc 版本给出提示信息',
-              'date': '2025-11-25',
-              'version': '1.2.10',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-2-10-2025-11-25'
-            },
-            {
-              'key': '1bc3572c-16',
-              'text': '新增 SSH 连接时左下角显示主机名',
-              'date': '2025-11-19',
-              'version': '1.2.8',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-2-8-2025-11-19'
-            },
-            {
-              'key': '24e6b2fc-31',
-              'text': 'Codebuddy 内置 Dev Container，支持使用容器开发',
-              'date': '2025-11-19',
-              'version': '1.2.8',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-2-8-2025-11-19'
-            },
-            {
-              'key': '3cddbf90-35',
-              'text': '支持自定义模型配置，在 .codebuddy/models.json 可以进行配置',
-              'date': '2025-11-19',
-              'version': '1.2.8',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-2-8-2025-11-19'
-            },
-            {
-              'key': 'a8479cd6-42',
-              'text': '新增\'Inline Chat Shortcuts Tip\'选项，可以通过设置页关闭内联对话的提示',
-              'date': '2025-11-19',
-              'version': '1.2.8',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-2-8-2025-11-19'
-            },
-            {
-              'key': 'eafd2e8d-30',
-              'text': '新增 /summarize 指令，支持手动压缩当前对话历史/对话上下文',
-              'date': '2025-11-19',
-              'version': '1.2.8',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-2-8-2025-11-19'
-            },
-            {
-              'key': '58ba44e4-35',
-              'text': '菜单栏 Help 新增 Show Release Notes，方便随时查看更新记录',
-              'date': '2025-11-12',
-              'version': '1.2.4',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-2-4-2025-11-12'
-            },
-            {
-              'key': '6b313dc8-29',
-              'text': '用户级别的 rules 跟项目 rules 一样也支持选择多种类型',
-              'date': '2025-11-12',
-              'version': '1.2.4',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-2-4-2025-11-12'
-            },
-            {
-              'key': '5097b7b4-40',
-              'text': '内置 skill-creator，可与模型交互创建 Skill 并支持导入 Skill 文件夹',
-              'date': '2025-11-10',
-              'version': '1.2.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-2-2-2025-11-10'
-            },
-            {
-              'key': '51e9f528-49',
-              'text': '新增 Skills 列表，方便查看并逐个开启/关闭 Skill，同时显示每个 Skill 的描述，可在对话设置中体验',
-              'date': '2025-11-10',
-              'version': '1.2.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-2-2-2025-11-10'
-            },
-            {
-              'key': '347d0b38-22',
-              'text': '支持双击 Mermaid 图像预览展示 SVG 内容',
-              'date': '2025-11-04',
-              'version': '1.2.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-2-0-2025-11-04'
-            },
-            {
-              'key': '5ea61c58-12',
-              'text': '支持展示 MCP 返回的图片',
-              'date': '2025-11-04',
-              'version': '1.2.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-2-0-2025-11-04'
-            },
-            {
-              'key': '863580a0-40',
-              'text': '内置浏览器新增 DOM 编辑与尺寸切换功能，支持对预览页面进行微调，并让模型实现相应改动',
-              'date': '2025-11-04',
-              'version': '1.2.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-2-0-2025-11-04'
-            },
-            {
-              'key': '917cf87c-15',
-              'text': '新增历史对话记录的一键清除功能',
-              'date': '2025-11-04',
-              'version': '1.2.0',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-2-0-2025-11-04'
-            }
-          ],
-          'count': 16
         }
       ]
     },
     {
       'month': '2025-10',
       'label': '2025年10月',
-      'count': 37,
-      'toolCount': 3,
+      'count': 21,
+      'toolCount': 2,
       'multi': [],
       'tools': [
         {
@@ -27521,7 +24679,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'OpenCode',
           'vendor': 'Anomaly (原 SST)',
           'status': 'ok',
-          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
+          'changelogUrl': '',
           'items': [
             {
               'key': '393e9e54-25',
@@ -27594,7 +24752,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '8c5f0bec-26',
@@ -27682,136 +24840,14 @@ window.CHANGELOG_MONTHLY = {
             }
           ],
           'count': 12
-        },
-        {
-          'id': 'codebuddy',
-          'name': 'CodeBuddy',
-          'vendor': '腾讯云',
-          'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
-          'items': [
-            {
-              'key': '453fea06-22',
-              'text': '修改系统消息展示位置，解决消息挡住输入框的问题',
-              'date': '2025-10-30',
-              'version': '1.1.6',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-1-6-2025-10-30'
-            },
-            {
-              'key': '571ffc9c-44',
-              'text': 'Quick Fix 中新增 \'Add to CodeBuddy\' 与 \'Fix with CodeBuddy\' 选项',
-              'date': '2025-10-30',
-              'version': '1.1.6',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-1-6-2025-10-30'
-            },
-            {
-              'key': 'b872c5be-26',
-              'text': '调用 Agent Skills 时显示的具体 Skill 名称',
-              'date': '2025-10-30',
-              'version': '1.1.6',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-1-6-2025-10-30'
-            },
-            {
-              'key': 'd9228aae-40',
-              'text': '新增 Task List 功能，自动拆分复杂任务为多个步骤，并通过任务列表实时展示执行进度',
-              'date': '2025-10-30',
-              'version': '1.1.6',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-1-6-2025-10-30'
-            },
-            {
-              'key': 'f2de0cb0-48',
-              'text': '新增支持 Agent Skills, 在项目 .codebuddy/skills 目录中创建 skills 可以使用',
-              'date': '2025-10-27',
-              'version': '1.1.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-1-2-2025-10-27'
-            },
-            {
-              'key': '675357b7-22',
-              'text': '新增 Web Fetch 功能，可以联网获取网页内容',
-              'date': '2025-10-23',
-              'version': '1.1.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-1-1-2025-10-23'
-            },
-            {
-              'key': 'a8c81938-31',
-              'text': '文件标签页右键菜单新增 \'Add To CodeBuddy Chat\' 选项',
-              'date': '2025-10-23',
-              'version': '1.1.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-1-1-2025-10-23'
-            },
-            {
-              'key': 'efb66a2c-27',
-              'text': '新增 Slash Command 功能，在输入框输入 \'/\' 创建和启用',
-              'date': '2025-10-23',
-              'version': '1.1.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-1-1-2025-10-23'
-            },
-            {
-              'key': '46991ac2-7',
-              'text': '内置 MCP 市场',
-              'date': '2025-10-18',
-              'version': '1.0.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-0-2-2025-10-18'
-            },
-            {
-              'key': '59d98204-15',
-              'text': '全新的 mermaid 渲染和体验',
-              'date': '2025-10-18',
-              'version': '1.0.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-0-2-2025-10-18'
-            },
-            {
-              'key': '8f76ca58-17',
-              'text': '全新的代码变更展示，可以逐个接受/拒绝',
-              'date': '2025-10-18',
-              'version': '1.0.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-0-2-2025-10-18'
-            },
-            {
-              'key': 'ab787a50-22',
-              'text': '大量的问题修复包括灰屏，写文件出错，对话卡住等等',
-              'date': '2025-10-18',
-              'version': '1.0.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-0-2-2025-10-18'
-            },
-            {
-              'key': 'bfb444d8-14',
-              'text': '内置 \'/\' 指令，方便代码评审，分析代码',
-              'date': '2025-10-18',
-              'version': '1.0.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-0-2-2025-10-18'
-            },
-            {
-              'key': 'fadca8fe-7',
-              'text': '全新的视觉交互',
-              'date': '2025-10-18',
-              'version': '1.0.2',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-0-2-2025-10-18'
-            },
-            {
-              'key': '6b63435c-25',
-              'text': '新增聊天界面的代码块引用跳转到代码原文的位置的能力',
-              'date': '2025-10-17',
-              'version': '1.0.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-0-1-2025-10-17'
-            },
-            {
-              'key': 'c47fda18-21',
-              'text': '新增选中代码块后弹出 Add to Chat 提示',
-              'date': '2025-10-17',
-              'version': '1.0.1',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_1-0-1-2025-10-17'
-            }
-          ],
-          'count': 16
         }
       ]
     },
     {
       'month': '2025-09',
       'label': '2025年9月',
-      'count': 12,
-      'toolCount': 2,
+      'count': 4,
+      'toolCount': 1,
       'multi': [],
       'tools': [
         {
@@ -27819,7 +24855,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '79c6bdf4-17',
@@ -27851,80 +24887,14 @@ window.CHANGELOG_MONTHLY = {
             }
           ],
           'count': 4
-        },
-        {
-          'id': 'codebuddy',
-          'name': 'CodeBuddy',
-          'vendor': '腾讯云',
-          'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
-          'items': [
-            {
-              'key': '81fdcda8-16',
-              'text': '补充 figma 新手引导国际化配置',
-              'date': '2025-09-19',
-              'version': '0.2.4',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-2-4-2025-09-19'
-            },
-            {
-              'key': 'a8a922f0-23',
-              'text': '历史对话记录按照 workspace 进行区分展示',
-              'date': '2025-09-12',
-              'version': '0.2.3',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-2-3-2025-09-12'
-            },
-            {
-              'key': '2ef4cdf4-28',
-              'text': 'mermaid 支持代码和图形切换，支持放大/缩小，导出图片功能',
-              'date': '2025-09-03',
-              'version': '0.1.34',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-1-34-2025-09-03'
-            },
-            {
-              'key': '4297b854-13',
-              'text': '减小模型读取不到文件的概率',
-              'date': '2025-09-03',
-              'version': '0.1.34',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-1-34-2025-09-03'
-            },
-            {
-              'key': '94847f38-18',
-              'text': '放大侧边栏图标、减小右侧边栏的最小宽度',
-              'date': '2025-09-03',
-              'version': '0.1.34',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-1-34-2025-09-03'
-            },
-            {
-              'key': '1aa4768-8',
-              'text': 'ssh 适配 zsh',
-              'date': '2025-09-01',
-              'version': '0.1.32',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-1-32-2025-09-01'
-            },
-            {
-              'key': '3115ce30-14',
-              'text': '输入框会随着文字变多，高度变高',
-              'date': '2025-09-01',
-              'version': '0.1.32',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-1-32-2025-09-01'
-            },
-            {
-              'key': '894eb9b8-20',
-              'text': '现在放大 IDE 窗口的时候，侧边栏不会变大了',
-              'date': '2025-09-01',
-              'version': '0.1.32',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-1-32-2025-09-01'
-            }
-          ],
-          'count': 8
         }
       ]
     },
     {
       'month': '2025-08',
       'label': '2025年8月',
-      'count': 18,
-      'toolCount': 2,
+      'count': 9,
+      'toolCount': 1,
       'multi': [],
       'tools': [
         {
@@ -27932,7 +24902,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': 'a0d8a258-29',
@@ -27999,79 +24969,6 @@ window.CHANGELOG_MONTHLY = {
             }
           ],
           'count': 9
-        },
-        {
-          'id': 'codebuddy',
-          'name': 'CodeBuddy',
-          'vendor': '腾讯云',
-          'status': 'ok',
-          'changelogUrl': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes',
-          'items': [
-            {
-              'key': '3245b01c-11',
-              'text': '支持记忆用户选择的模型',
-              'date': '2025-08-30',
-              'version': '0.1.29',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-1-29-2025-08-30'
-            },
-            {
-              'key': '9862bb54-17',
-              'text': '支持 makedown 渲染 table',
-              'date': '2025-08-30',
-              'version': '0.1.29',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-1-29-2025-08-30'
-            },
-            {
-              'key': '34758fd8-16',
-              'text': '解决 terminal 文字重叠问题',
-              'date': '2025-08-26',
-              'version': '0.1.27',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-1-27-2025-08-26'
-            },
-            {
-              'key': '4cd836b0-26',
-              'text': '对话框支持点击 option + 向上箭头 获取历史输入的内容',
-              'date': '2025-08-26',
-              'version': '0.1.27',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-1-27-2025-08-26'
-            },
-            {
-              'key': '20e3bc0-19',
-              'text': '模型使用的语言会根据用户输入的语言变化',
-              'date': '2025-08-25',
-              'version': '0.1.25',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-1-25-2025-08-25'
-            },
-            {
-              'key': '42147ed0-17',
-              'text': '解决了 IDE 占用太多存储空间的问题',
-              'date': '2025-08-25',
-              'version': '0.1.25',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-1-25-2025-08-25'
-            },
-            {
-              'key': '74f0952-20',
-              'text': '现在模型会准确地回答当前使用的模型型号了',
-              'date': '2025-08-25',
-              'version': '0.1.25',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-1-25-2025-08-25'
-            },
-            {
-              'key': '8ab253a8-16',
-              'text': '支持一次选择多个文件添加到对话中',
-              'date': '2025-08-22',
-              'version': '0.1.24',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-1-24-2025-08-22'
-            },
-            {
-              'key': '8d2352a0-28',
-              'text': 'Boost Prompt 提示词增强功能支持撤销，视觉交互优化',
-              'date': '2025-08-22',
-              'version': '0.1.24',
-              'url': 'https://www.codebuddy.cn/docs/ide/release-notes/release-notes#_0-1-24-2025-08-22'
-            }
-          ],
-          'count': 9
         }
       ]
     },
@@ -28087,7 +24984,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '1461a090-21',
@@ -28225,7 +25122,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '2522cb44-22',
@@ -28356,7 +25253,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '405be7d8-25',
@@ -28424,7 +25321,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': 'b44a1a20-13',
@@ -28625,7 +25522,7 @@ window.CHANGELOG_MONTHLY = {
           'name': 'TraeCode',
           'vendor': '字节跳动',
           'status': 'ok',
-          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'changelogUrl': '',
           'items': [
             {
               'key': '54e65dac-16',

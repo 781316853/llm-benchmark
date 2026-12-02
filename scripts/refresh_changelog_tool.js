@@ -64,7 +64,7 @@ if (!tool) {
     updated: CONFIG.TODAY,
     refreshedAt: CONFIG.REFRESHED_AT,
     uiWindowDays: cfg.uiWindowDays,
-    desc: old.desc || ("12 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期," +
+    desc: old.desc || ("10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期," +
       "按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 " + cfg.uiWindowDays +
       " 天的条目仍保留并标注「超出窗口」"),
     tools: tools
@@ -73,9 +73,9 @@ if (!tool) {
     "// AI Agent 工具更新日志快照(由 scripts/lib/changelog.js 每日抓取维护,每日 4 次)\n" +
     "// 来源:Codex/Claude Code/OpenCode/DeepSeek Harness 取 GitHub Releases;" +
     "Kimi Code 取 kimi.com 官方文档站更新日志页;" +
-    "Qoder CN / Qoder CN IDE 各取 docs.qoder.cn 对应更新日志页;" +
+    "Qoder CN 取 docs.qoder.cn 更新日志页;" +
     "TraeCode 取 docs.trae.cn 独立日志页;TRAE 取 trae.cn/changelog(抓不到时转备源 trae.ai);" +
-    "ZCode/CodeBuddy/WorkBuddy 取各官网更新日志页\n" +
+    "ZCode/WorkBuddy 取各官网更新日志页\n" +
     "// 口径:仅正式版(不收 alpha/beta/rc);DeepSeek Harness 只发预览版,为唯一例外(收官方 Release 的预发布);" +
     "本文件存各源可得的全量条目,前端每工具展示最近 2 条(时间窗口只作「超出窗口」标注)\n" +
     "// 字段:tools[]=工具(name/vendor/changelogUrl/status ok|stale|empty/lastOkAt);entries[]=一条更新\n" +

@@ -870,7 +870,7 @@ module.exports = {
   },
 
   // ===== AI Agent 工具更新日志(scripts/lib/changelog.js 使用,不进基准管线) =====
-  // 汇总 12 个 Agent 工具的官方 changelog,仿 news/codingplan 模式在 fetch_all.js 旁路调用,
+  // 汇总 10 个 Agent 工具的官方 changelog,仿 news/codingplan 模式在 fetch_all.js 旁路调用,
   // 不进 registry/校验器,仅「Agent工具更新日志」页展示。
   // 口径(2026-09-24 与需求方确认):
   //   ① 只收正式版 —— prerelease/draft 与 tag 尾缀 -alpha/-beta/-rc 一律不入库。
@@ -903,11 +903,11 @@ module.exports = {
     pageTimeoutMs: 45000,
     // 工具定义。kind:
     //   github   —— GitHub Releases REST API 分页(5 家;Atom feed 只回 10 条,跨不过两周,不可用)
-    //   qoder    —— docs.qoder.cn 更新日志页服务端渲染(Qoder CN 与 Qoder CN IDE 各一页)
+    //   qoder    —— docs.qoder.cn 更新日志页服务端渲染(Qoder CN)
     //   trae     —— docs.trae.cn 各产品线独立日志页(备源 trae.ai/api/changelog 飞书 block 树);
     //               备源是多产品线混排,由 tools[].products 按标签挑出本卡要收的那条线
     //   zcode    —— zcode.z.ai/changelog 服务端渲染(日期为中文「2026年9月22日」)
-    //   codebuddy—— codebuddy.cn/docs 文档页服务端渲染(CodeBuddy 与 WorkBuddy 同框架共用)
+    //   codebuddy—— codebuddy.cn/docs 文档页服务端渲染(WorkBuddy 使用)
     //   kimi     —— kimi.com/code/docs 文档站(VitePress)更新日志页服务端渲染,
     //               版本标题自带 id 锚点,复用标题区块解析器
     // 各家源站可用性均于 2026-09-24 实测确认。Kimi 旧文档站是客户端渲染(HTML 内 0 个日期),
@@ -937,14 +937,10 @@ module.exports = {
         // Release 说明是 HTML 标题 + Markdown 列表混排(且中英双语各一份),
         // 前端按纯文本转义渲染,须先转纯文本,否则 <h3 id="..."> 会原样显示
         bodyHtml: true },
-      // Qoder 两条产品线的版本编号互不相干,各占一张卡(2026-09-24 按需求方指定分家):
-      //   CN 桌面端 0.4.x 与 IDE 1.32.x,两页都是 docs.qoder.cn 服务端渲染的同一套 update-* 标记。
+      // Qoder CN 桌面端(0.4.x):docs.qoder.cn 更新日志页服务端渲染的 update-* 标记。
       { id: "qoder-cn", name: "Qoder CN", vendor: "阿里巴巴", kind: "qoder",
         url: "https://docs.qoder.cn/product-overview/qoder-update-log",
         changelogUrl: "https://docs.qoder.cn/product-overview/qoder-update-log" },
-      { id: "qoder-cn-ide", name: "Qoder CN IDE", vendor: "阿里巴巴", kind: "qoder",
-        url: "https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log",
-        changelogUrl: "https://docs.qoder.cn/product-overview/qoder-cn-ide-update-log" },
       // Trae 按产品线各一张卡,主源是官方文档站的独立日志页(2026-09-24 按需求方指定改用):
       // 一次发布一个日期标题、版本号在正文首段、带稳定 id 锚点可深链。
       // 备源 trae.ai 是国际站的混排文档(含 TraeCode / TraeWork / TRAE APP 三种产品线标签),
@@ -966,9 +962,6 @@ module.exports = {
       { id: "zcode", name: "ZCode", vendor: "智谱", kind: "zcode",
         url: "https://zcode.z.ai/changelog",
         changelogUrl: "https://zcode.z.ai/changelog" },
-      { id: "codebuddy", name: "CodeBuddy", vendor: "腾讯云", kind: "codebuddy",
-        url: "https://www.codebuddy.cn/docs/ide/release-notes/release-notes",
-        changelogUrl: "https://www.codebuddy.cn/docs/ide/release-notes/release-notes" },
       { id: "workbuddy", name: "WorkBuddy", vendor: "腾讯云", kind: "codebuddy",
         url: "https://www.codebuddy.cn/docs/workbuddy/Changelog",
         changelogUrl: "https://www.codebuddy.cn/docs/workbuddy/Changelog" }

@@ -1,6 +1,6 @@
 // AI Agent 工具更新日志汇总(data/changelog.js)
-// 汇总 12 个 Agent 工具(Codex / Claude Code / OpenCode / Kimi Code / DeepSeek Harness /
-// Qoder CN / Qoder CN IDE / TraeCode / TRAE / ZCode / CodeBuddy / WorkBuddy)的官方 changelog,按工具分组展示,
+// 汇总 10 个 Agent 工具(Codex / Claude Code / OpenCode / Kimi Code / DeepSeek Harness /
+// Qoder CN / TraeCode / TRAE / ZCode / WorkBuddy)的官方 changelog,按工具分组展示,
 // 每条保留源站完整正文(不摘要)。
 // 与 news.js / codingplan.js 同模式:在 fetch_all.js 末尾旁路调用,不进基准 registry
 // (避免被 validator.js 当基准源校验、污染 quality.js 与综合分口径 —— 本模块是非分数数据)。
@@ -10,13 +10,13 @@
 //             (按发布时间排,固定最新 10 条,补 API 排序漏掉的「建得早、发得晚」版本线)。
 //             单独用 Atom 不行:它只回 10 条,openai/codex 最新 10 条只跨 1.5 天,撑不起两周窗口。
 //   qoder     docs.qoder.cn 更新日志页服务端渲染的 update-label/description/content 区块;
-//             Qoder CN(0.4.x)与 Qoder CN IDE(1.32.x)是两套版本编号,各占一页、各成一张卡。
+//             Qoder CN 桌面端(0.4.x)日志页。
 //   trae      docs.trae.cn/{ide,work}_changelog 各产品线独立日志页(日期标题 + 正文首段版本号
 //             + 稳定 id 锚点);备源 trae.ai/api/changelog(飞书文档 block 树,多产品线混排,
 //             按 tool.products 挑本卡那条线)—— 主源抓取失败或解析 0 条都会转备源。
 //   zcode     zcode.z.ai/changelog 服务端渲染;日期是中文「2026年9月22日」。
 //   codebuddy codebuddy.cn/docs 文档页(Docusaurus / VitePress)的服务端渲染标题区块,
-//             标题自带 id 锚点 -> 可做版本级深链;CodeBuddy 与 WorkBuddy 共用此解析器。
+//             标题自带 id 锚点 -> 可做版本级深链;WorkBuddy 使用此解析器。
 //   kimi      kimi.com/code/docs 文档站(VitePress)更新日志页,同上复用标题区块解析器;
 //             2026-11-18 起官方文档站已服务端渲染,替代原先的 GitHub Releases 源。
 //
@@ -98,7 +98,7 @@ function sectionTags(htmlOrText) {
 function pad2(v) { var n = parseInt(v, 10); return (n < 10 ? "0" : "") + n; }
 
 // ===== 日期归一 -> UTC YYYY-MM-DD =====
-// 各家格式差异实测:GitHub/Qoder 是 ISO8601(带 Z)、CodeBuddy 是 "4.12.1 (2026-09-20)"、
+// 各家格式差异实测:GitHub/Qoder 是 ISO8601(带 Z)、WorkBuddy 是 "4.12.1 (2026-09-20)"、
 // WorkBuddy 是全角 "（2026-09-21）"、ZCode 是中文「2026年9月22日」、Trae 是裸 "2026-09-01"。
 // news.normalizeDate 走 Date.parse,对中文格式必然失败 -> 中文与 YYYY-M-D 需先自行匹配。
 // 解析不出日期返回 "",调用方丢弃该条(没有日期就无法参与两周窗口过滤)。
@@ -755,7 +755,7 @@ function toPacks(segments, maxChars) {
 }
 
 // 这段文字需不需要译:含中文就跳过;纯版本号/日期(「4.12.1 (2026-09-20)」「3.14.2」「0.4.2」)
-// 也跳过 —— 它们没有可译内容。缺后半条时,中文源(CodeBuddy/ZCode)会因为标题是版本号
+// 也跳过 —— 它们没有可译内容。缺后半条时,中文源(WorkBuddy/ZCode)会因为标题是版本号
 // 而被当成待译条目,白白发一轮请求(MyMemory 按 IP 限流,浪费的是额度)。
 function needsZh(text) {
   var s = String(text || "").trim();
@@ -924,7 +924,7 @@ async function updateChangelog() {
     updated: today,
     refreshedAt: CONFIG.REFRESHED_AT,
     uiWindowDays: cfg.uiWindowDays,
-    desc: "12 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期," +
+    desc: "10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期," +
       "按官方 Release 收录预发布版);每个工具展示最近 " + DISPLAY_ENTRIES + " 条更新," +
       "早于 " + cfg.uiWindowDays + " 天的条目仍保留并标注「超出窗口」",
     tools: tools
@@ -933,9 +933,9 @@ async function updateChangelog() {
     "// AI Agent 工具更新日志快照(由 scripts/lib/changelog.js 每日抓取维护,每日 4 次)\n" +
     "// 来源:Codex/Claude Code/OpenCode/DeepSeek Harness 取 GitHub Releases;" +
     "Kimi Code 取 kimi.com 官方文档站更新日志页;" +
-    "Qoder CN / Qoder CN IDE 各取 docs.qoder.cn 对应更新日志页;" +
+    "Qoder CN 取 docs.qoder.cn 更新日志页;" +
     "TraeCode 取 docs.trae.cn 独立日志页;TRAE 取 trae.cn/changelog(抓不到时转备源 trae.ai);" +
-    "ZCode/CodeBuddy/WorkBuddy 取各官网更新日志页\n" +
+    "ZCode/WorkBuddy 取各官网更新日志页\n" +
     "// 口径:仅正式版(不收 alpha/beta/rc);DeepSeek Harness 只发预览版,为唯一例外(收官方 Release 的预发布);" +
     "本文件存各源可得的全量条目,前端每工具展示最近 " + DISPLAY_ENTRIES + " 条(时间窗口只作「超出窗口」标注)\n" +
     "// 字段:tools[]=工具(name/vendor/changelogUrl/status ok|stale|empty/lastOkAt);entries[]=一条更新\n" +
