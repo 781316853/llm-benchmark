@@ -557,48 +557,102 @@
       .sort(function (a, b) { return b.score - a.score; });
   }
 
-  // ===== Terminal-Bench 多版本(4.0/3.0/2.1):每 canonical 模型按版本优先级取最高版本解决率 =====
-  // 优先级:4.0 > 3.0 > 2.1;同版本内有多个 agent/effort 条目时取最高解决率。
+  // ===== Terminal-Bench 多版本(官方主榜/3.0/2.1):每 canonical 模型按版本优先级取最高版本解决率 =====
+  // 优先级:官方主榜(当前 4.1)> 3.0 > 2.1;同版本内有多个 agent/effort 条目时取最高解决率。
   // 供总览矩阵/综合分使用(多版本合并为一个基准组);权威页完整展示用 tbenchByVersion(ver)。
+  //
+  // 官方主榜版本号自 2026-12 起由抓取端自动探测(scripts/sources/tbench.js 的 detectVersion),
+  // 随上游升级而变化,故这里不写死:取 window.TBENCH.version 的实际值作为主榜版本键。
+  // 同一文件内可能同时存在多个口径的条目(官方主榜 + datalearner 等固定 4.0 的补充源),
+  // 条目自身的 ver 字段标明其真实口径,dynVer() 按条目 ver 分流,避免把 4.0 的分错算进 4.1。
+  function tbMainVer() {
+    var s = window.TBENCH || {};
+    return String(s.version || "4.0");
+  }
   var TB_VERSIONS = [
-    { ver: "4.0", src: function () { return window.TBENCH || { models: [] }; } },
+    { ver: tbMainVer(), src: function () { return window.TBENCH || { models: [] }; }, dyn: true },
     { ver: "3.0", src: function () { return window.TBENCH_V3 || { models: [] }; } },
     { ver: "2.1", src: function () { return window.TBENCH_V21 || { models: [] }; } }
   ];
+
+  // 取某版本在 TBENCH 文件内的条目:
+  // 主榜键(当前 4.1)只收 ver 缺失或等于主榜版本的条目;历史口径(如 4.0)只收 ver 明确等于它的条目。
+  function tbRawFor(ver, dyn) {
+    var src = null;
+    if (dyn || ver === "main") {
+      src = window.TBENCH || { models: [] };
+    } else {
+      for (var j = 0; j < TB_VERSIONS.length; j++) {
+        if (TB_VERSIONS[j].ver === ver) { src = TB_VERSIONS[j].src(); break; }
+      }
+      // 同文件内的历史口径(如 4.0 补充源)不在 TB_VERSIONS 里,也从 TBENCH 取再按 ver 过滤
+      if (!src && window.TBENCH) src = window.TBENCH;
+    }
+    if (!src) return [];
+    var models = src.models || [];
+    var mainVer = tbMainVer();
+    if (ver === "3.0" || ver === "2.1") return models.slice();  // 独立文件:整份都是该版本
+    return models.filter(function (m) {
+      var mv = m.ver ? String(m.ver) : "";
+      if (ver === mainVer) return !mv || mv === mainVer;   // 主榜:含无 ver 字段的老数据
+      return mv === ver;                                   // 同文件内的历史口径(如 4.0)
+    });
+  }
+
+  // 某版本是否为「独立数据文件」提供的版本(3.0 / 2.1)
+  function tbIsForeignFile(ver) {
+    return ver === "3.0" || ver === "2.1";
+  }
 
   // 指定版本原始条目(agent×model,权威页完整表格用),附 version
   function tbenchByVersion(ver) {
     var i, v = null;
     for (i = 0; i < TB_VERSIONS.length; i++) if (TB_VERSIONS[i].ver === ver) { v = TB_VERSIONS[i]; break; }
-    var arr = v ? v.src().models.slice() : [];
+    var arr = tbRawFor(ver, !!(v && v.dyn));
     return arr.sort(function (a, b) { return b.score - a.score; })
       .map(function (m) { return Object.assign({}, m, { version: ver, canon: canon(m.model) }); });
   }
 
-  // Terminal-Bench 4.0 原始条目(agent×model),供兼容/局部引用
+  // Terminal-Bench 主榜原始条目(agent×model),供兼容/局部引用
   function tbenchAll() {
-    return tbenchByVersion("4.0");
+    return tbenchByVersion(tbMainVer());
   }
 
-  // 聚合:每 canonical 模型以「最高版本」为代表(版本优先级 4.0>3.0>2.1),版本内取该模型最优原始分。
-  // 归一口径:以最新 4.0 为基准做跨版本难度折算 —— 非基准版本 X 的难度系数
-  //   k_X = Σ(共有模型在 4.0 的分) / Σ(共有模型在 X 的分),共有 = 与 4.0 同 canonical 都有成绩,
-  // 该版分数 × k_X 即「4.0 等效分」(clamp 0-100);全池等效分统一 min-max 到 0-100 作 norm。
-  // 原因:各版本难度与口径不同(如 2.1 为厂商自报分,88 分只相当于 4.0 官方 26 分左右),
-  // 版本内 min-max 会让低难度版本的虚高分追平 4.0 头名;按共有模型折算后跨版本才可比。
-  // 兜底:若 X 与 4.0 直接共有模型不足 3 个,则与低一档版本求系数并乘以该档累计系数(链式折算);
+  // 聚合:每 canonical 模型以「最高版本」为代表(版本优先级 官方主榜 > 3.0 > 2.1),版本内取该模型最优原始分。
+  // 归一口径:以官方主榜版本为基准做跨版本难度折算 —— 非基准版本 X 的难度系数
+  //   k_X = Σ(共有模型在 基准 的分) / Σ(共有模型在 X 的分),共有 = 与基准同 canonical 都有成绩,
+  // 该版分数 × k_X 即「基准等效分」(clamp 0-100);全池等效分统一 min-max 到 0-100 作 norm。
+  // 原因:各版本难度与口径不同(如 2.1 为厂商自报分,88 分只相当于官方 26 分左右),
+  // 版本内 min-max 会让低难度版本的虚高分追平官方头名;按共有模型折算后跨版本才可比。
+  // 兜底:若 X 与基准直接共有模型不足 3 个,则与低一档版本求系数并乘以该档累计系数(链式折算);
   //       实在无法折算时系数记 1(等效分 = 原始分)。
+  //
+  // ⚠ 补充源口径:TBENCH 文件内同时含官方主榜(v4.1)与固定 4.0 的补充源(datalearner/种子/聚合)。
+  //   这里按条目自身 ver 分流(而非整份文件算一个版本),否则 4.0 的分会被错当成 4.1 参与折算。
   function tbench() {
-    var REF = "4.0";
-    // 每版本按 canonical 取最优分
+    var REF = tbMainVer();
+    // 每版本按 canonical 取最优分(主榜只看 ver=主榜版本;历史口径单独成组,参与难度折算)
     var byVer = {};
     TB_VERSIONS.forEach(function (v) {
       var byModel = {};
-      v.src().models.forEach(function (m) {
+      tbRawFor(v.ver, v.dyn).forEach(function (m) {
         var c = canon(m.model);
         if (!byModel[c.id] || m.score > byModel[c.id].score) byModel[c.id] = m;
       });
       byVer[v.ver] = byModel;
+    });
+    // 同文件内的历史口径版本(如 4.0 补充源)也要有自己的一组,供折算
+    var mainVer = tbMainVer();
+    var legacyVers = {};
+    (window.TBENCH && window.TBENCH.models ? window.TBENCH.models : []).forEach(function (m) {
+      var mv = m.ver ? String(m.ver) : "";
+      if (!mv || mv === mainVer) return;
+      legacyVers[mv] = legacyVers[mv] || {};
+      var c = canon(m.model);
+      if (!legacyVers[mv][c.id] || m.score > legacyVers[mv][c.id].score) legacyVers[mv][c.id] = m;
+    });
+    Object.keys(legacyVers).forEach(function (mv) {
+      if (!byVer[mv] || !Object.keys(byVer[mv]).length) byVer[mv] = legacyVers[mv];
     });
     // 版本难度系数:4.0 恒为 1,其余对基准(或链式对低一档)按共有模型分和之比折算
     function sharedRatio(a, b) {
@@ -609,27 +663,32 @@
       return (n >= 3 && sumA > 0) ? { k: sumB / sumA, n: n } : null;
     }
     var coef = {}, coefN = {};
-    TB_VERSIONS.forEach(function (v, vi) {
-      if (v.ver === REF) { coef[v.ver] = 1; coefN[v.ver] = byVer[v.ver] ? Object.keys(byVer[v.ver]).length : 0; return; }
-      var r = sharedRatio(v.ver, REF), k = null, n = 0;
+    // 参与折算的版本序:主榜在前,其后按 TB_VERSIONS 顺序,最后追加同文件内的历史口径(如 4.0 补充源)
+    var verOrder = TB_VERSIONS.map(function (v) { return v.ver; });
+    Object.keys(byVer).forEach(function (mv) {
+      if (verOrder.indexOf(mv) < 0) verOrder.push(mv);
+    });
+    verOrder.forEach(function (ver, vi) {
+      if (ver === REF) { coef[ver] = 1; coefN[ver] = byVer[ver] ? Object.keys(byVer[ver]).length : 0; return; }
+      var r = sharedRatio(ver, REF), k = null, n = 0;
       if (r) { k = r.k; n = r.n; }
-      else if (vi > 1) {
-        var lower = TB_VERSIONS[vi - 1].ver;
-        var rl = sharedRatio(v.ver, lower);
+      else if (vi >= 1) {
+        var lower = verOrder[vi - 1];
+        var rl = sharedRatio(ver, lower);
         if (rl && coef[lower] != null) { k = rl.k * coef[lower]; n = rl.n; }
       }
-      coef[v.ver] = (k != null) ? k : 1;
-      coefN[v.ver] = n;
+      coef[ver] = (k != null) ? k : 1;
+      coefN[ver] = n;
     });
     // 每模型代表:最高版本优先(已登记更高版本不覆盖);等效分 = 原始分 × 所在版本难度系数
     var best = {};
-    TB_VERSIONS.forEach(function (v) {
-      var byModel = byVer[v.ver];
+    verOrder.forEach(function (ver) {
+      var byModel = byVer[ver] || {};
       Object.keys(byModel).forEach(function (id) {
         if (best[id]) return;
         var m = byModel[id];
-        var equiv = Math.max(0, Math.min(100, m.score * coef[v.ver]));
-        best[id] = Object.assign({}, m, { version: v.ver, equiv: equiv, coef: coef[v.ver], coefN: coefN[v.ver], canon: canon(m.model) });
+        var equiv = Math.max(0, Math.min(100, m.score * coef[ver]));
+        best[id] = Object.assign({}, m, { version: ver, equiv: equiv, coef: coef[ver], coefN: coefN[ver], canon: canon(m.model) });
       });
     });
     // 全池等效分 min-max → 0-100

@@ -145,12 +145,15 @@ module.exports = {
       host: "modelscope.cn", src: "selftest"
     },
     // ===== 权威基准测试(「权威基准测试」标签页)=====
-    // Terminal-Bench(4.0/3.0/2.1)与 NL2Repo 计入总览/综合分/命中数,其余仅在权威页展示。
+    // Terminal-Bench(主榜/3.0/2.1)与 NL2Repo 计入总览/综合分/命中数,其余仅在权威页展示。
     tbench: {
-      // Terminal-Bench 4.0(斯坦福/Laude):终端命令行 Agent 评测,66 任务。
+      // Terminal-Bench(斯坦福/Laude):终端命令行 Agent 评测,66 任务。
       // 服务端渲染 HTML 表格(rank/model+effort/agent/解决率±CI/日期/tokens/成本)。
-      url: "https://www.tbench.ai/leaderboard/terminal-bench/4.0",
-      version: "4.0", host: "www.tbench.ai", src: "official"
+      // ⚠ 2026-12 起站点改版:旧版本路由 /leaderboard/terminal-bench/<ver> 全部 308 跳回首页,
+      //   版本号只能从首页标题自动探测(见 scripts/sources/tbench.js 的 detectVersion)。
+      //   故 url 固定取首页,version 仅作探测失败时的兜底默认值,不再需要人工随版本改。
+      url: "https://www.tbench.ai/",
+      version: "4.1", host: "www.tbench.ai", src: "official"
     },
     tbscience: {
       // Terminal-Bench-Science 0.1:科研工作流 70 任务(每任务 3 次试验,共 210 次运行)。

@@ -90,10 +90,17 @@
   var verBadge = function (v) {
     return v === "v1.0" ? ' <span class="badge-v10">v1.0</span>' : ' <span class="badge-v11">v1.1</span>';
   };
-  // Terminal-Bench 版本徽标:标注该值取自的榜单版本(优先级 4.0>3.0>2.1)
+  // Terminal-Bench 版本徽标:标注该值取自的榜单版本(优先级 主榜 > 3.0 > 2.1)
+  // 主榜版本号随抓取自动变化(当前 4.1),颜色按「是否主榜」而非写死版本号选取。
+  // 注意:本文件后面的 TB_MAIN_VER 是模块级 var(在其声明处才赋值),此处用惰性读取避免取到 undefined。
+  var tbMainVerLazy = function () {
+    var s = (window.D && D.src && D.src.tbench) || {};
+    return String(s.version || "4.0");
+  };
   var tbVerBadge = function (v) {
     if (!v) return "";
-    var cls = v === "4.0" ? "badge-tb40" : (v === "3.0" ? "badge-tb30" : "badge-tb21");
+    var mainV = tbMainVerLazy();
+    var cls = (String(v) === mainV) ? "badge-tb40" : (v === "3.0" ? "badge-tb30" : "badge-tb21");
     return ' <span class="' + cls + '" title="榜单版本 v' + esc(v) + '">v' + esc(v) + '</span>';
   };
   // FrontierCode 版本徽标:2.0 主榜优先,1.1 只补 2.0 未收录的模型(两版任务集不同,不可直接比)
@@ -2156,13 +2163,19 @@
     if (window.EXP) EXP.decorate();
   }
   // ----- Terminal-Bench 版本切换 -----
-  // 会话内记住所选版本,页面刷新回默认 4.0(当前主榜);章节 DOM 一次渲染,切换只重填内容不重建
-  var authTbVer = "4.0";
-  // 各版本元数据:srcKey 对应 D.src 键以取各自的更新日期;dynUrl=展示链接优先取数据文件 url(4.0 随抓取更新);
+  // 官方主榜版本号由抓取端自动探测(window.TBENCH.version,随上游升级变化,当前 4.1),
+  // 故默认版本与元数据主榜项都按实际值动态生成,不再写死 4.0。
+  var TB_MAIN_VER = (function () {
+    var s = D.src.tbench || {};
+    return String(s.version || "4.0");
+  })();
+  // 会话内记住所选版本,页面刷新回默认主榜;章节 DOM 一次渲染,切换只重填内容不重建
+  var authTbVer = TB_MAIN_VER;
+  // 各版本元数据:srcKey 对应 D.src 键以取各自的更新日期;dynUrl=展示链接优先取数据文件 url(主榜随抓取更新);
   // tasks 文案描述各版任务规模与口径,抓取端调整主源时需同步
   var TB_VER_META = [
-    { ver: "4.0", label: "4.0 主榜", srcKey: "tbench", dynUrl: true,
-      url: "https://www.tbench.ai/leaderboard/terminal-bench/4.0",
+    { ver: TB_MAIN_VER, label: TB_MAIN_VER + " 主榜", srcKey: "tbench", dynUrl: true,
+      url: "https://www.tbench.ai/",
       tasks: "66 个任务(校准资源并移除饱和任务),当前主站 agent×model 榜单" },
     { ver: "3.0", label: "3.0 备选", srcKey: "tbenchV3",
       url: "https://snorkel.ai/leaderboard/terminal-bench-3-0/",
@@ -2171,6 +2184,20 @@
       url: "https://www.datalearner.com/benchmarks/terminal-bench-2-1",
       tasks: "89 个任务;datalearner 厂商官方发布成绩为主源,llm-stats 归一化自报分为补充" }
   ];
+  // 同文件内的历史口径版本(如官方主榜已升到 4.1,但补充源仍为 4.0):有数据才加入切换器
+  (function () {
+    var byV = (D.src.tbench && D.src.tbench.stats && D.src.tbench.stats.byVersion) || {};
+    Object.keys(byV).forEach(function (v) {
+      if (v === TB_MAIN_VER || v === "3.0" || v === "2.1") return;
+      if (!byV[v]) return;
+      TB_VER_META.push({
+        ver: v, label: v + " 补充口径", srcKey: "tbench", dynUrl: true,
+        url: "https://www.tbench.ai/",
+        tasks: "datalearner 厂商官方发布补充条目(该页为 Terminal-Bench " + v +
+          " 口径),只补官方榜未收录的模型,不占官方名次"
+      });
+    });
+  })();
   function tbMeta(ver) {
     for (var i = 0; i < TB_VER_META.length; i++) if (TB_VER_META[i].ver === ver) return TB_VER_META[i];
     return TB_VER_META[0];
@@ -2182,9 +2209,13 @@
   // 版本来源注:版本特定段(来源/更新日期/任务规模与口径)+ 公共段(多版本合并计分规则)
   function tbNoteHtml(meta) {
     var s = D.src[meta.srcKey] || {};
+    var isExtra = (meta.ver !== TB_MAIN_VER && meta.ver !== "3.0" && meta.ver !== "2.1");
     return '来源:' + esc(tbVerUrl(meta)) + ' · 更新 ' + esc(s.updated || "") + ' · ' + meta.tasks +
-      ',得分越高越好。三版合并为一个基准组计入总览综合分(「榜单基准」组,十组等权 ' + W_TXT + ')与命中数,优先以最高版本为代表(4.0>3.0>2.1);' +
-      '其中 2.1 为厂商发布/归一化自报分口径,与 4.0/3.0 的官方 agent×model 解决率不同。';
+      ',得分越高越好。' +
+      (isExtra
+        ? '该口径为厂商官方发布补充条目,只补官方榜未收录的模型,不占官方名次,与官方 ' + esc(TB_MAIN_VER) + ' 榜不保证可比。'
+        : '多版本合并为一个基准组计入总览综合分(「榜单基准」组,十组等权 ' + W_TXT + ')与命中数,优先以最高版本为代表(' +
+          esc(TB_MAIN_VER) + '>3.0>2.1);其中 2.1 为厂商发布/归一化自报分口径,与官方 agent×model 解决率不同。');
   }
   // 柱状图条目标签:2.1 为模型级数据无 agent 字段,以「—」占位
   function tbBarLabel(m) {
@@ -2418,7 +2449,7 @@
       ' · 共 ' + dsMs.length + ' 个模型(v1.1: ' + dsvc.v11 + ' / v1.0 独有: ' + dsvc.v10 + ')' +
       (ds.stats ? ' · v1.1 ' + ds.stats.tasks + ' 任务 / ' + ds.stats.repos + ' 仓库' : "") + '。' + esc(ds.channelPolicy || "") +
       '。本榜属「榜单基准」组,计入总览综合分(十组等权 ' + W_TXT + ')与命中数。');
-    // 1) Terminal-Bench 多版本(4.0/3.0/2.1):合并为单一章节,章节内切换版本查看(默认 4.0 主榜);
+    // 1) Terminal-Bench 多版本(主榜/3.0/2.1):合并为单一章节,章节内切换版本查看(默认取当前主榜);
     //    多版本仍合并为一个基准组计入总览,优先以最高版本为代表
     html += authSectionHtml("Terminal-Bench", "终端命令行任务 · 计入总览 · 版本切换", tbVerUrl(tbMeta(authTbVer)),
       tbSwitchHtml() +
