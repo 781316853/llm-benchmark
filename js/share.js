@@ -125,19 +125,18 @@
     }
   };
 
-  // 计分基准与权重(2026-11-26 起十组等权,每组 10%);缺测显示「—」,不是「—%」
+  // 计分基准与权重(2026-12-02 起九组等权,每组 11.1%;GPQA Diamond 已退出计分);缺测显示「—」,不是「—%」
   function pc(v) { return v == null || !isFinite(v) ? "—" : Number(v).toFixed(1) + "%"; }
   var BENCH = [
-    { key: "frontiercode", weight: "10%", fmt: pc },
-    { key: "llm", weight: "10%", fmt: function (v) { return n1(v); } },
-    { key: "webdev", weight: "10%", fmt: function (v) { return v == null ? "—" : String(Math.round(v)); } },
-    { key: "agentarena", weight: "10%", fmt: function (v) { return v == null ? "—" : (v > 0 ? "+" : "") + n1(v) + "%"; } },
-    { key: "tbench", weight: "10%", fmt: pc },
-    { key: "modeldial", weight: "10%", fmt: function (v) { return n1(v); } },
-    { key: "aicodingdaily", weight: "10%", fmt: function (v) { return v == null ? "—" : n1(v) + "/70"; } },
-    { key: "octathlon", weight: "10%", fmt: function (v) { return v == null ? "—" : n1(v) + "/100"; } },
-    { key: "hlediamond", weight: "10%", fmt: pc },
-    { key: "gpqa", weight: "10%", fmt: pc }
+    { key: "frontiercode", weight: "11.1%", fmt: pc },
+    { key: "llm", weight: "11.1%", fmt: function (v) { return n1(v); } },
+    { key: "webdev", weight: "11.1%", fmt: function (v) { return v == null ? "—" : String(Math.round(v)); } },
+    { key: "agentarena", weight: "11.1%", fmt: function (v) { return v == null ? "—" : (v > 0 ? "+" : "") + n1(v) + "%"; } },
+    { key: "tbench", weight: "11.1%", fmt: pc },
+    { key: "modeldial", weight: "11.1%", fmt: function (v) { return n1(v); } },
+    { key: "aicodingdaily", weight: "11.1%", fmt: function (v) { return v == null ? "—" : n1(v) + "/70"; } },
+    { key: "octathlon", weight: "11.1%", fmt: function (v) { return v == null ? "—" : n1(v) + "/100"; } },
+    { key: "hlediamond", weight: "11.1%", fmt: pc }
   ];
 
   function n1(v) { return v == null || !isFinite(v) ? "—" : Number(v).toFixed(1); }
@@ -380,8 +379,8 @@
       ctx.fillText(S.legend, 64, legendY);
       setFont(ctx, 19);
       ctx.fillStyle = T.dim;
-      var line1 = "FrontierCode 10% · llm2014 10% · WebDev 10% · Agent Arena 10% · Terminal-Bench 10%";
-      var line2 = "ModelDial 10% · AI Coding Daily 10% · " + S.bench.octathlon + " 10% · HLE-Diamond 10% · GPQA Diamond 10%";
+      var line1 = "FrontierCode 11.1% · llm2014 11.1% · WebDev 11.1% · Agent Arena 11.1% · Terminal-Bench 11.1%";
+      var line2 = "ModelDial 11.1% · AI Coding Daily 11.1% · " + S.bench.octathlon + " 11.1% · HLE-Diamond 11.1%";
       ctx.fillText(line1, 64, legendY + 38);
       ctx.fillText(line2, 64, legendY + 70);
     }
@@ -628,7 +627,6 @@
         frontiercode: r.frontiercode ? r.frontiercode.score : null,
         tbench: r.tbench ? r.tbench.score : null,
         hlediamond: r.hlediamond ? r.hlediamond.score : null,
-        gpqa: r.gpqa ? r.gpqa.score : null,
         modeldial: r.modeldial ? r.modeldial.score : null,
         webdev: r.webdev ? r.webdev.score : null,
         agentarena: r.agentarena ? r.agentarena.score : null,

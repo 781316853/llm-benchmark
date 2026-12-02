@@ -756,7 +756,7 @@
     return (src.models || []).slice().sort(function (a, b) { return b.score - a.score; })
       .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
   }
-  // GPQA Diamond(研究生级科学问答):2026-11-26 起计入综合分与命中数。
+  // GPQA Diamond(研究生级科学问答):2026-11-26 起计入综合分,2026-12-02 起退出综合分与总览矩阵(仅权威页展示)。
   function gpqaDiamond() {
     var src = window.GPQA_DIAMOND || { models: [] };
     return (src.models || []).slice().sort(function (a, b) { return b.score - a.score; })
@@ -931,7 +931,7 @@
   // aicodingdaily:同名取最高总分(2026-10-19 起计入综合分与命中数,权重 8%);
   // octathlon:同名取最高总分(2026-11-24 起计入综合分与命中数,权重 8%);
   // hlediamond:同名取最高准确率(2026-11-26 起接替原 HLE 计入综合分与命中数);
-  // gpqa:同名取最高正确率(2026-11-26 起新增计分组)
+  // gpqa:(2026-12-02 起不再写入统一视图,仅「权威基准测试」页经 gpqaDiamond() 取数)
   function unified(llmMonthKey) {
     var map = {}; // canonical id -> entry
     function ensure(c) {
@@ -995,15 +995,8 @@
           org: m.org, effort: m.effort, harness: m.harness, src: m.src,
           protocol: m.protocol, protocolNote: m.protocolNote };
     });
-    // GPQA Diamond(研究生级科学问答):同名取最高正确率;计入综合分与命中数。
-    gpqaDiamond().forEach(function (m) {
-      if (m.score == null) return;
-      var e = ensure(m.canon);
-      if (!e.gpqa || m.score > e.gpqa.score)
-        e.gpqa = { score: m.score, overallScore: m.overallScore, rank: m.rank, name: m.model,
-          org: m.org, effort: m.effort, src: m.src,
-          protocol: m.protocol, protocolNote: m.protocolNote };
-    });
+    // GPQA Diamond(研究生级科学问答):2026-12-02 起退出综合分与总览矩阵(仅在「权威基准测试」页展示),
+    // 故这里不再写入 e.gpqa、也不计入 benchCount;gpqaDiamond() 保留供权威页取数。
     // NL2Repo-Bench 自 2026-09-19 起移出统一视图(不再计入综合分与命中数、不再进总览矩阵),
     // 仅在「权威基准测试」页经 D.nl2repo() 直接展示,故此处不再写入。
     // ModelDial 雷达:五轴综合分(0-100,直接作 norm);同名取最高分 config
@@ -1049,7 +1042,8 @@
         };
     });
     // 统计跨榜命中数:FrontierCode / llm2014 / WebDev / Agent Arena / Terminal-Bench / ModelDial /
-    // AI Coding Daily / AI 十项全能 / HLE-Diamond / GPQA Diamond 共 10 基准组;亿模亿样仅独立展示,不计命中。
+    // AI Coding Daily / AI 十项全能 / HLE-Diamond 共 9 基准组;亿模亿样与 GPQA Diamond 不计命中
+    // (2026-12-02 起 GPQA 退出计分与矩阵,仅权威页展示)。
     Object.keys(map).forEach(function (k) {
       var e = map[k];
       if (e.frontiercode) e.benchCount++;
@@ -1061,7 +1055,6 @@
       if (e.aicodingdaily) e.benchCount++;
       if (e.octathlon) e.benchCount++;
       if (e.hlediamond) e.benchCount++;
-      if (e.gpqa) e.benchCount++;
     });
     return map;
   }
@@ -1126,8 +1119,8 @@
       { key: "hlediamond", name: "HLE-Diamond", tag: "前沿知识 1000 题 · 无工具 high", url: hl.officialUrl || hl.url, updated: hl.updated,
         stats: [{ l: "题目", v: (hl.stats && hl.stats.tasks) }, { l: "模型", v: (hl.models || []).length }],
         top: (hlTop.model || "—") + " · " + (hlTop.score != null ? hlTop.score + "%" : "") },
-      // GPQA Diamond(研究生级科学问答):新增知识类计分榜,这里补一张速览卡
-      { key: "gpqa", name: "GPQA Diamond", tag: "研究生级科学问答 · 正确率", url: gq.officialUrl || gq.url, updated: gq.updated,
+      // GPQA Diamond(研究生级科学问答):2026-12-02 起不计综合分,速览卡保留但权重显示「不计分」
+      { key: "gpqa", name: "GPQA Diamond", tag: "研究生级科学问答 · 正确率 · 仅参考", url: gq.officialUrl || gq.url, updated: gq.updated,
         stats: [{ l: "模型", v: (gq.models || []).length }],
         top: (gqTop.model || "—") + " · " + (gqTop.score != null ? gqTop.score + "%" : "") }
     ];

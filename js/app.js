@@ -173,16 +173,16 @@
     hlediamond: "前沿知识 HLE-Diamond · 1000 题无工具 high",
     gpqa: "研究生级科学问答 · GPQA Diamond"
   };
-  // 综合分权重口径(2026-11-27 起十组等权):在场 N 个计分组,每组 1/N(当前 10 组各 10%)。
+  // 综合分权重口径(2026-12-02 起九组等权):在场 N 个计分组,每组 1/N(当前 9 组各 11.1%)。
   // 文案里的百分比统一从这里取,避免「权重 12.9%」这类硬编码在分组增减后再次走样。
-  var N_GROUPS = (CMP && CMP.groupCount) ? CMP.groupCount() : 10;
-  var W_PCT = (CMP && CMP.groupPct) ? CMP.groupPct() : 10;
+  var N_GROUPS = (CMP && CMP.groupCount) ? CMP.groupCount() : 9;
+  var W_PCT = (CMP && CMP.groupPct) ? CMP.groupPct() : 11.1;
   var W_TXT = W_PCT + "%";
-  // 十组等权,各 10%(随 CMP.GROUPS 自动跟随;分组增减时这里自动同步)
+  // 九组等权,各 11.1%(随 CMP.GROUPS 自动跟随;分组增减时这里自动同步)
   var BENCH_WEIGHT = {
     frontiercode: W_TXT, llm2014: W_TXT, webdev: W_TXT, agentarena: W_TXT,
     arenaofbias: "不计分", tbench: W_TXT, modeldial: W_TXT, aicodingdaily: W_TXT,
-    octathlon: W_TXT, hlediamond: W_TXT, gpqa: W_TXT
+    octathlon: W_TXT, hlediamond: W_TXT, gpqa: "不计分"
   };
 
   // 毫秒 -> "34m 26s"(ModelDial 耗时展示;不足 1 分钟只显示秒)
@@ -326,37 +326,35 @@
       tip: "性价比指数 = 综合分 ÷ 每百万 token 成本(¥/M)。成本双口径取低者:① API 按量 = 95% 缓存输入 + 4.5% 未缓存输入 + 0.5% 输出 折算(codingplan.fyi 为主、models.dev 补缺,美元按 6.8 折人民币);② 订阅摊销 = 月费 ≥ ¥50 的套餐月费 ÷ 95% 缓存档月额度,合并套餐对比页的 codingplan 与 ModelDial 数据。Google 优先 Google/Antigravity,Claude 优先官方订阅,千问优先 Qoder/阿里云,腾讯优先 WorkBuddy/腾讯云,zAI 优先智谱/GLM,xAI 优先 Grok/X Subscription;DeepSeek 优先官方价折扣前三平台,Meta 优先高额度平台。仅命中≥4榜的排名模型计算,悬浮可见两口径明细",
       val: valueIndexOf },
     { key: "frontiercode", label: "FrontierCode (2.0/1.1)", type: "num", bench: true, grp: "榜单基准", tone: "frontiercode",
-      tip: "FrontierCode(Cognition 生产级代码质量榜):真实仓库任务端到端交付并通过隐藏测试的比例;2.0 主榜优先,未收录的模型回退 1.1(两版任务集不同、分数不可直接比较,故综合分按版本内归一定标);计入综合分(十组等权)与命中数",
+      tip: "FrontierCode(Cognition 生产级代码质量榜):真实仓库任务端到端交付并通过隐藏测试的比例;2.0 主榜优先,未收录的模型回退 1.1(两版任务集不同、分数不可直接比较,故综合分按版本内归一定标);计入综合分(九组等权)与命中数",
       val: function (r) { return r.frontiercode ? r.frontiercode.score : null; } },
     // Terminal-Bench 多版本(4.0/3.0/2.1)单值列:得分%,版本内取最高、跨版本取优先级最高版本(4.0>3.0>2.1);计入综合分与命中数;完整条目见「权威基准测试」页
     { key: "tbench", label: "Terminal-Bench (解决率)", type: "num", bench: true, grp: "榜单基准", tone: "tbench",
       val: function (r) { return r.tbench ? r.tbench.score : null; } },
     // NL2Repo-Bench 自 2026-09-19 起移出总览矩阵(不再计入综合分与命中数),改由
     // 「权威基准测试」页仅展示;数据仍加载(data/nl2repo.js)供该页使用。
-    // HLE:权威知识基准,归入「榜单基准」组;2026-11-15 起计入综合分(2026-11-26 起十组等权 10%)与命中数,
-    // 分数统一为无工具(闭卷)口径;完整榜单见「权威基准测试」页
-    // HLE-Diamond 与 GPQA Diamond 合并展示,取两项在场成绩的平均;综合分仍按原两组计算
-    { key: "knowledgeavg", label: "HLE / GPQA (两项%)", type: "num", bench: true, grp: "榜单基准", tone: "hle",
-      tip: "HLE-Diamond 与 GPQA Diamond 合并为一列,分别显示两项原始成绩;点击排序按两项在场成绩的平均值排序,综合分与命中数仍按原两组独立计算",
-      val: function (r) {
-        var vals = [r.hlediamond && r.hlediamond.score, r.gpqa && r.gpqa.score].filter(function (v) { return v != null && isFinite(v); });
-        return vals.length ? vals.reduce(function (a, b) { return a + b; }, 0) / vals.length : null;
-      } },
+    // HLE-Diamond:权威知识基准,归入「榜单基准」组;计入综合分(九组等权)与命中数,
+    // 分数统一为无工具(闭卷)口径;完整榜单见「权威基准测试」页。
+    // 2026-12-02 起 GPQA Diamond 退出本列与综合分(仅在权威页展示),本列只显示 HLE-Diamond 原值;
+    // key 沿用 knowledgeavg,避免排序状态与外部引用失效。
+    { key: "knowledgeavg", label: "HLE-Diamond (%)", type: "num", bench: true, grp: "榜单基准", tone: "hle",
+      tip: "HLE-Diamond(1000 题子集,无工具 high reasoning)准确率;GPQA Diamond 自 2026-12-02 起不再计入综合分与命中数,仅在「权威基准测试」页展示",
+      val: function (r) { return (r.hlediamond && r.hlediamond.score != null) ? r.hlediamond.score : null; } },
     // ModelDial 雷达单值列(归入「第三方实测」组首位):第三方独立实测的五轴综合能力分
     // (0-100,后端 20%/前端 25%/知识 35%/审美 10%/可维护 10% 加权);计入综合分与命中数;
     // 格内为综合分,口径与分项/耗时/费用放 th 悬浮提示;完整榜见「ModelDial」页
     { key: "modeldial", label: "ModelDial (综合分)", type: "num", bench: true, grp: "第三方实测", tone: "modeldial",
-      tip: "ModelDial 雷达五轴综合分(0-100):第三方独立实测,后端与测试 20% + 前端与交互 25% + 知识与推理 35% + 视觉审美 10% + 可维护性 10% 加权;同一模型按推理强度分档多次测试后取最高分配置入榜;外部产品条目带「外部」标记(源站标为非 API 排名);计入综合分(十组等权,权重 " + W_TXT + ")与命中数",
+      tip: "ModelDial 雷达五轴综合分(0-100):第三方独立实测,后端与测试 20% + 前端与交互 25% + 知识与推理 35% + 视觉审美 10% + 可维护性 10% 加权;同一模型按推理强度分档多次测试后取最高分配置入榜;外部产品条目带「外部」标记(源站标为非 API 排名);计入综合分(九组等权,权重 " + W_TXT + ")与命中数",
       val: function (r) { return r.modeldial ? r.modeldial.score : null; } },
     // Code Arena · WebDev 单值列(Elo 原值):归入「第三方实测」组(社区盲测竞技场);排序时仅显示有值的模型
     { key: "webdev", label: "WebDev (Elo)", type: "num", bench: true, grp: "第三方实测", tone: "webdev",
       val: function (r) { return (r.webdev && r.webdev.score != null) ? r.webdev.score : null; } },
     // Agent Arena:真实智能体会话的净提升 %(可为负;同一模型按推理强度取最高分档);计入综合分(2026-11-26 起等权)与命中数
     { key: "agentarena", label: "Agent Arena (净提升)", type: "num", bench: true, grp: "第三方实测", tone: "agentarena",
-      tip: "LMArena Agent Arena 净提升(%):IPS(因果追踪)估计模型在真实智能体会话中相对 Arena 基线的提升,可为负;同一模型按推理强度分档多次上榜时取最高分;另记 95% 区间、独立会话数与观测数;计入综合分(十组等权,权重 " + W_TXT + ")与命中数",
+      tip: "LMArena Agent Arena 净提升(%):IPS(因果追踪)估计模型在真实智能体会话中相对 Arena 基线的提升,可为负;同一模型按推理强度分档多次上榜时取最高分;另记 95% 区间、独立会话数与观测数;计入综合分(九组等权,权重 " + W_TXT + ")与命中数",
       val: function (r) { return (r.agentarena && r.agentarena.score != null) ? r.agentarena.score : null; } },
     { key: "llm",     label: "llm2014 (全历史/100)", type: "num", bench: true, grp: "第三方实测", tone: "llm",
-      tip: "llm2014 全历史保序校正分:难度校正 + 月度保序,同分按最新月份优先;可超过 100 或为负;已计入综合分(十组等权,权重 " + W_TXT + ")与命中数",
+      tip: "llm2014 全历史保序校正分:难度校正 + 月度保序,同分按最新月份优先;可超过 100 或为负;已计入综合分(九组等权,权重 " + W_TXT + ")与命中数",
       val: function (r) { return (r.llm && r.llm.norm != null) ? r.llm.norm : null; } },
     // 亿模亿样已从矩阵展示与综合分计分组移除,仅保留独立榜单页
     // AI Coding Daily 与 AI 十项全能合并为一列,格内保留两项原始成绩与各自满分
@@ -733,10 +731,9 @@
     // 参考模型默认综合排名第 1,可在工具栏下拉切换;某项参考模型无成绩时,
     // 取排名最靠前且有该成绩的模型(该行原值旁标「基准」)。仅转换基准列,综合分/梯队/性价比/命中数保持原口径。
     var REL_COLS = MATRIX_COLS.filter(function (c) { return c.bench; });
-    // 合并列内仍分别计算两项原始成绩的参考差值
+    // 合并列内仍分别计算两项原始成绩的参考差值(2026-12-02 起 GPQA 退出矩阵,不再参与)
     REL_COLS.push(
       { key: "hlediamond", label: "HLE-Diamond", val: function (e) { return e.hlediamond ? e.hlediamond.score : null; } },
-      { key: "gpqa", label: "GPQA Diamond", val: function (e) { return e.gpqa ? e.gpqa.score : null; } },
       { key: "aicodingdaily", label: "AI Coding Daily", val: function (e) { return e.aicodingdaily ? e.aicodingdaily.score : null; } },
       { key: "octathlon", label: "AI 十项全能", val: function (e) { return e.octathlon ? e.octathlon.score : null; } }
     );
@@ -811,7 +808,7 @@
     // 区分「源站快照还没收录这个型号」与「页面没抓到数据」—— 前者是事实,后者是故障。
     var wdSnapshot = (window.ARENA_WEBDEV && window.ARENA_WEBDEV.updated) || "";
     var wdMissTitle = wdSnapshot ? "源站快照止于 " + wdSnapshot + "，该模型尚未上榜" : "";
-    // 第三方口径:榜单基准 4 列(FrontierCode / Terminal-Bench / HLE-Diamond / GPQA Diamond)不参与打分,直接隐藏,避免"看得见不算分"
+    // 第三方口径:榜单基准 3 列(FrontierCode / Terminal-Bench / HLE-Diamond)不参与打分,直接隐藏,避免"看得见不算分"
     var visibleCols = state.thirdPartyOnly
       ? MATRIX_COLS.filter(function (c) { return !c.bench || c.grp !== "榜单基准"; })
       : MATRIX_COLS;
@@ -822,19 +819,13 @@
       var single = hitOf(r) === 1;
       // 不参与排名的行(命中<4榜):梯队列与序号列均显示「—」
       var unranked = inserted || single;
-      // HLE-Diamond 与 GPQA Diamond 合并为一列,上下两行分别显示原始成绩
+      // HLE-Diamond 单元格:单值显示(2026-12-02 起 GPQA 退出本列与综合分,不再合并展示)
       var hleScore = r.hlediamond && r.hlediamond.score;
-      var gpqaScore = r.gpqa && r.gpqa.score;
       var hleMeta = ["HLE-Diamond 1000 题 · 无工具 high reasoning"];
-      var gpqaMeta = ["GPQA Diamond 研究生级科学问答 · 正确率(%)"];
       if (r.hlediamond && r.hlediamond.rank != null) hleMeta.push("源站排名 #" + r.hlediamond.rank);
-      if (r.gpqa && r.gpqa.rank != null) gpqaMeta.push("源站排名 #" + r.gpqa.rank);
-      var knowledgeAvgHtml = '<span class="matrix-dual-score">' +
-        '<span class="matrix-dual-row"><span class="matrix-dual-label">HLE</span>' +
-          (hleScore != null && isFinite(hleScore) ? scoreSpan("hlediamond", hleScore, "hle", fmtHle(hleScore), hleMeta.join(" · "), null, r.id) : "—") + '</span>' +
-        '<span class="matrix-dual-row"><span class="matrix-dual-label">GPQA</span>' +
-          (gpqaScore != null && isFinite(gpqaScore) ? scoreSpan("gpqa", gpqaScore, "gpqa", fmtHle(gpqaScore), gpqaMeta.join(" · "), null, r.id) : "—") + '</span>' +
-        '</span>';
+      var knowledgeAvgHtml = (hleScore != null && isFinite(hleScore))
+        ? scoreSpan("hlediamond", hleScore, "hle", fmtHle(hleScore), hleMeta.join(" · "), null, r.id)
+        : "—";
       // FrontierCode 单元格:原始分 + 版本徽标(2.0 主榜 / 1.1 兜底) + harness 灰字;
       // 分数包一层 .cell-val 固定宽度轨道:分数位数不同(44.2% / 3.8%)时,版本徽标仍落在整列同一 x 上
       var fc = r.frontiercode;
@@ -1041,7 +1032,7 @@
     // 默认综合排序(sortKey=null)时,综合分列视为激活(降序),让默认排序依据可见
     // GROUP_TITLES 的键即 MATRIX_COLS 的 grp 值(grp 直接用作分组表头显示名)
     var GROUP_TITLES = {
-      "榜单基准": "榜单基准:基准官方实测榜(FrontierCode / Terminal-Bench 4.0/3.0/2.1 / HLE-Diamond 与 GPQA Diamond 合并列(分别显示两项成绩,排序取平均))计入综合分与命中数;合并列仅用于展示,综合分仍按原两组独立计算;各榜先按榜内稳健标准分(中位数与 1.4826×MAD 定标、截断 ±3σ)定标,再与其他计分组等权平均(2026-11-26 起:在场 N 组各 1/N,十组时每组 10%),按渠道层级合并数据(基准官方实测榜 > 厂商官方发布 > 第三方聚合与镜像)",
+      "榜单基准": "榜单基准:基准官方实测榜(FrontierCode / Terminal-Bench 4.0/3.0/2.1 / HLE-Diamond)计入综合分与命中数(GPQA Diamond 自 2026-12-02 起退出计分与矩阵,仅在权威基准测试页展示);各榜先按榜内稳健标准分(中位数与 1.4826×MAD 定标、截断 ±3σ)定标,再与其他计分组等权平均(2026-11-26 起:在场 N 组各 1/N,九组时每组 11.1%),按渠道层级合并数据(基准官方实测榜 > 厂商官方发布 > 第三方聚合与镜像)",
       "第三方实测": "第三方实测:第三方独立实测(ModelDial 雷达,五轴 20/25/35/10/10 合成分;AI Coding Daily 编码榜,7 项目 27 prompt 实测、总分 0-70;AI 十项全能,13 题 10 类限时 Agent 实测,总分 0-100,两项合并为一列展示)、社区盲评与真实使用(Code Arena · WebDev / Agent Arena 净提升)与站主实测口径(llm2014 私有题库全历史保序校正);亿模亿样已退出计分,仅保留独立榜单页;综合分与命中数按当前 10 个计分组计算;各列数值前的 #N 为该模型在对应榜单中的实际名次,悬浮可见榜内条目总数"
     };
     function thAttr(c, extra) {
@@ -1170,7 +1161,7 @@
         "参考模型可在工具栏下拉选择,某项无成绩时取排名最靠前且有该成绩的模型(该行原值旁标「基准」);参考行高亮并标「参考线」;综合分/梯队/性价比不变。";
     }
     // 口径细节统一收进下方「阅读说明」
-    note += '\nTerminal-Bench 三版合并计分;ModelDial、AI Coding Daily、AI 十项全能 为第三方实测;Agent Arena 为 LMArena 真实智能体会话净提升;HLE-Diamond 与 GPQA Diamond 计入综合分与命中数;亿模亿样仅独立展示,不计分;其余权威基准仅参考。';
+    note += '\nTerminal-Bench 三版合并计分;ModelDial、AI Coding Daily、AI 十项全能 为第三方实测;Agent Arena 为 LMArena 真实智能体会话净提升;HLE-Diamond 计入综合分与命中数;GPQA Diamond 自 2026-12-02 起不计分(仅本页展示);亿模亿样仅独立展示,不计分;其余权威基准仅参考。';
     note += '\n订阅成本仅计入月费 ≥ ¥50 的套餐,数据合并套餐对比页的 codingplan 与 ModelDial;Google 优先 Google/Antigravity,Claude 优先官方订阅,千问优先 Qoder/阿里云,腾讯优先 WorkBuddy/腾讯云,zAI 优先智谱/GLM,xAI 优先 Grok/X Subscription;DeepSeek 优先官方价折扣前三平台,Meta 优先高额度平台。';
     var noteEl = document.getElementById("overviewNote");
     noteEl.textContent = note;
@@ -1447,7 +1438,7 @@
       { k: "任务难度", v: "等级分口径,越高越容易:" + diffLine },
       { k: "样本与限制", v: [
         "不同月份任务集不同,单元格右上角数字为该成绩的来源月份(如 09 = 2026-09)",
-        "结果是对跨月能力的估算,不是源站官方分;已计入总览综合分(十组等权,权重 " + W_TXT + ")"
+        "结果是对跨月能力的估算,不是源站官方分;已计入总览综合分(九组等权,权重 " + W_TXT + ")"
       ] }
     ];
     var noteHtml = noteParts.map(noteLineHtml).join("");
@@ -1547,7 +1538,7 @@
         '%(五分项均 0-100);同一模型按推理强度分档多次测试,主榜取该模型最高分配置(与源站主榜一致)。外部产品条目保留在主榜,带「外部」标记。</div>' +
       '<div class="note-line"><b>成本/耗时口径</b>' + esc(src.costBasisNote || "") +
         '本页各模型之间口径一致、可直接横向比较。</div>' +
-      '<div class="note-line"><b>说明</b>已计入总览综合分(计分组之一,十组等权 ' + W_TXT + '),该席位来自同期移出计分组的 NL2Repo-Bench;2026-11-26 起取消分组差异化权重,本榜与其余九组同权;命中数分母为 10(十项基准)。上表为模型级 ' +
+      '<div class="note-line"><b>说明</b>已计入总览综合分(计分组之一,九组等权 ' + W_TXT + '),该席位来自同期移出计分组的 NL2Repo-Bench;2026-11-26 起取消分组差异化权重,本榜与其余九组同权;命中数分母为 9(九项基准)。上表为模型级 ' +
         ms.length + ' 条(含外部产品 ' + ms.filter(function (m) { return m.external; }).length + ' 条),下方为全部 config 明细 ' + cfgs.length + ' 条(不含 Bot)。</div>' +
       '<div class="note-line"><b>来源</b>' +
         '<a href="' + esc(src.url || "") + '" target="_blank" rel="noopener">' + esc(src.url || "") + ' ↗</a>' +
@@ -1705,7 +1696,7 @@
         '主办方为独立第三方(非被评厂商),故计入综合分;2026-11-26 起各计分组等权,不再按分组压低权重。</div>' +
       '<div class="note-line"><b>成本/耗时口径</b>均为<b>每 prompt</b> 平均值(非每模型总测试成本);源站对 ' +
         ms.filter(function (m) { return m.costUsd == null; }).length + ' 个模型未给成本(显示「—」),这些条目不进散点图。</div>' +
-      '<div class="note-line"><b>说明</b>已计入总览综合分(「第三方实测」计分组之一,十组等权 ' + W_TXT + ')与命中数(分母 ' +
+      '<div class="note-line"><b>说明</b>已计入总览综合分(「第三方实测」计分组之一,九组等权 ' + W_TXT + ')与命中数(分母 ' +
         CMP.GROUPS.length + ');上表为模型级 ' + ms.length + ' 条,下方为全部实测配置明细 ' + cfgs.length + ' 条。</div>' +
       '<div class="note-line"><b>来源</b>' +
         '<a href="' + esc(src.url || "") + '" target="_blank" rel="noopener">' + esc(src.url || "") + ' ↗</a>' +
@@ -1865,7 +1856,7 @@
         (cs.usdCny ? '汇率 1 美元 = ' + esc(cs.usdCny) + ' 元' : "") +
         (cs.fetched ? ',额度数据 ' + esc(cs.fetched) : "") +
         (cs.name ? ';额度来源 <a href="' + esc(cs.url || "") + '" target="_blank" rel="noopener">' + esc(cs.name) + ' ↗</a>' : "") + '。</div>' +
-      '<div class="note-line"><b>说明</b>已计入总览综合分(「第三方实测」计分组之一,十组等权 ' + W_TXT + ')与命中数(分母 ' +
+      '<div class="note-line"><b>说明</b>已计入总览综合分(「第三方实测」计分组之一,九组等权 ' + W_TXT + ')与命中数(分母 ' +
         CMP.GROUPS.length + ');上表为模型级 ' + ms.length + ' 条,按站内 canonical 名归并展示。</div>' +
       '<div class="note-line"><b>来源</b>' +
         '<a href="' + esc(src.boardUrl || "") + '" target="_blank" rel="noopener">排行总榜 ↗</a>' +
@@ -2276,7 +2267,7 @@
       ',得分越高越好。' +
       (isExtra
         ? '该口径为厂商官方发布补充条目,只补官方榜未收录的模型,不占官方名次,与官方 ' + esc(TB_MAIN_VER) + ' 榜不保证可比。'
-        : '多版本合并为一个基准组计入总览综合分(「榜单基准」组,十组等权 ' + W_TXT + ')与命中数,优先以最高版本为代表(' +
+        : '多版本合并为一个基准组计入总览综合分(「榜单基准」组,九组等权 ' + W_TXT + ')与命中数,优先以最高版本为代表(' +
           esc(TB_MAIN_VER) + '>3.0>2.1);其中 2.1 为厂商发布/归一化自报分口径,与官方 agent×model 解决率不同。');
   }
   // 柱状图条目标签:2.1 为模型级数据无 agent 字段,以「—」占位
@@ -2510,7 +2501,7 @@
       (v10At ? ' · v1.0 历史快照(' + esc(v10At) + ')' : '') +
       ' · 共 ' + dsMs.length + ' 个模型(v1.1: ' + dsvc.v11 + ' / v1.0 独有: ' + dsvc.v10 + ')' +
       (ds.stats ? ' · v1.1 ' + ds.stats.tasks + ' 任务 / ' + ds.stats.repos + ' 仓库' : "") + '。' + esc(ds.channelPolicy || "") +
-      '。本榜属「榜单基准」组,计入总览综合分(十组等权 ' + W_TXT + ')与命中数。');
+      '。本榜属「榜单基准」组,计入总览综合分(九组等权 ' + W_TXT + ')与命中数。');
     // 1) Terminal-Bench 多版本(主榜/3.0/2.1):合并为单一章节,章节内切换版本查看(默认取当前主榜);
     //    多版本仍合并为一个基准组计入总览,优先以最高版本为代表
     html += authSectionHtml("Terminal-Bench", "终端命令行任务 · 计入总览 · 版本切换", tbVerUrl(tbMeta(authTbVer)),
@@ -2636,7 +2627,7 @@
       ' · Humanity’s Last Exam 的 1000 题精炼子集(500 推理 + 500 知识),无工具 high reasoning;' + esc(hl.variantNote || "") +
       '。⚠ 与原 2500 题全量 HLE 是不同题集、分数不可直接比较(原全量 HLE 表已降为备用文件,前端不再加载)。' +
       '本榜计入总览综合分与命中数(2026-11-26 起)。');
-    // 9.5) GPQA Diamond(研究生级科学问答;2026-11-26 新增计分榜)
+    // 9.5) GPQA Diamond(研究生级科学问答;2026-11-26 新增,2026-12-02 起退出综合分与总览矩阵,仅本页展示)
     var gq = S.gpqa || {};
     var gqMs = D.gpqaDiamond();
     var gqRows = gqMs.map(function (m, i) {
@@ -2646,7 +2637,7 @@
         '<td class="num">' + esc(m.overallScore != null ? m.overallScore : "—") + '</td>' +
         '<td class="num">' + esc(m.context || "—") + '</td></tr>';
     });
-    html += authSectionHtml("GPQA Diamond", "研究生级科学问答 · 计分", gq.officialUrl || gq.url,
+    html += authSectionHtml("GPQA Diamond", "研究生级科学问答 · 仅展示", gq.officialUrl || gq.url,
       '<div class="table-wrap"><table id="authGpqaTable" class="data-table"></table></div>',
       '来源:' + esc(gq.url || "") + ' · 更新 ' + esc(gq.updated || "") +
       ' · 物理 / 化学 / 生物研究生级四选一题,专家可答、搜索引擎不可答;score 为原始正确率(%);' +
@@ -2908,7 +2899,7 @@
     var authRefAt = maxRefreshedAt();
     document.getElementById("authDesc").innerHTML = paraHtml(
       "以下权威基准数据按渠道优先级合并:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像,低层级仅补缺不覆盖;AI Release Tracker 聚合页(T3)亦按此只补各基准缺失模型。其中 DeepSWE、Terminal-Bench(4.0/3.0/2.1,单章节内可切换版本查看,默认 4.0)、HLE-Diamond、GPQA Diamond 与 ModelDial 雷达计入总览综合分与命中数" +
-      "(TB 优先以最高版本为代表,其中 2.1 为厂商发布/归一化自报分口径;HLE-Diamond 为 1000 题子集、GPQA Diamond 为研究生级科学问答;ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD)为展示型参考数据;NL2Repo-Bench 自 2026-09-19 起由计入改为仅展示。" +
+      "(TB 优先以最高版本为代表,其中 2.1 为厂商发布/归一化自报分口径;HLE-Diamond 为 1000 题子集、GPQA Diamond 为研究生级科学问答但自 2026-12-02 起不计入综合分、仅本页展示;ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD)为展示型参考数据;NL2Repo-Bench 自 2026-09-19 起由计入改为仅展示。" +
       "各基准由本站每天 4 次自动抓取合并,当前快照刷新于 " +
       (authRefAt || "—") + "(北京时间);某基准源站未发布新数据时,数字保持不变。") +
       authStatusNote();
@@ -4629,7 +4620,7 @@
     if (tpEl) tpEl.addEventListener("change", function () {
       state.thirdPartyOnly = tpEl.checked;
       // 被隐藏的榜单基准列若正作为排序列,退回默认综合排序
-      if (state.thirdPartyOnly && state.sortKey && /^(frontiercode|tbench|hlediamond|gpqa)$/.test(state.sortKey)) state.sortKey = null;
+      if (state.thirdPartyOnly && state.sortKey && /^(frontiercode|tbench|hlediamond)$/.test(state.sortKey)) state.sortKey = null;
       if (CMP && CMP.setThirdMode) CMP.setThirdMode(state.thirdPartyOnly);
       renderMatrix();
     });
