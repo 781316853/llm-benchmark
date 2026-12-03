@@ -215,7 +215,7 @@
   function lmCellHtml(c) {
     var inner;
     if ((c.status === "grade" || c.status === "perfect") && c.cost != null) {
-      inner = esc(c.raw.replace(/\(\s*\d+(?:\.\d+)?\s*\)$/, "")) + ' <span class="cell-cost">¥' + c.cost + '</span>';
+      inner = esc(c.raw.replace(/\(\s*[¥$]?\s*\d+(?:\.\d+)?\s*\)$/, "")) + ' <span class="cell-cost">¥' + c.cost + '</span>';
     } else {
       inner = esc(c.raw);
     }

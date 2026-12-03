@@ -15,23 +15,25 @@
     if (/^pass/i.test(s)) return { raw: "Pass", status: "pass", num: MAX_GRADE };
     if (/^skip/i.test(s)) return { raw: "Skip", status: "skip", num: null };
     if (/^fail/i.test(s)) return { raw: s, status: "failed", num: 0 }; // Failed(n/m)
-    // "Perfect(211.83)":零扣分的完美完成(2026-09 起出现),按 4.5 计(高于 A+ 的加分档),
-    // 括号内为单任务测试成本
+    // "Perfect(211.83)" / "Perfect($33.44)":零扣分的完美完成(2026-09 起出现),按 4.5 计(高于 A+ 的加分档),
+    // 括号内为单任务测试成本;2026-11 起源站对美元口径带 $ 符号
     if (/^perfect/i.test(s)) {
-      var pm = s.match(/^perfect(?:\(\s*(\d+(?:\.\d+)?)\s*\))?$/i);
+      var pm = s.match(/^perfect(?:\(\s*[¥$]?\s*(\d+(?:\.\d+)?)\s*\))?$/i);
       return { raw: s, status: "perfect", num: MAX_GRADE + 0.5,
         cost: pm && pm[1] != null ? Number(pm[1]) : null };
     }
-    // 形如 "7/A"、"7/A+" 或 2026-08 起 "7/A+(90.52)"(扣分数 / 字母等级,括号内为测试成本 ¥)
-    var m = s.match(/^(\d+)\s*\/\s*([A-D]\+?)(?:\(\s*(\d+(?:\.\d+)?)\s*\))?$/i);
+    // 形如 "7/A"、"7/A+"、"7/A+(90.52)"(扣分数 / 字母等级,括号内为测试成本);
+    // 成本可带币种符号:"7/A+($16.61)"(2026-11 起源站美元口径)
+    var m = s.match(/^(\d+)\s*\/\s*([A-D]\+?)(?:\(\s*[¥$]?\s*(\d+(?:\.\d+)?)\s*\))?$/i);
     if (m) {
       var g = m[2].toUpperCase();
       return { raw: s, deduction: Number(m[1]), grade: g, status: "grade", num: GRADE_NUM[g],
         cost: m[3] != null ? Number(m[3]) : null };
     }
-    // 仅等级(无耗时)
-    var g2 = s.match(/^([A-D]\+?)$/i);
-    if (g2) { var gg = g2[1].toUpperCase(); return { raw: s, grade: gg, status: "grade", num: GRADE_NUM[gg] }; }
+    // 仅档位 + 可选成本(无扣分数):"B"、"B+($14.64)"、"C(2.53)"(2026-12 起 Optimization 列即此格式)
+    var g2 = s.match(/^([A-D]\+?)(?:\(\s*[¥$]?\s*(\d+(?:\.\d+)?)\s*\))?$/i);
+    if (g2) { var gg = g2[1].toUpperCase(); return { raw: s, grade: gg, status: "grade", num: GRADE_NUM[gg],
+      cost: g2[2] != null ? Number(g2[2]) : null }; }
     // 纯数字(旧制扣分数)兜底:无等级信息,按 null 处理
     return { raw: s, status: "unknown", num: null };
   }
