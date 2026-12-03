@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-02',
+  'updated': '2026-12-03',
   'stats': {
-    'total': 309,
-    'knownVendor': 302,
-    'otherVendor': 7,
-    'skippedManual': 2020,
+    'total': 308,
+    'knownVendor': 303,
+    'otherVendor': 5,
+    'skippedManual': 2046,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -32,10 +32,11 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'Amazon Ergo',
-      'vendor': '其他',
+      'vendor': 'Amazon',
       'color': '#9298A1',
       'aliases': [
-        'Amazon Ergo'
+        'Amazon Ergo',
+        'ergo-1.0'
       ],
       'auto': true
     },
@@ -884,7 +885,7 @@ window.MODEL_MAP_AUTO = {
       'color': '#6BA5F7',
       'aliases': [
         'Gemini 4 Neon',
-        'Gemini 4 Neon (High)',
+        'Gemini 4 Neon (xHigh)',
         'Gemini 4 Neon (xhigh)',
         'gemini-4-neon'
       ],
@@ -1194,19 +1195,10 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'Inkling 2 Mini',
-      'vendor': 'Thinking Machines',
-      'color': '#9FB4C4',
-      'aliases': [
-        'Inkling 2 Mini'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Inkling Mini 1117',
-      'vendor': '其他',
+      'vendor': 'Thinking Machines Lab',
       'color': '#9298A1',
       'aliases': [
-        'Inkling Mini 1117'
+        'Inkling 2 Mini'
       ],
       'auto': true
     },
@@ -1257,19 +1249,21 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'K2 Horizon 375B-A23B',
+      'id': 'K2 Horizon 375B A23B',
       'vendor': 'Institute of Foundation Models',
       'color': '#9298A1',
       'aliases': [
+        'K2 Horizon 375B A23B',
         'K2 Horizon 375B-A23B'
       ],
       'auto': true
     },
     {
-      'id': 'K2 Horizon MoVA 36B-A4B',
+      'id': 'K2 Horizon MoVA 36B A4B',
       'vendor': 'Institute of Foundation Models',
       'color': '#9298A1',
       'aliases': [
+        'K2 Horizon MoVA 36B A4B',
         'K2 Horizon MoVA 36B-A4B'
       ],
       'auto': true
@@ -2438,8 +2432,8 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'Qwen3.5 397B A17B',
-      'vendor': '阿里巴巴',
-      'color': '#9298A1',
+      'vendor': 'Alibaba',
+      'color': '#FF9A3D',
       'aliases': [
         'Qwen3.5 397B A17B',
         'Qwen3.5-397B-A17B'
@@ -2503,8 +2497,8 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'Qwen3.5-9B',
-      'vendor': '阿里巴巴',
-      'color': '#9298A1',
+      'vendor': 'Alibaba',
+      'color': '#FF9A3D',
       'aliases': [
         'Qwen3.5-9B'
       ],
@@ -2767,10 +2761,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Trinity Large Thinking',
+      'id': 'Trinity Large',
       'vendor': 'Arcee AI',
       'color': '#9298A1',
       'aliases': [
+        'Trinity Large',
         'Trinity Large Thinking',
         'Trinity-Large-Thinking'
       ],

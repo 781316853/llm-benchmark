@@ -7,14 +7,24 @@ window.DEEPSWE_V10 = {
   source: "DeepSWE",
   url: "https://deepswe.datacurve.ai/",
   version: "v1.0",
-  captured: "2026-12-02",
-  stats: { models: 34 },
+  captured: "2026-12-03",
+  stats: { models: 35 },
   desc: "DeepSWE v1.0 历史榜单(测试了更多模型),作为 v1.1 的补充数据合入展示。",
   models: [
   {
     'name': 'Kimi K3.1 Pro',
     'effort': '-',
     'pass1': 75.5,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'llm-stats'
+  },
+  {
+    'name': 'Ergo 1.0',
+    'effort': '-',
+    'pass1': 74.2,
     'ci': null,
     'cost': null,
     'outTok': null,

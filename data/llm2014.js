@@ -13,8 +13,8 @@
 window.LLM2014 = {
   source: "llm2014 Agentic",
   url: "https://llm2014.github.io/llm_benchmark/#category=code_v3&dataset=code_v3%7C2026-12%7C0",
-  updated: "2026-12-02",
-  refreshedAt: "2026-12-02 11:16",
+  updated: "2026-12-03",
+  refreshedAt: "2026-12-03 15:58",
   desc: "个人私有滚动题库的长期跟踪评测,要求从零构建实际应用(MacOS/Flutter/Web/Game/Rust 等)并按通过情况评级。",
   // 官方说明文案(源站 i18n.js):grades=档位说明,projects=项目说明(字母代号 -> 项目构成)
   notes: {
@@ -2206,7 +2206,8 @@ window.LLM2014 = {
       'Science(M)',
       'Rust App(N)',
       'Debug(O)',
-      'Layout(P)'
+      'Layout(P)',
+      'Optimization(Q)'
     ],
     'rows': [
       {
@@ -2219,7 +2220,8 @@ window.LLM2014 = {
           '2/A+($209.97)',
           'Skip',
           '6/A($29.23)',
-          '18/B($142.89)'
+          '18/B($142.89)',
+          'Pending'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
@@ -2235,7 +2237,8 @@ window.LLM2014 = {
           '10/A($8.42)',
           'Skip',
           '8/B+($5.74)',
-          '30/C+($5.77)'
+          '30/C+($5.77)',
+          'B+($14.64)'
         ],
         'unprompted': 0,
         'ide': 'Codex CLI',
@@ -2251,7 +2254,8 @@ window.LLM2014 = {
           '8/B+($4.56)',
           'Pending',
           '10/B+($3.32)',
-          '32/C+($3.30)'
+          '32/C+($3.30)',
+          'Perfect($11.69)'
         ],
         'unprompted': 0,
         'ide': 'OpenCode CLI',
@@ -2265,6 +2269,7 @@ window.LLM2014 = {
           '5/A($8.89)',
           '8/B+($16.61)',
           '10/A($13.22)',
+          'Skip',
           'Skip',
           'Skip',
           'Skip'
@@ -2283,6 +2288,7 @@ window.LLM2014 = {
           '9/A($2.71)',
           '16/B($10.25)',
           '12/B($2.31)',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2299,7 +2305,8 @@ window.LLM2014 = {
           '10/B($1.23)',
           '13/B($2.38)',
           '13/B($3.44)',
-          '36/C($1.13)'
+          '36/C($1.13)',
+          'B($2.09)'
         ],
         'unprompted': 0,
         'ide': 'OpenCode CLI',
@@ -2314,6 +2321,7 @@ window.LLM2014 = {
           '13/C+($4.87)',
           'Skip',
           '13/B($3.55)',
+          'Skip',
           'Skip',
           'Skip'
         ],
@@ -2331,7 +2339,8 @@ window.LLM2014 = {
           '13/B(6.21)',
           '12/B(12.32)',
           '19/D+(6.07)',
-          'Skip'
+          'Skip',
+          'C(2.53)'
         ],
         'unprompted': 0,
         'ide': 'DSH',
@@ -2347,7 +2356,8 @@ window.LLM2014 = {
           '22/B(309.51)',
           'Skip',
           '22/D(168.09)',
-          '30/C+(144.04)'
+          '30/C+(144.04)',
+          'C(69.62)'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
@@ -2363,7 +2373,8 @@ window.LLM2014 = {
           '18/B(65.68)',
           '15/C+(88.78)',
           '18/C(31.23)',
-          '58/D(25.48)'
+          '58/D(25.48)',
+          'C+(25.06)'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
@@ -2379,7 +2390,8 @@ window.LLM2014 = {
           '16/B(25.80)',
           '23/C(221.21)',
           '26/D(213.92)',
-          'Skip'
+          'Skip',
+          'D(54.30)'
         ],
         'unprompted': 0,
         'ide': 'Kimi Code',
@@ -2395,7 +2407,8 @@ window.LLM2014 = {
           '19/C(23.31)',
           'Skip',
           '20/C(23.96)',
-          '46/C(5.91)'
+          '46/C(5.91)',
+          'D(11.07)'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
@@ -2407,6 +2420,7 @@ window.LLM2014 = {
           '8/B($7.81)',
           '14/C+($4.77)',
           '12/C+($20.21)',
+          'Skip',
           'Skip',
           'Skip',
           'Skip',
@@ -2427,6 +2441,7 @@ window.LLM2014 = {
           'Failed',
           '34/C(252.10)',
           'Skip',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2443,6 +2458,7 @@ window.LLM2014 = {
           '26/D(347.42)',
           'Skip',
           'Skip',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2456,6 +2472,7 @@ window.LLM2014 = {
           '18/C+(37.80)',
           '20/D(33.23)',
           'Failed',
+          'Skip',
           'Skip',
           'Skip',
           'Skip',
@@ -2475,6 +2492,7 @@ window.LLM2014 = {
           'Failed',
           'Skip',
           'Skip',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2491,6 +2509,7 @@ window.LLM2014 = {
           '20/C(39.81)',
           'Skip',
           'Failed',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2507,6 +2526,7 @@ window.LLM2014 = {
           '21/C(2.18)',
           'Skip',
           'Failed',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2519,6 +2539,7 @@ window.LLM2014 = {
           '14/B($1.22)',
           'Failed',
           '28/D+($2.78)',
+          'Skip',
           'Skip',
           'Skip',
           'Skip',
@@ -2539,6 +2560,7 @@ window.LLM2014 = {
           'Skip',
           'Skip',
           'Skip',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2550,6 +2572,7 @@ window.LLM2014 = {
         'cells': [
           '8/B(6.91)',
           'Failed',
+          'Skip',
           'Skip',
           'Skip',
           'Skip',
@@ -2571,6 +2594,7 @@ window.LLM2014 = {
           'Skip',
           'Skip',
           '20/C(54.37)',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2582,6 +2606,7 @@ window.LLM2014 = {
         'cells': [
           '9/B(4.21)',
           'Failed',
+          'Skip',
           'Skip',
           'Skip',
           'Skip',
@@ -2603,6 +2628,7 @@ window.LLM2014 = {
           'Skip',
           'Failed',
           'Skip',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2619,6 +2645,7 @@ window.LLM2014 = {
           'Skip',
           'Skip',
           'Skip',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2630,6 +2657,7 @@ window.LLM2014 = {
         'cells': [
           '27/C($0.55)',
           'Failed',
+          'Skip',
           'Skip',
           'Skip',
           'Skip',

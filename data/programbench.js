@@ -1,4 +1,4 @@
-// 数据源:ProgramBench(cleanroom 程序重建·编码 Agent,更新于 2026-12-02)
+// 数据源:ProgramBench(cleanroom 程序重建·编码 Agent,更新于 2026-12-03)
 // 来源:https://programbench.com/(官方:https://programbench.com/) · 官方扩展页 https://programbench.com/extended/ · datalearner Almost 协议 https://www.datalearner.com/api/get-benchmark-detail/programbench?protocolCode=programbench-almost-resolved
 // 字段说明:model=模型名;effort=推理档位;agent=代理;score=Almost resolved(单个任务 ≥95% 隐藏行为测试通过即计为 Almost,取分任务通过率,%);src=数据来源渠道(official/datalearner/moonshot-official/tencent-official)
 // 口径:主指标只保留 Almost resolved;Fully Resolved 与 Raw Pass Rate 已不再入库(区分度低/口径混杂)。
@@ -9,8 +9,8 @@ window.PROGRAMBENCH = {
   'officialUrl': 'https://programbench.com/',
   'metric': 'almost',
   'metricLabel': 'Almost resolved (≥95%)',
-  'updated': '2026-12-02',
-  'refreshedAt': '2026-12-02 15:40',
+  'updated': '2026-12-03',
+  'refreshedAt': '2026-12-03 15:58',
   'stats': {
     'tasks': 200,
     'entries': 47

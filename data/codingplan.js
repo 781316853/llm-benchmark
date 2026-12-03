@@ -1,4 +1,4 @@
-// 数据源:套餐与月价 codingplan.fyi(开源 MIT);额度补充 realapipricing.com(开源 MIT,https://github.com/Fei2411/real-api-pricing),更新于 2026-12-02
+// 数据源:套餐与月价 codingplan.fyi(开源 MIT);额度补充 realapipricing.com(开源 MIT,https://github.com/Fei2411/real-api-pricing),更新于 2026-12-03
 // 来源:https://www.codingplan.fyi/plans.json(内嵌 planModels)、config.json、models.json、platforms.json;补充:https://realapipricing.com/data/points.json
 // 字段说明:groups[]=精选模型分组比价行(旧视图);plans[]=全部在售/受限套餐目录
 //   (slug/name/platform/status/billing/origin/fee/currency/feeCny/models[]);
@@ -12,31 +12,31 @@ window.CODINGPLAN = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'supplementUrl': 'https://realapipricing.com/data/points.json',
-  'updated': '2026-12-02',
+  'updated': '2026-12-03',
   'siteUpdated': '2026.12.01',
-  'refreshedAt': '2026-12-02 11:16',
+  'refreshedAt': '2026-12-03 15:58',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
     'rows': 376,
     'points': 1950,
     'aliasMatched': 17,
-    'addedPlans': 50,
-    'rowsFromRealapi': 135,
+    'addedPlans': 58,
+    'rowsFromRealapi': 134,
     'priceMismatch': 0,
     'skippedTiered': 22,
     'duplicates': 0,
     'emptyPlans': 48,
-    'plans': 152,
+    'plans': 160,
     'fromCodingplan': 102,
-    'fromRealapi': 50,
-    'plansRows': 2138,
+    'fromRealapi': 58,
+    'plansRows': 2153,
     'realapi': {
-      'points': 388,
-      'plans': 67,
-      'rows': 310,
-      'fixed': 95,
-      'duplicates': 22,
+      'points': 410,
+      'plans': 75,
+      'rows': 329,
+      'fixed': 99,
+      'duplicates': 26,
       'skipped': 29
     }
   },
@@ -67,7 +67,7 @@ window.CODINGPLAN = {
       'url': 'https://realapipricing.com/',
       'repo': 'https://github.com/Fei2411/real-api-pricing',
       'license': 'MIT',
-      'generatedAt': '2026-11-25'
+      'generatedAt': '2026-12-02'
     }
   ],
   'groups': [
@@ -6219,11 +6219,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3.1-Pro',
           't': '',
-          'u': 1.3333,
+          'u': 0.3332,
           'q': [
             null,
             null,
-            51,
+            204.1,
             null
           ],
           's': 'r',
@@ -6235,7 +6235,7 @@ window.CODINGPLAN = {
             68
           ],
           'x': 1,
-          'd': '2026-10-30'
+          'd': '2026-12-02'
         },
         {
           'm': 'GLM-5.3-Flash',
@@ -6300,21 +6300,22 @@ window.CODINGPLAN = {
         {
           'm': 'Step 5',
           't': '',
-          'u': 0.7152466666666669,
+          'u': 4.7222,
           'q': [
-            14.5,
-            26.1,
-            95.1,
-            124.2
+            2.2,
+            4,
+            14.4,
+            18.8
           ],
-          's': 'c',
-          'w': null,
+          's': 'r',
+          'w': 'standard',
           'b': '阶跃星辰',
           'p': [
             6.8,
             0.68,
             18.36
-          ]
+          ],
+          'd': '2026-12-01'
         },
         {
           'm': 'MiMo-V2.6-Flash',
@@ -6858,94 +6859,42 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4-Flash',
           't': '',
-          'u': 0.005251810000000003,
+          'u': 0.005,
           'q': [
-            1349.4,
-            2553,
-            12947.9,
-            20291.9
+            1415.5,
+            2678.1,
+            13582.3,
+            21286.1
           ],
-          's': 'c',
-          'w': null,
+          's': 'r',
+          'w': 'standard',
           'b': '腾讯混元',
           'p': [
             0.476,
             0.0204,
             1.9108
-          ]
+          ],
+          'd': '2026-12-01'
         },
         {
           'm': 'LongCat-2.5',
           't': '',
-          'u': 0.03014270000000002,
+          'u': 0.0286,
           'q': [
-            186.7,
-            360.9,
-            2255.9,
-            4229.9
+            196.8,
+            380.6,
+            2378.5,
+            4459.7
           ],
-          's': 'c',
-          'w': null,
+          's': 'r',
+          'w': 'standard',
           'b': 'LongCat',
           'p': [
             2.04,
             0.0408,
             8.16
-          ]
-        },
-        {
-          'm': 'GLM 5.2',
-          't': '',
-          'u': 0.3505,
-          'q': [
-            null,
-            null,
-            194,
-            null
           ],
-          's': 'r',
-          'w': 'standard',
-          'b': '智谱 GLM',
-          'p': null,
-          'x': 1,
-          'd': '2026-09-30'
-        },
-        {
-          'm': 'Kimi K2.7 Code',
-          't': '',
-          'u': 0.2758,
-          'q': [
-            62.1,
-            102.5,
-            246.6,
-            281.8
-          ],
-          's': 'r',
-          'w': 'standard',
-          'b': 'Kimi',
-          'p': [
-            6.46,
-            1.292,
-            27.2
-          ],
-          'd': '2026-09-30'
-        },
-        {
-          'm': 'LongCat 2.0',
-          't': '',
-          'u': 0.0219,
-          'q': [
-            null,
-            null,
-            3105.6,
-            null
-          ],
-          's': 'r',
-          'w': 'standard',
-          'b': 'LongCat',
-          'p': null,
-          'x': 1,
-          'd': '2026-09-30'
+          'd': '2026-11-23'
         },
         {
           'm': 'MiMo V2.5',
@@ -7147,26 +7096,6 @@ window.CODINGPLAN = {
           'b': 'Gemini',
           'p': null,
           'x': 1,
-          'd': '2026-09-30'
-        },
-        {
-          'm': 'Step 5 Preview',
-          't': '',
-          'u': 5.0746,
-          'q': [
-            1.4,
-            2.7,
-            13.4,
-            20.9
-          ],
-          's': 'r',
-          'w': 'standard',
-          'b': '阶跃星辰',
-          'p': [
-            7,
-            0.35,
-            20
-          ],
           'd': '2026-09-30'
         }
       ]
@@ -13887,21 +13816,22 @@ window.CODINGPLAN = {
         {
           'm': 'Step 5',
           't': '',
-          'u': 0.5364350000000002,
+          'u': 3.5417,
           'q': [
-            19.3,
-            34.8,
-            126.8,
-            165.6
+            2.9,
+            5.3,
+            19.2,
+            25.1
           ],
-          's': 'c',
-          'w': null,
+          's': 'r',
+          'w': 'standard',
           'b': '阶跃星辰',
           'p': [
             6.8,
             0.68,
             18.36
-          ]
+          ],
+          'd': '2026-12-01'
         },
         {
           'm': 'Qwen3.8 27B',
@@ -14244,26 +14174,6 @@ window.CODINGPLAN = {
             29.58,
             0.2448,
             59.16
-          ],
-          'd': '2026-09-30'
-        },
-        {
-          'm': 'Step 5 Preview',
-          't': '',
-          'u': 2.4373,
-          'q': [
-            3,
-            5.6,
-            27.9,
-            43.3
-          ],
-          's': 'r',
-          'w': 'standard',
-          'b': '阶跃星辰',
-          'p': [
-            7,
-            0.35,
-            20
           ],
           'd': '2026-09-30'
         },
@@ -39837,9 +39747,9 @@ window.CODINGPLAN = {
           'w': 'gemini',
           'b': 'Gemini',
           'p': [
-            13.6,
-            0.68,
-            68
+            27.2,
+            1.36,
+            136
           ],
           'd': '2026-11-20~2026-11-21'
         },
@@ -40027,6 +39937,26 @@ window.CODINGPLAN = {
             136
           ],
           'd': '2026-11-01'
+        },
+        {
+          'm': 'Gemini 4 Neon',
+          't': '',
+          'u': 1.047,
+          'q': [
+            15,
+            28,
+            129.9,
+            192
+          ],
+          's': 'r',
+          'w': 'gemini',
+          'b': 'Gemini',
+          'p': [
+            20.4,
+            1.02,
+            102
+          ],
+          'd': '2026-11-26'
         }
       ]
     },
@@ -40645,9 +40575,9 @@ window.CODINGPLAN = {
           'w': 'gemini',
           'b': 'Gemini',
           'p': [
-            13.6,
-            0.68,
-            68
+            27.2,
+            1.36,
+            136
           ],
           'd': '2026-10-16'
         },
@@ -41236,6 +41166,111 @@ window.CODINGPLAN = {
       ]
     },
     {
+      'slug': 'ra-kimi-kimi-会员-199',
+      'name': 'Kimi 会员 199',
+      'platform': 'Kimi',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 199,
+      'currency': '¥',
+      'feeCny': 199,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'Kimi K3 (v1)',
+          't': '',
+          'u': 0.1148,
+          'q': [
+            280.5,
+            501.9,
+            1733.7,
+            2217.5
+          ],
+          's': 'r',
+          'w': 'measured',
+          'b': 'Kimi',
+          'p': [
+            20.4,
+            2.04,
+            102
+          ],
+          'd': '2026-10-27'
+        },
+        {
+          'm': 'Kimi K3.1 Pro (v1)',
+          't': '',
+          'u': 0.1562,
+          'q': [
+            null,
+            null,
+            1274,
+            null
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'Kimi',
+          'p': null,
+          'x': 1,
+          'd': '2026-11-03~2026-11-28'
+        },
+        {
+          'm': 'Kimi K3.1 Pro HighSpeed (v1)',
+          't': '',
+          'u': 0.3124,
+          'q': [
+            null,
+            null,
+            637,
+            null
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'Kimi',
+          'p': null,
+          'x': 1,
+          'd': '2026-11-14'
+        },
+        {
+          'm': 'Kimi K2.8 Preview (v1)',
+          't': '',
+          'u': 0.1272,
+          'q': [
+            null,
+            null,
+            1565,
+            null
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'Kimi',
+          'p': null,
+          'x': 1,
+          'd': '2026-11-03~2026-11-28'
+        },
+        {
+          'm': 'Kimi K2.7 Code (v1)',
+          't': '',
+          'u': 0.1354,
+          'q': [
+            370.4,
+            610.9,
+            1469.7,
+            1679.6
+          ],
+          's': 'r',
+          'w': 'measured',
+          'b': 'Kimi',
+          'p': [
+            6.46,
+            1.292,
+            27.2
+          ],
+          'd': '2026-08-20'
+        }
+      ]
+    },
+    {
       'slug': 'ra-kimi-kimi-会员-49',
       'name': 'Kimi 会员 49',
       'platform': 'Kimi',
@@ -41744,80 +41779,6 @@ window.CODINGPLAN = {
       ]
     },
     {
-      'slug': 'ra-阶跃星辰-step-plan-mini-49',
-      'name': 'Step Plan Mini (¥49)',
-      'platform': '阶跃星辰',
-      'status': 'open',
-      'billing': 'subscription',
-      'origin': 'realapi',
-      'fee': 49.16,
-      'currency': '¥',
-      'feeCny': 49.16,
-      'dm': 1,
-      'models': [
-        {
-          'm': 'Step 3.5 Flash',
-          't': '',
-          'u': 0.2053,
-          'q': [
-            59.3,
-            98.1,
-            239.5,
-            274.6
-          ],
-          's': 'r',
-          'w': 'lowCache',
-          'b': '阶跃星辰',
-          'p': [
-            0.7,
-            0.14,
-            2.1
-          ],
-          'd': '2026-09-10'
-        },
-        {
-          'm': 'Step 3.7 Flash',
-          't': '',
-          'u': 0.4128,
-          'q': [
-            30.8,
-            50.5,
-            119.1,
-            135.4
-          ],
-          's': 'r',
-          'w': 'lowCache',
-          'b': '阶跃星辰',
-          'p': [
-            1.35,
-            0.27,
-            8.1
-          ],
-          'd': '2026-09-10'
-        },
-        {
-          'm': 'Step 5 Preview',
-          't': '',
-          'u': 1.4291,
-          'q': [
-            3.6,
-            6.9,
-            34.4,
-            53.3
-          ],
-          's': 'r',
-          'w': 'lowCache',
-          'b': '阶跃星辰',
-          'p': [
-            7,
-            0.35,
-            20
-          ],
-          'd': '2026-09-21'
-        }
-      ]
-    },
-    {
       'slug': 'ra-阶跃星辰-step-plan-plus-99',
       'name': 'Step Plan Plus (¥99)',
       'platform': '阶跃星辰',
@@ -41868,26 +41829,40 @@ window.CODINGPLAN = {
             8.1
           ],
           'd': '2026-09-10'
-        },
+        }
+      ]
+    },
+    {
+      'slug': 'ra-阶跃星辰-step-plan-plus-99-闲时',
+      'name': 'Step Plan Plus (¥99) 闲时',
+      'platform': '阶跃星辰',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 99.28,
+      'currency': '¥',
+      'feeCny': 99.28,
+      'dm': 1,
+      'models': [
         {
-          'm': 'Step 5 Preview',
+          'm': 'Step 5',
           't': '',
-          'u': 0.7226,
+          'u': 0.4544,
           'q': [
-            14.5,
-            27.5,
-            137.4,
-            213.4
+            33.4,
+            60.3,
+            218.5,
+            285
           ],
           's': 'r',
-          'w': 'lowCache',
+          'w': 'standard',
           'b': '阶跃星辰',
           'p': [
             7,
-            0.35,
+            0.7,
             20
           ],
-          'd': '2026-09-21'
+          'd': '2026-12-01~2026-12-02'
         }
       ]
     },
@@ -41942,32 +41917,222 @@ window.CODINGPLAN = {
             8.1
           ],
           'd': '2026-09-10'
-        },
+        }
+      ]
+    },
+    {
+      'slug': 'ra-阶跃星辰-step-plan-pro-199-闲时',
+      'name': 'Step Plan Pro (¥199) 闲时',
+      'platform': '阶跃星辰',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 199.65,
+      'currency': '¥',
+      'feeCny': 199.65,
+      'dm': 1,
+      'models': [
         {
-          'm': 'Step 5 Preview',
+          'm': 'Step 5',
           't': '',
-          'u': 0.2905,
+          'u': 0.1827,
           'q': [
-            72.7,
-            137.4,
-            687.2,
-            1066.9
+            167,
+            301.4,
+            1092.5,
+            1425
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': '阶跃星辰',
+          'p': [
+            7,
+            0.7,
+            20
+          ],
+          'd': '2026-12-02'
+        }
+      ]
+    },
+    {
+      'slug': 'ra-阶跃星辰-step-plan-max-399',
+      'name': 'Step Plan Max (¥399)',
+      'platform': '阶跃星辰',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 400.25,
+      'currency': '¥',
+      'feeCny': 400.25,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'Step 3.5 Flash',
+          't': '',
+          'u': 0.0334,
+          'q': [
+            2963.6,
+            4906.9,
+            11972.8,
+            13730.3
           ],
           's': 'r',
           'w': 'lowCache',
           'b': '阶跃星辰',
           'p': [
-            7,
-            0.35,
-            20
+            0.7,
+            0.14,
+            2.1
           ],
-          'd': '2026-09-21'
+          'd': '2026-11-20'
+        },
+        {
+          'm': 'Step 3.7 Flash',
+          't': '',
+          'u': 0.0672,
+          'q': [
+            1539.2,
+            2524.3,
+            5953.6,
+            6771.3
+          ],
+          's': 'r',
+          'w': 'lowCache',
+          'b': '阶跃星辰',
+          'p': [
+            1.35,
+            0.27,
+            8.1
+          ],
+          'd': '2026-11-20'
         }
       ]
     },
     {
-      'slug': 'ra-阶跃星辰-step-plan-max-699',
-      'name': 'Step Plan Max (¥699)',
+      'slug': 'ra-阶跃星辰-step-plan-max-399-闲时',
+      'name': 'Step Plan Max (¥399) 闲时',
+      'platform': '阶跃星辰',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 400.25,
+      'currency': '¥',
+      'feeCny': 400.25,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'Step 5',
+          't': '',
+          'u': 0.1465,
+          'q': [
+            417.5,
+            753.4,
+            2731.2,
+            3562.4
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': '阶跃星辰',
+          'p': [
+            7,
+            0.7,
+            20
+          ],
+          'd': '2026-12-02'
+        }
+      ]
+    },
+    {
+      'slug': 'ra-阶跃星辰-step-plan-mini-老客-49',
+      'name': 'Step Plan Mini (老客 ¥49)',
+      'platform': '阶跃星辰',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 49.16,
+      'currency': '¥',
+      'feeCny': 49.16,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'Step 3.5 Flash',
+          't': '',
+          'u': 0.2053,
+          'q': [
+            59.3,
+            98.1,
+            239.5,
+            274.6
+          ],
+          's': 'r',
+          'w': 'lowCache',
+          'b': '阶跃星辰',
+          'p': [
+            0.7,
+            0.14,
+            2.1
+          ],
+          'd': '2026-11-20'
+        },
+        {
+          'm': 'Step 3.7 Flash',
+          't': '',
+          'u': 0.4128,
+          'q': [
+            30.8,
+            50.5,
+            119.1,
+            135.4
+          ],
+          's': 'r',
+          'w': 'lowCache',
+          'b': '阶跃星辰',
+          'p': [
+            1.35,
+            0.27,
+            8.1
+          ],
+          'd': '2026-11-20'
+        }
+      ]
+    },
+    {
+      'slug': 'ra-阶跃星辰-step-plan-mini-老客-49-闲时',
+      'name': 'Step Plan Mini (老客 ¥49) 闲时',
+      'platform': '阶跃星辰',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 49.16,
+      'currency': '¥',
+      'feeCny': 49.16,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'Step 5',
+          't': '',
+          'u': 0.9004,
+          'q': [
+            8.4,
+            15.1,
+            54.6,
+            71.3
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': '阶跃星辰',
+          'p': [
+            7,
+            0.7,
+            20
+          ],
+          'd': '2026-12-02'
+        }
+      ]
+    },
+    {
+      'slug': 'ra-阶跃星辰-step-plan-max-老客-699',
+      'name': 'Step Plan Max (老客 ¥699)',
       'platform': '阶跃星辰',
       'status': 'open',
       'billing': 'subscription',
@@ -41995,7 +42160,7 @@ window.CODINGPLAN = {
             0.14,
             2.1
           ],
-          'd': '2026-09-10'
+          'd': '2026-11-20'
         },
         {
           'm': 'Step 3.7 Flash',
@@ -42015,27 +42180,41 @@ window.CODINGPLAN = {
             0.27,
             8.1
           ],
-          'd': '2026-09-10'
-        },
+          'd': '2026-11-20'
+        }
+      ]
+    },
+    {
+      'slug': 'ra-阶跃星辰-step-plan-max-老客-699-闲时',
+      'name': 'Step Plan Max (老客 ¥699) 闲时',
+      'platform': '阶跃星辰',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 701.22,
+      'currency': '¥',
+      'feeCny': 701.22,
+      'dm': 1,
+      'models': [
         {
-          'm': 'Step 5 Preview',
+          'm': 'Step 5',
           't': '',
-          'u': 0.2041,
+          'u': 0.1284,
           'q': [
-            363.6,
-            686.8,
-            3436.1,
-            5334.4
+            835,
+            1506.9,
+            5462.4,
+            7124.8
           ],
           's': 'r',
-          'w': 'lowCache',
+          'w': 'standard',
           'b': '阶跃星辰',
           'p': [
             7,
-            0.35,
+            0.7,
             20
           ],
-          'd': '2026-09-21'
+          'd': '2026-12-02'
         }
       ]
     },
@@ -42832,6 +43011,231 @@ window.CODINGPLAN = {
             29.92
           ],
           'd': '2026-11-09'
+        }
+      ]
+    },
+    {
+      'slug': 'ra-deepseek-opendesign-go',
+      'name': 'OpenDesign Go',
+      'platform': 'DeepSeek',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 68,
+      'currency': '¥',
+      'feeCny': 68,
+      'dm': 0,
+      'models': [
+        {
+          'm': 'DeepSeek V4.1 Flash',
+          't': '',
+          'u': 0.0143,
+          'q': [
+            393.7,
+            761.1,
+            4757,
+            8919.4
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': [
+            2.04,
+            0.0408,
+            8.16
+          ],
+          'd': '2026-11-23'
+        },
+        {
+          'm': 'DeepSeek V4.1 Flash Eco',
+          't': '',
+          'u': 0.006,
+          'q': [
+            null,
+            null,
+            11387.2,
+            null
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': null,
+          'x': 1,
+          'd': '2026-11-23'
+        },
+        {
+          'm': 'MiniMax M3.1 Flash',
+          't': '',
+          'u': 0.0241,
+          'q': [
+            null,
+            null,
+            2816.9,
+            null
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'MiniMax',
+          'p': null,
+          'x': 1,
+          'd': '2026-11-23'
+        },
+        {
+          'm': 'MiMo V2.6 Pro',
+          't': '',
+          'u': 0.1241,
+          'q': [
+            34.3,
+            67.7,
+            548,
+            1485.4
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': '小米 MiMo',
+          'p': [
+            2.958,
+            0.0245,
+            5.916
+          ],
+          'd': '2026-11-23'
+        },
+        {
+          'm': 'MiMo V2.6 Flash',
+          't': '',
+          'u': 0.0471,
+          'q': [
+            106.4,
+            207.6,
+            1444.8,
+            3072.3
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': '小米 MiMo',
+          'p': [
+            0.952,
+            0.019,
+            1.904
+          ],
+          'd': '2026-11-23'
+        },
+        {
+          'm': 'DeepSeek V4 Pro',
+          't': '',
+          'u': 0.1371,
+          'q': [
+            45,
+            86.3,
+            496,
+            857.8
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': [
+            8.976,
+            0.2992,
+            26.928
+          ],
+          'd': '2026-11-23'
+        },
+        {
+          'm': 'DeepSeek V4 Flash',
+          't': '',
+          'u': 0.045,
+          'q': [
+            135.1,
+            259.5,
+            1512.3,
+            2649.5
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': [
+            2.992,
+            0.0952,
+            8.976
+          ],
+          'd': '2026-11-23'
+        },
+        {
+          'm': 'GLM 5.3 Flash',
+          't': '',
+          'u': 0.0214,
+          'q': [
+            789.6,
+            1306,
+            3174.3,
+            3636.7
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': '智谱 GLM',
+          'p': [
+            1.02,
+            0.204,
+            3.4
+          ],
+          'd': '2026-11-23'
+        },
+        {
+          'm': 'Kimi K2.7 Code',
+          't': '',
+          'u': 0.2758,
+          'q': [
+            62.1,
+            102.5,
+            246.6,
+            281.8
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'Kimi',
+          'p': [
+            6.46,
+            1.292,
+            27.2
+          ],
+          'd': '2026-11-23'
+        },
+        {
+          'm': 'Hy4 Preview',
+          't': '',
+          'u': 0.1019,
+          'q': [
+            71.2,
+            134.4,
+            667.2,
+            1030.1
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': '腾讯混元',
+          'p': [
+            5.6712,
+            0.2856,
+            17.0068
+          ],
+          'd': '2026-11-23'
+        },
+        {
+          'm': 'DeepSeek V4 Flash Vision Exp',
+          't': '',
+          'u': 0.0353,
+          'q': [
+            null,
+            null,
+            1924.3,
+            null
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': null,
+          'x': 1,
+          'd': '2026-11-23'
         }
       ]
     },

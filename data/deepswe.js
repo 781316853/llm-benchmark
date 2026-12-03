@@ -1,6 +1,6 @@
 // 数据源1:DeepSWE 基准快照(云端抓取)
 // 主渠道:https://deepswe.datacurve.ai/(官方实测榜 T1)
-// 补充:https://www.datalearner.com/benchmarks/deepswe(厂商官方发布 T2,只补缺,官方口径优先;更新于 2026-12-02)
+// 补充:https://www.datalearner.com/benchmarks/deepswe(厂商官方发布 T2,只补缺,官方口径优先;更新于 2026-12-03)
 // 补充:厂商官方发布(博客/模型卡/更新页 T2,人工转录种子层,只补缺失模型,协议不可比仅供参考;Qwen 见 https://developer.aliyun.com/article/1763215,DeepSeek 见 https://api-docs.deepseek.com/zh-cn/updates)
 // 补充:https://aireleasetracker.com/benchmark/deepswe-1.1(第三方聚合 T3,只补缺失模型)
 // 补充:https://llm-stats.com/benchmarks/deepswe(第三方聚合 T3,只补缺失模型)
@@ -13,10 +13,10 @@ window.DEEPSWE = {
   source: "DeepSWE",
   url: "https://deepswe.datacurve.ai/",
   channelPolicy: "渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数",
-  updated: "2026-12-02",
-  refreshedAt: "2026-12-02 11:16",
+  updated: "2026-12-03",
+  refreshedAt: "2026-12-03 15:58",
   version: "v1.1",
-  stats: { tasks: 113, repos: 91, languages: 5, models: 53 },
+  stats: { tasks: 113, repos: 91, languages: 5, models: 54 },
   desc: "在原创、长程软件工程任务上评测前沿编码 Agent(无污染、91 仓库、5 种语言)。",
   models: [
   {
@@ -128,6 +128,16 @@ window.DEEPSWE = {
     'outTok': null,
     'steps': null,
     'src': 'datalearner'
+  },
+  {
+    'name': 'Ergo 1.0',
+    'effort': '-',
+    'pass1': 74.2,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'llm-stats'
   },
   {
     'name': 'gpt-6-astra',
