@@ -1,4 +1,4 @@
-// 数据源:ModelDial 订阅额度(源站 2026-11-25;https://modeldial.com/subscriptions?period=week&view=catalog)
+// 数据源:ModelDial 订阅额度(源站 2026-12-03;https://modeldial.com/subscriptions?period=week&view=catalog)
 // 抓取方式:订阅页 HTML → Next.js chunk 内嵌数据(套餐记录 + 第三方平台目录);页面结构变更会 fail-soft 保留旧文件。
 // 字段:plans[]={slug/alias 可合并到的 codingplan slug/name/nameEn/platform/platformEn/fee/currency/feeCny/dm/legacy/models[]};
 //   models[]={m 模型名/mEn 英文名/t 档位/u ¥每亿/q 四档月额度(仅 95% 单值)/s=m/w 实测|estimate/d 数据日期/a API 等值(USD/月)}。
@@ -11,8 +11,8 @@ window.MODELDIAL_SUBS = {
   'host': 'modeldial.com',
   'license': '见源站;引用请标注 ModelDial',
   'updated': '2026-12-04',
-  'sourceUpdated': '2026-11-25',
-  'refreshedAt': '2026-12-04 11:21',
+  'sourceUpdated': '2026-12-03',
+  'refreshedAt': '2026-12-04 21:43',
   'usdToCnyRate': 6.8,
   'monthlyFactorWeek': 4.333,
   'cacheRatios': [
@@ -23,14 +23,14 @@ window.MODELDIAL_SUBS = {
   ],
   'stats': {
     'platforms': 21,
-    'plans': 68,
-    'rows': 141,
+    'plans': 69,
+    'rows': 145,
     'measuredRows': 31,
-    'estimatedRows': 110,
-    'firstPartyPlans': 34,
+    'estimatedRows': 114,
+    'firstPartyPlans': 35,
     'thirdPartyPlans': 34,
     'aliasedPlans': 49,
-    'appendedPlans': 19,
+    'appendedPlans': 20,
     'skippedRecords': {
       'archived': 21,
       'historical': 39,
@@ -49,14 +49,14 @@ window.MODELDIAL_SUBS = {
       'firstParty': true
     },
     {
-      'name': 'GLM',
-      'nameEn': 'GLM',
-      'plans': 6,
+      'name': 'MiniMax',
+      'nameEn': 'MiniMax',
+      'plans': 7,
       'firstParty': true
     },
     {
-      'name': 'MiniMax',
-      'nameEn': 'MiniMax',
+      'name': 'GLM',
+      'nameEn': 'GLM',
       'plans': 6,
       'firstParty': true
     },
@@ -2134,6 +2134,23 @@ window.MODELDIAL_SUBS = {
           ],
           'u': 5.89,
           'b': 'MiniMax'
+        },
+        {
+          'm': 'MiniMax M4',
+          'mEn': 'MiniMax M4',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-03',
+          'a': 18.58,
+          'q': [
+            null,
+            null,
+            163.9,
+            null
+          ],
+          'u': 29.9,
+          'b': 'MiniMax'
         }
       ]
     },
@@ -2168,6 +2185,23 @@ window.MODELDIAL_SUBS = {
             null
           ],
           'u': 4.77,
+          'b': 'MiniMax'
+        },
+        {
+          'm': 'MiniMax M4',
+          'mEn': 'MiniMax M4',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-03',
+          'a': 55.74,
+          'q': [
+            null,
+            null,
+            491.8,
+            null
+          ],
+          'u': 24.2,
           'b': 'MiniMax'
         }
       ]
@@ -2274,6 +2308,23 @@ window.MODELDIAL_SUBS = {
           ],
           'u': 4.7,
           'b': 'MiniMax'
+        },
+        {
+          'm': 'MiniMax M4',
+          'mEn': 'MiniMax M4',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-03',
+          'a': 222.95,
+          'q': [
+            null,
+            null,
+            1967.3,
+            null
+          ],
+          'u': 23.84,
+          'b': 'MiniMax'
         }
       ]
     },
@@ -2308,6 +2359,41 @@ window.MODELDIAL_SUBS = {
             null
           ],
           'u': 1.76,
+          'b': 'MiniMax'
+        }
+      ]
+    },
+    {
+      'slug': 'md-minimax-cn-scale',
+      'alias': null,
+      'name': '国内 · Scale',
+      'nameEn': 'CN · Scale',
+      'platform': 'MiniMax',
+      'platformEn': 'MiniMax',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'modeldial',
+      'legacy': 0,
+      'fee': 1299,
+      'currency': 'CNY',
+      'feeCny': 1299,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'MiniMax M4',
+          'mEn': 'MiniMax M4',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-03',
+          'a': 613.11,
+          'q': [
+            null,
+            null,
+            5410.1,
+            null
+          ],
+          'u': 24.01,
           'b': 'MiniMax'
         }
       ]

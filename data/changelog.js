@@ -8,7 +8,7 @@
 // 同目录 changelog-monthly.js 由本模块派生:按月份汇总各工具的新增功能(单工具跨版本去重、同月跨工具合并)
 window.CHANGELOG = {
   'updated': '2026-12-04',
-  'refreshedAt': '2026-12-04 11:21',
+  'refreshedAt': '2026-12-04 21:43',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -20,7 +20,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entries': [
         {
           'version': '0.174.0',
@@ -1520,7 +1520,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entries': [
         {
           'version': '2.1.336',
@@ -4007,7 +4007,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entries': [
         {
           'version': '2.4.4',
@@ -9590,7 +9590,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entries': [
         {
           'version': '2.8.1',
@@ -10890,7 +10890,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entries': [
         {
           'version': '0.2.3-alpha.3',
@@ -11574,7 +11574,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entries': [
         {
           'version': '0.6.2',
@@ -12134,7 +12134,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entries': [
         {
           'version': '3.4.21',
@@ -14542,7 +14542,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entries': [
         {
           'version': '4.1.2',
@@ -14769,8 +14769,17 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entries': [
+        {
+          'version': '5.12.3',
+          'title': '5.12.3 版本发布 🚀（2026-12-04）',
+          'date': '2026-12-04',
+          'dateRaw': '2026-12-04',
+          'tags': [],
+          'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-12-3-版本发布-🚀-2026-12-04',
+          'body': '- 修复升级后首次点击桌面快捷方式反复弹出「无法安全启动」、需多次重试才能打开的问题\n- 修复 macOS 更新重启后仍停留在旧版本、任务进行中升级后重启失败，以及未安装在「应用程序」目录时升级失败的问题\n- 修复将数据目录迁移到其他磁盘或 iCloud 后，资料库提示网络异常、无法正常打开的问题\n- 修复离线或网络异常时发送消息提示「请求参数无效」、无法继续对话的问题\n- 修复部分历史会话发送消息失败、提示「服务出错了，请稍后重试」且任务中断的问题\n- 修复重新打开含专家团的历史会话时任务意外中断、提示需恢复会话的问题\n- 修复单条消息包含多张图片或内容较长时任务意外提前结束的问题\n- 修复任务异常中止或历史会话恢复失败时误显示「用户已取消」、看不到真实失败原因的问题\n- 修复生成文件后首轮回复不显示产物卡片、需再次追问或预览才能看到文件的问题\n- 修复部分插件工具调用失败、依赖插件的任务无法继续，以及企业微信插件关闭「自动触发」后在会话中引用不可用的问题\n- 修复 MCP 应用发送带文件链接的消息失败、历史消息无法回放的问题\n- 修复命令确认弹窗不显示将要执行的命令、确认后才出现在对话中的问题\n- 修复后台任务运行期间切换权限模式后，下一轮任务无法继续的问题'
+        },
         {
           'version': '5.12.2',
           'title': '5.12.2 版本发布 🚀（2026-11-30）[灰度中]',

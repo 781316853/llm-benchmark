@@ -3,7 +3,7 @@
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
   'updated': '2026-12-04',
-  'refreshedAt': '2026-12-04 11:21',
+  'refreshedAt': '2026-12-04 21:43',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -15,7 +15,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entryCount': 125,
       'entries': [
         {
@@ -48,7 +48,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entryCount': 275,
       'entries': [
         {
@@ -79,7 +79,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entryCount': 500,
       'entries': [
         {
@@ -118,7 +118,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entryCount': 102,
       'entries': [
         {
@@ -154,7 +154,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entryCount': 45,
       'entries': [
         {
@@ -197,7 +197,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entryCount': 38,
       'entries': [
         {
@@ -242,7 +242,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entryCount': 200,
       'entries': [
         {
@@ -322,7 +322,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
+      'lastOkAt': '2026-12-04 21:43',
       'entryCount': 18,
       'entries': [
         {
@@ -359,9 +359,18 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-04 11:21',
-      'entryCount': 95,
+      'lastOkAt': '2026-12-04 21:43',
+      'entryCount': 96,
       'entries': [
+        {
+          'version': '5.12.3',
+          'title': '5.12.3 版本发布 🚀（2026-12-04）',
+          'date': '2026-12-04',
+          'dateRaw': '2026-12-04',
+          'tags': [],
+          'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-12-3-版本发布-🚀-2026-12-04',
+          'body': '- 修复升级后首次点击桌面快捷方式反复弹出「无法安全启动」、需多次重试才能打开的问题\n- 修复 macOS 更新重启后仍停留在旧版本、任务进行中升级后重启失败，以及未安装在「应用程序」目录时升级失败的问题\n- 修复将数据目录迁移到其他磁盘或 iCloud 后，资料库提示网络异常、无法正常打开的问题\n- 修复离线或网络异常时发送消息提示「请求参数无效」、无法继续对话的问题\n- 修复部分历史会话发送消息失败、提示「服务出错了，请稍后重试」且任务中断的问题\n- 修复重新打开含专家团的历史会话时任务意外中断、提示需恢复会话的问题\n- 修复单条消息包含多张图片或内容较长时任务意外提前结束的问题\n- 修复任务异常中止或历史会话恢复失败时误显示「用户已取消」、看不到真实失败原因的问题\n- 修复生成文件后首轮回复不显示产物卡片、需再次追问或预览才能看到文件的问题\n- 修复部分插件工具调用失败、依赖插件的任务无法继续，以及企业微信插件关闭「自动触发」后在会话中引用不可用的问题\n- 修复 MCP 应用发送带文件链接的消息失败、历史消息无法回放的问题\n- 修复命令确认弹窗不显示将要执行的命令、确认后才出现在对话中的问题\n- 修复后台任务运行期间切换权限模式后，下一轮任务无法继续的问题'
+        },
         {
           'version': '5.12.2',
           'title': '5.12.2 版本发布 🚀（2026-11-30）[灰度中]',
@@ -370,15 +379,6 @@ window.CHANGELOG = {
           'tags': [],
           'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-12-2-版本发布-🚀-2026-11-30-灰度中',
           'body': '- 修复 Windows 升级后偶发界面持续白屏的问题\n- 修复长时间使用后内存占用过高并导致界面持续卡顿的问题\n- 修复单条消息发送多张图片或上下文较长时提示服务异常或请求参数无效的问题，支持单张图片处理失败后单独重试\n- 修复上一轮任务结束后继续发消息偶发报错无法续聊，以及部分异常被误提示为服务拒绝的问题\n- 修复会话历史存在异常记录时发送消息失败、界面持续停留在思考中或无法继续对话的问题\n- 修复网络异常导致可选模型丢失、发送消息提示请求参数无效的问题，临时回退模型不再覆盖原选模型\n- 修复切换账号或重新登录后，会话中无法向上滚动查看更早历史消息的问题\n- 修复 Windows 映射网络盘或共享目录下新建会话失败、历史会话无法恢复与续聊的问题\n- 修复 Windows 系统临时目录不可用或受限时无法发起对话的问题\n- 修复部分本地工具子进程异常退出后未及时清理，长时间运行后占用系统资源的问题\n- 修复助理「自动截断上下文时间」设置不生效的问题，空闲超过设定时长后在桌面端和企业微信发送消息时将自动重置上下文\n- 修复重新打开企业微信合作机器人会话后，看不到在企业微信端新增对话记录的问题\n- 修复同一工作空间下发布网页应用时误关联小程序目标，以及删除应用后本地记录未同步清理的问题\n- 修复部分 MCP 应用嵌套预览加载失败、预览后产物栏空白及界面语言切换未实时同步的问题\n- 修复设置面板及搜索结果中「助理」名称异常显示为「**」的问题'
-        },
-        {
-          'version': '5.12.1',
-          'title': '5.12.1 版本发布 🚀（2026-11-27）[灰度中]',
-          'date': '2026-11-27',
-          'dateRaw': '2026-11-27',
-          'tags': [],
-          'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-12-1-版本发布-🚀-2026-11-27-灰度中',
-          'body': '- 新增「发现」入口插件引导气泡，「+」菜单以更新标识提示插件能力\n- 优化命令执行授权，选择「单次允许」后不再重复弹出相同确认\n- 修复大体积 Markdown 文件预览不渲染并导致主窗口无响应的问题\n- 修复连接器授权后任务被误判为已取消、无法继续执行的问题\n- 修复会话中引用腾讯文档、资料库或 ima 文档时列表为空或无法读取正文的问题\n- 修复偶现任务已完成但回复内容为空的问题\n- 修复图片、视频生成工具偶发不可用及部分网络环境下图片生成失败的问题\n- 修复连接器名称含特殊字符或不同服务工具重名导致对话失败的问题\n- 修复超长历史会话无法继续对话的问题\n- 修复长对话部分历史消息无法滚动查看、中间任务结果丢失的问题\n- 修复首轮切换快速问答模式时提问重复或丢失的问题\n- 修复 Windows 本地会话重新发送失败或历史记录重复的问题\n- 修复专家团消息滞留、停止后队列气泡残留，以及云助理续跑后消息顺序错乱的问题\n- 修复换机或数据迁移后本地分组丢失、选择同名文件夹失败的问题\n- 修复登录后已绑定连接器的插件未自动安装，以及授权确认后误报网络失败的问题\n- 修复命令执行时意外安装连接器或为未启用连接器发起授权的问题\n- 修复浏览器操作截图失败及大页面截图受限的问题\n- 修复定时任务提示重复堆叠及企业微信推送被自动开启的问题\n- 修复企业智能体首条图片消息无法发送、企微会话偶发卡住，以及微信机器人重启后首条消息发送失败的问题'
         }
       ]
     }

@@ -9,7 +9,7 @@ window.DESIGNARENA = {
   'url': 'https://www.designarena.ai/leaderboard?board=code&section=overall',
   'officialUrl': 'https://www.designarena.ai/leaderboard',
   'updated': '2026-12-04',
-  'refreshedAt': '2026-12-04 18:43',
+  'refreshedAt': '2026-12-04 21:43',
   'board': 'allcategories',
   'stats': {
     'models': 209

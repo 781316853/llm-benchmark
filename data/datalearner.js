@@ -80,6 +80,14 @@ window.DATALEARNER = {
       'license': '有条件商用'
     },
     {
+      'name': 'Step 5',
+      'score': 74.8,
+      'mode': '最高（工具）',
+      'date': '2026-12-01',
+      'params': '6000亿',
+      'license': '已宣布 · 待发布'
+    },
+    {
       'name': 'Claude Fable 5.2',
       'score': 74.3,
       'mode': '最高（工具）',
@@ -238,14 +246,6 @@ window.DATALEARNER = {
       'date': '2026-09-22',
       'params': '10200亿',
       'license': '免费商用'
-    },
-    {
-      'name': 'ERNIE 5.5 Flash Preview',
-      'score': 71.2,
-      'mode': '思考模式 High（工具）',
-      'date': '2026-11-11',
-      'params': '2800亿',
-      'license': '已宣布 · 待发布'
     }
   ]
 };

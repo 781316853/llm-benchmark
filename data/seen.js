@@ -394,6 +394,8 @@ window.SEEN = {
     'tbench|Amazon Ergo': '2026-12-02',
     'llm|Gemini 4 Neon (xhigh)': '2026-12-02',
     'deepswe|Ergo 1.0': '2026-12-03',
-    'tbench|GLM 5.4': '2026-12-04'
+    'tbench|GLM 5.4': '2026-12-04',
+    'deepswe|Step 5': '2026-12-04',
+    'datalearner|Step 5': '2026-12-04'
   }
 };

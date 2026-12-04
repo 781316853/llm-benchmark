@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-04',
   'updated': '2026-12-04',
-  'refreshedAt': '2026-12-04 11:21',
+  'refreshedAt': '2026-12-04 21:43',
   'total': 304,
   'benchmarks': [
     {
@@ -21,8 +21,8 @@ window.BENCH_CATALOG = {
       'name': 'GPQA Diamond',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Saturated',
-      'configs': 329,
-      'lastResult': '2026-11-20',
+      'configs': 330,
+      'lastResult': '2026-11-23',
       'url': 'https://www.benchleader.com/benchmarks/gpqa_diamond',
       'aliases': [
         'gpqa'
@@ -35,8 +35,8 @@ window.BENCH_CATALOG = {
       'name': 'FrontierMath Tiers 1–3',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Saturated',
-      'configs': 132,
-      'lastResult': '2026-11-20',
+      'configs': 133,
+      'lastResult': '2026-11-23',
       'url': 'https://www.benchleader.com/benchmarks/frontiermath_t1_3',
       'aliases': [
         'frontier math',
@@ -50,8 +50,8 @@ window.BENCH_CATALOG = {
       'name': 'FrontierMath Tier 4',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Saturated',
-      'configs': 88,
-      'lastResult': '2026-11-20',
+      'configs': 89,
+      'lastResult': '2026-11-23',
       'url': 'https://www.benchleader.com/benchmarks/frontiermath_t4',
       'aliases': [
         'frontier math',
@@ -65,8 +65,8 @@ window.BENCH_CATALOG = {
       'name': 'OTIS Mock AIME',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Saturated',
-      'configs': 311,
-      'lastResult': '2026-11-20',
+      'configs': 312,
+      'lastResult': '2026-11-23',
       'url': 'https://www.benchleader.com/benchmarks/otis_mock_aime',
       'aliases': [
         'aime'
@@ -101,8 +101,8 @@ window.BENCH_CATALOG = {
       'name': 'SimpleQA Verified',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Near-saturated',
-      'configs': 111,
-      'lastResult': '2026-11-20',
+      'configs': 112,
+      'lastResult': '2026-11-23',
       'url': 'https://www.benchleader.com/benchmarks/simpleqa_verified',
       'aliases': [
         'simpleqa'
@@ -360,8 +360,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 69,
-      'lastResult': '2026-12-02',
+      'configs': 76,
+      'lastResult': '2026-12-03',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent',
       'inIndex': true,
       'weight': 0.5
@@ -371,7 +371,7 @@ window.BENCH_CATALOG = {
       'name': 'LiveBench 2.0',
       'publisher': 'LiveBench',
       'status': 'Near-saturated',
-      'configs': 44,
+      'configs': 45,
       'lastResult': '2026-11-06',
       'url': 'https://www.benchleader.com/benchmarks/livebench2_global',
       'inIndex': true,
@@ -382,7 +382,7 @@ window.BENCH_CATALOG = {
       'name': 'LiveBench 2.0 Reasoning',
       'publisher': 'LiveBench',
       'status': 'Saturated',
-      'configs': 44,
+      'configs': 45,
       'lastResult': '2026-11-06',
       'url': 'https://www.benchleader.com/benchmarks/livebench2_reasoning'
     },
@@ -391,7 +391,7 @@ window.BENCH_CATALOG = {
       'name': 'LiveBench 2.0 Coding',
       'publisher': 'LiveBench',
       'status': 'Near-saturated',
-      'configs': 44,
+      'configs': 45,
       'lastResult': '2026-11-06',
       'url': 'https://www.benchleader.com/benchmarks/livebench2_coding'
     },
@@ -400,7 +400,7 @@ window.BENCH_CATALOG = {
       'name': 'LiveBench Long Agentic',
       'publisher': 'LiveBench',
       'status': 'Active',
-      'configs': 44,
+      'configs': 45,
       'lastResult': '2026-11-06',
       'url': 'https://www.benchleader.com/benchmarks/livebench_long_agentic'
     },
@@ -409,7 +409,7 @@ window.BENCH_CATALOG = {
       'name': 'LiveBench Browser',
       'publisher': 'LiveBench',
       'status': 'Saturated',
-      'configs': 44,
+      'configs': 45,
       'lastResult': '2026-11-06',
       'url': 'https://www.benchleader.com/benchmarks/livebench_browser'
     },
@@ -418,7 +418,7 @@ window.BENCH_CATALOG = {
       'name': 'LiveBench 2.0 Data Analysis',
       'publisher': 'LiveBench',
       'status': 'Near-saturated',
-      'configs': 44,
+      'configs': 45,
       'lastResult': '2026-11-06',
       'url': 'https://www.benchleader.com/benchmarks/livebench2_data'
     },
@@ -427,7 +427,7 @@ window.BENCH_CATALOG = {
       'name': 'LiveBench Research',
       'publisher': 'LiveBench',
       'status': 'Saturated',
-      'configs': 44,
+      'configs': 45,
       'lastResult': '2026-11-06',
       'url': 'https://www.benchleader.com/benchmarks/livebench_research'
     },
@@ -436,7 +436,7 @@ window.BENCH_CATALOG = {
       'name': 'LiveBench Design',
       'publisher': 'LiveBench',
       'status': 'Near-saturated',
-      'configs': 44,
+      'configs': 45,
       'lastResult': '2026-11-06',
       'url': 'https://www.benchleader.com/benchmarks/livebench_design'
     },
@@ -517,7 +517,7 @@ window.BENCH_CATALOG = {
       'name': 'AA Intelligence Index v5.0.1',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 162,
+      'configs': 163,
       'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/aa_intelligence_index_v5',
       'aliases': [
@@ -542,8 +542,8 @@ window.BENCH_CATALOG = {
       'name': 'AA Progress Index v1',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 704,
-      'lastResult': '2026-12-03',
+      'configs': 706,
+      'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/aa_progress_index',
       'aliases': [
         'progress index',
@@ -577,7 +577,7 @@ window.BENCH_CATALOG = {
       'name': 'MMMU-Pro',
       'publisher': 'Artificial Analysis',
       'status': 'Near-saturated',
-      'configs': 306,
+      'configs': 307,
       'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/aa_mmmu_pro',
       'inIndex': true,
@@ -588,7 +588,7 @@ window.BENCH_CATALOG = {
       'name': 'AA-Omniscience v1.1',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 178,
+      'configs': 179,
       'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/aa_omniscience',
       'inIndex': true,
@@ -632,7 +632,7 @@ window.BENCH_CATALOG = {
       'name': 'HLE-Diamond (AA)',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 204,
+      'configs': 205,
       'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/aa_hle_diamond',
       'aliases': [
@@ -1331,7 +1331,7 @@ window.BENCH_CATALOG = {
       'name': 'CritPt v2 hard subset (AA)',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 169,
+      'configs': 170,
       'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/aa_critpt_hard',
       'aliases': [
@@ -1358,7 +1358,7 @@ window.BENCH_CATALOG = {
       'name': 'GDPval-AA v2.1',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 318,
+      'configs': 320,
       'lastResult': '2026-11-23',
       'url': 'https://www.benchleader.com/benchmarks/aa_gdpval_elo'
     },
@@ -2356,8 +2356,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Task Completion',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 69,
-      'lastResult': '2026-12-02',
+      'configs': 76,
+      'lastResult': '2026-12-03',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_task'
     },
     {
@@ -2417,8 +2417,8 @@ window.BENCH_CATALOG = {
       'name': 'Mystery Game Puzzles',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Near-saturated',
-      'configs': 153,
-      'lastResult': '2026-11-18',
+      'configs': 154,
+      'lastResult': '2026-11-23',
       'url': 'https://www.benchleader.com/benchmarks/mystery_game_puzzles',
       'aliases': [
         'mystery',
@@ -2832,8 +2832,8 @@ window.BENCH_CATALOG = {
       'name': 'Furniture Assembly',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Near-saturated',
-      'configs': 47,
-      'lastResult': '2026-11-20',
+      'configs': 48,
+      'lastResult': '2026-11-23',
       'url': 'https://www.benchleader.com/benchmarks/furniture_assembly'
     },
     {
@@ -3017,7 +3017,7 @@ window.BENCH_CATALOG = {
       'name': 'Terminal-Bench 4.1 (AA)',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 288,
+      'configs': 289,
       'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/aa_terminalbench_41'
     },
@@ -3044,7 +3044,7 @@ window.BENCH_CATALOG = {
       'name': 'AutomationBench',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 291,
+      'configs': 292,
       'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/aa_automationbench'
     },
@@ -3053,7 +3053,7 @@ window.BENCH_CATALOG = {
       'name': 'GDP.pdf (AA)',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 291,
+      'configs': 292,
       'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/aa_gdp_pdf'
     },
@@ -3089,7 +3089,7 @@ window.BENCH_CATALOG = {
       'name': 'AA-Omniscience v1.1: accuracy',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 178,
+      'configs': 179,
       'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/aa_omniscience_accuracy'
     },
@@ -3098,7 +3098,7 @@ window.BENCH_CATALOG = {
       'name': 'AA-Omniscience v1.1: non-hallucination',
       'publisher': 'Artificial Analysis',
       'status': 'Near-saturated',
-      'configs': 178,
+      'configs': 179,
       'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/aa_omniscience_non_hallucination'
     },
@@ -3107,7 +3107,7 @@ window.BENCH_CATALOG = {
       'name': 'AA-Briefcase v1.1',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 283,
+      'configs': 284,
       'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/aa_briefcase'
     },
@@ -3126,7 +3126,7 @@ window.BENCH_CATALOG = {
       'publisher': 'DuelLab GameBench 2',
       'status': 'Active',
       'configs': 71,
-      'lastResult': '2026-11-21',
+      'lastResult': '2026-11-24',
       'url': 'https://www.benchleader.com/benchmarks/duellab_gb2_overall'
     },
     {
@@ -3135,7 +3135,7 @@ window.BENCH_CATALOG = {
       'publisher': 'DuelLab GameBench 2',
       'status': 'Active',
       'configs': 245,
-      'lastResult': '2026-11-21',
+      'lastResult': '2026-11-24',
       'url': 'https://www.benchleader.com/benchmarks/duellab_gb2_setting'
     },
     {
@@ -3153,7 +3153,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 199,
-      'lastResult': '2026-12-03',
+      'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
         'design arena',
@@ -3183,7 +3183,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 194,
-      'lastResult': '2026-12-03',
+      'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/designarena_code',
       'aliases': [
         'design arena',
@@ -3224,7 +3224,7 @@ window.BENCH_CATALOG = {
       'name': 'FrontierCode 2.0 (AA)',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 164,
+      'configs': 165,
       'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/aa_frontiercode_20',
       'aliases': [
@@ -3239,7 +3239,7 @@ window.BENCH_CATALOG = {
       'name': 'Terminal-Bench-Science 0.1 (AA)',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 177,
+      'configs': 178,
       'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/aa_terminalbench_science'
     },
@@ -3360,7 +3360,7 @@ window.BENCH_CATALOG = {
       'name': 'AA-3D',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 30,
+      'configs': 31,
       'lastResult': '2026-11-18',
       'url': 'https://www.benchleader.com/benchmarks/aa_3d'
     },
@@ -3423,8 +3423,8 @@ window.BENCH_CATALOG = {
       'name': 'FACTS Search',
       'publisher': 'Google',
       'status': 'Saturated',
-      'configs': 28,
-      'lastResult': '2026-11-19',
+      'configs': 29,
+      'lastResult': '2026-11-23',
       'url': 'https://www.benchleader.com/benchmarks/kaggle_facts_search',
       'aliases': [
         'facts search',
@@ -3437,8 +3437,8 @@ window.BENCH_CATALOG = {
       'name': 'FACTS Grounding',
       'publisher': 'Google',
       'status': 'Active',
-      'configs': 27,
-      'lastResult': '2026-11-14',
+      'configs': 30,
+      'lastResult': '2026-11-19',
       'url': 'https://www.benchleader.com/benchmarks/kaggle_facts_grounding',
       'aliases': [
         'facts grounding',
@@ -3450,8 +3450,8 @@ window.BENCH_CATALOG = {
       'id': 'kaggle_facts_parametric',
       'name': 'FACTS Parametric',
       'publisher': 'Google',
-      'status': 'Active',
-      'configs': 29,
+      'status': 'Near-saturated',
+      'configs': 32,
       'lastResult': '2026-11-19',
       'url': 'https://www.benchleader.com/benchmarks/kaggle_facts_parametric',
       'aliases': [
@@ -3465,8 +3465,8 @@ window.BENCH_CATALOG = {
       'name': 'FACTS Multimodal',
       'publisher': 'Google',
       'status': 'Active',
-      'configs': 24,
-      'lastResult': '2026-11-14',
+      'configs': 27,
+      'lastResult': '2026-11-19',
       'url': 'https://www.benchleader.com/benchmarks/kaggle_facts_multimodal',
       'aliases': [
         'facts multimodal',
@@ -3504,8 +3504,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Index',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 69,
-      'lastResult': '2026-12-02',
+      'configs': 76,
+      'lastResult': '2026-12-03',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_index',
       'aliases': [
         'arena',
@@ -3517,8 +3517,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Steerability',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 69,
-      'lastResult': '2026-12-02',
+      'configs': 76,
+      'lastResult': '2026-12-03',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_steerability'
     },
     {
@@ -3526,8 +3526,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Bash Reliability',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 69,
-      'lastResult': '2026-12-02',
+      'configs': 76,
+      'lastResult': '2026-12-03',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_bash'
     },
     {

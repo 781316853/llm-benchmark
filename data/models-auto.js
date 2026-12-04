@@ -5,9 +5,9 @@ window.MODEL_MAP_AUTO = {
   'updated': '2026-12-04',
   'stats': {
     'total': 357,
-    'knownVendor': 329,
-    'otherVendor': 28,
-    'skippedManual': 2513,
+    'knownVendor': 330,
+    'otherVendor': 27,
+    'skippedManual': 2509,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -591,7 +591,7 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'Ergo',
-      'vendor': '其他',
+      'vendor': 'amazon',
       'color': '#9298A1',
       'aliases': [
         'Ergo'
@@ -2994,11 +2994,14 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Qwen4-35B-A3B',
-      'vendor': '阿里巴巴',
-      'color': '#9298A1',
+      'id': 'Qwen4 35B A3B',
+      'vendor': 'Alibaba',
+      'color': '#FF9A3D',
       'aliases': [
-        'Qwen4-35B-A3B'
+        'Qwen4 35B A3B',
+        'Qwen4 35B-A3B',
+        'Qwen4-35B-A3B',
+        'qwen4-35b-a3b'
       ],
       'auto': true
     },
