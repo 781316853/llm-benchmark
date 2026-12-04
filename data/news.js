@@ -1,16 +1,87 @@
-// AI 热点新闻快照(由 scripts/lib/news.js 每日抓取维护,每日 4 次)
+// AI 热点新闻快照(由 scripts/lib/news.js 每日抓取维护,每 2 小时)
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-03',
+  'updated': '2026-12-04',
   'retentionDays': 2,
   'types': [
     '要闻',
-    '开发生态',
     '模型发布',
     '产品应用'
   ],
   'items': [
+    {
+      'date': '2026-12-04',
+      'title': 'MiniMax 发布旗舰模型 M4：2.74T 参数',
+      'brief': 'MiniMax 发布旗舰模型 M4 ，已上线 MiniMax API、M Plan 和 MiniMax Code。官方介绍， M4 是原生多模态 MoE 模型，总参数 2.74 万亿 ，每个 token 激活 660 亿 ，支持 100 万 token 上下文；深度思考不可关闭，可通过 effort 调节五档深度。',
+      'url': 'https://mp.weixin.qq.com/s/W7QO62j4ltKKipv5VIgD9w',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-04',
+      'title': 'Google Antigravity 向香港和澳门开放',
+      'brief': 'Google Antigravity 现已向 香港 和 澳门 开放， Google Antigravity 在官方文档的支持地区名单中加入了这两个地区。',
+      'url': 'https://antigravity.google/docs/faq',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-04',
+      'title': 'TRAE 独家上线匿名模型 Kuka-T，全部用户限免两周',
+      'brief': 'TRAE 宣布，匿名模型 Kuka-T 独家上线 TRAE 中国版。',
+      'url': 'https://mp.weixin.qq.com/s/ulzv3V4s3beInUaRj1eZ_A',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-04',
+      'title': '抖音开放平台提供实验性 CLI，支持 Agent 授权调用创作与账号能力',
+      'brief': '抖音开放平台 近日提供 douyin-open-cli ，将账号数据与创作能力接入第三方 AI 工具。用户通过 抖音 扫码授权后，可让工具调用作品投稿、评论互动、搜索和历史记录查询等接口，还可创建 AI 分身、修改人设，或上传自建 Agent 代码包并查询部署状态。',
+      'url': 'https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/microapp/86028a46-aa98-44d8-96eb-7b6add11cbe9.html',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-04',
+      'title': 'PaddleOCR 发布 VL-1.8 模型，新增支持 8 种少数民族文字',
+      'brief': 'PaddleOCR 发布文档解析模型 PaddleOCR-VL-1.8 ，已在 百度千帆 、 PaddleOCR 官网 及开源社区上线。',
+      'url': 'https://mp.weixin.qq.com/s/XWTqe6OM2BylOjAo6--HcA',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-04',
+      'title': 'OpenBMB 发布并开源 MiniCPM5-15B-A2.5B',
+      'brief': 'OpenBMB 发布并按 Apache-2.0 协议开源面向端侧智能体的稀疏 MoE 模型 MiniCPM5-15B-A2.5B 。',
+      'url': 'https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-04',
+      'title': 'Google 发布开放医疗模型 MedGemma 2，手机可完全离线运行',
+      'brief': 'Google 发布基于 Gemma 4 的开放医疗多模态模型 MedGemma 2 ，已在 Hugging Face、Ollama、Google AI Edge Gallery 和 Gemini 平台等渠道提供。',
+      'url': 'https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-04',
+      'title': 'BFL 发布 FLUX 3.1 Image 图像模型',
+      'brief': 'Black Forest Labs 发布图像生成与编辑模型 FLUX 3.1 Image ，支持最高 4K 输出、最多 10 张 参考图、遮罩局部编辑和布局框。',
+      'url': 'https://bfl.ai/blog/flux-3-1',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-04',
+      'title': '微软发布语音识别模型 MAI Transcribe 2.5，开启公开预览',
+      'brief': '微软 发布语音识别模型 MAI Transcribe 2.5 ，以公开预览形式通过 Microsoft Foundry 、 OpenRouter 和 Vercel 提供，定价为每小时音频 0.10 美元 。该模型支持 65 种语言 ，内置说话人区分和词级时间戳，单次请求最多支持 10000 个 偏置关键词，用于识别产品名、行业术语等专有词汇。',
+      'url': 'https://microsoft.ai/news/mai-transcribe-2-5/',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
     {
       'date': '2026-12-03',
       'title': 'OpenAI 向 ChatGPT Plus 及欧洲用户开放 Dots',
@@ -18,62 +89,6 @@ window.NEWS = {
       'url': 'https://openai.com/index/bringing-dots-to-more-people-in-chatgpt',
       'source': '橘鸦AI早报',
       'type': '要闻'
-    },
-    {
-      'date': '2026-12-03',
-      'title': '谷歌将 Gemini Tasks 免费开放范围扩大至 190 个国家和地区',
-      'brief': '谷歌将 Gemini 的任务功能 Tasks 向另外 184 个国家和地区免费开放，覆盖范围扩大至 190 个国家和地区。用户可以让 Gemini 在后台整理收件箱或跟踪机票和酒店价格。',
-      'url': 'https://support.google.com/gemini/answer/17094507',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-03',
-      'title': 'OpenAI Codex 额度重置已完成，Tibo 预告次日再重置',
-      'brief': 'OpenAI Codex 团队成员 Tibo 12 月 2 日 中午表示， Codex 使用限额的重置传播耗时较长，目前已全部完成。他此前预告这次重置约在太平洋时间 下午 4 点 进行，并配文“We\'re so back”。',
-      'url': 'https://x.com/thsottiaux/status/2127987172976529572',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-03',
-      'title': 'Google 发布 Gemini 4 Live 对话与翻译模型',
-      'brief': 'Google 推出实时对话模型 Gemini 4 Live 和语音翻译模型 Gemini 4 Live Translate 。',
-      'url': 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-03',
-      'title': '智谱上线GLM-5.4 API',
-      'brief': '智谱 宣布 GLM-5.4 API正式上线 智谱开放平台 ， Vercel AI Gateway 、 OpenRouter 等平台同步提供。',
-      'url': 'https://docs.bigmodel.cn/cn/guide/start/pricing',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-03',
-      'title': 'Subquadratic 发布超长上下文推理模型 SubQ Savant',
-      'brief': 'Subquadratic 发布 400 万 token 上下文推理模型 SubQ Savant ，现已以 early access 开放自助付费 API ，每百万输入、缓存输入和输出 token 分别收费 0.10、0.01 和 0.50 美元 。 Subquadratic 称，模型在 400 万 token 上下文下 RULER 得分 92.6% 、首 token 耗时 45 秒 ， DeepSWE 得分 66.4% ，并称其为首个将…',
-      'url': 'https://subq.ai/introducing-subq-savant',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-03',
-      'title': '蚂蚁百灵开源Ming-Image-0.2-Design-Layer模型',
-      'brief': '蚂蚁百灵 以 MIT 许可证开源图像分层模型 Ming-Image-0.2-Design-Layer ，把平面图片转成可编辑的 RGBA 透明图层。',
-      'url': 'https://modelscope.cn/models/inclusionAI/Ming-Image-0.2-Design-Layer',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-03',
-      'title': 'Fish Audio 发布文字转语音模型 S3 Pro，支持 68 种语言',
-      'brief': 'Fish Audio 发布文字转语音模型 S3 Pro ，已在官网、App 和 API 上线，价格为每百万 UTF-8 字节 15 美元 ，与 S2.1 Pro 持平。官方称其在 Artificial Analysis 发音稳健性评测排名 第一 ，在 Speech Arena 并列 第一 。',
-      'url': 'https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
     },
     {
       'date': '2026-12-03',
@@ -98,46 +113,6 @@ window.NEWS = {
       'url': 'https://x.com/TencentAI_News/status/2128107368093511899',
       'source': '橘鸦AI早报',
       'type': '产品应用'
-    },
-    {
-      'date': '2026-12-02',
-      'title': 'Amazon 发布其首款自研开放权重模型 Ergo',
-      'brief': 'Amazon 发布其首款自研开放权重模型 Ergo ，主攻软件工程与长程 agent 工作流。模型采用混合专家架构，总参数 1.1 万亿 、每 token 激活 550 亿 ，支持 100 万 上下文与 128K 输出。',
-      'url': 'https://www.aboutamazon.com/amazon-ergo',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-02',
-      'title': 'Antigravity 重置 Gemini 配额，部分模型将退出',
-      'brief': 'Varun Mohan 在 X 上发帖宣布为所有用户重置 Antigravity（AGY） 的 Gemini 配额，目前此次重置已经完成。同时， Gemini 3.8 Flash 、 Argon 等部分模型将退出 Antigravity 。他表示，此举可以简化模型选择器中提供的选项，并把算力集中到 Neon 等受用户喜爱的模型上。帖末他写道：Keep swarming with Neon。',
-      'url': 'https://x.com/_mohansolo/status/2127648858826223888',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-02',
-      'title': '豆包工作发起医护专项计划，医生工作台全面上线',
-      'brief': '豆包工作 发起医护专项计划，面向全国执业医师、执业护士免费赠送专属会员，完成身份认证即可领取 6个月 权益。',
-      'url': 'https://mp.weixin.qq.com/s/cgx3JSGfSIy_H4oj9FajxA',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
-    },
-    {
-      'date': '2026-12-02',
-      'title': 'Google DeepMind 在 Antigravity 上线三项文献功能',
-      'brief': 'Google DeepMind 在 Antigravity 的 Scientific Literature 插件中推出 Dataset Curator 、 Citation Checker 和 Paper Finder 三项功能。',
-      'url': 'https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
-    },
-    {
-      'date': '2026-12-02',
-      'title': '深度求索开源 DeepInfer 华为昇腾生产级推理代码',
-      'brief': '深度求索 宣布开源 DeepInfer 在 华为昇腾 平台上的生产级推理代码，对核心算子、通信与内存管理、推理流程与任务调度等做了系统性优化。',
-      'url': 'https://github.com/deepseek-ai/DeepInfer',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
     }
   ]
 };

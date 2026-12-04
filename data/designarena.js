@@ -8,7 +8,7 @@ window.DESIGNARENA = {
   'url': 'https://www.designarena.ai/leaderboard?board=code&section=overall',
   'officialUrl': 'https://www.designarena.ai/leaderboard',
   'updated': '2026-12-04',
-  'refreshedAt': '2026-12-04 10:42',
+  'refreshedAt': '2026-12-04 11:21',
   'board': 'allcategories',
   'stats': {
     'models': 209

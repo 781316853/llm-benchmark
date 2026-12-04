@@ -1,4 +1,4 @@
-// 数据源:Terminal-Bench 2.1(斯坦福/Laude)终端命令行 Agent 评测(更新于 2026-12-03)
+// 数据源:Terminal-Bench 2.1(斯坦福/Laude)终端命令行 Agent 评测(更新于 2026-12-04)
 // 来源:https://llm-stats.com/benchmarks/terminal-bench-2.1(官方:https://www.tbench.ai/news/terminal-bench-2-1)
 // 主渠道:https://www.datalearner.com/benchmarks/terminal-bench-2-1(厂商官方发布成绩转录)
 // 补充:llm-stats 聚合表(0-1 归一化自报分)
@@ -15,11 +15,11 @@ window.TBENCH_V21 = {
   'officialUrl': 'https://www.tbench.ai/news/terminal-bench-2-1',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '2.1',
-  'updated': '2026-12-03',
-  'refreshedAt': '2026-12-03 15:58',
+  'updated': '2026-12-04',
+  'refreshedAt': '2026-12-04 11:21',
   'stats': {
     'tasks': 89,
-    'entries': 82
+    'entries': 85
   },
   'desc': 'Terminal-Bench 2.1:在真实命令行环境中评测编码 Agent(89 个任务,修复 2.0 中 28 个任务问题)。本快照以 datalearner 厂商官方发布成绩为主源、llm-stats 模型级 0-1 归一化自报分(换算为百分比)为补充源,按渠道层级合并,越高越好。',
   'models': [
@@ -1128,6 +1128,45 @@ window.TBENCH_V21 = {
     },
     {
       'rank': 82,
+      'model': 'MiniCPM5-15B-A2.5B',
+      'agent': null,
+      'effort': '思考模式（工具）',
+      'score': 50.2,
+      'ci': null,
+      'date': '2026-12-03',
+      'tokens': null,
+      'cost': null,
+      'org': 'OpenBMB',
+      'src': 'datalearner'
+    },
+    {
+      'rank': 83,
+      'model': 'Qwen3.5-27B',
+      'agent': null,
+      'effort': '思考模式（工具）',
+      'score': 41.6,
+      'ci': null,
+      'date': '2026-02-25',
+      'tokens': null,
+      'cost': null,
+      'org': '阿里巴巴',
+      'src': 'datalearner'
+    },
+    {
+      'rank': 84,
+      'model': 'Qwen3.5-35B-A3B',
+      'agent': null,
+      'effort': '思考模式（工具）',
+      'score': 40.5,
+      'ci': null,
+      'date': '2026-02-25',
+      'tokens': null,
+      'cost': null,
+      'org': '阿里巴巴',
+      'src': 'datalearner'
+    },
+    {
+      'rank': 85,
       'model': 'MiniCPM5-2B',
       'agent': null,
       'effort': '官方报告最高值（具体推理档位未注明）',

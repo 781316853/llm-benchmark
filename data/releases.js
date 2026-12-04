@@ -5,8 +5,8 @@
 // 用途:总览页「厂商新模型发布倒计时」;天数由前端按本机日期计算。
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
-  'updated': '2026-12-03',
-  'refreshedAt': '2026-12-03 15:58',
+  'updated': '2026-12-04',
+  'refreshedAt': '2026-12-04 11:21',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,10 +18,16 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 25,
-    'datedEntries': 362,
-    'latestDate': '2026-12-01'
+    'datedEntries': 365,
+    'latestDate': '2026-12-03'
   },
   'vendors': [
+    {
+      'vendor': 'MiniMax',
+      'date': '2026-12-03',
+      'model': 'MiniMax M4',
+      'src': 'ModelDial'
+    },
     {
       'vendor': 'StepFun',
       'date': '2026-12-01',
@@ -117,12 +123,6 @@ window.RELEASES = {
       'date': '2026-10-19',
       'model': 'Mercury 3',
       'src': 'Terminal-Bench'
-    },
-    {
-      'vendor': 'MiniMax',
-      'date': '2026-10-19',
-      'model': 'MiniMax M3.1 Flash',
-      'src': 'ModelDial'
     },
     {
       'vendor': 'DeepSeek',

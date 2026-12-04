@@ -1,10 +1,10 @@
-// 数据源:ModelDial 雷达(源站快照 2026-12-02;第三方独立实测的综合能力榜)
+// 数据源:ModelDial 雷达(源站快照 2026-12-04;第三方独立实测的综合能力榜)
 // 站点:https://modeldial.com/radar(口径说明 https://modeldial.com/method)
-// 接口:https://modeldial.com/data/overview.json(snapshot overall-fbdf2ccf099f7267695f9d9b,policy five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130)
+// 接口:https://modeldial.com/data/overview.json(snapshot overall-843881eac8cb6ccaafde86cf,policy five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130)
 // 授权:CC BY 4.0 · 用途:仅学习与对比展示
 // 综合分口径:后端与测试 20% + 前端与交互 25% + 知识与推理 35% + 视觉审美 10% + 可维护性 10%(五分项均 0-100);
 //   overall=五轴加权分;threeAxis=源站旧 3 轴分(部分新条目为空),仅作参考。
-// 覆盖口径:默认 56 个模型 / 107 个配置;剔除 overall 为空、bot 与 hidden 条目;
+// 覆盖口径:默认 58 个模型 / 109 个配置;剔除 overall 为空、bot 与 hidden 条目;
 //   外部产品评测(external=true,apiRankEligible=false)保留在主榜,如 Gemini 4 Argon。
 // 成本/耗时:取 metrics[candidateId].overall 五轴汇总口径;外部产品为自报耗时,费用常缺。
 // 字段:models[]=模型级主榜(每模型取 overall 最高档);configs[]=全部 config 明细;
@@ -17,14 +17,14 @@ window.MODELDIAL = {
   'methodUrl': 'https://modeldial.com/method',
   'apiUrl': 'https://modeldial.com/data/overview.json',
   'license': 'CC BY 4.0',
-  'batchId': 'overall-fbdf2ccf099f7267695f9d9b',
-  'batchRevision': 84,
-  'batchPublishedAt': '2026-12-02T06:42:46.513Z',
-  'publicationKey': 'sha256:aa1c3b9da5bd11f243f55a2d316e428e98799d471b1d0f2647e2a23b33c54fbe',
-  'viewKey': '65cccc1efd6520b14dd714bf56e4912074a47134acbbb5287cf0133f9b273542',
+  'batchId': 'overall-843881eac8cb6ccaafde86cf',
+  'batchRevision': 86,
+  'batchPublishedAt': '2026-12-04T03:06:41.625Z',
+  'publicationKey': 'sha256:fe2d83d8557153f2df175cbfcfb3dc77858eb79528b7989642dc43b7aba73674',
+  'viewKey': '512963b70859f29f1611104e3514721c212fd1471fdb1a97224a148c68b9eea3',
   'scorePolicy': 'five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130',
-  'updated': '2026-12-02',
-  'refreshedAt': '2026-12-03 15:58',
+  'updated': '2026-12-04',
+  'refreshedAt': '2026-12-04 11:21',
   'weights': {
     'backend': 0.2,
     'frontend': 0.25,
@@ -35,8 +35,8 @@ window.MODELDIAL = {
   'costBasis': 'overall',
   'costBasisNote': '耗时与费用取源站五轴汇总口径;外部产品为自报耗时、费用常缺。',
   'stats': {
-    'models': 56,
-    'configs': 107,
+    'models': 58,
+    'configs': 109,
     'externalProducts': 1,
     'botsExcluded': 0,
     'hiddenExcluded': 1
@@ -409,6 +409,32 @@ window.MODELDIAL = {
     },
     {
       'rank': 15,
+      'candidateId': 'minimax_test:MiniMax-M78:max',
+      'model': 'MiniMax-M78',
+      'modelId': 'MiniMax-M78',
+      'displayName': 'MiniMax M4',
+      'provider': 'minimax_test',
+      'effort': 'max',
+      'overall': 56.16,
+      'backend': 47.827,
+      'frontend': 80.324,
+      'knowledge': null,
+      'aesthetic': 33,
+      'maintainability': 57,
+      'threeAxis': 56.16,
+      'external': false,
+      'apiRankEligible': true,
+      'productName': null,
+      'releaseDate': '2026-12-03',
+      'isNew': true,
+      'elapsedMs': 5597488,
+      'costUsd': 8.469582,
+      'tokens': 111779122,
+      'costCoverage': 'complete',
+      'configs': 1
+    },
+    {
+      'rank': 16,
       'candidateId': 'gemini-4-argon-shared-context-20261012',
       'model': 'gemini-4-argon',
       'modelId': 'gemini-4-argon',
@@ -434,7 +460,33 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 16,
+      'rank': 17,
+      'candidateId': 'mac-gateway:trae-cn/Kuka-T-max:default',
+      'model': 'Kuka-T-max',
+      'modelId': 'trae-cn/Kuka-T-max',
+      'displayName': 'Kuka-T',
+      'provider': 'mac-gateway',
+      'effort': 'max',
+      'overall': 55.85,
+      'backend': 45.88,
+      'frontend': 70.913,
+      'knowledge': null,
+      'aesthetic': 37,
+      'maintainability': 53,
+      'threeAxis': 55.85,
+      'external': false,
+      'apiRankEligible': true,
+      'productName': null,
+      'releaseDate': '2026-12-03',
+      'isNew': true,
+      'elapsedMs': 17412814,
+      'costUsd': null,
+      'tokens': 38104502,
+      'costCoverage': 'unknown',
+      'configs': 1
+    },
+    {
+      'rank': 18,
       'candidateId': 'grok-api:grok-4.7:high',
       'model': 'grok-4.7',
       'modelId': 'grok-4.7',
@@ -460,7 +512,7 @@ window.MODELDIAL = {
       'configs': 2
     },
     {
-      'rank': 17,
+      'rank': 19,
       'candidateId': 'stepfun:step-5:max',
       'model': 'step-5',
       'modelId': 'step-5',
@@ -486,7 +538,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 18,
+      'rank': 20,
       'candidateId': 'openrouter:amazon/ergo-1.0:max',
       'model': 'ergo-1.0',
       'modelId': 'amazon/ergo-1.0',
@@ -512,7 +564,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 19,
+      'rank': 21,
       'candidateId': 'cloudflare-reference:gpt-5.6-sol:max',
       'model': 'gpt-5.6-sol',
       'modelId': 'gpt-5.6-sol',
@@ -538,7 +590,7 @@ window.MODELDIAL = {
       'configs': 5
     },
     {
-      'rank': 20,
+      'rank': 22,
       'candidateId': 'Claude:claude-opus-5:max',
       'model': 'claude-opus-5',
       'modelId': 'claude-opus-5',
@@ -564,7 +616,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 21,
+      'rank': 23,
       'candidateId': 'hytest:hy4-dev:default',
       'model': 'hy4-dev',
       'modelId': 'hy4-dev',
@@ -590,7 +642,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 22,
+      'rank': 24,
       'candidateId': 'mac-gateway:devin/swe-2-1:max',
       'model': 'swe-2-1',
       'modelId': 'devin/swe-2-1',
@@ -616,7 +668,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 23,
+      'rank': 25,
       'candidateId': 'cloudflare-reference:gpt-5.6-terra:max',
       'model': 'gpt-5.6-terra',
       'modelId': 'gpt-5.6-terra',
@@ -642,7 +694,7 @@ window.MODELDIAL = {
       'configs': 5
     },
     {
-      'rank': 24,
+      'rank': 26,
       'candidateId': 'bailing:qwen4-max:default',
       'model': 'qwen4-max',
       'modelId': 'qwen4-max',
@@ -668,7 +720,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 25,
+      'rank': 27,
       'candidateId': 'minimax:MiniMax-M3.1-Flash:xhigh',
       'model': 'MiniMax-M3.1-Flash',
       'modelId': 'MiniMax-M3.1-Flash',
@@ -694,7 +746,7 @@ window.MODELDIAL = {
       'configs': 3
     },
     {
-      'rank': 26,
+      'rank': 28,
       'candidateId': 'glm:glm-5.4:max',
       'model': 'glm-5.4',
       'modelId': 'glm-5.4',
@@ -715,12 +767,12 @@ window.MODELDIAL = {
       'isNew': true,
       'elapsedMs': 5591442,
       'costUsd': null,
-      'tokens': 117485531,
-      'costCoverage': 'unknown',
+      'tokens': 81297,
+      'costCoverage': 'partial',
       'configs': 1
     },
     {
-      'rank': 27,
+      'rank': 29,
       'candidateId': 'openrouter-opus55:anthropic/haiku-5.5:xhigh',
       'model': 'haiku-5.5',
       'modelId': 'anthropic/haiku-5.5',
@@ -746,7 +798,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 28,
+      'rank': 30,
       'candidateId': 'glm:glm-5.3:max',
       'model': 'glm-5.3',
       'modelId': 'glm-5.3',
@@ -772,7 +824,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 29,
+      'rank': 31,
       'candidateId': 'grok-api:grok-4.6:xhigh',
       'model': 'grok-4.6',
       'modelId': 'grok-4.6',
@@ -798,7 +850,7 @@ window.MODELDIAL = {
       'configs': 2
     },
     {
-      'rank': 30,
+      'rank': 32,
       'candidateId': 'xiaomi:mimo-v2.6-pro:default',
       'model': 'mimo-v2.6-pro',
       'modelId': 'mimo-v2.6-pro',
@@ -824,7 +876,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 31,
+      'rank': 33,
       'candidateId': 'deepseek:deepseek-flash:max',
       'model': 'deepseek-flash',
       'modelId': 'deepseek-flash',
@@ -850,7 +902,7 @@ window.MODELDIAL = {
       'configs': 3
     },
     {
-      'rank': 32,
+      'rank': 34,
       'candidateId': 'Claude:claude-opus-4-8:max',
       'model': 'claude-opus-4-8',
       'modelId': 'claude-opus-4-8',
@@ -876,7 +928,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 33,
+      'rank': 35,
       'candidateId': 'openrouter:meta/muse-wonder:max',
       'model': 'muse-wonder',
       'modelId': 'meta/muse-wonder',
@@ -902,7 +954,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 34,
+      'rank': 36,
       'candidateId': 'cloudflare-reference:gpt-5.6-luna:max',
       'model': 'gpt-5.6-luna',
       'modelId': 'gpt-5.6-luna',
@@ -928,7 +980,7 @@ window.MODELDIAL = {
       'configs': 5
     },
     {
-      'rank': 35,
+      'rank': 37,
       'candidateId': 'cloudflare-reference:gpt-6-luna:xhigh',
       'model': 'gpt-6-luna',
       'modelId': 'gpt-6-luna',
@@ -954,7 +1006,7 @@ window.MODELDIAL = {
       'configs': 5
     },
     {
-      'rank': 36,
+      'rank': 38,
       'candidateId': 'deepseek:deepseek-v4.1-flash-expires-on-0910:max',
       'model': 'deepseek-v4.1-flash-expires-on-0910',
       'modelId': 'deepseek-v4.1-flash-expires-on-0910',
@@ -980,7 +1032,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 36,
+      'rank': 38,
       'candidateId': 'mac-gateway:qoder/hmodel:max',
       'model': 'hmodel',
       'modelId': 'qoder/hmodel',
@@ -1006,7 +1058,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 38,
+      'rank': 40,
       'candidateId': 'GEMINI:gemini-3.8-flash-high:default',
       'model': 'gemini-3.8-flash-high',
       'modelId': 'gemini-3.8-flash-high',
@@ -1032,7 +1084,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 39,
+      'rank': 41,
       'candidateId': 'deepseek:deepseek-v4-pro:max',
       'model': 'deepseek-v4-pro',
       'modelId': 'deepseek-v4-pro',
@@ -1058,7 +1110,7 @@ window.MODELDIAL = {
       'configs': 2
     },
     {
-      'rank': 40,
+      'rank': 42,
       'candidateId': 'opencode:muse-spark-1.3-contributor:default',
       'model': 'muse-spark-1.3-contributor',
       'modelId': 'muse-spark-1.3-contributor',
@@ -1084,7 +1136,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 41,
+      'rank': 43,
       'candidateId': 'kimi:k3:high',
       'model': 'k3',
       'modelId': 'k3',
@@ -1110,7 +1162,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 42,
+      'rank': 44,
       'candidateId': 'qwen:qwen3.8-max:default',
       'model': 'qwen3.8-max',
       'modelId': 'qwen3.8-max',
@@ -1136,7 +1188,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 43,
+      'rank': 45,
       'candidateId': 'hytest:hy4-flash-dev:default',
       'model': 'hy4-flash-dev',
       'modelId': 'hy4-flash-dev',
@@ -1162,7 +1214,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 44,
+      'rank': 46,
       'candidateId': 'stepfun:step-5-preview:default',
       'model': 'step-5-preview',
       'modelId': 'step-5-preview',
@@ -1188,7 +1240,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 45,
+      'rank': 47,
       'candidateId': 'seedance:doubao-seed-2-1-pro-260915:default',
       'model': 'doubao-seed-2-1-pro-260915',
       'modelId': 'doubao-seed-2-1-pro-260915',
@@ -1214,7 +1266,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 46,
+      'rank': 48,
       'candidateId': 'GEMINI:gemini-3.7-flash-high:default',
       'model': 'gemini-3.7-flash-high',
       'modelId': 'gemini-3.7-flash-high',
@@ -1240,7 +1292,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 47,
+      'rank': 49,
       'candidateId': 'qwen:qwen3.8-flash:default',
       'model': 'qwen3.8-flash',
       'modelId': 'qwen3.8-flash',
@@ -1266,7 +1318,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 47,
+      'rank': 49,
       'candidateId': 'glm:glm-5.3-flash:max',
       'model': 'glm-5.3-flash',
       'modelId': 'glm-5.3-flash',
@@ -1292,7 +1344,7 @@ window.MODELDIAL = {
       'configs': 2
     },
     {
-      'rank': 49,
+      'rank': 51,
       'candidateId': 'xiaomi:mimo-v2.6-flash:default',
       'model': 'mimo-v2.6-flash',
       'modelId': 'mimo-v2.6-flash',
@@ -1318,7 +1370,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 50,
+      'rank': 52,
       'candidateId': 'kimi:kimi-for-coding:max',
       'model': 'kimi-for-coding',
       'modelId': 'kimi-for-coding',
@@ -1344,7 +1396,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 51,
+      'rank': 53,
       'candidateId': 'longcat:LongCat-2.5:default',
       'model': 'LongCat-2.5',
       'modelId': 'LongCat-2.5',
@@ -1370,7 +1422,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 52,
+      'rank': 54,
       'candidateId': 'bailing:Ling-3.2-flash:default',
       'model': 'Ling-3.2-flash',
       'modelId': 'Ling-3.2-flash',
@@ -1396,7 +1448,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 53,
+      'rank': 55,
       'candidateId': 'openrouter:baidu/ernie-5.5-flash-preview:free:default',
       'model': 'ernie-5.5-flash-preview:free',
       'modelId': 'baidu/ernie-5.5-flash-preview:free',
@@ -1422,7 +1474,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 54,
+      'rank': 56,
       'candidateId': 'deepseek:deepseek-v4-flash:max',
       'model': 'deepseek-v4-flash',
       'modelId': 'deepseek-v4-flash',
@@ -1448,7 +1500,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 55,
+      'rank': 57,
       'candidateId': 'minimax:MiniMax-M3:high',
       'model': 'MiniMax-M3',
       'modelId': 'MiniMax-M3',
@@ -1474,7 +1526,7 @@ window.MODELDIAL = {
       'configs': 1
     },
     {
-      'rank': 56,
+      'rank': 58,
       'candidateId': 'openrouter:nvidia/nemotron-3-ultra-550b-a55b:free:default',
       'model': 'nemotron-3-ultra-550b-a55b:free',
       'modelId': 'nvidia/nemotron-3-ultra-550b-a55b:free',
@@ -2278,6 +2330,31 @@ window.MODELDIAL = {
     },
     {
       'rank': 32,
+      'candidateId': 'minimax_test:MiniMax-M78:max',
+      'model': 'MiniMax-M78',
+      'modelId': 'MiniMax-M78',
+      'displayName': 'MiniMax M4',
+      'provider': 'minimax_test',
+      'effort': 'max',
+      'overall': 56.16,
+      'backend': 47.827,
+      'frontend': 80.324,
+      'knowledge': null,
+      'aesthetic': 33,
+      'maintainability': 57,
+      'threeAxis': 56.16,
+      'external': false,
+      'apiRankEligible': true,
+      'productName': null,
+      'releaseDate': '2026-12-03',
+      'isNew': true,
+      'elapsedMs': 5597488,
+      'costUsd': 8.469582,
+      'tokens': 111779122,
+      'costCoverage': 'complete'
+    },
+    {
+      'rank': 33,
       'candidateId': 'gemini-4-argon-shared-context-20261012',
       'model': 'gemini-4-argon',
       'modelId': 'gemini-4-argon',
@@ -2302,7 +2379,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 33,
+      'rank': 34,
       'candidateId': 'kimi:k3.1-pro:high',
       'model': 'k3.1-pro',
       'modelId': 'k3.1-pro',
@@ -2327,7 +2404,32 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 34,
+      'rank': 35,
+      'candidateId': 'mac-gateway:trae-cn/Kuka-T-max:default',
+      'model': 'Kuka-T-max',
+      'modelId': 'trae-cn/Kuka-T-max',
+      'displayName': 'Kuka-T',
+      'provider': 'mac-gateway',
+      'effort': 'max',
+      'overall': 55.85,
+      'backend': 45.88,
+      'frontend': 70.913,
+      'knowledge': null,
+      'aesthetic': 37,
+      'maintainability': 53,
+      'threeAxis': 55.85,
+      'external': false,
+      'apiRankEligible': true,
+      'productName': null,
+      'releaseDate': '2026-12-03',
+      'isNew': true,
+      'elapsedMs': 17412814,
+      'costUsd': null,
+      'tokens': 38104502,
+      'costCoverage': 'unknown'
+    },
+    {
+      'rank': 36,
       'candidateId': 'grok-api:grok-4.7:high',
       'model': 'grok-4.7',
       'modelId': 'grok-4.7',
@@ -2352,7 +2454,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 35,
+      'rank': 37,
       'candidateId': 'stepfun:step-5:max',
       'model': 'step-5',
       'modelId': 'step-5',
@@ -2377,7 +2479,7 @@ window.MODELDIAL = {
       'costCoverage': 'complete'
     },
     {
-      'rank': 36,
+      'rank': 38,
       'candidateId': 'codex-local:gpt-6.1-terra:xhigh',
       'model': 'gpt-6.1-terra',
       'modelId': 'gpt-6.1-terra',
@@ -2402,7 +2504,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 37,
+      'rank': 39,
       'candidateId': 'openrouter:amazon/ergo-1.0:max',
       'model': 'ergo-1.0',
       'modelId': 'amazon/ergo-1.0',
@@ -2427,7 +2529,7 @@ window.MODELDIAL = {
       'costCoverage': 'complete'
     },
     {
-      'rank': 38,
+      'rank': 40,
       'candidateId': 'cloudflare-reference:gpt-5.6-sol:max',
       'model': 'gpt-5.6-sol',
       'modelId': 'gpt-5.6-sol',
@@ -2452,7 +2554,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 39,
+      'rank': 41,
       'candidateId': 'Claude:claude-opus-5:max',
       'model': 'claude-opus-5',
       'modelId': 'claude-opus-5',
@@ -2477,7 +2579,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 40,
+      'rank': 42,
       'candidateId': 'cloudflare-reference:gpt-6-sol:medium',
       'model': 'gpt-6-sol',
       'modelId': 'gpt-6-sol',
@@ -2502,7 +2604,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 41,
+      'rank': 43,
       'candidateId': 'hytest:hy4-dev:default',
       'model': 'hy4-dev',
       'modelId': 'hy4-dev',
@@ -2527,7 +2629,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 42,
+      'rank': 44,
       'candidateId': 'cloudflare-reference:gpt-5.6-sol:high',
       'model': 'gpt-5.6-sol',
       'modelId': 'gpt-5.6-sol',
@@ -2552,7 +2654,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 43,
+      'rank': 45,
       'candidateId': 'codex-local:gpt-6.1-sol:medium',
       'model': 'gpt-6.1-sol',
       'modelId': 'gpt-6.1-sol',
@@ -2577,7 +2679,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 44,
+      'rank': 46,
       'candidateId': 'cloudflare-reference:gpt-6-sol:high',
       'model': 'gpt-6-sol',
       'modelId': 'gpt-6-sol',
@@ -2602,7 +2704,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 45,
+      'rank': 47,
       'candidateId': 'mac-gateway:devin/swe-2-1:max',
       'model': 'swe-2-1',
       'modelId': 'devin/swe-2-1',
@@ -2627,7 +2729,7 @@ window.MODELDIAL = {
       'costCoverage': 'unknown'
     },
     {
-      'rank': 46,
+      'rank': 48,
       'candidateId': 'codex-local:gpt-6.1-terra:high',
       'model': 'gpt-6.1-terra',
       'modelId': 'gpt-6.1-terra',
@@ -2652,7 +2754,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 47,
+      'rank': 49,
       'candidateId': 'codex-local:gpt-6.1-terra:low',
       'model': 'gpt-6.1-terra',
       'modelId': 'gpt-6.1-terra',
@@ -2677,7 +2779,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 48,
+      'rank': 50,
       'candidateId': 'cloudflare-reference:gpt-5.6-terra:max',
       'model': 'gpt-5.6-terra',
       'modelId': 'gpt-5.6-terra',
@@ -2702,7 +2804,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 49,
+      'rank': 51,
       'candidateId': 'bailing:qwen4-max:default',
       'model': 'qwen4-max',
       'modelId': 'qwen4-max',
@@ -2727,7 +2829,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 50,
+      'rank': 52,
       'candidateId': 'grok-api:grok-4.7:xhigh',
       'model': 'grok-4.7',
       'modelId': 'grok-4.7',
@@ -2752,7 +2854,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 51,
+      'rank': 53,
       'candidateId': 'codex-local:gpt-6.1-sol:low',
       'model': 'gpt-6.1-sol',
       'modelId': 'gpt-6.1-sol',
@@ -2777,7 +2879,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 52,
+      'rank': 54,
       'candidateId': 'codex-local:gpt-6.1-terra:medium',
       'model': 'gpt-6.1-terra',
       'modelId': 'gpt-6.1-terra',
@@ -2802,7 +2904,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 53,
+      'rank': 55,
       'candidateId': 'minimax:MiniMax-M3.1-Flash:xhigh',
       'model': 'MiniMax-M3.1-Flash',
       'modelId': 'MiniMax-M3.1-Flash',
@@ -2827,7 +2929,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 54,
+      'rank': 56,
       'candidateId': 'glm:glm-5.4:max',
       'model': 'glm-5.4',
       'modelId': 'glm-5.4',
@@ -2848,11 +2950,11 @@ window.MODELDIAL = {
       'isNew': true,
       'elapsedMs': 5591442,
       'costUsd': null,
-      'tokens': 117485531,
-      'costCoverage': 'unknown'
+      'tokens': 81297,
+      'costCoverage': 'partial'
     },
     {
-      'rank': 55,
+      'rank': 57,
       'candidateId': 'openrouter-opus55:anthropic/haiku-5.5:xhigh',
       'model': 'haiku-5.5',
       'modelId': 'anthropic/haiku-5.5',
@@ -2877,7 +2979,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 56,
+      'rank': 58,
       'candidateId': 'minimax:MiniMax-M3.1-Flash:max',
       'model': 'MiniMax-M3.1-Flash',
       'modelId': 'MiniMax-M3.1-Flash',
@@ -2902,7 +3004,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 57,
+      'rank': 59,
       'candidateId': 'glm:glm-5.3:max',
       'model': 'glm-5.3',
       'modelId': 'glm-5.3',
@@ -2927,7 +3029,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 58,
+      'rank': 60,
       'candidateId': 'cloudflare-reference:gpt-5.6-sol:low',
       'model': 'gpt-5.6-sol',
       'modelId': 'gpt-5.6-sol',
@@ -2952,7 +3054,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 59,
+      'rank': 61,
       'candidateId': 'cloudflare-reference:gpt-5.6-sol:xhigh',
       'model': 'gpt-5.6-sol',
       'modelId': 'gpt-5.6-sol',
@@ -2977,7 +3079,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 60,
+      'rank': 62,
       'candidateId': 'grok-api:grok-4.6:xhigh',
       'model': 'grok-4.6',
       'modelId': 'grok-4.6',
@@ -3002,7 +3104,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 61,
+      'rank': 63,
       'candidateId': 'xiaomi:mimo-v2.6-pro:default',
       'model': 'mimo-v2.6-pro',
       'modelId': 'mimo-v2.6-pro',
@@ -3027,7 +3129,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 61,
+      'rank': 63,
       'candidateId': 'cloudflare-reference:gpt-6-sol:low',
       'model': 'gpt-6-sol',
       'modelId': 'gpt-6-sol',
@@ -3052,7 +3154,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 63,
+      'rank': 65,
       'candidateId': 'deepseek:deepseek-flash:max',
       'model': 'deepseek-flash',
       'modelId': 'deepseek-flash',
@@ -3077,7 +3179,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 64,
+      'rank': 66,
       'candidateId': 'grok-api:grok-4.6:high',
       'model': 'grok-4.6',
       'modelId': 'grok-4.6',
@@ -3102,7 +3204,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 65,
+      'rank': 67,
       'candidateId': 'Claude:claude-opus-4-8:max',
       'model': 'claude-opus-4-8',
       'modelId': 'claude-opus-4-8',
@@ -3127,7 +3229,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 66,
+      'rank': 68,
       'candidateId': 'openrouter:meta/muse-wonder:max',
       'model': 'muse-wonder',
       'modelId': 'meta/muse-wonder',
@@ -3152,7 +3254,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 67,
+      'rank': 69,
       'candidateId': 'deepseek:deepseek-flash:xhigh',
       'model': 'deepseek-flash',
       'modelId': 'deepseek-flash',
@@ -3177,7 +3279,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 68,
+      'rank': 70,
       'candidateId': 'deepseek:deepseek-flash:high',
       'model': 'deepseek-flash',
       'modelId': 'deepseek-flash',
@@ -3202,7 +3304,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 69,
+      'rank': 71,
       'candidateId': 'cloudflare-reference:gpt-5.6-luna:max',
       'model': 'gpt-5.6-luna',
       'modelId': 'gpt-5.6-luna',
@@ -3227,7 +3329,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 70,
+      'rank': 72,
       'candidateId': 'cloudflare-reference:gpt-6-luna:xhigh',
       'model': 'gpt-6-luna',
       'modelId': 'gpt-6-luna',
@@ -3252,7 +3354,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 71,
+      'rank': 73,
       'candidateId': 'deepseek:deepseek-v4.1-flash-expires-on-0910:max',
       'model': 'deepseek-v4.1-flash-expires-on-0910',
       'modelId': 'deepseek-v4.1-flash-expires-on-0910',
@@ -3277,7 +3379,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 71,
+      'rank': 73,
       'candidateId': 'mac-gateway:qoder/hmodel:max',
       'model': 'hmodel',
       'modelId': 'qoder/hmodel',
@@ -3302,7 +3404,7 @@ window.MODELDIAL = {
       'costCoverage': 'unknown'
     },
     {
-      'rank': 73,
+      'rank': 75,
       'candidateId': 'cloudflare-reference:gpt-5.6-sol:medium',
       'model': 'gpt-5.6-sol',
       'modelId': 'gpt-5.6-sol',
@@ -3327,7 +3429,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 74,
+      'rank': 76,
       'candidateId': 'GEMINI:gemini-3.8-flash-high:default',
       'model': 'gemini-3.8-flash-high',
       'modelId': 'gemini-3.8-flash-high',
@@ -3352,7 +3454,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 75,
+      'rank': 77,
       'candidateId': 'deepseek:deepseek-v4-pro:max',
       'model': 'deepseek-v4-pro',
       'modelId': 'deepseek-v4-pro',
@@ -3377,7 +3479,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 76,
+      'rank': 78,
       'candidateId': 'opencode:muse-spark-1.3-contributor:default',
       'model': 'muse-spark-1.3-contributor',
       'modelId': 'muse-spark-1.3-contributor',
@@ -3402,7 +3504,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 77,
+      'rank': 79,
       'candidateId': 'kimi:k3:high',
       'model': 'k3',
       'modelId': 'k3',
@@ -3427,7 +3529,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 78,
+      'rank': 80,
       'candidateId': 'cloudflare-reference:gpt-6-luna:max',
       'model': 'gpt-6-luna',
       'modelId': 'gpt-6-luna',
@@ -3452,7 +3554,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 79,
+      'rank': 81,
       'candidateId': 'qwen:qwen3.8-max:default',
       'model': 'qwen3.8-max',
       'modelId': 'qwen3.8-max',
@@ -3477,7 +3579,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 80,
+      'rank': 82,
       'candidateId': 'hytest:hy4-flash-dev:default',
       'model': 'hy4-flash-dev',
       'modelId': 'hy4-flash-dev',
@@ -3502,7 +3604,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 81,
+      'rank': 83,
       'candidateId': 'stepfun:step-5-preview:default',
       'model': 'step-5-preview',
       'modelId': 'step-5-preview',
@@ -3527,7 +3629,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 82,
+      'rank': 84,
       'candidateId': 'seedance:doubao-seed-2-1-pro-260915:default',
       'model': 'doubao-seed-2-1-pro-260915',
       'modelId': 'doubao-seed-2-1-pro-260915',
@@ -3552,7 +3654,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 83,
+      'rank': 85,
       'candidateId': 'minimax:MiniMax-M3.1-Flash:high',
       'model': 'MiniMax-M3.1-Flash',
       'modelId': 'MiniMax-M3.1-Flash',
@@ -3577,7 +3679,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 84,
+      'rank': 86,
       'candidateId': 'GEMINI:gemini-3.7-flash-high:default',
       'model': 'gemini-3.7-flash-high',
       'modelId': 'gemini-3.7-flash-high',
@@ -3602,7 +3704,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 85,
+      'rank': 87,
       'candidateId': 'qwen:qwen3.8-flash:default',
       'model': 'qwen3.8-flash',
       'modelId': 'qwen3.8-flash',
@@ -3627,7 +3729,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 85,
+      'rank': 87,
       'candidateId': 'glm:glm-5.3-flash:max',
       'model': 'glm-5.3-flash',
       'modelId': 'glm-5.3-flash',
@@ -3652,7 +3754,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 87,
+      'rank': 89,
       'candidateId': 'cloudflare-reference:gpt-5.6-terra:high',
       'model': 'gpt-5.6-terra',
       'modelId': 'gpt-5.6-terra',
@@ -3677,7 +3779,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 88,
+      'rank': 90,
       'candidateId': 'cloudflare-reference:gpt-5.6-terra:xhigh',
       'model': 'gpt-5.6-terra',
       'modelId': 'gpt-5.6-terra',
@@ -3702,7 +3804,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 89,
+      'rank': 91,
       'candidateId': 'xiaomi:mimo-v2.6-flash:default',
       'model': 'mimo-v2.6-flash',
       'modelId': 'mimo-v2.6-flash',
@@ -3727,7 +3829,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 90,
+      'rank': 92,
       'candidateId': 'kimi:kimi-for-coding:max',
       'model': 'kimi-for-coding',
       'modelId': 'kimi-for-coding',
@@ -3752,7 +3854,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 91,
+      'rank': 93,
       'candidateId': 'longcat:LongCat-2.5:default',
       'model': 'LongCat-2.5',
       'modelId': 'LongCat-2.5',
@@ -3777,7 +3879,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 92,
+      'rank': 94,
       'candidateId': 'deepseek:deepseek-v4-pro:high',
       'model': 'deepseek-v4-pro',
       'modelId': 'deepseek-v4-pro',
@@ -3802,7 +3904,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 93,
+      'rank': 95,
       'candidateId': 'bailing:Ling-3.2-flash:default',
       'model': 'Ling-3.2-flash',
       'modelId': 'Ling-3.2-flash',
@@ -3827,7 +3929,7 @@ window.MODELDIAL = {
       'costCoverage': 'partial'
     },
     {
-      'rank': 94,
+      'rank': 96,
       'candidateId': 'cloudflare-reference:gpt-5.6-luna:xhigh',
       'model': 'gpt-5.6-luna',
       'modelId': 'gpt-5.6-luna',
@@ -3852,7 +3954,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 95,
+      'rank': 97,
       'candidateId': 'openrouter:baidu/ernie-5.5-flash-preview:free:default',
       'model': 'ernie-5.5-flash-preview:free',
       'modelId': 'baidu/ernie-5.5-flash-preview:free',
@@ -3877,7 +3979,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 96,
+      'rank': 98,
       'candidateId': 'glm:glm-5.3-flash:high',
       'model': 'glm-5.3-flash',
       'modelId': 'glm-5.3-flash',
@@ -3902,7 +4004,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 97,
+      'rank': 99,
       'candidateId': 'cloudflare-reference:gpt-5.6-terra:medium',
       'model': 'gpt-5.6-terra',
       'modelId': 'gpt-5.6-terra',
@@ -3927,7 +4029,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 98,
+      'rank': 100,
       'candidateId': 'deepseek:deepseek-v4-flash:max',
       'model': 'deepseek-v4-flash',
       'modelId': 'deepseek-v4-flash',
@@ -3952,7 +4054,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 99,
+      'rank': 101,
       'candidateId': 'cloudflare-reference:gpt-5.6-luna:high',
       'model': 'gpt-5.6-luna',
       'modelId': 'gpt-5.6-luna',
@@ -3977,7 +4079,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 100,
+      'rank': 102,
       'candidateId': 'cloudflare-reference:gpt-5.6-terra:low',
       'model': 'gpt-5.6-terra',
       'modelId': 'gpt-5.6-terra',
@@ -4002,7 +4104,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 101,
+      'rank': 103,
       'candidateId': 'minimax:MiniMax-M3:high',
       'model': 'MiniMax-M3',
       'modelId': 'MiniMax-M3',
@@ -4027,7 +4129,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 102,
+      'rank': 104,
       'candidateId': 'cloudflare-reference:gpt-6-luna:high',
       'model': 'gpt-6-luna',
       'modelId': 'gpt-6-luna',
@@ -4052,7 +4154,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 103,
+      'rank': 105,
       'candidateId': 'cloudflare-reference:gpt-5.6-luna:medium',
       'model': 'gpt-5.6-luna',
       'modelId': 'gpt-5.6-luna',
@@ -4077,7 +4179,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 104,
+      'rank': 106,
       'candidateId': 'codex-local:gpt-6-luna:medium',
       'model': 'gpt-6-luna',
       'modelId': 'gpt-6-luna',
@@ -4102,7 +4204,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 105,
+      'rank': 107,
       'candidateId': 'openrouter:nvidia/nemotron-3-ultra-550b-a55b:free:default',
       'model': 'nemotron-3-ultra-550b-a55b:free',
       'modelId': 'nvidia/nemotron-3-ultra-550b-a55b:free',
@@ -4127,7 +4229,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 106,
+      'rank': 108,
       'candidateId': 'cloudflare-reference:gpt-5.6-luna:low',
       'model': 'gpt-5.6-luna',
       'modelId': 'gpt-5.6-luna',
@@ -4152,7 +4254,7 @@ window.MODELDIAL = {
       'costCoverage': 'estimated'
     },
     {
-      'rank': 107,
+      'rank': 109,
       'candidateId': 'cloudflare-reference:gpt-6-luna:low',
       'model': 'gpt-6-luna',
       'modelId': 'gpt-6-luna',
