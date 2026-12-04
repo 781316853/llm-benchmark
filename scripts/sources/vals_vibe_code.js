@@ -7,7 +7,7 @@
 //      benchmarkView 的 models[] 含全部 118 条 model×harness 记录:多数为 OpenHands,
 //      另有少量 Claude Code / Codex / Factory / Cursor CLI / Grok Build / Devin CLI 条目。
 // 性质:主办方 Vals AI 为独立评测机构(非被评模型厂商),该榜即其自建自测的官方榜(T1)。
-// 用途:保留抓取;不在总览矩阵/计分组中展示(VCB-1-100 已于 2026-11-09 整体下线),前端不加载。
+// 用途:「权威基准测试」页展示;仅展示,不计入综合分与命中数(逐行记录 harness,跨 harness 分数不可直接比较)。
 // 输出:data/vals_vibe_code.js(window.VALSVIBECODE)。
 "use strict";
 const BaseSource = require("../lib/BaseSource");
@@ -65,7 +65,7 @@ class ValsVibeCodeSource extends BaseSource {
       "// 来源:" + this.cfg.url + "\n" +
       "// 字段:models[]=模型级主榜(按 accuracy 降序);accuracy=准确率(%);costPerTest=每测试平均成本($);\n" +
       "//      latencyS=每测试平均耗时(秒);harness=实测所用 harness(源站以 " + (harnesses.join("/") || "未知") + " 为主)\n" +
-      "// 用途:保留抓取;不在总览矩阵/计分组中展示(VCB-1-100 已于 2026-11-09 整体下线),前端不加载。\n",
+      "// 用途:「权威基准测试」页展示;仅展示,不计入综合分与命中数(逐行记录 harness,跨 harness 分数不可直接比较)。\n",
       {
         source: "Vibe Code Bench v1.1",
         url: this.cfg.url,

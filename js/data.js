@@ -915,6 +915,86 @@
       .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
   }
 
+  // ===== Vibe Code Bench v1.1(Vals AI;「权威基准测试」页展示;仅展示,不计入综合分与命中数) =====
+  // 50 个真实 Web 应用迭代场景,隐藏测试判定;主指标 accuracy(%);逐行记录 harness。
+  function valsVibeCode() {
+    var src = window.VALSVIBECODE || { models: [] };
+    return (src.models || []).slice().sort(function (a, b) { return b.accuracy - a.accuracy; })
+      .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
+  }
+
+  // ===== Vals Index v2.2(Vals AI;「权威基准测试」页展示;仅展示,不计入综合分与命中数) =====
+  // 金融 / 编码 / 法律 / 税务四类 Agent 任务按各行业占美国 GDP 权重合成的单一指数;主指标 accuracy(%)。
+  function valsIndex() {
+    var src = window.VALSINDEX || { models: [] };
+    return (src.models || []).slice().sort(function (a, b) { return b.accuracy - a.accuracy; })
+      .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
+  }
+
+  // ===== Finance Agent v2.1(Vals AI;「权威基准测试」页展示;仅展示,不计入综合分与命中数) =====
+  // 核心金融分析师任务(研究 / 建模 / 估值)的 Agent 实测;主指标 accuracy(%)。
+  function valsFinanceAgent() {
+    var src = window.VALSFINANCEAGENT || { models: [] };
+    return (src.models || []).slice().sort(function (a, b) { return b.accuracy - a.accuracy; })
+      .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
+  }
+
+  // ===== Vals Finance Index(「权威基准测试」页展示;仅展示,不计入综合分与命中数) =====
+  // 金融各子行业按占美国 GDP 权重合成的 Agent 金融能力指数;主指标 accuracy(%)。
+  function valsFinanceIndex() {
+    var src = window.VALSFINANCEINDEX || { models: [] };
+    return (src.models || []).slice().sort(function (a, b) { return b.accuracy - a.accuracy; })
+      .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
+  }
+
+  // ===== Excel Modeling Benchmark v1.1(「权威基准测试」页展示;仅展示,不计入综合分与命中数) =====
+  // 基于 Excel 的财务建模任务,agentic 评测;主指标 accuracy(%)。
+  function valsEmb() {
+    var src = window.VALSEMB || { models: [] };
+    return (src.models || []).slice().sort(function (a, b) { return b.accuracy - a.accuracy; })
+      .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
+  }
+
+  // ===== Tax Agent Bench(「权威基准测试」页展示;仅展示,不计入综合分与命中数) =====
+  // 研究级美国企业税务问题的 Agent 实测;主指标 accuracy(%)。
+  function valsTaxAgent() {
+    var src = window.VALSTAXAGENT || { models: [] };
+    return (src.models || []).slice().sort(function (a, b) { return b.accuracy - a.accuracy; })
+      .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
+  }
+
+  // ===== Posttrain Bench v1.2(posttrainbench.com;「权威基准测试」页展示;仅展示,不计入综合分与命中数) =====
+  // agent 对 4 个开源基座做后训练,6 个 benchmark 加权后对基座平均;主指标 score(Avg)。
+  function posttrainBench() {
+    var src = window.POSTTRAINBENCH || { models: [] };
+    return (src.models || []).slice().sort(function (a, b) { return b.score - a.score; })
+      .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
+  }
+
+  // ===== FrontierCS 2(frontier-cs.org;「权威基准测试」页展示;仅展示,不计入综合分与命中数) =====
+  // 论文关键贡献删除后由 agent 写回,隐藏 workload 全指标超过人类参考才算 pass;主指标 fci。
+  function frontierCS() {
+    var src = window.FRONTIERCS || { models: [] };
+    return (src.models || []).slice().sort(function (a, b) { return b.fci - a.fci; })
+      .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
+  }
+
+  // ===== DesignArena(designarena.ai;「权威基准测试」页展示;仅展示,不计入综合分与命中数) =====
+  // 匿名两两对比投票,按 Bradley-Terry 拟合 Elo;主指标 elo(1200 起)。
+  function designArena() {
+    var src = window.DESIGNARENA || { models: [] };
+    return (src.models || []).slice().sort(function (a, b) { return b.elo - a.elo; })
+      .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
+  }
+
+  // ===== FrontierRSI v1.1(frontier-rsi.org;「权威基准测试」页展示;仅展示,不计入综合分与命中数) =====
+  // 27 个 RSI 任务按 reward 0-1 打分,跨任务平均 ×100;主指标 score(%)。
+  function frontierRSI() {
+    var src = window.FRONTIERRSI || { models: [] };
+    return (src.models || []).slice().sort(function (a, b) { return b.score - a.score; })
+      .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
+  }
+
   // ===== AA Coding Agent Index v2.0(「权威基准测试」页展示;仅展示,不计入综合分与命中数) =====
   // 榜单粒度为 agent × model × 推理档位配置(30 条),Index = FrontierCode v1.1 + Terminal-Bench 4.0
   // + SWE-Atlas-QnA-AA 三项等权平均;页面按 indexScore 降序展示配置级条目。
@@ -1061,9 +1141,9 @@
     return map;
   }
 
-  // ===== 汇总卡片信息(FrontierCode / llm2014 / WebDev / Agent Arena / 亿模亿样 / Terminal-Bench / ModelDial / AI Coding Daily / AI 十项全能 / HLE-Diamond / GPQA Diamond 共 11 张) =====
+  // ===== 汇总卡片信息(FrontierCode / llm2014 / WebDev / Agent Arena / 亿模亿样 / Terminal-Bench / ModelDial / AI Coding Daily / AI 十项全能 / HLE-Diamond 共 10 张) =====
   function benchSummary() {
-    var fc = window.FRONTIERCODE || {}, lm = window.LLM2014 || {}, wd = window.ARENA_WEBDEV || {}, aa = window.ARENA_AGENT || {}, ab = window.ARENAOFBIAS || {}, tb = window.TBENCH || {}, md = window.MODELDIAL || {}, acd = window.AICODINGDAILY || {}, oct = window.OCTATHLON || {}, hl = window.HLE_DIAMOND || {}, gq = window.GPQA_DIAMOND || {};
+    var fc = window.FRONTIERCODE || {}, lm = window.LLM2014 || {}, wd = window.ARENA_WEBDEV || {}, aa = window.ARENA_AGENT || {}, ab = window.ARENAOFBIAS || {}, tb = window.TBENCH || {}, md = window.MODELDIAL || {}, acd = window.AICODINGDAILY || {}, oct = window.OCTATHLON || {}, hl = window.HLE_DIAMOND || {};
     var fcList = frontiercodeBoard();
     var fcTop = fcList[0] || { canon: {} };
     var wdTop = wd.models ? webdev()[0] || {} : {};
@@ -1083,7 +1163,6 @@
     var abTop = arenaofbias()[0] || {};
     // HLE:无工具闭卷分头名(与总览矩阵 HLE 列同源 data/hle.js)
     var hlTop = hleDiamond()[0] || {};
-    var gqTop = gpqaDiamond()[0] || {};
     return [
       { key: "frontiercode", name: "FrontierCode", tag: "生产级代码质量 · 2.0/1.1", url: fc.boardUrl || fc.officialUrl || fc.url, updated: fc.updated,
         stats: [{ l: "模型", v: fcList.length }, { l: "版本", v: "2.0/1.1" }],
@@ -1120,11 +1199,7 @@
       // HLE-Diamond(1000 题子集):2026-11-26 起接替原 HLE 卡;总览矩阵 HLE-Diamond 列与之同源
       { key: "hlediamond", name: "HLE-Diamond", tag: "前沿知识 1000 题 · 无工具 high", url: hl.officialUrl || hl.url, updated: hl.updated,
         stats: [{ l: "题目", v: (hl.stats && hl.stats.tasks) }, { l: "模型", v: (hl.models || []).length }],
-        top: (hlTop.model || "—") + " · " + (hlTop.score != null ? hlTop.score + "%" : "") },
-      // GPQA Diamond(研究生级科学问答):2026-12-02 起不计综合分,速览卡保留但权重显示「不计分」
-      { key: "gpqa", name: "GPQA Diamond", tag: "研究生级科学问答 · 正确率 · 仅参考", url: gq.officialUrl || gq.url, updated: gq.updated,
-        stats: [{ l: "模型", v: (gq.models || []).length }],
-        top: (gqTop.model || "—") + " · " + (gqTop.score != null ? gqTop.score + "%" : "") }
+        top: (hlTop.model || "—") + " · " + (hlTop.score != null ? hlTop.score + "%" : "") }
     ];
   }
 
@@ -1335,7 +1410,17 @@
     aicodingdaily: "AICODINGDAILY",
     octathlon: "OCTATHLON",
     aa_coding_agents: "AACODING",
-    vals_codemigration: "VALSCODEMIGRATION"
+    vals_codemigration: "VALSCODEMIGRATION",
+    vals_vibe_code: "VALSVIBECODE",
+    vals_index: "VALSINDEX",
+    vals_finance_agent: "VALSFINANCEAGENT",
+    vals_finance_index: "VALSFINANCEINDEX",
+    vals_emb: "VALSEMB",
+    vals_tax_agent: "VALSTAXAGENT",
+    posttrainbench: "POSTTRAINBENCH",
+    frontiercs: "FRONTIERCS",
+    designarena: "DESIGNARENA",
+    frontierrsi: "FRONTIERRSI"
   };
   var srcView = {};
   Object.keys(SRC_GLOBALS).forEach(function (k) {
@@ -1391,6 +1476,16 @@
     octathlon: octathlon,
     aaCodingAgents: aaCodingAgents,
     valscodemigration: valscodemigration,
+    valsVibeCode: valsVibeCode,
+    valsIndex: valsIndex,
+    valsFinanceAgent: valsFinanceAgent,
+    valsFinanceIndex: valsFinanceIndex,
+    valsEmb: valsEmb,
+    valsTaxAgent: valsTaxAgent,
+    posttrainBench: posttrainBench,
+    frontierCS: frontierCS,
+    designArena: designArena,
+    frontierRSI: frontierRSI,
     // codingplan.fyi 推荐分组快照(「套餐对比」页;文件缺失/加载失败时返回 null)
     codingplan: function () { return window.CODINGPLAN || null; },
     // ModelDial 订阅额度目录(平台 + 实测额度;按需注入,缺失时返回 null)

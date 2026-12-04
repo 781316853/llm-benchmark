@@ -236,6 +236,8 @@ html.i18n-pending body { opacity: 0; pointer-events: none; }
 .topbar-facts b { font-family: var(--font-num); font-size: var(--fs-xl); font-weight: 700;
   line-height: 1.1; color: var(--text); font-variant-numeric: tabular-nums slashed-zero; }
 .topbar-facts span { font-size: var(--fs-2xs); color: var(--text-tertiary); letter-spacing: .04em; }
+/* 数据年龄超过 24h:快照可能滞后,用警示色标出,避免访客把旧数据当实时 */
+.topbar-facts b.is-stale { color: var(--bd-warn-fg); }
 .lang-link { display: inline-flex; align-items: center; align-self: flex-start;
   padding: 3px 11px; border: 1px solid var(--border); border-radius: var(--radius-pill);
   font-family: var(--font-num); font-size: var(--fs-2xs); font-weight: 600; letter-spacing: .08em;
@@ -531,6 +533,7 @@ html[lang="en"] #matrixTable thead tr.col-row th .th-name { font-size: 12px; }
 .bv-octathlon { --bv-color: var(--bench-octathlon); }
 .bv-aacoding { --bv-color: var(--bench-aacoding); }
 .bv-valscodemigration { --bv-color: var(--bench-valscodemigration); }
+.bv-valsvibecode { --bv-color: var(--bench-valscodemigration); }
 .bv-programbench { --bv-color: var(--bench-programbench); }
 .bv-cursorbench { --bv-color: var(--bench-cursorbench); }
 .bv-frontiercode { --bv-color: var(--bench-frontiercode); }

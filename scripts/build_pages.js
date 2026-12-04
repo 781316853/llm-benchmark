@@ -85,12 +85,12 @@ const PAGES = [
   },
   {
     id: "authority", file: "authority.html",
-    title: "权威基准测试 · DeepSWE / Terminal-Bench / OSWorld 等 21 项",
-    desc: "21 项权威基准的成绩与明细:DeepSWE、Terminal-Bench 4.0/3.0/2.1、OSWorld 2.0、HLE、ARC-AGI-2、ARC-AGI-3、GPQA Diamond、FrontierMath v2、CritPt、BenchCAD、CursorBench、FrontierCode、FrontierSWE、AA Coding Agent Index 等。",
+    title: "权威基准测试 · DeepSWE / Terminal-Bench / OSWorld 等 31 项",
+    desc: "31 项权威基准的成绩与明细:DeepSWE、Terminal-Bench 4.0/3.0/2.1、OSWorld 2.0、HLE、ARC-AGI-2、ARC-AGI-3、GPQA Diamond、FrontierMath v2、CritPt、BenchCAD、CursorBench、FrontierCode、FrontierSWE、Vibe Code Bench、Vals Index、Finance Agent、Vals Finance Index、Excel Modeling、Tax Agent、Posttrain Bench、FrontierCS 2、DesignArena、FrontierRSI、AA Coding Agent Index 等。",
     en: {
       file: "en/authority.html", nav: "Benchmarks",
-      title: "Reference Benchmarks · DeepSWE, Terminal-Bench, OSWorld and 18 More",
-      desc: "Scores and details for 21 reference benchmarks: DeepSWE, Terminal-Bench 4.0/3.0/2.1, OSWorld 2.0, HLE, ARC-AGI-2, ARC-AGI-3, GPQA Diamond, FrontierMath v2, CritPt, BenchCAD, CursorBench, FrontierCode, FrontierSWE, AA Coding Agent Index and more."
+      title: "Reference Benchmarks · DeepSWE, Terminal-Bench, OSWorld and 28 More",
+      desc: "Scores and details for 31 reference benchmarks: DeepSWE, Terminal-Bench 4.0/3.0/2.1, OSWorld 2.0, HLE, ARC-AGI-2, ARC-AGI-3, GPQA Diamond, FrontierMath v2, CritPt, BenchCAD, CursorBench, FrontierCode, FrontierSWE, Vibe Code Bench, Vals Index, Finance Agent, Vals Finance Index, Excel Modeling, Tax Agent, Posttrain Bench, FrontierCS 2, DesignArena, FrontierRSI, AA Coding Agent Index and more."
     }
   },
   {
@@ -166,11 +166,11 @@ const DATA_VER = {
   releases: "20261119b", aicodingdaily: "20261110b", octathlon: "20261124a",
   seen: "20261116b", news: "20260921a"
 };
-// 与 js/app.js 的 PAGE_EAGER 同源:总览要 14 个(benchSummary 读 10 个榜 + 新闻/发布时钟),
+// 与 js/app.js 的 PAGE_EAGER 同源:总览要 17 个(benchSummary 读 10 个榜 + 新闻/发布时钟/套餐价),
 // 其它子页只要自己那一张表 + 新上榜标记所需的 seen。authority/plans/changelog 各自另有按需加载。
 const PAGE_EAGER = {
   overview: ["frontiercode", "frontiercodeV11", "llm2014", "arena_webdev", "arena_agent", "arenaofbias", "tbench",
-    "tbench_v3", "tbench_v2", "hle_diamond", "gpqa_diamond", "modeldial", "modeldial_subs", "releases", "aicodingdaily", "octathlon", "seen", "news"],
+    "tbench_v3", "tbench_v2", "hle_diamond", "modeldial", "modeldial_subs", "releases", "aicodingdaily", "octathlon", "seen", "news"],
   llm2014: ["llm2014", "seen"],
   modeldial: ["modeldial", "seen"],
   arenaofbias: ["arenaofbias", "seen"],

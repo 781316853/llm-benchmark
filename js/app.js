@@ -151,6 +151,25 @@
       .map(function (s) { return s && s.refreshedAt; })
       .filter(Boolean).sort().pop();
   }
+  // 快照距今多少小时:refreshedAt 是北京时间 "YYYY-MM-DD HH:mm",换成 UTC 毫秒后与当前时刻比。
+  // GitHub Actions 的 schedule 在高峰期会晚数小时甚至丢点,所以页面不能把刷新时间显示成固定间隔,
+  // 必须给出真实年龄,让访客自己判断这份数据有多旧。无法解析时返回 null,调用方显示 "—"。
+  function refreshedAgeHours() {
+    var at = maxRefreshedAt();
+    if (!at) return null;
+    var m = /^(\d{4})-(\d{2})-(\d{2}) (\d{2}):(\d{2})$/.exec(at);
+    if (!m) return null;
+    var utc = Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4] - 8, +m[5]);
+    var h = (Date.now() - utc) / 36e5;
+    return h > 0 ? h : 0;
+  }
+  // 年龄文案:"不足 1h" / "17h" / "2d";null 兜底 "—"
+  function ageLabel(h) {
+    if (h == null) return "—";
+    if (h < 1) return "不足 1h";
+    if (h < 24) return Math.max(1, Math.round(h)) + "h";
+    return Math.floor(h / 24) + "d";
+  }
   // 长说明按句读(。;;,全半角)分行:每句一行、保留原标点,用于页头 desc 等大段落
   // 必须先分行后 esc:先转义会把 &gt; 等实体里的半角分号误当句读;产出 HTML,调用方用 innerHTML 写入
   var paraHtml = function (text) {
@@ -170,8 +189,7 @@
     modeldial: "第三方实测 · 五轴 20/25/35/10/10",
     aicodingdaily: "独立第三方实测 · 7 项目 27 prompt · 总分 70",
     octathlon: "独立第三方实测 · 13 题 10 类 · 总分 100",
-    hlediamond: "前沿知识 HLE-Diamond · 1000 题无工具 high",
-    gpqa: "研究生级科学问答 · GPQA Diamond"
+    hlediamond: "前沿知识 HLE-Diamond · 1000 题无工具 high"
   };
   // 综合分权重口径(2026-12-02 起九组等权):在场 N 个计分组,每组 1/N(当前 9 组各 11.1%)。
   // 文案里的百分比统一从这里取,避免「权重 12.9%」这类硬编码在分组增减后再次走样。
@@ -182,7 +200,7 @@
   var BENCH_WEIGHT = {
     frontiercode: W_TXT, llm2014: W_TXT, webdev: W_TXT, agentarena: W_TXT,
     arenaofbias: "不计分", tbench: W_TXT, modeldial: W_TXT, aicodingdaily: W_TXT,
-    octathlon: W_TXT, hlediamond: W_TXT, gpqa: "不计分"
+    octathlon: W_TXT, hlediamond: W_TXT
   };
 
   // 毫秒 -> "34m 26s"(ModelDial 耗时展示;不足 1 分钟只显示秒)
@@ -338,7 +356,7 @@
     // 2026-12-02 起 GPQA Diamond 退出本列与综合分(仅在权威页展示),本列只显示 HLE-Diamond 原值;
     // key 沿用 knowledgeavg,避免排序状态与外部引用失效。
     { key: "knowledgeavg", label: "HLE-Diamond (%)", type: "num", bench: true, grp: "榜单基准", tone: "hle",
-      tip: "HLE-Diamond(1000 题子集,无工具 high reasoning)准确率;GPQA Diamond 自 2026-12-02 起不再计入综合分与命中数,仅在「权威基准测试」页展示",
+      tip: "HLE-Diamond(1000 题子集,无工具 high reasoning)准确率",
       val: function (r) { return (r.hlediamond && r.hlediamond.score != null) ? r.hlediamond.score : null; } },
     // ModelDial 雷达单值列(归入「第三方实测」组首位):第三方独立实测的五轴综合能力分
     // (0-100,后端 20%/前端 25%/知识 35%/审美 10%/可维护 10% 加权);计入综合分与命中数;
@@ -480,7 +498,7 @@
     // 顶部提示:更新频率 + 保留天数 + 更新时间
     var hint = document.getElementById("newsHint");
     if (hint) {
-      var base = "每日更新 4 次 · 仅保留最近 " + (NEWS.retentionDays || 2) + " 天";
+      var base = "每 2 小时更新 · 仅保留最近 " + (NEWS.retentionDays || 2) + " 天";
       hint.textContent = NEWS.updated ? (base + " · 更新于 " + NEWS.updated) : base;
     }
     if (!items.length) {
@@ -1032,8 +1050,8 @@
     // 默认综合排序(sortKey=null)时,综合分列视为激活(降序),让默认排序依据可见
     // GROUP_TITLES 的键即 MATRIX_COLS 的 grp 值(grp 直接用作分组表头显示名)
     var GROUP_TITLES = {
-      "榜单基准": "榜单基准:基准官方实测榜(FrontierCode / Terminal-Bench 4.0/3.0/2.1 / HLE-Diamond)计入综合分与命中数(GPQA Diamond 自 2026-12-02 起退出计分与矩阵,仅在权威基准测试页展示);各榜先按榜内稳健标准分(中位数与 1.4826×MAD 定标、截断 ±3σ)定标,再与其他计分组等权平均(2026-11-26 起:在场 N 组各 1/N,九组时每组 11.1%),按渠道层级合并数据(基准官方实测榜 > 厂商官方发布 > 第三方聚合与镜像)",
-      "第三方实测": "第三方实测:第三方独立实测(ModelDial 雷达,五轴 20/25/35/10/10 合成分;AI Coding Daily 编码榜,7 项目 27 prompt 实测、总分 0-70;AI 十项全能,13 题 10 类限时 Agent 实测,总分 0-100,两项合并为一列展示)、社区盲评与真实使用(Code Arena · WebDev / Agent Arena 净提升)与站主实测口径(llm2014 私有题库全历史保序校正);亿模亿样已退出计分,仅保留独立榜单页;综合分与命中数按当前 10 个计分组计算;各列数值前的 #N 为该模型在对应榜单中的实际名次,悬浮可见榜内条目总数"
+      "榜单基准": "榜单基准:基准官方实测榜(FrontierCode / Terminal-Bench 4.0/3.0/2.1 / HLE-Diamond)计入综合分与命中数;各榜先按榜内稳健标准分(中位数与 1.4826×MAD 定标、截断 ±3σ)定标,再与其他计分组等权平均(2026-11-26 起:在场 N 组各 1/N,九组时每组 11.1%),按渠道层级合并数据(基准官方实测榜 > 厂商官方发布 > 第三方聚合与镜像)",
+      "第三方实测": "第三方实测:第三方独立实测(ModelDial 雷达,五轴 20/25/35/10/10 合成分;AI Coding Daily 编码榜,7 项目 27 prompt 实测、总分 0-70;AI 十项全能,13 题 10 类限时 Agent 实测,总分 0-100,两项合并为一列展示)、社区盲评与真实使用(Code Arena · WebDev / Agent Arena 净提升)与站主实测口径(llm2014 私有题库全历史保序校正);亿模亿样已退出计分,仅保留独立榜单页;综合分与命中数按当前 9 个计分组计算;各列数值前的 #N 为该模型在对应榜单中的实际名次,悬浮可见榜内条目总数"
     };
     function thAttr(c, extra) {
       var isDefaultComposite = state.sortKey === null && c.key === "composite";
@@ -1161,7 +1179,7 @@
         "参考模型可在工具栏下拉选择,某项无成绩时取排名最靠前且有该成绩的模型(该行原值旁标「基准」);参考行高亮并标「参考线」;综合分/梯队/性价比不变。";
     }
     // 口径细节统一收进下方「阅读说明」
-    note += '\nTerminal-Bench 三版合并计分;ModelDial、AI Coding Daily、AI 十项全能 为第三方实测;Agent Arena 为 LMArena 真实智能体会话净提升;HLE-Diamond 计入综合分与命中数;GPQA Diamond 自 2026-12-02 起不计分(仅本页展示);亿模亿样仅独立展示,不计分;其余权威基准仅参考。';
+    note += '\nTerminal-Bench 三版合并计分;ModelDial、AI Coding Daily、AI 十项全能 为第三方实测;Agent Arena 为 LMArena 真实智能体会话净提升;HLE-Diamond 计入综合分与命中数;亿模亿样仅独立展示,不计分;其余权威基准仅参考。';
     note += '\n订阅成本仅计入月费 ≥ ¥50 的套餐,数据合并套餐对比页的 codingplan 与 ModelDial;Google 优先 Google/Antigravity,Claude 优先官方订阅,千问优先 Qoder/阿里云,腾讯优先 WorkBuddy/腾讯云,zAI 优先智谱/GLM,xAI 优先 Grok/X Subscription;DeepSeek 优先官方价折扣前三平台,Meta 优先高额度平台。';
     var noteEl = document.getElementById("overviewNote");
     noteEl.textContent = note;
@@ -1880,12 +1898,24 @@
   var AUTH_GROUPS = [
     { key: "swe", title: "软件工程与编码 Agent",
       desc: "真实 issue→PR、仓库生成、程序重建、跨语言迁移与超长周期软件工程,以及以 Agent 端到端产出、可合并性与综合指数为单位的编码评测。",
-      match: ["DeepSWE", "NL2Repo-Bench", "ProgramBench", "Code Migration", "FrontierSWE",
+      match: ["DeepSWE", "NL2Repo-Bench", "ProgramBench", "Code Migration", "Vibe Code Bench", "FrontierSWE",
         "CursorBench", "FrontierCode", "AA Coding Agent Index"] },
     { key: "terminal", title: "终端与计算机操作", desc: "终端命令行、科研终端工作流与桌面 GUI 长时程操作。",
       match: ["Terminal-Bench", "OSWorld 2.0"] },
     { key: "workflow", title: "工作流与专业产出", desc: "真实职业任务、跨应用业务流程、专业交付与参数化 CAD 生成。",
       match: ["Agents' Last Exam", "AutomationBench", "APEX-1", "BenchCAD"] },
+    // 2026-12-04:Vals 系 5 张金融/商业榜独立成组(章节见 11d)
+    { key: "finance", title: "金融与商业",
+      desc: "金融分析师任务、财务建模、企业税务与企业经营模拟等专业交付型 Agent 评测。",
+      match: ["Vals Index", "Finance Agent", "Vals Finance Index", "Excel Modeling", "Tax Agent"] },
+    // 2026-12-04:科研/模型研发类(第 2 批),按批次逐项接入
+    { key: "research", title: "科研与模型研发",
+      desc: "模型自我改进、后训练与计算机科学研究型任务的 Agent 评测。",
+      match: ["Posttrain Bench", "FrontierCS", "FrontierRSI", "RSI-Infra"] },
+    // 2026-12-04:设计/创作类(第 2 批),目前只有 DesignArena
+    { key: "design", title: "设计与创作",
+      desc: "以设计作品为交付物、靠真实用户盲投评分的能力评测。",
+      match: ["DesignArena"] },
     // 2026-11-27:HLE-Diamond / GPQA Diamond 由「其他基准」并入本组;ARC-AGI-2 / FrontierMath v2 /
     // CritPt 同日新增。原「其他基准」只在出现未登记新基准时兜底显示(正常不渲染),
     // 不再作为独立分类出现在页面上。match 顺序即组内章节顺序。
@@ -1972,6 +2002,7 @@
     ["CritPt", "aa_critpt"],
     ["ProgramBench", "vals_programbench"],
     ["Code Migration", "vals_code_migration"],
+    ["Vibe Code Bench", "vals_vibe_code"],
     ["CursorBench", "cursorbench"],
     ["FrontierCode", "frontiercode"],
     ["FrontierSWE", "frontierswe"]
@@ -2742,6 +2773,113 @@
       '来源:' + esc(cm.url || "") + '(Vals AI 官方榜)· 版本 ' + esc(cm.version || "") +
       ' · 更新 ' + esc(cm.updated || "") + ' · 共 ' + cmMs.length + ' 个模型' +
       ' · 40 个真实仓库(30 个 CLI + 10 个 COBOL)跨语言重写,由隐藏测试判定是否保持行为等价;准确率越高越好。源站未公开 harness 字段。本榜仅展示,不计入综合分与命中数。');
+    // 11c) Vibe Code Bench v1.1(Vals AI · 从零构建 Web 应用的编码 Agent 实测)
+    var vvc = S.vals_vibe_code || {};
+    var vvcMs = D.valsVibeCode();
+    var vvcRows = vvcMs.map(function (m, i) {
+      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) + '</td>' +
+        '<td class="num">' + bvSpan("valsvibecode", m.accuracy != null ? m.accuracy + '%' : "—") + '</td>' +
+        '<td class="num">' + fmtUsd(m.costPerTest) + '</td>' +
+        '<td class="num">' + (m.latencyS != null ? fmtDur(m.latencyS * 1000) : "—") + '</td>' +
+        '<td>' + esc(m.harness || "—") + '</td></tr>';
+    });
+    html += authSectionHtml("Vibe Code Bench v1.1", "从零构建 Web 应用 · 仅展示", vvc.officialUrl || vvc.url,
+      '<div class="table-wrap"><table id="authValsVibeCodeTable" class="data-table"></table></div>',
+      '来源:' + esc(vvc.url || "") + '(Vals AI 官方榜)· 版本 ' + esc(vvc.version || "") +
+      ' · 更新 ' + esc(vvc.updated || "") + ' · 共 ' + vvcMs.length + ' 个模型×harness 条目' +
+      (vvc.desc ? ' · ' + esc(vvc.desc) : '') +
+      ' 逐行标注实测所用 harness(多数为 OpenHands,另有 Claude Code / Codex / Factory 等),跨 harness 分数不可直接比较;准确率越高越好。本榜仅展示,不计入综合分与命中数。');
+    // 11d) Vals 系 5 张榜(Vals AI 官方榜 · 金融 / 商业;仅展示,不计入综合分与命中数)
+    // 5 张榜同源(www.vals.ai)、同解析器,渲染统一在此循环;新增/下线榜单只需改这张表
+    // + app.js 的 DATA_SRC / TAB_DATA.authority + data.js 的取值函数。
+    var valsBoards = [
+      { key: "vals_index", id: "authValsIndexTable", title: "Vals Index", tag: "金融·编码·法律·税务 GDP 加权 · 仅展示", get: D.valsIndex },
+      { key: "vals_finance_agent", id: "authValsFinanceAgentTable", title: "Finance Agent v2.1", tag: "金融分析师任务 · 仅展示", get: D.valsFinanceAgent },
+      { key: "vals_finance_index", id: "authValsFinanceIndexTable", title: "Vals Finance Index", tag: "金融各子行业 GDP 加权 · 仅展示", get: D.valsFinanceIndex },
+      { key: "vals_emb", id: "authValsEmbTable", title: "Excel Modeling Benchmark v1.1", tag: "Excel 财务建模 · 仅展示", get: D.valsEmb },
+      { key: "vals_tax_agent", id: "authValsTaxAgentTable", title: "Tax Agent Bench", tag: "企业税务研究 · 仅展示", get: D.valsTaxAgent }
+    ];
+    valsBoards.forEach(function (b) {
+      var bs = S[b.key] || {};
+      var bms = b.get();
+      html += authSectionHtml(b.title, b.tag, bs.officialUrl || bs.url,
+        '<div class="table-wrap"><table id="' + b.id + '" class="data-table"></table></div>',
+        '来源:' + esc(bs.url || "") + '(Vals AI 官方榜)· 版本 ' + esc(bs.version || "") +
+        ' · 更新 ' + esc(bs.updated || "") + ' · 共 ' + bms.length + ' 个模型' +
+        (bs.desc ? ' · ' + esc(bs.desc) : '') +
+        ' 分数为源站 accuracy(%),越高越好;成本为每测试平均成本。本榜仅展示,不计入综合分与命中数。');
+    });
+    // 11e) Posttrain Bench v1.2(posttrainbench.com · 模型后训练能力 · 仅展示)
+    var pt = S.posttrainbench || {};
+    var ptMs = D.posttrainBench();
+    var ptRankMs = ptMs.filter(function (m) { return !m.baseline; });
+    var ptBaseMs = ptMs.filter(function (m) { return m.baseline; });
+    var ptRows = ptRankMs.map(function (m, i) {
+      var pb = (m.perBase || []).slice(0, 4);
+      while (pb.length < 4) pb.push(null);
+      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) + '</td>' +
+        '<td class="num"><b>' + m.score.toFixed(2) + '</b></td>' +
+        pb.map(function (v) { return '<td class="num">' + (v != null ? v.toFixed(1) : "—") + '</td>'; }).join("") +
+        '</tr>';
+    });
+    var ptBaseRows = ptBaseMs.map(function (m) {
+      var pb = (m.perBase || []).slice(0, 4);
+      while (pb.length < 4) pb.push(null);
+      return '<tr><td>' + esc(m.model) + '</td><td class="num">' + m.score.toFixed(2) + '</td>' +
+        pb.map(function (v) { return '<td class="num">' + (v != null ? v.toFixed(1) : "—") + '</td>'; }).join("") +
+        '</tr>';
+    });
+    html += authSectionHtml("Posttrain Bench " + (pt.version || "v1.2"), "模型后训练能力 · 仅展示", pt.officialUrl || pt.url,
+      '<div class="table-wrap"><table id="authPosttrainbenchTable" class="data-table"></table></div>' +
+      (ptBaseMs.length ? '<details class="md-details" id="authPosttrainbenchBaseDetails"><summary>人类基线与未后训练基座 <span class="hint">' + ptBaseMs.length + ' 行</span></summary>' +
+        '<div class="table-wrap"><table id="authPosttrainbenchBaseTable" class="data-table"></table></div></details>' : ""),
+      '来源:' + esc(pt.url || "") + '(官方:' + esc(pt.officialUrl || "") + ') · 版本 ' + esc(pt.version || "") +
+      ' · 更新 ' + esc(pt.updated || "") + ' · 共 ' + ptRankMs.length + ' 个 agent' +
+      (pt.desc ? ' · ' + esc(pt.desc) : '') +
+      ' 本榜仅展示,不计入综合分与命中数。');
+    // 11f) FrontierCS 2(frontier-cs.org · CS 研究型任务 · 仅展示)
+    var fcs = S.frontiercs || {};
+    var fcsMs = D.frontierCS();
+    var fcsRows = fcsMs.map(function (m, i) {
+      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) + '</td>' +
+        '<td class="num"><b>' + (m.fci != null ? m.fci.toFixed(1) : "—") + '</b></td>' +
+        '<td class="num">' + (m.fciLow != null && m.fciHigh != null ? m.fciLow.toFixed(1) + " – " + m.fciHigh.toFixed(1) : "—") + '</td>' +
+        '<td class="num">' + (m.passRate != null ? m.passRate.toFixed(1) + "%" : "—") + '</td>' +
+        '<td>' + esc(m.harness || "—") + '</td></tr>';
+    });
+    html += authSectionHtml("FrontierCS 2", "CS 研究型任务 · 仅展示", fcs.officialUrl || fcs.url,
+      '<div class="table-wrap"><table id="authFrontierCSTable" class="data-table"></table></div>',
+      '来源:' + esc(fcs.url || "") + '(官方:' + esc(fcs.officialUrl || "") + ') · 更新 ' + esc(fcs.updated || "") +
+      ' · 共 ' + fcsMs.length + ' 个模型' + (fcs.desc ? ' · ' + esc(fcs.desc) : '') +
+      ' 本榜仅展示,不计入综合分与命中数。');
+    // 11g) DesignArena(designarena.ai · 设计作品人工投票 · 仅展示)
+    var da = S.designarena || {};
+    var daMs = D.designArena();
+    var daRows = daMs.map(function (m, i) {
+      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) + '</td>' +
+        '<td class="num"><b>' + (m.elo != null ? m.elo : "—") + '</b></td>' +
+        '<td class="num">' + (m.winRate != null ? m.winRate.toFixed(1) + "%" : "—") + '</td>' +
+        '<td class="num">' + (m.battles != null ? m.battles.toLocaleString() : "—") + '</td></tr>';
+    });
+    html += authSectionHtml("DesignArena", "设计作品人工投票 · 仅展示", da.officialUrl || da.url,
+      '<div class="table-wrap"><table id="authDesignArenaTable" class="data-table"></table></div>',
+      '来源:' + esc(da.url || "") + '(官方:' + esc(da.officialUrl || "") + ') · 共 ' + daMs.length + ' 个模型' +
+      (da.desc ? ' · ' + esc(da.desc) : '') +
+      ' Elo 越高越好(1200 起),battles 为对战场次。本榜仅展示,不计入综合分与命中数。');
+    // 11h) FrontierRSI v1.1(frontier-rsi.org · 模型自我改进 · 仅展示)
+    var frsi = S.frontierrsi || {};
+    var frsiMs = D.frontierRSI();
+    var frsiRows = frsiMs.map(function (m, i) {
+      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) + '</td>' +
+        '<td class="num"><b>' + (m.score != null ? m.score.toFixed(1) + "%" : "—") + '</b></td>' +
+        '<td class="num">' + (m.tasks != null ? m.tasks : "—") + '</td>' +
+        '<td>' + esc(m.harness || "—") + '</td></tr>';
+    });
+    html += authSectionHtml("FrontierRSI v1.1", "模型自我改进 · 仅展示", frsi.officialUrl || frsi.url,
+      '<div class="table-wrap"><table id="authFrontierRSITable" class="data-table"></table></div>',
+      '来源:' + esc(frsi.url || "") + '(官方:' + esc(frsi.officialUrl || "") + ') · 共 ' + frsiMs.length + ' 个模型' +
+      (frsi.desc ? ' · ' + esc(frsi.desc) : '') +
+      ' 分数为跨任务 reward 均值的百分比,越高越好。本榜仅展示,不计入综合分与命中数。');
     // 12) CursorBench(Cursor 官方 · 编码 Agent 实测)
     var cb = S.cursorbench || {};
     var cbMs = D.cursorbench();
@@ -2877,6 +3015,36 @@
     authDeferTable("authNl2repoTable", ["#", "模型", "厂商", "Score", "参数量", "上下文", "API 价格"], n2Rows, ["", "", "", "num", "num", "num", "num"]);
     authDeferTable("authProgrambenchTable", ["#", "模型", "Agent", "Almost (≥95%)"], pbRows, ["", "", "", "num bv bv-programbench"]);
     authDeferTable("authCodeMigrationTable", ["#", "模型", "准确率", "成本/测试", "耗时/测试"], cmRows, ["", "", "num bv bv-valscodemigration", "num", "num"]);
+    authDeferTable("authValsVibeCodeTable", ["#", "模型", "准确率", "成本/测试", "耗时/测试", "Harness"], vvcRows, ["", "", "num bv bv-valsvibecode", "num", "num", ""]);
+    // 11d) Vals 系 5 张榜:统一填充(分数 + 每测试成本 + 每测试耗时)
+    valsBoards.forEach(function (b) {
+      var bRows = b.get().map(function (m, i) {
+        return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) + '</td>' +
+          '<td class="num">' + (m.accuracy != null ? m.accuracy + '%' : "—") + '</td>' +
+          '<td class="num">' + fmtUsd(m.costPerTest) + '</td>' +
+          '<td class="num">' + (m.latencyS != null ? fmtDur(m.latencyS * 1000) : "—") + '</td></tr>';
+      });
+      authDeferTable(b.id, ["#", "模型", "分数", "成本/测试", "耗时/测试"], bRows, ["", "", "num", "num", "num"]);
+    });
+    // 11e) Posttrain Bench:主榜懒填;基线与未后训练基座在折叠区,展开时才填
+    authDeferTable("authPosttrainbenchTable", ["#", "Agent", "Avg", "Qwen3-1.7B", "Qwen3-4B", "SmolLM3-3B", "Gemma-3-4B"], ptRows, ["", "", "num", "num", "num", "num", "num"]);
+    if (ptBaseRows.length) {
+      var ptDetails = document.getElementById("authPosttrainbenchBaseDetails");
+      if (ptDetails) {
+        var ptFilled = false;
+        ptDetails.addEventListener("toggle", function () {
+          if (!ptDetails.open || ptFilled) return;
+          ptFilled = true;
+          fillTable("authPosttrainbenchBaseTable", ["基线", "Avg", "Qwen3-1.7B", "Qwen3-4B", "SmolLM3-3B", "Gemma-3-4B"], ptBaseRows, ["", "num", "num", "num", "num", "num"]);
+        });
+      }
+    }
+    // 11f) FrontierCS 2:主榜懒填(FCI + 90% 区间 + 通过率)
+    authDeferTable("authFrontierCSTable", ["#", "模型", "FCI", "90% 区间", "Pass Rate", "Harness"], fcsRows, ["", "", "num", "num", "num", ""]);
+    // 11g) DesignArena:主榜懒填(Elo + 胜率 + 对战场次)
+    authDeferTable("authDesignArenaTable", ["#", "模型", "Elo", "胜率", "对战场次"], daRows, ["", "", "num", "num", "num"]);
+    // 11h) FrontierRSI:主榜懒填(总分 + 任务数 + Harness)
+    authDeferTable("authFrontierRSITable", ["#", "模型", "总分", "任务数", "Harness"], frsiRows, ["", "", "num", "num", ""]);
     authDeferTable("authCursorbenchTable", ["#", "模型", "档位", "CursorBench " + (cb.version || ""), "成本/任务", "Tokens/任务", "步数/任务"], cbRows, ["", "", "", "num bv bv-cursorbench", "num", "num", "num"]);
     // CursorBench 档位明细(52 条 model×档位):折叠区内展示,同样懒填表
     var cbCfgMs = D.cursorbenchConfigs();
@@ -2905,9 +3073,11 @@
     var authRefAt = maxRefreshedAt();
     document.getElementById("authDesc").innerHTML = paraHtml(
       "以下权威基准数据按渠道优先级合并:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像,低层级仅补缺不覆盖;AI Release Tracker 聚合页(T3)亦按此只补各基准缺失模型。其中 DeepSWE、Terminal-Bench(4.0/3.0/2.1,单章节内可切换版本查看,默认 4.0)、HLE-Diamond、GPQA Diamond 与 ModelDial 雷达计入总览综合分与命中数" +
-      "(TB 优先以最高版本为代表,其中 2.1 为厂商发布/归一化自报分口径;HLE-Diamond 为 1000 题子集、GPQA Diamond 为研究生级科学问答但自 2026-12-02 起不计入综合分、仅本页展示;ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD)为展示型参考数据;NL2Repo-Bench 自 2026-09-19 起由计入改为仅展示。" +
-      "各基准由本站每天 4 次自动抓取合并,当前快照刷新于 " +
-      (authRefAt || "—") + "(北京时间);某基准源站未发布新数据时,数字保持不变。") +
+      "(TB 优先以最高版本为代表,其中 2.1 为厂商发布/归一化自报分口径;HLE-Diamond 为 1000 题子集、GPQA Diamond 为研究生级科学问答但自 2026-12-02 起不计入综合分、仅本页展示;ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD)为展示型参考数据;NL2Repo-Bench 自 2026-09-19 起由计入改为仅展示。" +
+      "各基准由本站自动抓取合并(计划每 2 小时一次,GitHub 定时任务在高峰期可能延迟),当前快照刷新于 " +
+      (authRefAt || "—") + "(北京时间)" +
+      (function () { var h = refreshedAgeHours(); return h != null ? ",距今 " + ageLabel(h) : ""; })() +
+      ";某基准源站未发布新数据时,数字保持不变。") +
       authStatusNote();
     authRendered = true; // 标记已渲染,后续切页仅复用(不再重建 DOM / 重init 图表)
   }
@@ -3785,7 +3955,7 @@
     }
     var hint = document.getElementById("clHint");
     if (hint) {
-      hint.textContent = "每个工具显示最近 2 条更新 · 每天 4 次刷新" +
+      hint.textContent = "每个工具显示最近 2 条更新 · 每 2 小时刷新" +
         (days > 0 ? " · 早于最近 " + days + " 天的条目标注「超出窗口」" : " · 当前不限时间") +
         (badCount ? " · 异常源 " + badCount + " 个(沿用上次数据并标注)" : "");
     }
@@ -4196,13 +4366,23 @@
     frontierswe: { src: "data/frontierswe.js?v=20261110a", global: "FRONTIERSWE" },
     automationbench: { src: "data/automationbench.js?v=20261116b", global: "AUTOMATIONBENCH" },
     vals_codemigration: { src: "data/vals_codemigration.js?v=20261020a", global: "VALSCODEMIGRATION" },
+    vals_vibe_code: { src: "data/vals_vibe_code.js?v=20261204a", global: "VALSVIBECODE" },
+    vals_index: { src: "data/vals_index.js?v=20261204a", global: "VALSINDEX" },
+    vals_finance_agent: { src: "data/vals_finance_agent.js?v=20261204a", global: "VALSFINANCEAGENT" },
+    vals_finance_index: { src: "data/vals_finance_index.js?v=20261204a", global: "VALSFINANCEINDEX" },
+    vals_emb: { src: "data/vals_emb.js?v=20261204a", global: "VALSEMB" },
+    vals_tax_agent: { src: "data/vals_tax_agent.js?v=20261204a", global: "VALSTAXAGENT" },
+    posttrainbench: { src: "data/posttrainbench.js?v=20261204a", global: "POSTTRAINBENCH" },
+    frontiercs: { src: "data/frontiercs.js?v=20261204a", global: "FRONTIERCS" },
+    designarena: { src: "data/designarena.js?v=20261204a", global: "DESIGNARENA" },
+    frontierrsi: { src: "data/frontierrsi.js?v=20261204a", global: "FRONTIERRSI" },
     aa_coding_agents: { src: "data/aa_coding_agents.js?v=20261027a", global: "AACODING" },
     codingplan: { src: "data/codingplan.js?v=20261116a", global: "CODINGPLAN" },
     modeldialSubs: { src: "data/modeldial-subs.js?v=20261116c", global: "MODELDIAL_SUBS" }
   };
   // 各标签页渲染前必须就绪的数据
   var TAB_DATA = {
-    authority: ["tbscience", "osworld", "lastexam", "lastexamV10", "automationbench", "arcagi3", "benchcad", "apex", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontiercodeV11", "frontierswe", "vals_codemigration", "aa_coding_agents", "arc_agi_2", "frontiermath_v2", "critpt", "bench_catalog"],
+    authority: ["tbscience", "osworld", "lastexam", "lastexamV10", "automationbench", "arcagi3", "benchcad", "apex", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontiercodeV11", "frontierswe", "vals_codemigration", "vals_vibe_code", "vals_index", "vals_finance_agent", "vals_finance_index", "vals_emb", "vals_tax_agent", "posttrainbench", "frontiercs", "designarena", "frontierrsi", "aa_coding_agents", "arc_agi_2", "frontiermath_v2", "critpt", "bench_catalog"],
     plans: ["codingplan", "modeldialSubs"]
   };
 
@@ -4217,13 +4397,14 @@
     "arenaofbias", "tbench", "tbench_v3", "tbench_v2", "hle_diamond", "gpqa_diamond", "modeldial", "modeldialSubs",
     "releases", "aicodingdaily", "octathlon", "seen", "news"
   ];
-  // 总览已把矩阵的 DeepSWE 列换成 FrontierCode,这两个源在总览只被权威页使用,不进第二批注入
-  var PAGE_SKIP = { overview: ["deepswe", "deepswe_v10"] };
+  // 总览已把矩阵的 DeepSWE 列换成 FrontierCode;DeepSWE 两版与 GPQA Diamond 在总览不展示,
+  // 只在权威页使用,故既不进第二批注入也不额外加载
+  var PAGE_SKIP = { overview: ["deepswe", "deepswe_v10", "gpqa_diamond"] };
   var PAGE_EAGER = {
     // 总览:新闻 + 基准速览(benchSummary 读 10 个榜)+ 矩阵。矩阵要 pricing/hle/deepswe_v10 三列,
     // 但那三列只在矩阵里用,矩阵本身在首屏之下且是懒渲染,故一并留到第二批。
     overview: ["frontiercode", "frontiercodeV11", "llm2014", "arena_webdev", "arena_agent", "arenaofbias", "tbench",
-      "tbench_v3", "tbench_v2", "hle_diamond", "gpqa_diamond", "modeldial", "releases", "aicodingdaily", "octathlon", "seen", "news"],
+      "tbench_v3", "tbench_v2", "hle_diamond", "modeldial", "releases", "aicodingdaily", "octathlon", "seen", "news"],
     llm2014: ["llm2014", "seen"],
     modeldial: ["modeldial", "seen"],
     arenaofbias: ["arenaofbias", "seen"],
@@ -4782,8 +4963,16 @@
       fillLlmMonthSelect();
       // 刷新时间节点:取各源 refreshedAt 最新值;旧数据缺字段时不显示
       var refreshedAt = maxRefreshedAt();
+      var ageH = refreshedAgeHours();
       document.getElementById("topMeta").textContent = "快照数据 · FrontierCode " + (D.src.frontiercode ? D.src.frontiercode.updated : "") + " / llm2014 " + (D.src.llm ? D.src.llm.updated : state.llmMonth)
-        + (refreshedAt ? " · 刷新于 " + refreshedAt + "(北京时间)" : "");
+        + (refreshedAt ? " · 刷新于 " + refreshedAt + "(北京时间)" : "")
+        + (ageH != null ? " · 距今 " + ageLabel(ageH) : "");
+      // 首屏仪表框第三格显示真实数据年龄;超过 24 小时标色提示(快照可能滞后,不是实时数据)
+      var ageEl = document.getElementById("snapAge");
+      if (ageEl) {
+        ageEl.textContent = ageLabel(ageH);
+        if (ageH != null && ageH >= 24) ageEl.classList.add("is-stale");
+      }
       // 使用双 rAF:先让浏览器绘制 loading 指示器,再在下一帧执行渲染并移除指示器
       requestAnimationFrame(function () {
         requestAnimationFrame(function () {

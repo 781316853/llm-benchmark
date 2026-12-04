@@ -387,10 +387,80 @@ module.exports = {
       // 单请求即得全表。多数条目跑在 OpenHands harness,源站另含少量 Claude Code / Codex / Factory /
       // Cursor CLI 等 harness 条目,逐行记录于 harness 字段。
       // 渠道:该榜即 Vals AI 自建自测的官方榜(T1),无更高优先级渠道可合并。
-      // 用途:保留抓取;不在总览矩阵/计分组中展示(VCB-1-100 已于 2026-11-09 整体下线)。
+      // 用途:仅「权威基准测试」页展示,不计入综合分与命中数(VCB-1-100 已于 2026-11-09 整体下线)。
       url: "https://www.vals.ai/benchmarks/vibe-code",
       host: "www.vals.ai", src: "official",
       officialUrl: "https://www.vals.ai/benchmarks/vibe-code"
+    },
+    vals_index: {
+      // Vals Index v2.2(Vals AI):金融 / 编码 / 法律 / 税务四类 Agent 任务按行业占美国 GDP 权重
+      // 合成的单一经济影响分;页面同为 Astro 服务端渲染 benchmarkView(metadata.benchmark_id=vals_index)。
+      // 渠道:Vals AI 自建自测的官方榜(T1)。用途:仅「权威基准测试」页展示,不计入综合分与命中数。
+      url: "https://www.vals.ai/benchmarks/vals_index",
+      host: "www.vals.ai", src: "official",
+      officialUrl: "https://www.vals.ai/benchmarks/vals_index"
+    },
+    vals_finance_agent: {
+      // Finance Agent v2.1(Vals AI):核心金融分析师任务(研究、建模、估值)的 Agent 实测;
+      // 源站 benchmark_id=finance_agent_v2_1。渠道:Vals AI 官方榜(T1)。仅展示,不计入综合分与命中数。
+      url: "https://www.vals.ai/benchmarks/fabv2-1",
+      host: "www.vals.ai", src: "official",
+      officialUrl: "https://www.vals.ai/benchmarks/fabv2-1"
+    },
+    vals_finance_index: {
+      // Vals Finance Index(Vals AI):金融各子行业按美国 GDP 权重合成的 Agent 金融能力指数;
+      // 源站 benchmark_id=finance_index。渠道:Vals AI 官方榜(T1)。仅展示,不计入综合分与命中数。
+      url: "https://www.vals.ai/benchmarks/finance_index",
+      host: "www.vals.ai", src: "official",
+      officialUrl: "https://www.vals.ai/benchmarks/finance_index"
+    },
+    vals_emb: {
+      // Excel Modeling Benchmark v1.1(Vals AI):基于 Excel 的财务建模任务 Agent 实测;
+      // 源站 benchmark_id=emb_v1_1。渠道:Vals AI 官方榜(T1)。仅展示,不计入综合分与命中数。
+      url: "https://www.vals.ai/benchmarks/emb-v1-1",
+      host: "www.vals.ai", src: "official",
+      officialUrl: "https://www.vals.ai/benchmarks/emb-v1-1"
+    },
+    vals_tax_agent: {
+      // Tax Agent Bench(Vals AI):研究级美国企业税务问题的 Agent 实测;
+      // 源站 benchmark_id=tax_agent_bench。渠道:Vals AI 官方榜(T1)。仅展示,不计入综合分与命中数。
+      url: "https://www.vals.ai/benchmarks/tax_agent_bench",
+      host: "www.vals.ai", src: "official",
+      officialUrl: "https://www.vals.ai/benchmarks/tax_agent_bench"
+    },
+    posttrainbench: {
+      // Posttrain Bench v1.2(posttrainbench.com):CLI agent 对开源基座做后训练的评测;
+      // 成绩发布为 scores-v1.2.js 的 window.SCORES_DATA_V12(纯 JSON 赋值),
+      // 按 6 个 benchmark 官方权重加权 → 4 个基座平均 = Avg。渠道:官方榜(T1)。
+      // 用途:仅「权威基准测试」页展示,不计入综合分与命中数。
+      url: "https://posttrainbench.com/scores-v1.2.js",
+      host: "posttrainbench.com", src: "official",
+      officialUrl: "https://posttrainbench.com/"
+    },
+    frontiercs: {
+      // FrontierCS 2(frontier-cs.org):CS 研究型任务——论文关键贡献从官方仓库删除,agent 写回,
+      // 隐藏 workload 全指标超过人类参考才算 pass。数据以 JS 对象字面量放在 fcs2-data.js
+      // (MODELS / ECI=FCI / PASS=pass rate),按字面量求值提取。渠道:官方榜(T1)。
+      // 用途:仅「权威基准测试」页展示,不计入综合分与命中数。
+      url: "https://frontier-cs.org/assets/js/fcs2-data.js",
+      host: "frontier-cs.org", src: "official",
+      officialUrl: "https://frontier-cs.org/"
+    },
+    designarena: {
+      // DesignArena(designarena.ai):设计作品人工投票竞技场,Bradley-Terry Elo;
+      // Next.js 服务端渲染的 flight payload 内嵌 seed.boards JSON(转义片段)。
+      // 渠道:官方榜(T1)。用途:仅「权威基准测试」页展示,不计入综合分与命中数。
+      url: "https://www.designarena.ai/leaderboard?board=code&section=overall",
+      host: "www.designarena.ai", src: "official",
+      officialUrl: "https://www.designarena.ai/leaderboard"
+    },
+    frontierrsi: {
+      // FrontierRSI v1.1(frontier-rsi.org):27 个 RSI 任务(预训练/后训练/推理/内核),
+      // agent 实际改进后按 reward 0-1 打分;数据在 data.js 的 window.FRSI。
+      // 渠道:官方榜(T1)。用途:仅「权威基准测试」页展示,不计入综合分与命中数。
+      url: "https://frontier-rsi.org/data.js",
+      host: "frontier-rsi.org", src: "official",
+      officialUrl: "https://frontier-rsi.org/"
     },
     vals_codemigration: {
       // Code Migration(Vals AI):40 个仓库(30 CLI + 10 COBOL)跨语言重写,隐藏测试判定;
@@ -684,7 +754,7 @@ module.exports = {
   // 再把当天早报按 <h2>分类 / <h3><a>条目 / <p>摘要 拆成逐条新闻写入 data/news.js。
   // 原多源(TechCrunch/Verge/HN/极客公园/InfoQ)已整体下线:改由早报单一来源,内容已中文、已分类,无需关键词过滤与翻译。
   news: {
-    retentionDays: 2,        // 保留最近 N 个自然日(含今天;每日更新 4 次)
+    retentionDays: 2,        // 保留最近 N 个自然日(含今天;每 2 小时刷新)
     maxPerDayPerSource: 12,  // 每源每天最多保留条数
     maxPerType: 5,           // 每个新闻类型最多保留条数
     maxTotal: 60,            // 总量上限(兜底;实际受每类型上限约束)

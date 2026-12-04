@@ -181,8 +181,8 @@
         <div class="topbar-meta" id="topMeta">数据为快照,详见各页脚注</div>
         <div class="topbar-facts">
           <div><b>10</b><span>计分基准</span></div>
-          <div><b>21</b><span>权威基准</span></div>
-          <div><b>2h</b><span>刷新间隔</span></div>
+          <div><b>31</b><span>权威基准</span></div>
+          <div><b id="snapAge">—</b><span>数据年龄</span></div>
         </div>
         <p class="oct-panel-foot"><span>BILINGUAL</span><span>SNAPSHOT VIEW</span><span>CROSS-BENCH</span></p>
       </div>
@@ -256,7 +256,7 @@
           <li><b class="note-term">去重</b>同一工具跨版本重复宣布的功能只保留首次;同月多个工具宣布的完全相同功能合并为一条,并列工具与各自来源。</li>
           <li><b class="note-term">时间窗口</b>按工具视图里,近 14 天 / 近 30 天 / 全部只决定「新」的判定,不改变每卡显示条数;早于窗口的条目仍展示,并标注「超出窗口」。</li>
           <li><b class="note-term">翻译</b>英文条目优先由模型批量翻译,额度不足时回落到 MyMemory;尚未译出的条目保留英文并标注「原文」。</li>
-          <li><b class="note-term">刷新与容错</b>每日自动刷新 4 次;某源抓取失败时标「数据滞后」并沿用上一次成功结果。</li>
+          <li><b class="note-term">刷新与容错</b>每 2 小时自动刷新;某源抓取失败时标「数据滞后」并沿用上一次成功结果。</li>
         </ul>
         <details class="notes-more">
           <summary>展开版本筛选与数据来源</summary>

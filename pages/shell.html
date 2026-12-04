@@ -16,14 +16,14 @@
   </script>
   <meta name="theme-color" content="#f2f1f6" />
   <title>大模型编码基准整合门户 · DeepSWE / llm2014 / 权威基准测试</title>
-  <meta name="description" content="聚合 DeepSWE、Terminal-Bench、Code Arena·WebDev、ModelDial、llm2014 等 25 个编码与 Agent 基准,按渠道优先级交叉校验,提供跨基准模型对比、性价比与订阅套餐比价。数据每日自动刷新 4 次。" />
+  <meta name="description" content="聚合 DeepSWE、Terminal-Bench、Code Arena·WebDev、ModelDial、llm2014 等 25 个编码与 Agent 基准,按渠道优先级交叉校验,提供跨基准模型对比、性价比与订阅套餐比价。数据每 2 小时自动刷新。" />
   <meta name="author" content="LLM Benchmark Index" />
   <link rel="canonical" href="https://781316853.github.io/llm-benchmark/" />
   <!-- 分享卡片:X / 微信 / Discord / Slack 取 OG,X 取 twitter:*;og:image 为 1200×630 封面 -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="大模型编码基准整合门户" />
   <meta property="og:title" content="大模型编码基准整合门户 · 跨基准模型对比" />
-  <meta property="og:description" content="25 个编码与 Agent 基准的跨榜对比、综合分与性价比,数据每日自动刷新。" />
+  <meta property="og:description" content="25 个编码与 Agent 基准的跨榜对比、综合分与性价比,数据每 2 小时自动刷新。" />
   <meta property="og:url" content="https://781316853.github.io/llm-benchmark/" />
   <meta property="og:image" content="https://781316853.github.io/llm-benchmark/assets/og-cover.jpg?v=20261112" />
   <meta property="og:image:width" content="1200" />
@@ -31,7 +31,7 @@
   <meta property="og:locale" content="zh_CN" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="大模型编码基准整合门户 · 跨基准模型对比" />
-  <meta name="twitter:description" content="25 个编码与 Agent 基准的跨榜对比、综合分与性价比,数据每日自动刷新。" />
+  <meta name="twitter:description" content="25 个编码与 Agent 基准的跨榜对比、综合分与性价比,数据每 2 小时自动刷新。" />
   <meta name="twitter:image" content="https://781316853.github.io/llm-benchmark/assets/og-cover.jpg?v=20261112" />
   <!-- 访问统计:Cloudflare Web Analytics(无 Cookie、不采集个人数据,无需同意弹窗)。
        在 Cloudflare 控制台 Web Analytics 添加站点后拿到的 token 填进下面引号即可生效;
@@ -181,8 +181,8 @@
         <div class="topbar-meta" id="topMeta">数据为快照,详见各页脚注</div>
         <div class="topbar-facts">
           <div><b>10</b><span>计分基准</span></div>
-          <div><b>21</b><span>权威基准</span></div>
-          <div><b>2h</b><span>刷新间隔</span></div>
+          <div><b>31</b><span>权威基准</span></div>
+          <div><b id="snapAge">—</b><span>数据年龄</span></div>
         </div>
         <p class="oct-panel-foot"><span>BILINGUAL</span><span>SNAPSHOT VIEW</span><span>CROSS-BENCH</span></p>
       </div>
@@ -227,7 +227,7 @@
       <div class="overview-top">
         <!-- AI 热点总结:每日抓取,垂直滚动展示(置顶显示) -->
         <section class="news-section">
-          <h2 class="section-title"><span class="title-index">01</span>AI 热点总结 <span class="hint" id="newsHint">每日更新 4 次 · 仅保留最近 2 天 · 支持滚动查看</span></h2>
+          <h2 class="section-title"><span class="title-index">01</span>AI 热点总结 <span class="hint" id="newsHint">每 2 小时更新 · 仅保留最近 2 天 · 支持滚动查看</span></h2>
           <div class="news-ticker" id="newsTicker">
             <div class="news-ticker-inner" id="newsTickerInner"></div>
           </div>
@@ -276,7 +276,7 @@
           <ul>
             <li><b class="note-term">梯队</b>按可见序金字塔分 12 档(S+ 至 E),高档少、低档多,边界随数据浮动;悬停徽标看精确综合分,默认直接显示,取消勾选「显示综合分」后仅保留梯队。</li>
             <li><b class="note-term">综合分</b>各榜原生分先做榜内稳健标准化(z 值,截断 ±3),再按权重归一为 50 + 15 × 加权 z。50 为全池中位,是相对分,不可跨日比较;缺测榜权重自动回流,不奖不罚。</li>
-            <li><b class="note-term">命中</b>9 个计分基准组中进入榜单的数量:FrontierCode / llm2014 / Code Arena·WebDev / Agent Arena / Terminal-Bench(4.0·3.0·2.1) / HLE-Diamond / ModelDial / AI Coding Daily / AI 十项全能。亿模亿样与 GPQA Diamond 仅独立展示,不计命中。</li>
+            <li><b class="note-term">命中</b>9 个计分基准组中进入榜单的数量:FrontierCode / llm2014 / Code Arena·WebDev / Agent Arena / Terminal-Bench(4.0·3.0·2.1) / HLE-Diamond / ModelDial / AI Coding Daily / AI 十项全能。亿模亿样仅独立展示,不计命中。</li>
             <li><b class="note-term">排序</b>综合分相差不到 1.5 分视为同档;同档依次按共榜支配 → 综合分 → 命中数 → 共榜净胜排列(分数优先,覆盖数只作同分次序)。</li>
             <li><b class="note-term">榜内名次</b>「第三方实测」组各列数值前的 #N 为该模型在对应榜单中的实际序号(取源站榜单名次;WebDev 按 Elo 降序计名次、同分并列),悬浮名次可见榜内上榜条目总数。</li>
             <li><b class="note-term">性价比</b>综合分 ÷ 每百万 token 综合成本(95% 缓存输入 + 4.5% 输入 + 0.5% 输出,价格优先取自 codingplan.fyi,排名模型缺价由 models.dev 补齐);仅对命中 ≥4 榜的排名模型计算。</li>
@@ -285,8 +285,8 @@
           <details class="notes-more">
             <summary>展开详细口径与数据来源</summary>
             <ul>
-              <li><b class="note-term">权重</b>九个计分组<b>等权</b>:FrontierCode / Code Arena·WebDev / Terminal-Bench 4.0·3.0·2.1 / ModelDial / llm2014 / AI Coding Daily / AI 十项全能 / Agent Arena / HLE-Diamond 各 <b>11.1%</b>(在场 N 组各 1/N,按在场榜归一;缺测权重回流)。亿模亿样与 GPQA Diamond 不计分。</li>
-              <li><b class="note-term">各榜口径</b>FrontierCode 取原始分(2.0 主榜优先,2.0 未收录的模型回退 1.1;两版任务集不同,综合分按版本内归一定标);Code Arena·WebDev 取原始 Elo;Agent Arena 为相对 Arena 基线的净提升 %(可为负,IPS/因果追踪口径);Terminal-Bench 取 4.0/3.0/2.1 最高版本,3.0/2.1 按共有模型折算 4.0 等效分(2.1 的 88 分约等于 4.0 的 26 分);ModelDial 为五轴 20/25/35/10/10 加权;llm2014 为等级映射 0-100;AI Coding Daily 为四轴总分 0-70;AI 十项全能为 13 题按 10 类各 10% 加权的总分 0-100;HLE-Diamond 为单列显示(1000 题子集,无工具 high reasoning);GPQA Diamond 自 2026-12-02 起不再进入矩阵与综合分,仅在「权威基准测试」页展示。</li>
+              <li><b class="note-term">权重</b>九个计分组<b>等权</b>:FrontierCode / Code Arena·WebDev / Terminal-Bench 4.0·3.0·2.1 / ModelDial / llm2014 / AI Coding Daily / AI 十项全能 / Agent Arena / HLE-Diamond 各 <b>11.1%</b>(在场 N 组各 1/N,按在场榜归一;缺测权重回流)。亿模亿样不计分。</li>
+              <li><b class="note-term">各榜口径</b>FrontierCode 取原始分(2.0 主榜优先,2.0 未收录的模型回退 1.1;两版任务集不同,综合分按版本内归一定标);Code Arena·WebDev 取原始 Elo;Agent Arena 为相对 Arena 基线的净提升 %(可为负,IPS/因果追踪口径);Terminal-Bench 取 4.0/3.0/2.1 最高版本,3.0/2.1 按共有模型折算 4.0 等效分(2.1 的 88 分约等于 4.0 的 26 分);ModelDial 为五轴 20/25/35/10/10 加权;llm2014 为等级映射 0-100;AI Coding Daily 为四轴总分 0-70;AI 十项全能为 13 题按 10 类各 10% 加权的总分 0-100;HLE-Diamond 为单列显示(1000 题子集,无工具 high reasoning)。</li>
               <li><b class="note-term">梯队分配</b>12 级按 1 / 3 / 5 / 7 / 9 / 11 / 13 / 15 / 17 / 19 / 21 / 剩余 的金字塔权重依次分配。</li>
               <li><b class="note-term">性价比换算</b>每百万 token 成本按量 = 95% 缓存输入 + 4.5% 未缓存输入 + 0.5% 输出 折算,美元按 6.8 折合人民币(models.dev 补齐价同汇率折算);订阅 = 月费 ≥ ¥50 的套餐月费 ÷ 95% 缓存档月额度,数据合并套餐对比页 codingplan 与 ModelDial,并按厂商优先平台选择;指数与综合分同源,不可跨日/跨快照比较。</li>
               <li><b class="note-term">数据来源</b>按 官方实测 &gt; 厂商发布 &gt; 第三方聚合 的优先级合并,低层级只补缺;数据为快照,仅用于学习与对比展示,不代表绝对评价。</li>
@@ -493,11 +493,11 @@
       </section>
     </section>
 
-    <!-- 7) 权威基准测试(21 大权威基准;DeepSWE / Terminal-Bench 4.0/3.0/2.1 合并计入总览) -->
+    <!-- 7) 权威基准测试(31 大权威基准;DeepSWE / Terminal-Bench 4.0/3.0/2.1 合并计入总览) -->
     <section class="page" id="page-authority">
       <div class="page-head">
         <p class="page-kicker">Reference Benchmarks</p>
-        <div class="page-head-row"><h2>权威基准测试 <span class="tag">21 大权威基准</span></h2></div>
+        <div class="page-head-row"><h2>权威基准测试 <span class="tag">31 大权威基准</span></h2></div>
         <p id="authDesc" class="page-desc"></p>
       </div>
       <!-- 左侧大纲预览:桌面端粘性吸附,滚动时高亮当前基准章节;点击可快速跳转;窄屏自动收为顶部横向胶囊条 -->
@@ -582,7 +582,7 @@
           <li><b class="note-term">去重</b>同一工具跨版本重复宣布的功能只保留首次;同月多个工具宣布的完全相同功能合并为一条,并列工具与各自来源。</li>
           <li><b class="note-term">时间窗口</b>按工具视图里,近 14 天 / 近 30 天 / 全部只决定「新」的判定,不改变每卡显示条数;早于窗口的条目仍展示,并标注「超出窗口」。</li>
           <li><b class="note-term">翻译</b>英文条目优先由模型批量翻译,额度不足时回落到 MyMemory;尚未译出的条目保留英文并标注「原文」。</li>
-          <li><b class="note-term">刷新与容错</b>每日自动刷新 4 次;某源抓取失败时标「数据滞后」并沿用上一次成功结果。</li>
+          <li><b class="note-term">刷新与容错</b>每 2 小时自动刷新;某源抓取失败时标「数据滞后」并沿用上一次成功结果。</li>
         </ul>
         <details class="notes-more">
           <summary>展开版本筛选与数据来源</summary>

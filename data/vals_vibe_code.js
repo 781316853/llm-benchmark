@@ -2,7 +2,7 @@
 // 来源:https://www.vals.ai/benchmarks/vibe-code
 // 字段:models[]=模型级主榜(按 accuracy 降序);accuracy=准确率(%);costPerTest=每测试平均成本($);
 //      latencyS=每测试平均耗时(秒);harness=实测所用 harness(源站以 OpenHands/Claude Code/Factory/Codex/Cursor CLI/Grok Build/Devin CLI 为主)
-// 用途:保留抓取;不在总览矩阵/计分组中展示(VCB-1-100 已于 2026-11-09 整体下线),前端不加载。
+// 用途:「权威基准测试」页展示;仅展示,不计入综合分与命中数(逐行记录 harness,跨 harness 分数不可直接比较)。
 window.VALSVIBECODE = {
   'source': 'Vibe Code Bench v1.1',
   'url': 'https://www.vals.ai/benchmarks/vibe-code',

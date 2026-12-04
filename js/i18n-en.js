@@ -62,6 +62,7 @@
 
   var RULES = [
     // ===== 页头快照 =====
+    ["^快照数据 · (.+) · 刷新于 (.+)\\(北京时间\\) · 距今 (.+)$", "Snapshot · $1 · refreshed $2 (Beijing time) · $3 old"],
     ["^快照数据 · (.+) · 刷新于 (.+)\\(北京时间\\)$", "Snapshot · $1 · refreshed $2 (Beijing time)"],
 
     // ===== 总览矩阵提示 =====
@@ -73,26 +74,26 @@
       "Source snapshot ends $1; this model is not listed yet"],
 
     // ===== 总览:矩阵行数提示(app.js 拼装,数字随筛选变化) =====
-    ["^当前显示排名前 (\\d+) 的模型,以及 (\\d+) 个跻身前 30 区间的「参考」模型\\(命中 (\\d+) 榜,不计算综合分、不排名\\)。\\s*其余参考模型与命中 2 榜的模型,勾选「显示全部模型」查看;仅命中 1 榜的模型可用搜索查找。(?:\\s*当前高亮 (\\d+) 个国产模型。)?\\s*Terminal-Bench 三版合并计分;ModelDial、AI Coding Daily、AI 十项全能 为第三方实测;Agent Arena 为 LMArena 真实智能体会话净提升;HLE-Diamond 计入综合分与命中数;GPQA Diamond 自 2026-12-02 起不计分\\(仅本页展示\\);亿模亿样仅独立展示,不计分;其余权威基准仅参考。\\s*订阅成本仅计入月费 ≥ ¥50 的套餐,数据合并套餐对比页的 codingplan 与 ModelDial;Google 优先 Google/Antigravity,Claude 优先官方订阅,千问优先 Qoder/阿里云,腾讯优先 WorkBuddy/腾讯云,zAI 优先智谱/GLM,xAI 优先 Grok/X Subscription;DeepSeek 优先官方价折扣前三平台,Meta 优先高额度平台。$",
+    ["^当前显示排名前 (\\d+) 的模型,以及 (\\d+) 个跻身前 30 区间的「参考」模型\\(命中 (\\d+) 榜,不计算综合分、不排名\\)。\\s*其余参考模型与命中 2 榜的模型,勾选「显示全部模型」查看;仅命中 1 榜的模型可用搜索查找。(?:\\s*当前高亮 (\\d+) 个国产模型。)?\\s*Terminal-Bench 三版合并计分;ModelDial、AI Coding Daily、AI 十项全能 为第三方实测;Agent Arena 为 LMArena 真实智能体会话净提升;HLE-Diamond 计入综合分与命中数;亿模亿样仅独立展示,不计分;其余权威基准仅参考。\\s*订阅成本仅计入月费 ≥ ¥50 的套餐,数据合并套餐对比页的 codingplan 与 ModelDial;Google 优先 Google/Antigravity,Claude 优先官方订阅,千问优先 Qoder/阿里云,腾讯优先 WorkBuddy/腾讯云,zAI 优先智谱/GLM,xAI 优先 Grok/X Subscription;DeepSeek 优先官方价折扣前三平台,Meta 优先高额度平台。$",
       function (m, ranked, ref, refHits, dom) {
         return "Showing the top " + ranked + " models plus " + ref + " “reference” " +
           (ref === "1" ? "model" : "models") + " inside the top-30 band (" + refHits + " boards, no composite, unranked). " +
           "Other reference models and models covering 2 boards are behind “Show all models”; 1-board models are search-only. " +
           (dom ? dom + " Chinese models highlighted. " : "") +
           "Terminal-Bench 4.0/3.0/2.1 score as one board; ModelDial, AI Coding Daily and AI Decathlon are third-party tests; " +
-          "Agent Arena is net gain on LMArena real agent sessions; HLE-Diamond and GPQA Diamond count toward the composite and coverage. " +
+          "Agent Arena is net gain on LMArena real agent sessions; HLE-Diamond counts toward the composite and coverage. " +
           "Arena of Bias is reference-only and no longer scores. Subscription costs include only plans priced at ¥50/month or more, merging codingplan and ModelDial, with vendor-preferred platforms for Google, Claude, Qwen, Tencent, zAI and xAI; DeepSeek prefers the three lowest-discount platforms; Meta prefers the highest-quota platforms.";
       }],
-    ["^当前显示全部 (\\d+) 个命中≥2榜的模型:排名 (\\d+) · 参考 (\\d+)。\\s*命中 ≤(\\d+) 榜的模型不计算综合分、不参与排名;仅命中 1 榜的模型不在此视图,可用搜索查找。(?:\\s*当前高亮 (\\d+) 个国产模型。)?\\s*Terminal-Bench 三版合并计分;ModelDial、AI Coding Daily、AI 十项全能 为第三方实测;Agent Arena 为 LMArena 真实智能体会话净提升;HLE-Diamond 计入综合分与命中数;GPQA Diamond 自 2026-12-02 起不计分\\(仅本页展示\\);亿模亿样仅独立展示,不计分;其余权威基准仅参考。\\s*订阅成本仅计入月费 ≥ ¥50 的套餐,数据合并套餐对比页的 codingplan 与 ModelDial;Google 优先 Google/Antigravity,Claude 优先官方订阅,千问优先 Qoder/阿里云,腾讯优先 WorkBuddy/腾讯云,zAI 优先智谱/GLM,xAI 优先 Grok/X Subscription;DeepSeek 优先官方价折扣前三平台,Meta 优先高额度平台。$",
+    ["^当前显示全部 (\\d+) 个命中≥2榜的模型:排名 (\\d+) · 参考 (\\d+)。\\s*命中 ≤(\\d+) 榜的模型不计算综合分、不参与排名;仅命中 1 榜的模型不在此视图,可用搜索查找。(?:\\s*当前高亮 (\\d+) 个国产模型。)?\\s*Terminal-Bench 三版合并计分;ModelDial、AI Coding Daily、AI 十项全能 为第三方实测;Agent Arena 为 LMArena 真实智能体会话净提升;HLE-Diamond 计入综合分与命中数;亿模亿样仅独立展示,不计分;其余权威基准仅参考。\\s*订阅成本仅计入月费 ≥ ¥50 的套餐,数据合并套餐对比页的 codingplan 与 ModelDial;Google 优先 Google/Antigravity,Claude 优先官方订阅,千问优先 Qoder/阿里云,腾讯优先 WorkBuddy/腾讯云,zAI 优先智谱/GLM,xAI 优先 Grok/X Subscription;DeepSeek 优先官方价折扣前三平台,Meta 优先高额度平台。$",
       function (m, total, ranked, ref, refFloor, dom) {
         return "Showing all " + total + " models covering at least 2 boards: ranked " + ranked + " · reference " + ref + ". " +
           "Models covering ≤" + refFloor + " boards get no composite and no rank; 1-board models are search-only. " +
           (dom ? dom + " Chinese models highlighted. " : "") +
           "Terminal-Bench 4.0/3.0/2.1 score as one board; ModelDial, AI Coding Daily and AI Decathlon are third-party tests; " +
-          "Agent Arena is net gain on LMArena real agent sessions; HLE-Diamond and GPQA Diamond count toward the composite and coverage. " +
+          "Agent Arena is net gain on LMArena real agent sessions; HLE-Diamond counts toward the composite and coverage. " +
           "Arena of Bias is reference-only and no longer scores. Subscription costs include only plans priced at ¥50/month or more, merging codingplan and ModelDial, with vendor-preferred platforms for Google, Claude, Qwen, Tencent, zAI and xAI; DeepSeek prefers the three lowest-discount platforms; Meta prefers the highest-quota platforms.";
       }],
-    ["^搜索「(.+?)」在全部 ([\\d,]+) 个有成绩的模型中命中 ([\\d,]+) 个(?::排名 ([\\d,]+) · 参考 ([\\d,]+) · 单榜 ([\\d,]+)。|。)\\s*搜索不套用默认视图的前 30 / 参考区间截断,含「参考」与「仅单榜」行;清空搜索框或按 Esc 返回当前视图。(?:\\s*当前高亮 (\\d+) 个国产模型。)?(?:\\s*Terminal-Bench 三版合并计分;ModelDial、AI Coding Daily、AI 十项全能 为第三方实测;Agent Arena 为 LMArena 真实智能体会话净提升;HLE-Diamond 计入综合分与命中数;GPQA Diamond 自 2026-12-02 起不计分\\(仅本页展示\\);亿模亿样仅独立展示,不计分;其余权威基准仅参考。\\s*订阅成本仅计入月费 ≥ ¥50 的套餐,数据合并套餐对比页的 codingplan 与 ModelDial;Google 优先 Google/Antigravity,Claude 优先官方订阅,千问优先 Qoder/阿里云,腾讯优先 WorkBuddy/腾讯云,zAI 优先智谱/GLM,xAI 优先 Grok/X Subscription;DeepSeek 优先官方价折扣前三平台,Meta 优先高额度平台。)?$",
+    ["^搜索「(.+?)」在全部 ([\\d,]+) 个有成绩的模型中命中 ([\\d,]+) 个(?::排名 ([\\d,]+) · 参考 ([\\d,]+) · 单榜 ([\\d,]+)。|。)\\s*搜索不套用默认视图的前 30 / 参考区间截断,含「参考」与「仅单榜」行;清空搜索框或按 Esc 返回当前视图。(?:\\s*当前高亮 (\\d+) 个国产模型。)?(?:\\s*Terminal-Bench 三版合并计分;ModelDial、AI Coding Daily、AI 十项全能 为第三方实测;Agent Arena 为 LMArena 真实智能体会话净提升;HLE-Diamond 计入综合分与命中数;亿模亿样仅独立展示,不计分;其余权威基准仅参考。\\s*订阅成本仅计入月费 ≥ ¥50 的套餐,数据合并套餐对比页的 codingplan 与 ModelDial;Google 优先 Google/Antigravity,Claude 优先官方订阅,千问优先 Qoder/阿里云,腾讯优先 WorkBuddy/腾讯云,zAI 优先智谱/GLM,xAI 优先 Grok/X Subscription;DeepSeek 优先官方价折扣前三平台,Meta 优先高额度平台。)?$",
       function (m, query, total, hits, ranked, ref, single, dom) {
         return "“" + query + "” matches " + hits + " of " + total + " scoring models" +
           (ranked ? ": ranked " + ranked + " · reference " + ref + " · single-board " + single + "." : ".") +
@@ -247,6 +248,11 @@
     ["^数据快照 ([\\d\\-]+) · (\\d{4}-\\d{2}-\\d{2})$", "Snapshot $1 · $2"],
 
     // ===== 权威基准页:页头说明与动态快照时间 =====
+    ["^各基准由本站自动抓取合并\\(计划每 2 小时一次,GitHub 定时任务在高峰期可能延迟\\),当前快照刷新于 ([\\d\\- :]+)\\(北京时间\\)(?:,距今 (.+))?;$",
+      function (m, at, age) {
+        return "Each benchmark is collected and merged automatically (every 2 hours planned; GitHub scheduled runs may be delayed at peak hours); the current snapshot was refreshed at " + at + " (Beijing time)" + (age ? ", " + age + " ago" : "") + ";";
+      }],
+    // 旧格式兼容:抓取端尚未写入「距今」时的句子
     ["^各基准由本站每天 4 次自动抓取合并,当前快照刷新于 ([\\d\\- :]+)\\(北京时间\\);$",
       "Each benchmark is collected and merged automatically 4 times a day; the current snapshot was refreshed at $1 (Beijing time);"],
     ["^Terminal-Bench ([\\d.]+) 解决率排行\\(agent×model Top 25\\)$",
@@ -309,6 +315,31 @@
     ["^来源:(https?://\\S+?)\\(Vals AI 官方榜\\)· 版本 ([\\d.]+) · 更新 ([\\d\\-]+) · 共 (\\d+) 个模型 · (\\d+) 个真实仓库\\((\\d+) 个 CLI \\+ (\\d+) 个 COBOL\\)跨语言重写,由隐藏测试判定是否保持行为等价;准确率越高越好。源站未公开 harness 字段。本榜仅展示,不计入综合分与命中数。$",
       function (m, url, ver, upd, models, repos, cli, cobol) {
         return "Source: " + url + " (official Vals AI board) · version " + ver + " · updated " + upd + " · " + models + " models · " + repos + " real repositories (" + cli + " CLI + " + cobol + " COBOL) rewritten across languages, with hidden tests judging whether behaviour stays equivalent; higher accuracy is better. The source does not publish a harness field. Shown for reference only, not counted in the composite or coverage.";
+      }],
+    // Vals 系 5 张榜(2026-12-04 接入):Vals Index / Finance Agent v2.1 / Vals Finance Index / EMB / Tax Agent Bench
+    ["^来源:(https?://\\S+?)\\(Vals AI 官方榜\\)· 版本 ([\\d.]+) · 更新 ([\\d\\-]+) · 共 (\\d+) 个模型( · (.+?))? 分数为源站 accuracy\\(%\\),越高越好;成本为每测试平均成本。本榜仅展示,不计入综合分与命中数。$",
+      function (m, url, ver, upd, models, desc) {
+        return "Source: " + url + " (official Vals AI board) · version " + ver + " · updated " + upd + " · " + models + " models" + (desc ? " · " + desc : "") + ". Score is the board's accuracy (%), higher is better; cost is the average cost per test. Shown for reference only, not counted in the composite or coverage.";
+      }],
+    // Posttrain Bench(2026-12-04 接入)
+    ["^来源:(https?://\\S+?)\\(官方:(https?://\\S+?)\\) · 版本 ([^ ]+) · 更新 ([\\d\\-]+) · 共 (\\d+) 个 agent · (.+?) 本榜仅展示,不计入综合分与命中数。$",
+      function (m, url, official, ver, upd, n, desc) {
+        return "Source: " + url + " (official: " + official + ") · version " + ver + " · updated " + upd + " · " + n + " agents · " + desc + " Shown for reference only, not counted in the composite or coverage.";
+      }],
+    // FrontierCS 2(2026-12-04 接入)
+    ["^来源:(https?://\\S+?)\\(官方:(https?://\\S+?)\\) · 更新 (.+?) · 共 (\\d+) 个模型( · (.+?))? 本榜仅展示,不计入综合分与命中数。$",
+      function (m, url, official, upd, n, desc) {
+        return "Source: " + url + " (official: " + official + ") · updated " + upd + " · " + n + " models" + (desc ? " · " + desc : "") + " Shown for reference only, not counted in the composite or coverage.";
+      }],
+    // DesignArena(2026-12-04 接入)
+    ["^来源:(https?://\\S+?)\\(官方:(https?://\\S+?)\\) · 共 (\\d+) 个模型( · (.+?))? Elo 越高越好\\(1200 起\\),battles 为对战场次。本榜仅展示,不计入综合分与命中数。$",
+      function (m, url, official, n, desc) {
+        return "Source: " + url + " (official: " + official + ") · " + n + " models" + (desc ? " · " + desc : "") + " Higher Elo is better (starting at 1200); battles = number of pairwise votes. Shown for reference only, not counted in the composite or coverage.";
+      }],
+    // FrontierRSI(2026-12-04 接入)
+    ["^来源:(https?://\\S+?)\\(官方:(https?://\\S+?)\\) · 共 (\\d+) 个模型( · (.+?))? 分数为跨任务 reward 均值的百分比,越高越好。本榜仅展示,不计入综合分与命中数。$",
+      function (m, url, official, n, desc) {
+        return "Source: " + url + " (official: " + official + ") · " + n + " models" + (desc ? " · " + desc : "") + " Score is the mean reward across tasks as a percentage; higher is better. Shown for reference only, not counted in the composite or coverage.";
       }],
     ["^来源:(https?://\\S+?)\\(官方:(https?://\\S+?),([^)]+)\\)· 版本 ([\\w. ]+?) · 更新 ([\\d\\-]+) · 共 (\\d+) 个模型 / (\\d+) 条 model×档位配置 · 在 Cursor 自家 agent harness 上评测来自真实 Cursor 会话的「模糊、跨文件」任务\\(([^)]+)\\),agentic grader 判定、允许多种正确答案;.*本榜仅展示,不计入综合分与命中数\\(harness 口径与其他基准不可比\\)。$",
       function (m, url, official, org, ver, upd, models, rows, kinds) {
@@ -417,6 +448,7 @@
       "计分基准": "Scored benchmarks",
       "权威基准": "Reference benchmarks",
       "刷新间隔": "Refresh interval",
+      "数据年龄": "Data age",
       "正在加载数据...": "Loading data…",
       "仅用于学习与对比展示 · 数据版权归原作者 · 各榜单数据以其官方页面为准":
         "For study and comparison only · Data © original authors · Each leaderboard's official page prevails",
@@ -443,12 +475,12 @@
         "Composite ÷ blended cost per million tokens (95% cached input + 4.5% input + 0.5% output; prices taken from codingplan.fyi first, with missing prices for ranked models filled from models.dev). Computed only for ranked models covering at least 4 boards.",
       "绿底为排名模型;灰蓝 +「参考」为命中 2-3 榜,混排展示但不排名;淡灰 +「仅单榜」为命中 1 榜,仅在搜索时出现;NEW 为近 7 天首次上榜;「最佳性价比」只标在排名前 20 的排名行(不含参考/仅单榜)中性价比指数最高者。":
         "Green background = ranked model; blue-grey with “Ref” = covers 2–3 boards, shown inline but not ranked; pale grey with “Single” = covers 1 board, shown only in search; NEW = first appeared within the last 7 days; “Best value” marks the highest value index among the top-20 ranked rows only (reference and single-board rows excluded).",
-      "9 个计分基准组中进入榜单的数量:FrontierCode / llm2014 / Code Arena·WebDev / Agent Arena / Terminal-Bench(4.0·3.0·2.1) / HLE-Diamond / ModelDial / AI Coding Daily / AI 十项全能。亿模亿样与 GPQA Diamond 仅独立展示,不计命中。":
-        "How many of the 9 scored benchmark groups the model appears on: FrontierCode / llm2014 / Code Arena·WebDev / Agent Arena / Terminal-Bench (4.0·3.0·2.1) / HLE-Diamond / ModelDial / AI Coding Daily / AI Decathlon. Arena of Bias and GPQA Diamond are standalone and do not count toward coverage.",
-      "九个计分组等权:FrontierCode / Code Arena·WebDev / Terminal-Bench 4.0·3.0·2.1 / ModelDial / llm2014 / AI Coding Daily / AI 十项全能 / Agent Arena / HLE-Diamond 各 11.1%(在场 N 组各 1/N,按在场榜归一;缺测权重回流)。亿模亿样与 GPQA Diamond 不计分。":
-        "Nine scored groups have equal weight: FrontierCode / Code Arena·WebDev / Terminal-Bench 4.0·3.0·2.1 / ModelDial / llm2014 / AI Coding Daily / AI Decathlon / Agent Arena / HLE-Diamond, 11.1% each (1/N over present groups and renormalized; missing weights flow back). Arena of Bias and GPQA Diamond are not scored.",
-      "FrontierCode 取原始分(2.0 主榜优先,2.0 未收录的模型回退 1.1;两版任务集不同,综合分按版本内归一定标);Code Arena·WebDev 取原始 Elo;Agent Arena 为相对 Arena 基线的净提升 %(可为负,IPS/因果追踪口径);Terminal-Bench 取 4.0/3.0/2.1 最高版本,3.0/2.1 按共有模型折算 4.0 等效分(2.1 的 88 分约等于 4.0 的 26 分);ModelDial 为五轴 20/25/35/10/10 加权;llm2014 为等级映射 0-100;AI Coding Daily 为四轴总分 0-70;AI 十项全能为 13 题按 10 类各 10% 加权的总分 0-100;HLE-Diamond 为单列显示(1000 题子集,无工具 high reasoning);GPQA Diamond 自 2026-12-02 起不再进入矩阵与综合分,仅在「权威基准测试」页展示。":
-        "FrontierCode uses raw scores (2.0 first, 1.1 only when absent from 2.0; the two task sets are standardized separately); Code Arena·WebDev uses raw Elo; Agent Arena is net gain % versus the Arena baseline (may be negative, IPS/causal tracing); Terminal-Bench uses the highest of 4.0/3.0/2.1, converting 3.0/2.1 to a 4.0-equivalent score via shared models (2.1's 88 ≈ 4.0's 26); ModelDial is five-axis 20/25/35/10/10; llm2014 maps grade levels to 0–100; AI Coding Daily is a four-axis total out of 70; AI Decathlon is a 13-task, 10-category weighted total out of 100. HLE-Diamond has its own column (1,000-question subset, no tools, high reasoning); since 2026-12-02 GPQA Diamond no longer enters the matrix or the composite and is shown only on the “Reference benchmarks” page.",
+      "9 个计分基准组中进入榜单的数量:FrontierCode / llm2014 / Code Arena·WebDev / Agent Arena / Terminal-Bench(4.0·3.0·2.1) / HLE-Diamond / ModelDial / AI Coding Daily / AI 十项全能。亿模亿样仅独立展示,不计命中。":
+        "How many of the 9 scored benchmark groups the model appears on: FrontierCode / llm2014 / Code Arena·WebDev / Agent Arena / Terminal-Bench (4.0·3.0·2.1) / HLE-Diamond / ModelDial / AI Coding Daily / AI Decathlon. Arena of Bias is standalone and does not count toward coverage.",
+      "九个计分组等权:FrontierCode / Code Arena·WebDev / Terminal-Bench 4.0·3.0·2.1 / ModelDial / llm2014 / AI Coding Daily / AI 十项全能 / Agent Arena / HLE-Diamond 各 11.1%(在场 N 组各 1/N,按在场榜归一;缺测权重回流)。亿模亿样不计分。":
+        "Nine scored groups have equal weight: FrontierCode / Code Arena·WebDev / Terminal-Bench 4.0·3.0·2.1 / ModelDial / llm2014 / AI Coding Daily / AI Decathlon / Agent Arena / HLE-Diamond, 11.1% each (1/N over present groups and renormalized; missing weights flow back). Arena of Bias is not scored.",
+      "FrontierCode 取原始分(2.0 主榜优先,2.0 未收录的模型回退 1.1;两版任务集不同,综合分按版本内归一定标);Code Arena·WebDev 取原始 Elo;Agent Arena 为相对 Arena 基线的净提升 %(可为负,IPS/因果追踪口径);Terminal-Bench 取 4.0/3.0/2.1 最高版本,3.0/2.1 按共有模型折算 4.0 等效分(2.1 的 88 分约等于 4.0 的 26 分);ModelDial 为五轴 20/25/35/10/10 加权;llm2014 为等级映射 0-100;AI Coding Daily 为四轴总分 0-70;AI 十项全能为 13 题按 10 类各 10% 加权的总分 0-100;HLE-Diamond 为单列显示(1000 题子集,无工具 high reasoning)。":
+        "FrontierCode uses raw scores (2.0 first, 1.1 only when absent from 2.0; the two task sets are standardized separately); Code Arena·WebDev uses raw Elo; Agent Arena is net gain % versus the Arena baseline (may be negative, IPS/causal tracing); Terminal-Bench uses the highest of 4.0/3.0/2.1, converting 3.0/2.1 to a 4.0-equivalent score via shared models (2.1's 88 ≈ 4.0's 26); ModelDial is five-axis 20/25/35/10/10; llm2014 maps grade levels to 0–100; AI Coding Daily is a four-axis total out of 70; AI Decathlon is a 13-task, 10-category weighted total out of 100. HLE-Diamond has its own column (1,000-question subset, no tools, high reasoning).",
       "每百万 token 成本按量 = 95% 缓存输入 + 4.5% 未缓存输入 + 0.5% 输出 折算,美元按 6.8 折合人民币(models.dev 补齐价同汇率折算);订阅 = 月费 ≥ ¥50 的套餐月费 ÷ 95% 缓存档月额度,数据合并套餐对比页 codingplan 与 ModelDial,并按厂商优先平台选择;指数与综合分同源,不可跨日/跨快照比较。":
         "API cost per million tokens = 95% cached input + 4.5% uncached input + 0.5% output, with USD converted to CNY at 6.8 (models.dev fill-in prices use the same rate). Subscription cost uses plans priced at ¥50/month or more: monthly fee ÷ monthly quota at the 95% cache tier, merging codingplan and ModelDial and selecting vendor-preferred platforms. The index shares its source with the composite and is not comparable across days or snapshots.",
       "自 2026-11-27 起,亿模亿样仅保留独立榜单展示,不再计入总览综合分与命中数;数据为快照,不代表绝对评价。":
@@ -473,8 +505,8 @@
         "AI Coding Daily (total/70) and AI Decathlon (total/100) share one column: AI Coding Daily on the first line, AI Decathlon on the second. Click to sort by the average of their normalized percentages; composite and coverage still use the two original groups · Click to sort by this column",
       "榜单基准:基准官方实测榜(FrontierCode / Terminal-Bench 4.0/3.0/2.1 / HLE-Diamond 与 GPQA Diamond 合并列(分别显示两项成绩,排序取平均))计入综合分与命中数;合并列仅用于展示,综合分仍按原两组独立计算;各榜先按榜内稳健标准分(中位数与 1.4826×MAD 定标、截断 ±3σ)定标,再与其他计分组等权平均(2026-11-26 起:在场 N 组各 1/N,十组时每组 10%),按渠道层级合并数据(基准官方实测榜 > 厂商官方发布 > 第三方聚合与镜像)":
         "Leaderboard benchmarks: official measured boards (FrontierCode / Terminal-Bench 4.0/3.0/2.1 / a combined HLE-Diamond and GPQA Diamond column showing both scores, sorted by their average) count toward the composite and coverage. The combined column is display-only; scoring still uses the two original groups. Each board is standardized by its in-board robust score (median and 1.4826×MAD scaling, clipped at ±3σ), then averaged at equal weight with the other scored groups (1/N over present groups; 10% each with ten groups). Data is merged by channel tier (official measured board > vendor release > third-party aggregator or mirror)",
-      "第三方实测:第三方独立实测(ModelDial 雷达,五轴 20/25/35/10/10 合成分;AI Coding Daily 编码榜,7 项目 27 prompt 实测、总分 0-70;AI 十项全能,13 题 10 类限时 Agent 实测,总分 0-100,两项合并为一列展示)、社区盲评与真实使用(Code Arena · WebDev / Agent Arena 净提升)与站主实测口径(llm2014 私有题库全历史保序校正);亿模亿样已退出计分,仅保留独立榜单页;综合分与命中数按当前 10 个计分组计算;各列数值前的 #N 为该模型在对应榜单中的实际名次,悬浮可见榜内条目总数":
-        "Third-party tests: independent evaluations (ModelDial Radar five-axis 20/25/35/10/10 composite; AI Coding Daily, 7 projects × 27 prompts, total out of 70; AI Decathlon, 13 timed tasks across 10 categories, total out of 100 — the last two share one display column), community blind tests and real-world usage (Code Arena · WebDev / Agent Arena net gain), and the maintainer's own llm2014 all-history order-calibrated suite. Arena of Bias has left scoring and remains a standalone board. Composite and coverage use the current 10 scored groups. #N before a value is the model's actual position on that board; hover to see the board's total entry count",
+      "第三方实测:第三方独立实测(ModelDial 雷达,五轴 20/25/35/10/10 合成分;AI Coding Daily 编码榜,7 项目 27 prompt 实测、总分 0-70;AI 十项全能,13 题 10 类限时 Agent 实测,总分 0-100,两项合并为一列展示)、社区盲评与真实使用(Code Arena · WebDev / Agent Arena 净提升)与站主实测口径(llm2014 私有题库全历史保序校正);亿模亿样已退出计分,仅保留独立榜单页;综合分与命中数按当前 9 个计分组计算;各列数值前的 #N 为该模型在对应榜单中的实际名次,悬浮可见榜内条目总数":
+        "Third-party tests: independent evaluations (ModelDial Radar five-axis 20/25/35/10/10 composite; AI Coding Daily, 7 projects × 27 prompts, total out of 70; AI Decathlon, 13 timed tasks across 10 categories, total out of 100 — the last two share one display column), community blind tests and real-world usage (Code Arena · WebDev / Agent Arena net gain), and the maintainer's own llm2014 all-history order-calibrated suite. Arena of Bias has left scoring and remains a standalone board. Composite and coverage use the current 9 scored groups. #N before a value is the model's actual position on that board; hover to see the board's total entry count",
       "LMArena Agent Arena 净提升(%):IPS(因果追踪)估计模型在真实智能体会话中相对 Arena 基线的提升,可为负;同一模型按推理强度分档多次上榜时取最高分;另记 95% 区间、独立会话数与观测数;计入综合分(十一组等权,权重 9.1%)与命中数 点击按此列排序":
         "LMArena Agent Arena net gain (%): IPS (causal tracing) estimate of a model's improvement over the Arena baseline in real agent sessions, may be negative. When a model appears at several effort levels, its highest score is used. Also records the 95% interval, independent sessions and observation counts; counts toward the composite (equal weight, 10%) and coverage · Click to sort by this column",
       "亿模亿样前端作品社区盲评 Elo(1000 为平均水平,高 400 分约等于被偏好机会高十倍):同一道题匿名盲评两件作品,按 Bradley-Terry 估计偏好强度;同一模型按推理强度分档多次测试后取最高分档入榜;计入综合分(十一组等权,权重 9.1%)与命中数 点击按此列排序":
@@ -783,8 +815,8 @@
         "DeepSWE, Terminal-Bench (4.0/3.0/2.1, switchable within the section, 4.0 by default), HLE and ModelDial Radar count toward the overview composite and coverage (Terminal-Bench is represented by its highest version, and 2.1 uses vendor-published / normalised self-reported scores;",
       "HLE 统一无工具闭卷口径;":
         "HLE uses a unified closed-book, no-tools protocol;",
-      "ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD)为展示型参考数据;":
-        "see ModelDial's own tab); the rest (APEX-1 / NL2Repo-Bench / ProgramBench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt plus TB-Science / OSWorld / ALE / ARC-AGI-3 / BenchCAD) are reference data for display;",
+      "ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD)为展示型参考数据;":
+        "see ModelDial's own tab); the rest (APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt plus TB-Science / OSWorld / ALE / ARC-AGI-3 / BenchCAD) are reference data for display;",
       "NL2Repo-Bench 自 2026-09-19 起由计入改为仅展示。":
         "NL2Repo-Bench moved from counted to display-only on 2026-09-19.",
       "某基准源站未发布新数据时,数字保持不变。":
@@ -844,6 +876,15 @@
       "研究生级科学问答": "Graduate-level science Q&A",
       "超长周期软件工程": "Ultra-long-horizon software engineering",
       "程序化 CAD 生成 · 仅展示": "Procedural CAD generation · display only",
+      "金融·编码·法律·税务 GDP 加权 · 仅展示": "Finance · coding · legal · tax, GDP-weighted · display only",
+      "金融分析师任务 · 仅展示": "Finance analyst tasks · display only",
+      "金融各子行业 GDP 加权 · 仅展示": "Finance sub-sectors, GDP-weighted · display only",
+      "Excel 财务建模 · 仅展示": "Excel financial modelling · display only",
+      "企业税务研究 · 仅展示": "Corporate tax research · display only",
+      "模型后训练能力 · 仅展示": "Post-training capability · display only",
+      "CS 研究型任务 · 仅展示": "Computer-science research tasks · display only",
+      "设计作品人工投票 · 仅展示": "Human-voted design arena · display only",
+      "模型自我改进 · 仅展示": "Model self-improvement · display only",
       "专业工作产出 · 仅展示": "Professional work output · display only",
       "无工具口径 · 计分": "No-tool basis · scored",
       "长程仓库生成 · 仅展示": "Long-horizon repo generation · display only",
@@ -1062,12 +1103,20 @@
       "成本 vs 准确率(气泡=每测试平均耗时)":
         "Cost vs accuracy (bubble = average time per test)",
       "17 大权威基准": "17 reference benchmarks",
-      "21 大权威基准": "21 reference benchmarks",
+      "22 大权威基准": "22 reference benchmarks",
+      "27 大权威基准": "27 reference benchmarks",
+      "28 大权威基准": "28 reference benchmarks",
+      "29 大权威基准": "29 reference benchmarks",
+      "30 大权威基准": "30 reference benchmarks",
+      "31 大权威基准": "31 reference benchmarks",
       "权威基准大纲预览": "Reference benchmark outline",
       "大纲预览": "Outline",
       "软件工程与编码 Agent": "Software engineering & coding agents",
       "终端与计算机操作": "Terminal & computer use",
       "工作流与专业产出": "Workflows & professional deliverables",
+      "金融与商业": "Finance & business",
+      "科研与模型研发": "Research & model development",
+      "设计与创作": "Design & creative work",
       "推理与知识": "Reasoning & knowledge",
       "其他基准": "Other benchmarks",
       "真实 issue→PR、仓库生成、程序重建、跨语言迁移与超长周期软件工程,以及以 Agent 端到端产出、可合并性与综合指数为单位的编码评测。":
@@ -1076,6 +1125,12 @@
         "Terminal command-line tasks, research terminal workflows and long-horizon desktop GUI operation.",
       "真实职业任务、跨应用业务流程、专业交付与参数化 CAD 生成。":
         "Real professional tasks, cross-app business workflows, professional deliverables and parametric CAD generation.",
+      "金融分析师任务、财务建模、企业税务与企业经营模拟等专业交付型 Agent 评测。":
+        "Finance analyst tasks, financial modelling, corporate tax research and business-simulation agent evaluations with professional deliverables.",
+      "模型自我改进、后训练与计算机科学研究型任务的 Agent 评测。":
+        "Agent evaluations of model self-improvement, post-training and computer-science research tasks.",
+      "以设计作品为交付物、靠真实用户盲投评分的能力评测。":
+        "Capability evaluations scored by real users' blind votes on design deliverables.",
       "交互式智能体推理、抽象模式推理、私有高难数学、研究级物理、研究生级科学问答与闭卷前沿知识。":
         "Interactive agent reasoning, abstract pattern reasoning, private hard mathematics, research-level physics, graduate-level science Q&A and closed-book frontier knowledge.",
       "交互式智能体推理与闭卷前沿知识。":

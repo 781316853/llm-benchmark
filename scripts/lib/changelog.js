@@ -930,7 +930,7 @@ async function updateChangelog() {
     tools: tools
   };
   var header =
-    "// AI Agent 工具更新日志快照(由 scripts/lib/changelog.js 每日抓取维护,每日 4 次)\n" +
+    "// AI Agent 工具更新日志快照(由 scripts/lib/changelog.js 每日抓取维护,每 2 小时)\n" +
     "// 来源:Codex/Claude Code/OpenCode/DeepSeek Harness 取 GitHub Releases;" +
     "Kimi Code 取 kimi.com 官方文档站更新日志页;" +
     "Qoder CN 取 docs.qoder.cn 更新日志页;" +

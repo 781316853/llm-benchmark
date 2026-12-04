@@ -68,6 +68,8 @@ window.MODEL_MAP = {
     { id: "Tencent Hy3",      vendor: "Tencent",   color: "#12B7F5", aliases: ["Tencent Hy3 (high)", "Hy3"] },
     { id: "Tencent Hy3 Preview", vendor: "Tencent", color: "#1FC4FF", aliases: ["Tencent Hy3 Preview", "hy3 preview"] },
     { id: "MiniMax-M3",       vendor: "MiniMax",   color: "#FF5C8A", aliases: ["MiniMax-M3", "minimax-m3", "MiniMax M3"] },
+    // MiniMax M4(2026-12-03 发布;2.74T 总参 / 66B 激活 / 百万上下文;Vals 系列榜以 "MiniMax-M4" 建档)
+    { id: "MiniMax M4",       vendor: "MiniMax",   color: "#FF6F9C", aliases: ["MiniMax M4", "MiniMax-M4", "minimax-m4", "minimax_MiniMax-M4"] },
     { id: "MiniMax M3.1 Flash Preview", vendor: "MiniMax", color: "#F2668E", aliases: ["MiniMax M3.1 Flash Preview", "MiniMax-M3.1-Flash-Preview", "minimax-m3.1-flash-preview", "MiniMax M3.1", "minimax-m3.1"] },
     // ModelDial 将正式版与 Preview 分列(75.7 vs 69.6),DeepSWE/TB 亦收正式版,故正式版单独建档
     { id: "MiniMax M3.1 Flash", vendor: "MiniMax", color: "#FF6F9C", aliases: ["MiniMax M3.1 Flash", "MiniMax-M3.1-Flash", "minimax-m3.1-flash"] },

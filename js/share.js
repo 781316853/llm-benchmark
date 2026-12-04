@@ -34,7 +34,7 @@
       frontiercode: "FrontierCode", llm: "llm2014 all-history", webdev: "WebDev Elo",
       agentarena: "Agent Arena", tbench: "Terminal-Bench", modeldial: "ModelDial",
       aicodingdaily: "AI Coding Daily",
-      octathlon: "AI Decathlon", hlediamond: "HLE-Diamond", gpqa: "GPQA Diamond"
+      octathlon: "AI Decathlon", hlediamond: "HLE-Diamond"
     },
     dialogTitle: "Share leaderboard", dialogDesc: "Pick a layout, then copy or save the image.",
     mode: "Content", modeBoard: "Leaderboard", modeModel: "Scorecard",
@@ -76,7 +76,7 @@
       frontiercode: "FrontierCode", llm: "llm2014 全历史", webdev: "WebDev Elo",
       agentarena: "Agent Arena", tbench: "Terminal-Bench", modeldial: "ModelDial",
       aicodingdaily: "AI Coding Daily",
-      octathlon: "AI 十项全能", hlediamond: "HLE-Diamond", gpqa: "GPQA Diamond"
+      octathlon: "AI 十项全能", hlediamond: "HLE-Diamond"
     },
     dialogTitle: "分享榜单", dialogDesc: "选择版式,复制或保存图片。",
     mode: "分享内容", modeBoard: "榜单图", modeModel: "成绩卡",
