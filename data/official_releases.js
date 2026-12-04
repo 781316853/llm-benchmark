@@ -1,20 +1,21 @@
 // 官方发布监听(由 scripts/lib/official-releases.js 生成)
-// 来源:Qwen 官方博客 / 腾讯混元官方博客的公开列表 API;只收录最近 120 天发布。
+// 来源:Qwen 官方博客 / 腾讯混元官方博客的公开列表 API、MiniMax 官方 Blog 列表页;只收录最近 120 天发布。
 // 用途:models[] 供 scripts/lib/model-auto.js 自动建档;benchmarks[] 标记该发布提到的基准;
 //       scores[] 为从发布页 HTML 表格自动抽取的 HLE / GPQA 成绩(scripts/lib/official-scores.js),
 //       由 official-seeds.js 并入 HLE / GPQA 表(仅补缺失模型,不覆盖官方实测榜已有分数)。
 // 口径:HLE 只收无工具行;GPQA 只认 GPQA(Diamond),SuperGPQA / MMLU 等不入。
 // 注:图表为图片、或表格结构非常规的发布页无法解析,其分数仍按 official-seeds.js 人工转录(T2)补充。
 window.OFFICIAL_RELEASES = {
-  'updated': '2026-12-02',
-  'refreshedAt': '2026-12-02 11:16',
+  'updated': '2026-12-04',
+  'refreshedAt': '2026-12-04 18:46',
   'sources': [
     'qwen-official',
-    'tencent-official'
+    'tencent-official',
+    'minimax-official'
   ],
   'stats': {
-    'releases': 10,
-    'models': 9,
+    'releases': 18,
+    'models': 13,
     'gpqa': 40,
     'hle': 33
   },
@@ -42,6 +43,38 @@ window.OFFICIAL_RELEASES = {
       'date': '2026-08-28',
       'title': 'Introducing Hy4 preview',
       'url': 'https://hy.tencent.com/research/hy4-preview'
+    },
+    {
+      'model': 'MiniMax H3-Image',
+      'vendor': 'MiniMax',
+      'src': 'minimax-official',
+      'date': '2026-11-10',
+      'title': 'MiniMax H3-Image: Bringing 4K Image Generation into the 10-Second Era',
+      'url': 'https://www.minimax.io/blog/minimax-h3-image'
+    },
+    {
+      'model': 'MiniMax M3.1 Flash',
+      'vendor': 'MiniMax',
+      'src': 'minimax-official',
+      'date': '2026-10-19',
+      'title': 'MiniMax M3.1 Flash: Redefining Agent Performance and Cost',
+      'url': 'https://www.minimax.io/blog/minimax-m31f'
+    },
+    {
+      'model': 'MiniMax M4',
+      'vendor': 'MiniMax',
+      'src': 'minimax-official',
+      'date': '2026-12-04',
+      'title': 'MiniMax M4: The Intelligence Frontier Under Compute Constraints',
+      'url': 'https://www.minimax.io/blog/m4'
+    },
+    {
+      'model': 'MiniMax Music 3.0',
+      'vendor': 'MiniMax',
+      'src': 'minimax-official',
+      'date': '2026-08-13',
+      'title': 'MiniMax Music 3.0: Next-Generation Open-Weights, Production-Ready & Versatile Music Model',
+      'url': 'https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model'
     },
     {
       'model': 'Qwen-Drive-1.0',
@@ -93,6 +126,56 @@ window.OFFICIAL_RELEASES = {
     }
   ],
   'releases': [
+    {
+      'src': 'minimax-official',
+      'vendor': 'MiniMax',
+      'title': 'Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4',
+      'date': '2026-12-04',
+      'url': 'https://www.minimax.io/blog/forge-v2',
+      'models': [],
+      'benchmarks': [],
+      'cover': null,
+      'images': [],
+      'scores': null
+    },
+    {
+      'src': 'minimax-official',
+      'vendor': 'MiniMax',
+      'title': 'MiniMax M4: The Intelligence Frontier Under Compute Constraints',
+      'date': '2026-12-04',
+      'url': 'https://www.minimax.io/blog/m4',
+      'models': [
+        'MiniMax M4'
+      ],
+      'benchmarks': [],
+      'cover': null,
+      'images': [],
+      'scores': null
+    },
+    {
+      'src': 'minimax-official',
+      'vendor': 'MiniMax',
+      'title': 'The H3 Family: Models, Community, and What\'s Next',
+      'date': '2026-11-26',
+      'url': 'https://www.minimax.io/blog/minimax-h3-family',
+      'models': [],
+      'benchmarks': [],
+      'cover': null,
+      'images': [],
+      'scores': null
+    },
+    {
+      'src': 'minimax-official',
+      'vendor': 'MiniMax',
+      'title': 'Practical cryptanalysis with MiniMax\'s latest Internal Model',
+      'date': '2026-11-20',
+      'url': 'https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model',
+      'models': [],
+      'benchmarks': [],
+      'cover': null,
+      'images': [],
+      'scores': null
+    },
     {
       'src': 'tencent-official',
       'vendor': 'Tencent',
@@ -153,6 +236,20 @@ window.OFFICIAL_RELEASES = {
       'scores': null
     },
     {
+      'src': 'minimax-official',
+      'vendor': 'MiniMax',
+      'title': 'MiniMax H3-Image: Bringing 4K Image Generation into the 10-Second Era',
+      'date': '2026-11-10',
+      'url': 'https://www.minimax.io/blog/minimax-h3-image',
+      'models': [
+        'MiniMax H3-Image'
+      ],
+      'benchmarks': [],
+      'cover': null,
+      'images': [],
+      'scores': null
+    },
+    {
       'src': 'tencent-official',
       'vendor': 'Tencent',
       'title': 'Introducing Hy4',
@@ -173,6 +270,32 @@ window.OFFICIAL_RELEASES = {
         'https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/a951c950/2026110412511919_f17bce0d9b1eeca86a7263a03ac20d93.mp4',
         'https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/a951c950/2026110412525050_d5e4b6b53df1e281b054a61dffbbcb81.mp4'
       ],
+      'scores': null
+    },
+    {
+      'src': 'minimax-official',
+      'vendor': 'MiniMax',
+      'title': 'Introducing MiniMax Code Mini App',
+      'date': '2026-10-22',
+      'url': 'https://www.minimax.io/blog/minimax-code-mini-app-1792650729',
+      'models': [],
+      'benchmarks': [],
+      'cover': null,
+      'images': [],
+      'scores': null
+    },
+    {
+      'src': 'minimax-official',
+      'vendor': 'MiniMax',
+      'title': 'MiniMax M3.1 Flash: Redefining Agent Performance and Cost',
+      'date': '2026-10-19',
+      'url': 'https://www.minimax.io/blog/minimax-m31f',
+      'models': [
+        'MiniMax M3.1 Flash'
+      ],
+      'benchmarks': [],
+      'cover': null,
+      'images': [],
       'scores': null
     },
     {
@@ -230,7 +353,8 @@ window.OFFICIAL_RELEASES = {
       'benchmarks': [
         'DeepSWE',
         'HLE',
-        'OSWorld'
+        'OSWorld',
+        'NL2Repo-Bench'
       ],
       'cover': 'https://img.alicdn.com/imgextra/i1/O1CN01OvSn2RXYZRD29R4a_!!6000000000892-2-tps-1060-636.png',
       'images': [
@@ -345,7 +469,8 @@ window.OFFICIAL_RELEASES = {
         'HLE',
         'OSWorld',
         'Agents\' Last Exam',
-        'JobBench'
+        'JobBench',
+        'NL2Repo-Bench'
       ],
       'cover': 'https://img.alicdn.com/imgextra/i1/O1CN01ZxcR5nZsP9E3E9bs_!!6000000003536-2-tps-1590-954.png',
       'images': [
@@ -355,6 +480,20 @@ window.OFFICIAL_RELEASES = {
         'https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.8-Flash-Next/throughput.png#center',
         'https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.8-Flash-Next/qwen-work-cn.png#center'
       ],
+      'scores': null
+    },
+    {
+      'src': 'minimax-official',
+      'vendor': 'MiniMax',
+      'title': 'MiniMax Music 3.0: Next-Generation Open-Weights, Production-Ready & Versatile Music Model',
+      'date': '2026-08-13',
+      'url': 'https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model',
+      'models': [
+        'MiniMax Music 3.0'
+      ],
+      'benchmarks': [],
+      'cover': null,
+      'images': [],
       'scores': null
     }
   ],

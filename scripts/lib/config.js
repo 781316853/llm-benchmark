@@ -66,6 +66,7 @@ module.exports = {
     "moonshot-official": 2, // Kimi 官方发布博客自测分人工转录(种子层,仅补缺,见 https://www.kimi.com/en/blog/kimi-k3-1-pro)
     "tencent-official": 2, // 腾讯混元官方发布页自测分人工转录(种子层,仅补缺,见 https://hy.tencent.com/research/hy4)
     "anthropic-official": 2, // Anthropic 官方发布页自测分人工转录(种子层,仅补缺,见 https://www.anthropic.com/claude-fable-and-mythos-5-2)
+    "minimax-official": 2, // MiniMax 官方发布页自测分人工转录(种子层,仅补缺,见 https://www.minimax.io/blog/m4)
     "official-auto": 2, // 官方发布页 HTML 表格自动解析的 HLE / GPQA 成绩(scripts/lib/official-scores.js;仅补缺,人工转录优先)
     "llm-stats": 3,  // 第三方聚合站 llm-stats.com
     benchlm: 3,      // 第三方镜像 benchlm.ai
@@ -381,11 +382,14 @@ module.exports = {
       host: "www.datalearner.com", src: "datalearner"
     },
     vals_vibe_code: {
-      // Vibe Code Bench v1.1(Vals AI):从零构建 Web 应用的真实编码 Agent 实测,每份规格配
+      // Vibe Code Bench(Vals AI):从零构建 Web 应用的真实编码 Agent 实测,每份规格配
       // 20-60 条自动化测试,隐藏测试判定;主指标准确率(%),另记每测试平均成本($)与平均耗时(s)。
       // 页面为 Astro 服务端渲染 props 内嵌 benchmarkView JSON(metadata.benchmark_id=vibe_code_bench),
-      // 单请求即得全表。多数条目跑在 OpenHands harness,源站另含少量 Claude Code / Codex / Factory /
-      // Cursor CLI 等 harness 条目,逐行记录于 harness 字段。
+      // 单请求即得全表。
+      // ⚠ 源站 /vibe-code 会自动跳到当前版本:2026-12-03 起从 v1.1(134 模型、benchmark_id
+      //   vibe_code_bench)切到 v1.1.1(53 模型、benchmark_id 带 _v1_1_1 后缀、metadata.family
+      //   仍为 vibe_code_bench)。两版分数不可混比,故解析端按「id 或 family 以基准前缀开头」判定;
+      //   旧版严格相等会导致源站一升级就永久沿用旧快照(2026-12-04 实测的故障点)。
       // 渠道:该榜即 Vals AI 自建自测的官方榜(T1),无更高优先级渠道可合并。
       // 用途:仅「权威基准测试」页展示,不计入综合分与命中数(VCB-1-100 已于 2026-11-09 整体下线)。
       url: "https://www.vals.ai/benchmarks/vibe-code",
@@ -744,6 +748,28 @@ module.exports = {
         url: "https://api.hunyuan.tencent.com/api/blog/publicList",
         site: "https://hy.tencent.com/research/", host: "api.hunyuan.tencent.com",
         body: { pageNum: 1, pageSize: 1000, renderType: 2 }
+      },
+      {
+        // MiniMax 官方 Blog 列表(Next.js SSR):列表页的每张卡片是
+        //   <a href="/blog/<slug>"><article>…<h2>标题</h2>…<time dateTime="YYYY-MM-DDThh:mm:ss.sssZ">
+        // 用 itemPattern 切分整张卡片、再分别取 href / 标题 / 日期。
+        // ⚠ 单篇正文里成绩是图片(m4-bench-merged-en-hd.png 等),无 <table>,故本源只产出
+        //   「模型名 + 日期 + 基准提及 + 图表图片」,分数仍走 official-seeds.js 人工转录。
+        // ⚠ 日期取卡片 <time>(文章发布时间),与厂商公告的「模型发布日期」可能差 1 天
+        //   (实测 M4:卡片 12-04、厂商/ModelDial 12-03);发布时钟取最晚日,故显示 12-04。
+        // 用国际站(.io):国内站 minimaxi.com 会 302 到 minimax.cn,两者卡片结构一致。
+        id: "minimax-official", vendor: "MiniMax", type: "html-list",
+        url: "https://www.minimax.io/blog",
+        site: "https://www.minimax.io", host: "www.minimax.io",
+        itemPattern: '<a[^>]+href="(/blog/[^"#?]+)"[^>]*>\\s*<article[\\s\\S]*?</article></a>',
+        // 卡片里 <h2> 的标题;实体(&#x27; / &amp;)由 plainText 前的清洗处理
+        titlePattern: '<h2[^>]*>([\\s\\S]*?)</h2>',
+        // 链接直接取 itemPattern 捕获的 slug(见 fetchHtmlList 的 linkGroup);
+        // 由于第 1 组已被 slug 占用,文章块改用整个匹配 m[0](blockGroup:0)。
+        linkGroup: 1,
+        blockGroup: 0,
+        datePattern: '<time[^>]*dateTime="([^"]+)"',
+        maxItems: 30
       }
     ]
   },

@@ -30,6 +30,25 @@ function extractBoards(html) {
   return null;
 }
 
+// 从 HTML 的模型注册表里取 modelId -> displayName 映射。
+// 源站榜单行只给内部代号(arbela / washington / california …),真实模型名在同页的
+//   \"arbela\":{\"id\":\"arbela\",\"displayName\":\"MiniMax-M4\",\"provider\":\"minimax\",…}
+// 这块注册表里。不映射的话站内会显示 "arbela" 这种代号,
+// 无法与其它榜的 "MiniMax M4" 归一,榜单上看起来就「没有这个模型」。
+function extractModelNames(html) {
+  const map = {};
+  const re = /\\"id\\":\\"([a-z0-9\-_.]+)\\",\\"displayName\\":\\"([^"\\]+)\\"/g;
+  let m;
+  while ((m = re.exec(html))) {
+    const id = m[1];
+    const name = m[2].replace(/\\u([0-9a-f]{4})/gi, function (_, h) {
+      return String.fromCharCode(parseInt(h, 16));
+    }).trim();
+    if (id && name && !map[id]) map[id] = name;
+  }
+  return map;
+}
+
 class DesignArenaSource extends BaseSource {
   constructor() {
     super({
@@ -49,10 +68,15 @@ class DesignArenaSource extends BaseSource {
     const board = boards.filter(function (b) { return /allcategories/i.test(String(b.category)); })[0] || boards[0];
     const rows = (board.data || []).filter(function (d) { return d && d.elo != null; });
     if (!rows.length) throw new Error("board 无 elo 数据");
+    // 人类可读名:优先用注册表 displayName,取不到时回退 modelId(不臆造)。
+    const names = extractModelNames(raw);
+    let renamed = 0;
     const models = rows.map(function (d) {
+      const disp = names[d.modelId] || null;
+      if (disp) renamed++;
       return {
         modelId: d.modelId,
-        model: d.modelId,
+        model: disp || d.modelId,
         elo: Number(d.elo),
         winRate: d.winRate != null ? Number(d.winRate) : null,
         battles: d.battles != null ? Number(d.battles) : null,
@@ -65,6 +89,7 @@ class DesignArenaSource extends BaseSource {
     });
     models.sort(function (a, b) { return b.elo - a.elo; });
     models.forEach(function (m, i) { m.rank = i + 1; });
+    if (renamed) console.log("  [designarena] 用源站 displayName 还原 " + renamed + "/" + models.length + " 个模型名");
     return { updated: CONFIG.TODAY, board: board.category || "", models: models };
   }
   toStandard(parsed) {
@@ -82,7 +107,8 @@ class DesignArenaSource extends BaseSource {
       "// 数据源:DesignArena(designarena.ai,指纹更新 " + (parsed.updated || "未知") + ")\n" +
       "// 来源:" + this.cfg.url + "\n" +
       "// 口径:匿名两两对比投票,Bradley-Terry 拟合 Elo(1200 起);board=" + (parsed.board || "allcategories") + "\n" +
-      "// 字段:elo=Elo 分;winRate=胜率(%);battles=对战场次;\n" +
+      "// 字段:model=源站 displayName(取不到时回退 modelId);modelId=源站内部代号(如 arbela=MiniMax-M4);\n" +
+      "//      elo=Elo 分;winRate=胜率(%);battles=对战场次;\n" +
       "// 用途:「权威基准测试」页展示;仅展示,不计入综合分与命中数。\n",
       {
         source: "DesignArena",

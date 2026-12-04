@@ -1,4 +1,4 @@
-﻿// 官方发布监听(Qwen / 腾讯混元官方博客)
+// 官方发布监听(Qwen / 腾讯混元官方博客)
 // 目的:厂商发布新模型后,自动发现「模型名 + 相关基准提及」并写入 data/official_releases.js,
 //       再由 scripts/lib/model-auto.js 把未登记模型自动建档,避免后续榜单出现 vendor=「其他」。
 // 边界:发布页的基准分数多为图表图片,本模块不解析/臆造分数;分数仍由 scripts/lib/official-seeds.js
@@ -37,7 +37,17 @@ const BENCH_PATTERNS = [
   [/Video[\s-]*Index/i, "Video-Index"],
   [/AA[\s-]*Briefcase/i, "AA-Briefcase"],
   [/Work360/i, "Work360"],
-  [/WorkIndex/i, "WorkIndex"]
+  [/WorkIndex/i, "WorkIndex"],
+  // ===== MiniMax M4 官方发布图里的榜(2026-12-03)=====
+  // 只加「站内已有同名榜」的,用于标注该发布提到哪些基准;站内无对应榜的不列,避免凭空造榜名。
+  [/\bNL2Repo\b/i, "NL2Repo-Bench"],
+  [/Vibe[\s-]*Code/i, "Vibe Code Bench"],
+  [/FrontierSWE/i, "FrontierSWE"],
+  [/SWE[\s-]*Marathon/i, "SWE-Marathon"],
+  [/DesignArena/i, "DesignArena"],
+  [/FrontierCS/i, "FrontierCS"],
+  [/Posttrain(?:ing)?[\s-]*Bench/i, "Posttrain Bench"],
+  [/Terminal[\s-]*Bench[\s-]*Science/i, "Terminal-Bench-Science"]
 ];
 
 function pad2(n) { return n < 10 ? "0" + n : String(n); }
@@ -76,6 +86,14 @@ function extractModels(title, vendor) {
   if (vendor === "Tencent") {
     const m = head.match(/^(Hy\d+(?:\s+[a-z][a-z0-9.\-]*)?)/i);
     token = m ? m[1] : "";
+  } else if (vendor === "MiniMax") {
+    // "MiniMax M4: …" -> MiniMax M4;"MiniMax M3.1 Flash: …" -> MiniMax M3.1 Flash
+    // "MiniMax H3-Image: …" 也按此取;不带版本号的产品线(如 "Introducing MiniMax Code Mini App")会被
+    // 下方的 /\d/ 校验挡掉,不会误建档。
+    // ⚠ 末尾的档位/子型号词(Flash / Image / Preview)必须一起吃进去:
+    //   只取到 "MiniMax M3.1" 会与站内既有的 "MiniMax M3.1 Flash" 分裂成两个模型。
+    const m = head.match(/^(MiniMax[\s-]+(?:M|H|Music|Speech)\s*[\d][\w.\-]*(?:\s+(?:Flash|Image|Preview|Pro|Max))?)/i);
+    token = m ? m[1] : "";
   } else {
     const m = head.match(/^(Qwen[\w.\-]*)/i);
     token = m ? m[1] : "";
@@ -102,6 +120,14 @@ function collectImages(text, limit) {
     add(a || b || c); return m;
   });
   return out.slice(0, limit);
+}
+
+// 解码 HTML 实体:数字实体(&#x27; / &#39;)与常见命名实体都要处理 —— MiniMax 的标题里
+// "What&#x27;s Next" 这类写法很常见,不还原会让落库标题带 &#x27;。
+function decodeEntities(s) {
+  return transport.htmlDecode(String(s || ""))
+    .replace(/&#x([0-9a-f]+);/gi, function (m, h) { return String.fromCharCode(parseInt(h, 16)); })
+    .replace(/&#(\d+);/g, function (m, d) { return String.fromCharCode(parseInt(d, 10)); });
 }
 
 function plainText(text) {
@@ -203,6 +229,9 @@ function flattenModels(releases) {
 //   linkPattern  从单篇 HTML 取链接的正则(第 1 捕获组;可为相对路径,与 site 拼接)
 //   datePattern  从单篇 HTML 取日期的正则(第 1 捕获组,YYYY-MM-DD 或 ISO)
 //   maxItems     最多取几条(默认 30)
+//   linkGroup    itemPattern 里直接取链接的捕获组序号;给了就不再用 linkPattern
+//   blockGroup   用 itemPattern 的哪个捕获组作为「单篇文章块」。默认 1;
+//                设 0 表示用整个匹配 m[0](当第 1 组被占用为 slug 时用这个)。
 // 分数抽取对所有源一致生效(extractFromHtml),因此新接入的源只要能给出正文 HTML,
 // HLE / GPQA 就会被自动解析,无需为每个厂商写解析器。
 async function fetchHtmlList(src, limit) {
@@ -212,17 +241,20 @@ async function fetchHtmlList(src, limit) {
   const html = String(raw || "");
   const itemRe = new RegExp(src.itemPattern, "gi");
   const out = [];
+  const blockGroup = src.blockGroup == null ? 1 : src.blockGroup;
   let m, n = 0;
   while ((m = itemRe.exec(html))) {
     if (++n > (src.maxItems || 30)) break;
-    const block = m[1] || m[0];
+    const block = blockGroup === 0 ? m[0] : (m[blockGroup] || m[0]);
     const pick = function (re) {
       if (!re) return "";
       const r = block.match(new RegExp(re, "i"));
       return r ? String(r[1] || "").trim() : "";
     };
-    const title = pick(src.titlePattern);
-    let link = pick(src.linkPattern);
+    const title = decodeEntities(pick(src.titlePattern).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());
+    // linkGroup:itemPattern 第 1 组就是要落库的 slug(如 MiniMax 卡片外层 <a href> 就是文章地址),
+    // 此时不再二次抓链接,避免卡片内还有作者页/标签页等多个 <a> 时取错。
+    let link = src.linkGroup ? String(m[src.linkGroup] || "").trim() : pick(src.linkPattern);
     if (link && !/^https?:\/\//i.test(link)) {
       link = (src.site || src.url).replace(/\/$/, "") + "/" + link.replace(/^\//, "");
     }
@@ -325,7 +357,7 @@ async function updateOfficialReleases() {
   };
   const header =
     "// 官方发布监听(由 scripts/lib/official-releases.js 生成)\n" +
-    "// 来源:Qwen 官方博客 / 腾讯混元官方博客的公开列表 API;只收录最近 " + (CFG.lookbackDays || 120) + " 天发布。\n" +
+    "// 来源:Qwen 官方博客 / 腾讯混元官方博客的公开列表 API、MiniMax 官方 Blog 列表页;只收录最近 " + (CFG.lookbackDays || 120) + " 天发布。\n" +
     "// 用途:models[] 供 scripts/lib/model-auto.js 自动建档;benchmarks[] 标记该发布提到的基准;\n" +
     "//       scores[] 为从发布页 HTML 表格自动抽取的 HLE / GPQA 成绩(scripts/lib/official-scores.js),\n" +
     "//       由 official-seeds.js 并入 HLE / GPQA 表(仅补缺失模型,不覆盖官方实测榜已有分数)。\n" +

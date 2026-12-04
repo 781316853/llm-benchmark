@@ -26,7 +26,7 @@ const changelog = require("./lib/changelog");
   if (!fs.existsSync(CONFIG.DATA_DIR)) fs.mkdirSync(CONFIG.DATA_DIR, { recursive: true });
   // 1) 多源抓取(并发/串行由 CONFIG.pipelineMode 控制)+ 标准化 + 写入 + 质量报告
   await pipeline.runPipeline({ mode: CONFIG.pipelineMode });
-  // 1.5) 官方发布监听(Qwen / 腾讯混元):先落 data/official_releases.js,再让 model-auto 扫描,
+  // 1.5) 官方发布监听(Qwen / 腾讯混元 / MiniMax):先落 data/official_releases.js,再让 model-auto 扫描,
   //      这样新模型发布当轮就能自动建档;分数仍由 official-seeds.js 人工转录(T2)。
   try { await officialReleases.updateOfficialReleases(); }
   catch (e) { console.log("[official-releases] 维护失败:" + e.message); }

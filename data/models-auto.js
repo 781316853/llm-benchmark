@@ -4,13 +4,22 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-04',
   'stats': {
-    'total': 397,
-    'knownVendor': 346,
-    'otherVendor': 51,
-    'skippedManual': 2460,
+    'total': 357,
+    'knownVendor': 329,
+    'otherVendor': 28,
+    'skippedManual': 2513,
     'skippedNonModel': 5
   },
   'canonical': [
+    {
+      'id': 'AGI-01 Swift',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'AGI-01 Swift'
+      ],
+      'auto': true
+    },
     {
       'id': 'ARChitects',
       'vendor': 'ARC Prize 2024',
@@ -21,22 +30,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Aescoder-4b',
+      'id': 'AesCoder-4B',
       'vendor': '其他',
       'color': '#9298A1',
       'aliases': [
-        'Aescoder-4b',
-        'aescoder-4b'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Agi-01-Swift',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Agi-01-Swift',
-        'agi-01-swift'
+        'AesCoder-4B'
       ],
       'auto': true
     },
@@ -98,16 +96,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Arbela',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Arbela',
-        'arbela'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Base Model(未后训练)',
       'vendor': '其他',
       'color': '#9298A1',
@@ -141,16 +129,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'C4AI Aya Vision 32B'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'California',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'California',
-        'california'
       ],
       'auto': true
     },
@@ -226,8 +204,7 @@ window.MODEL_MAP_AUTO = {
       'color': '#E0855F',
       'aliases': [
         'Claude 3.7 Sonnet',
-        'Claude 3.7 Sonnet Thinking',
-        'claude-3.7-sonnet'
+        'Claude 3.7 Sonnet Thinking'
       ],
       'auto': true
     },
@@ -276,8 +253,7 @@ window.MODEL_MAP_AUTO = {
         'Claude Opus 4',
         'Claude Opus 4 (Thinking 16K)',
         'Claude Opus 4 (Thinking 1K)',
-        'Claude Opus 4 (Thinking 8K)',
-        'claude-opus-4'
+        'Claude Opus 4 (Thinking 8K)'
       ],
       'auto': true
     },
@@ -286,7 +262,8 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'Anthropic',
       'color': '#E0855F',
       'aliases': [
-        'Claude Opus 4.1'
+        'Claude Opus 4.1',
+        'Claude Opus 4.1 (Thinking)'
       ],
       'auto': true
     },
@@ -308,9 +285,8 @@ window.MODEL_MAP_AUTO = {
         'Claude Sonnet 4 (Thinking 16K)',
         'Claude Sonnet 4 (Thinking 1K)',
         'Claude Sonnet 4 (Thinking 8K)',
-        'Claude-Sonnet-4',
-        'claude-sonnet-4',
-        'claude-sonnet-4-thinking'
+        'Claude Sonnet 4 (Thinking)',
+        'Claude-Sonnet-4'
       ],
       'auto': true
     },
@@ -321,17 +297,6 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Claude Sonnet 5.6（灰度）',
         'claude-sonnet-5.6-gray'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Claude-Opus-4-1-20250805',
-      'vendor': 'Anthropic',
-      'color': '#E0855F',
-      'aliases': [
-        'Claude-Opus-4-1-20250805',
-        'claude-opus-4-1-20250805',
-        'claude-opus-4-1-20250805-thinking'
       ],
       'auto': true
     },
@@ -354,32 +319,20 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Coconut',
-      'vendor': '其他',
-      'color': '#9298A1',
+      'id': 'Codestral 2 (2501)',
+      'vendor': 'Mistral',
+      'color': '#FF8A66',
       'aliases': [
-        'Coconut',
-        'coconut'
+        'Codestral 2 (2501)'
       ],
       'auto': true
     },
     {
-      'id': 'Codestral-2-2501',
+      'id': 'Codestral 2508',
       'vendor': 'Mistral',
       'color': '#FF8A66',
       'aliases': [
-        'Codestral-2-2501',
-        'codestral-2-2501'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Codestral-2508',
-      'vendor': 'Mistral',
-      'color': '#FF8A66',
-      'aliases': [
-        'Codestral-2508',
-        'codestral-2508'
+        'Codestral 2508'
       ],
       'auto': true
     },
@@ -393,72 +346,47 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Colorado',
+      'id': 'Deca 2.5 Mini',
       'vendor': '其他',
       'color': '#9298A1',
       'aliases': [
-        'Colorado',
-        'colorado'
+        'Deca 2.5 Mini'
       ],
       'auto': true
     },
     {
-      'id': 'Cortado',
+      'id': 'Deca 2.5 Ultra',
       'vendor': '其他',
       'color': '#9298A1',
       'aliases': [
-        'Cortado',
-        'cortado'
+        'Deca 2.5 Ultra'
       ],
       'auto': true
     },
     {
-      'id': 'Deca-2.5-Mini',
+      'id': 'Deca 2.6 Mini',
       'vendor': '其他',
       'color': '#9298A1',
       'aliases': [
-        'Deca-2.5-Mini',
-        'deca-2.5-mini'
+        'Deca 2.6 Mini'
       ],
       'auto': true
     },
     {
-      'id': 'Deca-2.5-Ultra-2',
+      'id': 'Deca 2.6 Pro',
       'vendor': '其他',
       'color': '#9298A1',
       'aliases': [
-        'Deca-2.5-Ultra-2',
-        'deca-2.5-ultra-2'
+        'Deca 2.6 Pro'
       ],
       'auto': true
     },
     {
-      'id': 'Deca-2.6-Mini',
+      'id': 'Deca 2.6 Ultra',
       'vendor': '其他',
       'color': '#9298A1',
       'aliases': [
-        'Deca-2.6-Mini',
-        'deca-2.6-mini'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Deca-2.6-Pro',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Deca-2.6-Pro',
-        'deca-2.6-pro'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Deca-2.6-Ultra',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Deca-2.6-Ultra',
-        'deca-2.6-ultra'
+        'Deca 2.6 Ultra'
       ],
       'auto': true
     },
@@ -493,8 +421,8 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'DeepSeek V3 0324',
-      'vendor': 'DeepSeek-AI',
-      'color': '#9298A1',
+      'vendor': 'DeepSeek',
+      'color': '#6E8CFF',
       'aliases': [
         'DeepSeek V3 0324',
         'DeepSeek-V3-0324'
@@ -507,17 +435,19 @@ window.MODEL_MAP_AUTO = {
       'color': '#6E8CFF',
       'aliases': [
         'DeepSeek V3.1',
-        'DeepSeek-V3.1'
+        'DeepSeek-V3.1',
+        'DeepSeek-V3.1 (Thinking)'
       ],
       'auto': true
     },
     {
       'id': 'DeepSeek V3.2 Exp',
-      'vendor': 'DeepSeek-AI',
-      'color': '#9298A1',
+      'vendor': 'DeepSeek',
+      'color': '#6E8CFF',
       'aliases': [
         'DeepSeek V3.2 Exp',
-        'DeepSeek V3.2-Exp'
+        'DeepSeek V3.2-Exp',
+        'DeepSeek-V3.2-Exp'
       ],
       'auto': true
     },
@@ -549,16 +479,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'DeepSeek-Chat',
-      'vendor': 'DeepSeek',
-      'color': '#6E8CFF',
-      'aliases': [
-        'DeepSeek-Chat',
-        'deepseek-chat'
-      ],
-      'auto': true
-    },
-    {
       'id': 'DeepSeek-R1-0528',
       'vendor': 'DeepSeek-AI',
       'color': '#9298A1',
@@ -586,16 +506,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'DeepSeek-Reasoner-R1',
-      'vendor': 'DeepSeek',
-      'color': '#6E8CFF',
-      'aliases': [
-        'DeepSeek-Reasoner-R1',
-        'deepseek-reasoner-r1'
-      ],
-      'auto': true
-    },
-    {
       'id': 'DeepSeek-V3.1 Terminus',
       'vendor': 'DeepSeek-AI',
       'color': '#9298A1',
@@ -615,43 +525,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'DeepSeek-V3p1',
-      'vendor': 'DeepSeek',
-      'color': '#6E8CFF',
+      'id': 'Devstral Medium',
+      'vendor': 'Mistral',
+      'color': '#FF8A66',
       'aliases': [
-        'DeepSeek-V3p1',
-        'deepseek-v3p1',
-        'deepseek-v3p1-thinking'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'DeepSeek-V3p2-Exp',
-      'vendor': 'DeepSeek',
-      'color': '#6E8CFF',
-      'aliases': [
-        'DeepSeek-V3p2-Exp',
-        'deepseek-v3p2-exp'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Deepmolt',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Deepmolt',
-        'deepmolt'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Deepocto',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Deepocto',
-        'deepocto'
+        'Devstral Medium'
       ],
       'auto': true
     },
@@ -665,22 +543,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Devstral-Medium-2507',
+      'id': 'Devstral Small 1.1',
       'vendor': 'Mistral',
       'color': '#FF8A66',
       'aliases': [
-        'Devstral-Medium-2507',
-        'devstral-medium-2507'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Devstral-Small-2507',
-      'vendor': 'Mistral',
-      'color': '#FF8A66',
-      'aliases': [
-        'Devstral-Small-2507',
-        'devstral-small-2507'
+        'Devstral Small 1.1'
       ],
       'auto': true
     },
@@ -723,12 +590,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Evergreen',
+      'id': 'Ergo',
       'vendor': '其他',
       'color': '#9298A1',
       'aliases': [
-        'Evergreen',
-        'evergreen'
+        'Ergo'
       ],
       'auto': true
     },
@@ -746,8 +612,27 @@ window.MODEL_MAP_AUTO = {
       'vendor': '其他',
       'color': '#9298A1',
       'aliases': [
-        'Flint',
-        'flint'
+        'Flint'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'GLM 4.5',
+      'vendor': '智谱AI',
+      'color': '#9298A1',
+      'aliases': [
+        'GLM 4.5',
+        'GLM-4.5'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'GLM 4.5 Air',
+      'vendor': 'zAI',
+      'color': '#818DE7',
+      'aliases': [
+        'GLM 4.5 Air',
+        'GLM-4.5-Air'
       ],
       'auto': true
     },
@@ -757,18 +642,37 @@ window.MODEL_MAP_AUTO = {
       'color': '#818DE7',
       'aliases': [
         'GLM 4.7',
-        'GLM-4.7',
-        'glm-4.7'
+        'GLM-4.7'
       ],
       'auto': true
     },
     {
-      'id': 'GLM-4.5',
-      'vendor': '智谱AI',
-      'color': '#9298A1',
+      'id': 'GLM 4.7 Flash',
+      'vendor': 'zAI',
+      'color': '#818DE7',
       'aliases': [
-        'GLM-4.5',
-        'glm-4.5'
+        'GLM 4.7 Flash',
+        'GLM-4.7-Flash'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'GLM 5 Turbo',
+      'vendor': 'zAI',
+      'color': '#818DE7',
+      'aliases': [
+        'GLM 5 Turbo',
+        'GLM-5-Turbo'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'GLM 5V Turbo',
+      'vendor': 'zAI',
+      'color': '#818DE7',
+      'aliases': [
+        'GLM 5V Turbo',
+        'GLM-5V-Turbo'
       ],
       'auto': true
     },
@@ -778,46 +682,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#818DE7',
       'aliases': [
         'GLM-4.5-355B-A32B'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'GLM-4.5-Air',
-      'vendor': 'zAI',
-      'color': '#818DE7',
-      'aliases': [
-        'GLM-4.5-Air',
-        'glm-4.5-air'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'GLM-4.7-Flash',
-      'vendor': 'zAI',
-      'color': '#818DE7',
-      'aliases': [
-        'GLM-4.7-Flash',
-        'glm-4.7-flash'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'GLM-5-Turbo',
-      'vendor': 'zAI',
-      'color': '#818DE7',
-      'aliases': [
-        'GLM-5-Turbo',
-        'glm-5-turbo'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'GLM-5V-Turbo',
-      'vendor': 'zAI',
-      'color': '#818DE7',
-      'aliases': [
-        'GLM-5V-Turbo',
-        'glm-5v-turbo'
       ],
       'auto': true
     },
@@ -854,8 +718,7 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'OpenAI',
       'color': '#35C7A4',
       'aliases': [
-        'GPT-4.1',
-        'gpt-4.1'
+        'GPT-4.1'
       ],
       'auto': true
     },
@@ -866,8 +729,7 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'GPT-4.1 Mini',
         'GPT-4.1 mini',
-        'GPT-4.1-Mini',
-        'gpt-4.1-mini'
+        'GPT-4.1-Mini'
       ],
       'auto': true
     },
@@ -878,8 +740,7 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'GPT-4.1 Nano',
         'GPT-4.1 nano',
-        'GPT-4.1-Nano',
-        'gpt-4.1-nano'
+        'GPT-4.1-Nano'
       ],
       'auto': true
     },
@@ -919,8 +780,8 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'GPT-5 Nano',
         'GPT-5 nano',
-        'GPT-5-Nano',
-        'gpt-5-nano'
+        'GPT-5 nano (Default)',
+        'GPT-5-Nano'
       ],
       'auto': true
     },
@@ -935,22 +796,12 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'GPT-5.1-Codex-Mini',
+      'id': 'GPT-5.1 Codex Mini',
       'vendor': 'OpenAI',
       'color': '#35C7A4',
       'aliases': [
-        'GPT-5.1-Codex-Mini',
-        'gpt-5.1-codex-mini'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'GPT-5.1-None',
-      'vendor': 'OpenAI',
-      'color': '#35C7A4',
-      'aliases': [
-        'GPT-5.1-None',
-        'gpt-5.1-none'
+        'GPT-5.1 Codex Mini',
+        'GPT-5.1-Codex-Mini'
       ],
       'auto': true
     },
@@ -969,16 +820,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#35C7A4',
       'aliases': [
         'GPT-5.4 Pro'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'GPT-5.4-None',
-      'vendor': 'OpenAI',
-      'color': '#35C7A4',
-      'aliases': [
-        'GPT-5.4-None',
-        'gpt-5.4-none'
       ],
       'auto': true
     },
@@ -1020,26 +861,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'GPT-o3',
-      'vendor': 'OpenAI',
-      'color': '#35C7A4',
-      'aliases': [
-        'GPT-o3',
-        'gpt-o3'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'GPT-o4-Mini',
-      'vendor': 'OpenAI',
-      'color': '#35C7A4',
-      'aliases': [
-        'GPT-o4-Mini',
-        'gpt-o4-mini'
-      ],
-      'auto': true
-    },
-    {
       'id': 'GPT5.2',
       'vendor': 'OpenAI',
       'color': '#35C7A4',
@@ -1054,16 +875,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#35C7A4',
       'aliases': [
         'GPT5.6 Sol'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Galapagos',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Galapagos',
-        'galapagos'
       ],
       'auto': true
     },
@@ -1149,8 +960,25 @@ window.MODEL_MAP_AUTO = {
         'Gemini 2.5 Flash (Preview) (Thinking 16K)',
         'Gemini 2.5 Flash (Preview) (Thinking 1K)',
         'Gemini 2.5 Flash (Preview) (Thinking 24K)',
-        'Gemini 2.5 Flash (Preview) (Thinking 8K)',
-        'gemini-2.5-flash'
+        'Gemini 2.5 Flash (Preview) (Thinking 8K)'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Gemini 2.5 Flash Lite Preview 09-2025',
+      'vendor': 'Google',
+      'color': '#6BA5F7',
+      'aliases': [
+        'Gemini 2.5 Flash Lite Preview 09-2025'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Gemini 2.5 Flash Preview 09-2025',
+      'vendor': 'Google',
+      'color': '#6BA5F7',
+      'aliases': [
+        'Gemini 2.5 Flash Preview 09-2025'
       ],
       'auto': true
     },
@@ -1226,26 +1054,6 @@ window.MODEL_MAP_AUTO = {
         'Gemini 4 Neon (xHigh)',
         'Gemini 4 Neon (xhigh)',
         'gemini-4-neon'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Gemini-2.5-Flash-Lite-Preview-09-2025',
-      'vendor': 'Google',
-      'color': '#6BA5F7',
-      'aliases': [
-        'Gemini-2.5-Flash-Lite-Preview-09-2025',
-        'gemini-2.5-flash-lite-preview-09-2025'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Gemini-2.5-Flash-Preview-09-2025',
-      'vendor': 'Google',
-      'color': '#6BA5F7',
-      'aliases': [
-        'Gemini-2.5-Flash-Preview-09-2025',
-        'gemini-2.5-flash-preview-09-2025'
       ],
       'auto': true
     },
@@ -1386,16 +1194,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Grogu',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Grogu',
-        'grogu'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Grok 2',
       'vendor': 'xAI',
       'color': '#B4BCC8',
@@ -1409,8 +1207,7 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'xAI',
       'color': '#B4BCC8',
       'aliases': [
-        'Grok 3',
-        'grok-3'
+        'Grok 3'
       ],
       'auto': true
     },
@@ -1420,8 +1217,7 @@ window.MODEL_MAP_AUTO = {
       'color': '#B4BCC8',
       'aliases': [
         'Grok 3 Mini',
-        'Grok 3 mini',
-        'grok-3-mini'
+        'Grok 3 mini'
       ],
       'auto': true
     },
@@ -1454,6 +1250,16 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Grok 4.20 Beta',
+      'vendor': 'xAI',
+      'color': '#B4BCC8',
+      'aliases': [
+        'Grok 4.20 Beta',
+        'Grok 4.20 Beta (Reasoning)'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Grok 4.3 Beta',
       'vendor': 'xAI',
       'color': '#B4BCC8',
@@ -1467,8 +1273,7 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'xAI',
       'color': '#B4BCC8',
       'aliases': [
-        'Grok Code Fast 1',
-        'grok-code-fast-1'
+        'Grok Code Fast 1'
       ],
       'auto': true
     },
@@ -1501,71 +1306,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Grok-4-1-Fast-Non-Reasoning',
-      'vendor': 'xAI',
-      'color': '#B4BCC8',
-      'aliases': [
-        'Grok-4-1-Fast-Non-Reasoning',
-        'grok-4-1-fast-non-reasoning'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Grok-4-20-Beta-Non-Reasoning',
-      'vendor': 'xAI',
-      'color': '#B4BCC8',
-      'aliases': [
-        'Grok-4-20-Beta-Non-Reasoning',
-        'grok-4-20-beta-non-reasoning'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Grok-4-20-Beta-Reasoning',
-      'vendor': 'xAI',
-      'color': '#B4BCC8',
-      'aliases': [
-        'Grok-4-20-Beta-Reasoning',
-        'grok-4-20-beta-reasoning'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Grok-4-Fast-Non-Reasoning',
-      'vendor': 'xAI',
-      'color': '#B4BCC8',
-      'aliases': [
-        'Grok-4-Fast-Non-Reasoning',
-        'grok-4-fast-non-reasoning'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Haiku 4.5',
       'vendor': 'Anthropic',
       'color': '#E0855F',
       'aliases': [
         'Haiku 4.5'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Hampshire',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Hampshire',
-        'hampshire'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Honeycomb',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Honeycomb',
-        'honeycomb'
       ],
       'auto': true
     },
@@ -1625,36 +1370,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Hy3-Direct',
-      'vendor': 'Tencent',
-      'color': '#23C6E6',
-      'aliases': [
-        'Hy3-Direct',
-        'hy3-direct'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Hy4-Direct',
-      'vendor': 'Tencent',
-      'color': '#23C6E6',
-      'aliases': [
-        'Hy4-Direct',
-        'hy4-direct'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Hy4-Flash-Direct',
-      'vendor': 'Tencent',
-      'color': '#23C6E6',
-      'aliases': [
-        'Hy4-Flash-Direct',
-        'hy4-flash-direct'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Icecuber',
       'vendor': 'ARC Prize 2024',
       'color': '#9298A1',
@@ -1664,22 +1379,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Idaho',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Idaho',
-        'idaho'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Inkling 2 Mini',
       'vendor': 'Thinking Machines Lab',
       'color': '#9298A1',
       'aliases': [
-        'Inkling 2 Mini',
-        'inkling-2-mini'
+        'Inkling 2 Mini'
       ],
       'auto': true
     },
@@ -1689,16 +1393,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Inkling Mini 1117'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Intellect-3',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Intellect-3',
-        'intellect-3'
       ],
       'auto': true
     },
@@ -1796,32 +1490,20 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Kimi-K2-0711-Preview',
+      'id': 'Kimi K2 0905 Preview',
       'vendor': 'Moonshot',
       'color': '#B79CFF',
       'aliases': [
-        'Kimi-K2-0711-Preview',
-        'kimi-k2-0711-preview'
+        'Kimi K2 0905 Preview'
       ],
       'auto': true
     },
     {
-      'id': 'Kimi-K2-0905-Preview',
+      'id': 'Kimi K2 Turbo Preview',
       'vendor': 'Moonshot',
       'color': '#B79CFF',
       'aliases': [
-        'Kimi-K2-0905-Preview',
-        'kimi-k2-0905-preview'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Kimi-K2-Turbo-Preview',
-      'vendor': 'Moonshot',
-      'color': '#B79CFF',
-      'aliases': [
-        'Kimi-K2-Turbo-Preview',
-        'kimi-k2-turbo-preview'
+        'Kimi K2 Turbo Preview'
       ],
       'auto': true
     },
@@ -1936,16 +1618,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Lavender',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Lavender',
-        'lavender'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Ling 2.6 Flash',
       'vendor': 'inclusionAI',
       'color': '#8FD97A',
@@ -2000,6 +1672,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Llama 3.1 Nemotron Ultra 253B',
+      'vendor': 'Meta',
+      'color': '#6791F2',
+      'aliases': [
+        'Llama 3.1 Nemotron Ultra 253B'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Llama 3.3 70B',
       'vendor': 'Meta',
       'color': '#6791F2',
@@ -2031,8 +1712,7 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'Meta',
       'color': '#6791F2',
       'aliases': [
-        'Llama 4 Scout',
-        'llama-4-scout'
+        'Llama 4 Scout'
       ],
       'auto': true
     },
@@ -2042,16 +1722,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Llama 4 Scout Instruct'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Llama-3.1-Nemotron-Ultra-253b',
-      'vendor': 'Meta',
-      'color': '#6791F2',
-      'aliases': [
-        'Llama-3.1-Nemotron-Ultra-253b',
-        'llama-3.1-nemotron-ultra-253b'
       ],
       'auto': true
     },
@@ -2155,22 +1825,21 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Macaroni',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Macaroni',
-        'macaroni'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Magistral Medium',
       'vendor': 'Mistral',
       'color': '#FF8A66',
       'aliases': [
         'Magistral Medium',
         'Magistral Medium (Thinking)'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Magistral Medium 1.2 (2509)',
+      'vendor': 'Mistral',
+      'color': '#FF8A66',
+      'aliases': [
+        'Magistral Medium 1.2 (2509)'
       ],
       'auto': true
     },
@@ -2184,6 +1853,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Magistral Small 1.2 (2509)',
+      'vendor': 'Mistral',
+      'color': '#FF8A66',
+      'aliases': [
+        'Magistral Small 1.2 (2509)'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Magistral-Medium-2506',
       'vendor': 'MistralAI',
       'color': '#9298A1',
@@ -2193,31 +1871,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Magistral-Medium-2509',
-      'vendor': 'Mistral',
-      'color': '#FF8A66',
-      'aliases': [
-        'Magistral-Medium-2509',
-        'magistral-medium-2509'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Magistral-Small-2506',
       'vendor': 'MistralAI',
       'color': '#9298A1',
       'aliases': [
         'Magistral-Small-2506'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Magistral-Small-2509',
-      'vendor': 'Mistral',
-      'color': '#FF8A66',
-      'aliases': [
-        'Magistral-Small-2509',
-        'magistral-small-2509'
       ],
       'auto': true
     },
@@ -2253,8 +1911,7 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'Inception',
       'color': '#7FC3E0',
       'aliases': [
-        'Mercury 2',
-        'mercury-2'
+        'Mercury 2'
       ],
       'auto': true
     },
@@ -2273,8 +1930,7 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'Xiaomi',
       'color': '#FFB84D',
       'aliases': [
-        'MiMo-V2-Flash',
-        'mimo-v2-flash'
+        'MiMo-V2-Flash'
       ],
       'auto': true
     },
@@ -2324,6 +1980,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'MiniMax H3-Image',
+      'vendor': 'MiniMax',
+      'color': '#FF6F9E',
+      'aliases': [
+        'MiniMax H3-Image'
+      ],
+      'auto': true
+    },
+    {
       'id': 'MiniMax M1 80k',
       'vendor': 'MiniMaxAI',
       'color': '#9298A1',
@@ -2343,21 +2008,29 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'MiniMax M2 Stable',
+      'vendor': 'MiniMax',
+      'color': '#FF6F9E',
+      'aliases': [
+        'MiniMax M2 Stable'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'MiniMax Music 3.0',
+      'vendor': 'MiniMax',
+      'color': '#FF6F9E',
+      'aliases': [
+        'MiniMax Music 3.0'
+      ],
+      'auto': true
+    },
+    {
       'id': 'MiniMax-M1-40k',
       'vendor': 'MiniMaxAI',
       'color': '#9298A1',
       'aliases': [
         'MiniMax-M1-40k'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'MiniMax-M2-Stable',
-      'vendor': 'MiniMax',
-      'color': '#FF6F9E',
-      'aliases': [
-        'MiniMax-M2-Stable',
-        'minimax-m2-stable'
       ],
       'auto': true
     },
@@ -2371,11 +2044,29 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Ministral 3 14B (2512)',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'Ministral 3 14B (2512)'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Ministral 3 3B',
       'vendor': 'Mistral',
       'color': '#FF8A66',
       'aliases': [
         'Ministral 3 3B'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Ministral 3 3B (2512)',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'Ministral 3 3B (2512)'
       ],
       'auto': true
     },
@@ -2389,32 +2080,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Ministral-14b-2512',
+      'id': 'Ministral 3 8B (2512)',
       'vendor': '其他',
       'color': '#9298A1',
       'aliases': [
-        'Ministral-14b-2512',
-        'ministral-14b-2512'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Ministral-3b-2512',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Ministral-3b-2512',
-        'ministral-3b-2512'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Ministral-8b-2512',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Ministral-8b-2512',
-        'ministral-8b-2512'
+        'Ministral 3 8B (2512)'
       ],
       'auto': true
     },
@@ -2428,6 +2098,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Mistral Large 2.1 (2411)',
+      'vendor': 'Mistral',
+      'color': '#FF8A66',
+      'aliases': [
+        'Mistral Large 2.1 (2411)'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Mistral Large 3',
       'vendor': 'Mistral',
       'color': '#FF8A66',
@@ -2437,12 +2116,20 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Mistral Large 3 (2512)',
+      'vendor': 'Mistral',
+      'color': '#FF8A66',
+      'aliases': [
+        'Mistral Large 3 (2512)'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Mistral Large 4 Oss',
       'vendor': 'Mistral',
       'color': '#FF8A66',
       'aliases': [
-        'Mistral Large 4 Oss',
-        'mistral-large-4-oss'
+        'Mistral Large 4 Oss'
       ],
       'auto': true
     },
@@ -2452,6 +2139,24 @@ window.MODEL_MAP_AUTO = {
       'color': '#FF8A66',
       'aliases': [
         'Mistral Medium 3'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Mistral Medium 3 (2505)',
+      'vendor': 'Mistral',
+      'color': '#FF8A66',
+      'aliases': [
+        'Mistral Medium 3 (2505)'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Mistral Medium 3.1 (2508)',
+      'vendor': 'Mistral',
+      'color': '#FF8A66',
+      'aliases': [
+        'Mistral Medium 3.1 (2508)'
       ],
       'auto': true
     },
@@ -2470,6 +2175,16 @@ window.MODEL_MAP_AUTO = {
       'color': '#FF8A66',
       'aliases': [
         'Mistral Small 3.1'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Mistral Small 3.2',
+      'vendor': 'Mistral',
+      'color': '#FF8A66',
+      'aliases': [
+        'Mistral Small 3.2',
+        'Mistral-Small-3.2'
       ],
       'auto': true
     },
@@ -2493,90 +2208,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Mistral-Large-2411',
-      'vendor': 'Mistral',
-      'color': '#FF8A66',
-      'aliases': [
-        'Mistral-Large-2411',
-        'mistral-large-2411'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Mistral-Large-2512',
-      'vendor': 'Mistral',
-      'color': '#FF8A66',
-      'aliases': [
-        'Mistral-Large-2512',
-        'mistral-large-2512'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Mistral-Large-4-0',
-      'vendor': 'Mistral',
-      'color': '#FF8A66',
-      'aliases': [
-        'Mistral-Large-4-0',
-        'mistral-large-4-0'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Mistral-Medium-2505',
-      'vendor': 'Mistral',
-      'color': '#FF8A66',
-      'aliases': [
-        'Mistral-Medium-2505',
-        'mistral-medium-2505'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Mistral-Medium-2508',
-      'vendor': 'Mistral',
-      'color': '#FF8A66',
-      'aliases': [
-        'Mistral-Medium-2508',
-        'mistral-medium-2508'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Mistral-Small-2506',
-      'vendor': 'Mistral',
-      'color': '#FF8A66',
-      'aliases': [
-        'Mistral-Small-2506',
-        'mistral-small-2506'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Mistral-Small-3.1-24B-Instruct-2503',
       'vendor': 'MistralAI',
       'color': '#9298A1',
       'aliases': [
         'Mistral-Small-3.1-24B-Instruct-2503'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Mistral-Small-3.2',
-      'vendor': 'MistralAI',
-      'color': '#9298A1',
-      'aliases': [
-        'Mistral-Small-3.2'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Mumble',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Mumble',
-        'mumble'
       ],
       'auto': true
     },
@@ -2720,12 +2356,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Nex-N2-Pro',
+      'id': 'Nex N2 Pro',
       'vendor': '其他',
       'color': '#9298A1',
       'aliases': [
-        'Nex-N2-Pro',
-        'nex-n2-pro'
+        'Nex N2 Pro'
       ],
       'auto': true
     },
@@ -2739,16 +2374,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Notebook',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Notebook',
-        'notebook'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Nova Pro',
       'vendor': 'Amazon',
       'color': '#9298A1',
@@ -2758,22 +2383,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Ohio',
+      'id': 'Olmo 3.1 32B Think',
       'vendor': '其他',
       'color': '#9298A1',
       'aliases': [
-        'Ohio',
-        'ohio'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Olmo-3.1-32b-Think',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Olmo-3.1-32b-Think',
-        'olmo-3.1-32b-think'
+        'Olmo 3.1 32B Think'
       ],
       'auto': true
     },
@@ -3004,6 +2618,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Prime Intellect: INTELLECT-3',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'Prime Intellect: INTELLECT-3'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Quasar 438B',
       'vendor': 'Multiverse Computing',
       'color': '#9298A1',
@@ -3085,11 +2708,30 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Qwen3 30B-A3B',
+      'vendor': 'Alibaba',
+      'color': '#FF9A3D',
+      'aliases': [
+        'Qwen3 30B-A3B',
+        'Qwen3-30B-A3B'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Qwen3-235B-A22B-2507',
       'vendor': '阿里巴巴',
       'color': '#9298A1',
       'aliases': [
         'Qwen3-235B-A22B-2507'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Qwen3-235B-A22B-Instruct-2507',
+      'vendor': 'Alibaba',
+      'color': '#FF9A3D',
+      'aliases': [
+        'Qwen3-235B-A22B-Instruct-2507'
       ],
       'auto': true
     },
@@ -3110,26 +2752,6 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Qwen3-235b-A22b Instruct (25/07)',
         'Qwen3-235b-a22b Instruct (25/07)'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Qwen3-235b-A22b-Instruct-2507',
-      'vendor': 'Alibaba',
-      'color': '#FF9A3D',
-      'aliases': [
-        'Qwen3-235b-A22b-Instruct-2507',
-        'qwen3-235b-a22b-instruct-2507'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Qwen3-30B-A3B',
-      'vendor': 'Alibaba',
-      'color': '#FF9A3D',
-      'aliases': [
-        'Qwen3-30B-A3B',
-        'qwen3-30b-a3b'
       ],
       'auto': true
     },
@@ -3220,8 +2842,7 @@ window.MODEL_MAP_AUTO = {
       'color': '#FF9A3D',
       'aliases': [
         'Qwen3.5 397B A17B',
-        'Qwen3.5-397B-A17B',
-        'qwen3.5-397b-a17b'
+        'Qwen3.5-397B-A17B'
       ],
       'auto': true
     },
@@ -3232,6 +2853,15 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Qwen3.5 Flash',
         'Qwen3.5-Flash'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Qwen3.5 Plus 02-15',
+      'vendor': 'Alibaba',
+      'color': '#FF9A3D',
+      'aliases': [
+        'Qwen3.5 Plus 02-15'
       ],
       'auto': true
     },
@@ -3308,16 +2938,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Qwen3.5-Plus-02-15',
-      'vendor': 'Alibaba',
-      'color': '#FF9A3D',
-      'aliases': [
-        'Qwen3.5-Plus-02-15',
-        'qwen3.5-plus-02-15'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Qwen3.5-Plus-NoThinking',
       'vendor': 'Alibaba',
       'color': '#FF9A3D',
@@ -3349,8 +2969,7 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'Alibaba',
       'color': '#FF9A3D',
       'aliases': [
-        'Qwen3.8 Max Preview',
-        'qwen3.8-max-preview'
+        'Qwen3.8 Max Preview'
       ],
       'auto': true
     },
@@ -3384,41 +3003,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Radon',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Radon',
-        'radon'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Riftrunner',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Riftrunner',
-        'riftrunner'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Ripple-65B Preview',
       'vendor': 'Ricursive Intelligence',
       'color': '#9298A1',
       'aliases': [
         'Ripple-65B Preview'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Rockhopper',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Rockhopper',
-        'rockhopper'
       ],
       'auto': true
     },
@@ -3488,12 +3077,20 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Snowhare',
-      'vendor': '其他',
-      'color': '#9298A1',
+      'id': 'Solar Mini 4',
+      'vendor': 'Upstage',
+      'color': '#6FBFB0',
       'aliases': [
-        'Snowhare',
-        'snowhare'
+        'Solar Mini 4'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Solar Mini 4.5 Preview',
+      'vendor': 'Upstage',
+      'color': '#6FBFB0',
+      'aliases': [
+        'Solar Mini 4.5 Preview'
       ],
       'auto': true
     },
@@ -3521,36 +3118,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#6FBFB0',
       'aliases': [
         'Solar Pro 3'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Solar-Mini4',
-      'vendor': 'Upstage',
-      'color': '#6FBFB0',
-      'aliases': [
-        'Solar-Mini4',
-        'solar-mini4'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Solar-Mini4-5-Preview',
-      'vendor': 'Upstage',
-      'color': '#6FBFB0',
-      'aliases': [
-        'Solar-Mini4-5-Preview',
-        'solar-mini4-5-preview'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Solar-Pro4-Direct',
-      'vendor': 'Upstage',
-      'color': '#6FBFB0',
-      'aliases': [
-        'Solar-Pro4-Direct',
-        'solar-pro4-direct'
       ],
       'auto': true
     },
@@ -3604,8 +3171,7 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'StepFun',
       'color': '#6C4AB6',
       'aliases': [
-        'Step 3.7 Flash',
-        'step-3.7-flash'
+        'Step 3.7 Flash'
       ],
       'auto': true
     },
@@ -3643,8 +3209,7 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Trinity Large',
         'Trinity Large Thinking',
-        'Trinity-Large-Thinking',
-        'trinity-large-thinking'
+        'Trinity-Large-Thinking'
       ],
       'auto': true
     },
@@ -3693,26 +3258,6 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'V0-1.5-Md',
         'v0-1.5-md'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Washington',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Washington',
-        'washington'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Yoda',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Yoda',
-        'yoda'
       ],
       'auto': true
     },

@@ -6,7 +6,7 @@
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
   'updated': '2026-12-04',
-  'refreshedAt': '2026-12-04 11:21',
+  'refreshedAt': '2026-12-04 19:05',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,15 +18,15 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 25,
-    'datedEntries': 365,
-    'latestDate': '2026-12-03'
+    'datedEntries': 369,
+    'latestDate': '2026-12-04'
   },
   'vendors': [
     {
       'vendor': 'MiniMax',
-      'date': '2026-12-03',
+      'date': '2026-12-04',
       'model': 'MiniMax M4',
-      'src': 'ModelDial'
+      'src': 'Official'
     },
     {
       'vendor': 'StepFun',

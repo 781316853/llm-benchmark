@@ -72,7 +72,19 @@ const QWEN4MAX_CAVEAT = "Qwen 官方发布自测(2026-11-16);官方仅给汇总�
 const HY4FLASH_URL = "https://hy.tencent.com/research/hy4-flash";
 const HY4FLASH_CAVEAT = "腾讯混元 Hy4 flash 官方发布自测(2026-11-16);DeepSWE 用 mini-SWE-agent,TB 4.0 用 Claude Code 框架,ProgramBench 仅公布 Almost,AutomationBench 为公开 600 题,协议与基准官方实测榜不保证可比";
 
-// OpenAI GPT-6.1 Terra 发布(2026-10-27):
+// MiniMax M4 官方发布(2026-12-03):https://www.minimax.io/blog/m4
+// 官方合并图(png)给出 30 项成绩,但「正文无 HTML 表格、只有图片」,故分数仍需人工按图转录(T2)。
+// 图与图注要点(转录前必读,决定「能收哪几行」):
+//   ① thinking effort 全表均为 Max;
+//   ② Terminal Bench 4.1 = 56.6,来源 Artificial Analysis(官方明示「成绩来自 AA」);
+//   ③ Vibe Code 76.4「由 vals.ai 进行测评」、DesignArena / Code Arena 为人工投票榜的 AutoEval 成绩;
+//   ④ Posttrain 38.2 为「按官方 v1.2 配置内部自测」;
+//   ⑤ HLE / GPQA 官方图里没有这两行 —— 故本模型不设 HLE / GPQA 种子(绝不臆造)。
+// 口径判定:只收「站内同名榜 + 同版本 + 同测量口径」的项;口径不可比的宁可不录(见下方各榜取舍)。
+const MINIMAX_M4_URL = "https://www.minimax.io/blog/m4";
+const MINIMAX_M4_CAVEAT = "MiniMax M4 官方发布自测(2026-12-03,thinking effort 全表 Max);官方发布页成绩为整图(PNG),本表按图人工转录;官方未逐行标注 harness/温度,与基准官方实测榜不保证可比";
+
+// GPT-6.1 Terra 发布(2026-10-27):
 //   Terminal-Bench 4.0 最高推理档解决率 50.3%;官方发布页未标注 harness/温度,与官方实测榜不保证可比。
 //   OpenAI 未公布该模型的 DeepSWE v1.1,故不设 DeepSWE 种子(不臆造分数)。
 const OPENAI_TERRA_CAVEAT = "OpenAI 官方发布自测(GPT-6.1 Terra,2026-10-27);Terminal-Bench 4.0 最高推理档 50.3%,官方未标注 harness/温度,与基准官方实测榜不保证可比";
@@ -118,6 +130,9 @@ const SEEDS = {
   // Terminal-Bench-Science 0.1:站内主源为 Harbor Hub 官方榜(17 条),explainx 镜像仅作回退;补 Kimi 官方自测。
   tbscience: [
     { name: "Kimi K3.1 Pro", score: 38.1, agent: "Claude Code", effort: "max", date: "2026-10-24", src: "moonshot-official", note: MS_CAVEAT, sourceUrl: MS_BLOG_URL },
+    // MiniMax M4 官方合并图 42.9(图注「Terminal Bench Science:采用厂商或官方榜单成绩」)。
+    // 2026-12-04 实测 Harbor Hub 官方榜尚无 M4,故按 T2 厂商自测入种子层补缺。
+    { name: "MiniMax M4", score: 42.9, effort: "max", date: "2026-12-03", src: "minimax-official", note: MINIMAX_M4_CAVEAT, sourceUrl: MINIMAX_M4_URL },
     // 腾讯混元 Hy4 正式版官方自测 19.8(Claude Code 框架,同榜同版本 0.1)。
     { name: "Hy4", score: 19.8, agent: "Claude Code", date: "2026-11-04", src: "tencent-official", note: HY4_CAVEAT, sourceUrl: HY4_URL },
     // Anthropic 官方发布自测 74.6(highest-available effort;harness 未标注,与官方实测榜不保证可比)。
