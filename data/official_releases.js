@@ -7,7 +7,7 @@
 // 注:图表为图片、或表格结构非常规的发布页无法解析,其分数仍按 official-seeds.js 人工转录(T2)补充。
 window.OFFICIAL_RELEASES = {
   'updated': '2026-12-04',
-  'refreshedAt': '2026-12-04 18:46',
+  'refreshedAt': '2026-12-04 19:23',
   'sources': [
     'qwen-official',
     'tencent-official',
@@ -64,7 +64,7 @@ window.OFFICIAL_RELEASES = {
       'model': 'MiniMax M4',
       'vendor': 'MiniMax',
       'src': 'minimax-official',
-      'date': '2026-12-04',
+      'date': '2026-12-03',
       'title': 'MiniMax M4: The Intelligence Frontier Under Compute Constraints',
       'url': 'https://www.minimax.io/blog/m4'
     },
@@ -142,7 +142,7 @@ window.OFFICIAL_RELEASES = {
       'src': 'minimax-official',
       'vendor': 'MiniMax',
       'title': 'MiniMax M4: The Intelligence Frontier Under Compute Constraints',
-      'date': '2026-12-04',
+      'date': '2026-12-03',
       'url': 'https://www.minimax.io/blog/m4',
       'models': [
         'MiniMax M4'

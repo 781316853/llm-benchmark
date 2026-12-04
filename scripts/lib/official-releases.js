@@ -228,6 +228,8 @@ function flattenModels(releases) {
 //   titlePattern 从单篇 HTML 取标题的正则(第 1 捕获组)
 //   linkPattern  从单篇 HTML 取链接的正则(第 1 捕获组;可为相对路径,与 site 拼接)
 //   datePattern  从单篇 HTML 取日期的正则(第 1 捕获组,YYYY-MM-DD 或 ISO)
+//   dateOverrides 发布日期修正:{ 文章路径: "YYYY-MM-DD" };文章发布时间与模型发布日期
+//                不一致时用它钉回厂商公告口径(未列出的文章仍用 datePattern 取到的日期)
 //   maxItems     最多取几条(默认 30)
 //   linkGroup    itemPattern 里直接取链接的捕获组序号;给了就不再用 linkPattern
 //   blockGroup   用 itemPattern 的哪个捕获组作为「单篇文章块」。默认 1;
@@ -258,7 +260,14 @@ async function fetchHtmlList(src, limit) {
     if (link && !/^https?:\/\//i.test(link)) {
       link = (src.site || src.url).replace(/\/$/, "") + "/" + link.replace(/^\//, "");
     }
-    const date = isoSlice(pick(src.datePattern)) || "";
+    let date = isoSlice(pick(src.datePattern)) || "";
+    // dateOverrides:卡片的 <time> 是「文章发布时间」,可能比「模型发布日期」晚 1 天。
+    // 发布时钟对同一厂商取最晚日,若不修正会把整体发布日期往后拖,故按文章路径钉回公告口径。
+    if (src.dateOverrides && link) {
+      const path = String(link).replace(/^https?:\/\/[^/]+/i, "").replace(/[?#].*$/, "");
+      const ov = src.dateOverrides[path];
+      if (ov) date = isoSlice(ov) || date;
+    }
     if (!title) continue;
     out.push({
       src: src.id, vendor: src.vendor, title: title, date: date,

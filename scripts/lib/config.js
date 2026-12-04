@@ -755,8 +755,9 @@ module.exports = {
         // 用 itemPattern 切分整张卡片、再分别取 href / 标题 / 日期。
         // ⚠ 单篇正文里成绩是图片(m4-bench-merged-en-hd.png 等),无 <table>,故本源只产出
         //   「模型名 + 日期 + 基准提及 + 图表图片」,分数仍走 official-seeds.js 人工转录。
-        // ⚠ 日期取卡片 <time>(文章发布时间),与厂商公告的「模型发布日期」可能差 1 天
-        //   (实测 M4:卡片 12-04、厂商/ModelDial 12-03);发布时钟取最晚日,故显示 12-04。
+        // ⚠ 日期取卡片 <time>(文章发布时间),与厂商公告的「模型发布日期」可能差 1 天。
+        //   发布时钟对同一厂商取「最晚日」,文章晚发会把发布日期整体后移;故用 dateOverrides
+        //   按文章路径把发布日期钉回厂商公告口径(实测 M4:卡片 12-04、公告/ModelDial 12-03)。
         // 用国际站(.io):国内站 minimaxi.com 会 302 到 minimax.cn,两者卡片结构一致。
         id: "minimax-official", vendor: "MiniMax", type: "html-list",
         url: "https://www.minimax.io/blog",
@@ -769,6 +770,11 @@ module.exports = {
         linkGroup: 1,
         blockGroup: 0,
         datePattern: '<time[^>]*dateTime="([^"]+)"',
+        // 发布日期修正:键 = 文章 URL 路径,值 = 厂商公告的模型发布日期(YYYY-MM-DD)。
+        // 只在「文章发布时间与该模型发布日期不一致」时补;未列出的文章一律用卡片 <time>。
+        dateOverrides: {
+          "/blog/m4": "2026-12-03"  // 卡片 <time> 记 12-04,厂商公告与 ModelDial 均为 12-03
+        },
         maxItems: 30
       }
     ]
