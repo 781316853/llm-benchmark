@@ -449,6 +449,7 @@
       "权威基准": "Reference benchmarks",
       "刷新间隔": "Refresh interval",
       "数据年龄": "Data age",
+      "刚刚": "just now",
       "正在加载数据...": "Loading data…",
       "仅用于学习与对比展示 · 数据版权归原作者 · 各榜单数据以其官方页面为准":
         "For study and comparison only · Data © original authors · Each leaderboard's official page prevails",

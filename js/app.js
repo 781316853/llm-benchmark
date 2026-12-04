@@ -163,10 +163,10 @@
     var h = (Date.now() - utc) / 36e5;
     return h > 0 ? h : 0;
   }
-  // 年龄文案:"不足 1h" / "17h" / "2d";null 兜底 "—"
+  // 年龄文案:"刚刚" / "17h" / "2d";null 兜底 "—"(短文案,避免在仪表框三等分格子里换行)
   function ageLabel(h) {
     if (h == null) return "—";
-    if (h < 1) return "不足 1h";
+    if (h < 1) return "刚刚";
     if (h < 24) return Math.max(1, Math.round(h)) + "h";
     return Math.floor(h / 24) + "d";
   }
