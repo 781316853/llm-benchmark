@@ -6,13 +6,13 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-04',
-  'refreshedAt': '2026-12-04 21:43',
+  'refreshedAt': '2026-12-05 06:05',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3430,
-    'afterMerge': 3402,
-    'needsZh': 2267,
-    'translated': 2267,
+    'afterToolDedupe': 3435,
+    'afterMerge': 3407,
+    'needsZh': 2272,
+    'translated': 2272,
     'untranslated': 0
   },
   'zh': {
@@ -732,6 +732,7 @@ window.CHANGELOG_MONTHLY = {
     '55a65079-85': '添加了CODEX DOCTOR --network-only ，用于重点配置、连接和WebSocket诊断',
     '55c4cd30-128': '已将 oidc.groups_jsonpath 添加到 Claude 应用网关，以便使用 JSONPath（RFC 9535）的一个小子集从对象列表的匹配条目中读取组。',
     '55c8d1f4-64': '为内联任务工具的 ASCII 字符添加代理颜色并高亮代理名称',
+    '55d204ba-125': '已将 built_in 添加到钩子接收的 MCP 服务器详细信息中：Claude Desktop 会在其自己的服务器上设置该项，其中一些服务器会运行命令或控制计算机',
     '55da2878-70': '当计划任务（/loop、CronCreate）触发时，在对话记录中新增时间戳标记',
     '563dd545-116': '[Claude 标签] 在 Claude 标签管理设置中，将个人连接器从带有“编辑”对话框的行更改为“Claude 的访问权限”下单独的选项卡。',
     '56517bd7-99': '当OTEL_LOG_TOOL_CONTENT = 1时，向tool.output OpenTelemetry span事件添加了MCP工具、WebFetch和WebSearch输出',
@@ -1699,6 +1700,7 @@ window.CHANGELOG_MONTHLY = {
     'bf449e78-88': '为模组添加了$ .ui.view ({agentId}) ：当您询问时，在主视图中显示代理的会话记录， $ .ui.view ({})返回',
     'bf754f04-136': '新增 CLAUDE_CODE_MAX_MCP_DESCRIPTION_LENGTH，可调整会话中所有 MCP 服务器的 MCP 工具描述与服务器说明的 2048 字符上限',
     'bf86014c-47': '桌面应用现在会加载用户 shell 环境变量',
+    'bf9c8ac-97': '在终端中添加了 /plugin install：输入或粘贴 git@ 或所有者/仓库地址即可安装插件并立即使用',
     'c0079bc6-106': '在Codex继续工作的同时，使用建议的选择或自定义文本内联回答问题，而不会丢失您的主要草稿',
     'c00fdf62-124': '添加了占位符渲染站点，以便模组可以设置空提示的灰色示例行，并在/plugin中添加“示例提示”开关，用于关闭“尝试……”示例',
     'c017e6b4-63': '当只读 MCP 工具声明 readOnlyHint 时，允许其并发运行',
@@ -1712,6 +1714,7 @@ window.CHANGELOG_MONTHLY = {
     'c096dff8-63': '新增 OPENCODE_EXPERIMENTAL_DISABLE_COPY_ON_SELECT 环境变量',
     'c0a85e10-22': '增加会话操作测试',
     'c0b43f2b-100': '在客服代表视图中添加了/effort和/fast ，以设置新会话的开始位置；裸/model、/effort或/fast现在会打开一个选择器',
+    'c0ca0bac-82': '为模组添加了图片卡片：在终端中，按钮可以同时包含框和图像元素作为一个控件',
     'c0d395c8-77': '当MCP服务器在工具调用期间请求更多OAuth范围时，添加了重新身份验证提示',
     'c0ec6182-29': '为应用增加模型设置',
     'c0f47512-121': '在托管设置中新增 pluginTrustMessage，可在安装前显示的插件信任警告后追加组织专属说明',
@@ -1789,6 +1792,7 @@ window.CHANGELOG_MONTHLY = {
     'c70353fc-110': 'Amazon Bedrock在兼容型号上支持多Agent V2和Ultra推理； Bedrock Mantle还接受AWS GovCloud区域',
     'c7250e18-42': '会话菜单新增复制上一条助手消息',
     'c7380f40-151': '[Claude 标签] 修复了频道或工作区的“环境”设置将贵组织的默认值命名为其他值的问题（当工作区或 Slack 页面设置为其他值时）；现在它会显示继承自哪里。',
+    'c73b34c0-115': '为模组面板添加了 overflowY=\'scroll\' ，解绑了 ui.key 中的和弦，为正在进行的进度添加了旋转图标，并在模组的 Markdown 中添加了可点击的文件路径',
     'c747e75c-28': '为应用添加模型变体支持',
     'c74920e7-61': '将% motion添加到vim模式：单独或使用d/c/y跳转到匹配的括号',
     'c7bea0b8-104': '将 .jj 和 .sl 加入 VCS 目录排除列表，使 Grep 和文件自动补全不会深入 Jujutsu 或 Sapling 元数据',
@@ -1897,6 +1901,7 @@ window.CHANGELOG_MONTHLY = {
     'd45e8c3c-95': '当省略 config_server.oauth 时，Codex 会自动发现由配置服务器发布的 OAuth 端点。（ ）',
     'd4989110-65': '新增 prompt_async 功能，接收提示后立即返回',
     'd4eced74-64': '将GPT-6.1 Terra添加到捆绑、Vertex AI和Amazon Bedrock模型目录中',
+    'd51e762c-156': '为桌面、云和远程控制会话中的运行技能添加了“在后台运行”，第三方提供商除外；其前置事项中的 background: false 会将其保留在对话中',
     'd54ee478-55': '为 Kimi K2.5 模型增加推荐的 topP 和 temperature 设置',
     'd56c63df-123': '在 PreToolUse 钩子中新增「defer」权限决策 — 无头会话可在工具调用处暂停，并使用 -p --resume 恢复以便钩子重新评估',
     'd57e6419-118': 'Codex 现在可接收定时的 UTC 时间提醒并直接查询当前时间，包括通过客户端提供的 app-server 时钟',
@@ -2288,7 +2293,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 223,
+      'count': 228,
       'toolCount': 5,
       'multi': [],
       'tools': [
@@ -2296,7 +2301,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -2393,6 +2398,41 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
+            {
+              'key': '55d204ba-125',
+              'text': 'Added built_in to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer',
+              'date': '2026-12-04',
+              'version': '2.1.337',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.337'
+            },
+            {
+              'key': 'bf9c8ac-97',
+              'text': 'Added /plugin install in the terminal: type or paste a git@, or owner/repo address to install a plugin and use it right away',
+              'date': '2026-12-04',
+              'version': '2.1.337',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.337'
+            },
+            {
+              'key': 'c0ca0bac-82',
+              'text': 'Added picture cards for mods: in the terminal, a Button can hold Box and Image elements as one control',
+              'date': '2026-12-04',
+              'version': '2.1.337',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.337'
+            },
+            {
+              'key': 'c73b34c0-115',
+              'text': 'Added overflowY=\'scroll\' for a mod\'s pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod\'s Markdown',
+              'date': '2026-12-04',
+              'version': '2.1.337',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.337'
+            },
+            {
+              'key': 'd51e762c-156',
+              'text': 'Added \'Run in background\' for a running skill in Desktop, cloud and Remote Control sessions, except on third-party providers; background: false in its frontmatter keeps it in the conversation',
+              'date': '2026-12-04',
+              'version': '2.1.337',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.337'
+            },
             {
               'key': '13359ee0-83',
               'text': 'Added requiredByOrganization to claude plugin list --json for plugins your organization requires',
@@ -3689,7 +3729,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
             }
           ],
-          'count': 185
+          'count': 190
         },
         {
           'id': 'opencode',
@@ -4267,7 +4307,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -7429,7 +7469,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -9778,7 +9818,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -12310,7 +12350,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -13778,7 +13818,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -14726,7 +14766,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -16223,7 +16263,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -17038,7 +17078,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -18315,7 +18355,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {

@@ -396,6 +396,7 @@ window.SEEN = {
     'deepswe|Ergo 1.0': '2026-12-03',
     'tbench|GLM 5.4': '2026-12-04',
     'deepswe|Step 5': '2026-12-04',
-    'datalearner|Step 5': '2026-12-04'
+    'datalearner|Step 5': '2026-12-04',
+    'llm|MiniMax-M4 (max)': '2026-12-04'
   }
 };

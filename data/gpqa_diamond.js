@@ -13,7 +13,7 @@ window.GPQA_DIAMOND = {
   'officialUrl': 'https://github.com/idavidrein/gpqa',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'updated': '2026-12-04',
-  'refreshedAt': '2026-12-04 21:43',
+  'refreshedAt': '2026-12-05 06:05',
   'stats': {
     'tasks': 198,
     'entries': 270,

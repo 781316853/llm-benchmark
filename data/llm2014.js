@@ -14,7 +14,7 @@ window.LLM2014 = {
   source: "llm2014 Agentic",
   url: "https://llm2014.github.io/llm_benchmark/#category=code_v3&dataset=code_v3%7C2026-12%7C0",
   updated: "2026-12-04",
-  refreshedAt: "2026-12-04 21:43",
+  refreshedAt: "2026-12-05 06:05",
   desc: "个人私有滚动题库的长期跟踪评测,要求从零构建实际应用(MacOS/Flutter/Web/Game/Rust 等)并按通过情况评级。",
   // 官方说明文案(源站 i18n.js):grades=档位说明,projects=项目说明(字母代号 -> 项目构成)
   notes: {
@@ -2313,6 +2313,23 @@ window.LLM2014 = {
         'think': 1
       },
       {
+        'model': 'MiniMax-M4 (max)',
+        'cells': [
+          '4/A(16.99)',
+          '7/A(56.79)',
+          '6/B+(32.45)',
+          'Pending',
+          '7/A(68.01)',
+          'Pending',
+          '22/C(16.79)',
+          '24/C+(49.44)',
+          'C(17.97)'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
         'model': 'Gemini 4 Argon (high)',
         'cells': [
           '10/B($0.85)',
@@ -2347,23 +2364,6 @@ window.LLM2014 = {
         'think': 1
       },
       {
-        'model': 'GLM-5.4 (max)',
-        'cells': [
-          '6/B+(72.76)',
-          '14/B(222.77)',
-          'Failed',
-          'Skip',
-          '22/B(309.51)',
-          'Skip',
-          '22/D(168.09)',
-          '30/C+(144.04)',
-          'C(69.62)'
-        ],
-        'unprompted': 0,
-        'ide': 'Claude Code',
-        'think': 1
-      },
-      {
         'model': 'Hy4 (high)',
         'cells': [
           '10/B(11.21)',
@@ -2375,6 +2375,23 @@ window.LLM2014 = {
           '18/C(31.23)',
           '58/D(25.48)',
           'C+(25.06)'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'GLM-5.4 (max)',
+        'cells': [
+          '6/B+(72.76)',
+          '14/B(222.77)',
+          'Failed',
+          'Skip',
+          '22/B(309.51)',
+          'Skip',
+          '22/D(168.09)',
+          '30/C+(144.04)',
+          'C(69.62)'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
@@ -2510,7 +2527,7 @@ window.LLM2014 = {
           'Skip',
           'Failed',
           'Skip',
-          'Skip'
+          'D(30.59)'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',

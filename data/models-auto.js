@@ -4,10 +4,10 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-04',
   'stats': {
-    'total': 357,
-    'knownVendor': 330,
+    'total': 359,
+    'knownVendor': 332,
     'otherVendor': 27,
-    'skippedManual': 2509,
+    'skippedManual': 2516,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -847,6 +847,24 @@ window.MODEL_MAP_AUTO = {
       'color': '#35C7A4',
       'aliases': [
         'GPT-5.6 Luna 2026-07-30'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'GPT-6 Luna None',
+      'vendor': 'OpenAI',
+      'color': '#35C7A4',
+      'aliases': [
+        'GPT-6 Luna None'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'GPT-6.1 Terra None',
+      'vendor': 'OpenAI',
+      'color': '#35C7A4',
+      'aliases': [
+        'GPT-6.1 Terra None'
       ],
       'auto': true
     },

@@ -12,7 +12,7 @@ window.NL2REPO = {
   'officialUrl': 'https://github.com/multimodal-art-projection/NL2RepoBench',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'updated': '2026-12-04',
-  'refreshedAt': '2026-12-04 21:43',
+  'refreshedAt': '2026-12-05 06:05',
   'stats': {
     'tasks': 103,
     'entries': 62
@@ -212,6 +212,9 @@ window.NL2REPO = {
       'score': 51.7,
       'license': '免费商用授权',
       'src': 'datalearner',
+      'size': '35B',
+      'context': '983K',
+      'cost': '$ 0.06 / $ 0.36',
       'rank': 20
     },
     {

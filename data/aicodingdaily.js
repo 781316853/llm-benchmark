@@ -17,7 +17,7 @@ window.AICODINGDAILY = {
   },
   'updated': '',
   'refreshNote': '源站按周更新',
-  'refreshedAt': '2026-12-04 21:43',
+  'refreshedAt': '2026-12-05 06:05',
   'stats': {
     'entries': 67,
     'models': 44
@@ -960,7 +960,7 @@ window.AICODINGDAILY = {
       'model': 'Gemini 4 Neon',
       'effort': 'Medium',
       'score': 84.12,
-      'costUsd': 0.588,
+      'costUsd': 0.5811,
       'timeSec': 237,
       'timeStr': '03:57',
       'harness': 'Antigravity',
