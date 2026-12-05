@@ -6,11 +6,11 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-05',
-  'refreshedAt': '2026-12-05 21:36',
+  'refreshedAt': '2026-12-06 05:58',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3444,
-    'afterMerge': 3416,
+    'afterToolDedupe': 3446,
+    'afterMerge': 3418,
     'needsZh': 2274,
     'translated': 2274,
     'untranslated': 0
@@ -2295,8 +2295,8 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 238,
-      'toolCount': 6,
+      'count': 240,
+      'toolCount': 7,
       'multi': [],
       'tools': [
         {
@@ -3843,6 +3843,30 @@ window.CHANGELOG_MONTHLY = {
             }
           ],
           'count': 7
+        },
+        {
+          'id': 'deepseek-harness',
+          'name': 'DeepSeek Harness',
+          'vendor': 'DeepSeek',
+          'status': 'ok',
+          'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
+          'items': [
+            {
+              'key': '130e3040-86',
+              'text': '新增会话续跑插件（实验性），可在重启后自动或显式确认被中断需要继续的会话。 @turtle2099, @CreatixChu, @LegGasai, @imccyu, @tianyicui, @turtle1999',
+              'date': '2026-12-05',
+              'version': '0.2.3-alpha.4',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4'
+            },
+            {
+              'key': '1c6ef7b4-78',
+              'text': '新增 Environment 插件（实验性），可通过 SSH 让工具（文件读写、搜索、Shell 与程序化调用）在远端主机上遵循沙箱策略运行。 @turtle2099, @turtle1999',
+              'date': '2026-12-05',
+              'version': '0.2.3-alpha.4',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4'
+            }
+          ],
+          'count': 2
         },
         {
           'id': 'qoder-cn',

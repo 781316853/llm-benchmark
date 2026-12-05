@@ -15,7 +15,7 @@ window.HLE_DIAMOND = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '1.0',
   'updated': '2026-12-05',
-  'refreshedAt': '2026-12-05 21:36',
+  'refreshedAt': '2026-12-06 05:58',
   'dataDate': 'October 5, 2026 source observation',
   'scoreLabel': 'Accuracy without tools at high reasoning effort',
   'stats': {

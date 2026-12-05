@@ -19,7 +19,7 @@ window.PRICING = {
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'updated': '2026-12-05',
-  'refreshedAt': '2026-12-05 21:36',
+  'refreshedAt': '2026-12-06 05:58',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -269,15 +269,6 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'GLM-5.4',
-      'slug': 'ZHIPU/GLM-5.4',
-      'inputCnyPerM': 8.15167,
-      'cacheCnyPerM': 2.037919,
-      'outputCnyPerM': 28.530848,
-      'costPerM': 2.445502,
-      'priceSource': 'models.dev:alibaba-cn'
-    },
-    {
       'id': 'Qwen3.8-Max',
       'slug': 'qwen-3-8-max',
       'inputCnyPerM': 13.6,
@@ -294,6 +285,15 @@ window.PRICING = {
       'outputCnyPerM': 102,
       'costPerM': 2.397,
       'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'GLM-5.4',
+      'slug': 'glm-5.4',
+      'inputCnyPerM': 9.52,
+      'cacheCnyPerM': 1.904,
+      'outputCnyPerM': 29.92,
+      'costPerM': 2.3868,
+      'priceSource': 'models.dev:alibaba'
     },
     {
       'id': 'Qwen3.6-Max',

@@ -6,7 +6,7 @@
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
   'updated': '2026-12-05',
-  'refreshedAt': '2026-12-05 21:36',
+  'refreshedAt': '2026-12-06 05:58',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,10 +18,16 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 25,
-    'datedEntries': 369,
-    'latestDate': '2026-12-03'
+    'datedEntries': 370,
+    'latestDate': '2026-12-04'
   },
   'vendors': [
+    {
+      'vendor': 'Alibaba',
+      'date': '2026-12-04',
+      'model': 'Qwen4 35B A3B',
+      'src': 'ModelDial'
+    },
     {
       'vendor': 'MiniMax',
       'date': '2026-12-03',
@@ -63,12 +69,6 @@ window.RELEASES = {
       'date': '2026-11-17',
       'model': 'MAI Code 2',
       'src': 'Terminal-Bench'
-    },
-    {
-      'vendor': 'Alibaba',
-      'date': '2026-11-16',
-      'model': 'Qwen4-Max',
-      'src': 'Official'
     },
     {
       'vendor': 'Tencent',
