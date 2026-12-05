@@ -104,9 +104,9 @@
     ["^命中 ≥(\\d+) 榜计分 · 第三方口径$", "Composite (≥$1 third-party groups)"],
 
     // ===== ModelDial 配置提示 =====
-    ["^后端 ([\\d.]+) · 前端 ([\\d.]+) · 知识 ([\\d.]+)(?: · 审美 ([\\d.]+))?(?: · 可维护 ([\\d.]+))?(?: · 旧三轴 ([\\d.]+))?(?: · 强度 (\\S+))?(?: · 耗时 (.+?))?(?: · 费用 (\\$[\\d.]+)\\(综合口径\\))?(?: · (\\d+) 个配置取最高)?(?: · (外部产品评测\\(源站标为非 API 排名\\)))?$",
+    ["^后端 ([\\d.]+) · 前端 ([\\d.]+) · 自主交付 ([\\d.]+)(?: · 审美 ([\\d.]+))?(?: · 可维护 ([\\d.]+))?(?: · 旧三轴 ([\\d.]+))?(?: · 强度 (\\S+))?(?: · 耗时 (.+?))?(?: · 费用 (\\$[\\d.]+)\\(综合口径\\))?(?: · (\\d+) 个配置取最高)?(?: · (外部产品评测\\(源站标为非 API 排名\\)))?$",
       function (m, be, fe, kn, ae, mt, ta, eff, lat, cost, cfgs, ext) {
-        var out = "Backend " + be + " · Frontend " + fe + " · Knowledge " + kn;
+        var out = "Backend " + be + " · Frontend " + fe + " · Autonomous delivery " + kn;
         if (ae) out += " · Aesthetic " + ae;
         if (mt) out += " · Maintainability " + mt;
         if (ta) out += " · legacy 3-axis " + ta;
@@ -480,7 +480,7 @@
         "How many of the 9 scored benchmark groups the model appears on: FrontierCode / llm2014 / Code Arena·WebDev / Agent Arena / Terminal-Bench (4.0·3.0·2.1) / HLE-Diamond / ModelDial / AI Coding Daily / AI Decathlon. Arena of Bias is standalone and does not count toward coverage.",
       "九个计分组等权:FrontierCode / Code Arena·WebDev / Terminal-Bench 4.0·3.0·2.1 / ModelDial / llm2014 / AI Coding Daily / AI 十项全能 / Agent Arena / HLE-Diamond 各 11.1%(在场 N 组各 1/N,按在场榜归一;缺测权重回流)。亿模亿样不计分。":
         "Nine scored groups have equal weight: FrontierCode / Code Arena·WebDev / Terminal-Bench 4.0·3.0·2.1 / ModelDial / llm2014 / AI Coding Daily / AI Decathlon / Agent Arena / HLE-Diamond, 11.1% each (1/N over present groups and renormalized; missing weights flow back). Arena of Bias is not scored.",
-      "FrontierCode 取原始分(2.0 主榜优先,2.0 未收录的模型回退 1.1;两版任务集不同,综合分按版本内归一定标);Code Arena·WebDev 取原始 Elo;Agent Arena 为相对 Arena 基线的净提升 %(可为负,IPS/因果追踪口径);Terminal-Bench 取 4.0/3.0/2.1 最高版本,3.0/2.1 按共有模型折算 4.0 等效分(2.1 的 88 分约等于 4.0 的 26 分);ModelDial 为五轴 20/25/35/10/10 加权;llm2014 为等级映射 0-100;AI Coding Daily 为四轴总分 0-70;AI 十项全能为 13 题按 10 类各 10% 加权的总分 0-100;HLE-Diamond 为单列显示(1000 题子集,无工具 high reasoning)。":
+      "FrontierCode 取原始分(2.0 主榜优先,2.0 未收录的模型回退 1.1;两版任务集不同,综合分按版本内归一定标);Code Arena·WebDev 取原始 Elo;Agent Arena 为相对 Arena 基线的净提升 %(可为负,IPS/因果追踪口径);Terminal-Bench 取 4.0/3.0/2.1 最高版本,3.0/2.1 按共有模型折算 4.0 等效分(2.1 的 88 分约等于 4.0 的 26 分);ModelDial 为五轴 25/20/25/15/15 加权(v3:后端/前端/自主交付/审美/可维护);llm2014 为等级映射 0-100;AI Coding Daily 为四轴总分 0-70;AI 十项全能为 13 题按 10 类各 10% 加权的总分 0-100;HLE-Diamond 为单列显示(1000 题子集,无工具 high reasoning)。":
         "FrontierCode uses raw scores (2.0 first, 1.1 only when absent from 2.0; the two task sets are standardized separately); Code Arena·WebDev uses raw Elo; Agent Arena is net gain % versus the Arena baseline (may be negative, IPS/causal tracing); Terminal-Bench uses the highest of 4.0/3.0/2.1, converting 3.0/2.1 to a 4.0-equivalent score via shared models (2.1's 88 ≈ 4.0's 26); ModelDial is five-axis 20/25/35/10/10; llm2014 maps grade levels to 0–100; AI Coding Daily is a four-axis total out of 70; AI Decathlon is a 13-task, 10-category weighted total out of 100. HLE-Diamond has its own column (1,000-question subset, no tools, high reasoning).",
       "每百万 token 成本按量 = 95% 缓存输入 + 4.5% 未缓存输入 + 0.5% 输出 折算,美元按 6.8 折合人民币(models.dev 补齐价同汇率折算);订阅 = 月费 ≥ ¥50 的套餐月费 ÷ 95% 缓存档月额度,数据合并套餐对比页 codingplan 与 ModelDial,并按厂商优先平台选择;指数与综合分同源,不可跨日/跨快照比较。":
         "API cost per million tokens = 95% cached input + 4.5% uncached input + 0.5% output, with USD converted to CNY at 6.8 (models.dev fill-in prices use the same rate). Subscription cost uses plans priced at ¥50/month or more: monthly fee ÷ monthly quota at the 95% cache tier, merging codingplan and ModelDial and selecting vendor-preferred platforms. The index shares its source with the composite and is not comparable across days or snapshots.",
@@ -488,7 +488,7 @@
         "Since 2026-11-27, Arena of Bias remains a standalone board and no longer counts toward the overview composite or coverage. Data is a snapshot and not an absolute verdict.",
       "DeepSWE 14% · Code Arena·WebDev 18% · Terminal-Bench 9% · ModelDial 14% · llm2014 10% · 亿模亿样 10% · AI Coding Daily 8% · Agent Arena 9%(合计 0.92,按在场榜归一;缺测权重回流)。":
         "All eleven scored groups carry equal weight: DeepSWE / Code Arena·WebDev / Terminal-Bench 4.0·3.0·2.1 / ModelDial / llm2014 / Arena of Bias / AI Coding Daily / AI Decathlon / Agent Arena / HLE at 9.1% each (1/N over the groups present and renormalized; missing weights flow back).",
-      "DeepSWE 为 Pass@1 %;Code Arena·WebDev 取原始 Elo;Agent Arena 为相对 Arena 基线的净提升 %(可为负,IPS/因果追踪口径);Terminal-Bench 取 4.0/3.0/2.1 最高版本,3.0/2.1 按共有模型折算 4.0 等效分(2.1 的 88 分约等于 4.0 的 26 分);ModelDial 为五轴 20/25/35/10/10 加权;llm2014 为等级映射 0-100;亿模亿样为 Elo(1000 为平均水平);AI Coding Daily 为四轴总分 0-70。":
+      "DeepSWE 为 Pass@1 %;Code Arena·WebDev 取原始 Elo;Agent Arena 为相对 Arena 基线的净提升 %(可为负,IPS/因果追踪口径);Terminal-Bench 取 4.0/3.0/2.1 最高版本,3.0/2.1 按共有模型折算 4.0 等效分(2.1 的 88 分约等于 4.0 的 26 分);ModelDial 为五轴 25/20/25/15/15 加权(v3:后端/前端/自主交付/审美/可维护);llm2014 为等级映射 0-100;亿模亿样为 Elo(1000 为平均水平);AI Coding Daily 为四轴总分 0-70。":
         "DeepSWE is Pass@1 %; Code Arena·WebDev uses raw Elo; Agent Arena is net gain % versus the Arena baseline (may be negative, IPS/causal-tracing basis); Terminal-Bench uses the highest of 4.0/3.0/2.1, with 3.0/2.1 converted to a 4.0-equivalent score via shared models (2.1's 88 ≈ 4.0's 26); ModelDial is five-axis 20/25/35/10/10; llm2014 maps grade levels to 0–100; Arena of Bias is Elo (1000 = average); AI Coding Daily is a four-axis total out of 70.",
       "12 级按 1 / 3 / 5 / 7 / 9 / 11 / 13 / 15 / 17 / 19 / 21 / 剩余 的金字塔权重依次分配。":
         "The 12 levels are allocated pyramid weights of 1 / 3 / 5 / 7 / 9 / 11 / 13 / 15 / 17 / 19 / 21 / the remainder, in order.",
@@ -507,7 +507,7 @@
       "榜单基准:基准官方实测榜(FrontierCode / Terminal-Bench 4.0/3.0/2.1 / HLE-Diamond 与 GPQA Diamond 合并列(分别显示两项成绩,排序取平均))计入综合分与命中数;合并列仅用于展示,综合分仍按原两组独立计算;各榜先按榜内稳健标准分(中位数与 1.4826×MAD 定标、截断 ±3σ)定标,再与其他计分组等权平均(2026-11-26 起:在场 N 组各 1/N,十组时每组 10%),按渠道层级合并数据(基准官方实测榜 > 厂商官方发布 > 第三方聚合与镜像)":
         "Leaderboard benchmarks: official measured boards (FrontierCode / Terminal-Bench 4.0/3.0/2.1 / a combined HLE-Diamond and GPQA Diamond column showing both scores, sorted by their average) count toward the composite and coverage. The combined column is display-only; scoring still uses the two original groups. Each board is standardized by its in-board robust score (median and 1.4826×MAD scaling, clipped at ±3σ), then averaged at equal weight with the other scored groups (1/N over present groups; 10% each with ten groups). Data is merged by channel tier (official measured board > vendor release > third-party aggregator or mirror)",
       "第三方实测:第三方独立实测(ModelDial 雷达,五轴 20/25/35/10/10 合成分;AI Coding Daily 编码榜,7 项目 27 prompt 实测、总分 0-70;AI 十项全能,13 题 10 类限时 Agent 实测,总分 0-100,两项合并为一列展示)、社区盲评与真实使用(Code Arena · WebDev / Agent Arena 净提升)与站主实测口径(llm2014 私有题库全历史保序校正);亿模亿样已退出计分,仅保留独立榜单页;综合分与命中数按当前 9 个计分组计算;各列数值前的 #N 为该模型在对应榜单中的实际名次,悬浮可见榜内条目总数":
-        "Third-party tests: independent evaluations (ModelDial Radar five-axis 20/25/35/10/10 composite; AI Coding Daily, 7 projects × 27 prompts, total out of 70; AI Decathlon, 13 timed tasks across 10 categories, total out of 100 — the last two share one display column), community blind tests and real-world usage (Code Arena · WebDev / Agent Arena net gain), and the maintainer's own llm2014 all-history order-calibrated suite. Arena of Bias has left scoring and remains a standalone board. Composite and coverage use the current 9 scored groups. #N before a value is the model's actual position on that board; hover to see the board's total entry count",
+        "Third-party tests: independent evaluations (ModelDial Radar five-axis 25/20/25/15/15 composite; AI Coding Daily, 7 projects × 27 prompts, total out of 70; AI Decathlon, 13 timed tasks across 10 categories, total out of 100 — the last two share one display column), community blind tests and real-world usage (Code Arena · WebDev / Agent Arena net gain), and the maintainer's own llm2014 all-history order-calibrated suite. Arena of Bias has left scoring and remains a standalone board. Composite and coverage use the current 9 scored groups. #N before a value is the model's actual position on that board; hover to see the board's total entry count",
       "LMArena Agent Arena 净提升(%):IPS(因果追踪)估计模型在真实智能体会话中相对 Arena 基线的提升,可为负;同一模型按推理强度分档多次上榜时取最高分;另记 95% 区间、独立会话数与观测数;计入综合分(十一组等权,权重 9.1%)与命中数 点击按此列排序":
         "LMArena Agent Arena net gain (%): IPS (causal tracing) estimate of a model's improvement over the Arena baseline in real agent sessions, may be negative. When a model appears at several effort levels, its highest score is used. Also records the 95% interval, independent sessions and observation counts; counts toward the composite (equal weight, 10%) and coverage · Click to sort by this column",
       "亿模亿样前端作品社区盲评 Elo(1000 为平均水平,高 400 分约等于被偏好机会高十倍):同一道题匿名盲评两件作品,按 Bradley-Terry 估计偏好强度;同一模型按推理强度分档多次测试后取最高分档入榜;计入综合分(十一组等权,权重 9.1%)与命中数 点击按此列排序":
@@ -711,20 +711,20 @@
         "Where scores conflict with ranks, adjacent models are averaged and then spaced 1 point per rank; unaffected models keep their base score",
 
       // ===== ModelDial 页 =====
-      "ModelDial Radar:第三方独立实测的编码智能体能力榜,按后端与测试 20% + 前端与交互 25% + 知识与推理 35% + 视觉审美 10% + 可维护性 10% 五轴加权,同一模型按推理强度分档多次测试后取最高分配置入榜,并保留外部产品参考条目。":
-        "ModelDial Radar: an independent third-party capability board for coding agents, weighted across five axes — backend & testing 20% + frontend & interaction 25% + knowledge & reasoning 35% + visual aesthetics 10% + maintainability 10%. Each model is tested at several effort levels and its best configuration enters the board; external product reference entries are retained.",
+      "ModelDial Radar:第三方独立实测的编码智能体能力榜,按后端与测试 25% + 前端与交互 20% + 自主交付 25% + 视觉审美 15% + 可维护性 15% 五轴加权,同一模型按推理强度分档多次测试后取最高分配置入榜,并保留外部产品参考条目。":
+        "ModelDial Radar: an independent third-party capability board for coding agents, weighted across five axes — backend & testing 25% + frontend & interaction 20% + autonomous delivery 25% + visual aesthetics 15% + maintainability 15%. Each model is tested at several effort levels and its best configuration enters the board; external product reference entries are retained.",
       "综合分越高越好。": "Higher composite is better.",
       "综合分口径": "Composite basis",
-      "后端与测试 20% + 前端与交互 25% + 知识与推理 35% + 视觉审美 10% + 可维护性 10%(五分项均 0-100);同一模型按推理强度分档多次测试,主榜取该模型最高分配置(与源站主榜一致)。外部产品条目保留在主榜,带「外部」标记。":
-        "Backend & testing 20% + frontend & interaction 25% + knowledge & reasoning 35% + visual aesthetics 10% + maintainability 10% (each scored 0–100); each model is tested at several effort levels and the main board takes its best configuration (matching the source main board). Reference entries from external products stay on the board with an “External” badge.",
+      "后端与测试 25% + 前端与交互 20% + 自主交付 25% + 视觉审美 15% + 可维护性 15%(五分项均 0-100;v3 起「知识与推理」退出加权,第三轴改为「自主交付」);同一模型按推理强度分档多次测试,主榜取该模型最高分配置(与源站主榜一致)。外部产品条目保留在主榜,带「外部」标记。":
+        "Backend & testing 25% + frontend & interaction 20% + autonomous delivery 25% + visual aesthetics 15% + maintainability 15% (each scored 0–100; since v3, “knowledge & reasoning” is no longer weighted — autonomous delivery carries the third axis); each model is tested at several effort levels and the main board takes its best configuration (matching the source main board). Reference entries from external products stay on the board with an “External” badge.",
       "成本/耗时口径": "Cost / latency basis",
       "耗时与费用取源站五轴汇总口径;外部产品为自报耗时、费用常缺。本页各模型之间口径一致、可直接横向比较。":
         "Latency and cost use the source's five-axis total; external products report latency themselves and often have no cost. Values are consistent across models on this page and directly comparable.",
       "已计入总览综合分(计分组之一,权重 14%),该席位来自同期移出计分组的 NL2Repo-Bench(原 9%),2026-09-21 随「第三方实测」组整体上调(12%→16%),后随计分组扩展按比例回调至 14%;命中数分母为 9(九项基准)。上表为模型级 51 条(含外部产品 1 条),下方为全部 config 明细 102 条(不含 Bot)。":
         "Counted in the overview composite (one of the scored groups, weight 14%). The slot comes from NL2Repo-Bench (formerly 9%), which left the scored set at the same time; it rose with the whole “Third-party tests” group on 2026-09-21 (12%→16%) and was scaled back to 14% as the scored set expanded. The coverage denominator is 9. The table above holds 51 model-level rows (including 1 external product); the full config detail (102 rows, excluding bots) is below.",
       "口径说明 ↗": "Method ↗",
-      "ModelDial 雷达(modeldial.com/radar)第三方独立实测,分后端与测试、前端与交互、知识与推理、视觉审美、可维护性五类评测,按 20% / 25% / 35% / 10% / 10% 加权为综合分(各 0-100)。":
-        "ModelDial Radar (modeldial.com/radar) is independent third-party testing across backend & testing, frontend & interaction, knowledge & reasoning, visual aesthetics and maintainability, weighted 20% / 25% / 35% / 10% / 10% into a composite (each 0–100).",
+      "ModelDial 雷达(modeldial.com/radar)第三方独立实测,分后端与测试、前端与交互、自主交付、视觉审美、可维护性五类评测,按 25% / 20% / 25% / 15% / 15% 加权为综合分(各 0-100)。":
+        "ModelDial Radar (modeldial.com/radar) is independent third-party testing across backend & testing, frontend & interaction, autonomous delivery, visual aesthetics and maintainability, weighted 25% / 20% / 25% / 15% / 15% into a composite (each 0–100).",
       "同一模型按推理强度分档多次测试,主榜取最高分配置;「配置」列为源站条数,展开「全部配置明细」可看逐条成绩。源站「包含 Bot」默认关闭,本页同样不含 Bot。":
         "Each model is tested at several effort levels and the main board takes its best configuration. The “Configs” column is the source's row count; expand “All configurations” for per-row results. The source's “Include bots” toggle is off by default, and bots are excluded here too.",
       "源站主榜含外部产品参考条目(如 Gemini 4 Argon),带「外部」标记;源站标其 api_model_ranking_eligible=false,不与 API 模型排名同口径。":
@@ -1169,8 +1169,8 @@
       "终端命令行任务 · 4.0/3.0/2.1": "Terminal command-line tasks · 4.0/3.0/2.1",
       "终端 Agent 评测 · 4.0 / 3.0 / 2.1 合并": "Terminal agent evaluation · 4.0 / 3.0 / 2.1 merged",
       "条目": "entries",
-      "五轴加权 20/25/35/10/10": "Five-axis 20/25/35/10/10",
-      "第三方实测 · 五轴 20/25/35/10/10": "Third-party tests · five-axis 20/25/35/10/10",
+      "五轴加权 25/20/25/15/15": "Five-axis 25/20/25/15/15",
+      "第三方实测 · 五轴 25/20/25/15/15": "Third-party tests · five-axis 25/20/25/15/15",
       "独立实测 · 7 项目 / 27 prompt": "Independent test · 7 projects / 27 prompts",
       "独立第三方实测 · 7 项目 27 prompt · 总分 70": "Independent test · 7 projects, 27 prompts · total 70",
       "独立实测 · 应用迭代 · 固定 OpenHands": "Independent test · app iteration · fixed OpenHands",
@@ -1231,6 +1231,7 @@
       "后端": "Backend",
       "前端": "Frontend",
       "知识": "Knowledge",
+      "自主交付": "Autonomous delivery",
       "审美": "Aesthetic",
       "可维护": "Maintainability",
       "视觉审美": "Visual aesthetics",
@@ -1393,7 +1394,7 @@
       "命中 2-3 榜:按在场各榜的榜内稳健标准分加权(与排名行综合分同口径)与排名模型比对落入相应名次区间,不计算综合分、不计排名;序号计「—」;默认视图仅前30区间内显示,勾选「显示全部模型」可见全部":
         "2–3 boards: the model's board-relative robust z-scores are weighted (same basis as ranked composite) and placed in the matching rank band against ranked models. No composite and no rank are computed; the index shows “—”. Only bands inside the top 30 are shown by default; tick “Show all models” to see every one.",
       "ModelDial 雷达五轴综合分(0-100):第三方独立实测,后端与测试 20% + 前端与交互 25% + 知识与推理 35% + 视觉审美 10% + 可维护性 10% 加权;同一模型按推理强度分档多次测试后取最高分配置入榜;外部产品条目带「外部」标记(源站标为非 API 排名);计入综合分(十一组等权,权重 9.1%)与命中数":
-        "ModelDial Radar five-axis composite (0-100): independent third-party test weighted backend & testing 20% + frontend & interaction 25% + knowledge & reasoning 35% + visual aesthetics 10% + maintainability 10%; each model is tested at several effort levels and its best configuration enters the board; external product entries carry an “External” badge (marked as not in the API ranking); counted in the composite (equal weight, 10%) and coverage.",
+        "ModelDial Radar five-axis composite (0-100): independent third-party test weighted backend & testing 25% + frontend & interaction 20% + autonomous delivery 25% + visual aesthetics 15% + maintainability 15%; each model is tested at several effort levels and its best configuration enters the board; external product entries carry an “External” badge (marked as not in the API ranking); counted in the composite (equal weight, 10%) and coverage.",
 
       // ===== AI 十项全能页(2026-11-24 入组) =====
       "AI 十项全能·定时挑战赛": "AI Decathlon · Timed Agent Challenge",
@@ -1523,8 +1524,8 @@
       // ===== 2026-11-24 十组权重(历史;2026-11-26 起十一组等权) =====
       "榜单基准:基准官方实测榜(DeepSWE 9.1% / Terminal-Bench 4.0/3.0/2.1 9.1% / HLE-Diamond 9.1% / GPQA Diamond 9.1%)计入综合分与命中数;各榜先按榜内稳健标准分(中位数与 1.4826×MAD 定标、截断 ±3σ)定标后按权重加权,再按渠道层级合并数据(基准官方实测榜 > 厂商官方发布 > 第三方聚合与镜像)":
         "Benchmark boards: official leaderboards (DeepSWE 9.1% / Terminal-Bench 4.0/3.0/2.1 9.1% / HLE-Diamond 9.1% / GPQA Diamond 9.1%) count toward the composite and coverage. Each board is standardised by within-board robust z-scores (median and 1.4826×MAD, clipped at ±3σ), weighted, then merged by channel tier (official leaderboard > vendor release > third-party aggregate or mirror).",
-      "第三方实测:第三方独立实测(ModelDial 雷达,五轴 20/25/35/10/10 合成分,权重 12.9%;AI Coding Daily 编码榜,7 项目 27 prompt 实测、总分 0-70,权重 7.4%;AI 十项全能,13 题 10 类限时 Agent 实测、总分 0-100,权重 8%,注:各模型跑在各自 agent harness 上)、社区盲评与真实使用(Code Arena · WebDev 16.6% / Agent Arena 净提升 8.3% / 亿模亿样 9.2%)与站主实测口径(llm2014 私有题库全历史保序校正 9.2%);七组同纲计入综合分与命中数;综合分为各榜榜内相对分的加权,未测榜按该模型自身水平填补;各列数值前的 #N 为该模型在对应榜单中的实际名次(WebDev 源站无序号,按原始条目 Elo 并列计名次),悬浮可见榜内条目总数":
-        "Third-party tests: independent third-party evaluations (ModelDial Radar, five-axis 20/25/35/10/10, weight 12.9%; AI Coding Daily, 7 projects × 27 prompts, total 0-70, weight 7.4%; AI Decathlon, 13 tasks / 10 categories timed agent test, total 0-100, weight 8% — each model runs on its own agent harness), community blind tests and real-world usage (Code Arena · WebDev 16.6% / Agent Arena net gain 8.3% / Arena of Bias 9.2%) and the maintainer's own suite (llm2014 all-history order-calibrated, 9.2%). Seven groups count toward the composite and coverage on the same footing. The composite is a weighted sum of in-board relative scores, with untested boards imputed from the model's own level. The #N before each value is the model's actual position on that board (WebDev has no source rank, so ties are ranked by raw entry Elo); hover to see the board's total entry count.",
+      "第三方实测:第三方独立实测(ModelDial 雷达,五轴 25/20/25/15/15 合成分,权重 12.9%;AI Coding Daily 编码榜,7 项目 27 prompt 实测、总分 0-70,权重 7.4%;AI 十项全能,13 题 10 类限时 Agent 实测、总分 0-100,权重 8%,注:各模型跑在各自 agent harness 上)、社区盲评与真实使用(Code Arena · WebDev 16.6% / Agent Arena 净提升 8.3% / 亿模亿样 9.2%)与站主实测口径(llm2014 私有题库全历史保序校正 9.2%);七组同纲计入综合分与命中数;综合分为各榜榜内相对分的加权,未测榜按该模型自身水平填补;各列数值前的 #N 为该模型在对应榜单中的实际名次(WebDev 源站无序号,按原始条目 Elo 并列计名次),悬浮可见榜内条目总数":
+        "Third-party tests: independent third-party evaluations (ModelDial Radar, five-axis 25/20/25/15/15, weight 12.9%; AI Coding Daily, 7 projects × 27 prompts, total 0-70, weight 7.4%; AI Decathlon, 13 tasks / 10 categories timed agent test, total 0-100, weight 8% — each model runs on its own agent harness), community blind tests and real-world usage (Code Arena · WebDev 16.6% / Agent Arena net gain 8.3% / Arena of Bias 9.2%) and the maintainer's own suite (llm2014 all-history order-calibrated, 9.2%). Seven groups count toward the composite and coverage on the same footing. The composite is a weighted sum of in-board relative scores, with untested boards imputed from the model's own level. The #N before each value is the model's actual position on that board (WebDev has no source rank, so ties are ranked by raw entry Elo); hover to see the board's total entry count.",
       "HLE-Diamond 准确率(%):Humanity's Last Exam 的 1000 题精炼子集(500 推理 + 500 知识),无工具 high reasoning;与原 2500 题全量 HLE 是不同题集、分数不可直接比较;计入综合分(十一组等权,权重 9.1%)与命中数,完整榜单见「权威基准测试」页":
         "HLE-Diamond accuracy (%): the 1,000-question refined subset of Humanity's Last Exam (500 reasoning + 500 knowledge), no tools at high reasoning effort. A different question set from the original 2,500-question HLE, so scores are not directly comparable. Counted in the composite (eleven equal groups, 9.1% each) and coverage; full board on the “Reference Benchmarks” page.",
 
@@ -1537,7 +1538,7 @@
       "llm2014 全历史保序校正分:难度校正 + 月度保序,同分按最新月份优先;可超过 100 或为负;已计入综合分(十一组等权,权重 9.1%)与命中数":
         "llm2014 all-history order-calibrated score: difficulty adjustment + monthly order, ties go to the newest month; may exceed 100 or be negative; counts toward the composite (equal weight, 10%) and coverage.",
       "ModelDial 雷达五轴综合分(0-100):第三方独立实测,后端与测试 20% + 前端与交互 25% + 知识与推理 35% + 视觉审美 10% + 可维护性 10% 加权;同一模型按推理强度分档多次测试后取最高分配置入榜;外部产品条目带「外部」标记(源站标为非 API 排名);计入综合分(十一组等权,权重 9.1%)与命中数":
-        "ModelDial Radar five-axis composite (0-100): independent third-party test weighted backend & testing 20% + frontend & interaction 25% + knowledge & reasoning 35% + visual aesthetics 10% + maintainability 10%; each model is tested at several effort levels and its best configuration enters the board; external product entries carry an “External” badge (marked as not in the API ranking); counted in the composite (equal weight, 10%) and coverage.",
+        "ModelDial Radar five-axis composite (0-100): independent third-party test weighted backend & testing 25% + frontend & interaction 20% + autonomous delivery 25% + visual aesthetics 15% + maintainability 15%; each model is tested at several effort levels and its best configuration enters the board; external product entries carry an “External” badge (marked as not in the API ranking); counted in the composite (equal weight, 10%) and coverage.",
       "计入总览综合分(十一组等权 9.1%)与命中数(分母 11);数据授权 CC BY 4.0,为快照,不代表绝对评价。":
         "Counted in the overview composite (equal weight, 10%) and coverage (out of 10); data licensed CC BY 4.0, a snapshot, not an absolute judgement.",
       "计入总览综合分(十一组等权,权重 9.1%)与命中数(分母 11),2026-10-16 起接替下线的 AI 能力专项测试;数据为快照,不代表绝对评价。":
@@ -1548,7 +1549,7 @@
         "The result is an estimate of cross-month capability, not an official source score; counted in the overview composite (equal weight, 10%).",
       "十一个计分组等权:FrontierCode / Code Arena·WebDev / Terminal-Bench 4.0·3.0·2.1 / ModelDial / llm2014 / 亿模亿样 / AI Coding Daily / AI 十项全能 / Agent Arena / HLE-Diamond / GPQA Diamond 各 9.1%(在场 N 组各 1/N,按在场榜归一;缺测权重回流)。":
         "All eleven scored groups carry equal weight: FrontierCode / Code Arena·WebDev / Terminal-Bench 4.0·3.0·2.1 / ModelDial / llm2014 / Arena of Bias / AI Coding Daily / AI Decathlon / Agent Arena / HLE at 9.1% each (1/N over the groups present and renormalised; missing weights flow back).",
-      "FrontierCode 取原始分(2.0 主榜优先,2.0 未收录的模型回退 1.1;两版任务集不同,综合分按版本内归一定标);Code Arena·WebDev 取原始 Elo;Agent Arena 为相对 Arena 基线的净提升 %(可为负,IPS/因果追踪口径);Terminal-Bench 取 4.0/3.0/2.1 最高版本,3.0/2.1 按共有模型折算 4.0 等效分(2.1 的 88 分约等于 4.0 的 26 分);ModelDial 为五轴 20/25/35/10/10 加权;llm2014 为等级映射 0-100;亿模亿样为 Elo(1000 为平均水平);AI Coding Daily 为四轴总分 0-70;AI 十项全能 为 13 题按 10 类各 10% 加权的总分 0-100。":
+      "FrontierCode 取原始分(2.0 主榜优先,2.0 未收录的模型回退 1.1;两版任务集不同,综合分按版本内归一定标);Code Arena·WebDev 取原始 Elo;Agent Arena 为相对 Arena 基线的净提升 %(可为负,IPS/因果追踪口径);Terminal-Bench 取 4.0/3.0/2.1 最高版本,3.0/2.1 按共有模型折算 4.0 等效分(2.1 的 88 分约等于 4.0 的 26 分);ModelDial 为五轴 25/20/25/15/15 加权(v3:后端/前端/自主交付/审美/可维护);llm2014 为等级映射 0-100;亿模亿样为 Elo(1000 为平均水平);AI Coding Daily 为四轴总分 0-70;AI 十项全能 为 13 题按 10 类各 10% 加权的总分 0-100。":
         "FrontierCode uses its raw score (2.0 main board first, falling back to 1.1 for models 2.0 has not listed; the two versions use different task sets, so the composite standardises each version separately); Code Arena·WebDev uses raw Elo; Agent Arena is net gain % versus the Arena baseline (may be negative, IPS/causal-tracing basis); Terminal-Bench uses the highest of 4.0/3.0/2.1, with 3.0/2.1 converted to a 4.0-equivalent score via shared models (2.1's 88 ≈ 4.0's 26); ModelDial is five-axis 20/25/35/10/10; llm2014 maps grade levels to 0–100; Arena of Bias is Elo (1000 = average); AI Coding Daily is a four-axis total out of 70; AI Decathlon is a 0–100 total from 13 tasks across 10 categories weighted 10% each.",
       "微软": "Microsoft",
 

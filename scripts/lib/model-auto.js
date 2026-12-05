@@ -25,12 +25,13 @@ const SKIP_FILES = new Set([
   "bench_catalog.js"
 ]);
 
-// 源记录里的模型名变体:ModelDial 的 model 是 slug、displayName 是展示名;
-// arenaofbias 的 name 是 slug、modelName 是展示名。全部收集为别名,主名再择优。
+// 源记录里的模型名变体:ModelDial 的 model 是展示名、modelId 是 slug/内部代号
+// (如 MiniMax-M78 => MiniMax M4);arenaofbias 的 name 是 slug、modelName 是展示名。
+// 全部收集为别名,主名再择优 —— slug 必须留在别名里,否则同一模型会被拆成两条。
 function pickNames(r) {
   if (!r || typeof r !== "object" || r.multiModel) return [];
   const out = [];
-  ["displayName", "model", "name", "modelName", "system"].forEach(function (k) {
+  ["displayName", "model", "name", "modelName", "system", "modelId"].forEach(function (k) {
     if (typeof r[k] === "string" && r[k].trim()) out.push(r[k].trim());
   });
   return Array.from(new Set(out));

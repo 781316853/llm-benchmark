@@ -1088,7 +1088,7 @@
       if (!e.modeldial || m.overall > e.modeldial.overall)
         e.modeldial = {
           score: m.overall, norm: m.overall, overall: m.overall,
-          backend: m.backend, frontend: m.frontend, knowledge: m.knowledge,
+          backend: m.backend, frontend: m.frontend, mainlineClosure: m.mainlineClosure, knowledge: m.knowledge,
           aesthetic: m.aesthetic, maintainability: m.maintainability, threeAxis: m.threeAxis,
           elapsedMs: m.elapsedMs, costUsd: m.costUsd, tokens: m.tokens,
           configs: m.configs, external: !!m.external, apiRankEligible: m.apiRankEligible !== false,
@@ -1185,7 +1185,7 @@
         stats: [{ l: "版本", v: "4.0/3.0/2.1" }, { l: "条目", v: tbN }],
         top: tbTop.model + (tbTop.version ? " · v" + tbTop.version : "") + " · " + (tbTop.score != null ? tbTop.score + "%" : "—") },
       // ModelDial 的模型标识是 slug,卡片展示用 canon() 归一后的显示名(与矩阵一致)
-      { key: "modeldial", name: "ModelDial 雷达", tag: "五轴加权 20/25/35/10/10", url: md.url, updated: md.updated,
+      { key: "modeldial", name: "ModelDial 雷达", tag: "五轴加权 25/20/25/15/15", url: md.url, updated: md.updated,
         stats: [{ l: "模型", v: (md.models || []).length }, { l: "配置", v: (md.configs || []).length }],
         top: (mdTop.canon ? mdTop.canon.id : mdTop.model) + " · " + (mdTop.overall != null ? mdTop.overall + " / 100" : "—") },
       // AI Coding Daily:独立第三方实测编码榜(总分 0-70);卡片展示用 canon() 归一后的显示名

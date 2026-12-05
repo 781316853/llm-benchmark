@@ -563,7 +563,13 @@ module.exports = {
       // ModelDial 雷达(modeldial.com):第三方独立实测的编码智能体能力榜,config 粒度(model×推理强度)。
       // 雷达页主榜使用 overview.json 的 snapshot.entries(五轴快照,CC BY 4.0),单请求即得全榜 config
       // 与综合分(条数随源站扩榜而变,不在注释与文案里写死);
-      // 综合分 = 后端与测试 20% + 前端与交互 25% + 知识与推理 35% + 视觉审美 10% + 可维护性 10%。
+      // 综合分 = 后端与测试 25% + 前端与交互 20% + 自主交付 25% + 视觉审美 15% + 可维护性 15%
+      //   (v3,score_policy b25-f20-mc25-a15-m15,2026-11-30 起;第三轴由「知识与推理」换成
+      //   「自主交付」mainline_closure_score,权重同步调整。旧 v2 为 b20-f25-k35-a10-m10。)
+      // ⚠ 轴名与权重都从 score_policy 现算(见 scripts/sources/modeldial.js 的 policyWeights),
+      //   源站再换版本时只改解析,不要再把数字写死到前端文案里。
+      // ⚠ overview.json 的 model_id 可能是内部代号(实测 MiniMax-M78 => MiniMax M4),
+      //   归一键取 displayNames[model_id],modelId 仅留作溯源。
       // 旧版 latest.json(overallRankings,3 轴 40/30/30)已不足以表达页面主榜:新模型(Gemini 4 Carbon)
       // 的 three_axis 分为空,外部产品(Gemini 4 Argon)也只在 overview 快照里。
       // 渠道:该站自建 harness 自测,无更高优先级渠道可合并,按 T3 第三方评测处理(src=aggregate)。

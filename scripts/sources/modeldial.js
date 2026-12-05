@@ -40,18 +40,34 @@ function bjDate(iso) {
   return new Date(t + 8 * 3600 * 1000).toISOString().slice(0, 10);
 }
 
-// 从 score_policy 解析五轴权重(如 b20-f25-k35-a10-m10 -> 0.20/0.25/0.35/0.10/0.10)
-const DEFAULT_WEIGHTS = { backend: 0.2, frontend: 0.25, knowledge: 0.35, aesthetic: 0.1, maintainability: 0.1 };
+// 从 score_policy 解析五轴权重。源站 policy 会随测试集升级换轴,目前已见两种:
+//   v2: b20-f25-k35-a10-m10            (后端/前端/知识与推理/审美/可维护)
+//   v3: b25-f20-mc25-a15-m15-...       (后端/前端/自主交付/审美/可维护;knowledge 退出加权)
+// 用 (?:^|-) 锁词边界,避免 -mc25 被 -m 误吃、-backend7 被 -b 误吃。
+// 解析不到时回退 v3 默认值并告警 —— 静默回退是历史故障点(权重变了却仍按旧口径展示)。
+const DEFAULT_WEIGHTS = { backend: 0.25, frontend: 0.2, mainlineClosure: 0.25, aesthetic: 0.15, maintainability: 0.15 };
+function axisNum(s, tag) {
+  const m = new RegExp("(?:^|-)" + tag + "(\\d+)").exec(s);
+  return m ? Number(m[1]) : null;
+}
 function policyWeights(policy) {
-  const m = /b(\d+)-f(\d+)-k(\d+)-a(\d+)-m(\d+)/.exec(String(policy || ""));
-  if (!m) return Object.assign({}, DEFAULT_WEIGHTS);
-  const vals = m.slice(1).map(Number);
-  const sum = vals.reduce(function (a, b) { return a + b; }, 0);
-  if (!sum) return Object.assign({}, DEFAULT_WEIGHTS);
-  return {
-    backend: vals[0] / sum, frontend: vals[1] / sum, knowledge: vals[2] / sum,
-    aesthetic: vals[3] / sum, maintainability: vals[4] / sum
+  const s = String(policy || "");
+  const vals = {
+    backend: axisNum(s, "b"),
+    frontend: axisNum(s, "f"),
+    mainlineClosure: axisNum(s, "mc"),
+    aesthetic: axisNum(s, "a"),
+    maintainability: axisNum(s, "m")
   };
+  const ks = Object.keys(vals).filter(function (k) { return vals[k] != null; });
+  const sum = ks.reduce(function (a, k) { return a + vals[k]; }, 0);
+  if (ks.length !== 5 || !sum) {
+    console.log("[modeldial] 警告: score_policy 五轴解析不完整(" + s + "),回退默认权重");
+    return Object.assign({}, DEFAULT_WEIGHTS);
+  }
+  const out = {};
+  Object.keys(vals).forEach(function (k) { out[k] = vals[k] / sum; });
+  return out;
 }
 
 // 同一 overall_score 并列时采用 competition ranking(1,2,2,4…),与源站主榜一致
@@ -97,21 +113,31 @@ class ModeldialSource extends BaseSource {
       const pe = (e.productEvaluation && Object.keys(e.productEvaluation).length) ? e.productEvaluation : null;
       const effortMap = effortNames[e.model_id] || {};
       const axis = (metrics[e.candidate_id] && metrics[e.candidate_id].overall) || {};
+      // 归一键用 displayName(源站真实模型名),modelId 保留源站 slug / 内部代号。
+      // 源站部分条目的 model_id 是代号(实测 MiniMax-M78 => MiniMax M4),拿代号当归一键会把
+      // 同一模型拆成两条、并在界面上显示成代号,与 DesignArena 的代号问题是同一族。
+      const dispName = displayNames[e.model_id] || (pe && pe.product_name) || bareSlug(e.model_id);
       configs.push({
         rank: null,
         candidateId: e.candidate_id,
-        model: bareSlug(e.model_id),
-        modelId: e.model_id,
-        displayName: displayNames[e.model_id] || (pe && pe.product_name) || e.model_id,
+        model: dispName,
+        // modelId 存「去命名空间」的 slug(amazon/ergo-1.0 -> ergo-1.0),它才是能与其他源
+        // 对齐的归并键(slug 与展示名常不同,两者都要留在别名里);原始值另存 modelIdRaw 溯源。
+        modelId: bareSlug(e.model_id),
+        modelIdRaw: e.model_id,
+        displayName: dispName,
         provider: e.connection_id || "",
         effort: effortMap[e.reasoning_effort] || e.reasoning_effort || "default",
         overall: num(e.overall_score),
         backend: num(e.backend_score),
         frontend: num(e.frontend_score),
+        // v3: mc(自主交付/mainline closure)取代 knowledge 成为第三轴;knowledge 仍保留历史值
+        mainlineClosure: num(e.mainline_closure_score),
         knowledge: num(e.knowledge_score),
         aesthetic: num(e.aesthetic_score),
         maintainability: num(e.maintainability_score),
         threeAxis: num(e.three_axis_overall_score),
+        legacyOverall: num(e.legacy_five_axis_overall_score),
         external: !!pe,
         apiRankEligible: pe ? !!(pe.api_model_ranking_eligible) : true,
         productName: pe ? (pe.product_name || null) : null,
@@ -163,14 +189,16 @@ class ModeldialSource extends BaseSource {
       return {
         name: m.model, score: m.overall, rank: m.rank - 1, updated: T,
         metrics: {
-          backend: m.backend, frontend: m.frontend, knowledge: m.knowledge,
-          aesthetic: m.aesthetic, maintainability: m.maintainability, threeAxis: m.threeAxis,
+          backend: m.backend, frontend: m.frontend,
+          mainlineClosure: m.mainlineClosure, knowledge: m.knowledge,
+          aesthetic: m.aesthetic, maintainability: m.maintainability,
+          threeAxis: m.threeAxis, legacyOverall: m.legacyOverall,
           elapsedMs: m.elapsedMs, costUsd: m.costUsd, tokens: m.tokens,
           configs: m.configs, external: m.external, apiRankEligible: m.apiRankEligible
         },
         meta: {
           provider: m.provider, effort: m.effort, displayName: m.displayName,
-          productName: m.productName, releaseDate: m.releaseDate
+          modelId: m.modelId, productName: m.productName, releaseDate: m.releaseDate
         }
       };
     });
@@ -183,14 +211,16 @@ class ModeldialSource extends BaseSource {
       "// 站点:https://modeldial.com/radar(口径说明 https://modeldial.com/method)\n" +
       "// 接口:https://modeldial.com/data/overview.json(snapshot " + parsed.batchId + ",policy " + parsed.scorePolicy + ")\n" +
       "// 授权:CC BY 4.0 · 用途:仅学习与对比展示\n" +
-      "// 综合分口径:后端与测试 " + pct(W.backend) + "% + 前端与交互 " + pct(W.frontend) + "% + 知识与推理 " + pct(W.knowledge) +
+      "// 综合分口径(v3 五轴):后端与测试 " + pct(W.backend) + "% + 前端与交互 " + pct(W.frontend) + "% + 自主交付 " + pct(W.mainlineClosure) +
       "% + 视觉审美 " + pct(W.aesthetic) + "% + 可维护性 " + pct(W.maintainability) + "%(五分项均 0-100);\n" +
-      "//   overall=五轴加权分;threeAxis=源站旧 3 轴分(部分新条目为空),仅作参考。\n" +
+      "//   v3 起 knowledge(知识与推理)退出加权,第三轴改由 mainlineClosure(自主交付)承担;\n" +
+      "//   overall=按 policy 现算的五轴加权分;threeAxis=旧 3 轴分、legacyOverall=旧五轴分,均仅作参考。\n" +
       "// 覆盖口径:默认 " + C.models + " 个模型 / " + C.configs + " 个配置;剔除 overall 为空、bot 与 hidden 条目;\n" +
       "//   外部产品评测(external=true,apiRankEligible=false)保留在主榜,如 Gemini 4 Argon。\n" +
       "// 成本/耗时:取 metrics[candidateId].overall 五轴汇总口径;外部产品为自报耗时,费用常缺。\n" +
       "// 字段:models[]=模型级主榜(每模型取 overall 最高档);configs[]=全部 config 明细;\n" +
-      "//       backend/frontend/knowledge/aesthetic/maintainability=五轴分;configs=该模型档位数;\n" +
+      "//       model=源站 displayName(真实模型名,作归一键);modelId=源站 slug/内部代号(如 MiniMax-M78);\n" +
+      "//       mainlineClosure/knowledge/aesthetic/maintainability=五轴分(knowledge 为 v3 前历史轴,不进 overall);\n" +
       "//       external=外部产品参考条目;apiRankEligible=是否进入源站 API 模型排名。\n" +
       "// 用途:计入总览综合分(「第三方实测」组计分组之一,权重 14%)与命中数。\n",
       {
@@ -208,13 +238,23 @@ class ModeldialSource extends BaseSource {
         updated: parsed.updated,
         refreshedAt: R,
         weights: W,
+        // 轴元信息:前端据此渲染列名与口径文案,避免轴改名/换权重时再写死一遍
+        axes: [
+          { key: "backend", label: "后端与测试", weight: W.backend },
+          { key: "frontend", label: "前端与交互", weight: W.frontend },
+          { key: "mainlineClosure", label: "自主交付", weight: W.mainlineClosure },
+          { key: "aesthetic", label: "视觉审美", weight: W.aesthetic },
+          { key: "maintainability", label: "可维护性", weight: W.maintainability }
+        ],
         costBasis: "overall",
         costBasisNote: "耗时与费用取源站五轴汇总口径;外部产品为自报耗时、费用常缺。",
         stats: {
           models: C.models, configs: C.configs, externalProducts: C.externalProducts,
           botsExcluded: C.botsExcluded, hiddenExcluded: C.hiddenExcluded
         },
-        desc: "ModelDial Radar:第三方独立实测的编码智能体能力榜,按后端与测试 20% + 前端与交互 25% + 知识与推理 35% + 视觉审美 10% + 可维护性 10% 五轴加权,同一模型按推理强度分档多次测试后取最高分配置入榜,并保留外部产品参考条目。",
+        desc: "ModelDial Radar:第三方独立实测的编码智能体能力榜,按后端与测试 " + pct(W.backend) + "% + 前端与交互 " +
+          pct(W.frontend) + "% + 自主交付 " + pct(W.mainlineClosure) + "% + 视觉审美 " + pct(W.aesthetic) +
+          "% + 可维护性 " + pct(W.maintainability) + "% 五轴加权,同一模型按推理强度分档多次测试后取最高分配置入榜,并保留外部产品参考条目。",
         models: parsed.models,
         configs: parsed.configs
       }
