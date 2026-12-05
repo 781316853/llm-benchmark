@@ -5,14 +5,14 @@
 //   tools[].items[] 与 multi[] = key(译文缓存键)/text(源文本)/date/version/url;
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
-  'updated': '2026-12-04',
-  'refreshedAt': '2026-12-05 06:05',
+  'updated': '2026-12-05',
+  'refreshedAt': '2026-12-05 11:43',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3435,
-    'afterMerge': 3407,
-    'needsZh': 2272,
-    'translated': 2272,
+    'afterToolDedupe': 3437,
+    'afterMerge': 3409,
+    'needsZh': 2274,
+    'translated': 2274,
     'untranslated': 0
   },
   'zh': {
@@ -769,6 +769,7 @@ window.CHANGELOG_MONTHLY = {
     '5a113d9c-57': '应用服务器客户端可以从特定项目分页线程历史记录',
     '5a391fc-153': '跨平台远程执行现在会保留执行器原生的工作目录和 shell，包括跨 app-server 和 exec-server 边界的文件系统权限路径',
     '5a713d00-126': '在提示输入框中新增 emoji 短代码自动补全：输入 :heart: 可插入对应表情，输入 :hea 可获得建议——可通过 emojiCompletionEnabled 设置禁用',
+    '5aab57a8-177': '桌面版新问题界面：只需点击、按数字键或输入您自己的答案，即可回答客服代表的问题。问题和答案中包含 Markdown 语法，且在发送前会经过检查。在「设置」>「实验性功能」中关闭此功能',
     '5ab51afc-26': '新增实验性 batch 工具',
     '5ad34418-45': '添加检查，以处理提供方不存在于模型列表的情况',
     '5ad99b30-132': '[VSCode] 改进了 Bedrock 新外观中的模型菜单：应用程序推理配置文件 ARN 显示为模型系列或短 ID，完整 ARN 显示在工具提示中',
@@ -966,7 +967,6 @@ window.CHANGELOG_MONTHLY = {
     '6ed1e4c-69': '添加了 $.ui.render，以便模组可以绘制其他模组封装、重新设置样式或替换的组件',
     '6ed4634-55': '添加错误提示，引导用户重新通过 Copilot 认证',
     '6ef1b922-38': '在 ! 命令中启用 shell 别名展开',
-    '6efb1990-92': '新增循环切换最近使用模型的快捷键（F2 向前，Shift+F2 向后）',
     '6f18a3e0-121': '在云端和自托管 Runner 会话中添加了通知，用于提示无法获取插件市场，因为其代码仓库不是会话的代码仓库之一。',
     '6f5bb088-105': '[VSCode] 修复了“了解 Claude Code”清单中要求处于“自动”模式的用户自动切换到“编辑”模式的问题，并重命名了该步骤',
     '6f679006-49': 'TUI：修复时长计算中 user.time 的空值检查',
@@ -1459,6 +1459,7 @@ window.CHANGELOG_MONTHLY = {
     'a34aab30-56': '为 Tauri 桌面应用增加国际化支持',
     'a362b348-45': '为 Windows CLI 和桌面端新增 ARM64 发布目标',
     'a3835ff4-53': '降低粘贴摘要阈值，较短内容也会触发',
+    'a397a2-178': 'MCP 服务器在连接中断后仍可正常运行：当 MCP 服务器断开连接时，其工具仍可使用，并在下一次调用时重新连接，并且新会话将使用每台服务器的已保存工具列表启动，而无需等待服务器连接。',
     'a3bff61c-47': '添加超大对话框尺寸，并将其用于设置弹窗',
     'a4043e7c-97': '新增 claude plugin prune 以移除孤立自动安装的插件依赖；plugin uninstall --prune 会级联执行',
     'a429aeec-44': '重新启用文件/agent 提及的虚拟 extmarks',
@@ -1701,6 +1702,7 @@ window.CHANGELOG_MONTHLY = {
     'bf754f04-136': '新增 CLAUDE_CODE_MAX_MCP_DESCRIPTION_LENGTH，可调整会话中所有 MCP 服务器的 MCP 工具描述与服务器说明的 2048 字符上限',
     'bf86014c-47': '桌面应用现在会加载用户 shell 环境变量',
     'bf9c8ac-97': '在终端中添加了 /plugin install：输入或粘贴 git@ 或所有者/仓库地址即可安装插件并立即使用',
+    'bfa2856d-134': '立即运行自动化：在桌面版中，点击处于活动状态的定时自动化旁边的“立即运行”，即可立即运行该自动化。这被视为一次正常运行，其计划不会发生变化',
     'c0079bc6-106': '在Codex继续工作的同时，使用建议的选择或自定义文本内联回答问题，而不会丢失您的主要草稿',
     'c00fdf62-124': '添加了占位符渲染站点，以便模组可以设置空提示的灰色示例行，并在/plugin中添加“示例提示”开关，用于关闭“尝试……”示例',
     'c017e6b4-63': '当只读 MCP 工具声明 readOnlyHint 时，允许其并发运行',
@@ -2293,7 +2295,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 228,
+      'count': 231,
       'toolCount': 5,
       'multi': [],
       'tools': [
@@ -3739,6 +3741,27 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
+              'key': '5aab57a8-177',
+              'text': 'New Question UI in Desktop: Answer an agent\'s questions with a click, a number key or by typing your own answer, with Markdown in the question and answers checked before they\'re sent. Turn it off in Settings > Experimental',
+              'date': '2026-12-04',
+              'version': '2.4.5',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.5'
+            },
+            {
+              'key': 'a397a2-178',
+              'text': 'MCP Servers Survive Dropped Connections: When an MCP server drops, its tools stay available and reconnect on the next call, and new sessions start with each server\'s saved tool list instead of waiting for it to connect',
+              'date': '2026-12-04',
+              'version': '2.4.5',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.5'
+            },
+            {
+              'key': 'bfa2856d-134',
+              'text': 'Run an Automation Now: Click Run now next to Pause on an active timer automation in Desktop to run it right away. It counts as a normal run, and its schedule doesn\'t move',
+              'date': '2026-12-04',
+              'version': '2.4.5',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.5'
+            },
+            {
               'key': '25d89636-185',
               'text': 'Custom Model Responses in HTTP Hooks: Plugins using the session.http.request hook can now set event.response to answer model HTTP requests directly, making custom gateways, mocks, and request interception straightforward',
               'date': '2026-12-03',
@@ -3760,7 +3783,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.4'
             }
           ],
-          'count': 3
+          'count': 6
         },
         {
           'id': 'qoder-cn',
@@ -26812,7 +26835,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2025-10',
       'label': '2025年10月',
-      'count': 14,
+      'count': 13,
       'toolCount': 2,
       'multi': [],
       'tools': [
@@ -26829,16 +26852,9 @@ window.CHANGELOG_MONTHLY = {
               'date': '2025-10-31',
               'version': '1.0.6',
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.6'
-            },
-            {
-              'key': '6efb1990-92',
-              'text': 'Added keyboard shortcuts to cycle through recently used models (F2 to cycle forward, Shift+F2 to cycle backward)',
-              'date': '2025-10-31',
-              'version': '1.0.5',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.5'
             }
           ],
-          'count': 2
+          'count': 1
         },
         {
           'id': 'traecode',

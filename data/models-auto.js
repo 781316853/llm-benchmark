@@ -2,11 +2,11 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-04',
+  'updated': '2026-12-05',
   'stats': {
-    'total': 359,
+    'total': 360,
     'knownVendor': 332,
-    'otherVendor': 27,
+    'otherVendor': 28,
     'skippedManual': 2516,
     'skippedNonModel': 5
   },
@@ -56,6 +56,15 @@ window.MODEL_MAP_AUTO = {
         'Amazon Ergo',
         'Ergo 1.0',
         'ergo-1.0'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Amazon Ergo 1.0',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'Amazon Ergo 1.0'
       ],
       'auto': true
     },

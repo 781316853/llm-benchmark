@@ -2,14 +2,113 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-04',
+  'updated': '2026-12-05',
   'retentionDays': 2,
   'types': [
     '要闻',
+    '开发生态',
     '模型发布',
-    '产品应用'
+    '技术与洞察',
+    '产品应用',
+    '行业动态'
   ],
   'items': [
+    {
+      'date': '2026-12-05',
+      'title': 'Anthropic 公开 pretraining loss，含两款未发布模型',
+      'brief': 'Anthropic 联合创始人兼首席科学家 Jared Kaplan 公开公司 pretraining loss 曲线，回应 OpenAI 首席科学家 Jakub Pachocki 此前公布同类数据并提议以 loss 设限的做法。',
+      'url': 'https://www.anthropic.com/research/measuring-capabilities-pacing-frontier',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-05',
+      'title': '阿里通义千问开源 Qwen4-35B-A3B：激活参数仅 30 亿',
+      'brief': '阿里千问 以 Apache 2.0 协议开源 Qwen4-35B-A3B ，权重已上架 Hugging Face 和 ModelScope 。',
+      'url': 'https://huggingface.co/Qwen/Qwen4-35B-A3B',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-05',
+      'title': 'Amazon 发布并开源 Chronos-3，可用自然语言引导预测',
+      'brief': 'Amazon 发布并开源时间序列基础模型 Chronos-3 ，以 Apache 2.0 许可开放权重，提供从 Tiny 到 Large 的 五种尺寸 。',
+      'url': 'https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-05',
+      'title': 'MagicPath 推出设计模型 Juice-1',
+      'brief': 'MagicPath 推出设计模型 Juice-1 ，称其经过训练，可以像设计师一样推理和工作。该模型有 270 亿 参数，可根据用户的目标和所在行业调整设计，并根据提示生成 HTML 页面。Schirano 称，在自有设计基准测试中， Juice-1 持续优于 Opus 、 Fable 、 Astra 和 Gemini 4 等模型。 Juice-1 可通过研究预览版应用和 API 使用，也可作为编码 agent 的插件，配合 ChatG…',
+      'url': 'https://tryjuice.ai/manifesto',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-05',
+      'title': 'Google 搜索全球推送 Gemini 4 Neon，订阅用户可用',
+      'brief': 'Google 宣布， Gemini 4 Neon 正在全球范围内向 Google 搜索 的 AI Pro 和 Ultra 订阅用户推送。用户在 AI Mode 的模型下拉菜单中选择该模型，即可快速处理更复杂、细致或多步骤的问题。',
+      'url': 'https://x.com/Google/status/2128672364518887798',
+      'source': '橘鸦AI早报',
+      'type': '产品应用'
+    },
+    {
+      'date': '2026-12-05',
+      'title': 'Claude Code 桌面应用更新，多项新功能上线',
+      'brief': 'Anthropic 更新了 Claude Code 桌面应用，带来多项改进。付费订阅方案中，Claude 可为本地文件夹起草 CLAUDE.md 并在应用内编辑，本地会话里设置 /goal 后会出现卡片说明未达成的原因，运行中的 subagent 也能接收消息。',
+      'url': 'https://x.com/ClaudeDevs/status/2128934718662172914',
+      'source': '橘鸦AI早报',
+      'type': '产品应用'
+    },
+    {
+      'date': '2026-12-05',
+      'title': 'Antigravity App v2.38 发布：上下文配额便捷显示',
+      'brief': 'Google Antigravity 发布 App v2.38 更新，加入季节性的 Frost and Snow Dust 特效，持续至 2027 年 1 月 1 日 。',
+      'url': 'https://antigravity.google/docs/changelog',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-05',
+      'title': 'Gemini API 配额等级升级可立即生效，缓存命中率提升',
+      'brief': 'Google DeepMind 成员 Logan Kilpatrick 发文称， Gemini API 的配额等级升级现已可立即生效，开发者无需等待就能继续扩大 Neon 等 Gemini 模型的调用量。',
+      'url': 'https://x.com/OfficialLoganK/status/2128985771411673205',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-05',
+      'title': 'SpaceXSI 面向开发者推出 Grok for Builders 计划',
+      'brief': 'SpaceXSI 推出 Grok for Builders 计划，面向使用 Grok 进行开发的开发者和开源维护者。',
+      'url': 'https://grok.com/builders',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-05',
+      'title': '腾讯公开 Hy4 的 416 次数学推理轨迹并开源 HyProver',
+      'brief': '腾讯 公开了开源模型 Hy4 在 52 道数学开放问题上的推理轨迹，共 416 次运行，含失败尝试，公开版本经过删改；并开源数学证明 agent 系统 HyProver ，称其接入 Hy4 后额外解决了 13 道问题。',
+      'url': 'https://huggingface.co/tencent/Hy4/tree/main',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-05',
+      'title': '阶跃星辰发起 StepThesis 科研助力计划，面向科研人员开放申请',
+      'brief': '阶跃星辰 正式发起阶跃科研助力计划（ StepThesis ），即日起开放申请。',
+      'url': 'https://platform.stepfun.com/stepthesis',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-12-05',
+      'title': '《华尔街日报》曝 OpenAI 第四季度营收落后内部目标',
+      'brief': '《华尔街日报》 援引知情人士消息称， OpenAI 第四季度营收未能跟上内部目标，截至 11 月底 的年化营收指标约为 500 亿美元 ，与两个月前大致持平。',
+      'url': 'https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
     {
       'date': '2026-12-04',
       'title': 'MiniMax 发布旗舰模型 M4：2.74T 参数',
@@ -36,14 +135,6 @@ window.NEWS = {
     },
     {
       'date': '2026-12-04',
-      'title': '抖音开放平台提供实验性 CLI，支持 Agent 授权调用创作与账号能力',
-      'brief': '抖音开放平台 近日提供 douyin-open-cli ，将账号数据与创作能力接入第三方 AI 工具。用户通过 抖音 扫码授权后，可让工具调用作品投稿、评论互动、搜索和历史记录查询等接口，还可创建 AI 分身、修改人设，或上传自建 Agent 代码包并查询部署状态。',
-      'url': 'https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/microapp/86028a46-aa98-44d8-96eb-7b6add11cbe9.html',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-04',
       'title': 'PaddleOCR 发布 VL-1.8 模型，新增支持 8 种少数民族文字',
       'brief': 'PaddleOCR 发布文档解析模型 PaddleOCR-VL-1.8 ，已在 百度千帆 、 PaddleOCR 官网 及开源社区上线。',
       'url': 'https://mp.weixin.qq.com/s/XWTqe6OM2BylOjAo6--HcA',
@@ -65,54 +156,6 @@ window.NEWS = {
       'url': 'https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/',
       'source': '橘鸦AI早报',
       'type': '模型发布'
-    },
-    {
-      'date': '2026-12-04',
-      'title': 'BFL 发布 FLUX 3.1 Image 图像模型',
-      'brief': 'Black Forest Labs 发布图像生成与编辑模型 FLUX 3.1 Image ，支持最高 4K 输出、最多 10 张 参考图、遮罩局部编辑和布局框。',
-      'url': 'https://bfl.ai/blog/flux-3-1',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-04',
-      'title': '微软发布语音识别模型 MAI Transcribe 2.5，开启公开预览',
-      'brief': '微软 发布语音识别模型 MAI Transcribe 2.5 ，以公开预览形式通过 Microsoft Foundry 、 OpenRouter 和 Vercel 提供，定价为每小时音频 0.10 美元 。该模型支持 65 种语言 ，内置说话人区分和词级时间戳，单次请求最多支持 10000 个 偏置关键词，用于识别产品名、行业术语等专有词汇。',
-      'url': 'https://microsoft.ai/news/mai-transcribe-2-5/',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-03',
-      'title': 'OpenAI 向 ChatGPT Plus 及欧洲用户开放 Dots',
-      'brief': 'OpenAI 向全球 ChatGPT Plus 用户开放主动式助手 Dots ，首次覆盖欧洲经济区、英国和瑞士； Dots 现已覆盖 Pro 与全部 Business 套餐并在 Enterprise 默认启用，Plus 版由 GPT-6.2 Sol 驱动。',
-      'url': 'https://openai.com/index/bringing-dots-to-more-people-in-chatgpt',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-03',
-      'title': 'ChatGPT 在美国推出电影及现场活动搜索',
-      'brief': 'OpenAI 正在美国为 ChatGPT 逐步推出电影及现场活动搜索。用户可以查询电影场次、演唱会和体育赛事等信息，并跳转至票务网站购票。',
-      'url': 'https://help.openai.com/en/articles/6825453-chatgpt-release-notes',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
-    },
-    {
-      'date': '2026-12-03',
-      'title': 'Anthropic 推出 Apple Watch 版 Claude 应用',
-      'brief': 'Anthropic 推出 Apple Watch 版 Claude 应用，其 Claude 产品经理 Robert Bye 在 X 上发文介绍。',
-      'url': 'https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
-    },
-    {
-      'date': '2026-12-03',
-      'title': '腾讯混元单日调用达 100 万亿 token，Hy4 flash 限免一个月',
-      'brief': '腾讯 宣布， Hy4 和 Hy4 flash 的单日 token 调用量合计首次达到 100 万亿 ，创下混元模型的新纪录。',
-      'url': 'https://x.com/TencentAI_News/status/2128107368093511899',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
     }
   ]
 };

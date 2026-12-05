@@ -7,8 +7,8 @@
 //   h=英文原文哈希(仅已翻译条目携带):title/body 为中文译文,原文见 url 指向的源站页面
 // 同目录 changelog-monthly.js 由本模块派生:按月份汇总各工具的新增功能(单工具跨版本去重、同月跨工具合并)
 window.CHANGELOG = {
-  'updated': '2026-12-04',
-  'refreshedAt': '2026-12-05 06:05',
+  'updated': '2026-12-05',
+  'refreshedAt': '2026-12-05 11:43',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -19,7 +19,7 @@ window.CHANGELOG = {
       'kind': 'github',
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'stale',
-      'error': 'HTTP 502 https://api.github.com/repos/openai/codex/releases?per_page=100&page=1',
+      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=1',
       'lastOkAt': '2026-12-04 21:43',
       'entries': [
         {
@@ -1520,7 +1520,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 06:05',
+      'lastOkAt': '2026-12-05 11:43',
       'entries': [
         {
           'version': '2.1.337',
@@ -4016,8 +4016,34 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 06:05',
+      'lastOkAt': '2026-12-05 11:43',
       'entries': [
+        {
+          'version': '2.4.5',
+          'title': 'v2.4.5',
+          'date': '2026-12-05',
+          'dateRaw': '2026-12-05T00:05:19Z',
+          'tags': [],
+          'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.5',
+          'body': '亮点\n- MCP 服务器在连接断开后仍可正常运行：当 MCP 服务器断开连接时，其工具仍可使用，并在下一次调用时重新连接，新会话将使用每台服务器保存的工具列表启动，而无需等待服务器连接。(#67926、#67899)\n- 桌面版中的新问题界面：只需点击、按数字键或输入您自己的答案，即可回答客服代表的问题。问题和答案中包含 Markdown 语法，且在发送前会经过检查。您可以在“设置”>“实验性功能”中将其关闭。( #68047 )\n- 立即运行自动化：在桌面版中，点击处于活动状态的定时自动化旁边的“暂停”旁的“立即运行”，即可立即运行该自动化。这算作一次正常运行，其计划不会发生变化。( #68034 )\n核心\n改进\n- MCP 服务器在连接断开后仍可使用：工具仍会列出，下一次调用时会重新连接，首次启动失败时会重试，保存的工具列表可以让新会话在不等待缓慢服务器的情况下启动。已不存在的服务器（缺少命令，或返回 404 或 410 的 URL）将被丢弃，而非重试。mcp_resilience 标志已被移除。（ #67926 、#67899 、#67913 、#67896 、#68357 ）\n- 在未配置默认模型的情况下，不带 -m 参数运行的 opencode、ACP 和未指定模型的 API 客户端现在将使用您最近一次会话的模型，并且会话将保留其上次运行的模型。( #68099 )\n- 将 ripgrep 16.0.0 捆绑到发布版本中，并将其置于 Shell 工具的 PATH 中。( #66856 )\n- 与 Anthropic 兼容的端点（GLM、DeepSeek 等）在没有签名的情况下流式传输思考过程，并在多轮对话中保留其思考过程。如果端点拒绝签名，OpenCode 会在不使用签名的情况下重试一次，而新的 compatibility.requireSignature 设置会强制执行其中一种行为。（ #68182 、 #68062 ）\n- 代码模式目录现在列出了命名空间和置顶工具，模型可以通过搜索查找其他工具。( #68086 )\n错误修复\n- 修复了多个 MCP 重新连接和登录问题：“无有效会话 ID”回复、令牌刷新后的 401 错误、提前刷新被拒绝导致退出登录、来自其他进程的登录、stdio 服务器在关闭时挂起、重新连接后工具调用被重新发送，以及等待截止时间的回复丢失。（ #67897 、#67895 、#67997 、#67900 、#67902 、#67901 、#67991 、#68053 、#68068 ）\n- 拒绝权限会干净利落地结束回合，工具调用失败会停止其并行同级，中断或断开的提供方流不再使步骤保持未完成状态。（ #68079 、#68077 、#68075 、#68113 ）\n- 当重启恢复一个回合时，排队的提示将保持排队状态；移动空闲会话不再唤醒它；删除或移动会话将取消其待处理的表单和权限请求。（ #67880 、#68090 、#68080 ）\n- 会话的摘要在还原后会重建，手动重命名会在标题重新生成后保留，中途加载的会话会显示迄今为止已流式传输的文本。（ #68100 、 #68122 、 #68097 ）\n- shell 工具将 cwd 视为 workdir ，而 patch 工具保留尾部空行。（ #68184 、#68106 ）\n- 当项目签出消失时，工作树刷新和移除会起作用，并且启动命令失败的工作树会被回滚。（ #67891 、#68108 ）\n- 没有 baseURL 的 OpenAI 兼容提供商会报告图像、嵌入和决策模型的配置错误，而不是将您的密钥发送到另一台主机。( #68174 )\n- 自动化调度器能够承受存储故障。( #68145 )\n- 全局配置目录（ ~/.config/opencode/.opencode ）中的 .opencode 文件夹现已加载。( #68342 )\n- 代码模式// @input：区块接受宽松的空格以及未加引号或加双引号的标签，而不是将它们的文本作为代码运行。( #68369 )\n- SAP AI Core接受其两个包名称。感谢 @jerome-benoit。（#67848）\nTUI\n改进\n- opencode和opencode mini接受-p作为--prompt的缩写形式。( #68021 )\n- opencode API 在响应到达时进行流式传输，并在被管道传输到 head 时干净地停止。( #67856 )\n- Mermaid 图表与它们所在的 Markdown 的宽度相匹配。( #68268 )\n- Markdown 数学公式在回复中渲染：$…$ 和 \\(…\\) 为行内公式，$$…$$ 和 \\[…\\] 为显示公式。插件可以通过 context.markdown.registerInlineMathRenderer 为内联渲染器提供内容。( #68341 )\n错误修复\n- @file#7 仅附加第 7 行。使用 @file#7- 表示从第 7 行到文件末尾。( #68332 )\n- “重做”将删除“撤消”恢复的提示文本，单次按 Esc 键不再使下一次运行处于可中断状态，粘贴到 WSL 中的 Windows 路径将附加文件。（ #68098 、#68085 、#68005 ）\n- opencode serve --port 会以明确的错误信息拒绝超出范围的端口。（ #67711 ）\n桌面版\n改进\n- 新问题UI现已默认启用：通过点击、数字键或键入来回答，Markdown问题和答案会在发送前进行检查。感谢 @Pablo-aps。（ #68047 、#67999 、#67989 、#68026 ）\n- 模型选择器和提供商设置以扁平列表的形式显示控制台发送的名称下方的每个 OpenCode 工作区提供商。（#68180）\n- 现在可以从自动化列表中运行自动化，在配对设备时编辑配对地址，并通过将鼠标悬停在持续时间上查看何时发送了响应。（#68034、#67733、#67995）\n- 添加了用于关闭自动更新检查的设置，并在 Linux 上默认启用了平滑滚动。 ( #68277 、 #68148 )\n- 屏幕阅读器可以使用撰写器建议。 ( #67958 )\n- 更正了韩语翻译并统一了术语。感谢 @hyungraekim-bagelcode。（#67274）\n错误修复\n- 登录 OpenCode 时不再需要等待 10 秒，也不会再显示模型仍在加载中。（ #68180 、#68183 ）\n- 在Windows上，分阶段更新不再在每次启动时解包，并且增量更新可以正确下载。（ #68288 、 #68276 ）\n- 长的权限列表可滚动，新的权限请求不再替换屏幕上的权限请求。( #68043 、 #68250 、 #68139 )\n- 从 Office 应用复制的富文本将以文本形式粘贴，垂直标签页侧边栏会记住其宽度，收件箱不再加载已归档的会话。( #68197 、 #68275 、 #68171 )\n- 目录读取在超时后重试，创建失败的会话将被清理，cron 描述对于非整点分钟列表保持正确。（ #68102 、#68093 、#68052 ）\nSDK\n改进\n- 服务器插件可以通过 session.form 列出、创建、读取、回答和取消会话表单。( #67863 )\n- 实验性功能：现在可以使用 client.experimental.automation.run 运行定时器自动化，并使用 mime 按 MIME 类型筛选 Blob 列表。( #68034 、 #68315 )\n- 实验性推送回调接受任何 https 中继。删除了 SDK 的 experimental.push.relays 选项和 OPENCODE_EXPERIMENTAL_PUSH_RELAYS。（ #68153 ）\n错误修复\n- 重复的权限请求 ID 返回 409 冲突，而不是 500，导入具有现有消息 ID 的会话返回 409。（＃68073、＃68074）\n- 即使子进程保持 stderr 打开，客户端也会报告服务器启动失败。（ #68281 ）',
+          'h': '478c9328'
+        },
+        {
+          'version': '2.4.5',
+          'title': 'v2.4.5',
+          'date': '2026-12-04',
+          'dateRaw': '2026-12-04T23:55:08Z',
+          'tags': [
+            'Highlights',
+            'Core',
+            'Improvements',
+            'Bug fixes',
+            'TUI',
+            'Desktop'
+          ],
+          'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.5',
+          'body': '### Highlights\n\n- **MCP Servers Survive Dropped Connections**: When an MCP server drops, its tools stay available and reconnect on the next call, and new sessions start with each server\'s saved tool list instead of waiting for it to connect. ([#67926](https://github.com/anomalyco/opencode/pull/67926), [#67899](https://github.com/anomalyco/opencode/pull/67899))\n- **New Question UI in Desktop**: Answer an agent\'s questions with a click, a number key or by typing your own answer, with Markdown in the question and answers checked before they\'re sent. Turn it off in Settings > Experimental. ([#68047](https://github.com/anomalyco/opencode/pull/68047))\n- **Run an Automation Now**: Click Run now next to Pause on an active timer automation in Desktop to run it right away. It counts as a normal run, and its schedule doesn\'t move. ([#68034](https://github.com/anomalyco/opencode/pull/68034))\n\n### Core\n\n#### Improvements\n\n- MCP servers stay usable through dropped connections: tools stay listed, the next call reconnects, failed first starts retry, and saved tool listings let new sessions start without waiting for slow servers. A server that\'s gone (a missing command, or a URL that answers 404 or 410) is dropped instead of retried. The `mcp_resilience` flag was removed. ([#67926](https://github.com/anomalyco/opencode/pull/67926), [#67899](https://github.com/anomalyco/opencode/pull/67899), [#67913](https://github.com/anomalyco/opencode/pull/67913), [#67896](https://github.com/anomalyco/opencode/pull/67896), [#68357](https://github.com/anomalyco/opencode/pull/68357))\n- With no default model configured, `opencode run` without `-m`, ACP and API clients that don\'t name a model now use the model of your most recent session, and a session keeps the model it last ran on. ([#68099](https://github.com/anomalyco/opencode/pull/68099))\n- Bundled ripgrep 16.0.0 with releases and put it on the shell tool\'s `PATH`. ([#66856](https://github.com/anomalyco/opencode/pull/66856))\n- Anthropic-compatible endpoints that stream thinking without a signature (GLM, DeepSeek and others) keep their thinking across turns. If an endpoint rejects it, OpenCode retries once without it, and the new `compatibility.requireSignature` setting forces either behavior. ([#68182](https://github.com/anomalyco/opencode/pull/68182), [#68062](https://github.com/anomalyco/opencode/pull/68062))\n- The Code Mode catalog now lists namespaces and pinned tools, and the model finds other tools with `search`. ([#68086](https://github.com/anomalyco/opencode/pull/68086))\n\n#### Bug fixes\n\n- Fixed several MCP reconnect and sign-in problems: \'no valid session ID\' replies, a 401 after a token refresh, a rejected early refresh signing you out, sign-ins from another process, stdio servers hanging on close, tool calls resent after a reconnect, and lost replies waiting for the deadline. ([#67897](https://github.com/anomalyco/opencode/pull/67897), [#67895](https://github.com/anomalyco/opencode/pull/67895), [#67997](https://github.com/anomalyco/opencode/pull/67997), [#67900](https://github.com/anomalyco/opencode/pull/67900), [#67902](https://github.com/anomalyco/opencode/pull/67902), [#67901](https://github.com/anomalyco/opencode/pull/67901), [#67991](https://github.com/anomalyco/opencode/pull/67991), [#68053](https://github.com/anomalyco/opencode/pull/68053), [#68068](https://github.com/anomalyco/opencode/pull/68068))\n- Declining a permission ends the turn cleanly, a failed tool call stops its parallel siblings, and interrupted or broken provider streams no longer leave steps open. ([#68079](https://github.com/anomalyco/opencode/pull/68079), [#68077](https://github.com/anomalyco/opencode/pull/68077), [#68075](https://github.com/anomalyco/opencode/pull/68075), [#68113](https://github.com/anomalyco/opencode/pull/68113))\n- Queued prompts stay queued when a restart resumes a turn, moving an idle session no longer wakes it, and deleting or moving a session cancels its pending forms and permission requests. ([#67880](https://github.com/anomalyco/opencode/pull/67880), [#68090](https://github.com/anomalyco/opencode/pull/68090), [#68080](https://github.com/anomalyco/opencode/pull/68080))\n- A session\'s summary is rebuilt after a revert, a manual rename survives title regeneration, and sessions loaded mid-stream show the text streamed so far. ([#68100](https://github.com/anomalyco/opencode/pull/68100), [#68122](https://github.com/anomalyco/opencode/pull/68122), [#68097](https://github.com/anomalyco/opencode/pull/68097))\n- The shell tool honors `cwd` as `workdir`, and the patch tool keeps a trailing blank line. ([#68184](https://github.com/anomalyco/opencode/pull/68184), [#68106](https://github.com/anomalyco/opencode/pull/68106))\n- Worktree refresh and removal work when the project checkout is gone, and a worktree whose start command fails is rolled back. ([#67891](https://github.com/anomalyco/opencode/pull/67891), [#68108](https://github.com/anomalyco/opencode/pull/68108))\n- OpenAI-compatible providers without a `baseURL` report a configuration error for image, embedding and decision models instead of sending your key to another host. ([#68174](https://github.com/anomalyco/opencode/pull/68174))\n- The automation scheduler survives storage failures. ([#68145](https://github.com/anomalyco/opencode/pull/68145))\n- A `.opencode` folder inside the global config directory (`~/.config/opencode/.opencode`) now loads. ([#68342](https://github.com/anomalyco/opencode/pull/68342))\n- Code Mode `// @input:` blocks accept loose spacing and unquoted or double-quoted tags instead of running their text as code. ([#68369](https://github.com/anomalyco/opencode/pull/68369))\n- SAP AI Core accepts both of its package names. Thanks @jerome-benoit. ([#67848](https://github.com/anomalyco/opencode/pull/67848))\n\n### TUI\n\n#### Improvements\n\n- `opencode` and `opencode mini` accept `-p` as a short form of `--prompt`. ([#68021](https://github.com/anomalyco/opencode/pull/68021))\n- `opencode api` streams responses as they arrive and stops cleanly when piped to `head`. ([#67856](https://github.com/anomalyco/opencode/pull/67856))\n- Mermaid diagrams fit the width of the markdown they\'re in. ([#68268](https://github.com/anomalyco/opencode/pull/68268))\n- Markdown math renders in replies: `$…$` and `\\(…\\)` inline, `$$…$$` and `\\[…\\]` as display math. Plugins can supply the inline renderer with `context.markdown.registerInlineMathRenderer`. ([#68341](https://github.com/anomalyco/opencode/pull/68341))\n\n#### Bug fixes\n\n- `@file#7` attaches only line 7. Use `@file#7-` for line 7 to the end of the file. ([#68332](https://github.com/anomalyco/opencode/pull/68332))\n- Redo removes the prompt text undo restored, a single Esc no longer arms the next run to interrupt, and Windows paths pasted in WSL attach the file. ([#68098](https://github.com/anomalyco/opencode/pull/68098), [#68085](https://github.com/anomalyco/opencode/pull/68085), [#68005](https://github.com/anomalyco/opencode/pull/68005))\n- `opencode serve --port` rejects out-of-range ports with a clear error. ([#67711](https://github.com/anomalyco/opencode/pull/67711))\n\n### Desktop\n\n#### Improvements\n\n- The New question UI is now on by default: answer with a click, a number key or by typing, with Markdown questions and answers checked before sending. Thanks @Pablo-aps. ([#68047](https://github.com/anomalyco/opencode/pull/68047), [#67999](https://github.com/anomalyco/opencode/pull/67999), [#67989](https://github.com/anomalyco/opencode/pull/67989), [#68026](https://github.com/anomalyco/opencode/pull/68026))\n- The model picker and provider settings show each OpenCode workspace provider under the name Console sends, in a flat list. ([#68180](https://github.com/anomalyco/opencode/pull/68180))\n- Run an automation now from the automations list, edit the pairing address when pairing a device, and see when a response was sent by hovering its duration. ([#68034](https://github.com/anomalyco/opencode/pull/68034), [#67733](https://github.com/anomalyco/opencode/pull/67733), [#67995](https://github.com/anomalyco/opencode/pull/67995))\n- Added a setting to turn off automatic update checks, and turned on smooth scrolling by default on Linux. ([#68277](https://github.com/anomalyco/opencode/pull/68277), [#68148](https://github.com/anomalyco/opencode/pull/68148))\n- Screen readers can use composer suggestions. ([#67958](https://github.com/anomalyco/opencode/pull/67958))\n- Corrected Korean translations and unified their terms. Thanks @hyungraekim-bagelcode. ([#67274](https://github.com/anomalyco/opencode/pull/67274))\n\n#### Bug fixes\n\n- Signing in to OpenCode no longer waits 10 seconds or says models are still loading. ([#68180](https://github.com/anomalyco/opencode/pull/68180), [#68183](https://github.com/anomalyco/opencode/pull/68183))\n- On Windows, a staged update is no longer unpacked on every start, and delta updates download correctly. ([#68288](https://github.com/anomalyco/opencode/pull/68288), [#68276](https://github.com/anomalyco/opencode/pull/68276))\n- Long permission lists scroll, and a new permission request no longer replaces the one on screen. ([#68043](https://github.com/anomalyco/opencode/pull/68043), [#68250](https://github.com/anomalyco/opencode/pull/68250), [#68139](https://github.com/anomalyco/opencode/pull/68139))\n- Rich text copied from Office apps pastes as text, the vertical tabs sidebar remembers its width, and the Inbox no longer loads archived sessions. ([#68197](https://github.com/anomalyco/opencode/pull/68197), [#68275](https://github.com/anomalyco/opencode/pull/68275), [#68171](https://github.com/anomalyco/opencode/pull/68171))\n- Catalog reads retry after a timeout, a session whose creation failed is cleaned up, and cron descriptions stay correct for partial-hour minute lists. ([#68102](https://github.com/anomalyco/opencode/pull/68102), [#68093](https://github.com/anomalyco/opencode/pull/68093), [#68052](https://github.com/anomalyco/opencode/pull/68052))\n\n### SDK\n\n#### Improvements\n\n- Server plugins can list, create, read, answer and cancel session forms through `session.form`. ([#67863](https://github.com/anomalyco/opencode/pull/67863))\n- Experimental: run a timer automation now with `client.experimental.automation.run`, and filter the blob list by mime type with `mime`. ([#68034](https://github.com/anomalyco/opencode/pull/68034), [#68315](https://github.com/anomalyco/opencode/pull/68315))\n- Experimental push callbacks accept any https relay. The SDK\'s `experimental.push.relays` option and `OPENCODE_EXPERIMENTAL_PUSH_RELAYS` were removed. ([#68153](https://github.com/anomalyco/opencode/pull/68153))\n\n#### Bug fixes\n\n- A duplicate permission request ID returns 409 Conflict instead of 500, and importing a session with existing message IDs returns 409. ([#68073](https://github.com/anomalyco/opencode/pull/68073), [#68074](https://github.com/anomalyco/opencode/pull/68074))\n- The client reports server startup failures even when a child process keeps stderr open. ([#68281](https://github.com/anomalyco/opencode/pull/68281))'
+        },
         {
           'version': '2.4.4',
           'title': 'v2.4.4',
@@ -4036,13 +4062,12 @@ window.CHANGELOG = {
         },
         {
           'version': '1.0.1: fix(tui): reload textarea keybindings live (#66127)',
-          'title': 'vscode-v1.0.1：修复（TUI）：实时重新加载文本区域键绑定（#66127）',
+          'title': 'vscode-v1.0.1: fix(tui): reload textarea keybindings live (#66127)',
           'date': '2026-12-02',
           'dateRaw': '2026-12-02T19:56:20Z',
           'tags': [],
           'url': 'https://github.com/anomalyco/opencode/releases/tag/vscode-v1.0.1',
-          'body': '共同作者：Dan Smolsky dannysmo@gmail.com',
-          'h': 'e34815cb'
+          'body': 'Co-authored-by: Dan Smolsky dannysmo@gmail.com'
         },
         {
           'version': '2.4.3',
@@ -9570,24 +9595,6 @@ window.CHANGELOG = {
           'tags': [],
           'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.6',
           'body': '- Prevented clipboard operations from throwing errors on process exit'
-        },
-        {
-          'version': '1.0.5',
-          'title': 'v1.0.5',
-          'date': '2025-10-31',
-          'dateRaw': '2025-10-31T23:51:44Z',
-          'tags': [],
-          'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.5',
-          'body': '- Added keyboard shortcuts to cycle through recently used models (F2 to cycle forward, Shift+F2 to cycle backward)\n- Improved keyboard navigation and MCP server status display'
-        },
-        {
-          'version': '1.0.4',
-          'title': 'v1.0.4',
-          'date': '2025-10-31',
-          'dateRaw': '2025-10-31T23:05:19Z',
-          'tags': [],
-          'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.4',
-          'body': '- Revert \'opentui: fix: Make worker.ts path independent from cwd (#3600)\''
         }
       ]
     },
@@ -9599,7 +9606,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 06:05',
+      'lastOkAt': '2026-12-05 11:43',
       'entries': [
         {
           'version': '2.8.1',
@@ -10899,7 +10906,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 06:05',
+      'lastOkAt': '2026-12-05 11:43',
       'entries': [
         {
           'version': '0.2.3-alpha.3',
@@ -11583,7 +11590,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 06:05',
+      'lastOkAt': '2026-12-05 11:43',
       'entries': [
         {
           'version': '0.6.2',
@@ -12143,7 +12150,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 06:05',
+      'lastOkAt': '2026-12-05 11:43',
       'entries': [
         {
           'version': '3.4.21',
@@ -14551,7 +14558,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 06:05',
+      'lastOkAt': '2026-12-05 11:43',
       'entries': [
         {
           'version': '4.1.2',
@@ -14778,7 +14785,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 06:05',
+      'lastOkAt': '2026-12-05 11:43',
       'entries': [
         {
           'version': '5.12.3',
