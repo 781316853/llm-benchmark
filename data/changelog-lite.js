@@ -3,7 +3,7 @@
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
   'updated': '2026-12-05',
-  'refreshedAt': '2026-12-05 11:43',
+  'refreshedAt': '2026-12-05 21:36',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -48,7 +48,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 11:43',
+      'lastOkAt': '2026-12-05 21:36',
       'entryCount': 276,
       'entries': [
         {
@@ -79,7 +79,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 11:43',
+      'lastOkAt': '2026-12-05 21:36',
       'entryCount': 500,
       'entries': [
         {
@@ -118,9 +118,21 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 11:43',
-      'entryCount': 102,
+      'lastOkAt': '2026-12-05 21:36',
+      'entryCount': 103,
       'entries': [
+        {
+          'version': '2.9.0',
+          'title': '2.9.0（2026-12-03）',
+          'date': '2026-12-03',
+          'dateRaw': '2026-12-03',
+          'tags': [
+            '功能',
+            '修复'
+          ],
+          'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-9-0-2026-12-03',
+          'body': '功能\n- 新增 Git worktree 支持，可运行 kimi -w 在独立工作树中启动会话，或使用 /worktree 查看、创建、切换和删除工作树。\n- 新增 /workspace 斜杠命令，用于在个人空间与企业空间之间切换。\n- 终端界面默认以全屏模式启动，可在 /settings → TUI mode 中切换回 Regular。\n- 全屏模式支持按 Ctrl+F 或使用 /find 搜索对话内容。\n- 全屏模式鼠标滚轮滚动速度默认改为 auto ，可在 /settings 的 Scroll speed 中调整。\n- MCP 工具默认改为按需加载。\n- 实验室命令改为 /lab ，并优化选项和交互。\n修复\n- 修复外部 Hooks 已知问题。\n- 修复 loop_control.compaction_trigger_ratio 设置为低于 0.85 时，自动压缩结果被丢弃且回合意外结束为已取消的问题。\n- 修复重新打开旧会话或创建会话分支时，撤回或跟进消息重复出现、归属错乱，以及回合刚结束时 /undo 失败的问题。\n- 修复 ACP 的已知问题。\n- 优化了一些功能和修复了已知问题。'
+        },
         {
           'version': '2.8.1',
           'title': '2.8.1（2026-11-26）',
@@ -131,18 +143,6 @@ window.CHANGELOG = {
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-8-1-2026-11-26',
           'body': '修复\n- 修复 Gemini Provider 的部分问题。\n- 修复会导致报 unloaded_tool 会话错误的情况。'
-        },
-        {
-          'version': '2.8.0',
-          'title': '2.8.0（2026-11-25）',
-          'date': '2026-11-25',
-          'dateRaw': '2026-11-25',
-          'tags': [
-            '优化',
-            '修复'
-          ],
-          'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-8-0-2026-11-25',
-          'body': '优化\n- 优化提示词预测功能，可在 /experiments 开启。\n- TUI 连续排队发送消息时，中间回合不再弹出完成通知；后台任务仍会照常提醒。\n修复\n- 修复使用已失效的模型的会话不能恢复的问题。\n- 修复了一些已知问题，并做了若干细节优化。更多技术条目见 GitHub 。'
         }
       ]
     },
@@ -154,7 +154,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 11:43',
+      'lastOkAt': '2026-12-05 21:36',
       'entryCount': 45,
       'entries': [
         {
@@ -197,7 +197,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 11:43',
+      'lastOkAt': '2026-12-05 21:36',
       'entryCount': 38,
       'entries': [
         {
@@ -242,7 +242,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 11:43',
+      'lastOkAt': '2026-12-05 21:36',
       'entryCount': 200,
       'entries': [
         {
@@ -322,7 +322,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 11:43',
+      'lastOkAt': '2026-12-05 21:36',
       'entryCount': 18,
       'entries': [
         {
@@ -359,7 +359,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 11:43',
+      'lastOkAt': '2026-12-05 21:36',
       'entryCount': 96,
       'entries': [
         {

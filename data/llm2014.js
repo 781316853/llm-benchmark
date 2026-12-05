@@ -14,7 +14,7 @@ window.LLM2014 = {
   source: "llm2014 Agentic",
   url: "https://llm2014.github.io/llm_benchmark/#category=code_v3&dataset=code_v3%7C2026-12%7C0",
   updated: "2026-12-05",
-  refreshedAt: "2026-12-05 11:43",
+  refreshedAt: "2026-12-05 21:36",
   desc: "个人私有滚动题库的长期跟踪评测,要求从零构建实际应用(MacOS/Flutter/Web/Game/Rust 等)并按通过情况评级。",
   // 官方说明文案(源站 i18n.js):grades=档位说明,projects=项目说明(字母代号 -> 项目构成)
   notes: {
@@ -22,23 +22,23 @@ window.LLM2014 = {
   'grades': [
     {
       'k': 'Perfect',
-      't': '完整实现所有要求。'
+      't': '：完整实现所有要求。'
     },
     {
       'k': 'A',
-      't': '几乎不犯错，只犯微小的 UI、交互类错误。'
+      't': '档：几乎不犯错，只犯微小的 UI、交互类错误。'
     },
     {
       'k': 'B',
-      't': '大概率会错，但只要描述错误现象，都可以1轮修复。'
+      't': '档：大概率会错，但只要描述错误现象，都可以1轮修复。'
     },
     {
       'k': 'C',
-      't': '大概率错，但需要交互更多轮，模型能自主推进修复，无需人工提供辅助。'
+      't': '档：大概率错，但需要交互更多轮，模型能自主推进修复，无需人工提供辅助。'
     },
     {
       'k': 'D',
-      't': '必须有人工提供大量 log、视觉描述，协助操作等才能修复问题。'
+      't': '档：必须有人工提供大量 log、视觉描述，协助操作等才能修复问题。'
     },
     {
       'k': 'Failed',
@@ -69,7 +69,7 @@ window.LLM2014 = {
     },
     {
       'k': 'F',
-      't': 'Godot + 物理算法'
+      't': 'Godot + Physics'
     },
     {
       'k': 'G',
@@ -77,7 +77,7 @@ window.LLM2014 = {
     },
     {
       'k': 'H',
-      't': 'Web + 3D 建模'
+      't': 'Web + 3D Modeling'
     },
     {
       'k': 'I',
@@ -85,11 +85,11 @@ window.LLM2014 = {
     },
     {
       'k': 'J',
-      't': 'Web + 2D 动画'
+      't': 'Web + 2D Animation'
     },
     {
       'k': 'K',
-      't': '鸿蒙 App + C++ 本地插件'
+      't': 'Harmony OS App + C++ Native'
     },
     {
       'k': 'L',

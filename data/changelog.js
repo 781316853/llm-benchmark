@@ -8,7 +8,7 @@
 // 同目录 changelog-monthly.js 由本模块派生:按月份汇总各工具的新增功能(单工具跨版本去重、同月跨工具合并)
 window.CHANGELOG = {
   'updated': '2026-12-05',
-  'refreshedAt': '2026-12-05 11:43',
+  'refreshedAt': '2026-12-05 21:36',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -1520,7 +1520,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 11:43',
+      'lastOkAt': '2026-12-05 21:36',
       'entries': [
         {
           'version': '2.1.337',
@@ -4016,7 +4016,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 11:43',
+      'lastOkAt': '2026-12-05 21:36',
       'entries': [
         {
           'version': '2.4.5',
@@ -9606,8 +9606,20 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 11:43',
+      'lastOkAt': '2026-12-05 21:36',
       'entries': [
+        {
+          'version': '2.9.0',
+          'title': '2.9.0（2026-12-03）',
+          'date': '2026-12-03',
+          'dateRaw': '2026-12-03',
+          'tags': [
+            '功能',
+            '修复'
+          ],
+          'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-9-0-2026-12-03',
+          'body': '功能\n- 新增 Git worktree 支持，可运行 kimi -w 在独立工作树中启动会话，或使用 /worktree 查看、创建、切换和删除工作树。\n- 新增 /workspace 斜杠命令，用于在个人空间与企业空间之间切换。\n- 终端界面默认以全屏模式启动，可在 /settings → TUI mode 中切换回 Regular。\n- 全屏模式支持按 Ctrl+F 或使用 /find 搜索对话内容。\n- 全屏模式鼠标滚轮滚动速度默认改为 auto ，可在 /settings 的 Scroll speed 中调整。\n- MCP 工具默认改为按需加载。\n- 实验室命令改为 /lab ，并优化选项和交互。\n修复\n- 修复外部 Hooks 已知问题。\n- 修复 loop_control.compaction_trigger_ratio 设置为低于 0.85 时，自动压缩结果被丢弃且回合意外结束为已取消的问题。\n- 修复重新打开旧会话或创建会话分支时，撤回或跟进消息重复出现、归属错乱，以及回合刚结束时 /undo 失败的问题。\n- 修复 ACP 的已知问题。\n- 优化了一些功能和修复了已知问题。'
+        },
         {
           'version': '2.8.1',
           'title': '2.8.1（2026-11-26）',
@@ -9698,7 +9710,7 @@ window.CHANGELOG = {
             '修复'
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-6-2-2026-11-14',
-          'body': '新功能\n- 为自定义 registry provider 增加 search_url 和 feedback_url 支持。\n优化\n- 移除 /feedback 纯文本 “不附带文件” 选项，确认前展示当前会话文件，并附带会话 request_id 元数据。\n修复\n- 修复重新打开包含大量工具调用的长会话时加载延迟数秒的问题。\n- 修复失败或未完成的 Kimi 媒体上传被缓存复用的问题。\n- 修复 Swarm 面板执行期间缺少子智能体实时状态更新的问题。\n- Web：优化交互体验并修复已知问题。'
+          'body': '新功能\n- 为自定义 registry provider 增加 search_url 和 feedback_url 支持。\n优化\n- 移除 /feedback 纯文本“不附带文件”选项，确认前展示当前会话文件，并附带会话 request_id 元数据。\n修复\n- 修复重新打开包含大量工具调用的长会话时加载延迟数秒的问题。\n- 修复失败或未完成的 Kimi 媒体上传被缓存复用的问题。\n- 修复 Swarm 面板执行期间缺少子智能体实时状态更新的问题。\n- Web：优化交互体验并修复已知问题。'
         },
         {
           'version': '2.6.1',
@@ -9856,7 +9868,7 @@ window.CHANGELOG = {
             '修复'
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-2-0-2026-10-14',
-          'body': '新功能\n- 新增实验性的进度更新功能 NotifyUser（默认关闭）：新会话可展示 Agent 回合内主动发布的进度更新。可在 TUI 的 /experiments 面板开启。\n- 新增 kimi app [path] 命令，在当前或指定目录打开一个新的 Desktop 会话。\n- 全屏模式新增用户消息摘要条：用户消息滚出视口后保留一行摘要，点击即可跳回原始消息。全屏模式可在 /settings 的 TUI mode 设置中开启，或在 ~/.kimi-code/tui.toml 中设置 tui_mode = \'fullscreen\' 。\n优化\n- 用户技能卡片改为高亮提示词展示，并支持按 Ctrl-S 发送技能提示词。\n- Tower 模式：Agent 运行中发送消息会中止当前 turn，并作为独立 turn 执行。\n- 退出时运行 shutdown hooks 期间显示「Shutting down」状态提示，此时按 Ctrl+C 可立即强制退出，无需等待 hook 超时。\n修复\n- 修复 UserPromptSubmit hook 注入文本时对话错位、回复丢失与渲染乱序的问题；不含「message」字段的 hook JSON 输出不再加入对话。\n- 移除 MCP stdio 服务器配置中从未实现的 executor = \'kaos\' 选项；仍在使用该选项的配置会在加载时校验失败。\n- 修复 fork 出的会话会重复触发源会话 cron 任务的问题。\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
+          'body': '新功能\n- 新增实验性的进度更新功能 NotifyUser（默认关闭）：新会话可展示 Agent 回合内主动发布的进度更新。可在 TUI 的 /experiments 面板开启。\n- 新增 kimi app [path] 命令，在当前或指定目录打开一个新的 Desktop 会话。\n- 全屏模式新增用户消息摘要条：用户消息滚出视口后保留一行摘要，点击即可跳回原始消息。全屏模式可在 /settings 的 TUI mode 设置中开启，或在 ~/.kimi-code/tui.toml 中设置 tui_mode = \'fullscreen\' 。\n优化\n- 用户技能卡片改为高亮提示词展示，并支持按 Ctrl-S 发送技能提示词。\n- Tower 模式：Agent 运行中发送消息会中止当前 turn，并作为独立 turn 执行。\n- 退出时运行 shutdown hooks 期间显示“Shutting down”状态提示，此时按 Ctrl+C 可立即强制退出，无需等待 hook 超时。\n修复\n- 修复 UserPromptSubmit hook 注入文本时对话错位、回复丢失与渲染乱序的问题；不含“message”字段的 hook JSON 输出不再加入对话。\n- 移除 MCP stdio 服务器配置中从未实现的 executor = \'kaos\' 选项；仍在使用该选项的配置会在加载时校验失败。\n- 修复 fork 出的会话会重复触发源会话 cron 任务的问题。\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
         },
         {
           'version': '2.1.1',
@@ -9905,7 +9917,7 @@ window.CHANGELOG = {
             '修复'
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-0-1-2026-09-18',
-          'body': '优化\n- 移除系统提示词中禁止访问工作目录以外所有文件的规则。\n- 供应商可通过 config.toml 中的 api_key_env 从指定的环境变量读取 API 密钥。\n- 工作区文件监听不再无上限地扫描项目根目录，并新增 [watch] enabled 配置与 KIMI_CODE_WATCH 环境变量，可完全关闭文件监听，详见 watch 。\n- 「必要时询问」权限模式下，无法静态分析的 bash 命令不再触发审批请求。\n- kimi install-app 子命令更名为 kimi install-desktop ，旧名称仍作为隐藏别名可用。\n修复\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
+          'body': '优化\n- 移除系统提示词中禁止访问工作目录以外所有文件的规则。\n- 供应商可通过 config.toml 中的 api_key_env 从指定的环境变量读取 API 密钥。\n- 工作区文件监听不再无上限地扫描项目根目录，并新增 [watch] enabled 配置与 KIMI_CODE_WATCH 环境变量，可完全关闭文件监听，详见 watch 。\n- “必要时询问”权限模式下，无法静态分析的 bash 命令不再触发审批请求。\n- kimi install-app 子命令更名为 kimi install-desktop ，旧名称仍作为隐藏别名可用。\n修复\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
         },
         {
           'version': '2.0.0',
@@ -9970,7 +9982,7 @@ window.CHANGELOG = {
             '修复'
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_0-41-0-2026-09-04',
-          'body': '新功能\n- Web 版新增 tower 多智能体协作模式（实验功能），可通过 /tower 命令或输入框加号菜单开启， /tower <base-branch> 可指定基准分支。\n- Web 版新增划词标注：在消息、文件预览、diff 与每轮改动面板或终端中选中文字，即可添加评论或引用到对话。\n- CLI 中新增会话评分提示，适时在输入框上方邀请为本次会话打分。\n优化\n- 自动权限模式不再拦截危险命令和无法静态分析的命令。\n- 自动压缩前提醒模型关注上下文预算，压缩后指引其查阅会话事件日志获取精确细节。\n- Web 版三档权限模式更名为「始终询问 / 必要时询问 / 完全自动」并更新描述；切换到「必要时询问」或「完全自动」权限模式后，提示该模式下文件可能被直接修改或删除。\n- Web 版 Esc 不再关闭右侧详情面板。\n- Web 版右侧面板中的 Bash 命令改为终端样式。\n- 后台提问的回答直接送达 Agent，不再经输出文件中转。\n- 子 Agent 的最终回复较短（200 字符以内）时不再被要求扩写。\n修复\n- 修复 kimi -p 在出错或收到终止信号退出时丢失会话记录的问题。\n- 修复 kimi -p 忽略 KIMI_DISABLE_TELEMETRY 环境变量的问题。\n- 修复 tower 模式（实验）在 config.toml 中通过 [experimental] tower = true 启用时不生效的问题； /tower 现可在非 git 仓库目录使用；启用失败时报错会指明具体原因。\n- 修复后台提问在 Agent 回合结束即被取消的问题。\n- 修复会话在新进程重开后无法按 agent id 恢复子 Agent 的问题；恢复的子 Agent 遵循当前权限模式。\n- 修复一轮中多次编辑同一文件时，每轮改动预览出现从未真实存在的增删行且行数统计不准的问题；改动卡片现只展示精确统计。\n- 修复设置中默认思考强度无法设为最高档（Max）的问题。\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
+          'body': '新功能\n- Web 版新增 tower 多智能体协作模式（实验功能），可通过 /tower 命令或输入框加号菜单开启， /tower <base-branch> 可指定基准分支。\n- Web 版新增划词标注：在消息、文件预览、diff 与每轮改动面板或终端中选中文字，即可添加评论或引用到对话。\n- CLI 中新增会话评分提示，适时在输入框上方邀请为本次会话打分。\n优化\n- 自动权限模式不再拦截危险命令和无法静态分析的命令。\n- 自动压缩前提醒模型关注上下文预算，压缩后指引其查阅会话事件日志获取精确细节。\n- Web 版三档权限模式更名为“始终询问 / 必要时询问 / 完全自动”并更新描述；切换到“必要时询问”或“完全自动”权限模式后，提示该模式下文件可能被直接修改或删除。\n- Web 版 Esc 不再关闭右侧详情面板。\n- Web 版右侧面板中的 Bash 命令改为终端样式。\n- 后台提问的回答直接送达 Agent，不再经输出文件中转。\n- 子 Agent 的最终回复较短（200 字符以内）时不再被要求扩写。\n修复\n- 修复 kimi -p 在出错或收到终止信号退出时丢失会话记录的问题。\n- 修复 kimi -p 忽略 KIMI_DISABLE_TELEMETRY 环境变量的问题。\n- 修复 tower 模式（实验）在 config.toml 中通过 [experimental] tower = true 启用时不生效的问题； /tower 现可在非 git 仓库目录使用；启用失败时报错会指明具体原因。\n- 修复后台提问在 Agent 回合结束即被取消的问题。\n- 修复会话在新进程重开后无法按 agent id 恢复子 Agent 的问题；恢复的子 Agent 遵循当前权限模式。\n- 修复一轮中多次编辑同一文件时，每轮改动预览出现从未真实存在的增删行且行数统计不准的问题；改动卡片现只展示精确统计。\n- 修复设置中默认思考强度无法设为最高档（Max）的问题。\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
         },
         {
           'version': '0.40.1',
@@ -9994,7 +10006,7 @@ window.CHANGELOG = {
             '修复'
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_0-40-0-2026-09-02',
-          'body': '新功能\n- Web 版设置新增「插件」面板：可浏览插件市场并安装、启停、移除插件。\n- 支持在一条消息中同时激活多个技能。\n- 新增 kimi session list 命令，可在命令行直接列出会话。\n- Tower 模式（实验性）行为调整：agent 不再自行进入，需用 /tower on 或 /tower <base-branch> 显式开启。\n- 子代理设置（ [secondary_model] ）功能由实验性转为正式。\n- 新增危险命令护栏：Auto 模式直接拦截 shutdown、reboot、rm -rf 等危险命令，Manual 与 YOLO 模式执行前必定询问；可用 [permission] dangerous_command_guard = false 或 KIMI_CODE_DANGEROUS_COMMAND_GUARD=false 关闭。\n优化\n- 更新配置时完整保留 config.toml 的注释、键顺序与格式。\n- Bash 工具的 cwd 参数不再限制在工作区内。\n- 工作区信任弹窗默认选中「Trust this folder」。\n- kimi acp 子命令不再识别 KIMI_CODE_LEGACY_FLAG ，始终运行在默认 agent 引擎。\n- Web 版 Diff 面板新增代码折行开关，并精简了面板头部。\n修复\n- 修复实验开关优先级：config.toml 中显式设为 false 的 [experimental] 条目现在稳定优先于 KIMI_CODE_EXPERIMENTAL_FLAG 总开关（单项 KIMI_CODE_EXPERIMENTAL_<NAME> 变量仍覆盖两者）。\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
+          'body': '新功能\n- Web 版设置新增“插件”面板：可浏览插件市场并安装、启停、移除插件。\n- 支持在一条消息中同时激活多个技能。\n- 新增 kimi session list 命令，可在命令行直接列出会话。\n- Tower 模式（实验性）行为调整：agent 不再自行进入，需用 /tower on 或 /tower <base-branch> 显式开启。\n- 子代理设置（ [secondary_model] ）功能由实验性转为正式。\n- 新增危险命令护栏：Auto 模式直接拦截 shutdown、reboot、rm -rf 等危险命令，Manual 与 YOLO 模式执行前必定询问；可用 [permission] dangerous_command_guard = false 或 KIMI_CODE_DANGEROUS_COMMAND_GUARD=false 关闭。\n优化\n- 更新配置时完整保留 config.toml 的注释、键顺序与格式。\n- Bash 工具的 cwd 参数不再限制在工作区内。\n- 工作区信任弹窗默认选中“Trust this folder”。\n- kimi acp 子命令不再识别 KIMI_CODE_LEGACY_FLAG ，始终运行在默认 agent 引擎。\n- Web 版 Diff 面板新增代码折行开关，并精简了面板头部。\n修复\n- 修复实验开关优先级：config.toml 中显式设为 false 的 [experimental] 条目现在稳定优先于 KIMI_CODE_EXPERIMENTAL_FLAG 总开关（单项 KIMI_CODE_EXPERIMENTAL_<NAME> 变量仍覆盖两者）。\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
         },
         {
           'version': '0.39.1',
@@ -10005,7 +10017,7 @@ window.CHANGELOG = {
             '修复'
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_0-39-1-2026-08-28',
-          'body': '修复\n- 修复在一个会话中切换权限模式会改动所有会话的问题，权限模式现按会话独立生效。\n- 修复登录相关问题\n- 修复点击输入框占位提示后，输入法或键盘首个字符被吞的问题\n- 修复新会话中附件上传完成后仍显示 “上传中” 的问题\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
+          'body': '修复\n- 修复在一个会话中切换权限模式会改动所有会话的问题，权限模式现按会话独立生效。\n- 修复登录相关问题\n- 修复点击输入框占位提示后，输入法或键盘首个字符被吞的问题\n- 修复新会话中附件上传完成后仍显示“上传中”的问题\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
         },
         {
           'version': '0.39.0',
@@ -10018,7 +10030,7 @@ window.CHANGELOG = {
             '修复'
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_0-39-0-2026-08-27',
-          'body': '新功能\n- 新增实验性远程控制功能：可远程访问本地的 web 会话，设置 KIMI_CODE_EXPERIMENTAL_REMOTE_CONTROL=1 后运行 kimi rc 、 kimi web --remote-control 或 /remote-control 启动。\n- 新增实验性 tower 多 Agent 编排模式：设置 KIMI_CODE_EXPERIMENTAL_TOWER=1 后运行 /tower on 和 /tower <objective> 启动。\n- subagent 与 swarm 工具新增可选 fork 参数，子 Agent 以调用方当前对话历史的快照启动；设置 KIMI_CODE_EXPERIMENTAL_SUBAGENT_FORK=1 或在 config.toml 的 [experimental] 下写 subagent_fork = true 启用。\n- web: 运行卡片新增 “转到后台” 按钮，可把正在前台运行的 Bash 命令或子 Agent 转为后台运行。\n- web: 移动端会话列表新增平铺/按工作区分组的切换标签。\n- 内置插件市场新增 Tencent CloudBase 插件，通过 /plugins 安装。\n- 新增 [swarm] timeout_ms 配置项（或环境变量 KIMI_CODE_SWARM_TIMEOUT_MS ）。\n优化\n- web: 右侧边栏重构为多标签面板。\n- web: 优化输入框交互，包括文件、文件夹和媒体附件的展示。\n- web: 优化移动端 UI 样式。\n修复\n- 修复 Windows 上文件工具与 Shell 工作目录无法解析 Git Bash 路径（如 /c/Users、/tmp）的问题。\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
+          'body': '新功能\n- 新增实验性远程控制功能：可远程访问本地的 web 会话，设置 KIMI_CODE_EXPERIMENTAL_REMOTE_CONTROL=1 后运行 kimi rc 、 kimi web --remote-control 或 /remote-control 启动。\n- 新增实验性 tower 多 Agent 编排模式：设置 KIMI_CODE_EXPERIMENTAL_TOWER=1 后运行 /tower on 和 /tower <objective> 启动。\n- subagent 与 swarm 工具新增可选 fork 参数，子 Agent 以调用方当前对话历史的快照启动；设置 KIMI_CODE_EXPERIMENTAL_SUBAGENT_FORK=1 或在 config.toml 的 [experimental] 下写 subagent_fork = true 启用。\n- web: 运行卡片新增“转到后台”按钮，可把正在前台运行的 Bash 命令或子 Agent 转为后台运行。\n- web: 移动端会话列表新增平铺/按工作区分组的切换标签。\n- 内置插件市场新增 Tencent CloudBase 插件，通过 /plugins 安装。\n- 新增 [swarm] timeout_ms 配置项（或环境变量 KIMI_CODE_SWARM_TIMEOUT_MS ）。\n优化\n- web: 右侧边栏重构为多标签面板。\n- web: 优化输入框交互，包括文件、文件夹和媒体附件的展示。\n- web: 优化移动端 UI 样式。\n修复\n- 修复 Windows 上文件工具与 Shell 工作目录无法解析 Git Bash 路径（如 /c/Users、/tmp）的问题。\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
         },
         {
           'version': '0.38.0',
@@ -10042,7 +10054,7 @@ window.CHANGELOG = {
             '优化'
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_0-37-2-2026-08-19',
-          'body': '优化\n- web: 设置页新增 「实验室」标签页，上线「多标签侧边栏开关」功能；开启后侧边栏显示 Open / Done / Workspaces 标签页。\n- 做了若干细节优化和内部改进。更详细的变更记录见 GitHub 。'
+          'body': '优化\n- web: 设置页新增“实验室”标签页，上线“多标签侧边栏开关”功能；开启后侧边栏显示 Open / Done / Workspaces 标签页。\n- 做了若干细节优化和内部改进。更详细的变更记录见 GitHub 。'
         },
         {
           'version': '0.37.1',
@@ -10155,7 +10167,7 @@ window.CHANGELOG = {
             '修复'
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_0-31-1-2026-07-31',
-          'body': '优化\n- 减少 TUI 频繁的全屏重绘。\n- 按 Esc 中断回合时保留 Assistant 已生成的部分输出，并提醒模型上一回合是被主动中断的。\n- web: 各设置页面的权限模式按从严到宽排序，并修复状态面板与移动端设置中 yolo/auto 风险颜色颠倒的问题。\n- web: 代码块启用基于 Monaco 的高亮渲染，并修复回退渲染时行号重叠或错位的问题。\n修复\n- 修复启动 kimi web 时偶发的 “model is not configured” 错误。\n- web: 修复新会话显示思考等级（如 Max）但首条消息实际未开启思考的问题。\n- web: 修复新会话草稿状态下（发送首条消息前）@ 文件提及不可用的问题。\n- web: 修复 Markdown 渲染器升级后聊天代码块以 UI 字体、错误字号渲染的问题，加载回退与高亮块对齐。'
+          'body': '优化\n- 减少 TUI 频繁的全屏重绘。\n- 按 Esc 中断回合时保留 Assistant 已生成的部分输出，并提醒模型上一回合是被主动中断的。\n- web: 各设置页面的权限模式按从严到宽排序，并修复状态面板与移动端设置中 yolo/auto 风险颜色颠倒的问题。\n- web: 代码块启用基于 Monaco 的高亮渲染，并修复回退渲染时行号重叠或错位的问题。\n修复\n- 修复启动 kimi web 时偶发的 \'model is not configured\' 错误。\n- web: 修复新会话显示思考等级（如 Max）但首条消息实际未开启思考的问题。\n- web: 修复新会话草稿状态下（发送首条消息前）@ 文件提及不可用的问题。\n- web: 修复 Markdown 渲染器升级后聊天代码块以 UI 字体、错误字号渲染的问题，加载回退与高亮块对齐。'
         },
         {
           'version': '0.31.0',
@@ -10321,7 +10333,7 @@ window.CHANGELOG = {
             '重构'
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_0-24-0-2026-07-14',
-          'body': '新功能\n- web: 新增会话导出功能，运行 /export 或在会话的更多菜单中选择「导出会话」，可将会话与故障排查日志打包为 ZIP 下载（上限 64 MiB）。\n- 前台 Bash 命令超时时不再被终止，而是转入后台继续运行，完成后回报结果。在 config.toml 的 [background] 下设置 bash_auto_background_on_timeout = false 可恢复超时即终止的行为。\n优化\n- web: 优化 /goal 模式控件，新增动画条交互、预算感知进度条，以及符合设计系统的取消确认。\n- 优化会话关闭流程：先请求后台任务停止并留出宽限时间，再强制停止仍未退出的任务。\n- 重写重复工具调用提醒，引导 Agent 采取其他动作，而不是禁止调用。\n- 优化 TaskOutput 的工具提示词，避免 Agent 阻塞等待后台任务。\n- 请求供应商 registry（api.json）和模型目录时携带 kimi-code-cli 的 User-Agent，便于 registry 识别客户端版本。\n- Skill 解析失败时输出警告，不再静默丢弃；并修复 Skill 扫描结果的报告遗漏。\n修复\n- 修复超大图片读取污染会话的问题；已因请求过大报错的会话现在会自动恢复。\n- 修复会话 fork 丢失内容的问题：fork 出的会话现在保留媒体附件、plan 文件、后台任务输出和 cron 任务，fork 失败也不再留下残缺副本。\n- web: 修复重新打开、重连或重新同步会话时的多处渲染异常，包括上下文用量指示器归零、User 消息气泡重复，以及多步轮次中的文本重复。\n- web: 修复通过非 localhost 地址连接服务器时，已上传的图片无法显示的问题。\n- web: 修复从 /goal 控件恢复被阻塞的目标后，目标无法继续运行的问题。\n- web: 修复子 Agent 仍在运行时刷新页面，AgentSwarm 成员列表消失的问题。\n- web: 修复会话目标活跃时刷新页面，目标卡片消失的问题。\n- web: 修复工作区选择器菜单宽度过窄、无法容纳内容的问题。\n- web: 修复子 Agent 的瞬时速率限制被暴露为会话错误的问题，现在会自动恢复。\n- 修复 Windows 上 git 来自原生 MSYS2 工具链（ucrt64/clang64/clangarm64）时 Bash 自动检测失败的问题。\n- 修复登录过程中供应商配置发生变更时，OAuth 登录在浏览器授权完成后卡住的问题。\n- 修复 OAuth 托管模型在 token 刷新后持续返回 401 时误显示重新登录提示的问题，现在会展示供应商的实际拒绝原因。\n- 修复未配置 base_url 的供应商被拒绝的问题：anthropic/openai 等协议供应商现在会像以前一样回退到官方默认端点。\n- 修复会话启动后的首个轮次无法使用 MCP 工具的问题。\n- 修复粘贴的媒体和图片在 /skill 与插件命令参数中被丢弃的问题，以及使用 Ctrl-S 引导时图片被丢弃的问题。\n- 修复空推理块在跨供应商时被丢弃、导致多步工具调用中断的问题。\n- 修复自动权限模式下 plan 退出被标记为「用户已审阅」的问题：现在正确标记为自动批准，Agent 不会再误将其当作用户开始执行的信号。\n- 修复恢复会话时后台任务可能丢失、或被错误标记为丢失的问题。\n- 修复服务器关闭后可能残留实例文件的问题。\n重构\n- kimi web 默认切换到重构后的 Agent 引擎。'
+          'body': '新功能\n- web: 新增会话导出功能，运行 /export 或在会话的更多菜单中选择“导出会话”，可将会话与故障排查日志打包为 ZIP 下载（上限 64 MiB）。\n- 前台 Bash 命令超时时不再被终止，而是转入后台继续运行，完成后回报结果。在 config.toml 的 [background] 下设置 bash_auto_background_on_timeout = false 可恢复超时即终止的行为。\n优化\n- web: 优化 /goal 模式控件，新增动画条交互、预算感知进度条，以及符合设计系统的取消确认。\n- 优化会话关闭流程：先请求后台任务停止并留出宽限时间，再强制停止仍未退出的任务。\n- 重写重复工具调用提醒，引导 Agent 采取其他动作，而不是禁止调用。\n- 优化 TaskOutput 的工具提示词，避免 Agent 阻塞等待后台任务。\n- 请求供应商 registry（api.json）和模型目录时携带 kimi-code-cli 的 User-Agent，便于 registry 识别客户端版本。\n- Skill 解析失败时输出警告，不再静默丢弃；并修复 Skill 扫描结果的报告遗漏。\n修复\n- 修复超大图片读取污染会话的问题；已因请求过大报错的会话现在会自动恢复。\n- 修复会话 fork 丢失内容的问题：fork 出的会话现在保留媒体附件、plan 文件、后台任务输出和 cron 任务，fork 失败也不再留下残缺副本。\n- web: 修复重新打开、重连或重新同步会话时的多处渲染异常，包括上下文用量指示器归零、User 消息气泡重复，以及多步轮次中的文本重复。\n- web: 修复通过非 localhost 地址连接服务器时，已上传的图片无法显示的问题。\n- web: 修复从 /goal 控件恢复被阻塞的目标后，目标无法继续运行的问题。\n- web: 修复子 Agent 仍在运行时刷新页面，AgentSwarm 成员列表消失的问题。\n- web: 修复会话目标活跃时刷新页面，目标卡片消失的问题。\n- web: 修复工作区选择器菜单宽度过窄、无法容纳内容的问题。\n- web: 修复子 Agent 的瞬时速率限制被暴露为会话错误的问题，现在会自动恢复。\n- 修复 Windows 上 git 来自原生 MSYS2 工具链（ucrt64/clang64/clangarm64）时 Bash 自动检测失败的问题。\n- 修复登录过程中供应商配置发生变更时，OAuth 登录在浏览器授权完成后卡住的问题。\n- 修复 OAuth 托管模型在 token 刷新后持续返回 401 时误显示重新登录提示的问题，现在会展示供应商的实际拒绝原因。\n- 修复未配置 base_url 的供应商被拒绝的问题：anthropic/openai 等协议供应商现在会像以前一样回退到官方默认端点。\n- 修复会话启动后的首个轮次无法使用 MCP 工具的问题。\n- 修复粘贴的媒体和图片在 /skill 与插件命令参数中被丢弃的问题，以及使用 Ctrl-S 引导时图片被丢弃的问题。\n- 修复空推理块在跨供应商时被丢弃、导致多步工具调用中断的问题。\n- 修复自动权限模式下 plan 退出被标记为“用户已审阅”的问题：现在正确标记为自动批准，Agent 不会再误将其当作用户开始执行的信号。\n- 修复恢复会话时后台任务可能丢失、或被错误标记为丢失的问题。\n- 修复服务器关闭后可能残留实例文件的问题。\n重构\n- kimi web 默认切换到重构后的 Agent 引擎。'
         },
         {
           'version': '0.23.6',
@@ -10346,7 +10358,7 @@ window.CHANGELOG = {
             '修复'
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_0-23-5-2026-07-10',
-          'body': '优化\n- 优化 provider 429、过载等瞬时错误的重试可靠性，遵循服务端 Retry-After 等待时间，并在 -p --output-format stream-json 输出中展示重试事件。\n修复\n- 修复 AVIF、BMP、TIFF、ICO 等不支持的图片格式导致会话中断的问题，覆盖远程图片 URL、工具误标格式等所有入口。已卡住的会话会自动丢弃问题图片并重试，单张异常图片不再导致后续请求全部失败。\n- web: 修复 “Turn finished” 桌面通知与完成提示音每轮触发两次的问题。\n- web: 修复内部的图片压缩说明被当作用户消息文本显示的问题。'
+          'body': '优化\n- 优化 provider 429、过载等瞬时错误的重试可靠性，遵循服务端 Retry-After 等待时间，并在 -p --output-format stream-json 输出中展示重试事件。\n修复\n- 修复 AVIF、BMP、TIFF、ICO 等不支持的图片格式导致会话中断的问题，覆盖远程图片 URL、工具误标格式等所有入口。已卡住的会话会自动丢弃问题图片并重试，单张异常图片不再导致后续请求全部失败。\n- web: 修复 \'Turn finished\' 桌面通知与完成提示音每轮触发两次的问题。\n- web: 修复内部的图片压缩说明被当作用户消息文本显示的问题。'
         },
         {
           'version': '0.23.4',
@@ -10359,7 +10371,7 @@ window.CHANGELOG = {
             '修复'
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_0-23-4-2026-07-10',
-          'body': '新功能\n- web: 新增工具需要审批时的通知，并提升通知的可靠性。\n优化\n- web: 优化聊天界面，采用 Inter 字体、本地化标签与更紧凑的输入框和菜单样式。\n- web: 优化会话侧边栏的布局、配色、图标与字体。\n- /usage 和 /status 命令现显示 Extra Usage（加油包）余额。\n- /plugins 面板的 Official 标签页新增 Kimi WebBridge 入口，可在浏览器中打开 WebBridge 安装页。\n修复\n- 控制图片较多会话的请求体积：超大体量的模型读取与粘贴图片（含 WebP）会自动压缩、缩小；HEIC/HEIF 图片会给出对应平台的转换命令，而非污染会话；HTTP 413 请求过大现可自动恢复——请求和 /compact 会用文本标记替换旧媒体后重试。相关限制可通过 config.toml 的 [image] （或 KIMI_IMAGE_* 环境变量）配置，且每个 core 独立保存设置，重新加载某客户端的配置不再影响其他客户端的图片压缩。\n- 修复原工作目录已不存在的会话无法恢复的问题。\n- 修复 prompt 模式目标未运行至完成的问题，并在发送 prompt 前校验并提示无效的目标命令。\n- web: 修复新对话发送首条消息时偶发的 “another turn is active” 错误，并在发送过程中显示启动状态。'
+          'body': '新功能\n- web: 新增工具需要审批时的通知，并提升通知的可靠性。\n优化\n- web: 优化聊天界面，采用 Inter 字体、本地化标签与更紧凑的输入框和菜单样式。\n- web: 优化会话侧边栏的布局、配色、图标与字体。\n- /usage 和 /status 命令现显示 Extra Usage（加油包）余额。\n- /plugins 面板的 Official 标签页新增 Kimi WebBridge 入口，可在浏览器中打开 WebBridge 安装页。\n修复\n- 控制图片较多会话的请求体积：超大体量的模型读取与粘贴图片（含 WebP）会自动压缩、缩小；HEIC/HEIF 图片会给出对应平台的转换命令，而非污染会话；HTTP 413 请求过大现可自动恢复——请求和 /compact 会用文本标记替换旧媒体后重试。相关限制可通过 config.toml 的 [image] （或 KIMI_IMAGE_* 环境变量）配置，且每个 core 独立保存设置，重新加载某客户端的配置不再影响其他客户端的图片压缩。\n- 修复原工作目录已不存在的会话无法恢复的问题。\n- 修复 prompt 模式目标未运行至完成的问题，并在发送 prompt 前校验并提示无效的目标命令。\n- web: 修复新对话发送首条消息时偶发的 \'another turn is active\' 错误，并在发送过程中显示启动状态。'
         },
         {
           'version': '0.23.3',
@@ -10370,7 +10382,7 @@ window.CHANGELOG = {
             '修复'
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_0-23-3-2026-07-08',
-          'body': '修复\n- 修复当前账户无法使用某模型时错误显示 “OAuth 登录已过期” 的问题。'
+          'body': '修复\n- 修复当前账户无法使用某模型时错误显示“OAuth 登录已过期”的问题。'
         },
         {
           'version': '0.23.2',
@@ -10410,7 +10422,7 @@ window.CHANGELOG = {
             '优化'
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_0-23-0-2026-07-06',
-          'body': '新功能\n- web: 在设置中新增「已归档会话」页面，可浏览并恢复已归档的会话，前往「设置 → 已归档」查看。\n- 新增实验性的按需工具加载（ select_tools ）：开启 tool-select 标志后，支持的模型会按需加载 MCP 工具，而非每次请求都发送全部工具，以保留供应商的 prompt cache。默认关闭，且仅对声明了 select_tools 能力的模型生效。\n修复\n- 修复会话已存在于磁盘却在会话列表中缺失、或直接访问时返回 404 的问题，服务器现在会在启动时重建会话索引。\n- 修复 Bash 与 Edit 工具卡片在结果流式返回或输出较短时发生高度塌陷、跳动或闪烁的问题，并在视觉上分离 Bash 命令与其输出。\n- 修复斜杠命令菜单关闭后输入框向上移位的问题。\n- 修复 Ctrl+E 的编辑审批预览未包含上下文行的问题，现与摘要面板一致。\n- 修复添加额外工作区目录后，大型项目中 @ 文件补全会遗漏深层嵌套文件的问题。\n- web: 修复多处 web 布局与动画问题：折叠的侧边栏现在会正确隐藏，打开会话时聊天记录不再重复播放入场动画，工具组件展开或折叠时不再顶动对话内容。\n- web: 修复定时提醒（cron）触发时被隐藏的问题，现在以通知卡片形式显示在聊天中。\n- web: 修复重新打开会话后回复末尾仍然缺失的问题。\n- web: 修复排队的媒体消息无法重新载入输入框的问题，并在撤销消息时保留附件。\n- web: 修复窄窗口与手机上输入框工具栏控件被裁切的问题，context ring 在任意宽度下均保持可见。\n- web: 修复字体大小设置，使聊天文本、输入框文本与侧边栏文本均跟随所选字号。\n- web: 修复输入框输入光标几乎不可见、已完成待办的删除线过于暗淡的问题。\n- web: 修复 Windows 上会话搜索快捷键显示不正确的问题。\n- 修复 Google Gemini 模型的工具调用，包括 Gemini 3 跨轮次的 thinking signature 往返。\n优化\n- web: 将 swarm 底部栏替换为单个内联工具卡片，实时展示子 Agent 进度与汇总结果，并使 swarm 进度条在刷新后保持稳定。\n- TUI 在 compaction 后显示摘要，可按 Ctrl+O 显示或隐藏。\n- web: 将 AskUserQuestion 的回答渲染为可读的选项列表并高亮已选项，替代原始 JSON。\n- web: 在会话创建前，于输入框中显示可用的 skills。\n- web: 在移动端设置面板新增「已归档会话」入口，并在归档确认提示中说明可从设置中恢复。\n- web: 在桌面通知中显示 Kimi 图标与更清晰的标题。\n- web: 让 markdown diff 代码块与设计系统对齐：代码文本保持正常文本颜色，由符号与柔和的行背景标识变更，与 ~/diff 面板一致。\n- web: 避免聊天文本在换行处断字，并渲染代码时不使用字体连字。\n- web: 移除工具调用卡片正文多余的左缩进，使展开内容与标题对齐。\n- AskUserQuestion 的回答现在以问题文本与选项标签的形式回传给模型，而非位置 id，模型无需再将其映射回原选项；每次调用的问题文本须唯一，每个问题的选项标签须唯一，现有客户端仍以选项 id 作答，无需修改。\n- Kimi 模型开启 Thinking 时默认跨轮次保留推理，可设置 [thinking] keep = \'off\' 关闭。'
+          'body': '新功能\n- web: 在设置中新增“已归档会话”页面，可浏览并恢复已归档的会话，前往“设置 → 已归档”查看。\n- 新增实验性的按需工具加载（ select_tools ）：开启 tool-select 标志后，支持的模型会按需加载 MCP 工具，而非每次请求都发送全部工具，以保留供应商的 prompt cache。默认关闭，且仅对声明了 select_tools 能力的模型生效。\n修复\n- 修复会话已存在于磁盘却在会话列表中缺失、或直接访问时返回 404 的问题，服务器现在会在启动时重建会话索引。\n- 修复 Bash 与 Edit 工具卡片在结果流式返回或输出较短时发生高度塌陷、跳动或闪烁的问题，并在视觉上分离 Bash 命令与其输出。\n- 修复斜杠命令菜单关闭后输入框向上移位的问题。\n- 修复 Ctrl+E 的编辑审批预览未包含上下文行的问题，现与摘要面板一致。\n- 修复添加额外工作区目录后，大型项目中 @ 文件补全会遗漏深层嵌套文件的问题。\n- web: 修复多处 web 布局与动画问题：折叠的侧边栏现在会正确隐藏，打开会话时聊天记录不再重复播放入场动画，工具组件展开或折叠时不再顶动对话内容。\n- web: 修复定时提醒（cron）触发时被隐藏的问题，现在以通知卡片形式显示在聊天中。\n- web: 修复重新打开会话后回复末尾仍然缺失的问题。\n- web: 修复排队的媒体消息无法重新载入输入框的问题，并在撤销消息时保留附件。\n- web: 修复窄窗口与手机上输入框工具栏控件被裁切的问题，context ring 在任意宽度下均保持可见。\n- web: 修复字体大小设置，使聊天文本、输入框文本与侧边栏文本均跟随所选字号。\n- web: 修复输入框输入光标几乎不可见、已完成待办的删除线过于暗淡的问题。\n- web: 修复 Windows 上会话搜索快捷键显示不正确的问题。\n- 修复 Google Gemini 模型的工具调用，包括 Gemini 3 跨轮次的 thinking signature 往返。\n优化\n- web: 将 swarm 底部栏替换为单个内联工具卡片，实时展示子 Agent 进度与汇总结果，并使 swarm 进度条在刷新后保持稳定。\n- TUI 在 compaction 后显示摘要，可按 Ctrl+O 显示或隐藏。\n- web: 将 AskUserQuestion 的回答渲染为可读的选项列表并高亮已选项，替代原始 JSON。\n- web: 在会话创建前，于输入框中显示可用的 skills。\n- web: 在移动端设置面板新增“已归档会话”入口，并在归档确认提示中说明可从设置中恢复。\n- web: 在桌面通知中显示 Kimi 图标与更清晰的标题。\n- web: 让 markdown diff 代码块与设计系统对齐：代码文本保持正常文本颜色，由符号与柔和的行背景标识变更，与 ~/diff 面板一致。\n- web: 避免聊天文本在换行处断字，并渲染代码时不使用字体连字。\n- web: 移除工具调用卡片正文多余的左缩进，使展开内容与标题对齐。\n- AskUserQuestion 的回答现在以问题文本与选项标签的形式回传给模型，而非位置 id，模型无需再将其映射回原选项；每次调用的问题文本须唯一，每个问题的选项标签须唯一，现有客户端仍以选项 id 作答，无需修改。\n- Kimi 模型开启 Thinking 时默认跨轮次保留推理，可设置 [thinking] keep = \'off\' 关闭。'
         },
         {
           'version': '0.22.3',
@@ -10757,7 +10769,7 @@ window.CHANGELOG = {
             '优化'
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_0-11-0-2026-06-05',
-          'body': '新功能\n- 新增由环境变量 KIMI_CODE_EXPERIMENTAL_SUB_SKILL 控制的实验性子 Skill 发现能力。随附 sub-skill 内置包（ sub-skill.review 、 sub-skill.consolidate ），用于盘点 Skill 并将其整理为分层分组。\n- 新增以下环境变量：\n- KIMI_MODEL_TEMPERATURE 、 KIMI_MODEL_TOP_P —— 全局应用于任意 kimi 供应商的采样参数（不绑定到 KIMI_MODEL_NAME ）。\n- KIMI_MODEL_THINKING_KEEP —— Moonshot 的 preserved-thinking 透传（ thinking.keep ），仅在开启 Thinking 时注入。\n- KIMI_CODE_NO_AUTO_UPDATE （旧别名 KIMI_CLI_NO_AUTO_UPDATE ）—— 完全禁用更新预检（不检查、不后台安装、不提示）。\n- 将内置 Skill 显示为直接斜杠命令，并将其分组排在外部 Skill 命令之前。\n修复\n- 修复斜杠命令自动补全，让光标位于已有文本之前时也能提交目标文本。\n- 修复已排队目标在晋升尝试失败时会丢失或重复的问题。\n- 修复编辑或粘贴已排队目标时的待处理目标队列处理。\n- 在 YOLO 模式下启动目标前进行询问，方便用户切换到 Auto 来处理无人值守工作。\n- 当响应在产生可见输出前被拦截时，显示简洁的供应商过滤错误。\n- 输入无效子命令时显示“unknown command”而不是“too many arguments”。\n- 将 OpenAI Chat Completions 的 xhigh 和 max thinking effort 限制为 high ，除非模型在 v1/chat/completions 上支持 xhigh 。\n- 在压缩长对话时保留 thinking effort。\n- 当能力变化而模型 ID 未变化时刷新供应商模型元数据。\n优化\n- 让待处理目标的确认样式与目标生命周期消息使用相同的强调处理。\n- 当没有活跃目标需要等待时立即启动待处理目标。 支持在管理待处理目标时进行多行编辑。\n- 为子 Agent 使用固定的 30 分钟超时，并在超时后显示简洁的恢复说明。\n- 输入斜杠命令时高亮目标队列子命令。'
+          'body': '新功能\n- 新增由环境变量 KIMI_CODE_EXPERIMENTAL_SUB_SKILL 控制的实验性子 Skill 发现能力。随附 sub-skill 内置包（ sub-skill.review 、 sub-skill.consolidate ），用于盘点 Skill 并将其整理为分层分组。\n- 新增以下环境变量：\n- KIMI_MODEL_TEMPERATURE 、 KIMI_MODEL_TOP_P —— 全局应用于任意 kimi 供应商的采样参数（不绑定到 KIMI_MODEL_NAME ）。\n- KIMI_MODEL_THINKING_KEEP —— Moonshot 的 preserved-thinking 透传（ thinking.keep ），仅在开启 Thinking 时注入。\n- KIMI_CODE_NO_AUTO_UPDATE （旧别名 KIMI_CLI_NO_AUTO_UPDATE ）—— 完全禁用更新预检（不检查、不后台安装、不提示）。\n- 将内置 Skill 显示为直接斜杠命令，并将其分组排在外部 Skill 命令之前。\n修复\n- 修复斜杠命令自动补全，让光标位于已有文本之前时也能提交目标文本。\n- 修复已排队目标在晋升尝试失败时会丢失或重复的问题。\n- 修复编辑或粘贴已排队目标时的待处理目标队列处理。\n- 在 YOLO 模式下启动目标前进行询问，方便用户切换到 Auto 来处理无人值守工作。\n- 当响应在产生可见输出前被拦截时，显示简洁的供应商过滤错误。\n- 输入无效子命令时显示 \'unknown command\' 而不是 \'too many arguments\'。\n- 将 OpenAI Chat Completions 的 xhigh 和 max thinking effort 限制为 high ，除非模型在 v1/chat/completions 上支持 xhigh 。\n- 在压缩长对话时保留 thinking effort。\n- 当能力变化而模型 ID 未变化时刷新供应商模型元数据。\n优化\n- 让待处理目标的确认样式与目标生命周期消息使用相同的强调处理。\n- 当没有活跃目标需要等待时立即启动待处理目标。 支持在管理待处理目标时进行多行编辑。\n- 为子 Agent 使用固定的 30 分钟超时，并在超时后显示简洁的恢复说明。\n- 输入斜杠命令时高亮目标队列子命令。'
         },
         {
           'version': '0.10.1',
@@ -10906,7 +10918,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 11:43',
+      'lastOkAt': '2026-12-05 21:36',
       'entries': [
         {
           'version': '0.2.3-alpha.3',
@@ -11590,7 +11602,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 11:43',
+      'lastOkAt': '2026-12-05 21:36',
       'entries': [
         {
           'version': '0.6.2',
@@ -12150,7 +12162,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 11:43',
+      'lastOkAt': '2026-12-05 21:36',
       'entries': [
         {
           'version': '3.4.21',
@@ -14558,7 +14570,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 11:43',
+      'lastOkAt': '2026-12-05 21:36',
       'entries': [
         {
           'version': '4.1.2',
@@ -14785,7 +14797,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-05 11:43',
+      'lastOkAt': '2026-12-05 21:36',
       'entries': [
         {
           'version': '5.12.3',

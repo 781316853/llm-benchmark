@@ -1,6 +1,6 @@
 // 数据源:LMArena Code Arena | WebDev(前端 Web 开发权威竞技场,Elo 评分)
 // 官方:https://arena.ai/leaderboard/code(Cloudflare 防护,直连 403);主抓源(2026-11-26 起):
-//     https://llmbenchmark.ai/benchmarks/lmarena-webdev (源页数据日期 2026-12-04)
+//     https://llmbenchmark.ai/benchmarks/lmarena-webdev (源页数据日期 2026-12-05)
 // 回退源:https://m.aitntnews.com/arena/code/(快照停在 2026-11-14,仅主源失败时兜底,不混排)
 // 说明:updated 取源页 JSON-LD 的 dateModified/temporalCoverage(榜单数据日期),不是抓取日。
 // 补充:Arena 官方公告(2026-10-19)转录 DeepSeek-V4.1-Flash-20261017 (Max) 1670 分;
@@ -11,44 +11,44 @@ window.ARENA_WEBDEV = {
   'source': 'Code Arena WebDev (LMArena)',
   'officialUrl': 'https://arena.ai/leaderboard/code',
   'url': 'https://llmbenchmark.ai/benchmarks/lmarena-webdev',
-  'updated': '2026-12-04',
+  'updated': '2026-12-05',
   'version': 'overall',
   'metric': 'Elo score',
   'desc': 'LMArena Code Arena 前端竞技场:社区匿名盲测投票,衡量模型生成可交互 Web 应用的能力,Elo 评分(0-2000 区间)。',
   'stats': {
-    'models': 115
+    'models': 117
   },
   'models': [
     {
       'name': 'Claude Opus 5.5',
       'org': 'Anthropic',
-      'score': 1817,
+      'score': 1818,
       'ci': 10.2,
-      'votes': 5627,
+      'votes': 5737,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Claude Fable 5.2',
       'org': 'Anthropic',
-      'score': 1816,
-      'ci': 13.9,
-      'votes': 2669,
+      'score': 1818,
+      'ci': 13.7,
+      'votes': 2712,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Claude Sonnet 5.5',
       'org': 'Anthropic',
-      'score': 1771,
-      'ci': 8.8,
-      'votes': 7590,
+      'score': 1772,
+      'ci': 8.7,
+      'votes': 7715,
       'src': 'llmbenchmark'
     },
     {
       'name': 'GPT-6.2 Astra',
       'org': 'OpenAI',
-      'score': 1770,
-      'ci': 12.5,
-      'votes': 2993,
+      'score': 1771,
+      'ci': 12.2,
+      'votes': 3167,
       'src': 'llmbenchmark'
     },
     {
@@ -56,39 +56,39 @@ window.ARENA_WEBDEV = {
       'org': 'OpenAI',
       'score': 1763,
       'ci': 7.8,
-      'votes': 10161,
+      'votes': 10294,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Gemini 4 Carbon',
       'org': 'Google',
-      'score': 1760,
-      'ci': 11.6,
-      'votes': 3499,
+      'score': 1759,
+      'ci': 11.2,
+      'votes': 3931,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Gemini 4 Neon',
       'org': 'Google',
-      'score': 1757,
-      'ci': 11.1,
-      'votes': 3619,
+      'score': 1759,
+      'ci': 11,
+      'votes': 3678,
       'src': 'llmbenchmark'
     },
     {
       'name': 'GPT-6.2 Sol',
       'org': 'OpenAI',
-      'score': 1751,
-      'ci': 12.2,
-      'votes': 3162,
+      'score': 1752,
+      'ci': 12,
+      'votes': 3230,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Qwen4 Max',
       'org': 'Qwen',
-      'score': 1750,
-      'ci': 14.9,
-      'votes': 1946,
+      'score': 1749,
+      'ci': 14.7,
+      'votes': 2002,
       'src': 'llmbenchmark'
     },
     {
@@ -96,7 +96,7 @@ window.ARENA_WEBDEV = {
       'org': 'OpenAI',
       'score': 1747,
       'ci': 8.7,
-      'votes': 7281,
+      'votes': 7341,
       'src': 'llmbenchmark'
     },
     {
@@ -104,15 +104,15 @@ window.ARENA_WEBDEV = {
       'org': 'Anthropic',
       'score': 1742,
       'ci': 7.4,
-      'votes': 11365,
+      'votes': 11391,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Gemini 4 Hydrogen',
       'org': 'Google',
-      'score': 1700,
-      'ci': 11.3,
-      'votes': 3295,
+      'score': 1701,
+      'ci': 11.2,
+      'votes': 3358,
       'src': 'llmbenchmark'
     },
     {
@@ -120,31 +120,31 @@ window.ARENA_WEBDEV = {
       'org': 'Anthropic',
       'score': 1692,
       'ci': 6.1,
-      'votes': 19329,
-      'src': 'llmbenchmark'
-    },
-    {
-      'name': 'GPT-6.1 Terra',
-      'org': 'OpenAI',
-      'score': 1690,
-      'ci': 8.9,
-      'votes': 6225,
+      'votes': 19298,
       'src': 'llmbenchmark'
     },
     {
       'name': 'GLM 5.4',
       'org': 'Z.ai',
-      'score': 1690,
-      'ci': 15.5,
-      'votes': 1585,
+      'score': 1691,
+      'ci': 15.4,
+      'votes': 1601,
+      'src': 'llmbenchmark'
+    },
+    {
+      'name': 'GPT-6.1 Terra',
+      'org': 'OpenAI',
+      'score': 1691,
+      'ci': 8.8,
+      'votes': 6282,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Gemini 4 Argon',
       'org': 'Google',
-      'score': 1682,
+      'score': 1681,
       'ci': 8.4,
-      'votes': 7039,
+      'votes': 7076,
       'src': 'llmbenchmark'
     },
     {
@@ -152,23 +152,23 @@ window.ARENA_WEBDEV = {
       'org': 'Moonshot AI',
       'score': 1681,
       'ci': 8.5,
-      'votes': 6872,
+      'votes': 6921,
       'src': 'llmbenchmark'
     },
     {
       'name': 'GPT-6 Sol',
       'org': 'OpenAI',
-      'score': 1673,
+      'score': 1674,
       'ci': 7.5,
-      'votes': 9220,
+      'votes': 9279,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Qwen3.8 Max (0902)',
       'org': 'Qwen',
       'score': 1671,
-      'ci': 12.2,
-      'votes': 3333,
+      'ci': 12.1,
+      'votes': 3334,
       'src': 'llmbenchmark'
     },
     {
@@ -176,7 +176,7 @@ window.ARENA_WEBDEV = {
       'org': 'DeepSeek',
       'score': 1660,
       'ci': 6,
-      'votes': 21356,
+      'votes': 21418,
       'src': 'llmbenchmark'
     },
     {
@@ -184,15 +184,15 @@ window.ARENA_WEBDEV = {
       'org': 'Moonshot AI',
       'score': 1660,
       'ci': 5.5,
-      'votes': 24097,
+      'votes': 24131,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Hy4',
       'org': 'Tencent',
       'score': 1657,
-      'ci': 9.5,
-      'votes': 4960,
+      'ci': 9.4,
+      'votes': 5012,
       'src': 'llmbenchmark'
     },
     {
@@ -200,15 +200,23 @@ window.ARENA_WEBDEV = {
       'org': 'Meta',
       'score': 1651,
       'ci': 6.5,
-      'votes': 14412,
+      'votes': 14450,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Muse Wonder',
       'org': 'Meta',
       'score': 1644,
-      'ci': 8.1,
-      'votes': 7596,
+      'ci': 8,
+      'votes': 7659,
+      'src': 'llmbenchmark'
+    },
+    {
+      'name': 'Grok 4.7',
+      'org': 'xAI',
+      'score': 1641,
+      'ci': 7.3,
+      'votes': 10240,
       'src': 'llmbenchmark'
     },
     {
@@ -216,15 +224,7 @@ window.ARENA_WEBDEV = {
       'org': 'Thinking Machines',
       'score': 1640,
       'ci': 17.5,
-      'votes': 1237,
-      'src': 'llmbenchmark'
-    },
-    {
-      'name': 'Grok 4.7',
-      'org': 'xAI',
-      'score': 1640,
-      'ci': 7.3,
-      'votes': 10217,
+      'votes': 1231,
       'src': 'llmbenchmark'
     },
     {
@@ -232,7 +232,7 @@ window.ARENA_WEBDEV = {
       'org': 'Xiaomi',
       'score': 1638,
       'ci': 7.1,
-      'votes': 10948,
+      'votes': 10979,
       'src': 'llmbenchmark'
     },
     {
@@ -240,7 +240,7 @@ window.ARENA_WEBDEV = {
       'org': 'Tencent',
       'score': 1631,
       'ci': 9.8,
-      'votes': 4525,
+      'votes': 4523,
       'src': 'llmbenchmark'
     },
     {
@@ -248,7 +248,7 @@ window.ARENA_WEBDEV = {
       'org': 'Anthropic',
       'score': 1625,
       'ci': 6,
-      'votes': 16739,
+      'votes': 16711,
       'src': 'llmbenchmark'
     },
     {
@@ -256,7 +256,7 @@ window.ARENA_WEBDEV = {
       'org': 'Xiaomi',
       'score': 1624,
       'ci': 7,
-      'votes': 11356,
+      'votes': 11403,
       'src': 'llmbenchmark'
     },
     {
@@ -264,15 +264,23 @@ window.ARENA_WEBDEV = {
       'org': 'Z.ai',
       'score': 1623,
       'ci': 6.4,
-      'votes': 14700,
+      'votes': 14735,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Grok 4.6',
       'org': 'xAI',
-      'score': 1618,
+      'score': 1619,
       'ci': 6.9,
-      'votes': 12027,
+      'votes': 12002,
+      'src': 'llmbenchmark'
+    },
+    {
+      'name': 'Amazon Ergo',
+      'org': 'Amazon',
+      'score': 1617,
+      'ci': 17.7,
+      'votes': 1152,
       'src': 'llmbenchmark'
     },
     {
@@ -280,7 +288,15 @@ window.ARENA_WEBDEV = {
       'org': 'OpenAI',
       'score': 1616,
       'ci': 5.7,
-      'votes': 18660,
+      'votes': 18615,
+      'src': 'llmbenchmark'
+    },
+    {
+      'name': 'ERNIE-5.5-Flash-Preview',
+      'org': 'Baidu',
+      'score': 1613,
+      'ci': 16.9,
+      'votes': 1374,
       'src': 'llmbenchmark'
     },
     {
@@ -288,15 +304,7 @@ window.ARENA_WEBDEV = {
       'org': 'Z.ai',
       'score': 1613,
       'ci': 5.9,
-      'votes': 25743,
-      'src': 'llmbenchmark'
-    },
-    {
-      'name': 'Amazon Ergo',
-      'org': 'Amazon',
-      'score': 1612,
-      'ci': 18.9,
-      'votes': 987,
+      'votes': 25761,
       'src': 'llmbenchmark'
     },
     {
@@ -304,15 +312,15 @@ window.ARENA_WEBDEV = {
       'org': 'Z.ai',
       'score': 1608,
       'ci': 5.9,
-      'votes': 17721,
+      'votes': 17693,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Claude Haiku 5.5',
       'org': 'Anthropic',
-      'score': 1594,
+      'score': 1593,
       'ci': 7.3,
-      'votes': 9989,
+      'votes': 10052,
       'src': 'llmbenchmark'
     },
     {
@@ -320,23 +328,15 @@ window.ARENA_WEBDEV = {
       'org': 'Qwen',
       'score': 1590,
       'ci': 5.8,
-      'votes': 23182,
+      'votes': 23233,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Gemini 3.7 Flash',
       'org': 'Google',
-      'score': 1588,
+      'score': 1589,
       'ci': 6.5,
-      'votes': 14404,
-      'src': 'llmbenchmark'
-    },
-    {
-      'name': 'MiniMax M3.1 Flash',
-      'org': 'MiniMax',
-      'score': 1584,
-      'ci': 8.3,
-      'votes': 6921,
+      'votes': 14364,
       'src': 'llmbenchmark'
     },
     {
@@ -344,15 +344,23 @@ window.ARENA_WEBDEV = {
       'org': 'Meta',
       'score': 1584,
       'ci': 7.6,
-      'votes': 8712,
+      'votes': 8816,
+      'src': 'llmbenchmark'
+    },
+    {
+      'name': 'MiniMax M3.1 Flash',
+      'org': 'MiniMax',
+      'score': 1584,
+      'ci': 8.3,
+      'votes': 6981,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Gemini 3.8 Flash',
       'org': 'Google',
-      'score': 1583,
+      'score': 1584,
       'ci': 6.2,
-      'votes': 16160,
+      'votes': 16189,
       'src': 'llmbenchmark'
     },
     {
@@ -366,9 +374,9 @@ window.ARENA_WEBDEV = {
     {
       'name': 'DeepSeek V4 Pro 0813',
       'org': 'DeepSeek',
-      'score': 1582,
+      'score': 1581,
       'ci': 9.5,
-      'votes': 4576,
+      'votes': 4570,
       'src': 'llmbenchmark'
     },
     {
@@ -376,31 +384,39 @@ window.ARENA_WEBDEV = {
       'org': 'OpenAI',
       'score': 1578,
       'ci': 5.7,
-      'votes': 33751,
+      'votes': 33725,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Step 5 Preview',
       'org': 'StepFun',
-      'score': 1571,
+      'score': 1572,
       'ci': 7.6,
-      'votes': 8911,
+      'votes': 8962,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Mistral Large 4',
       'org': 'Mistral AI',
-      'score': 1571,
-      'ci': 11,
-      'votes': 3681,
+      'score': 1570,
+      'ci': 10.9,
+      'votes': 3727,
+      'src': 'llmbenchmark'
+    },
+    {
+      'name': 'Qwen4 35B A3B',
+      'org': 'Qwen',
+      'score': 1563,
+      'ci': 19.3,
+      'votes': 1017,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Inkling 2 Mini',
       'org': 'Thinking Machines',
       'score': 1560,
-      'ci': 13.6,
-      'votes': 2189,
+      'ci': 13.4,
+      'votes': 2261,
       'src': 'llmbenchmark'
     },
     {
@@ -408,7 +424,7 @@ window.ARENA_WEBDEV = {
       'org': 'Anthropic',
       'score': 1557,
       'ci': 5.8,
-      'votes': 17460,
+      'votes': 17423,
       'src': 'llmbenchmark'
     },
     {
@@ -416,7 +432,7 @@ window.ARENA_WEBDEV = {
       'org': 'Anthropic',
       'score': 1555,
       'ci': 5.8,
-      'votes': 17845,
+      'votes': 17801,
       'src': 'llmbenchmark'
     },
     {
@@ -424,7 +440,7 @@ window.ARENA_WEBDEV = {
       'org': 'xAI',
       'score': 1552,
       'ci': 6.7,
-      'votes': 10675,
+      'votes': 10667,
       'src': 'llmbenchmark'
     },
     {
@@ -432,7 +448,7 @@ window.ARENA_WEBDEV = {
       'org': 'Anthropic',
       'score': 1547,
       'ci': 5.5,
-      'votes': 18946,
+      'votes': 18914,
       'src': 'llmbenchmark'
     },
     {
@@ -440,7 +456,7 @@ window.ARENA_WEBDEV = {
       'org': 'Meta',
       'score': 1542,
       'ci': 7.7,
-      'votes': 7764,
+      'votes': 7750,
       'src': 'llmbenchmark'
     },
     {
@@ -448,7 +464,7 @@ window.ARENA_WEBDEV = {
       'org': 'Anthropic',
       'score': 1540,
       'ci': 5.8,
-      'votes': 16587,
+      'votes': 16554,
       'src': 'llmbenchmark'
     },
     {
@@ -456,7 +472,7 @@ window.ARENA_WEBDEV = {
       'org': 'Google',
       'score': 1538,
       'ci': 7.6,
-      'votes': 8423,
+      'votes': 8414,
       'src': 'llmbenchmark'
     },
     {
@@ -464,7 +480,7 @@ window.ARENA_WEBDEV = {
       'org': 'Meta',
       'score': 1533,
       'ci': 13.8,
-      'votes': 2098,
+      'votes': 2094,
       'src': 'llmbenchmark'
     },
     {
@@ -472,7 +488,7 @@ window.ARENA_WEBDEV = {
       'org': 'Anthropic',
       'score': 1522,
       'ci': 5.2,
-      'votes': 22453,
+      'votes': 22388,
       'src': 'llmbenchmark'
     },
     {
@@ -480,23 +496,23 @@ window.ARENA_WEBDEV = {
       'org': 'Meta',
       'score': 1522,
       'ci': 13.7,
-      'votes': 2183,
+      'votes': 2181,
       'src': 'llmbenchmark'
     },
     {
       'name': 'GPT-5.6 Terra',
       'org': 'OpenAI',
-      'score': 1521,
+      'score': 1520,
       'ci': 6.1,
-      'votes': 15263,
+      'votes': 15221,
       'src': 'llmbenchmark'
     },
     {
       'name': 'GPT-5.6 Luna',
       'org': 'OpenAI',
-      'score': 1519,
+      'score': 1520,
       'ci': 6.5,
-      'votes': 12067,
+      'votes': 12048,
       'src': 'llmbenchmark'
     },
     {
@@ -512,7 +528,7 @@ window.ARENA_WEBDEV = {
       'org': 'OpenAI',
       'score': 1512,
       'ci': 6,
-      'votes': 15251,
+      'votes': 15218,
       'src': 'llmbenchmark'
     },
     {
@@ -528,15 +544,15 @@ window.ARENA_WEBDEV = {
       'org': 'Z.ai',
       'score': 1508,
       'ci': 6.8,
-      'votes': 10454,
+      'votes': 10441,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Hy3',
       'org': 'Tencent',
-      'score': 1507,
+      'score': 1508,
       'ci': 7.6,
-      'votes': 7873,
+      'votes': 7868,
       'src': 'llmbenchmark'
     },
     {
@@ -544,15 +560,15 @@ window.ARENA_WEBDEV = {
       'org': 'Google',
       'score': 1500,
       'ci': 7.3,
-      'votes': 9080,
+      'votes': 9067,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Claude Opus 4.5',
       'org': 'Anthropic',
-      'score': 1494,
-      'ci': 8.3,
-      'votes': 10958,
+      'score': 1493,
+      'ci': 8.4,
+      'votes': 10943,
       'src': 'llmbenchmark'
     },
     {
@@ -560,7 +576,7 @@ window.ARENA_WEBDEV = {
       'org': 'MiniMax',
       'score': 1484,
       'ci': 5.4,
-      'votes': 20798,
+      'votes': 20785,
       'src': 'llmbenchmark'
     },
     {
@@ -568,7 +584,7 @@ window.ARENA_WEBDEV = {
       'org': 'Xiaomi',
       'score': 1479,
       'ci': 5.3,
-      'votes': 21833,
+      'votes': 21823,
       'src': 'llmbenchmark'
     },
     {
@@ -576,7 +592,7 @@ window.ARENA_WEBDEV = {
       'org': 'Moonshot AI',
       'score': 1475,
       'ci': 9.5,
-      'votes': 4835,
+      'votes': 4834,
       'src': 'llmbenchmark'
     },
     {
@@ -584,7 +600,7 @@ window.ARENA_WEBDEV = {
       'org': 'Qwen',
       'score': 1462,
       'ci': 5.6,
-      'votes': 18163,
+      'votes': 18148,
       'src': 'llmbenchmark'
     },
     {
@@ -600,15 +616,15 @@ window.ARENA_WEBDEV = {
       'org': 'DeepSeek',
       'score': 1449,
       'ci': 6.4,
-      'votes': 13667,
+      'votes': 13657,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Gemini 3.1 Pro Preview',
       'org': 'Google',
-      'score': 1446,
+      'score': 1447,
       'ci': 5.1,
-      'votes': 23732,
+      'votes': 23680,
       'src': 'llmbenchmark'
     },
     {
@@ -616,7 +632,7 @@ window.ARENA_WEBDEV = {
       'org': 'Xiaomi',
       'score': 1438,
       'ci': 6.1,
-      'votes': 14502,
+      'votes': 14499,
       'src': 'llmbenchmark'
     },
     {
@@ -624,7 +640,7 @@ window.ARENA_WEBDEV = {
       'org': 'Reflection',
       'score': 1437,
       'ci': 13.8,
-      'votes': 2451,
+      'votes': 2449,
       'src': 'llmbenchmark'
     },
     {
@@ -632,15 +648,15 @@ window.ARENA_WEBDEV = {
       'org': 'Moonshot AI',
       'score': 1437,
       'ci': 5.3,
-      'votes': 19713,
+      'votes': 19698,
       'src': 'llmbenchmark'
     },
     {
       'name': 'GLM 4.7',
       'org': 'Z.ai',
       'score': 1436,
-      'ci': 12,
-      'votes': 3986,
+      'ci': 12.1,
+      'votes': 3980,
       'src': 'llmbenchmark'
     },
     {
@@ -648,7 +664,7 @@ window.ARENA_WEBDEV = {
       'org': 'Z.ai',
       'score': 1435,
       'ci': 8.2,
-      'votes': 7416,
+      'votes': 7410,
       'src': 'llmbenchmark'
     },
     {
@@ -670,7 +686,7 @@ window.ARENA_WEBDEV = {
     {
       'name': 'GPT-5',
       'org': 'OpenAI',
-      'score': 1418,
+      'score': 1417,
       'ci': 15.6,
       'votes': 3073,
       'src': 'llmbenchmark'
@@ -680,7 +696,7 @@ window.ARENA_WEBDEV = {
       'org': 'Thinking Machines',
       'score': 1414,
       'ci': 6,
-      'votes': 16972,
+      'votes': 16947,
       'src': 'llmbenchmark'
     },
     {
@@ -688,7 +704,7 @@ window.ARENA_WEBDEV = {
       'org': 'Thinking Machines',
       'score': 1408,
       'ci': 9.2,
-      'votes': 5152,
+      'votes': 5147,
       'src': 'llmbenchmark'
     },
     {
@@ -704,7 +720,7 @@ window.ARENA_WEBDEV = {
       'org': 'Qwen',
       'score': 1400,
       'ci': 5.2,
-      'votes': 20752,
+      'votes': 20707,
       'src': 'llmbenchmark'
     },
     {
@@ -712,7 +728,7 @@ window.ARENA_WEBDEV = {
       'org': 'MiniMax',
       'score': 1398,
       'ci': 5.8,
-      'votes': 15622,
+      'votes': 15610,
       'src': 'llmbenchmark'
     },
     {
@@ -720,7 +736,7 @@ window.ARENA_WEBDEV = {
       'org': 'OpenAI',
       'score': 1398,
       'ci': 6.6,
-      'votes': 11753,
+      'votes': 11710,
       'src': 'llmbenchmark'
     },
     {
@@ -728,7 +744,7 @@ window.ARENA_WEBDEV = {
       'org': 'OpenAI',
       'score': 1397,
       'ci': 11.6,
-      'votes': 4880,
+      'votes': 4874,
       'src': 'llmbenchmark'
     },
     {
@@ -736,15 +752,15 @@ window.ARENA_WEBDEV = {
       'org': 'Anthropic',
       'score': 1394,
       'ci': 7.8,
-      'votes': 13147,
+      'votes': 13138,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Claude Opus 4.1',
       'org': 'Anthropic',
-      'score': 1391,
+      'score': 1390,
       'ci': 10.8,
-      'votes': 6879,
+      'votes': 6874,
       'src': 'llmbenchmark'
     },
     {
@@ -752,7 +768,7 @@ window.ARENA_WEBDEV = {
       'org': 'MiniMax',
       'score': 1386,
       'ci': 8.4,
-      'votes': 7594,
+      'votes': 7572,
       'src': 'llmbenchmark'
     },
     {
@@ -760,7 +776,7 @@ window.ARENA_WEBDEV = {
       'org': 'Google',
       'score': 1371,
       'ci': 6,
-      'votes': 16438,
+      'votes': 16417,
       'src': 'llmbenchmark'
     },
     {
@@ -768,23 +784,23 @@ window.ARENA_WEBDEV = {
       'org': 'Upstage',
       'score': 1369,
       'ci': 10.5,
-      'votes': 4445,
+      'votes': 4440,
       'src': 'llmbenchmark'
     },
     {
       'name': 'DeepSeek V3.2',
       'org': 'DeepSeek',
-      'score': 1363,
-      'ci': 9.1,
-      'votes': 6873,
+      'score': 1362,
+      'ci': 9.2,
+      'votes': 6858,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Qwen3.5-122B-A10B',
       'org': 'Qwen',
-      'score': 1361,
+      'score': 1360,
       'ci': 7.7,
-      'votes': 8196,
+      'votes': 8171,
       'src': 'llmbenchmark'
     },
     {
@@ -800,7 +816,7 @@ window.ARENA_WEBDEV = {
       'org': 'Google',
       'score': 1358,
       'ci': 17,
-      'votes': 1485,
+      'votes': 1484,
       'src': 'llmbenchmark'
     },
     {
@@ -808,15 +824,15 @@ window.ARENA_WEBDEV = {
       'org': 'xAI',
       'score': 1358,
       'ci': 6.3,
-      'votes': 14591,
+      'votes': 14570,
       'src': 'llmbenchmark'
     },
     {
       'name': 'Qwen3.5-27B',
       'org': 'Qwen',
-      'score': 1358,
+      'score': 1357,
       'ci': 8.1,
-      'votes': 7738,
+      'votes': 7712,
       'src': 'llmbenchmark'
     },
     {
@@ -824,7 +840,7 @@ window.ARENA_WEBDEV = {
       'org': 'Z.ai',
       'score': 1342,
       'ci': 10.9,
-      'votes': 6716,
+      'votes': 6712,
       'src': 'llmbenchmark'
     },
     {
@@ -832,15 +848,15 @@ window.ARENA_WEBDEV = {
       'org': 'OpenAI',
       'score': 1339,
       'ci': 9,
-      'votes': 6663,
+      'votes': 6657,
       'src': 'llmbenchmark'
     },
     {
       'name': 'GPT-5.1-Codex',
       'org': 'OpenAI',
       'score': 1338,
-      'ci': 11.6,
-      'votes': 4965,
+      'ci': 11.7,
+      'votes': 4959,
       'src': 'llmbenchmark'
     },
     {
@@ -848,7 +864,7 @@ window.ARENA_WEBDEV = {
       'org': 'Anthropic',
       'score': 1330,
       'ci': 5,
-      'votes': 28652,
+      'votes': 28598,
       'src': 'llmbenchmark'
     },
     {
@@ -856,7 +872,7 @@ window.ARENA_WEBDEV = {
       'org': 'MiniMax',
       'score': 1299,
       'ci': 11,
-      'votes': 6656,
+      'votes': 6648,
       'src': 'llmbenchmark'
     },
     {
@@ -864,7 +880,7 @@ window.ARENA_WEBDEV = {
       'org': 'Qwen',
       'score': 1275,
       'ci': 7.9,
-      'votes': 12626,
+      'votes': 12614,
       'src': 'llmbenchmark'
     },
     {
@@ -880,7 +896,7 @@ window.ARENA_WEBDEV = {
       'org': 'Mistral AI',
       'score': 1263,
       'ci': 14.9,
-      'votes': 2268,
+      'votes': 2262,
       'src': 'llmbenchmark'
     },
     {
@@ -888,7 +904,7 @@ window.ARENA_WEBDEV = {
       'org': 'Google',
       'score': 1256,
       'ci': 6.9,
-      'votes': 14204,
+      'votes': 14160,
       'src': 'llmbenchmark'
     },
     {
@@ -920,7 +936,7 @@ window.ARENA_WEBDEV = {
       'org': 'Arcee AI',
       'score': 1237,
       'ci': 20.1,
-      'votes': 1344,
+      'votes': 1343,
       'src': 'llmbenchmark'
     },
     {
@@ -936,7 +952,7 @@ window.ARENA_WEBDEV = {
       'org': 'Inception',
       'score': 1170,
       'ci': 24.8,
-      'votes': 937,
+      'votes': 936,
       'src': 'llmbenchmark'
     }
   ]

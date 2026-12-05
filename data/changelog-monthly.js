@@ -6,11 +6,11 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-05',
-  'refreshedAt': '2026-12-05 11:43',
+  'refreshedAt': '2026-12-05 21:36',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3437,
-    'afterMerge': 3409,
+    'afterToolDedupe': 3444,
+    'afterMerge': 3416,
     'needsZh': 2274,
     'translated': 2274,
     'untranslated': 0
@@ -2295,8 +2295,8 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 231,
-      'toolCount': 5,
+      'count': 238,
+      'toolCount': 6,
       'multi': [],
       'tools': [
         {
@@ -3784,6 +3784,65 @@ window.CHANGELOG_MONTHLY = {
             }
           ],
           'count': 6
+        },
+        {
+          'id': 'kimi-code',
+          'name': 'Kimi Code',
+          'vendor': 'Moonshot AI',
+          'status': 'ok',
+          'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
+          'items': [
+            {
+              'key': '4bcaa704-31',
+              'text': '新增 /workspace 斜杠命令，用于在个人空间与企业空间之间切换',
+              'date': '2026-12-03',
+              'version': '2.9.0',
+              'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-9-0-2026-12-03'
+            },
+            {
+              'key': '69a95f34-13',
+              'text': 'MCP 工具默认改为按需加载',
+              'date': '2026-12-03',
+              'version': '2.9.0',
+              'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-9-0-2026-12-03'
+            },
+            {
+              'key': '89527c68-57',
+              'text': '新增 Git worktree 支持，可运行 kimi -w 在独立工作树中启动会话，或使用 /worktree 查看、创建、切换和删除工作树',
+              'date': '2026-12-03',
+              'version': '2.9.0',
+              'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-9-0-2026-12-03'
+            },
+            {
+              'key': 'd5f78cb2-25',
+              'text': '全屏模式支持按 Ctrl+F 或使用 /find 搜索对话内容',
+              'date': '2026-12-03',
+              'version': '2.9.0',
+              'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-9-0-2026-12-03'
+            },
+            {
+              'key': 'e5773c94-45',
+              'text': '全屏模式鼠标滚轮滚动速度默认改为 auto ，可在 /settings 的 Scroll speed 中调整',
+              'date': '2026-12-03',
+              'version': '2.9.0',
+              'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-9-0-2026-12-03'
+            },
+            {
+              'key': 'e8f73fd0-18',
+              'text': '实验室命令改为 /lab ，并优化选项和交互',
+              'date': '2026-12-03',
+              'version': '2.9.0',
+              'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-9-0-2026-12-03'
+            },
+            {
+              'key': 'f812c6d8-41',
+              'text': '终端界面默认以全屏模式启动，可在 /settings → TUI mode 中切换回 Regular',
+              'date': '2026-12-03',
+              'version': '2.9.0',
+              'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-9-0-2026-12-03'
+            }
+          ],
+          'count': 7
         },
         {
           'id': 'qoder-cn',

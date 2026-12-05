@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-05',
   'updated': '2026-12-05',
-  'refreshedAt': '2026-12-05 11:43',
+  'refreshedAt': '2026-12-05 21:36',
   'total': 305,
   'benchmarks': [
     {
@@ -331,8 +331,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena WebDev',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 161,
-      'lastResult': '2026-12-02',
+      'configs': 163,
+      'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_webdev',
       'aliases': [
         'arena',
@@ -360,8 +360,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 76,
-      'lastResult': '2026-12-03',
+      'configs': 77,
+      'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent',
       'inIndex': true,
       'weight': 0.5
@@ -2371,8 +2371,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Task Completion',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 76,
-      'lastResult': '2026-12-03',
+      'configs': 77,
+      'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_task'
     },
     {
@@ -3519,8 +3519,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Index',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 76,
-      'lastResult': '2026-12-03',
+      'configs': 77,
+      'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_index',
       'aliases': [
         'arena',
@@ -3532,8 +3532,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Steerability',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 76,
-      'lastResult': '2026-12-03',
+      'configs': 77,
+      'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_steerability'
     },
     {
@@ -3541,8 +3541,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Bash Reliability',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 76,
-      'lastResult': '2026-12-03',
+      'configs': 77,
+      'lastResult': '2026-12-04',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_bash'
     },
     {
