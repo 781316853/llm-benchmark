@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-05',
+  'updated': '2026-12-06',
   'stats': {
-    'total': 360,
-    'knownVendor': 332,
+    'total': 361,
+    'knownVendor': 333,
     'otherVendor': 28,
-    'skippedManual': 2516,
+    'skippedManual': 2518,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -3288,6 +3288,15 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'V0-1.5-Md',
         'v0-1.5-md'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Yi-Chia Chen @ Fields Model',
+      'vendor': 'ARC Prize 2026',
+      'color': '#9298A1',
+      'aliases': [
+        'Yi-Chia Chen @ Fields Model'
       ],
       'auto': true
     },
