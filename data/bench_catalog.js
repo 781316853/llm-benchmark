@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-06',
   'updated': '2026-12-06',
-  'refreshedAt': '2026-12-06 21:48',
+  'refreshedAt': '2026-12-07 05:59',
   'total': 305,
   'benchmarks': [
     {
@@ -3167,7 +3167,7 @@ window.BENCH_CATALOG = {
       'name': 'Design Arena Website',
       'publisher': 'Design Arena',
       'status': 'Active',
-      'configs': 201,
+      'configs': 203,
       'lastResult': '2026-12-06',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
@@ -3197,7 +3197,7 @@ window.BENCH_CATALOG = {
       'name': 'Design Arena Code',
       'publisher': 'Design Arena',
       'status': 'Active',
-      'configs': 196,
+      'configs': 197,
       'lastResult': '2026-12-06',
       'url': 'https://www.benchleader.com/benchmarks/designarena_code',
       'aliases': [

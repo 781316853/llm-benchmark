@@ -24,7 +24,7 @@ window.MODELDIAL = {
   'viewKey': '68ddd30e274f94caaf9fbf1f30320e06cf05c9bba34707c46394b293ed1536c4',
   'scorePolicy': 'five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130',
   'updated': '2026-12-06',
-  'refreshedAt': '2026-12-06 21:48',
+  'refreshedAt': '2026-12-07 05:59',
   'weights': {
     'backend': 0.2,
     'frontend': 0.25,

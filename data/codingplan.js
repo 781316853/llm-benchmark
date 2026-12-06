@@ -14,7 +14,7 @@ window.CODINGPLAN = {
   'supplementUrl': 'https://realapipricing.com/data/points.json',
   'updated': '2026-12-06',
   'siteUpdated': '2026.12.04',
-  'refreshedAt': '2026-12-06 21:48',
+  'refreshedAt': '2026-12-07 05:59',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
