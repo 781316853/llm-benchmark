@@ -1,5 +1,5 @@
-// 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2026-12-05)
-// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2026-12-05
+// 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2026-12-06)
+// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2026-12-06
 // 用途:权威基准页章节标题旁标注榜单状态(Active/Near-saturated/Saturated/Retired),
 //   按 id 对齐站内榜单;仅作提示,不参与综合分与命中数。
 // 边界:本文件不含分数。leader/leader_score 属各发布方,站内不从目录取分。
@@ -11,9 +11,9 @@ window.BENCH_CATALOG = {
   'source': 'BenchLeader 基准目录',
   'url': 'https://www.benchleader.com/zh/benchmarks',
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
-  'asOf': '2026-12-05',
-  'updated': '2026-12-05',
-  'refreshedAt': '2026-12-06 05:58',
+  'asOf': '2026-12-06',
+  'updated': '2026-12-06',
+  'refreshedAt': '2026-12-06 11:22',
   'total': 305,
   'benchmarks': [
     {
@@ -3168,7 +3168,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 201,
-      'lastResult': '2026-12-05',
+      'lastResult': '2026-12-06',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
         'design arena',
@@ -3183,7 +3183,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 104,
-      'lastResult': '2026-12-05',
+      'lastResult': '2026-12-06',
       'url': 'https://www.benchleader.com/benchmarks/designarena_agentic',
       'aliases': [
         'design arena',
@@ -3198,7 +3198,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 196,
-      'lastResult': '2026-12-05',
+      'lastResult': '2026-12-06',
       'url': 'https://www.benchleader.com/benchmarks/designarena_code',
       'aliases': [
         'design arena',

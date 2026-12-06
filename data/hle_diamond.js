@@ -1,4 +1,4 @@
-// 数据源:HLE-Diamond(Humanity's Last Exam 1,000 题精炼子集,更新于 2026-12-05)
+// 数据源:HLE-Diamond(Humanity's Last Exam 1,000 题精炼子集,更新于 2026-12-06)
 // 主源:https://benchlm.ai/benchmarks/hle-diamond(内嵌 __NEXT_DATA__ 全量榜,无工具 · high reasoning)· https://lastexam.ai/blog/hle-diamond(题集发布博文)
 // 补充源(只补缺不覆盖):https://www.datalearner.com/api/get-benchmark-detail/hle-diamond(T2 转录,全档位) · https://www.benchleader.com/benchmarks/aa_hle_diamond(T3 AA 复测,RSC 全量 201 配置,只取已登记模型)
 // 渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数
@@ -14,8 +14,8 @@ window.HLE_DIAMOND = {
   'officialUrl': 'https://lastexam.ai/blog/hle-diamond',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '1.0',
-  'updated': '2026-12-05',
-  'refreshedAt': '2026-12-06 05:58',
+  'updated': '2026-12-06',
+  'refreshedAt': '2026-12-06 11:22',
   'dataDate': 'October 5, 2026 source observation',
   'scoreLabel': 'Accuracy without tools at high reasoning effort',
   'stats': {

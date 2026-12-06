@@ -2,17 +2,114 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-05',
+  'updated': '2026-12-06',
   'retentionDays': 2,
   'types': [
     '要闻',
     '开发生态',
     '模型发布',
     '技术与洞察',
+    '前瞻与传闻',
     '产品应用',
     '行业动态'
   ],
   'items': [
+    {
+      'date': '2026-12-06',
+      'title': 'Anthropic 与 OpenAI 称测试内部模型时发现密码学弱点',
+      'brief': 'Anthropic 与 OpenAI 发布联合声明称，测试未发布模型时，两家分别发现保护互联网的部分密码技术存在弱点，弱点在底层数学中一直存在，不影响 NIST 后量子标准，对公众也不构成直接威胁。',
+      'url': 'https://anthropic.com/news/joint-statement-cryptography',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-06',
+      'title': 'Antigravity 周活达 500 万，重置 Gemini 额度',
+      'brief': 'Google Antigravity 负责人 Varun Mohan 在 X 上发帖宣布，Antigravity 增长迅速，周活跃用户刚刚达到 500 万 。',
+      'url': 'https://x.com/_mohansolo/status/2129336314948681895',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-06',
+      'title': '免费匿名模型 Tinsel Alpha 上线',
+      'brief': 'OpenRouter 与 OpenCode 上线匿名新模型 Tinsel-alpha ，面向高频编码和工具使用任务，可用于定向代码编辑、工具调用和提取文档关键信息。 100 万 token 上下文，输入支持文本、图片、视频、文件和音频，输出为文本。目前可通过 OpenRouter 免费调用，平台未公布免费期截止时间，模型可能随时下线。 OpenCode 称该模型未来几天免费、仅部分地区可用。',
+      'url': 'https://x.com/OpenRouter/status/2129023077044670466',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-06',
+      'title': 'Antigravity 云端 Agent 新增定时任务与插件',
+      'brief': 'Google Antigravity 的云端 Agent 加入交互式终端、 Git 集成、浏览器和定时任务，开发者可以把原先需要在本机操作的开发任务交给云端执行。 /swarm 可以让多个云端 Agent 在共享看板上分工编码、测试和验证。插件市场同时新增 超过 80 个插件 ，支持一键安装，并通过 OAuth 连接 Canva 、 Firebase 等服务。云端任务在本地设备关闭后仍可继续运行。',
+      'url': 'https://x.com/_mohansolo/status/2129020812846125450',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-06',
+      'title': '部分 ChatGPT 用户反馈额度重置',
+      'brief': '近期有部分 ChatGPT 用户反馈自己的使用额度已重置，也有用户表示额度没有变化。 OpenAI 正分批推进 Chat 和 Work 的合并。一种可能是，已完成合并的账户在切换时重置了额度，尚未切换的账户仍沿用原来的额度周期。 OpenAI 尚未确认这次重置是否与合并有关。',
+      'url': 'https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits',
+      'source': '橘鸦AI早报',
+      'type': '产品应用'
+    },
+    {
+      'date': '2026-12-06',
+      'title': 'Grok Bot 推出电话拨打功能可接入 Apple Health',
+      'brief': 'Grok Bot 近日发布多项更新，现可使用用户本人的（美国）电话号码拨打电话，iOS 支持主屏幕小组件，Android 可将其设为默认助手来发起语音聊天。语音模式支持 0.5 倍至 2 倍 语速，用户可在对话中切换声音和语言。',
+      'url': 'https://x.com/bot/status/2128928386970255681',
+      'source': '橘鸦AI早报',
+      'type': '产品应用'
+    },
+    {
+      'date': '2026-12-06',
+      'title': 'OpenAI 称找到光滑四维庞加莱猜想的反例',
+      'brief': 'OpenAI 在其数学代码库 openai/math 新增 Family 381 ，收入 六篇 预印本，从 Khovanov 同调与非阿贝尔单极子两条路线构造异四维球面。',
+      'url': 'https://github.com/openai/math/pull/7',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-06',
+      'title': 'OpenAI 补发更多模型的预训练 Perplexity 曲线',
+      'brief': 'Anthropic 近日发布预训练 loss 数据后，曾参与领导 GPT-4o 预训练的 OpenAI 研究人员 Aidan Clark 在 X 上补发了 11 款已发布模型的预训练 Perplexity 数据。图中， GPT-6.2 Sol 的 Log-PPL 为 0.772 。',
+      'url': 'https://x.com/_aidan_clark_/status/2129076217538367724',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-06',
+      'title': 'Google DeepMind 发布 Formal Papers 论文形式化库',
+      'brief': 'Google DeepMind 在 GitHub 发布 Formal Papers 与共享库 PaperLib ，用 AI 把数学和计算机科学论文改写成 Lean 4 代码并加以证明。',
+      'url': 'https://github.com/google-deepmind/formal-papers',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-06',
+      'title': 'MiniMax携从业者发布FLE基准',
+      'brief': 'MiniMax 与约 40 位 来自买方基金、投行、咨询公司和保险机构的资深从业者共同发布金融评测基准 Finance Last Exam（FLE）v1.0 ，覆盖 5 个 金融领域的 28 项 长周期任务，设有 1335 项 检查和 89 条 硬性红线。',
+      'url': 'https://www.minimax.io/blog/finance-last-exam',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-06',
+      'title': 'Gemini 4 Neon 两周 API 用量突破 100 万亿 token',
+      'brief': 'Google 首席执行官 Sundar Pichai 表示， Gemini 4 Neon 上线约 两周 ，API 累计用量突破 100 万亿 token 。他称，Neon 达到这一用量门槛的速度比 Google 以往任何模型都快 50% ，同期公布的 AI 开发平台 Antigravity 日活用户增幅超过 60% 。',
+      'url': 'https://x.com/sundarpichai/status/2129009868380279120',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-12-06',
+      'title': '博主称 OpenAI 疑似灰测 GPT-6.3 Astra，少量用户被路由',
+      'brief': '多位博主发帖称， OpenAI 疑似灰度测试新模型，部分 GPT-6.2 Astra 用户被路由到疑似 6.3 的新版本。',
+      'url': 'https://x.com/cccch1mneyyyy/status/2129262749201174603',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
     {
       'date': '2026-12-05',
       'title': 'Anthropic 公开 pretraining loss，含两款未发布模型',
@@ -108,54 +205,6 @@ window.NEWS = {
       'url': 'https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56',
       'source': '橘鸦AI早报',
       'type': '行业动态'
-    },
-    {
-      'date': '2026-12-04',
-      'title': 'MiniMax 发布旗舰模型 M4：2.74T 参数',
-      'brief': 'MiniMax 发布旗舰模型 M4 ，已上线 MiniMax API、M Plan 和 MiniMax Code。官方介绍， M4 是原生多模态 MoE 模型，总参数 2.74 万亿 ，每个 token 激活 660 亿 ，支持 100 万 token 上下文；深度思考不可关闭，可通过 effort 调节五档深度。',
-      'url': 'https://mp.weixin.qq.com/s/W7QO62j4ltKKipv5VIgD9w',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-04',
-      'title': 'Google Antigravity 向香港和澳门开放',
-      'brief': 'Google Antigravity 现已向 香港 和 澳门 开放， Google Antigravity 在官方文档的支持地区名单中加入了这两个地区。',
-      'url': 'https://antigravity.google/docs/faq',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-04',
-      'title': 'TRAE 独家上线匿名模型 Kuka-T，全部用户限免两周',
-      'brief': 'TRAE 宣布，匿名模型 Kuka-T 独家上线 TRAE 中国版。',
-      'url': 'https://mp.weixin.qq.com/s/ulzv3V4s3beInUaRj1eZ_A',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-04',
-      'title': 'PaddleOCR 发布 VL-1.8 模型，新增支持 8 种少数民族文字',
-      'brief': 'PaddleOCR 发布文档解析模型 PaddleOCR-VL-1.8 ，已在 百度千帆 、 PaddleOCR 官网 及开源社区上线。',
-      'url': 'https://mp.weixin.qq.com/s/XWTqe6OM2BylOjAo6--HcA',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-04',
-      'title': 'OpenBMB 发布并开源 MiniCPM5-15B-A2.5B',
-      'brief': 'OpenBMB 发布并按 Apache-2.0 协议开源面向端侧智能体的稀疏 MoE 模型 MiniCPM5-15B-A2.5B 。',
-      'url': 'https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-04',
-      'title': 'Google 发布开放医疗模型 MedGemma 2，手机可完全离线运行',
-      'brief': 'Google 发布基于 Gemma 4 的开放医疗多模态模型 MedGemma 2 ，已在 Hugging Face、Ollama、Google AI Edge Gallery 和 Gemini 平台等渠道提供。',
-      'url': 'https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
     }
   ]
 };
