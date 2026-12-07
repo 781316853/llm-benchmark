@@ -13,13 +13,13 @@ window.CODINGPLAN = {
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'supplementUrl': 'https://realapipricing.com/data/points.json',
   'updated': '2026-12-07',
-  'siteUpdated': '2026.12.04',
-  'refreshedAt': '2026-12-07 11:41',
+  'siteUpdated': '2026.12.05',
+  'refreshedAt': '2026-12-07 23:56',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
-    'rows': 376,
-    'points': 1950,
+    'rows': 379,
+    'points': 2029,
     'aliasMatched': 17,
     'addedPlans': 58,
     'rowsFromRealapi': 134,
@@ -27,10 +27,10 @@ window.CODINGPLAN = {
     'skippedTiered': 22,
     'duplicates': 0,
     'emptyPlans': 48,
-    'plans': 160,
-    'fromCodingplan': 102,
+    'plans': 162,
+    'fromCodingplan': 104,
     'fromRealapi': 58,
-    'plansRows': 2153,
+    'plansRows': 2232,
     'realapi': {
       'points': 410,
       'plans': 75,
@@ -1138,6 +1138,16 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
+          'platform': 'Ollama',
+          'model': 'GLM-5.3-Flash',
+          'plan': 'Team',
+          'qualifier': '',
+          'price': '¥3,400 / 月',
+          'unit': '¥13.0288 / 亿',
+          'usage': '261亿',
+          'featured': false
+        },
+        {
           'platform': '超算 · Token Plan',
           'model': 'GLM-5.3-Flash',
           'plan': '标准版',
@@ -1285,6 +1295,46 @@ window.CODINGPLAN = {
           'price': '¥1,360 / 月',
           'unit': '¥17.3717 / 亿',
           'usage': '78.3亿',
+          'featured': false
+        },
+        {
+          'platform': '腾讯云',
+          'model': 'GLM-5.3-Flash',
+          'plan': 'Lite',
+          'qualifier': '',
+          'price': '¥39 / 月',
+          'unit': '¥17.6285 / 亿',
+          'usage': '2.21亿',
+          'featured': false
+        },
+        {
+          'platform': '腾讯云',
+          'model': 'GLM-5.3-Flash',
+          'plan': 'Pro',
+          'qualifier': '',
+          'price': '¥299 / 月',
+          'unit': '¥17.6285 / 亿',
+          'usage': '17亿',
+          'featured': false
+        },
+        {
+          'platform': '腾讯云',
+          'model': 'GLM-5.3-Flash',
+          'plan': 'Standard',
+          'qualifier': '',
+          'price': '¥99 / 月',
+          'unit': '¥17.6285 / 亿',
+          'usage': '5.62亿',
+          'featured': false
+        },
+        {
+          'platform': '腾讯云',
+          'model': 'GLM-5.3-Flash',
+          'plan': 'Max',
+          'qualifier': '',
+          'price': '¥599 / 月',
+          'unit': '¥17.6285 / 亿',
+          'usage': '34亿',
           'featured': false
         },
         {
@@ -1455,46 +1505,6 @@ window.CODINGPLAN = {
           'price': '¥599 / 月',
           'unit': '¥24.24 / 亿',
           'usage': '24.7亿',
-          'featured': false
-        },
-        {
-          'platform': '腾讯云',
-          'model': 'GLM-5.3-Flash',
-          'plan': 'Lite',
-          'qualifier': '',
-          'price': '¥39 / 月',
-          'unit': '¥27.1207 / 亿',
-          'usage': '1.44亿',
-          'featured': false
-        },
-        {
-          'platform': '腾讯云',
-          'model': 'GLM-5.3-Flash',
-          'plan': 'Standard',
-          'qualifier': '',
-          'price': '¥99 / 月',
-          'unit': '¥27.1208 / 亿',
-          'usage': '3.65亿',
-          'featured': false
-        },
-        {
-          'platform': '腾讯云',
-          'model': 'GLM-5.3-Flash',
-          'plan': 'Pro',
-          'qualifier': '',
-          'price': '¥299 / 月',
-          'unit': '¥27.1208 / 亿',
-          'usage': '11亿',
-          'featured': false
-        },
-        {
-          'platform': '腾讯云',
-          'model': 'GLM-5.3-Flash',
-          'plan': 'Max',
-          'qualifier': '',
-          'price': '¥599 / 月',
-          'unit': '¥27.1208 / 亿',
-          'usage': '22.1亿',
           'featured': false
         },
         {
@@ -2876,6 +2886,46 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
+          'platform': '腾讯云',
+          'model': 'GLM-5.3',
+          'plan': 'Lite',
+          'qualifier': '',
+          'price': '¥39 / 月',
+          'unit': '¥97.14 / 亿',
+          'usage': '0.401亿',
+          'featured': false
+        },
+        {
+          'platform': '腾讯云',
+          'model': 'GLM-5.3',
+          'plan': 'Standard',
+          'qualifier': '',
+          'price': '¥99 / 月',
+          'unit': '¥97.14 / 亿',
+          'usage': '1.02亿',
+          'featured': false
+        },
+        {
+          'platform': '腾讯云',
+          'model': 'GLM-5.3',
+          'plan': 'Max',
+          'qualifier': '',
+          'price': '¥599 / 月',
+          'unit': '¥97.14 / 亿',
+          'usage': '6.17亿',
+          'featured': false
+        },
+        {
+          'platform': '腾讯云',
+          'model': 'GLM-5.3',
+          'plan': 'Pro',
+          'qualifier': '',
+          'price': '¥299 / 月',
+          'unit': '¥97.14 / 亿',
+          'usage': '3.08亿',
+          'featured': false
+        },
+        {
           'platform': '百度·千帆',
           'model': 'GLM-5.3',
           'plan': 'Mini',
@@ -2953,6 +3003,16 @@ window.CODINGPLAN = {
           'price': '¥149 / 月',
           'unit': '¥114.6154 / 亿',
           'usage': '1.3亿',
+          'featured': false
+        },
+        {
+          'platform': 'Ollama',
+          'model': 'GLM-5.3',
+          'plan': 'Team',
+          'qualifier': '',
+          'price': '¥3,400 / 月',
+          'unit': '¥114.7211 / 亿',
+          'usage': '29.6亿',
           'featured': false
         },
         {
@@ -3206,6 +3266,16 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
+          'platform': 'Ollama',
+          'model': 'Kimi-K3',
+          'plan': 'Team',
+          'qualifier': '',
+          'price': '¥3,400 / 月',
+          'unit': '¥172.6605 / 亿',
+          'usage': '19.7亿',
+          'featured': false
+        },
+        {
           'platform': 'GitHub',
           'model': 'Kimi-K3',
           'plan': 'Max',
@@ -3366,6 +3436,46 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
+          'platform': '腾讯云',
+          'model': 'Kimi-K3',
+          'plan': 'Lite',
+          'qualifier': '',
+          'price': '¥39 / 月',
+          'unit': '¥203.13 / 亿',
+          'usage': '0.192亿',
+          'featured': false
+        },
+        {
+          'platform': '腾讯云',
+          'model': 'Kimi-K3',
+          'plan': 'Standard',
+          'qualifier': '',
+          'price': '¥99 / 月',
+          'unit': '¥203.13 / 亿',
+          'usage': '0.487亿',
+          'featured': false
+        },
+        {
+          'platform': '腾讯云',
+          'model': 'Kimi-K3',
+          'plan': 'Pro',
+          'qualifier': '',
+          'price': '¥299 / 月',
+          'unit': '¥203.13 / 亿',
+          'usage': '1.47亿',
+          'featured': false
+        },
+        {
+          'platform': '腾讯云',
+          'model': 'Kimi-K3',
+          'plan': 'Max',
+          'qualifier': '',
+          'price': '¥599 / 月',
+          'unit': '¥203.13 / 亿',
+          'usage': '2.95亿',
+          'featured': false
+        },
+        {
           'platform': 'GitHub',
           'model': 'Claude Opus 5.5',
           'plan': 'Pro+',
@@ -3453,46 +3563,6 @@ window.CODINGPLAN = {
           'price': '¥68 / 月',
           'unit': '¥230.214 / 亿',
           'usage': '0.295亿',
-          'featured': false
-        },
-        {
-          'platform': '腾讯云',
-          'model': 'GLM-5.3',
-          'plan': 'Lite',
-          'qualifier': '',
-          'price': '¥39 / 月',
-          'unit': '¥242.85 / 亿',
-          'usage': '0.161亿',
-          'featured': false
-        },
-        {
-          'platform': '腾讯云',
-          'model': 'GLM-5.3',
-          'plan': 'Standard',
-          'qualifier': '',
-          'price': '¥99 / 月',
-          'unit': '¥242.85 / 亿',
-          'usage': '0.408亿',
-          'featured': false
-        },
-        {
-          'platform': '腾讯云',
-          'model': 'GLM-5.3',
-          'plan': 'Max',
-          'qualifier': '',
-          'price': '¥599 / 月',
-          'unit': '¥242.85 / 亿',
-          'usage': '2.47亿',
-          'featured': false
-        },
-        {
-          'platform': '腾讯云',
-          'model': 'GLM-5.3',
-          'plan': 'Pro',
-          'qualifier': '',
-          'price': '¥299 / 月',
-          'unit': '¥242.85 / 亿',
-          'usage': '1.23亿',
           'featured': false
         },
         {
@@ -3603,46 +3673,6 @@ window.CODINGPLAN = {
           'price': '¥1,360 / 月',
           'unit': '¥331.874 / 亿',
           'usage': '4.1亿',
-          'featured': false
-        },
-        {
-          'platform': '腾讯云',
-          'model': 'Kimi-K3',
-          'plan': 'Lite',
-          'qualifier': '',
-          'price': '¥39 / 月',
-          'unit': '¥338.55 / 亿',
-          'usage': '0.115亿',
-          'featured': false
-        },
-        {
-          'platform': '腾讯云',
-          'model': 'Kimi-K3',
-          'plan': 'Standard',
-          'qualifier': '',
-          'price': '¥99 / 月',
-          'unit': '¥338.55 / 亿',
-          'usage': '0.292亿',
-          'featured': false
-        },
-        {
-          'platform': '腾讯云',
-          'model': 'Kimi-K3',
-          'plan': 'Pro',
-          'qualifier': '',
-          'price': '¥299 / 月',
-          'unit': '¥338.55 / 亿',
-          'usage': '0.883亿',
-          'featured': false
-        },
-        {
-          'platform': '腾讯云',
-          'model': 'Kimi-K3',
-          'plan': 'Max',
-          'qualifier': '',
-          'price': '¥599 / 月',
-          'unit': '¥338.55 / 亿',
-          'usage': '1.77亿',
           'featured': false
         },
         {
@@ -5179,92 +5209,481 @@ window.CODINGPLAN = {
       ]
     },
     {
-      'slug': 'deepseek-official-api',
-      'name': '按量 API',
-      'platform': 'DeepSeek',
+      'slug': 'zhipu-token-lite',
+      'name': '新Lite',
+      'platform': '智谱AI',
       'status': 'open',
-      'billing': 'payg',
+      'billing': 'subscription',
       'origin': 'codingplan',
-      'fee': null,
+      'fee': 118,
       'currency': '¥',
-      'feeCny': null,
+      'feeCny': 118,
       'dm': 1,
       'models': [
         {
-          'm': 'DeepSeek-V4.1-Flash-1017',
-          't': '[谷]',
-          'u': 0.08865500000000005,
-          'q': [
-            null,
-            null,
-            null,
-            null
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'DeepSeek',
-          'p': [
-            1,
-            0.02,
-            4
-          ]
-        },
-        {
-          'm': 'DeepSeek-V4.1-Flash-1017',
+          'm': 'GLM-5.4',
           't': '[峰]',
-          'u': 0.1773100000000001,
+          'u': 0.3978443750000001,
           'q': [
-            null,
-            null,
-            null,
-            null
+            84.8,
+            135.9,
+            296.6,
+            331.4
           ],
           's': 'c',
           'w': null,
-          'b': 'DeepSeek',
-          'p': [
-            2,
-            0.04,
-            8
-          ]
+          'b': '智谱 GLM',
+          'p': null
         },
         {
-          'm': 'DeepSeek-V4-Pro-0813',
+          'm': 'GLM-5.4',
           't': '[谷]',
-          'u': 0.43316250000000023,
+          'u': 0.19892218750000004,
           'q': [
-            null,
-            null,
-            null,
-            null
+            169.7,
+            271.8,
+            593.2,
+            662.9
           ],
           's': 'c',
           'w': null,
-          'b': 'DeepSeek',
-          'p': [
-            4.5,
-            0.15,
-            13.5
-          ]
+          'b': '智谱 GLM',
+          'p': null
         },
         {
-          'm': 'DeepSeek-V4-Pro-0813',
-          't': '[峰]',
-          'u': 0.8663250000000005,
+          'm': 'GLM-5.3',
+          't': '[谷]',
+          'u': 0.3053545000000001,
           'q': [
-            null,
-            null,
-            null,
-            null
+            113.2,
+            180.2,
+            386.4,
+            430.2
           ],
           's': 'c',
           'w': null,
-          'b': 'DeepSeek',
-          'p': [
-            9,
-            0.3,
-            27
-          ]
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.3',
+          't': '[峰]',
+          'u': 0.6107090000000002,
+          'q': [
+            56.6,
+            90.1,
+            193.2,
+            215.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.3-Flash',
+          't': '[谷]',
+          'u': 0.05042766875000001,
+          'q': [
+            678.8,
+            1083.8,
+            2340,
+            2608.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.3-Flash',
+          't': '[峰]',
+          'u': 0.10085533750000002,
+          'q': [
+            339.4,
+            541.9,
+            1170,
+            1304.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        }
+      ]
+    },
+    {
+      'slug': 'zhipu-token-pro',
+      'name': '新Pro',
+      'platform': '智谱AI',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'codingplan',
+      'fee': 538,
+      'currency': '¥',
+      'feeCny': 538,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'GLM-5.4',
+          't': '[峰]',
+          'u': 0.3023167708333334,
+          'q': [
+            509,
+            815.4,
+            1779.6,
+            1988.6
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '[谷]',
+          'u': 0.1511583854166667,
+          'q': [
+            1018,
+            1630.8,
+            3559.2,
+            3977.2
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.3',
+          't': '[谷]',
+          'u': 0.2320349166666667,
+          'q': [
+            678.9,
+            1081.5,
+            2318.6,
+            2581.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.3',
+          't': '[峰]',
+          'u': 0.4640698333333334,
+          'q': [
+            339.5,
+            540.7,
+            1159.3,
+            1290.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.3-Flash',
+          't': '[谷]',
+          'u': 0.038319330208333335,
+          'q': [
+            4073,
+            6502.5,
+            14039.9,
+            15652.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.3-Flash',
+          't': '[峰]',
+          'u': 0.07663866041666667,
+          'q': [
+            2036.5,
+            3251.3,
+            7020,
+            7826.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        }
+      ]
+    },
+    {
+      'slug': 'zhipu-token-max',
+      'name': '新Max',
+      'platform': '智谱AI',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'codingplan',
+      'fee': 1078,
+      'currency': '¥',
+      'feeCny': 1078,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'GLM-5.4',
+          't': '[峰]',
+          'u': 0.25961031250000005,
+          'q': [
+            1187.7,
+            1902.6,
+            4152.4,
+            4640.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '[谷]',
+          'u': 0.12980515625000003,
+          'q': [
+            2375.3,
+            3805.3,
+            8304.8,
+            9280.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.3',
+          't': '[谷]',
+          'u': 0.19925675000000007,
+          'q': [
+            1584.2,
+            2523.4,
+            5410.1,
+            6022.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.3',
+          't': '[峰]',
+          'u': 0.39851350000000013,
+          'q': [
+            792.1,
+            1261.7,
+            2705.1,
+            3011.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.3-Flash',
+          't': '[谷]',
+          'u': 0.032906190625000005,
+          'q': [
+            9503.6,
+            15172.6,
+            32759.8,
+            36522.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.3-Flash',
+          't': '[峰]',
+          'u': 0.06581238125000001,
+          'q': [
+            4751.8,
+            7586.3,
+            16379.9,
+            18261.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        }
+      ]
+    },
+    {
+      'slug': 'minimax-mplan-go',
+      'name': 'M Plan Go',
+      'platform': 'MiniMax',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'codingplan',
+      'fee': 49,
+      'currency': '¥',
+      'feeCny': 49,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'MiniMax-M3.1-Flash',
+          't': '',
+          'u': 0.027567826086956525,
+          'q': [
+            446.5,
+            737,
+            1777.4,
+            2032.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
+        },
+        {
+          'm': 'MiniMax M3.1 Flash Preview',
+          't': '',
+          'u': 0.0308,
+          'q': [
+            null,
+            null,
+            1598,
+            null
+          ],
+          's': 'r',
+          'w': 'measured',
+          'b': 'MiniMax',
+          'p': null,
+          'x': 1,
+          'd': '2026-10-01'
+        }
+      ]
+    },
+    {
+      'slug': 'minimax-mplan-explore',
+      'name': 'M Plan Explore',
+      'platform': 'MiniMax',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'codingplan',
+      'fee': 119,
+      'currency': '¥',
+      'feeCny': 119,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'MiniMax-M3.1-Flash',
+          't': '',
+          'u': 0.0223168115942029,
+          'q': [
+            1339.6,
+            2211,
+            5332.3,
+            6097.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
+        },
+        {
+          'm': 'MiniMax M3.1 Flash Preview',
+          't': '',
+          'u': 0.0249,
+          'q': [
+            null,
+            null,
+            4794.1,
+            null
+          ],
+          's': 'r',
+          'w': 'measured',
+          'b': 'MiniMax',
+          'p': null,
+          'x': 1,
+          'd': '2026-10-01'
+        }
+      ]
+    },
+    {
+      'slug': 'minimax-mplan-build',
+      'name': 'M Plan Build',
+      'platform': 'MiniMax',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'codingplan',
+      'fee': 469,
+      'currency': '¥',
+      'feeCny': 469,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'MiniMax-M3.1-Flash',
+          't': '',
+          'u': 0.0219886231884058,
+          'q': [
+            5358.6,
+            8843.8,
+            21329.2,
+            24389.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
+        },
+        {
+          'm': 'MiniMax M3.1 Flash Preview',
+          't': '',
+          'u': 0.0245,
+          'q': [
+            null,
+            null,
+            19176.4,
+            null
+          ],
+          's': 'r',
+          'w': 'measured',
+          'b': 'MiniMax',
+          'p': null,
+          'x': 1,
+          'd': '2026-10-01'
+        }
+      ]
+    },
+    {
+      'slug': 'minimax-mplan-scale',
+      'name': 'M Plan Scale',
+      'platform': 'MiniMax',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'codingplan',
+      'fee': 1299,
+      'currency': '¥',
+      'feeCny': 1299,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'MiniMax-M3.1-Flash',
+          't': '',
+          'u': 0.02214632411067194,
+          'q': [
+            14736.1,
+            24320.5,
+            58655.3,
+            67072.2
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
         }
       ]
     },
@@ -5755,452 +6174,92 @@ window.CODINGPLAN = {
       ]
     },
     {
-      'slug': 'zhipu-token-lite',
-      'name': '新Lite',
-      'platform': '智谱AI',
+      'slug': 'deepseek-official-api',
+      'name': '按量 API',
+      'platform': 'DeepSeek',
       'status': 'open',
-      'billing': 'subscription',
+      'billing': 'payg',
       'origin': 'codingplan',
-      'fee': 118,
+      'fee': null,
       'currency': '¥',
-      'feeCny': 118,
+      'feeCny': null,
       'dm': 1,
       'models': [
         {
-          'm': 'GLM-5.4',
-          't': '[峰]',
-          'u': 0.3978443750000001,
-          'q': [
-            84.8,
-            135.9,
-            296.6,
-            331.4
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        },
-        {
-          'm': 'GLM-5.4',
+          'm': 'DeepSeek-V4.1-Flash-1017',
           't': '[谷]',
-          'u': 0.19892218750000004,
-          'q': [
-            169.7,
-            271.8,
-            593.2,
-            662.9
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        },
-        {
-          'm': 'GLM-5.3',
-          't': '[谷]',
-          'u': 0.3053545000000001,
-          'q': [
-            113.2,
-            180.2,
-            386.4,
-            430.2
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        },
-        {
-          'm': 'GLM-5.3',
-          't': '[峰]',
-          'u': 0.6107090000000002,
-          'q': [
-            56.6,
-            90.1,
-            193.2,
-            215.1
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        },
-        {
-          'm': 'GLM-5.3-Flash',
-          't': '[谷]',
-          'u': 0.05042766875000001,
-          'q': [
-            678.8,
-            1083.8,
-            2340,
-            2608.8
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        },
-        {
-          'm': 'GLM-5.3-Flash',
-          't': '[峰]',
-          'u': 0.10085533750000002,
-          'q': [
-            339.4,
-            541.9,
-            1170,
-            1304.4
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        }
-      ]
-    },
-    {
-      'slug': 'zhipu-token-pro',
-      'name': '新Pro',
-      'platform': '智谱AI',
-      'status': 'open',
-      'billing': 'subscription',
-      'origin': 'codingplan',
-      'fee': 538,
-      'currency': '¥',
-      'feeCny': 538,
-      'dm': 1,
-      'models': [
-        {
-          'm': 'GLM-5.4',
-          't': '[峰]',
-          'u': 0.3023167708333334,
-          'q': [
-            509,
-            815.4,
-            1779.6,
-            1988.6
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        },
-        {
-          'm': 'GLM-5.4',
-          't': '[谷]',
-          'u': 0.1511583854166667,
-          'q': [
-            1018,
-            1630.8,
-            3559.2,
-            3977.2
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        },
-        {
-          'm': 'GLM-5.3',
-          't': '[谷]',
-          'u': 0.2320349166666667,
-          'q': [
-            678.9,
-            1081.5,
-            2318.6,
-            2581.1
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        },
-        {
-          'm': 'GLM-5.3',
-          't': '[峰]',
-          'u': 0.4640698333333334,
-          'q': [
-            339.5,
-            540.7,
-            1159.3,
-            1290.5
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        },
-        {
-          'm': 'GLM-5.3-Flash',
-          't': '[谷]',
-          'u': 0.038319330208333335,
-          'q': [
-            4073,
-            6502.5,
-            14039.9,
-            15652.7
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        },
-        {
-          'm': 'GLM-5.3-Flash',
-          't': '[峰]',
-          'u': 0.07663866041666667,
-          'q': [
-            2036.5,
-            3251.3,
-            7020,
-            7826.3
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        }
-      ]
-    },
-    {
-      'slug': 'zhipu-token-max',
-      'name': '新Max',
-      'platform': '智谱AI',
-      'status': 'open',
-      'billing': 'subscription',
-      'origin': 'codingplan',
-      'fee': 1078,
-      'currency': '¥',
-      'feeCny': 1078,
-      'dm': 1,
-      'models': [
-        {
-          'm': 'GLM-5.4',
-          't': '[峰]',
-          'u': 0.25961031250000005,
-          'q': [
-            1187.7,
-            1902.6,
-            4152.4,
-            4640.1
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        },
-        {
-          'm': 'GLM-5.4',
-          't': '[谷]',
-          'u': 0.12980515625000003,
-          'q': [
-            2375.3,
-            3805.3,
-            8304.8,
-            9280.1
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        },
-        {
-          'm': 'GLM-5.3',
-          't': '[谷]',
-          'u': 0.19925675000000007,
-          'q': [
-            1584.2,
-            2523.4,
-            5410.1,
-            6022.5
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        },
-        {
-          'm': 'GLM-5.3',
-          't': '[峰]',
-          'u': 0.39851350000000013,
-          'q': [
-            792.1,
-            1261.7,
-            2705.1,
-            3011.3
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        },
-        {
-          'm': 'GLM-5.3-Flash',
-          't': '[谷]',
-          'u': 0.032906190625000005,
-          'q': [
-            9503.6,
-            15172.6,
-            32759.8,
-            36522.9
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        },
-        {
-          'm': 'GLM-5.3-Flash',
-          't': '[峰]',
-          'u': 0.06581238125000001,
-          'q': [
-            4751.8,
-            7586.3,
-            16379.9,
-            18261.5
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': null
-        }
-      ]
-    },
-    {
-      'slug': 'minimax-mplan-go',
-      'name': 'M Plan Go',
-      'platform': 'MiniMax',
-      'status': 'open',
-      'billing': 'subscription',
-      'origin': 'codingplan',
-      'fee': 49,
-      'currency': '¥',
-      'feeCny': 49,
-      'dm': 1,
-      'models': [
-        {
-          'm': 'MiniMax-M3.1-Flash',
-          't': '',
-          'u': 0.027567826086956525,
-          'q': [
-            446.5,
-            737,
-            1777.4,
-            2032.5
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'MiniMax',
-          'p': null
-        },
-        {
-          'm': 'MiniMax M3.1 Flash Preview',
-          't': '',
-          'u': 0.0308,
+          'u': 0.08865500000000005,
           'q': [
             null,
             null,
-            1598,
+            null,
             null
           ],
-          's': 'r',
-          'w': 'measured',
-          'b': 'MiniMax',
-          'p': null,
-          'x': 1,
-          'd': '2026-10-01'
-        }
-      ]
-    },
-    {
-      'slug': 'minimax-mplan-explore',
-      'name': 'M Plan Explore',
-      'platform': 'MiniMax',
-      'status': 'open',
-      'billing': 'subscription',
-      'origin': 'codingplan',
-      'fee': 119,
-      'currency': '¥',
-      'feeCny': 119,
-      'dm': 1,
-      'models': [
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': [
+            1,
+            0.02,
+            4
+          ]
+        },
         {
-          'm': 'MiniMax-M3.1-Flash',
-          't': '',
-          'u': 0.0223168115942029,
+          'm': 'DeepSeek-V4.1-Flash-1017',
+          't': '[峰]',
+          'u': 0.1773100000000001,
           'q': [
-            1339.6,
-            2211,
-            5332.3,
-            6097.5
+            null,
+            null,
+            null,
+            null
           ],
           's': 'c',
           'w': null,
-          'b': 'MiniMax',
-          'p': null
+          'b': 'DeepSeek',
+          'p': [
+            2,
+            0.04,
+            8
+          ]
         },
         {
-          'm': 'MiniMax M3.1 Flash Preview',
-          't': '',
-          'u': 0.0249,
+          'm': 'DeepSeek-V4-Pro-0813',
+          't': '[谷]',
+          'u': 0.43316250000000023,
           'q': [
             null,
             null,
-            4794.1,
+            null,
             null
-          ],
-          's': 'r',
-          'w': 'measured',
-          'b': 'MiniMax',
-          'p': null,
-          'x': 1,
-          'd': '2026-10-01'
-        }
-      ]
-    },
-    {
-      'slug': 'minimax-mplan-build',
-      'name': 'M Plan Build',
-      'platform': 'MiniMax',
-      'status': 'open',
-      'billing': 'subscription',
-      'origin': 'codingplan',
-      'fee': 469,
-      'currency': '¥',
-      'feeCny': 469,
-      'dm': 1,
-      'models': [
-        {
-          'm': 'MiniMax-M3.1-Flash',
-          't': '',
-          'u': 0.0219886231884058,
-          'q': [
-            5358.6,
-            8843.8,
-            21329.2,
-            24389.9
           ],
           's': 'c',
           'w': null,
-          'b': 'MiniMax',
-          'p': null
+          'b': 'DeepSeek',
+          'p': [
+            4.5,
+            0.15,
+            13.5
+          ]
         },
         {
-          'm': 'MiniMax M3.1 Flash Preview',
-          't': '',
-          'u': 0.0245,
+          'm': 'DeepSeek-V4-Pro-0813',
+          't': '[峰]',
+          'u': 0.8663250000000005,
           'q': [
             null,
             null,
-            19176.4,
+            null,
             null
           ],
-          's': 'r',
-          'w': 'measured',
-          'b': 'MiniMax',
-          'p': null,
-          'x': 1,
-          'd': '2026-10-01'
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': [
+            9,
+            0.3,
+            27
+          ]
         }
       ]
     },
@@ -6895,6 +6954,44 @@ window.CODINGPLAN = {
             8.16
           ],
           'd': '2026-11-23'
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.46495000000000014,
+          'q': [
+            17.8,
+            33.2,
+            146.3,
+            209.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': [
+            5.44,
+            0.34,
+            21.08
+          ]
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 1.5296146666666672,
+          'q': [
+            10.4,
+            17.5,
+            44.5,
+            51.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': [
+            9.52,
+            1.768,
+            29.92
+          ]
         },
         {
           'm': 'MiMo V2.5',
@@ -7776,6 +7873,44 @@ window.CODINGPLAN = {
             0.0408,
             8.16
           ]
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.46495000000000014,
+          'q': [
+            71.4,
+            132.7,
+            585,
+            839.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': [
+            5.44,
+            0.34,
+            21.08
+          ]
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 1.5296146666666672,
+          'q': [
+            41.7,
+            69.9,
+            177.8,
+            206.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': [
+            9.52,
+            1.768,
+            29.92
+          ]
         }
       ]
     },
@@ -8454,6 +8589,44 @@ window.CODINGPLAN = {
             2.04,
             0.0408,
             8.16
+          ]
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.6974250000000004,
+          'q': [
+            23.8,
+            44.2,
+            195,
+            279.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': [
+            5.44,
+            0.34,
+            21.08
+          ]
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 2.2944220000000004,
+          'q': [
+            13.9,
+            23.3,
+            59.3,
+            68.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': [
+            9.52,
+            1.768,
+            29.92
           ]
         }
       ]
@@ -10344,20 +10517,20 @@ window.CODINGPLAN = {
         {
           'm': 'Gemini 4 Carbon',
           't': '',
-          'u': 0.20731753937500005,
+          'u': 0.4146350787500001,
           'q': [
-            75.5,
-            141.4,
-            655.7,
-            969.1
+            37.8,
+            70.7,
+            327.8,
+            484.5
           ],
           's': 'c',
           'w': null,
           'b': 'Gemini',
           'p': [
-            13.6,
-            0.68,
-            68
+            27.2,
+            1.36,
+            136
           ]
         },
         {
@@ -10491,20 +10664,20 @@ window.CODINGPLAN = {
         {
           'm': 'Gemini 4 Carbon',
           't': '',
-          'u': 0.20740050787500006,
+          'u': 0.4148010157500001,
           'q': [
-            377.7,
-            706.8,
-            3278.4,
-            4845.4
+            188.8,
+            353.4,
+            1639.2,
+            2422.7
           ],
           's': 'c',
           'w': null,
           'b': 'Gemini',
           'p': [
-            13.6,
-            0.68,
-            68
+            27.2,
+            1.36,
+            136
           ]
         },
         {
@@ -10638,20 +10811,20 @@ window.CODINGPLAN = {
         {
           'm': 'Gemini 4 Carbon',
           't': '',
-          'u': 0.10370543946875004,
+          'u': 0.20741087893750007,
           'q': [
-            1510.6,
-            2827.2,
-            13113.4,
-            19381.5
+            755.3,
+            1413.6,
+            6556.7,
+            9690.7
           ],
           's': 'c',
           'w': null,
           'b': 'Gemini',
           'p': [
-            13.6,
-            0.68,
-            68
+            27.2,
+            1.36,
+            136
           ]
         },
         {
@@ -12110,6 +12283,101 @@ window.CODINGPLAN = {
             0.51,
             0.102,
             2.04
+          ]
+        },
+        {
+          'm': 'Ergo 1.0',
+          't': '',
+          'u': 0.10552183333333337,
+          'q': [
+            5.6,
+            10.9,
+            64.4,
+            114.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Ergo',
+          'p': [
+            6.8,
+            0.204,
+            20.4
+          ]
+        },
+        {
+          'm': 'Inkling 2 Small',
+          't': '',
+          'u': 0.054720166666666674,
+          'q': [
+            19.2,
+            34.7,
+            124.3,
+            161.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Inkling',
+          'p': [
+            2.04,
+            0.204,
+            6.8
+          ]
+        },
+        {
+          'm': 'SubQ Savant 1.4',
+          't': '',
+          'u': 0.019184500000000004,
+          'q': [
+            57.3,
+            102.6,
+            354.5,
+            453.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'SubQ',
+          'p': [
+            0.68,
+            0.068,
+            3.4
+          ]
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.11623750000000004,
+          'q': [
+            7.1,
+            13.3,
+            58.5,
+            83.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': [
+            5.44,
+            0.34,
+            21.08
+          ]
+        },
+        {
+          'm': 'Qwen-3.8-Flash',
+          't': '',
+          'u': 0.02882520000000001,
+          'q': [
+            36.1,
+            65.2,
+            235.9,
+            307.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': '通义千问',
+          'p': [
+            1.088,
+            0.1088,
+            3.196
           ]
         }
       ]
@@ -13832,6 +14100,120 @@ window.CODINGPLAN = {
             18.36
           ],
           'd': '2026-12-01'
+        },
+        {
+          'm': 'Ergo 1.0',
+          't': '',
+          'u': 0.31656550000000017,
+          'q': [
+            18.8,
+            36.2,
+            214.8,
+            382.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Ergo',
+          'p': [
+            6.8,
+            0.204,
+            20.4
+          ]
+        },
+        {
+          'm': 'Inkling 2 Small',
+          't': '',
+          'u': 0.16416050000000001,
+          'q': [
+            64.1,
+            115.5,
+            414.2,
+            537.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Inkling',
+          'p': [
+            2.04,
+            0.204,
+            6.8
+          ]
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 1.5296146666666672,
+          'q': [
+            10.4,
+            17.5,
+            44.5,
+            51.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': [
+            9.52,
+            1.768,
+            29.92
+          ]
+        },
+        {
+          'm': 'SubQ Savant 1.4',
+          't': '',
+          'u': 0.07673800000000001,
+          'q': [
+            143.3,
+            256.5,
+            886.1,
+            1133.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'SubQ',
+          'p': [
+            0.68,
+            0.068,
+            3.4
+          ]
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.3487125000000002,
+          'q': [
+            23.8,
+            44.2,
+            195,
+            279.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': [
+            5.44,
+            0.34,
+            21.08
+          ]
+        },
+        {
+          'm': 'Qwen-3.8-Flash',
+          't': '',
+          'u': 0.08647560000000001,
+          'q': [
+            120.5,
+            217.3,
+            786.3,
+            1024.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': '通义千问',
+          'p': [
+            1.088,
+            0.1088,
+            3.196
+          ]
         },
         {
           'm': 'Qwen3.8 27B',
@@ -16295,6 +16677,120 @@ window.CODINGPLAN = {
             0.68,
             18.36
           ]
+        },
+        {
+          'm': 'Ergo 1.0',
+          't': '',
+          'u': 0.42208733333333354,
+          'q': [
+            28.2,
+            54.3,
+            322.2,
+            573.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Ergo',
+          'p': [
+            6.8,
+            0.204,
+            20.4
+          ]
+        },
+        {
+          'm': 'Inkling 2 Small',
+          't': '',
+          'u': 0.2188806666666667,
+          'q': [
+            96.2,
+            173.3,
+            621.3,
+            806.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Inkling',
+          'p': [
+            2.04,
+            0.204,
+            6.8
+          ]
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 1.8355376000000003,
+          'q': [
+            17.4,
+            29.1,
+            74.1,
+            85.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': [
+            9.52,
+            1.768,
+            29.92
+          ]
+        },
+        {
+          'm': 'SubQ Savant 1.4',
+          't': '',
+          'u': 0.09208560000000002,
+          'q': [
+            238.9,
+            427.5,
+            1476.9,
+            1889
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'SubQ',
+          'p': [
+            0.68,
+            0.068,
+            3.4
+          ]
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.46495000000000014,
+          'q': [
+            35.7,
+            66.3,
+            292.5,
+            419.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': [
+            5.44,
+            0.34,
+            21.08
+          ]
+        },
+        {
+          'm': 'Qwen-3.8-Flash',
+          't': '',
+          'u': 0.11530080000000004,
+          'q': [
+            180.7,
+            326,
+            1179.5,
+            1537.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': '通义千问',
+          'p': [
+            1.088,
+            0.1088,
+            3.196
+          ]
         }
       ]
     },
@@ -18626,6 +19122,120 @@ window.CODINGPLAN = {
             6.8,
             0.68,
             18.36
+          ]
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 1.529614666666667,
+          'q': [
+            104.3,
+            174.7,
+            444.6,
+            515.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': [
+            9.52,
+            1.768,
+            29.92
+          ]
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.46495000000000014,
+          'q': [
+            178.4,
+            331.7,
+            1462.5,
+            2098.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': [
+            5.44,
+            0.34,
+            21.08
+          ]
+        },
+        {
+          'm': 'Qwen-3.8-Flash',
+          't': '',
+          'u': 0.11530080000000001,
+          'q': [
+            903.5,
+            1630,
+            5897.6,
+            7686.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': '通义千问',
+          'p': [
+            1.088,
+            0.1088,
+            3.196
+          ]
+        },
+        {
+          'm': 'Ergo 1.0',
+          't': '',
+          'u': 0.42208733333333354,
+          'q': [
+            141.2,
+            271.6,
+            1611,
+            2868.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Ergo',
+          'p': [
+            6.8,
+            0.204,
+            20.4
+          ]
+        },
+        {
+          'm': 'SubQ Savant 1.4',
+          't': '',
+          'u': 0.07673800000000001,
+          'q': [
+            1433.4,
+            2565.1,
+            8861.3,
+            11334.2
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'SubQ',
+          'p': [
+            0.68,
+            0.068,
+            3.4
+          ]
+        },
+        {
+          'm': 'Inkling 2 Small',
+          't': '',
+          'u': 0.2188806666666667,
+          'q': [
+            481.1,
+            866.6,
+            3106.7,
+            4033.6
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Inkling',
+          'p': [
+            2.04,
+            0.204,
+            6.8
           ]
         }
       ]
@@ -20959,6 +21569,120 @@ window.CODINGPLAN = {
             0.68,
             18.36
           ]
+        },
+        {
+          'm': 'Qwen-3.8-Flash',
+          't': '',
+          'u': 0.11530080000000001,
+          'q': [
+            1807.1,
+            3260,
+            11795.2,
+            15372.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': '通义千问',
+          'p': [
+            1.088,
+            0.1088,
+            3.196
+          ]
+        },
+        {
+          'm': 'Ergo 1.0',
+          't': '',
+          'u': 0.42208733333333354,
+          'q': [
+            282.3,
+            543.2,
+            3222.1,
+            5737.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Ergo',
+          'p': [
+            6.8,
+            0.204,
+            20.4
+          ]
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.46495000000000014,
+          'q': [
+            356.8,
+            663.4,
+            2925,
+            4196.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': [
+            5.44,
+            0.34,
+            21.08
+          ]
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 1.529614666666667,
+          'q': [
+            208.6,
+            349.3,
+            889.1,
+            1030.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': [
+            9.52,
+            1.768,
+            29.92
+          ]
+        },
+        {
+          'm': 'Inkling 2 Small',
+          't': '',
+          'u': 0.2188806666666667,
+          'q': [
+            962.2,
+            1733.1,
+            6213.4,
+            8067.2
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Inkling',
+          'p': [
+            2.04,
+            0.204,
+            6.8
+          ]
+        },
+        {
+          'm': 'SubQ Savant 1.4',
+          't': '',
+          'u': 0.07673800000000001,
+          'q': [
+            2866.9,
+            5130.2,
+            17722.6,
+            22668.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'SubQ',
+          'p': [
+            0.68,
+            0.068,
+            3.4
+          ]
         }
       ]
     },
@@ -22943,6 +23667,44 @@ window.CODINGPLAN = {
           ]
         },
         {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 0.7648073333333336,
+          'q': [
+            41.7,
+            69.9,
+            177.8,
+            206.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': [
+            9.52,
+            1.768,
+            29.92
+          ]
+        },
+        {
+          'm': 'Ergo 1.0',
+          't': '',
+          'u': 0.23214803333333345,
+          'q': [
+            51.3,
+            98.8,
+            585.8,
+            1043.2
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Ergo',
+          'p': [
+            7.48,
+            0.2244,
+            22.44
+          ]
+        },
+        {
           'm': 'DeepSeek V4 Flash',
           't': '',
           'u': 0.045,
@@ -23554,6 +24316,44 @@ window.CODINGPLAN = {
           ]
         },
         {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 0.7648073333333335,
+          'q': [
+            208.6,
+            349.3,
+            889.1,
+            1030.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': [
+            9.52,
+            1.768,
+            29.92
+          ]
+        },
+        {
+          'm': 'Ergo 1.0',
+          't': '',
+          'u': 0.23214803333333345,
+          'q': [
+            256.7,
+            493.8,
+            2929.2,
+            5215.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Ergo',
+          'p': [
+            7.48,
+            0.2244,
+            22.44
+          ]
+        },
+        {
           'm': 'DeepSeek V4 Flash',
           't': '',
           'u': 0.045,
@@ -23629,6 +24429,533 @@ window.CODINGPLAN = {
             8.16
           ],
           'd': '2026-09-06'
+        }
+      ]
+    },
+    {
+      'slug': 'ollama-team',
+      'name': 'Team',
+      'platform': 'Ollama',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'codingplan',
+      'fee': 500,
+      'currency': '$',
+      'feeCny': 3400,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'DeepSeek-V4.1-Flash-1017',
+          't': '[峰]',
+          'u': 0.09042810000000005,
+          'q': [
+            3111.6,
+            6015.8,
+            37598.9,
+            70498
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': [
+            2.04,
+            0.0408,
+            8.16
+          ]
+        },
+        {
+          'm': 'DeepSeek-V4.1-Flash-1017',
+          't': '[谷]',
+          'u': 0.045214050000000026,
+          'q': [
+            6223.3,
+            12031.7,
+            75197.9,
+            140996
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': [
+            1.02,
+            0.0204,
+            4.08
+          ]
+        },
+        {
+          'm': 'DeepSeek-V4-Pro-0813',
+          't': '[峰]',
+          'u': 0.4320074000000001,
+          'q': [
+            714.3,
+            1369.8,
+            7870.2,
+            13612
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': [
+            8.976,
+            0.2992,
+            26.928
+          ]
+        },
+        {
+          'm': 'DeepSeek-V4-Pro-0813',
+          't': '[谷]',
+          'u': 0.21600370000000005,
+          'q': [
+            1428.6,
+            2739.6,
+            15740.5,
+            27224.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': [
+            4.488,
+            0.1496,
+            13.464
+          ]
+        },
+        {
+          'm': 'Gemma-4-31B',
+          't': '',
+          'u': 0.1911735,
+          'q': [
+            7023.3,
+            10305.3,
+            17784.9,
+            19011.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Gemma',
+          'p': [
+            0.952,
+            0.34,
+            2.72
+          ]
+        },
+        {
+          'm': 'GLM-5.3',
+          't': '',
+          'u': 1.1472110000000002,
+          'q': [
+            695.4,
+            1164.4,
+            2963.7,
+            3435.6
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': [
+            9.52,
+            1.768,
+            29.92
+          ]
+        },
+        {
+          'm': 'GLM-5.3-Flash',
+          't': '',
+          'u': 0.13028800000000001,
+          'q': [
+            6491.8,
+            10737.1,
+            26096,
+            29897.6
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': [
+            1.02,
+            0.204,
+            3.4
+          ]
+        },
+        {
+          'm': 'GLM-5.2',
+          't': '',
+          'u': 1.1472110000000002,
+          'q': [
+            695.4,
+            1164.4,
+            2963.7,
+            3435.6
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': [
+            9.52,
+            1.768,
+            29.92
+          ]
+        },
+        {
+          'm': 'GPT-OSS-120B',
+          't': '',
+          'u': 0.08056640000000001,
+          'q': [
+            6389.1,
+            11545.9,
+            42201.2,
+            55237.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            1.02,
+            0.0952,
+            4.08
+          ]
+        },
+        {
+          'm': 'GPT-OSS-20B',
+          't': '',
+          'u': 0.12942525000000002,
+          'q': [
+            13993.4,
+            18557.9,
+            26270,
+            27277.6
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            0.476,
+            0.238,
+            2.04
+          ]
+        },
+        {
+          'm': 'Kimi-K3.1-Pro',
+          't': '',
+          'u': 1.1510700000000003,
+          'q': [
+            477.8,
+            855,
+            2953.8,
+            3778.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': [
+            13.6,
+            1.36,
+            68
+          ]
+        },
+        {
+          'm': 'Kimi-K3',
+          't': '',
+          'u': 1.7266050000000002,
+          'q': [
+            318.5,
+            570,
+            1969.2,
+            2518.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': [
+            20.4,
+            2.04,
+            102
+          ]
+        },
+        {
+          'm': 'Kimi-K2.7-Code',
+          't': '',
+          'u': 0.8393240000000001,
+          'q': [
+            1020.9,
+            1683.7,
+            4050.9,
+            4629.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': [
+            6.46,
+            1.292,
+            27.2
+          ]
+        },
+        {
+          'm': 'Kimi-K2.6',
+          't': '',
+          'u': 0.7429085000000002,
+          'q': [
+            1018.2,
+            1723.5,
+            4576.6,
+            5366.2
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': [
+            6.46,
+            1.088,
+            27.2
+          ]
+        },
+        {
+          'm': 'MiniMax-M3',
+          't': '',
+          'u': 0.527952,
+          'q': [
+            1617.9,
+            2670.2,
+            6440,
+            7364.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': [
+            4.08,
+            0.816,
+            16.32
+          ]
+        },
+        {
+          'm': 'Mistral-Large-4',
+          't': '',
+          'u': 0.3790745000000001,
+          'q': [
+            1376.5,
+            2482.6,
+            8969.2,
+            11682.6
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Mistral AI',
+          'p': [
+            4.76,
+            0.476,
+            14.28
+          ]
+        },
+        {
+          'm': 'Nemotron-3-Super',
+          't': '',
+          'u': 0.060945,
+          'q': [
+            55788,
+            55788,
+            55788,
+            55788
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'NVIDIA',
+          'p': [
+            0.102,
+            0.102,
+            4.08
+          ]
+        },
+        {
+          'm': 'Nemotron-3-Ultra',
+          't': '',
+          'u': 0.3893,
+          'q': [
+            8733.6,
+            8733.6,
+            8733.6,
+            8733.6
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'NVIDIA',
+          'p': [
+            0.68,
+            0.68,
+            20.4
+          ]
+        },
+        {
+          'm': 'Muse Spark Open',
+          't': '',
+          'u': 0.765765,
+          'q': [
+            772.2,
+            1366.2,
+            4440,
+            5550
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Muse',
+          'p': [
+            8.5,
+            1.02,
+            28.9
+          ]
+        },
+        {
+          'm': 'MiniMax-M3.1-Flash',
+          't': '',
+          'u': 0.08378025,
+          'q': [
+            6397.2,
+            11492.3,
+            40582.4,
+            52364.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': [
+            1.02,
+            0.102,
+            4.08
+          ]
+        },
+        {
+          'm': 'MiMo-V2.6-Flash-RL',
+          't': '',
+          'u': 0.03743978000000002,
+          'q': [
+            6686.7,
+            13048.8,
+            90812.5,
+            193107
+          ],
+          's': 'c',
+          'w': null,
+          'b': '小米 MiMo',
+          'p': [
+            0.952,
+            0.019,
+            1.904
+          ]
+        },
+        {
+          'm': 'MiMo-V2.6-Pro-RL',
+          't': '',
+          'u': 0.09994011000000007,
+          'q': [
+            2128,
+            4200.4,
+            34020.4,
+            92208.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': '小米 MiMo',
+          'p': [
+            2.958,
+            0.0245,
+            5.916
+          ]
+        },
+        {
+          'm': 'Inkling 2 Small',
+          't': '',
+          'u': 0.16416050000000004,
+          'q': [
+            3207.4,
+            5777.1,
+            20711.4,
+            26890.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Inkling',
+          'p': [
+            2.04,
+            0.204,
+            6.8
+          ]
+        },
+        {
+          'm': 'Beam 1.0',
+          't': '',
+          'u': 0.07615150000000002,
+          'q': [
+            7728.4,
+            13683.7,
+            44647.8,
+            55889.6
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Beam',
+          'p': [
+            0.85,
+            0.102,
+            2.72
+          ]
+        },
+        {
+          'm': 'Hy4',
+          't': '',
+          'u': 0.3185698000000002,
+          'q': [
+            1139.5,
+            2150.5,
+            10672.7,
+            16476.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': '腾讯混元',
+          'p': [
+            5.6712,
+            0.2856,
+            17.0068
+          ]
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 1.1472110000000002,
+          'q': [
+            695.4,
+            1164.4,
+            2963.7,
+            3435.6
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': [
+            9.52,
+            1.768,
+            29.92
+          ]
+        },
+        {
+          'm': 'Ergo 1.0',
+          't': '',
+          'u': 0.3482220500000002,
+          'q': [
+            855.5,
+            1645.9,
+            9763.9,
+            17386.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Ergo',
+          'p': [
+            7.48,
+            0.2244,
+            22.44
+          ]
         }
       ]
     },
@@ -23942,6 +25269,21 @@ window.CODINGPLAN = {
           's': 'c',
           'w': null,
           'b': '通义千问',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 0.47355749999999996,
+          'q': [
+            24.4,
+            38.8,
+            82.4,
+            91.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
           'p': null
         }
       ]
@@ -24257,6 +25599,21 @@ window.CODINGPLAN = {
           'w': null,
           'b': '通义千问',
           'p': null
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 0.4263366666666667,
+          'q': [
+            54.9,
+            87.2,
+            185.3,
+            205.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
         }
       ]
     },
@@ -24571,6 +25928,21 @@ window.CODINGPLAN = {
           'w': null,
           'b': '通义千问',
           'p': null
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 0.421951875,
+          'q': [
+            97.6,
+            155,
+            329.4,
+            366
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
         }
       ]
     },
@@ -24884,6 +26256,21 @@ window.CODINGPLAN = {
           's': 'c',
           'w': null,
           'b': '通义千问',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 0.378846,
+          'q': [
+            244,
+            387.6,
+            823.6,
+            915.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
           'p': null
         }
       ]
@@ -25971,12 +27358,12 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4',
           't': '',
-          'u': 0.6720750000000002,
+          'u': 0.3360375000000001,
           'q': [
-            6.2,
-            11.7,
-            58,
-            89.8
+            12.4,
+            23.3,
+            116.1,
+            179.5
           ],
           's': 'c',
           'w': null,
@@ -26016,12 +27403,12 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4.1-Flash-1017',
           't': '[标准路由] [谷]',
-          'u': 0.08865500000000005,
+          'u': 0.02659650000000001,
           'q': [
-            36.4,
-            70.4,
-            439.9,
-            824.8
+            121.4,
+            234.6,
+            1466.4,
+            2749.4
           ],
           's': 'c',
           'w': null,
@@ -26031,12 +27418,12 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4.1-Flash-1017',
           't': '[标准路由] [峰]',
-          'u': 0.1773100000000001,
+          'u': 0.05319300000000002,
           'q': [
-            18.2,
-            35.2,
-            220,
-            412.4
+            60.7,
+            117.3,
+            733.2,
+            1374.7
           ],
           's': 'c',
           'w': null,
@@ -26076,12 +27463,12 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4-Pro-0813',
           't': '[标准路由] [谷]',
-          'u': 0.4331625000000002,
+          'u': 0.30321375000000017,
           'q': [
-            8.2,
-            15.7,
-            90,
-            155.7
+            11.7,
+            22.4,
+            128.6,
+            222.5
           ],
           's': 'c',
           'w': null,
@@ -26091,12 +27478,12 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4-Pro-0813',
           't': '[标准路由] [峰]',
-          'u': 0.8663250000000003,
+          'u': 0.30321375000000017,
           'q': [
-            4.1,
-            7.8,
-            45,
-            77.9
+            11.7,
+            22.4,
+            128.6,
+            222.5
           ],
           's': 'c',
           'w': null,
@@ -26166,12 +27553,12 @@ window.CODINGPLAN = {
         {
           'm': 'GLM-5.3',
           't': '',
-          'u': 2.4284999999999997,
+          'u': 0.9714,
           'q': [
-            4.8,
-            7.6,
-            16.1,
-            17.8
+            11.9,
+            18.9,
+            40.1,
+            44.6
           ],
           's': 'c',
           'w': null,
@@ -26181,12 +27568,12 @@ window.CODINGPLAN = {
         {
           'm': 'GLM-5.3-Flash',
           't': '',
-          'u': 0.2712075,
+          'u': 0.17628487500000004,
           'q': [
-            47.7,
-            73.5,
-            143.8,
-            157.1
+            73.3,
+            113.1,
+            221.2,
+            241.8
           ],
           's': 'c',
           'w': null,
@@ -26196,12 +27583,12 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K2.7-Code',
           't': '',
-          'u': 1.6872000000000003,
+          'u': 1.3497600000000005,
           'q': [
-            5.8,
-            9.6,
-            23.1,
-            26.4
+            7.3,
+            12,
+            28.9,
+            33
           ],
           's': 'c',
           'w': null,
@@ -26211,12 +27598,12 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3',
           't': '',
-          'u': 3.385500000000001,
+          'u': 2.0313000000000003,
           'q': [
-            1.9,
-            3.3,
-            11.5,
-            14.7
+            3.1,
+            5.6,
+            19.2,
+            24.6
           ],
           's': 'c',
           'w': null,
@@ -26256,12 +27643,12 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4-Flash',
           't': '',
-          'u': 0.053780000000000015,
+          'u': 0.04732640000000002,
           'q': [
-            73.6,
-            139.6,
-            725.2,
-            1156.2
+            83.6,
+            158.7,
+            824.1,
+            1313.9
           ],
           's': 'c',
           'w': null,
@@ -26271,12 +27658,12 @@ window.CODINGPLAN = {
         {
           'm': 'GLM-5.4',
           't': '',
-          'u': 2.4284999999999997,
+          'u': 1.9428,
           'q': [
-            4.8,
-            7.6,
-            16.1,
-            17.8
+            5.9,
+            9.4,
+            20.1,
+            22.3
           ],
           's': 'c',
           'w': null,
@@ -26286,12 +27673,12 @@ window.CODINGPLAN = {
         {
           'm': 'MiniMax-M3.1-Flash',
           't': '',
-          'u': 0.164275,
+          'u': 0.14784750000000005,
           'q': [
-            37.4,
-            67.2,
-            237.4,
-            306.3
+            41.6,
+            74.7,
+            263.8,
+            340.4
           ],
           's': 'c',
           'w': null,
@@ -26301,16 +27688,46 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3.1-Pro',
           't': '',
-          'u': 1.9940175000000004,
+          'u': 1.4401237500000006,
           'q': [
-            3.2,
-            5.7,
-            19.6,
-            25
+            4.4,
+            7.9,
+            27.1,
+            34.6
           ],
           's': 'c',
           'w': null,
           'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.6323250000000002,
+          'q': [
+            7.4,
+            13.8,
+            61.7,
+            89.2
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
+        },
+        {
+          'm': 'Step 5',
+          't': '',
+          'u': 0.61045875,
+          'q': [
+            9.8,
+            17.6,
+            63.9,
+            83.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': '阶跃星辰',
           'p': null
         }
       ]
@@ -26330,12 +27747,12 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4',
           't': '',
-          'u': 0.6720750000000002,
+          'u': 0.3360375000000001,
           'q': [
-            15.7,
-            29.6,
-            147.3,
-            227.8
+            31.4,
+            59.2,
+            294.6,
+            455.7
           ],
           's': 'c',
           'w': null,
@@ -26375,12 +27792,12 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4.1-Flash-1017',
           't': '[标准路由] [谷]',
-          'u': 0.08865500000000005,
+          'u': 0.02659650000000001,
           'q': [
-            92.4,
-            178.7,
-            1116.7,
-            2093.8
+            308.1,
+            595.6,
+            3722.3,
+            6979.3
           ],
           's': 'c',
           'w': null,
@@ -26390,12 +27807,12 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4.1-Flash-1017',
           't': '[标准路由] [峰]',
-          'u': 0.1773100000000001,
+          'u': 0.05319300000000002,
           'q': [
-            46.2,
-            89.3,
-            558.3,
-            1046.9
+            154,
+            297.8,
+            1861.1,
+            3489.7
           ],
           's': 'c',
           'w': null,
@@ -26435,12 +27852,12 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4-Pro-0813',
           't': '[标准路由] [谷]',
-          'u': 0.4331625000000002,
+          'u': 0.30321375000000017,
           'q': [
-            20.7,
-            39.8,
-            228.6,
-            395.3
+            29.6,
+            56.8,
+            326.5,
+            564.7
           ],
           's': 'c',
           'w': null,
@@ -26450,12 +27867,12 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4-Pro-0813',
           't': '[标准路由] [峰]',
-          'u': 0.8663250000000003,
+          'u': 0.30321375000000017,
           'q': [
-            10.4,
-            19.9,
-            114.3,
-            197.6
+            29.6,
+            56.8,
+            326.5,
+            564.7
           ],
           's': 'c',
           'w': null,
@@ -26525,12 +27942,12 @@ window.CODINGPLAN = {
         {
           'm': 'GLM-5.3',
           't': '',
-          'u': 2.4284999999999997,
+          'u': 0.9714,
           'q': [
-            12.1,
-            19.2,
-            40.8,
-            45.3
+            30.2,
+            48,
+            101.9,
+            113.2
           ],
           's': 'c',
           'w': null,
@@ -26540,12 +27957,12 @@ window.CODINGPLAN = {
         {
           'm': 'GLM-5.3-Flash',
           't': '',
-          'u': 0.27120750000000005,
+          'u': 0.17628487500000006,
           'q': [
-            121,
-            186.7,
-            365,
-            398.9
+            186.2,
+            287.2,
+            561.6,
+            613.7
           ],
           's': 'c',
           'w': null,
@@ -26555,12 +27972,12 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K2.7-Code',
           't': '',
-          'u': 1.6872000000000003,
+          'u': 1.3497600000000005,
           'q': [
-            14.8,
-            24.4,
-            58.7,
-            67.1
+            18.5,
+            30.5,
+            73.3,
+            83.8
           ],
           's': 'c',
           'w': null,
@@ -26570,12 +27987,12 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3',
           't': '',
-          'u': 3.385500000000001,
+          'u': 2.0313000000000003,
           'q': [
-            4.7,
-            8.5,
-            29.2,
-            37.4
+            7.9,
+            14.1,
+            48.7,
+            62.3
           ],
           's': 'c',
           'w': null,
@@ -26615,12 +28032,12 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4-Flash',
           't': '',
-          'u': 0.053780000000000015,
+          'u': 0.047326400000000025,
           'q': [
-            186.8,
-            354.4,
-            1840.8,
-            2935.1
+            212.3,
+            402.7,
+            2091.9,
+            3335.3
           ],
           's': 'c',
           'w': null,
@@ -26630,12 +28047,12 @@ window.CODINGPLAN = {
         {
           'm': 'GLM-5.4',
           't': '',
-          'u': 2.4284999999999997,
+          'u': 1.9428,
           'q': [
-            12.1,
-            19.2,
-            40.8,
-            45.3
+            15.1,
+            24,
+            51,
+            56.6
           ],
           's': 'c',
           'w': null,
@@ -26645,12 +28062,12 @@ window.CODINGPLAN = {
         {
           'm': 'MiniMax-M3.1-Flash',
           't': '',
-          'u': 0.164275,
+          'u': 0.14784750000000002,
           'q': [
-            95,
-            170.7,
-            602.6,
-            777.6
+            105.6,
+            189.6,
+            669.6,
+            864
           ],
           's': 'c',
           'w': null,
@@ -26660,16 +28077,46 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3.1-Pro',
           't': '',
-          'u': 1.9940175000000004,
+          'u': 1.4401237500000004,
           'q': [
-            8.1,
-            14.4,
-            49.6,
-            63.4
+            11.2,
+            20,
+            68.7,
+            87.8
           ],
           's': 'c',
           'w': null,
           'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.6323250000000001,
+          'q': [
+            18.8,
+            35,
+            156.6,
+            226.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
+        },
+        {
+          'm': 'Step 5',
+          't': '',
+          'u': 0.61045875,
+          'q': [
+            24.8,
+            44.7,
+            162.2,
+            211.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': '阶跃星辰',
           'p': null
         }
       ]
@@ -26689,12 +28136,12 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4',
           't': '',
-          'u': 0.6720750000000002,
+          'u': 0.3360375000000001,
           'q': [
-            47.4,
-            89.4,
-            444.9,
-            688.1
+            94.7,
+            178.8,
+            889.8,
+            1376.3
           ],
           's': 'c',
           'w': null,
@@ -26734,12 +28181,12 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4.1-Flash-1017',
           't': '[标准路由] [谷]',
-          'u': 0.08865500000000004,
+          'u': 0.026596500000000012,
           'q': [
-            279.1,
-            539.6,
-            3372.6,
-            6323.7
+            930.4,
+            1798.7,
+            11242.1,
+            21078.9
           ],
           's': 'c',
           'w': null,
@@ -26749,12 +28196,12 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4.1-Flash-1017',
           't': '[标准路由] [峰]',
-          'u': 0.17731000000000008,
+          'u': 0.053193000000000025,
           'q': [
-            139.6,
-            269.8,
-            1686.3,
-            3161.8
+            465.2,
+            899.4,
+            5621,
+            10539.5
           ],
           's': 'c',
           'w': null,
@@ -26794,12 +28241,12 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4-Pro-0813',
           't': '[标准路由] [谷]',
-          'u': 0.43316250000000023,
+          'u': 0.30321375000000017,
           'q': [
-            62.6,
-            120.1,
-            690.3,
-            1193.9
+            89.5,
+            171.6,
+            986.1,
+            1705.5
           ],
           's': 'c',
           'w': null,
@@ -26809,12 +28256,12 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4-Pro-0813',
           't': '[标准路由] [峰]',
-          'u': 0.8663250000000005,
+          'u': 0.30321375000000017,
           'q': [
-            31.3,
-            60.1,
-            345.1,
-            596.9
+            89.5,
+            171.6,
+            986.1,
+            1705.5
           ],
           's': 'c',
           'w': null,
@@ -26884,12 +28331,12 @@ window.CODINGPLAN = {
         {
           'm': 'GLM-5.3',
           't': '',
-          'u': 2.4285,
+          'u': 0.9714000000000002,
           'q': [
-            36.5,
-            57.9,
-            123.1,
-            136.8
+            91.2,
+            144.8,
+            307.8,
+            342
           ],
           's': 'c',
           'w': null,
@@ -26899,12 +28346,12 @@ window.CODINGPLAN = {
         {
           'm': 'GLM-5.3-Flash',
           't': '',
-          'u': 0.27120750000000005,
+          'u': 0.17628487500000004,
           'q': [
-            365.5,
-            563.8,
-            1102.5,
-            1204.8
+            562.2,
+            867.4,
+            1696.1,
+            1853.5
           ],
           's': 'c',
           'w': null,
@@ -26914,12 +28361,12 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K2.7-Code',
           't': '',
-          'u': 1.6872000000000005,
+          'u': 1.3497600000000005,
           'q': [
-            44.6,
-            73.6,
-            177.2,
-            202.6
+            55.8,
+            92,
+            221.5,
+            253.2
           ],
           's': 'c',
           'w': null,
@@ -26929,12 +28376,12 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3',
           't': '',
-          'u': 3.385500000000001,
+          'u': 2.0313000000000003,
           'q': [
-            14.3,
-            25.6,
-            88.3,
-            113
+            23.8,
+            42.6,
+            147.2,
+            188.3
           ],
           's': 'c',
           'w': null,
@@ -26974,12 +28421,12 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4-Flash',
           't': '',
-          'u': 0.05378000000000002,
+          'u': 0.04732640000000002,
           'q': [
-            564.2,
-            1070.4,
-            5559.7,
-            8864.5
+            641.1,
+            1216.3,
+            6317.8,
+            10073.3
           ],
           's': 'c',
           'w': null,
@@ -26989,12 +28436,12 @@ window.CODINGPLAN = {
         {
           'm': 'GLM-5.4',
           't': '',
-          'u': 2.4285,
+          'u': 1.9428000000000003,
           'q': [
-            36.5,
-            57.9,
-            123.1,
-            136.8
+            45.6,
+            72.4,
+            153.9,
+            171
           ],
           's': 'c',
           'w': null,
@@ -27004,12 +28451,12 @@ window.CODINGPLAN = {
         {
           'm': 'MiniMax-M3.1-Flash',
           't': '',
-          'u': 0.164275,
+          'u': 0.14784750000000002,
           'q': [
-            286.9,
-            515.4,
-            1820.1,
-            2348.5
+            318.8,
+            572.7,
+            2022.4,
+            2609.5
           ],
           's': 'c',
           'w': null,
@@ -27019,16 +28466,46 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3.1-Pro',
           't': '',
-          'u': 1.9940175000000002,
+          'u': 1.4401237500000006,
           'q': [
-            24.4,
-            43.6,
-            149.9,
-            191.4
+            33.8,
+            60.4,
+            207.6,
+            265
           ],
           's': 'c',
           'w': null,
           'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.6323250000000001,
+          'q': [
+            56.8,
+            105.9,
+            472.9,
+            683.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
+        },
+        {
+          'm': 'Step 5',
+          't': '',
+          'u': 0.6104587500000002,
+          'q': [
+            74.9,
+            135.1,
+            489.8,
+            638.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': '阶跃星辰',
           'p': null
         }
       ]
@@ -27048,12 +28525,12 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4',
           't': '',
-          'u': 0.6720750000000002,
+          'u': 0.3360375000000001,
           'q': [
-            94.9,
-            179.1,
-            891.3,
-            1378.6
+            189.7,
+            358.2,
+            1782.5,
+            2757.2
           ],
           's': 'c',
           'w': null,
@@ -27093,12 +28570,12 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4.1-Flash-1017',
           't': '[标准路由] [谷]',
-          'u': 0.08865500000000004,
+          'u': 0.026596500000000012,
           'q': [
-            559.2,
-            1081,
-            6756.5,
-            12668.5
+            1863.9,
+            3603.5,
+            22521.8,
+            42228.3
           ],
           's': 'c',
           'w': null,
@@ -27108,12 +28585,12 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4.1-Flash-1017',
           't': '[标准路由] [峰]',
-          'u': 0.17731000000000008,
+          'u': 0.053193000000000025,
           'q': [
-            279.6,
-            540.5,
-            3378.3,
-            6334.2
+            931.9,
+            1801.7,
+            11260.9,
+            21114.2
           ],
           's': 'c',
           'w': null,
@@ -27153,12 +28630,12 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4-Pro-0813',
           't': '[标准路由] [谷]',
-          'u': 0.4331625000000001,
+          'u': 0.30321375000000017,
           'q': [
-            125.5,
-            240.7,
-            1382.9,
-            2391.7
+            179.3,
+            343.8,
+            1975.5,
+            3416.8
           ],
           's': 'c',
           'w': null,
@@ -27168,12 +28645,12 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4-Pro-0813',
           't': '[标准路由] [峰]',
-          'u': 0.8663250000000002,
+          'u': 0.30321375000000017,
           'q': [
-            62.8,
-            120.3,
-            691.4,
-            1195.9
+            179.3,
+            343.8,
+            1975.5,
+            3416.8
           ],
           's': 'c',
           'w': null,
@@ -27243,12 +28720,12 @@ window.CODINGPLAN = {
         {
           'm': 'GLM-5.3',
           't': '',
-          'u': 2.4284999999999997,
+          'u': 0.9714,
           'q': [
-            73.1,
-            116.1,
-            246.7,
-            274.1
+            182.7,
+            290.2,
+            616.6,
+            685.2
           ],
           's': 'c',
           'w': null,
@@ -27258,12 +28735,12 @@ window.CODINGPLAN = {
         {
           'm': 'GLM-5.3-Flash',
           't': '',
-          'u': 0.27120750000000005,
+          'u': 0.17628487500000006,
           'q': [
-            732.1,
-            1129.6,
-            2208.6,
-            2413.6
+            1126.3,
+            1737.8,
+            3397.9,
+            3713.2
           ],
           's': 'c',
           'w': null,
@@ -27273,12 +28750,12 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K2.7-Code',
           't': '',
-          'u': 1.6872000000000003,
+          'u': 1.3497600000000005,
           'q': [
-            89.4,
-            147.5,
-            355,
-            405.8
+            111.7,
+            184.3,
+            443.8,
+            507.2
           ],
           's': 'c',
           'w': null,
@@ -27288,12 +28765,12 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3',
           't': '',
-          'u': 3.3855000000000013,
+          'u': 2.0313000000000003,
           'q': [
-            28.6,
-            51.2,
-            176.9,
-            226.3
+            47.7,
+            85.4,
+            294.9,
+            377.2
           ],
           's': 'c',
           'w': null,
@@ -27333,12 +28810,12 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4-Flash',
           't': '',
-          'u': 0.05378000000000002,
+          'u': 0.047326400000000025,
           'q': [
-            1130.3,
-            2144.3,
-            11138,
-            17758.7
+            1284.4,
+            2436.7,
+            12656.8,
+            20180.3
           ],
           's': 'c',
           'w': null,
@@ -27348,12 +28825,12 @@ window.CODINGPLAN = {
         {
           'm': 'GLM-5.4',
           't': '',
-          'u': 2.4284999999999997,
+          'u': 1.9428,
           'q': [
-            73.1,
-            116.1,
-            246.7,
-            274.1
+            91.4,
+            145.1,
+            308.3,
+            342.6
           ],
           's': 'c',
           'w': null,
@@ -27363,12 +28840,12 @@ window.CODINGPLAN = {
         {
           'm': 'MiniMax-M3.1-Flash',
           't': '',
-          'u': 0.16427500000000003,
+          'u': 0.14784750000000002,
           'q': [
-            574.8,
-            1032.6,
-            3646.3,
-            4704.9
+            638.7,
+            1147.3,
+            4051.5,
+            5227.7
           ],
           's': 'c',
           'w': null,
@@ -27378,16 +28855,46 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3.1-Pro',
           't': '',
-          'u': 1.9940175000000007,
+          'u': 1.4401237500000004,
           'q': [
-            48.9,
-            87.4,
-            300.4,
-            383.5
+            67.7,
+            121,
+            415.9,
+            531
           ],
           's': 'c',
           'w': null,
           'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.6323250000000001,
+          'q': [
+            113.9,
+            212.1,
+            947.3,
+            1369.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
+        },
+        {
+          'm': 'Step 5',
+          't': '',
+          'u': 0.61045875,
+          'q': [
+            150,
+            270.7,
+            981.2,
+            1279.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': '阶跃星辰',
           'p': null
         }
       ]
@@ -34385,12 +35892,12 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4',
           't': '',
-          'u': 0.6720750000000002,
+          'u': 0.3360375000000001,
           'q': [
-            4.4,
-            8.4,
-            41.7,
-            64.4
+            8.9,
+            16.7,
+            83.3,
+            128.9
           ],
           's': 'c',
           'w': null,
@@ -34445,12 +35952,12 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4-Flash',
           't': '',
-          'u': 0.053780000000000015,
+          'u': 0.047326400000000025,
           'q': [
-            52.8,
-            100.2,
-            520.6,
-            830.1
+            60,
+            113.9,
+            591.6,
+            943.3
           ],
           's': 'c',
           'w': null,
@@ -34474,12 +35981,12 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4',
           't': '',
-          'u': 0.6720750000000002,
+          'u': 0.3360375000000001,
           'q': [
-            12.4,
-            23.3,
-            116.1,
-            179.5
+            24.7,
+            46.6,
+            232.1,
+            359
           ],
           's': 'c',
           'w': null,
@@ -34534,12 +36041,12 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4-Flash',
           't': '',
-          'u': 0.053780000000000015,
+          'u': 0.04732640000000002,
           'q': [
-            147.2,
-            279.2,
-            1450.4,
-            2312.5
+            167.2,
+            317.3,
+            1648.1,
+            2627.8
           ],
           's': 'c',
           'w': null,
@@ -34563,12 +36070,12 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4',
           't': '',
-          'u': 0.6720750000000003,
+          'u': 0.33603750000000016,
           'q': [
-            37.7,
-            71.2,
-            354.1,
-            547.8
+            75.4,
+            142.3,
+            708.3,
+            1095.5
           ],
           's': 'c',
           'w': null,
@@ -34623,12 +36130,12 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4-Flash',
           't': '',
-          'u': 0.053780000000000015,
+          'u': 0.04732640000000002,
           'q': [
-            449.1,
-            852,
-            4425.4,
-            7056
+            510.3,
+            968.2,
+            5028.9,
+            8018.2
           ],
           's': 'c',
           'w': null,
@@ -34652,12 +36159,12 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4',
           't': '',
-          'u': 0.6720750000000003,
+          'u': 0.33603750000000016,
           'q': [
-            74.1,
-            139.9,
-            696.4,
-            1077.1
+            148.2,
+            279.8,
+            1392.7,
+            2154.2
           ],
           's': 'c',
           'w': null,
@@ -34712,12 +36219,12 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4-Flash',
           't': '',
-          'u': 0.053780000000000015,
+          'u': 0.04732640000000002,
           'q': [
-            883.1,
-            1675.4,
-            8702.1,
-            13874.9
+            1003.5,
+            1903.8,
+            9888.8,
+            15766.9
           ],
           's': 'c',
           'w': null,
@@ -38101,14 +39608,14 @@ window.CODINGPLAN = {
       'dm': 1,
       'models': [
         {
-          'm': 'Spark-X2.5',
+          'm': 'Spark-X2.6',
           't': '[峰]',
-          'u': 0.67292,
+          'u': 0.23696000000000006,
           'q': [
-            60.5,
-            104.1,
-            297.2,
-            355.9
+            127.8,
+            230.9,
+            844,
+            1104.8
           ],
           's': 'c',
           'w': null,
@@ -38116,14 +39623,14 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'Spark-X2.5',
+          'm': 'Spark-X2.6',
           't': '[谷]',
-          'u': 0.538336,
+          'u': 0.18956800000000004,
           'q': [
-            75.6,
-            130.1,
-            371.5,
-            444.8
+            159.7,
+            288.6,
+            1055,
+            1380.9
           ],
           's': 'c',
           'w': null,
@@ -38505,14 +40012,14 @@ window.CODINGPLAN = {
       'dm': 1,
       'models': [
         {
-          'm': 'Spark-X2.5',
+          'm': 'Spark-X2.6',
           't': '[峰]',
-          'u': 0.6729200000000001,
+          'u': 0.23696000000000006,
           'q': [
-            181.4,
-            312.4,
-            891.6,
-            1067.6
+            383.3,
+            692.8,
+            2532.1,
+            3314.3
           ],
           's': 'c',
           'w': null,
@@ -38520,14 +40027,14 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'Spark-X2.5',
+          'm': 'Spark-X2.6',
           't': '[谷]',
-          'u': 0.538336,
+          'u': 0.18956800000000004,
           'q': [
-            226.8,
-            390.4,
-            1114.5,
-            1334.5
+            479.2,
+            865.9,
+            3165.1,
+            4142.8
           ],
           's': 'c',
           'w': null,
@@ -38909,14 +40416,14 @@ window.CODINGPLAN = {
       'dm': 1,
       'models': [
         {
-          'm': 'Spark-X2.5',
+          'm': 'Spark-X2.6',
           't': '[峰]',
-          'u': 0.6729200000000001,
+          'u': 0.23696000000000006,
           'q': [
-            604.7,
-            1041.2,
-            2972.1,
-            3558.8
+            1277.8,
+            2309.2,
+            8440.2,
+            11047.6
           ],
           's': 'c',
           'w': null,
@@ -38924,14 +40431,14 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'Spark-X2.5',
+          'm': 'Spark-X2.6',
           't': '[谷]',
-          'u': 0.5383360000000001,
+          'u': 0.18956800000000004,
           'q': [
-            755.9,
-            1301.5,
-            3715.2,
-            4448.5
+            1597.3,
+            2886.5,
+            10550.3,
+            13809.5
           ],
           's': 'c',
           'w': null,
