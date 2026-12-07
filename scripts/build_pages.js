@@ -85,12 +85,12 @@ const PAGES = [
   },
   {
     id: "authority", file: "authority.html",
-    title: "权威基准测试 · DeepSWE / Terminal-Bench / OSWorld 等 31 项",
-    desc: "31 项权威基准的成绩与明细:DeepSWE、Terminal-Bench 4.0/3.0/2.1、OSWorld 2.0、HLE、ARC-AGI-2、ARC-AGI-3、GPQA Diamond、FrontierMath v2、CritPt、BenchCAD、CursorBench、FrontierCode、FrontierSWE、Vibe Code Bench、Vals Index、Finance Agent、Vals Finance Index、Excel Modeling、Tax Agent、Posttrain Bench、FrontierCS 2、DesignArena、FrontierRSI、AA Coding Agent Index 等。",
+    title: "权威基准测试 · DeepSWE / Terminal-Bench / OSWorld 等 32 项",
+    desc: "32 项权威基准的成绩与明细:DeepSWE、Terminal-Bench 4.0/3.0/2.1、OSWorld 2.0、HLE、ARC-AGI-2、ARC-AGI-3、GPQA Diamond、FrontierMath v2、CritPt、BenchCAD、CAD Arena、CursorBench、FrontierCode、FrontierSWE、Vibe Code Bench、Vals Index、Finance Agent、Vals Finance Index、Excel Modeling、Tax Agent、Posttrain Bench、FrontierCS 2、DesignArena、FrontierRSI、AA Coding Agent Index 等。",
     en: {
       file: "en/authority.html", nav: "Benchmarks",
-      title: "Reference Benchmarks · DeepSWE, Terminal-Bench, OSWorld and 28 More",
-      desc: "Scores and details for 31 reference benchmarks: DeepSWE, Terminal-Bench 4.0/3.0/2.1, OSWorld 2.0, HLE, ARC-AGI-2, ARC-AGI-3, GPQA Diamond, FrontierMath v2, CritPt, BenchCAD, CursorBench, FrontierCode, FrontierSWE, Vibe Code Bench, Vals Index, Finance Agent, Vals Finance Index, Excel Modeling, Tax Agent, Posttrain Bench, FrontierCS 2, DesignArena, FrontierRSI, AA Coding Agent Index and more."
+      title: "Reference Benchmarks · DeepSWE, Terminal-Bench, OSWorld and 29 More",
+      desc: "Scores and details for 32 reference benchmarks: DeepSWE, Terminal-Bench 4.0/3.0/2.1, OSWorld 2.0, HLE, ARC-AGI-2, ARC-AGI-3, GPQA Diamond, FrontierMath v2, CritPt, BenchCAD, CAD Arena, CursorBench, FrontierCode, FrontierSWE, Vibe Code Bench, Vals Index, Finance Agent, Vals Finance Index, Excel Modeling, Tax Agent, Posttrain Bench, FrontierCS 2, DesignArena, FrontierRSI, AA Coding Agent Index and more."
     }
   },
   {

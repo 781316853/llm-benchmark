@@ -1918,6 +1918,12 @@
     { key: "design", title: "设计与创作",
       desc: "以设计作品为交付物、靠真实用户盲投评分的能力评测。",
       match: ["DesignArena"] },
+    // 2026-12-07:3D 建模与 CAD 独立成组。与 BenchCAD(仍在「工作流与专业产出」组)不同:
+    // 它测的是「把 3D 对象/CAD 零件当产出物」的能力,与工作流自动化的评估对象不同。
+    // 注:同轮调研的 3DCodeBench 与 P3D-Bench 因模型过旧未收录(详见 config.js 说明)。
+    { key: "3dcad", title: "3D 建模与 CAD",
+      desc: "以可编辑 CAD 程序为交付物的专项评测:在原生 CAD 平台里重建真实零件,并同时考察几何正确性与结果的可编辑性。",
+      match: ["CAD Arena"] },
     // 2026-11-27:HLE-Diamond / GPQA Diamond 由「其他基准」并入本组;ARC-AGI-2 / FrontierMath v2 /
     // CritPt 同日新增。原「其他基准」只在出现未登记新基准时兜底显示(正常不渲染),
     // 不再作为独立分类出现在页面上。match 顺序即组内章节顺序。
@@ -2954,6 +2960,34 @@
       ' · 共 ' + aacMs.length + ' 条配置' + (aacStats.agents != null ? ' / ' + aacStats.agents + ' 个 Agent' : "") +
       ' · Index ' + esc(aac.version || "v2.0") + ' = FrontierCode v1.1(100 题)+ Terminal-Bench 4.0(66 题)+ SWE-Atlas-QnA-AA(124 题)三项等权平均,每项取每题三次尝试的均值;' +
       '榜单粒度为 agent × model × 推理档位,分数同时反映模型能力与 Agent 脚手架;成本/耗时为每任务平均值。本榜仅展示,不计入综合分与命中数。');
+    // 16) CAD Arena(原生 CAD 平台零件重建 · 唯一记录「可编辑性」的权威榜;2026-12-07 新增)
+    var cadA = S.cad_arena || {};
+    var cadAMs = D.cadArena();
+    var cadARows = cadAMs.map(function (m, i) {
+      var ci = (m.ciLow != null && m.ciHigh != null) ? '<span class="cell-cost">' +
+        m.ciLow.toFixed(3) + '–' + m.ciHigh.toFixed(3) + '</span>' : "";
+      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.model) + '</td>' +
+        '<td class="num"><b>' + (m.score != null ? m.score.toFixed(3) : "—") + '</b>' + ci + '</td>' +
+        '<td class="num">' + (m.geometry != null ? m.geometry.toFixed(3) : "—") + '</td>' +
+        '<td class="num">' + (m.editability != null ? m.editability.toFixed(3) : "—") + '</td>' +
+        '<td>' + esc(m.harness || "—") + '</td>' +
+        '<td class="num">' + fmtUsd(m.costUsd) + '</td>' +
+        '<td class="num">' + esc(m.tokens || "—") + '</td>' +
+        '<td class="num">' + (m.turns != null ? m.turns : "—") + '</td>' +
+        '<td class="num">' + esc(m.scored || "—") + '</td></tr>';
+    });
+    var cadAStats = cadA.stats || {};
+    html += authSectionHtml("CAD Arena", "原生 CAD 零件重建 · 仅展示", cadA.officialUrl || cadA.url,
+      '<div class="table-wrap"><table id="authCadArenaTable" class="data-table"></table></div>',
+      '来源:' + esc(cadA.url || "") + '(研究报告:' + esc(cadA.reportUrl || "") + ',Normal AI)· 更新 ' + esc(cadA.updated || "") +
+      (cadA.sourceUpdated ? '(源站标注 ' + esc(cadA.sourceUpdated) + ')' : "") +
+      ' · 共 ' + cadAMs.length + ' 个模型 / ' + (cadAStats.parts || "—") + ' 个机械零件 × 5 个原生 CAD 平台' +
+      '(SolidWorks / NX Open / Fusion / Build123d / FeatureScript)' +
+      ' · 给一份真实机械零件的工程图纸,要求模型在原生 CAD 平台里把它重建出来,验证器同时评几何正确性与结果的可编辑性,' +
+      '总分取两者均值(0-1)。一个 trial = 模型 × 零件 × 平台,无输出的 trial 不计分(见「有效计分」列,如 88 of 90);' +
+      '区间为按零件重采样的 95% bootstrap 区间。与同组其它榜的区别:它不只看模型画得像不像,' +
+      '还看模型产出的东西在 CAD 里能不能继续编辑 —— 这是图纸交付场景真正卡住的地方。' +
+      '本榜仅展示,不计入综合分与命中数。');
     // 渲染 + 图表 + 表格
     var wrap = document.getElementById("authWrap");
     if (wrap) wrap.innerHTML = html;
@@ -3072,10 +3106,13 @@
     authDeferTable("authFrontierSweTable", ["#", "模型", "厂商", "mean@5", "best@5", "worst@5", "成本/任务", "耗时/任务"], fsweRows, ["", "", "", "num bv bv-frontierswe", "num", "num", "num", "num"]);
     authDeferTable("authAaCodingTable", ["#", "Agent", "模型", "厂商", "Index", "FrontierCode", "TB 4.0", "SWE-Atlas", "成本/任务", "耗时/任务", "步数", "Tokens"], aacRows,
       ["", "", "", "", "num bv bv-aacoding", "num bv bv-aacoding", "num bv bv-aacoding", "num bv bv-aacoding", "num", "num", "num", "num"]);
+    // 17) CAD Arena:总分 + 几何/可编辑性 + harness + 成本/tokens/轮次/有效计分
+    authDeferTable("authCadArenaTable", ["#", "模型", "总分(0-1)±95%", "几何", "可编辑性", "Harness",
+      "成本/trial", "Tokens", "轮次", "有效计分"], cadARows, ["", "", "num", "num", "num", "", "num", "num", "num", "num"]);
     var authRefAt = maxRefreshedAt();
     document.getElementById("authDesc").innerHTML = paraHtml(
       "以下权威基准数据按渠道优先级合并:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像,低层级仅补缺不覆盖;AI Release Tracker 聚合页(T3)亦按此只补各基准缺失模型。其中 DeepSWE、Terminal-Bench(4.0/3.0/2.1,单章节内可切换版本查看,默认 4.0)、HLE-Diamond、GPQA Diamond 与 ModelDial 雷达计入总览综合分与命中数" +
-      "(TB 优先以最高版本为代表,其中 2.1 为厂商发布/归一化自报分口径;HLE-Diamond 为 1000 题子集、GPQA Diamond 为研究生级科学问答但自 2026-12-02 起不计入综合分、仅本页展示;ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD)为展示型参考数据;NL2Repo-Bench 自 2026-09-19 起由计入改为仅展示。" +
+      "(TB 优先以最高版本为代表,其中 2.1 为厂商发布/归一化自报分口径;HLE-Diamond 为 1000 题子集、GPQA Diamond 为研究生级科学问答但自 2026-12-02 起不计入综合分、仅本页展示;ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt / CAD Arena 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD)为展示型参考数据;NL2Repo-Bench 自 2026-09-19 起由计入改为仅展示。" +
       "各基准由本站自动抓取合并(计划每 2 小时一次,GitHub 定时任务在高峰期可能延迟),当前快照刷新于 " +
       (authRefAt || "—") + "(北京时间)" +
       (function () { var h = refreshedAgeHours(); return h != null ? ",距今 " + ageLabel(h) : ""; })() +
@@ -4379,12 +4416,14 @@
     designarena: { src: "data/designarena.js?v=20261204a", global: "DESIGNARENA" },
     frontierrsi: { src: "data/frontierrsi.js?v=20261204a", global: "FRONTIERRSI" },
     aa_coding_agents: { src: "data/aa_coding_agents.js?v=20261027a", global: "AACODING" },
+    // 2026-12-07:CAD Arena(权威页按需注入,不进首屏)
+    cad_arena: { src: "data/cadarena.js?v=20261207a", global: "CADARENA" },
     codingplan: { src: "data/codingplan.js?v=20261116a", global: "CODINGPLAN" },
     modeldialSubs: { src: "data/modeldial-subs.js?v=20261116c", global: "MODELDIAL_SUBS" }
   };
   // 各标签页渲染前必须就绪的数据
   var TAB_DATA = {
-    authority: ["tbscience", "osworld", "lastexam", "lastexamV10", "automationbench", "arcagi3", "benchcad", "apex", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontiercodeV11", "frontierswe", "vals_codemigration", "vals_vibe_code", "vals_index", "vals_finance_agent", "vals_finance_index", "vals_emb", "vals_tax_agent", "posttrainbench", "frontiercs", "designarena", "frontierrsi", "aa_coding_agents", "arc_agi_2", "frontiermath_v2", "critpt", "bench_catalog"],
+    authority: ["tbscience", "osworld", "lastexam", "lastexamV10", "automationbench", "arcagi3", "benchcad", "apex", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontiercodeV11", "frontierswe", "vals_codemigration", "vals_vibe_code", "vals_index", "vals_finance_agent", "vals_finance_index", "vals_emb", "vals_tax_agent", "posttrainbench", "frontiercs", "designarena", "frontierrsi", "aa_coding_agents", "arc_agi_2", "frontiermath_v2", "critpt", "bench_catalog", "cad_arena"],
     plans: ["codingplan", "modeldialSubs"]
   };
 

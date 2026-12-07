@@ -418,7 +418,20 @@
     ["^本榜属「榜单基准」组,计入总览综合分\\(十一组等权 ([\\d.]+)%\\)与命中数。$",
       "This board is in the “Benchmark boards” group and counts toward the overview composite (equal weight $1%) and coverage."],
     ["^三版合并为一个基准组计入总览综合分\\(「榜单基准」组,十一组等权 ([\\d.]+)%\\)与命中数,优先以最高版本为代表\\(4\\.0>3\\.0>2\\.1\\);其中 2\\.1 为厂商发布/归一化自报分口径,与 4\\.0/3\\.0 的官方 agent×model 解决率不同。$",
-      "The three versions merge into one board counted in the overview composite (“Benchmark boards” group, equal weight $1%) and coverage, with the highest version as representative (4.0 > 3.0 > 2.1). Version 2.1 is a vendor-published / normalised self-reported basis and differs from the official agent × model solve rate of 4.0/3.0."]
+      "The three versions merge into one board counted in the overview composite (“Benchmark boards” group, equal weight $1%) and coverage, with the highest version as representative (4.0 > 3.0 > 2.1). Version 2.1 is a vendor-published / normalised self-reported basis and differs from the official agent × model solve rate of 4.0/3.0."],
+    // ===== 2026-12-07:CAD Arena 的来源注 =====
+    ["^来源:(https?://\\S+?)\\(研究报告:(https?://\\S+?),Normal AI\\)· 更新 ([\\d\\-]+)(\\(源站标注 [^)]+\\))? · 共 (\\d+) 个模型 / (\\d+) 个机械零件 × 5 个原生 CAD 平台.*本榜仅展示,不计入综合分与命中数。$",
+      function (m, url, report, upd, note, models, parts) {
+        return "Source: " + url + " (report: " + report + ", Normal AI) · updated " + upd + (note ? " " + note.replace("源站标注", "source states") : "") +
+          " · " + models + " models / " + parts + " mechanical parts × 5 native CAD platforms " +
+          "(SolidWorks / NX Open / Fusion / Build123d / FeatureScript) · " +
+          "Given an engineering drawing of a real mechanical part, each model must rebuild it inside a native CAD platform; " +
+          "the verifier scores both geometric correctness and how editable the result is, and the total is their mean (0–1). " +
+          "One trial = model × part × platform, and trials with no output are not scored (see the “Scored” column, e.g. 88 of 90); " +
+          "intervals are 95% bootstrap intervals resampled over parts. " +
+          "What sets it apart from the other boards here: it does not just ask whether the part looks right, but whether what the model produced can still be edited in CAD — " +
+          "which is exactly where drawing-based delivery actually gets stuck. Shown for reference only, not counted in the composite or coverage.";
+      }]
   ];
 
   window.I18N_EN = {
@@ -816,8 +829,8 @@
         "DeepSWE, Terminal-Bench (4.0/3.0/2.1, switchable within the section, 4.0 by default), HLE and ModelDial Radar count toward the overview composite and coverage (Terminal-Bench is represented by its highest version, and 2.1 uses vendor-published / normalised self-reported scores;",
       "HLE 统一无工具闭卷口径;":
         "HLE uses a unified closed-book, no-tools protocol;",
-      "ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD)为展示型参考数据;":
-        "see ModelDial's own tab); the rest (APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt plus TB-Science / OSWorld / ALE / ARC-AGI-3 / BenchCAD) are reference data for display;",
+      "ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt / CAD Arena 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD)为展示型参考数据;":
+        "see ModelDial's own tab); the rest (APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt / CAD Arena plus TB-Science / OSWorld / ALE / ARC-AGI-3 / BenchCAD) are reference data for display;",
       "NL2Repo-Bench 自 2026-09-19 起由计入改为仅展示。":
         "NL2Repo-Bench moved from counted to display-only on 2026-09-19.",
       "某基准源站未发布新数据时,数字保持不变。":
@@ -1118,6 +1131,17 @@
       "金融与商业": "Finance & business",
       "科研与模型研发": "Research & model development",
       "设计与创作": "Design & creative work",
+      "3D 建模与 CAD": "3D modeling & CAD",
+      "以可编辑 CAD 程序为交付物的专项评测:在原生 CAD 平台里重建真实零件,并同时考察几何正确性与结果的可编辑性。":
+        "A board whose deliverable is an editable CAD program: rebuilding real mechanical parts inside native CAD platforms, scored on both geometric correctness and how editable the result is.",
+      "原生 CAD 零件重建 · 仅展示": "Native CAD part rebuild · display only",
+      "总分(0-1)±95%": "Score (0–1) ± 95%",
+      "几何": "Geometry",
+      "可编辑性": "Editability",
+      "Harness": "Harness",
+      "成本/trial": "Cost / trial",
+      "轮次": "Turns",
+      "有效计分": "Scored",
       "推理与知识": "Reasoning & knowledge",
       "其他基准": "Other benchmarks",
       "真实 issue→PR、仓库生成、程序重建、跨语言迁移与超长周期软件工程,以及以 Agent 端到端产出、可合并性与综合指数为单位的编码评测。":

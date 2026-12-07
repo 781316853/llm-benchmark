@@ -1004,6 +1004,14 @@
       .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
   }
 
+  // ===== 3D 建模与 CAD(2026-12-07 新增;仅展示,不计入综合分与命中数) =====
+  // CAD Arena(Normal AI):原生 CAD 平台重建真实零件,score 为 0-1(几何 + 可编辑性均值)。
+  function cadArena() {
+    var src = window.CADARENA || { models: [] };
+    return (src.models || []).slice().sort(function (a, b) { return b.score - a.score; })
+      .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
+  }
+
   // ===== 统一视图:canonical -> {deepswe, llm, webdev, agentarena, tbench, arenaofbias, modeldial, aicodingdaily, octathlon, hle} 用于矩阵/雷达 =====
   // deepswe:同名取最高;llm:全历史保序校正分(不再用单月);webdev:同名取最高;
   // agentarena:同名取最高净提升(可为负;2026-10-26 起计入综合分与命中数,权重 9%);
@@ -1420,7 +1428,8 @@
     posttrainbench: "POSTTRAINBENCH",
     frontiercs: "FRONTIERCS",
     designarena: "DESIGNARENA",
-    frontierrsi: "FRONTIERRSI"
+    frontierrsi: "FRONTIERRSI",
+    cad_arena: "CADARENA"
   };
   var srcView = {};
   Object.keys(SRC_GLOBALS).forEach(function (k) {
@@ -1486,6 +1495,7 @@
     frontierCS: frontierCS,
     designArena: designArena,
     frontierRSI: frontierRSI,
+    cadArena: cadArena,
     // codingplan.fyi 推荐分组快照(「套餐对比」页;文件缺失/加载失败时返回 null)
     codingplan: function () { return window.CODINGPLAN || null; },
     // ModelDial 订阅额度目录(平台 + 实测额度;按需注入,缺失时返回 null)

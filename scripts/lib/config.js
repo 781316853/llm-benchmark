@@ -660,6 +660,28 @@ module.exports = {
       url: "https://www.benchleader.com/data/benchmarks.json",
       boardUrl: "https://www.benchleader.com/zh/benchmarks",
       host: "www.benchleader.com", src: "aggregate"
+    },
+    // ===== 3D 建模与 CAD(2026-12-07 新增)=====
+    // 与 BenchCAD 同属「3D 建模与 CAD」分组,仅「权威基准测试」页展示,
+    // 不计入综合分与命中数:0-1 的几何+可编辑性综合分,混进编码类主基准会污染综合分。
+    // ⚠ 不在 BenchLeader 基准目录里(BenchCAD 也不在),故章节标题旁不显示榜单状态胶囊
+    //   —— 与 app.js「AUTH_BL_MAP」的既有规则一致:未登记就不标,不拿别的榜顶上。
+    // 注:同一轮调研还找到了 3DCodeBench 与 P3D-Bench,但因模型过旧未收录 ——
+    //   3DCodeBench 源站最新只到 2026-06(竞技场投票量小,新模型没人投就不上榜);
+    //   P3D-Bench 是 AAAI'27 论文快照(2026-07-28 生成),连 GPT-6 系都没有。
+    //   两者相对站内日更主榜的新模型覆盖率都是 0%,故只保留 CAD Arena(38%)。
+    cad_arena: {
+      // CAD Arena(Normal AI):给工程图纸,在原生 CAD 平台里重建真实机械零件,
+      // 验证器评几何正确性与可编辑性。5 个平台(SolidWorks / NX Open / Fusion /
+      // Build123d / FeatureScript)× 18 个零件,每个模型每个平台都跑一遍。
+      // 页面为服务端渲染 HTML 表格:总分单元格 = 0-1 分,同行 aria-label 里带
+      // geometry / editability 两个子分与 95% bootstrap 区间,故用正则逐行取。
+      // ⚠ 该页是 React 服务端渲染,数字与文字间会插 <!-- --> 注释,解析前需先剥离。
+      // 渠道:Normal AI 自建自测的官方榜(T1),无更高优先级渠道可合并。
+      url: "https://normal.ai/leaderboard/cad-arena",
+      host: "normal.ai", src: "official",
+      officialUrl: "https://normal.ai/leaderboard/cad-arena",
+      reportUrl: "https://normal.ai/research/cadarena"
     }
   },
 
@@ -697,7 +719,10 @@ module.exports = {
       //   2026-11-27 新增三榜同样排除:arc_agi_2 为半私有集准确率但整体区间与主基准不同
       //     (中位数仅 13.6 分、尾部大量 0 分),frontiermath_v2 为私有集通过率(头部 95、中位 64),
       //     critpt 为研究级物理正确率(榜首仅 35 分、222 条多数接近 0)—— 三者都与编码类主基准量纲不可比。
-      excludedSources: ["arena_webdev", "arenaofbias", "arena_agent", "tbench", "tbench_v3", "tbench_v21", "tbscience", "osworld", "lastexam", "arcagi3", "benchcad", "apex", "hle", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontierswe", "modeldial", "automationbench", "aicodingdaily", "octathlon", "aa_coding_agents", "vals_vibe_code", "vals_codemigration", "arc_agi_2", "frontiermath_v2", "critpt"]
+      //   2026-12-07 新增 CAD Arena 同样排除:cad_arena 为 0-1 的几何+可编辑性综合分,
+      //     量纲与百分制通过率不同,且属「3D/CAD 专项能力的另一类评测」,
+      //     与编码类主基准混算会产生假告警(与 benchcad 排除理由同类)。
+      excludedSources: ["arena_webdev", "arenaofbias", "arena_agent", "tbench", "tbench_v3", "tbench_v21", "tbscience", "osworld", "lastexam", "arcagi3", "benchcad", "apex", "hle", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontierswe", "modeldial", "automationbench", "aicodingdaily", "octathlon", "aa_coding_agents", "vals_vibe_code", "vals_codemigration", "arc_agi_2", "frontiermath_v2", "critpt", "cad_arena"]
     },
     completeness: {
       // 每条记录必填字段
@@ -727,7 +752,10 @@ module.exports = {
         // 与模型发布节奏绑定:超过 14 天 warn、超过 30 天 alert。
         arc_agi_2: { warnAgeDays: 14, alertAgeDays: 30 },
         frontiermath_v2: { warnAgeDays: 14, alertAgeDays: 30 },
-        critpt: { warnAgeDays: 14, alertAgeDays: 30 }
+        critpt: { warnAgeDays: 14, alertAgeDays: 30 },
+        // 2026-12-07 新增 CAD Arena:按评测批次发布(当前批次 2026-10-15),非日更,
+        // 故放宽到 14 / 30 天 —— 用默认 3 / 7 天会让它天天告警,反而盖住真正需要看的告警。
+        cad_arena: { warnAgeDays: 14, alertAgeDays: 30 }
       }
     }
   },
