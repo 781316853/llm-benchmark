@@ -1,4 +1,4 @@
-// 数据源:FrontierRSI v1.1(frontier-rsi.org,指纹更新 2026-12-04)
+// 数据源:FrontierRSI v1.1(frontier-rsi.org,指纹更新 2026-12-07)
 // 来源:https://frontier-rsi.org/data.js
 // 口径:27 个 RSI 任务(预训练/后训练/推理/内核),每任务 agent 实际改进后按 reward 0-1 打分;
 //      score=跨任务 avg 平均 ×100(%);categories=各领域均分
@@ -7,8 +7,8 @@ window.FRONTIERRSI = {
   'source': 'FrontierRSI v1.1',
   'url': 'https://frontier-rsi.org/data.js',
   'officialUrl': 'https://frontier-rsi.org/',
-  'updated': '2026-12-04',
-  'refreshedAt': '2026-12-04 11:21',
+  'updated': '2026-12-07',
+  'refreshedAt': '2026-12-07 11:41',
   'stats': {
     'models': 14,
     'tasks': 27
@@ -32,14 +32,14 @@ window.FRONTIERRSI = {
     },
     {
       'model': 'Claude Opus 5.5',
-      'score': 31,
+      'score': 30.2,
       'tasks': 27,
       'harness': 'Claude Code',
       'effort': 'max',
       'categories': {
         'pretrain': 33.2,
         'posttrain': 16.7,
-        'inference': 26.9,
+        'inference': 22.3,
         'kernels': 44.9
       },
       'src': 'official',
@@ -47,14 +47,14 @@ window.FRONTIERRSI = {
     },
     {
       'model': 'Claude Fable 5.2',
-      'score': 28.1,
+      'score': 27.4,
       'tasks': 27,
       'harness': 'Claude Code',
       'effort': 'max',
       'categories': {
         'pretrain': 44.5,
         'posttrain': 3.1,
-        'inference': 46.9,
+        'inference': 43.1,
         'kernels': 30.7
       },
       'src': 'official',
@@ -92,14 +92,14 @@ window.FRONTIERRSI = {
     },
     {
       'model': 'Gemini 4 Argon',
-      'score': 20.9,
+      'score': 20.8,
       'tasks': 27,
       'harness': 'Antigravity CLI',
       'effort': 'high',
       'categories': {
         'pretrain': 26.1,
         'posttrain': 4,
-        'inference': 15.8,
+        'inference': 15.5,
         'kernels': 35.8
       },
       'src': 'official',

@@ -5,8 +5,8 @@
 // 用途:总览页「厂商新模型发布倒计时」;天数由前端按本机日期计算。
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
-  'updated': '2026-12-04',
-  'refreshedAt': '2026-12-04 19:23',
+  'updated': '2026-12-07',
+  'refreshedAt': '2026-12-07 11:41',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,10 +18,16 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 25,
-    'datedEntries': 369,
-    'latestDate': '2026-12-03'
+    'datedEntries': 370,
+    'latestDate': '2026-12-04'
   },
   'vendors': [
+    {
+      'vendor': 'Alibaba',
+      'date': '2026-12-04',
+      'model': 'Qwen4 35B A3B',
+      'src': 'ModelDial'
+    },
     {
       'vendor': 'MiniMax',
       'date': '2026-12-03',
@@ -63,12 +69,6 @@ window.RELEASES = {
       'date': '2026-11-17',
       'model': 'MAI Code 2',
       'src': 'Terminal-Bench'
-    },
-    {
-      'vendor': 'Alibaba',
-      'date': '2026-11-16',
-      'model': 'Qwen4-Max',
-      'src': 'Official'
     },
     {
       'vendor': 'Tencent',

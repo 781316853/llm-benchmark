@@ -6,15 +6,15 @@
 // 口径:HLE 只收无工具行;GPQA 只认 GPQA(Diamond),SuperGPQA / MMLU 等不入。
 // 注:图表为图片、或表格结构非常规的发布页无法解析,其分数仍按 official-seeds.js 人工转录(T2)补充。
 window.OFFICIAL_RELEASES = {
-  'updated': '2026-12-04',
-  'refreshedAt': '2026-12-04 19:23',
+  'updated': '2026-12-05',
+  'refreshedAt': '2026-12-05 21:36',
   'sources': [
     'qwen-official',
     'tencent-official',
     'minimax-official'
   ],
   'stats': {
-    'releases': 18,
+    'releases': 19,
     'models': 13,
     'gpqa': 40,
     'hle': 33
@@ -126,6 +126,18 @@ window.OFFICIAL_RELEASES = {
     }
   ],
   'releases': [
+    {
+      'src': 'minimax-official',
+      'vendor': 'MiniMax',
+      'title': 'MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off?',
+      'date': '2026-12-05',
+      'url': 'https://www.minimax.io/blog/finance-last-exam',
+      'models': [],
+      'benchmarks': [],
+      'cover': null,
+      'images': [],
+      'scores': null
+    },
     {
       'src': 'minimax-official',
       'vendor': 'MiniMax',

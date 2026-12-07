@@ -1,4 +1,4 @@
-// 数据源:Terminal-Bench-Science 0.1(斯坦福/Laude 科研工作流评测,更新于 2026-12-04)
+// 数据源:Terminal-Bench-Science 0.1(斯坦福/Laude 科研工作流评测,更新于 2026-12-07)
 // 来源:https://hub.harborframework.com/datasets/terminal-bench-science/terminal-bench-science/latest?tab=leaderboard&leaderboard=v0-1-eval(官方:https://www.terminal-bench-science.ai/announcement)
 // 回退:https://www.explainx.ai/blog/terminal-bench-science-ai-scientific-research-benchmark-august-2026(explainx 博客镜像 T3,仅官方榜不可用时使用)
 // 补充:https://aireleasetracker.com/benchmark/terminal-bench-science-0.1(第三方聚合 T3,只补缺失模型)
@@ -19,12 +19,12 @@ window.TBSCIENCE = {
   'version': '0.1',
   'leaderboard': 'mirror',
   'actionId': '40d4165d2db225603adb98bf66cbe6fee358edb2d4',
-  'updated': '2026-12-04',
-  'refreshedAt': '2026-12-04 18:56',
+  'updated': '2026-12-07',
+  'refreshedAt': '2026-12-07 11:41',
   'stats': {
     'tasks': 70,
     'trialsPerTask': 3,
-    'entries': 29
+    'entries': 13
   },
   'desc': 'Terminal-Bench-Science 0.1:由斯坦福与 Laude 团队联合各学科专家构建的科研工作流评测(70 个任务,来自真实研究流程,每任务 3 次独立试验),解决率越高越好。',
   'models': [
@@ -124,118 +124,6 @@ window.TBSCIENCE = {
       'src': 'anthropic-official',
       'rank': null,
       'releaseDate': '2026-11-10'
-    },
-    {
-      'model': 'GPT-6.2 Astra',
-      'agent': null,
-      'score': 77.1,
-      'src': 'aireleasetracker',
-      'rank': null
-    },
-    {
-      'model': 'Claude Mythos 5.2',
-      'agent': null,
-      'score': 75.3,
-      'src': 'aireleasetracker',
-      'rank': null
-    },
-    {
-      'model': 'Gemini 4 Neon',
-      'agent': null,
-      'score': 70.5,
-      'src': 'aireleasetracker',
-      'rank': null
-    },
-    {
-      'model': 'GPT-6.2 Sol',
-      'agent': null,
-      'score': 68,
-      'src': 'aireleasetracker',
-      'rank': null
-    },
-    {
-      'model': 'Gemini 4 Carbon',
-      'agent': null,
-      'score': 64.8,
-      'src': 'aireleasetracker',
-      'rank': null
-    },
-    {
-      'model': 'GPT-6 Astra',
-      'agent': null,
-      'score': 64.6,
-      'src': 'aireleasetracker',
-      'rank': null
-    },
-    {
-      'model': 'Claude Sonnet 5.5',
-      'agent': null,
-      'score': 59.9,
-      'src': 'aireleasetracker',
-      'rank': null
-    },
-    {
-      'model': 'Claude Opus 5.5',
-      'agent': null,
-      'score': 58.7,
-      'src': 'aireleasetracker',
-      'rank': null
-    },
-    {
-      'model': 'GPT-6.1 Terra',
-      'agent': null,
-      'score': 58.3,
-      'src': 'aireleasetracker',
-      'rank': null
-    },
-    {
-      'model': 'Gemini 4 Argon',
-      'agent': null,
-      'score': 57.6,
-      'src': 'aireleasetracker',
-      'rank': null
-    },
-    {
-      'model': 'GPT-6.1 Sol',
-      'agent': null,
-      'score': 57.1,
-      'src': 'aireleasetracker',
-      'rank': null
-    },
-    {
-      'model': 'Claude Fable 5.1',
-      'agent': null,
-      'score': 52.6,
-      'src': 'aireleasetracker',
-      'rank': null
-    },
-    {
-      'model': 'Gemini 4 Hydrogen',
-      'agent': null,
-      'score': 51.4,
-      'src': 'aireleasetracker',
-      'rank': null
-    },
-    {
-      'model': 'Ergo',
-      'agent': null,
-      'score': 21.3,
-      'src': 'aireleasetracker',
-      'rank': null
-    },
-    {
-      'model': 'Claude Haiku 5.5',
-      'agent': null,
-      'score': 20.6,
-      'src': 'aireleasetracker',
-      'rank': null
-    },
-    {
-      'model': 'Claude Haiku 4.5',
-      'agent': null,
-      'score': 0.1,
-      'src': 'aireleasetracker',
-      'rank': null
     }
   ]
 };

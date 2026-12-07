@@ -17,9 +17,9 @@ window.AICODINGDAILY = {
   },
   'updated': '',
   'refreshNote': '源站按周更新',
-  'refreshedAt': '2026-12-04 11:21',
+  'refreshedAt': '2026-12-07 11:41',
   'stats': {
-    'entries': 65,
+    'entries': 64,
     'models': 42
   },
   'desc': 'AI Coding Daily(Povilas Korop 个人实测站):每个模型在 7 个真实项目上跑 27 个 prompt(全站累计 2000+ 次运行),每个 prompt 从项目全新副本起步、模型看不到隐藏测试、无人工反馈;总分为 Laravel 代码质量(20)+ React-TS 代码质量(20)+ Bug Finding(10)+ Edge-case Testing(20)四轴之和(0-70),另记每 prompt 平均成本与耗时。分数越高越好,成本/耗时越低越优。',
@@ -93,7 +93,7 @@ window.AICODINGDAILY = {
       'model': 'Gemini 4 Neon',
       'effort': 'Xhigh',
       'score': 87.22,
-      'costUsd': 1.6521,
+      'costUsd': 1.6528,
       'timeSec': 656,
       'timeStr': '10:56',
       'harness': 'Antigravity',
@@ -326,7 +326,7 @@ window.AICODINGDAILY = {
       'bugFinding': 6.95,
       'edgeCase': 18.37,
       'src': 'aggregate',
-      'configs': 2
+      'configs': 1
     },
     {
       'rank': 20,
@@ -362,17 +362,17 @@ window.AICODINGDAILY = {
     },
     {
       'rank': 22,
-      'model': 'Qwen 3.8 Max (0902)',
+      'model': 'MiniMax M4',
       'effort': 'High',
-      'score': 74.66,
-      'costUsd': 0.4,
-      'timeSec': 709,
-      'timeStr': '11:49',
+      'score': 74.57,
+      'costUsd': 0.22,
+      'timeSec': 358,
+      'timeStr': '05:58',
       'harness': 'OpenCode',
-      'laravel': 17.75,
-      'reactTs': 18,
-      'bugFinding': 5.45,
-      'edgeCase': 17.7,
+      'laravel': 18.42,
+      'reactTs': 16.83,
+      'bugFinding': 7.43,
+      'edgeCase': 15.73,
       'src': 'aggregate',
       'configs': 1
     },
@@ -506,6 +506,38 @@ window.AICODINGDAILY = {
     },
     {
       'rank': 31,
+      'model': 'Qwen4 35B-A3B',
+      'effort': 'Xhigh',
+      'score': 69.72,
+      'costUsd': 0.06,
+      'timeSec': 535,
+      'timeStr': '08:55',
+      'harness': 'OpenCode',
+      'laravel': 17.43,
+      'reactTs': 16.83,
+      'bugFinding': 5.07,
+      'edgeCase': 17.93,
+      'src': 'aggregate',
+      'configs': 1
+    },
+    {
+      'rank': 32,
+      'model': 'GLM-5.4',
+      'effort': 'High',
+      'score': 69.27,
+      'costUsd': 0.44,
+      'timeSec': 442,
+      'timeStr': '07:22',
+      'harness': 'OpenCode',
+      'laravel': 17.88,
+      'reactTs': 16.5,
+      'bugFinding': 6.46,
+      'edgeCase': 13.47,
+      'src': 'aggregate',
+      'configs': 1
+    },
+    {
+      'rank': 33,
       'model': 'Muse Ember 1.0',
       'effort': 'Max',
       'score': 68.4,
@@ -521,7 +553,7 @@ window.AICODINGDAILY = {
       'configs': 1
     },
     {
-      'rank': 32,
+      'rank': 34,
       'model': 'Mistral Large 4',
       'effort': 'High',
       'score': 68.03,
@@ -537,7 +569,7 @@ window.AICODINGDAILY = {
       'configs': 1
     },
     {
-      'rank': 33,
+      'rank': 35,
       'model': 'Muse Spark 1.3',
       'effort': 'Xhigh',
       'score': 65.85,
@@ -553,7 +585,7 @@ window.AICODINGDAILY = {
       'configs': 1
     },
     {
-      'rank': 34,
+      'rank': 36,
       'model': 'Tencent Hy4',
       'effort': 'High',
       'score': 65.58,
@@ -569,7 +601,7 @@ window.AICODINGDAILY = {
       'configs': 1
     },
     {
-      'rank': 35,
+      'rank': 37,
       'model': 'Inkling 2 Mini',
       'effort': 'Max',
       'score': 65.29,
@@ -585,7 +617,7 @@ window.AICODINGDAILY = {
       'configs': 2
     },
     {
-      'rank': 36,
+      'rank': 38,
       'model': 'GLM-5.3-Flash',
       'effort': 'Max',
       'score': 64.96,
@@ -601,7 +633,7 @@ window.AICODINGDAILY = {
       'configs': 1
     },
     {
-      'rank': 37,
+      'rank': 39,
       'model': 'Tencent Hy3',
       'effort': 'High',
       'score': 64.18,
@@ -617,7 +649,7 @@ window.AICODINGDAILY = {
       'configs': 1
     },
     {
-      'rank': 38,
+      'rank': 40,
       'model': 'Qwen 3.8 27B',
       'effort': 'Xhigh',
       'score': 63.09,
@@ -633,7 +665,7 @@ window.AICODINGDAILY = {
       'configs': 1
     },
     {
-      'rank': 39,
+      'rank': 41,
       'model': 'MAI Code 2 Flash',
       'effort': 'High',
       'score': 56.18,
@@ -645,38 +677,6 @@ window.AICODINGDAILY = {
       'reactTs': 15,
       'bugFinding': 4.39,
       'edgeCase': 6.97,
-      'src': 'aggregate',
-      'configs': 1
-    },
-    {
-      'rank': 40,
-      'model': 'Beam',
-      'effort': 'Max',
-      'score': 53.66,
-      'costUsd': null,
-      'timeSec': 98,
-      'timeStr': '01:38',
-      'harness': 'OpenCode',
-      'laravel': 15.7,
-      'reactTs': 15.33,
-      'bugFinding': 2.36,
-      'edgeCase': 11.2,
-      'src': 'aggregate',
-      'configs': 1
-    },
-    {
-      'rank': 41,
-      'model': 'Composer 2.5',
-      'effort': null,
-      'score': 48.16,
-      'costUsd': 0.1,
-      'timeSec': 161,
-      'timeStr': '02:41',
-      'harness': 'Cursor',
-      'laravel': 16,
-      'reactTs': 15.83,
-      'bugFinding': 3.3,
-      'edgeCase': 10.1,
       'src': 'aggregate',
       'configs': 1
     },
@@ -823,7 +823,7 @@ window.AICODINGDAILY = {
       'model': 'Gemini 4 Neon',
       'effort': 'Xhigh',
       'score': 87.22,
-      'costUsd': 1.6521,
+      'costUsd': 1.6528,
       'timeSec': 656,
       'timeStr': '10:56',
       'harness': 'Antigravity',
@@ -883,7 +883,7 @@ window.AICODINGDAILY = {
       'model': 'Gemini 4 Neon',
       'effort': 'High',
       'score': 85.3,
-      'costUsd': 0.9616,
+      'costUsd': 0.9618,
       'timeSec': 445,
       'timeStr': '07:25',
       'harness': 'Antigravity',
@@ -928,7 +928,7 @@ window.AICODINGDAILY = {
       'model': 'Gemini 4 Neon',
       'effort': 'Medium',
       'score': 84.12,
-      'costUsd': 0.588,
+      'costUsd': 0.5811,
       'timeSec': 237,
       'timeStr': '03:57',
       'harness': 'Antigravity',
@@ -1153,7 +1153,7 @@ window.AICODINGDAILY = {
       'model': 'Gemini 4 Hydrogen',
       'effort': 'Medium',
       'score': 77.95,
-      'costUsd': 0.214,
+      'costUsd': 0.215,
       'timeSec': 103,
       'timeStr': '01:43',
       'harness': 'Antigravity',
@@ -1165,21 +1165,6 @@ window.AICODINGDAILY = {
     },
     {
       'rank': 32,
-      'model': 'Qwen4-Max',
-      'effort': 'Xhigh',
-      'score': 77.53,
-      'costUsd': 0.23,
-      'timeSec': 601,
-      'timeStr': '10:01',
-      'harness': 'OpenCode',
-      'laravel': 18,
-      'reactTs': 18,
-      'bugFinding': 6.88,
-      'edgeCase': 17.1,
-      'src': 'aggregate'
-    },
-    {
-      'rank': 33,
       'model': 'GPT-6.1-Terra',
       'effort': 'Xhigh',
       'score': 77.22,
@@ -1194,7 +1179,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 34,
+      'rank': 33,
       'model': 'Grok 4.6',
       'effort': 'High',
       'score': 76.74,
@@ -1209,7 +1194,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 35,
+      'rank': 34,
       'model': 'Deepseek-V4.1-Flash-1017',
       'effort': 'High',
       'score': 76.47,
@@ -1224,7 +1209,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 36,
+      'rank': 35,
       'model': 'GPT-6-Luna',
       'effort': 'Xhigh',
       'score': 76,
@@ -1239,7 +1224,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 37,
+      'rank': 36,
       'model': 'MiniMax M3.1-Flash',
       'effort': 'Max',
       'score': 74.81,
@@ -1254,22 +1239,22 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 38,
-      'model': 'Qwen 3.8 Max (0902)',
+      'rank': 37,
+      'model': 'MiniMax M4',
       'effort': 'High',
-      'score': 74.66,
-      'costUsd': 0.4,
-      'timeSec': 709,
-      'timeStr': '11:49',
+      'score': 74.57,
+      'costUsd': 0.22,
+      'timeSec': 358,
+      'timeStr': '05:58',
       'harness': 'OpenCode',
-      'laravel': 17.75,
-      'reactTs': 18,
-      'bugFinding': 5.45,
-      'edgeCase': 17.7,
+      'laravel': 18.42,
+      'reactTs': 16.83,
+      'bugFinding': 7.43,
+      'edgeCase': 15.73,
       'src': 'aggregate'
     },
     {
-      'rank': 39,
+      'rank': 38,
       'model': 'GLM-5.3',
       'effort': 'High',
       'score': 74.22,
@@ -1284,7 +1269,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 40,
+      'rank': 39,
       'model': 'Inkling 2 Small',
       'effort': 'Max',
       'score': 74.1,
@@ -1299,7 +1284,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 41,
+      'rank': 40,
       'model': 'GPT-6.1-Terra',
       'effort': 'High',
       'score': 73.12,
@@ -1314,7 +1299,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 42,
+      'rank': 41,
       'model': 'MiMo-V2.6 Pro',
       'effort': 'High',
       'score': 72.88,
@@ -1329,7 +1314,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 43,
+      'rank': 42,
       'model': 'GPT-6.1-Terra',
       'effort': 'Medium',
       'score': 72.6,
@@ -1344,7 +1329,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 44,
+      'rank': 43,
       'model': 'Tencent Hy4 Flash',
       'effort': 'High',
       'score': 72.56,
@@ -1359,7 +1344,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 45,
+      'rank': 44,
       'model': 'GPT-6-Luna',
       'effort': 'High',
       'score': 72.22,
@@ -1374,7 +1359,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 46,
+      'rank': 45,
       'model': 'SWE-2 Flash',
       'effort': 'High',
       'score': 71.72,
@@ -1389,7 +1374,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 47,
+      'rank': 46,
       'model': 'Qwen 3.8 Flash',
       'effort': 'Xhigh',
       'score': 71.47,
@@ -1404,7 +1389,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 48,
+      'rank': 47,
       'model': 'Deepseek-V4-Pro-0813',
       'effort': 'Max',
       'score': 70.27,
@@ -1419,7 +1404,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 49,
+      'rank': 48,
       'model': 'MiMo-V2.6 Flash',
       'effort': 'High',
       'score': 69.84,
@@ -1434,7 +1419,37 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
+      'rank': 49,
+      'model': 'Qwen4 35B-A3B',
+      'effort': 'Xhigh',
+      'score': 69.72,
+      'costUsd': 0.06,
+      'timeSec': 535,
+      'timeStr': '08:55',
+      'harness': 'OpenCode',
+      'laravel': 17.43,
+      'reactTs': 16.83,
+      'bugFinding': 5.07,
+      'edgeCase': 17.93,
+      'src': 'aggregate'
+    },
+    {
       'rank': 50,
+      'model': 'GLM-5.4',
+      'effort': 'High',
+      'score': 69.27,
+      'costUsd': 0.44,
+      'timeSec': 442,
+      'timeStr': '07:22',
+      'harness': 'OpenCode',
+      'laravel': 17.88,
+      'reactTs': 16.5,
+      'bugFinding': 6.46,
+      'edgeCase': 13.47,
+      'src': 'aggregate'
+    },
+    {
+      'rank': 51,
       'model': 'Muse Ember 1.0',
       'effort': 'Max',
       'score': 68.4,
@@ -1449,7 +1464,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 51,
+      'rank': 52,
       'model': 'Mistral Large 4',
       'effort': 'High',
       'score': 68.03,
@@ -1464,7 +1479,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 52,
+      'rank': 53,
       'model': 'Deepseek-V4-Pro-0813',
       'effort': 'High',
       'score': 67.6,
@@ -1479,7 +1494,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 53,
+      'rank': 54,
       'model': 'Muse Spark 1.3',
       'effort': 'Xhigh',
       'score': 65.85,
@@ -1494,7 +1509,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 54,
+      'rank': 55,
       'model': 'Tencent Hy4',
       'effort': 'High',
       'score': 65.58,
@@ -1509,7 +1524,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 55,
+      'rank': 56,
       'model': 'Inkling 2 Mini',
       'effort': 'Max',
       'score': 65.29,
@@ -1524,7 +1539,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 56,
+      'rank': 57,
       'model': 'GLM-5.3-Flash',
       'effort': 'Max',
       'score': 64.96,
@@ -1539,7 +1554,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 57,
+      'rank': 58,
       'model': 'Inkling 2 Small',
       'effort': 'Medium',
       'score': 64.8,
@@ -1554,7 +1569,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 58,
+      'rank': 59,
       'model': 'Tencent Hy3',
       'effort': 'High',
       'score': 64.18,
@@ -1569,7 +1584,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 59,
+      'rank': 60,
       'model': 'Qwen 3.8 27B',
       'effort': 'Xhigh',
       'score': 63.09,
@@ -1584,7 +1599,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 60,
+      'rank': 61,
       'model': 'GPT-6-Luna',
       'effort': 'Medium',
       'score': 59.54,
@@ -1599,7 +1614,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 61,
+      'rank': 62,
       'model': 'Inkling 2 Mini',
       'effort': 'Medium',
       'score': 57.36,
@@ -1614,7 +1629,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 62,
+      'rank': 63,
       'model': 'MAI Code 2 Flash',
       'effort': 'High',
       'score': 56.18,
@@ -1629,37 +1644,7 @@ window.AICODINGDAILY = {
       'src': 'aggregate'
     },
     {
-      'rank': 63,
-      'model': 'Beam',
-      'effort': 'Max',
-      'score': 53.66,
-      'costUsd': null,
-      'timeSec': 98,
-      'timeStr': '01:38',
-      'harness': 'OpenCode',
-      'laravel': 15.7,
-      'reactTs': 15.33,
-      'bugFinding': 2.36,
-      'edgeCase': 11.2,
-      'src': 'aggregate'
-    },
-    {
       'rank': 64,
-      'model': 'Composer 2.5',
-      'effort': null,
-      'score': 48.16,
-      'costUsd': 0.1,
-      'timeSec': 161,
-      'timeStr': '02:41',
-      'harness': 'Cursor',
-      'laravel': 16,
-      'reactTs': 15.83,
-      'bugFinding': 3.3,
-      'edgeCase': 10.1,
-      'src': 'aggregate'
-    },
-    {
-      'rank': 65,
       'model': 'Nemotron 3.5 Super VL',
       'effort': 'High',
       'score': 45.68,

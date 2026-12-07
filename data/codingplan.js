@@ -1,4 +1,4 @@
-// 数据源:套餐与月价 codingplan.fyi(开源 MIT);额度补充 realapipricing.com(开源 MIT,https://github.com/Fei2411/real-api-pricing),更新于 2026-12-04
+// 数据源:套餐与月价 codingplan.fyi(开源 MIT);额度补充 realapipricing.com(开源 MIT,https://github.com/Fei2411/real-api-pricing),更新于 2026-12-07
 // 来源:https://www.codingplan.fyi/plans.json(内嵌 planModels)、config.json、models.json、platforms.json;补充:https://realapipricing.com/data/points.json
 // 字段说明:groups[]=精选模型分组比价行(旧视图);plans[]=全部在售/受限套餐目录
 //   (slug/name/platform/status/billing/origin/fee/currency/feeCny/models[]);
@@ -12,9 +12,9 @@ window.CODINGPLAN = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'supplementUrl': 'https://realapipricing.com/data/points.json',
-  'updated': '2026-12-04',
-  'siteUpdated': '2026.12.01',
-  'refreshedAt': '2026-12-04 11:21',
+  'updated': '2026-12-07',
+  'siteUpdated': '2026.12.04',
+  'refreshedAt': '2026-12-07 11:41',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
@@ -1708,13 +1708,133 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
+          'platform': '优云智算',
+          'model': 'DeepSeek-V4-Flash-0731',
+          'plan': 'Ultra',
+          'qualifier': '',
+          'price': '¥999 / 月',
+          'unit': '¥64.0385 / 亿',
+          'usage': '15.6亿',
+          'featured': false
+        },
+        {
+          'platform': '优云智算',
+          'model': 'DeepSeek-V4.1-Flash',
+          'plan': 'Ultra',
+          'qualifier': '',
+          'price': '¥999 / 月',
+          'unit': '¥64.0385 / 亿',
+          'usage': '15.6亿',
+          'featured': false
+        },
+        {
+          'platform': '优云智算',
+          'model': 'DeepSeek-V4-Flash-0731',
+          'plan': 'Max',
+          'qualifier': '',
+          'price': '¥799 / 月',
+          'unit': '¥64.4355 / 亿',
+          'usage': '12.4亿',
+          'featured': false
+        },
+        {
+          'platform': '优云智算',
+          'model': 'DeepSeek-V4.1-Flash',
+          'plan': 'Max',
+          'qualifier': '',
+          'price': '¥799 / 月',
+          'unit': '¥64.4355 / 亿',
+          'usage': '12.4亿',
+          'featured': false
+        },
+        {
+          'platform': '优云智算',
+          'model': 'DeepSeek-V4-Flash-0731',
+          'plan': 'Mini',
+          'qualifier': '',
+          'price': '¥49 / 月',
+          'unit': '¥64.4737 / 亿',
+          'usage': '0.76亿',
+          'featured': false
+        },
+        {
+          'platform': '优云智算',
+          'model': 'DeepSeek-V4.1-Flash',
+          'plan': 'Mini',
+          'qualifier': '',
+          'price': '¥49 / 月',
+          'unit': '¥64.4737 / 亿',
+          'usage': '0.76亿',
+          'featured': false
+        },
+        {
+          'platform': '优云智算',
+          'model': 'DeepSeek-V4-Flash-0731',
+          'plan': 'Lite',
+          'qualifier': '',
+          'price': '¥99 / 月',
+          'unit': '¥65.1316 / 亿',
+          'usage': '1.52亿',
+          'featured': false
+        },
+        {
+          'platform': '优云智算',
+          'model': 'DeepSeek-V4.1-Flash',
+          'plan': 'Lite',
+          'qualifier': '',
+          'price': '¥99 / 月',
+          'unit': '¥65.1316 / 亿',
+          'usage': '1.52亿',
+          'featured': false
+        },
+        {
+          'platform': '优云智算',
+          'model': 'DeepSeek-V4-Flash-0731',
+          'plan': 'Basic',
+          'qualifier': '',
+          'price': '¥199 / 月',
+          'unit': '¥65.4605 / 亿',
+          'usage': '3.04亿',
+          'featured': false
+        },
+        {
+          'platform': '优云智算',
+          'model': 'DeepSeek-V4.1-Flash',
+          'plan': 'Basic',
+          'qualifier': '',
+          'price': '¥199 / 月',
+          'unit': '¥65.4605 / 亿',
+          'usage': '3.04亿',
+          'featured': false
+        },
+        {
+          'platform': '优云智算',
+          'model': 'DeepSeek-V4-Flash-0731',
+          'plan': 'Pro',
+          'qualifier': '',
+          'price': '¥499 / 月',
+          'unit': '¥65.6579 / 亿',
+          'usage': '7.6亿',
+          'featured': false
+        },
+        {
+          'platform': '优云智算',
+          'model': 'DeepSeek-V4.1-Flash',
+          'plan': 'Pro',
+          'qualifier': '',
+          'price': '¥499 / 月',
+          'unit': '¥65.6579 / 亿',
+          'usage': '7.6亿',
+          'featured': false
+        },
+        {
           'platform': '字节·方舟 Coding Plan',
           'model': 'Kimi-K2.8-Preview',
           'plan': 'Lite',
           'qualifier': '',
           'price': '¥40 / 月',
-          'unit': '¥64 / 亿',
-          'usage': '0.625亿',
+          'unit': '¥73.3333 / 亿',
+          'usage': '0.545亿',
           'featured': true
         },
         {
@@ -1723,129 +1843,9 @@ window.CODINGPLAN = {
           'plan': 'Pro',
           'qualifier': '',
           'price': '¥200 / 月',
-          'unit': '¥64 / 亿',
-          'usage': '3.13亿',
+          'unit': '¥73.3333 / 亿',
+          'usage': '2.73亿',
           'featured': true
-        },
-        {
-          'platform': '优云智算',
-          'model': 'DeepSeek-V4-Flash-0731',
-          'plan': 'Ultra',
-          'qualifier': '',
-          'price': '¥999 / 月',
-          'unit': '¥64.0385 / 亿',
-          'usage': '15.6亿',
-          'featured': false
-        },
-        {
-          'platform': '优云智算',
-          'model': 'DeepSeek-V4.1-Flash',
-          'plan': 'Ultra',
-          'qualifier': '',
-          'price': '¥999 / 月',
-          'unit': '¥64.0385 / 亿',
-          'usage': '15.6亿',
-          'featured': false
-        },
-        {
-          'platform': '优云智算',
-          'model': 'DeepSeek-V4-Flash-0731',
-          'plan': 'Max',
-          'qualifier': '',
-          'price': '¥799 / 月',
-          'unit': '¥64.4355 / 亿',
-          'usage': '12.4亿',
-          'featured': false
-        },
-        {
-          'platform': '优云智算',
-          'model': 'DeepSeek-V4.1-Flash',
-          'plan': 'Max',
-          'qualifier': '',
-          'price': '¥799 / 月',
-          'unit': '¥64.4355 / 亿',
-          'usage': '12.4亿',
-          'featured': false
-        },
-        {
-          'platform': '优云智算',
-          'model': 'DeepSeek-V4-Flash-0731',
-          'plan': 'Mini',
-          'qualifier': '',
-          'price': '¥49 / 月',
-          'unit': '¥64.4737 / 亿',
-          'usage': '0.76亿',
-          'featured': false
-        },
-        {
-          'platform': '优云智算',
-          'model': 'DeepSeek-V4.1-Flash',
-          'plan': 'Mini',
-          'qualifier': '',
-          'price': '¥49 / 月',
-          'unit': '¥64.4737 / 亿',
-          'usage': '0.76亿',
-          'featured': false
-        },
-        {
-          'platform': '优云智算',
-          'model': 'DeepSeek-V4-Flash-0731',
-          'plan': 'Lite',
-          'qualifier': '',
-          'price': '¥99 / 月',
-          'unit': '¥65.1316 / 亿',
-          'usage': '1.52亿',
-          'featured': false
-        },
-        {
-          'platform': '优云智算',
-          'model': 'DeepSeek-V4.1-Flash',
-          'plan': 'Lite',
-          'qualifier': '',
-          'price': '¥99 / 月',
-          'unit': '¥65.1316 / 亿',
-          'usage': '1.52亿',
-          'featured': false
-        },
-        {
-          'platform': '优云智算',
-          'model': 'DeepSeek-V4-Flash-0731',
-          'plan': 'Basic',
-          'qualifier': '',
-          'price': '¥199 / 月',
-          'unit': '¥65.4605 / 亿',
-          'usage': '3.04亿',
-          'featured': false
-        },
-        {
-          'platform': '优云智算',
-          'model': 'DeepSeek-V4.1-Flash',
-          'plan': 'Basic',
-          'qualifier': '',
-          'price': '¥199 / 月',
-          'unit': '¥65.4605 / 亿',
-          'usage': '3.04亿',
-          'featured': false
-        },
-        {
-          'platform': '优云智算',
-          'model': 'DeepSeek-V4-Flash-0731',
-          'plan': 'Pro',
-          'qualifier': '',
-          'price': '¥499 / 月',
-          'unit': '¥65.6579 / 亿',
-          'usage': '7.6亿',
-          'featured': false
-        },
-        {
-          'platform': '优云智算',
-          'model': 'DeepSeek-V4.1-Flash',
-          'plan': 'Pro',
-          'qualifier': '',
-          'price': '¥499 / 月',
-          'unit': '¥65.6579 / 亿',
-          'usage': '7.6亿',
-          'featured': false
         },
         {
           'platform': 'WorkBuddy / CodeBuddy',
@@ -2666,26 +2666,6 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
-          'platform': '字节·方舟 Coding Plan',
-          'model': 'GLM-5.3',
-          'plan': 'Lite',
-          'qualifier': '',
-          'price': '¥40 / 月',
-          'unit': '¥60 / 亿',
-          'usage': '0.667亿',
-          'featured': true
-        },
-        {
-          'platform': '字节·方舟 Coding Plan',
-          'model': 'GLM-5.3',
-          'plan': 'Pro',
-          'qualifier': '',
-          'price': '¥200 / 月',
-          'unit': '¥60 / 亿',
-          'usage': '3.33亿',
-          'featured': true
-        },
-        {
           'platform': '智谱AI',
           'model': 'GLM-5.3',
           'plan': '新Lite',
@@ -2733,6 +2713,26 @@ window.CODINGPLAN = {
           'price': '¥1,399 / 月',
           'unit': '¥67.3379 / 亿',
           'usage': '20.8亿',
+          'featured': true
+        },
+        {
+          'platform': '字节·方舟 Coding Plan',
+          'model': 'GLM-5.3',
+          'plan': 'Lite',
+          'qualifier': '',
+          'price': '¥40 / 月',
+          'unit': '¥73.3333 / 亿',
+          'usage': '0.545亿',
+          'featured': true
+        },
+        {
+          'platform': '字节·方舟 Coding Plan',
+          'model': 'GLM-5.3',
+          'plan': 'Pro',
+          'qualifier': '',
+          'price': '¥200 / 月',
+          'unit': '¥73.3333 / 亿',
+          'usage': '2.73亿',
           'featured': true
         },
         {
@@ -4805,11 +4805,11 @@ window.CODINGPLAN = {
         {
           'm': 'Doubao-Seed-Evolving',
           't': '',
-          'u': 0.3333333333333333,
+          'u': 0.26666666666666666,
           'q': [
             null,
             null,
-            120,
+            150,
             null
           ],
           's': 'c',
@@ -4820,11 +4820,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K2.8-Preview',
           't': '',
-          'u': 0.64,
+          'u': 0.7333333333333333,
           'q': [
             null,
             null,
-            62.5,
+            54.5,
             null
           ],
           's': 'c',
@@ -4850,11 +4850,11 @@ window.CODINGPLAN = {
         {
           'm': 'GLM-5.3',
           't': '',
-          'u': 0.6000000000000001,
+          'u': 0.7333333333333333,
           'q': [
             null,
             null,
-            66.7,
+            54.5,
             null
           ],
           's': 'c',
@@ -4895,11 +4895,11 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4.1-Flash-1017',
           't': '',
-          'u': 0.1,
+          'u': 0.13999999999999999,
           'q': [
             null,
             null,
-            400,
+            285.7,
             null
           ],
           's': 'c',
@@ -4910,11 +4910,11 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4.1-Flash-1017',
           't': '[Economy]',
-          'u': 0.13333333333333333,
+          'u': 0.16,
           'q': [
             null,
             null,
-            300,
+            250,
             null
           ],
           's': 'c',
@@ -4925,11 +4925,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3.1-Pro',
           't': '',
-          'u': 0.4666666666666667,
+          'u': 0.3333333333333333,
           'q': [
             null,
             null,
-            85.7,
+            120,
             null
           ],
           's': 'c',
@@ -4940,11 +4940,11 @@ window.CODINGPLAN = {
         {
           'm': 'GLM-5.4',
           't': '',
-          'u': 0.4799999999999999,
+          'u': 0.5866666666666668,
           'q': [
             null,
             null,
-            83.3,
+            68.2,
             null
           ],
           's': 'c',
@@ -5029,11 +5029,11 @@ window.CODINGPLAN = {
         {
           'm': 'Doubao-Seed-Evolving',
           't': '',
-          'u': 0.3333333333333333,
+          'u': 0.26666666666666666,
           'q': [
             null,
             null,
-            600,
+            750,
             null
           ],
           's': 'c',
@@ -5044,11 +5044,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K2.8-Preview',
           't': '',
-          'u': 0.64,
+          'u': 0.7333333333333333,
           'q': [
             null,
             null,
-            312.5,
+            272.7,
             null
           ],
           's': 'c',
@@ -5074,11 +5074,11 @@ window.CODINGPLAN = {
         {
           'm': 'GLM-5.3',
           't': '',
-          'u': 0.6000000000000001,
+          'u': 0.7333333333333333,
           'q': [
             null,
             null,
-            333.3,
+            272.7,
             null
           ],
           's': 'c',
@@ -5119,11 +5119,11 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4.1-Flash-1017',
           't': '',
-          'u': 0.1,
+          'u': 0.13999999999999999,
           'q': [
             null,
             null,
-            2000,
+            1428.6,
             null
           ],
           's': 'c',
@@ -5134,11 +5134,11 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4.1-Flash-1017',
           't': '[Economy]',
-          'u': 0.13333333333333333,
+          'u': 0.16,
           'q': [
             null,
             null,
-            1500,
+            1250,
             null
           ],
           's': 'c',
@@ -5149,11 +5149,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3.1-Pro',
           't': '',
-          'u': 0.4666666666666667,
+          'u': 0.3333333333333333,
           'q': [
             null,
             null,
-            428.6,
+            600,
             null
           ],
           's': 'c',
@@ -5164,11 +5164,11 @@ window.CODINGPLAN = {
         {
           'm': 'GLM-5.4',
           't': '',
-          'u': 0.48,
+          'u': 0.5866666666666667,
           'q': [
             null,
             null,
-            416.7,
+            340.9,
             null
           ],
           's': 'c',

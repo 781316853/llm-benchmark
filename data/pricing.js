@@ -1,4 +1,4 @@
-// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-04
+// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-07
 // 来源:https://www.codingplan.fyi/plans.json + config.json(汇率;https://models.dev/api.json 仅补缺;官方:https://www.codingplan.fyi/?view=usage)
 // 字段说明:models[]=模型级标准价(id=canonical 模型名/slug=源站或 models.dev 键/
 //   inputCnyPerM·cacheCnyPerM·outputCnyPerM=输入·缓存输入·输出单价(人民币/百万 token)/
@@ -18,8 +18,8 @@ window.PRICING = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
-  'updated': '2026-12-04',
-  'refreshedAt': '2026-12-04 11:21',
+  'updated': '2026-12-07',
+  'refreshedAt': '2026-12-07 11:41',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -32,9 +32,9 @@ window.PRICING = {
     'comparable': 1277,
     'models': 124,
     'unresolved': 16,
-    'ranked': 44,
-    'supplemented': 3,
-    'carriedOver': 0,
+    'ranked': 45,
+    'supplemented': 2,
+    'carriedOver': 1,
     'seeded': 0,
     'missingRanked': 1
   },
@@ -269,15 +269,6 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'GLM-5.4',
-      'slug': 'glm-5.4',
-      'inputCnyPerM': 8.127088,
-      'cacheCnyPerM': 2.031772,
-      'outputCnyPerM': 28.444808,
-      'costPerM': 2.438126,
-      'priceSource': 'models.dev:zhipuai'
-    },
-    {
       'id': 'Qwen3.8-Max',
       'slug': 'qwen-3-8-max',
       'inputCnyPerM': 13.6,
@@ -294,6 +285,15 @@ window.PRICING = {
       'outputCnyPerM': 102,
       'costPerM': 2.397,
       'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'GLM-5.4',
+      'slug': 'glm-5.4',
+      'inputCnyPerM': 9.52,
+      'cacheCnyPerM': 1.904,
+      'outputCnyPerM': 29.92,
+      'costPerM': 2.3868,
+      'priceSource': 'models.dev:alibaba'
     },
     {
       'id': 'Qwen3.6-Max',

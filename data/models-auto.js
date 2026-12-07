@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-05',
+  'updated': '2026-12-07',
   'stats': {
-    'total': 357,
-    'knownVendor': 329,
-    'otherVendor': 28,
-    'skippedManual': 2513,
+    'total': 365,
+    'knownVendor': 336,
+    'otherVendor': 29,
+    'skippedManual': 2530,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -62,6 +62,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Amazon Ergo 1.0',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'Amazon Ergo 1.0'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Amazon Nova Lite',
       'vendor': '亚马逊',
       'color': '#9298A1',
@@ -94,6 +103,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Apodex 1.1 Mini'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Astra',
+      'vendor': 'OpenAI',
+      'color': '#35C7A4',
+      'aliases': [
+        'Astra'
       ],
       'auto': true
     },
@@ -480,6 +498,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'DeepSeek V4',
+      'vendor': 'DeepSeek',
+      'color': '#6E8CFF',
+      'aliases': [
+        'DeepSeek V4'
+      ],
+      'auto': true
+    },
+    {
       'id': 'DeepSeek V4 Flash 0423',
       'vendor': 'DeepSeek',
       'color': '#6E8CFF',
@@ -613,7 +640,7 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'Ergo',
-      'vendor': '其他',
+      'vendor': 'amazon',
       'color': '#9298A1',
       'aliases': [
         'Ergo'
@@ -881,6 +908,24 @@ window.MODEL_MAP_AUTO = {
       'color': '#35C7A4',
       'aliases': [
         'GPT-5.6 Luna 2026-07-30'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'GPT-6 Luna None',
+      'vendor': 'OpenAI',
+      'color': '#35C7A4',
+      'aliases': [
+        'GPT-6 Luna None'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'GPT-6.1 Terra None',
+      'vendor': 'OpenAI',
+      'color': '#35C7A4',
+      'aliases': [
+        'GPT-6.1 Terra None'
       ],
       'auto': true
     },
@@ -2288,6 +2333,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Muse 1.3',
+      'vendor': 'Meta',
+      'color': '#6791F2',
+      'aliases': [
+        'Muse 1.3'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Muse Ember',
       'vendor': 'Meta',
       'color': '#6791F2',
@@ -3073,11 +3127,14 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Qwen4-35B-A3B',
-      'vendor': '阿里巴巴',
-      'color': '#9298A1',
+      'id': 'Qwen4 35B A3B',
+      'vendor': 'Alibaba',
+      'color': '#FF9A3D',
       'aliases': [
-        'Qwen4-35B-A3B'
+        'Qwen4 35B A3B',
+        'Qwen4 35B-A3B',
+        'Qwen4-35B-A3B',
+        'qwen4-35b-a3b'
       ],
       'auto': true
     },
@@ -3276,6 +3333,16 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Tinsel Alpha',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'Tinsel Alpha',
+        'tinsel-alpha'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Tiny Recursion Model (TRM)',
       'vendor': 'Bespoke',
       'color': '#9298A1',
@@ -3341,6 +3408,15 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'V0-1.5-Md',
         'v0-1.5-md'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Yi-Chia Chen @ Fields Model',
+      'vendor': 'ARC Prize 2026',
+      'color': '#9298A1',
+      'aliases': [
+        'Yi-Chia Chen @ Fields Model'
       ],
       'auto': true
     },

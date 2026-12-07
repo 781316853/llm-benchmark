@@ -1,4 +1,4 @@
-// 数据源:GPQA Diamond(研究生级科学问答,198 题子集,更新于 2026-12-04)
+// 数据源:GPQA Diamond(研究生级科学问答,198 题子集,更新于 2026-12-07)
 // 主源:https://www.datalearner.com/api/get-benchmark-detail/gpqa-diamond(T2 厂商官方发布成绩转录,单请求取全量)
 // 补充:https://benchlm.ai/benchmarks/gpqa-diamond(T3 第三方镜像,只补主源未收录的模型)
 // 渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数
@@ -12,13 +12,13 @@ window.GPQA_DIAMOND = {
   'apiUrl': 'https://www.datalearner.com/api/get-benchmark-detail/gpqa-diamond',
   'officialUrl': 'https://github.com/idavidrein/gpqa',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
-  'updated': '2026-12-04',
-  'refreshedAt': '2026-12-04 11:21',
+  'updated': '2026-12-07',
+  'refreshedAt': '2026-12-07 11:41',
   'stats': {
     'tasks': 198,
     'entries': 270,
     'datalearner': 284,
-    'benchlm': 90
+    'benchlm': 91
   },
   'desc': 'GPQA Diamond:研究生级科学问答基准的 198 题高质量子集(生物 / 物理 / 化学),题目由领域专家编写、四选一随机猜测基线 25%;本表 score 为正确率(%),统一无工具口径。主源为 datalearner 转录的厂商官方发布成绩(292 条,覆盖开源与部分闭源);benchlm.ai 镜像只补主源未收录的模型(90 条),两源模型池互补。',
   'models': [
