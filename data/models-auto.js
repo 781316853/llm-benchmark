@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-06',
+  'updated': '2026-12-07',
   'stats': {
-    'total': 361,
+    'total': 362,
     'knownVendor': 333,
-    'otherVendor': 28,
-    'skippedManual': 2518,
+    'otherVendor': 29,
+    'skippedManual': 2520,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -3220,6 +3220,16 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Ternary Bonsai 2 27B'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Tinsel Alpha',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'Tinsel Alpha',
+        'tinsel-alpha'
       ],
       'auto': true
     },

@@ -17,7 +17,7 @@ window.AICODINGDAILY = {
   },
   'updated': '',
   'refreshNote': '源站按周更新',
-  'refreshedAt': '2026-12-07 05:59',
+  'refreshedAt': '2026-12-07 11:41',
   'stats': {
     'entries': 64,
     'models': 42
