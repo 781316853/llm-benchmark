@@ -1,6 +1,6 @@
-// 数据源:ModelDial 雷达(源站快照 2026-12-07;第三方独立实测的综合能力榜)
+// 数据源:ModelDial 雷达(源站快照 2026-12-08;第三方独立实测的综合能力榜)
 // 站点:https://modeldial.com/radar(口径说明 https://modeldial.com/method)
-// 接口:https://modeldial.com/data/overview.json(snapshot overall-5f23c14d2dae723970030521,policy five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130)
+// 接口:https://modeldial.com/data/overview.json(snapshot overall-885706c6d60b424d1cd4c0cd,policy five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130)
 // 授权:CC BY 4.0 · 用途:仅学习与对比展示
 // 综合分口径(v3 五轴):后端与测试 25% + 前端与交互 20% + 自主交付 25% + 视觉审美 15% + 可维护性 15%(五分项均 0-100);
 //   v3 起 knowledge(知识与推理)退出加权,第三轴改由 mainlineClosure(自主交付)承担;
@@ -19,14 +19,14 @@ window.MODELDIAL = {
   'methodUrl': 'https://modeldial.com/method',
   'apiUrl': 'https://modeldial.com/data/overview.json',
   'license': 'CC BY 4.0',
-  'batchId': 'overall-5f23c14d2dae723970030521',
+  'batchId': 'overall-885706c6d60b424d1cd4c0cd',
   'batchRevision': 89,
-  'batchPublishedAt': '2026-12-07T02:19:32.065Z',
-  'publicationKey': 'sha256:d792354f0aa45c6fdf004436ed7662d5cc7265f799cc655413c9be42c86ef900',
-  'viewKey': '022b6803d0ce89777e57a8f72d84409ccaf5b7d5289b7a61910690579cb20d41',
+  'batchPublishedAt': '2026-12-08T04:17:06.510Z',
+  'publicationKey': 'sha256:fa60b1ddf99ced8e6bdc2e701f47aa5d0436fa566b27531b2be779ec7b85a64f',
+  'viewKey': '79f84029699ab2699d8e642a2a29489cc325bc042220175082a0f96ed3c43bb8',
   'scorePolicy': 'five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130',
-  'updated': '2026-12-07',
-  'refreshedAt': '2026-12-07 23:56',
+  'updated': '2026-12-08',
+  'refreshedAt': '2026-12-08 13:17',
   'weights': {
     'backend': 0.25,
     'frontend': 0.2,
@@ -1254,7 +1254,7 @@ window.MODELDIAL = {
       'apiRankEligible': true,
       'productName': null,
       'releaseDate': '2026-11-24',
-      'isNew': true,
+      'isNew': false,
       'elapsedMs': 6449648,
       'costUsd': null,
       'tokens': 81782677,
@@ -3936,7 +3936,7 @@ window.MODELDIAL = {
       'apiRankEligible': true,
       'productName': null,
       'releaseDate': '2026-11-24',
-      'isNew': true,
+      'isNew': false,
       'elapsedMs': 6449648,
       'costUsd': null,
       'tokens': 81782677,

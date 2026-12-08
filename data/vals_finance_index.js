@@ -1,4 +1,4 @@
-// 数据源:Vals Finance Index(Vals AI,源站更新 2026-12-02)
+// 数据源:Vals Finance Index(Vals AI,源站更新 2026-12-03)
 // 来源:https://www.vals.ai/benchmarks/finance_index
 // 字段:models[]=模型级主榜(按 accuracy 降序);accuracy=准确率/指数分(%);costPerTest=每测试平均成本($);
 //      latencyS=每测试平均耗时(秒);harness=实测所用 harness(源站有则记)
@@ -8,8 +8,8 @@ window.VALSFINANCEINDEX = {
   'url': 'https://www.vals.ai/benchmarks/finance_index',
   'officialUrl': 'https://www.vals.ai/benchmarks/finance_index',
   'version': '1',
-  'updated': '2026-12-02',
-  'refreshedAt': '2026-12-07 23:56',
+  'updated': '2026-12-03',
+  'refreshedAt': '2026-12-08 13:17',
   'stats': {
     'models': 48
   },

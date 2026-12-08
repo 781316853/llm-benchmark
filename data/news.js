@@ -2,17 +2,113 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-07',
+  'updated': '2026-12-08',
   'retentionDays': 2,
   'types': [
     '要闻',
     '开发生态',
+    '模型发布',
     '技术与洞察',
     '前瞻与传闻',
-    '产品应用',
-    '行业动态'
+    '产品应用'
   ],
   'items': [
+    {
+      'date': '2026-12-08',
+      'title': '阿里发布 HappyWan：单次 45 秒、支持 70 个参考',
+      'brief': '阿里 ATH 团队推出新一代统一视频生成模型 HappyWan ，此前曾以 Black Falcon 代号在 Higgsfield Arena 排名第一。',
+      'url': 'https://x.com/HappyWanAI/status/2129968179116113926',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-08',
+      'title': 'Qoder 限时免费开放 MiniMax M4，每日提供免费额度',
+      'brief': 'Qoder 宣布， 12 月 8 日至 12 日 ， MiniMax M4 在 Qoder 和 Qoder CN 全系列产品限时免费，新注册用户和个人版付费老用户每天可使用专属免费额度。',
+      'url': 'https://mp.weixin.qq.com/s/Q71_NbeTMLBI_svFJQhNwg',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-08',
+      'title': 'OpenAI 等公司发起 Interoperable Context 工作组',
+      'brief': 'OpenAI 、 Notion 、 Microsoft 和 NVIDIA 共同发起 Interoperable Context 工作组，推动用户在不同 AI 工具和 agent 之间共享知识库、文档、指令及 Skills 等信息。',
+      'url': 'https://interoperable-context.org/letter',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-08',
+      'title': 'Vidu AI 团队发布并开源 Vidu S3 模型',
+      'brief': 'Vidu AI 团队发布并开源 Vidu S3 模型，提供数字人实时互动和视频编辑能力。',
+      'url': 'https://github.com/shengshu-ai/Vidu-S3',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-08',
+      'title': 'Cohere 发布并开源语音识别模型 Transcribe 2',
+      'brief': 'Cohere 发布并开源语音识别模型 Transcribe 2 及 Nano 版本，参数分别为 20 亿 和 4.5 亿 ，均采用 Apache 2.0 许可。',
+      'url': 'https://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-08',
+      'title': 'Mistral 发布并开源 Mistral Multimodal Embed',
+      'brief': 'Mistral 发布并开源多模态 embedding 模型 Mistral Multimodal Embed ，该模型也称 Clipstral ，拥有 12.4 亿参数 。该模型将图像、视频和多语言文本映射到同一 embedding 空间，支持跨模态检索、分类和去重，可按原始分辨率处理图像与视频，文本没有固定长度上限。',
+      'url': 'https://mistral.ai/news/mistral-multimodal-embed/',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-08',
+      'title': 'OpenCode 为 OpenCode Go 推出 Step5 限时优惠',
+      'brief': 'OpenCode 宣布，未来 两周 内， OpenCode Go 用户可获得价值 60 美元 的 Step5 使用额度。',
+      'url': 'https://x.com/opencode/status/2129969714910884194',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-08',
+      'title': 'Kimi Code 桌面端支持 Remote SSH，像操作本地一样操作服务器',
+      'brief': 'Kimi Code 桌面端现已支持 Remote SSH ，用户可以在桌面端向远程开发机下达任务、管理会话、编辑文件和查看代码变更，项目文件的读写与 Agent 任务执行都在远程机器上进行。',
+      'url': 'https://mp.weixin.qq.com/s/S8GEbFD0q377eAZ1NaSvqA',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-08',
+      'title': 'Google 为 Gemini 4 新增 SSD 缓存，全局未命中次数减半',
+      'brief': 'Google 为 Gemini API 中的 Gemini 4 模型新增了基于 SSD 的持久化隐式缓存。此前仅存于内存的缓存前缀在移出内存后，可加密保存至 SSD 最多 12 小时 ，且不另收存储费。命中 SSD 缓存的输入 token 同样享受比普通输入低 95% 的费率，缓存按项目隔离。',
+      'url': 'https://x.com/patloeber/status/2129906548365287800',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-08',
+      'title': 'Google DeepMind 员工称 Gemini API 速率限制将提至 3 倍',
+      'brief': 'Google DeepMind 工作人员 Logan Kilpatrick 表示，他要求团队将 Gemini API 的所有速率限制提高至原来的 3 倍 ，预计太平洋时间 12 月 7 日上午 生效。',
+      'url': 'https://x.com/JackWoth98/status/2129920471621853320',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-08',
+      'title': 'Meta 宣布个人 AI agent Muse 在欧盟 27 国上线',
+      'brief': 'Meta 宣布个人 AI agent Muse 在欧盟 27 个国家上线， 18 岁及以上用户可通过 iOS、Android 和网页端使用。',
+      'url': 'https://x.com/Muse/status/2129940740986098044',
+      'source': '橘鸦AI早报',
+      'type': '产品应用'
+    },
+    {
+      'date': '2026-12-08',
+      'title': 'Google Labs 为 Pomelli 新增 3 种视频格式',
+      'brief': 'Google Labs 为 Pomelli 新增 3 种视频格式 ，分别是多场景宣传片、精彩集锦和产品实操演示。用户可以将照片和手机拍摄的视频片段制作成商业宣传视频。Pomelli 还能利用这些素材生成动态图片。',
+      'url': 'https://labs.google/pomelli',
+      'source': '橘鸦AI早报',
+      'type': '产品应用'
+    },
     {
       'date': '2026-12-07',
       'title': 'OpenCode 上线 SubQ Savant 1.4，支持 400 万上下文',
@@ -58,94 +154,6 @@ window.NEWS = {
       'title': '美国国家安全局据报考虑广泛限制 AI 企业借助 AI 开展密码学研究',
       'brief': '据路透社援引知情人士报道，美国国家安全局（ NSA ）正考虑对 AI 企业借助 AI 开展的密码学研究实施广泛限制。潜在措施包括要求从事敏感研究的 AI 行业人员取得美国政府安全许可，限制商业用户使用 AI 寻找密码算法弱点，并要求 NSA 优先审阅 AI 辅助破译的重大发现。',
       'url': 'https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-06',
-      'title': 'Anthropic 与 OpenAI 称测试内部模型时发现密码学弱点',
-      'brief': 'Anthropic 与 OpenAI 发布联合声明称，测试未发布模型时，两家分别发现保护互联网的部分密码技术存在弱点，弱点在底层数学中一直存在，不影响 NIST 后量子标准，对公众也不构成直接威胁。',
-      'url': 'https://anthropic.com/news/joint-statement-cryptography',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-06',
-      'title': 'Antigravity 周活达 500 万，重置 Gemini 额度',
-      'brief': 'Google Antigravity 负责人 Varun Mohan 在 X 上发帖宣布，Antigravity 增长迅速，周活跃用户刚刚达到 500 万 。',
-      'url': 'https://x.com/_mohansolo/status/2129336314948681895',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-06',
-      'title': '免费匿名模型 Tinsel Alpha 上线',
-      'brief': 'OpenRouter 与 OpenCode 上线匿名新模型 Tinsel-alpha ，面向高频编码和工具使用任务，可用于定向代码编辑、工具调用和提取文档关键信息。 100 万 token 上下文，输入支持文本、图片、视频、文件和音频，输出为文本。目前可通过 OpenRouter 免费调用，平台未公布免费期截止时间，模型可能随时下线。 OpenCode 称该模型未来几天免费、仅部分地区可用。',
-      'url': 'https://x.com/OpenRouter/status/2129023077044670466',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-06',
-      'title': 'Antigravity 云端 Agent 新增定时任务与插件',
-      'brief': 'Google Antigravity 的云端 Agent 加入交互式终端、 Git 集成、浏览器和定时任务，开发者可以把原先需要在本机操作的开发任务交给云端执行。 /swarm 可以让多个云端 Agent 在共享看板上分工编码、测试和验证。插件市场同时新增 超过 80 个插件 ，支持一键安装，并通过 OAuth 连接 Canva 、 Firebase 等服务。云端任务在本地设备关闭后仍可继续运行。',
-      'url': 'https://x.com/_mohansolo/status/2129020812846125450',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-06',
-      'title': '部分 ChatGPT 用户反馈额度重置',
-      'brief': '近期有部分 ChatGPT 用户反馈自己的使用额度已重置，也有用户表示额度没有变化。 OpenAI 正分批推进 Chat 和 Work 的合并。一种可能是，已完成合并的账户在切换时重置了额度，尚未切换的账户仍沿用原来的额度周期。 OpenAI 尚未确认这次重置是否与合并有关。',
-      'url': 'https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
-    },
-    {
-      'date': '2026-12-06',
-      'title': 'Grok Bot 推出电话拨打功能可接入 Apple Health',
-      'brief': 'Grok Bot 近日发布多项更新，现可使用用户本人的（美国）电话号码拨打电话，iOS 支持主屏幕小组件，Android 可将其设为默认助手来发起语音聊天。语音模式支持 0.5 倍至 2 倍 语速，用户可在对话中切换声音和语言。',
-      'url': 'https://x.com/bot/status/2128928386970255681',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
-    },
-    {
-      'date': '2026-12-06',
-      'title': 'OpenAI 称找到光滑四维庞加莱猜想的反例',
-      'brief': 'OpenAI 在其数学代码库 openai/math 新增 Family 381 ，收入 六篇 预印本，从 Khovanov 同调与非阿贝尔单极子两条路线构造异四维球面。',
-      'url': 'https://github.com/openai/math/pull/7',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-12-06',
-      'title': 'OpenAI 补发更多模型的预训练 Perplexity 曲线',
-      'brief': 'Anthropic 近日发布预训练 loss 数据后，曾参与领导 GPT-4o 预训练的 OpenAI 研究人员 Aidan Clark 在 X 上补发了 11 款已发布模型的预训练 Perplexity 数据。图中， GPT-6.2 Sol 的 Log-PPL 为 0.772 。',
-      'url': 'https://x.com/_aidan_clark_/status/2129076217538367724',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-12-06',
-      'title': 'Google DeepMind 发布 Formal Papers 论文形式化库',
-      'brief': 'Google DeepMind 在 GitHub 发布 Formal Papers 与共享库 PaperLib ，用 AI 把数学和计算机科学论文改写成 Lean 4 代码并加以证明。',
-      'url': 'https://github.com/google-deepmind/formal-papers',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-12-06',
-      'title': 'Gemini 4 Neon 两周 API 用量突破 100 万亿 token',
-      'brief': 'Google 首席执行官 Sundar Pichai 表示， Gemini 4 Neon 上线约 两周 ，API 累计用量突破 100 万亿 token 。他称，Neon 达到这一用量门槛的速度比 Google 以往任何模型都快 50% ，同期公布的 AI 开发平台 Antigravity 日活用户增幅超过 60% 。',
-      'url': 'https://x.com/sundarpichai/status/2129009868380279120',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-12-06',
-      'title': '博主称 OpenAI 疑似灰测 GPT-6.3 Astra，少量用户被路由',
-      'brief': '多位博主发帖称， OpenAI 疑似灰度测试新模型，部分 GPT-6.2 Astra 用户被路由到疑似 6.3 的新版本。',
-      'url': 'https://x.com/cccch1mneyyyy/status/2129262749201174603',
       'source': '橘鸦AI早报',
       'type': '前瞻与传闻'
     }

@@ -1,4 +1,4 @@
-// 数据源:ModelDial 订阅额度(源站 2026-12-03;https://modeldial.com/subscriptions?period=week&view=catalog)
+// 数据源:ModelDial 订阅额度(源站 2026-12-08;https://modeldial.com/subscriptions?period=week&view=catalog)
 // 抓取方式:订阅页 HTML → Next.js chunk 内嵌数据(套餐记录 + 第三方平台目录);页面结构变更会 fail-soft 保留旧文件。
 // 字段:plans[]={slug/alias 可合并到的 codingplan slug/name/nameEn/platform/platformEn/fee/currency/feeCny/dm/legacy/models[]};
 //   models[]={m 模型名/mEn 英文名/t 档位/u ¥每亿/q 四档月额度(仅 95% 单值)/s=m/w 实测|estimate/d 数据日期/a API 等值(USD/月)}。
@@ -10,9 +10,9 @@ window.MODELDIAL_SUBS = {
   'url': 'https://modeldial.com/subscriptions?period=week&view=catalog',
   'host': 'modeldial.com',
   'license': '见源站;引用请标注 ModelDial',
-  'updated': '2026-12-07',
-  'sourceUpdated': '2026-12-03',
-  'refreshedAt': '2026-12-07 23:56',
+  'updated': '2026-12-08',
+  'sourceUpdated': '2026-12-08',
+  'refreshedAt': '2026-12-08 13:17',
   'usdToCnyRate': 6.8,
   'monthlyFactorWeek': 4.333,
   'cacheRatios': [
@@ -24,18 +24,18 @@ window.MODELDIAL_SUBS = {
   'stats': {
     'platforms': 21,
     'plans': 69,
-    'rows': 145,
-    'measuredRows': 31,
-    'estimatedRows': 114,
+    'rows': 154,
+    'measuredRows': 19,
+    'estimatedRows': 135,
     'firstPartyPlans': 35,
     'thirdPartyPlans': 34,
     'aliasedPlans': 49,
     'appendedPlans': 20,
     'skippedRecords': {
       'archived': 21,
-      'historical': 39,
+      'historical': 72,
       'missingPrice': 4,
-      'otherGroup': 42,
+      'otherGroup': 37,
       'noQuota': 10,
       'mixed': 0
     },
@@ -277,15 +277,15 @@ window.MODELDIAL_SUBS = {
           't': '',
           's': 'm',
           'w': 'estimate',
-          'd': '2026-11-20',
-          'a': 286,
+          'd': '2026-12-08',
+          'a': 204.29,
           'q': [
             null,
             null,
-            362.9,
+            259.2,
             null
           ],
-          'u': 37.48,
+          'u': 52.47,
           'b': 'ChatGPT'
         },
         {
@@ -294,15 +294,15 @@ window.MODELDIAL_SUBS = {
           't': '',
           's': 'm',
           'w': 'estimate',
-          'd': '2026-11-20',
-          'a': 286,
+          'd': '2026-12-08',
+          'a': 228.8,
           'q': [
             null,
             null,
-            1451.8,
+            1161.4,
             null
           ],
-          'u': 9.37,
+          'u': 11.71,
           'b': 'ChatGPT'
         }
       ]
@@ -414,15 +414,15 @@ window.MODELDIAL_SUBS = {
           't': '',
           's': 'm',
           'w': 'estimate',
-          'd': '2026-11-25',
-          'a': 2897,
+          'd': '2026-12-08',
+          'a': 2069.29,
           'q': [
             null,
             null,
-            3676.4,
+            2626,
             null
           ],
-          'u': 18.5,
+          'u': 25.89,
           'b': 'ChatGPT'
         },
         {
@@ -431,15 +431,15 @@ window.MODELDIAL_SUBS = {
           't': '',
           's': 'm',
           'w': 'estimate',
-          'd': '2026-11-25',
-          'a': 2897,
+          'd': '2026-12-08',
+          'a': 2317.6,
           'q': [
             null,
             null,
-            14705.6,
+            11764.5,
             null
           ],
-          'u': 4.62,
+          'u': 5.78,
           'b': 'ChatGPT'
         }
       ]
@@ -551,15 +551,15 @@ window.MODELDIAL_SUBS = {
           't': '',
           's': 'm',
           'w': 'estimate',
-          'd': '2026-11-20',
-          'a': 5794,
+          'd': '2026-12-08',
+          'a': 4138.57,
           'q': [
             null,
             null,
-            7352.8,
+            5252,
             null
           ],
-          'u': 18.5,
+          'u': 25.89,
           'b': 'ChatGPT'
         },
         {
@@ -568,15 +568,15 @@ window.MODELDIAL_SUBS = {
           't': '',
           's': 'm',
           'w': 'estimate',
-          'd': '2026-11-20',
-          'a': 5794,
+          'd': '2026-12-08',
+          'a': 4635.2,
           'q': [
             null,
             null,
-            29411.2,
+            23528.9,
             null
           ],
-          'u': 4.62,
+          'u': 5.78,
           'b': 'ChatGPT'
         }
       ]
@@ -688,15 +688,15 @@ window.MODELDIAL_SUBS = {
           't': '',
           's': 'm',
           'w': 'estimate',
-          'd': '2026-11-20',
-          'a': 13910,
+          'd': '2026-12-08',
+          'a': 9935.71,
           'q': [
             null,
             null,
-            17652.3,
+            12608.8,
             null
           ],
-          'u': 19.26,
+          'u': 26.97,
           'b': 'ChatGPT'
         },
         {
@@ -705,15 +705,15 @@ window.MODELDIAL_SUBS = {
           't': '',
           's': 'm',
           'w': 'estimate',
-          'd': '2026-11-20',
-          'a': 13910,
+          'd': '2026-12-08',
+          'a': 11128,
           'q': [
             null,
             null,
-            70609.1,
+            56487.3,
             null
           ],
-          'u': 4.82,
+          'u': 6.02,
           'b': 'ChatGPT'
         }
       ]
@@ -1064,20 +1064,37 @@ window.MODELDIAL_SUBS = {
       'dm': 1,
       'models': [
         {
+          'm': 'GLM-5.4',
+          'mEn': 'GLM-5.4',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 228.1,
+          'q': [
+            null,
+            null,
+            404.5,
+            null
+          ],
+          'u': 29.17,
+          'b': '智谱 GLM'
+        },
+        {
           'm': 'GLM-5.3',
           'mEn': 'GLM-5.3',
           't': '',
           's': 'm',
-          'w': 'measured',
-          'd': '2026-11-05',
-          'a': null,
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 150.05,
           'q': [
             null,
             null,
-            442.2,
+            266.1,
             null
           ],
-          'u': 26.68,
+          'u': 44.34,
           'b': '智谱 GLM'
         },
         {
@@ -1085,16 +1102,16 @@ window.MODELDIAL_SUBS = {
           'mEn': 'GLM-5.3-Flash',
           't': '',
           's': 'm',
-          'w': 'measured',
-          'd': '2026-11-05',
-          'a': null,
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 51.12,
           'q': [
             null,
             null,
-            1386.1,
+            802.5,
             null
           ],
-          'u': 8.51,
+          'u': 14.7,
           'b': '智谱 GLM'
         }
       ]
@@ -1116,20 +1133,37 @@ window.MODELDIAL_SUBS = {
       'dm': 0,
       'models': [
         {
+          'm': 'GLM-5.4',
+          'mEn': 'GLM-5.4',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 228.1,
+          'q': [
+            null,
+            null,
+            404.5,
+            null
+          ],
+          'u': 30.26,
+          'b': '智谱 GLM'
+        },
+        {
           'm': 'GLM-5.3',
           'mEn': 'GLM-5.3',
           't': '',
           's': 'm',
-          'w': 'measured',
-          'd': '2026-11-05',
-          'a': null,
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 150.05,
           'q': [
             null,
             null,
-            442.2,
+            266.1,
             null
           ],
-          'u': 27.68,
+          'u': 46,
           'b': '智谱 GLM'
         },
         {
@@ -1137,16 +1171,16 @@ window.MODELDIAL_SUBS = {
           'mEn': 'GLM-5.3-Flash',
           't': '',
           's': 'm',
-          'w': 'measured',
-          'd': '2026-11-05',
-          'a': null,
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 51.12,
           'q': [
             null,
             null,
-            1386.1,
+            802.5,
             null
           ],
-          'u': 8.83,
+          'u': 15.25,
           'b': '智谱 GLM'
         }
       ]
@@ -1168,20 +1202,37 @@ window.MODELDIAL_SUBS = {
       'dm': 1,
       'models': [
         {
+          'm': 'GLM-5.4',
+          'mEn': 'GLM-5.4',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 1368.63,
+          'q': [
+            null,
+            null,
+            2427.1,
+            null
+          ],
+          'u': 22.17,
+          'b': '智谱 GLM'
+        },
+        {
           'm': 'GLM-5.3',
           'mEn': 'GLM-5.3',
           't': '',
           's': 'm',
-          'w': 'measured',
-          'd': '2026-11-05',
-          'a': null,
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 900.3,
           'q': [
             null,
             null,
-            3900,
+            1596.6,
             null
           ],
-          'u': 13.79,
+          'u': 33.7,
           'b': '智谱 GLM'
         },
         {
@@ -1189,16 +1240,16 @@ window.MODELDIAL_SUBS = {
           'mEn': 'GLM-5.3-Flash',
           't': '',
           's': 'm',
-          'w': 'measured',
-          'd': '2026-11-05',
-          'a': null,
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 306.73,
           'q': [
             null,
             null,
-            12133.3,
+            4815.3,
             null
           ],
-          'u': 4.43,
+          'u': 11.17,
           'b': '智谱 GLM'
         }
       ]
@@ -1220,20 +1271,37 @@ window.MODELDIAL_SUBS = {
       'dm': 0,
       'models': [
         {
+          'm': 'GLM-5.4',
+          'mEn': 'GLM-5.4',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 1368.63,
+          'q': [
+            null,
+            null,
+            2427.1,
+            null
+          ],
+          'u': 22.41,
+          'b': '智谱 GLM'
+        },
+        {
           'm': 'GLM-5.3',
           'mEn': 'GLM-5.3',
           't': '',
           's': 'm',
-          'w': 'measured',
-          'd': '2026-11-05',
-          'a': null,
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 900.3,
           'q': [
             null,
             null,
-            3900,
+            1596.6,
             null
           ],
-          'u': 13.95,
+          'u': 34.07,
           'b': '智谱 GLM'
         },
         {
@@ -1241,16 +1309,16 @@ window.MODELDIAL_SUBS = {
           'mEn': 'GLM-5.3-Flash',
           't': '',
           's': 'm',
-          'w': 'measured',
-          'd': '2026-11-05',
-          'a': null,
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 306.73,
           'q': [
             null,
             null,
-            12133.3,
+            4815.3,
             null
           ],
-          'u': 4.48,
+          'u': 11.3,
           'b': '智谱 GLM'
         }
       ]
@@ -1272,20 +1340,37 @@ window.MODELDIAL_SUBS = {
       'dm': 1,
       'models': [
         {
+          'm': 'GLM-5.4',
+          'mEn': 'GLM-5.4',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 3193.46,
+          'q': [
+            null,
+            null,
+            5663.2,
+            null
+          ],
+          'u': 19.04,
+          'b': '智谱 GLM'
+        },
+        {
           'm': 'GLM-5.3',
           'mEn': 'GLM-5.3',
           't': '',
           's': 'm',
-          'w': 'measured',
-          'd': '2026-11-05',
-          'a': null,
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 2100.7,
           'q': [
             null,
             null,
-            8233.3,
+            3725.3,
             null
           ],
-          'u': 13.09,
+          'u': 28.94,
           'b': '智谱 GLM'
         },
         {
@@ -1293,16 +1378,16 @@ window.MODELDIAL_SUBS = {
           'mEn': 'GLM-5.3-Flash',
           't': '',
           's': 'm',
-          'w': 'measured',
-          'd': '2026-11-05',
-          'a': null,
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 715.71,
           'q': [
             null,
             null,
-            25133.3,
+            11235.6,
             null
           ],
-          'u': 4.29,
+          'u': 9.59,
           'b': '智谱 GLM'
         }
       ]
@@ -1324,20 +1409,37 @@ window.MODELDIAL_SUBS = {
       'dm': 0,
       'models': [
         {
+          'm': 'GLM-5.4',
+          'mEn': 'GLM-5.4',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 3193.46,
+          'q': [
+            null,
+            null,
+            5663.2,
+            null
+          ],
+          'u': 20.17,
+          'b': '智谱 GLM'
+        },
+        {
           'm': 'GLM-5.3',
           'mEn': 'GLM-5.3',
           't': '',
           's': 'm',
-          'w': 'measured',
-          'd': '2026-11-05',
-          'a': null,
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 2100.7,
           'q': [
             null,
             null,
-            8233.3,
+            3725.3,
             null
           ],
-          'u': 13.88,
+          'u': 30.67,
           'b': '智谱 GLM'
         },
         {
@@ -1345,16 +1447,16 @@ window.MODELDIAL_SUBS = {
           'mEn': 'GLM-5.3-Flash',
           't': '',
           's': 'm',
-          'w': 'measured',
-          'd': '2026-11-05',
-          'a': null,
+          'w': 'estimate',
+          'd': '2026-12-08',
+          'a': 715.71,
           'q': [
             null,
             null,
-            25133.3,
+            11235.6,
             null
           ],
-          'u': 4.55,
+          'u': 10.17,
           'b': '智谱 GLM'
         }
       ]
@@ -3008,9 +3110,9 @@ window.MODELDIAL_SUBS = {
       'dm': 0,
       'models': [
         {
-          'm': 'Gemini 4 Argon',
-          'mEn': 'Gemini 4 Argon',
-          't': 'Medium',
+          'm': 'gemini-4-neon',
+          'mEn': 'gemini-4-neon',
+          't': 'High · 共享池',
           's': 'm',
           'w': 'estimate',
           'd': '',
@@ -3018,16 +3120,16 @@ window.MODELDIAL_SUBS = {
           'q': [
             null,
             null,
-            138.7,
+            834.2,
             null
           ],
-          'u': 98,
+          'u': 16.29,
           'b': 'Gemini'
         },
         {
-          'm': 'Gemini 3.8 Flash',
-          'mEn': 'Gemini 3.8 Flash',
-          't': 'High',
+          'm': 'Gemini 4 Carbon',
+          'mEn': 'Gemini 4 Carbon',
+          't': 'High · 共享池',
           's': 'm',
           'w': 'estimate',
           'd': '',
@@ -3035,10 +3137,27 @@ window.MODELDIAL_SUBS = {
           'q': [
             null,
             null,
-            3250,
+            208.3,
             null
           ],
-          'u': 4.18,
+          'u': 65.26,
+          'b': 'Gemini'
+        },
+        {
+          'm': 'Gemini 4 Hydrogen',
+          'mEn': 'Gemini 4 Hydrogen',
+          't': 'High · 共享池',
+          's': 'm',
+          'w': 'estimate',
+          'd': '',
+          'a': null,
+          'q': [
+            null,
+            null,
+            1668.3,
+            null
+          ],
+          'u': 8.15,
           'b': 'Gemini'
         },
         {
@@ -3094,25 +3213,8 @@ window.MODELDIAL_SUBS = {
       'dm': 0,
       'models': [
         {
-          'm': 'Gemini 4 Argon',
-          'mEn': 'Gemini 4 Argon',
-          't': 'Medium · 共享池',
-          's': 'm',
-          'w': 'estimate',
-          'd': '',
-          'a': null,
-          'q': [
-            null,
-            null,
-            2946.7,
-            null
-          ],
-          'u': 23.07,
-          'b': 'Gemini'
-        },
-        {
-          'm': 'Gemini 3.8 Flash',
-          'mEn': 'Gemini 3.8 Flash',
+          'm': 'gemini-4-neon',
+          'mEn': 'gemini-4-neon',
           't': 'High · 共享池',
           's': 'm',
           'w': 'estimate',
@@ -3121,10 +3223,44 @@ window.MODELDIAL_SUBS = {
           'q': [
             null,
             null,
-            18633.3,
+            4766.7,
             null
           ],
-          'u': 3.65,
+          'u': 14.26,
+          'b': 'Gemini'
+        },
+        {
+          'm': 'Gemini 4 Carbon',
+          'mEn': 'Gemini 4 Carbon',
+          't': 'High · 共享池',
+          's': 'm',
+          'w': 'estimate',
+          'd': '',
+          'a': null,
+          'q': [
+            null,
+            null,
+            1190.2,
+            null
+          ],
+          'u': 57.13,
+          'b': 'Gemini'
+        },
+        {
+          'm': 'Gemini 4 Hydrogen',
+          'mEn': 'Gemini 4 Hydrogen',
+          't': 'High · 共享池',
+          's': 'm',
+          'w': 'estimate',
+          'd': '',
+          'a': null,
+          'q': [
+            null,
+            null,
+            9533.3,
+            null
+          ],
+          'u': 7.13,
           'b': 'Gemini'
         },
         {
@@ -3180,25 +3316,8 @@ window.MODELDIAL_SUBS = {
       'dm': 0,
       'models': [
         {
-          'm': 'Gemini 4 Argon',
-          'mEn': 'Gemini 4 Argon',
-          't': 'Medium · 共享池',
-          's': 'm',
-          'w': 'estimate',
-          'd': '',
-          'a': null,
-          'q': [
-            null,
-            null,
-            11266.7,
-            null
-          ],
-          'u': 12.07,
-          'b': 'Gemini'
-        },
-        {
-          'm': 'Gemini 3.8 Flash',
-          'mEn': 'Gemini 3.8 Flash',
+          'm': 'gemini-4-neon',
+          'mEn': 'gemini-4-neon',
           't': 'High · 共享池',
           's': 'm',
           'w': 'estimate',
@@ -3207,10 +3326,44 @@ window.MODELDIAL_SUBS = {
           'q': [
             null,
             null,
-            73666.7,
+            19066.7,
             null
           ],
-          'u': 1.85,
+          'u': 7.13,
+          'b': 'Gemini'
+        },
+        {
+          'm': 'Gemini 4 Carbon',
+          'mEn': 'Gemini 4 Carbon',
+          't': 'High · 共享池',
+          's': 'm',
+          'w': 'estimate',
+          'd': '',
+          'a': null,
+          'q': [
+            null,
+            null,
+            4762.3,
+            null
+          ],
+          'u': 28.56,
+          'b': 'Gemini'
+        },
+        {
+          'm': 'Gemini 4 Hydrogen',
+          'mEn': 'Gemini 4 Hydrogen',
+          't': 'High · 共享池',
+          's': 'm',
+          'w': 'estimate',
+          'd': '',
+          'a': null,
+          'q': [
+            null,
+            null,
+            38133.3,
+            null
+          ],
+          'u': 3.57,
           'b': 'Gemini'
         },
         {

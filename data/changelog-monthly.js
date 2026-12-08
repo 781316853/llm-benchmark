@@ -5,14 +5,14 @@
 //   tools[].items[] 与 multi[] = key(译文缓存键)/text(源文本)/date/version/url;
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
-  'updated': '2026-12-07',
-  'refreshedAt': '2026-12-07 23:56',
+  'updated': '2026-12-08',
+  'refreshedAt': '2026-12-08 13:17',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3446,
-    'afterMerge': 3418,
-    'needsZh': 2274,
-    'translated': 2274,
+    'afterToolDedupe': 3453,
+    'afterMerge': 3425,
+    'needsZh': 2281,
+    'translated': 2281,
     'untranslated': 0
   },
   'zh': {
@@ -390,6 +390,7 @@ window.CHANGELOG_MONTHLY = {
     '340a4c32-127': '[VSCode] 在聊天标题中添加了已更改行数，并添加了“查看会话更改”命令，该命令在一个差异选项卡中打开 Claude 在会话中编辑的文件',
     '3417ac68-195': '持久桌面终端：桌面终端现在属于会话，在服务器重新启动后滚动，并与TUI和其他窗口保持同步。重命名的终端在重新启动时也会保留其名称',
     '3441af08-139': '新增 autoMode.classifyAllShell 设置，可将所有 Bash/PowerShell 命令都交由自动模式分类器处理，而不仅是任意代码执行模式',
+    '345f8bdd-151': '添加了警告，提示在直接连接到 Anthropic 或通过网关连接且未进行替代性服务器端检查的会话中，自动模式的内置安全检查即将结束。',
     '3467bd16-181': '添加您应该知道，这是一个内置模块，侧面代理会监视您的背部，并标记您或Claude可能错过的内容。使用/plugin启用cc-plugin-you-should-know @ builtin将其打开（用于启用遥测的第一方会话）',
     '34682e0-44': '为评论卡片增加带悬停状态的 shadow-xs-border',
     '3486b764-117': '在 /usage 中新增 Spend limit 栏，并为位于设有消费上限的 Claude apps 网关之后的开发者提供 rate_limits.spend_limit 状态行字段',
@@ -661,6 +662,7 @@ window.CHANGELOG_MONTHLY = {
     '4f436498-84': '添加了一个检查，在Web或shell工具调用将您的帐户电子邮件地址发送到网络之前询问',
     '4f47ef9c-200': '使用codex exec --cyber-access-program或TypeScript SDK的cyberAccessProgram选项，每回合选择一个网络访问计划。显式exec覆盖在cli_daybreak禁用时仍然可用，并保持保存的选择不变',
     '4f66d674-151': '添加了allowClaudeInChromeWithManagedMcp托管设置，以允许claude --chrome与专用的managed-mcp.json一起运行； Chrome被阻止时显示的错误现在将其命名为',
+    '4f6b0ae7-45': '在代码模式中添加了远程控制、/background 和 /fork',
     '4f6e9478-173': '发送报价从评论弹出窗口：在报价弹出窗口中按住⌘或Ctrl将其复选标记转为发送，或按⌘ Enter或Ctrl + Enter ，仅发送该报价和评论，同时保持作曲家的其余部分不变',
     '4faf780c-114': '新增交互式 codex agents 仪表板，可搜索、启动、打开、重命名和停止任务，并支持可配置快捷键',
     '4fb5f340-38': 'TUI 界面新增浅色模式支持',
@@ -1102,6 +1104,7 @@ window.CHANGELOG_MONTHLY = {
     '805090b0-80': '[VSCode] 修复了 Cmd/Ctrl+Esc 在欢迎页面、空窗口中或退出登录时无反应的问题',
     '80745bc4-30': '为应用添加西班牙语翻译',
     '80ab100-161': '可从 /hooks 浏览和切换 hooks，可在压缩前后运行，并可添加 PreToolUse 上下文；Codex Apps 认证和符合条件的 MCP elicitations 现通过 TUI/Guardian 流程呈现',
+    '80eeca40-59': '在远程控制会话中添加了“查看实时输出”以运行命令',
     '80fc5b07-129': '新增将前台子 Agent的工具调用和结果实时流式传输到 Remote Control 客户端（默认的后台子 Agent仍只显示状态）',
     '810b7c74-104': '新增实验性分页对话线程历史，支持高效恢复、搜索、名称持久化、子智能体支持和记忆',
     '81124cbc-70': '新增已发布产物的浏览器标签图标，由 Claude 选择以匹配各页面',
@@ -1272,6 +1275,7 @@ window.CHANGELOG_MONTHLY = {
     '9006c05f-42': '内置 AI SDK 包以提升性能',
     '901054bc-152': '[Claude Code网页版] 修复了从上传的本地仓库启动的某些云会话在添加另一个仓库后在其外部恢复的问题；现在，它们会在上传的仓库中恢复。',
     '902311bc-24': '为 run 命令增加 --dir 选项',
+    '9056bf7d-146': '在对话继续进行之前，在终端中添加了提示，告知对话将在与开始时不同的账号或组织中进行，并提供了退出、更改登录或在副本中继续的选项',
     '9092aed9-76': '为Mantle和Runtime全球/美国航线的Amazon Bedrock模型选择器添加了GPT-6-Astra',
     '90faf1e0-31': '从标题中过滤子会话',
     '910537c8-68': 'TUI 中模型处理时用动画进度条替代文字微光效果',
@@ -1338,6 +1342,7 @@ window.CHANGELOG_MONTHLY = {
     '967bb278-89': '全屏 Codex 在 Ghostty 和 Kitty 的 tmux 中显示图像预览和宠物，并使用 allow-passthrough all。（ ， ）',
     '968d3f2f-90': 'TUI历史记录显示完整的补丁、发送到后台终端的输入以及单个完成的命令',
     '96c679c0-95': '新增 wheelScrollAccelerationEnabled 设置，可禁用全屏模式下的鼠标滚轮滚动加速',
+    '96f6d5bb-141': '在“此会话属于其他账户”对话框中添加了“不再询问”选项，并添加了 CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 以关闭该对话框（anthropics/claude-code',
     '970b77d0-55': '启用 Azure 提示缓存，默认使用每会话缓存键',
     '9712b740-59': '新增实验性 OpenTelemetry 配置项，用于启用 OTEL spans',
     '97382330-55': '补全缺失的 StoreExt 导入并修复桌面端未使用的 mut 警告',
@@ -1425,6 +1430,7 @@ window.CHANGELOG_MONTHLY = {
     'a0c70be5-29': '新增 catppuccin-macchiato 主题',
     'a0d81ca8-152': '继续朝着目标努力：在TUI或桌面中运行/目标，让会话继续进行，直到审阅者确认目标已达到。使用/goal pause、/goal resume或/goal clear来控制',
     'a0dedf00-132': '新增网关流式响应在长时间思考停顿期间的 SSE keepalive ping，防止 Vertex 和 Bedrock 上游出现空闲超时断连',
+    'a0e09910-151': '针对直接连接到 Anthropic 或通过网关连接的会话，添加了有关在自动模式的内置安全检查结束后编辑工具输入的钩子将发生哪些变化的警告',
     'a0e67048-99': '新增 CLAUDE_CODE_GATEWAY_MODEL_DISCOVERY_TIMEOUT_MS，用于延长 LLM 网关 /v1/models 发现超时（默认 3s）',
     'a0edbb8-27': '为桌面端增加 WSL 后端模式',
     'a117a746-93': '当首先运行的插件跳过您的mod的一个钩子时，添加了一个脚本行，命名事件和插件',
@@ -1871,6 +1877,7 @@ window.CHANGELOG_MONTHLY = {
     'cff0a02c-91': '已将 unsetOptionCount 添加到 claude 插件安装 --json 结果中：尚未设置的 userConfig 选项数量',
     'cff8a4c8-35': '新增在 TUI 中切换 MCP 服务器的能力',
     'd017f7a8-56': '新增网页搜索和代码搜索工具，增强功能',
+    'd02753cc-44': '在 Bedrock、Vertex 和 Foundry 上将 Haiku 5.5 添加到 /model',
     'd0438da0-36': '支持在 CLI 中直接调用调试工具',
     'd055e268-28': '在 session 表中新增 workspace_id',
     'd086d5bc-147': '在mod的工具中添加了decider: \'person\'。check answer:只有权限对话框或房东的回调可以批准询问，并且由于mod的原因被拒绝，无法询问任何人',
@@ -2295,7 +2302,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 240,
+      'count': 247,
       'toolCount': 7,
       'multi': [],
       'tools': [
@@ -2400,6 +2407,55 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
+            {
+              'key': '345f8bdd-151',
+              'text': 'Added a warning that auto mode\'s built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don\'t get the server-side check that replaces it',
+              'date': '2026-12-07',
+              'version': '2.1.339',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.339'
+            },
+            {
+              'key': '4f6b0ae7-45',
+              'text': 'Added Remote Control, /background and /fork to Code Mode',
+              'date': '2026-12-07',
+              'version': '2.1.339',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.339'
+            },
+            {
+              'key': '80eeca40-59',
+              'text': 'Added View live output to running commands in Remote Control sessions',
+              'date': '2026-12-07',
+              'version': '2.1.339',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.339'
+            },
+            {
+              'key': '9056bf7d-146',
+              'text': 'Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy',
+              'date': '2026-12-07',
+              'version': '2.1.339',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.339'
+            },
+            {
+              'key': '96f6d5bb-141',
+              'text': 'Added a \'don\'t ask again\' choice to the \'This session belongs to another account\' dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off (anthropics/claude-code',
+              'date': '2026-12-07',
+              'version': '2.1.339',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.339'
+            },
+            {
+              'key': 'a0e09910-151',
+              'text': 'Added a warning about what will change for hooks that edit tool input after auto mode\'s built-in safety check ends, for sessions that connect to Anthropic directly or through a gateway',
+              'date': '2026-12-07',
+              'version': '2.1.339',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.339'
+            },
+            {
+              'key': 'd02753cc-44',
+              'text': 'Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry',
+              'date': '2026-12-07',
+              'version': '2.1.339',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.339'
+            },
             {
               'key': '55d204ba-125',
               'text': 'Added built_in to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer',
@@ -3731,7 +3787,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
             }
           ],
-          'count': 190
+          'count': 197
         },
         {
           'id': 'opencode',

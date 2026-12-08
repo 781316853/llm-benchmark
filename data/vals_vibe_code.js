@@ -1,4 +1,4 @@
-// 数据源:Vibe Code Bench v1.1.1(Vals AI,源站更新 2026-12-03)
+// 数据源:Vibe Code Bench v1.1.1(Vals AI,源站更新 2026-12-04)
 // 来源:https://www.vals.ai/benchmarks/vibe-code(源站 /vibe-code 会自动跳到当前版;2026-12-03 起为 v1.1.1)
 // 字段:models[]=模型级主榜(按 accuracy 降序);accuracy=准确率(%);costPerTest=每测试平均成本($);
 //      latencyS=每测试平均耗时(秒);harness=实测所用 harness(源站以 OpenHands 为主)
@@ -9,8 +9,8 @@ window.VALSVIBECODE = {
   'url': 'https://www.vals.ai/benchmarks/vibe-code',
   'officialUrl': 'https://www.vals.ai/benchmarks/vibe-code',
   'version': '1.1.1',
-  'updated': '2026-12-03',
-  'refreshedAt': '2026-12-07 23:56',
+  'updated': '2026-12-04',
+  'refreshedAt': '2026-12-08 13:17',
   'harnesses': [
     'OpenHands'
   ],

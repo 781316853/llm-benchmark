@@ -1,4 +1,4 @@
-// 数据源:Posttrain Bench v1.2(posttrainbench.com,源站更新 2026-12-07)
+// 数据源:Posttrain Bench v1.2(posttrainbench.com,源站更新 2026-12-08)
 // 来源:https://posttrainbench.com/scores-v1.2.js
 // 口径:agent 对 4 个开源基座做后训练,每基座按 6 个 benchmark 官方权重加权,再对 4 基座平均得 Avg 分;
 //      score=Avg;perBase=各基座上的加权分(与源站前端 calculateWeightedAverageForModel 同公式)
@@ -8,8 +8,8 @@ window.POSTTRAINBENCH = {
   'url': 'https://posttrainbench.com/scores-v1.2.js',
   'officialUrl': 'https://posttrainbench.com/',
   'version': 'v1.2',
-  'updated': '2026-12-07',
-  'refreshedAt': '2026-12-07 23:56',
+  'updated': '2026-12-08',
+  'refreshedAt': '2026-12-08 13:17',
   'benchmarks': [
     'aime2025',
     'arenahardwriting',
