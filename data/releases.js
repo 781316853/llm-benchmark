@@ -6,7 +6,7 @@
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
   'updated': '2026-12-08',
-  'refreshedAt': '2026-12-08 13:17',
+  'refreshedAt': '2026-12-09 02:54',
   'sources': [
     'Official',
     'ModelDial',

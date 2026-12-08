@@ -2,11 +2,11 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-07',
+  'updated': '2026-12-08',
   'stats': {
-    'total': 365,
+    'total': 367,
     'knownVendor': 336,
-    'otherVendor': 29,
+    'otherVendor': 31,
     'skippedManual': 2530,
     'skippedNonModel': 5
   },
@@ -635,6 +635,15 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'EXAONE 4.0 32B',
         'Exaone 4.0 32B'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Ember 1 1',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'Ember 1 1'
       ],
       'auto': true
     },
@@ -3320,6 +3329,16 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Step3'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'SubQ Savant 1.4',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'SubQ Savant 1.4',
+        'subq-savant-1.4-free'
       ],
       'auto': true
     },

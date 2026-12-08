@@ -1,4 +1,4 @@
-// 数据源:Finance Agent v2.1(Vals AI,源站更新 2026-12-03)
+// 数据源:Finance Agent v2.1(Vals AI,源站更新 2026-12-07)
 // 来源:https://www.vals.ai/benchmarks/fabv2-1
 // 字段:models[]=模型级主榜(按 accuracy 降序);accuracy=准确率/指数分(%);costPerTest=每测试平均成本($);
 //      latencyS=每测试平均耗时(秒);harness=实测所用 harness(源站有则记)
@@ -8,10 +8,10 @@ window.VALSFINANCEAGENT = {
   'url': 'https://www.vals.ai/benchmarks/fabv2-1',
   'officialUrl': 'https://www.vals.ai/benchmarks/fabv2-1',
   'version': '2.1',
-  'updated': '2026-12-03',
-  'refreshedAt': '2026-12-08 13:17',
+  'updated': '2026-12-07',
+  'refreshedAt': '2026-12-09 02:54',
   'stats': {
-    'models': 48
+    'models': 49
   },
   'desc': 'Finance Agent v2.1(Vals AI):核心金融分析师任务(研究、建模、估值)的 Agent 实测,由隐藏测试判定,准确率(%)越高越好。',
   'models': [
@@ -232,6 +232,18 @@ window.VALSFINANCEAGENT = {
       'src': 'official'
     },
     {
+      'id': 'meta/ember_1_1',
+      'model': 'Ember 1 1',
+      'accuracy': 64.17,
+      'costPerTest': 0.041982,
+      'latencyS': 180.841,
+      'harness': null,
+      'avgInputTokens': null,
+      'avgOutputTokens': null,
+      'rank': 19,
+      'src': 'official'
+    },
+    {
       'id': 'meta/muse-ember',
       'model': 'Muse Ember',
       'accuracy': 63.83,
@@ -240,7 +252,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 19,
+      'rank': 20,
       'src': 'official'
     },
     {
@@ -252,7 +264,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 20,
+      'rank': 21,
       'src': 'official'
     },
     {
@@ -264,7 +276,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 21,
+      'rank': 22,
       'src': 'official'
     },
     {
@@ -276,7 +288,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 22,
+      'rank': 23,
       'src': 'official'
     },
     {
@@ -288,7 +300,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 23,
+      'rank': 24,
       'src': 'official'
     },
     {
@@ -300,7 +312,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 24,
+      'rank': 25,
       'src': 'official'
     },
     {
@@ -312,7 +324,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 25,
+      'rank': 26,
       'src': 'official'
     },
     {
@@ -324,7 +336,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 26,
+      'rank': 27,
       'src': 'official'
     },
     {
@@ -336,7 +348,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 27,
+      'rank': 28,
       'src': 'official'
     },
     {
@@ -348,7 +360,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 28,
+      'rank': 29,
       'src': 'official'
     },
     {
@@ -360,7 +372,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 29,
+      'rank': 30,
       'src': 'official'
     },
     {
@@ -372,7 +384,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 30,
+      'rank': 31,
       'src': 'official'
     },
     {
@@ -384,7 +396,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 31,
+      'rank': 32,
       'src': 'official'
     },
     {
@@ -396,7 +408,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 32,
+      'rank': 33,
       'src': 'official'
     },
     {
@@ -408,7 +420,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 33,
+      'rank': 34,
       'src': 'official'
     },
     {
@@ -420,7 +432,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 34,
+      'rank': 35,
       'src': 'official'
     },
     {
@@ -432,7 +444,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 35,
+      'rank': 36,
       'src': 'official'
     },
     {
@@ -444,7 +456,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 36,
+      'rank': 37,
       'src': 'official'
     },
     {
@@ -456,7 +468,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 37,
+      'rank': 38,
       'src': 'official'
     },
     {
@@ -468,7 +480,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 38,
+      'rank': 39,
       'src': 'official'
     },
     {
@@ -480,7 +492,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 39,
+      'rank': 40,
       'src': 'official'
     },
     {
@@ -492,7 +504,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 40,
+      'rank': 41,
       'src': 'official'
     },
     {
@@ -504,7 +516,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 41,
+      'rank': 42,
       'src': 'official'
     },
     {
@@ -516,7 +528,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 42,
+      'rank': 43,
       'src': 'official'
     },
     {
@@ -528,7 +540,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 43,
+      'rank': 44,
       'src': 'official'
     },
     {
@@ -540,7 +552,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 44,
+      'rank': 45,
       'src': 'official'
     },
     {
@@ -552,7 +564,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 45,
+      'rank': 46,
       'src': 'official'
     },
     {
@@ -564,7 +576,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 46,
+      'rank': 47,
       'src': 'official'
     },
     {
@@ -576,7 +588,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 47,
+      'rank': 48,
       'src': 'official'
     },
     {
@@ -588,7 +600,7 @@ window.VALSFINANCEAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 48,
+      'rank': 49,
       'src': 'official'
     }
   ]

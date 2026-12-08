@@ -1,4 +1,4 @@
-// 数据源:Tax Agent Bench(Vals AI,源站更新 2026-12-03)
+// 数据源:Tax Agent Bench(Vals AI,源站更新 2026-12-07)
 // 来源:https://www.vals.ai/benchmarks/tax_agent_bench
 // 字段:models[]=模型级主榜(按 accuracy 降序);accuracy=准确率/指数分(%);costPerTest=每测试平均成本($);
 //      latencyS=每测试平均耗时(秒);harness=实测所用 harness(源站有则记)
@@ -8,10 +8,10 @@ window.VALSTAXAGENT = {
   'url': 'https://www.vals.ai/benchmarks/tax_agent_bench',
   'officialUrl': 'https://www.vals.ai/benchmarks/tax_agent_bench',
   'version': '1',
-  'updated': '2026-12-03',
-  'refreshedAt': '2026-12-08 13:17',
+  'updated': '2026-12-07',
+  'refreshedAt': '2026-12-09 02:54',
   'stats': {
-    'models': 93
+    'models': 94
   },
   'desc': 'Tax Agent Bench(Vals AI):研究级美国企业税务问题的 Agent 实测,准确率(%)越高越好。',
   'models': [
@@ -280,6 +280,18 @@ window.VALSTAXAGENT = {
       'src': 'official'
     },
     {
+      'id': 'meta/ember_1_1',
+      'model': 'Ember 1 1',
+      'accuracy': 34.13,
+      'costPerTest': 0.025183,
+      'latencyS': 199.98,
+      'harness': null,
+      'avgInputTokens': null,
+      'avgOutputTokens': null,
+      'rank': 23,
+      'src': 'official'
+    },
+    {
       'id': 'grok/grok-4.6',
       'model': 'Grok 4.6',
       'accuracy': 33.66,
@@ -288,7 +300,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 23,
+      'rank': 24,
       'src': 'official'
     },
     {
@@ -300,7 +312,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 24,
+      'rank': 25,
       'src': 'official'
     },
     {
@@ -312,7 +324,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 25,
+      'rank': 26,
       'src': 'official'
     },
     {
@@ -324,7 +336,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 26,
+      'rank': 27,
       'src': 'official'
     },
     {
@@ -336,7 +348,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 27,
+      'rank': 28,
       'src': 'official'
     },
     {
@@ -348,7 +360,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 28,
+      'rank': 29,
       'src': 'official'
     },
     {
@@ -360,7 +372,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 29,
+      'rank': 30,
       'src': 'official'
     },
     {
@@ -372,7 +384,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 30,
+      'rank': 31,
       'src': 'official'
     },
     {
@@ -384,7 +396,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 31,
+      'rank': 32,
       'src': 'official'
     },
     {
@@ -396,7 +408,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 32,
+      'rank': 33,
       'src': 'official'
     },
     {
@@ -408,7 +420,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 33,
+      'rank': 34,
       'src': 'official'
     },
     {
@@ -420,7 +432,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 34,
+      'rank': 35,
       'src': 'official'
     },
     {
@@ -432,7 +444,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 35,
+      'rank': 36,
       'src': 'official'
     },
     {
@@ -444,7 +456,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 36,
+      'rank': 37,
       'src': 'official'
     },
     {
@@ -456,7 +468,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 37,
+      'rank': 38,
       'src': 'official'
     },
     {
@@ -468,7 +480,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 38,
+      'rank': 39,
       'src': 'official'
     },
     {
@@ -480,7 +492,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 39,
+      'rank': 40,
       'src': 'official'
     },
     {
@@ -492,7 +504,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 40,
+      'rank': 41,
       'src': 'official'
     },
     {
@@ -504,7 +516,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 41,
+      'rank': 42,
       'src': 'official'
     },
     {
@@ -516,7 +528,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 42,
+      'rank': 43,
       'src': 'official'
     },
     {
@@ -528,7 +540,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 43,
+      'rank': 44,
       'src': 'official'
     },
     {
@@ -540,7 +552,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 44,
+      'rank': 45,
       'src': 'official'
     },
     {
@@ -552,7 +564,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 45,
+      'rank': 46,
       'src': 'official'
     },
     {
@@ -564,7 +576,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 46,
+      'rank': 47,
       'src': 'official'
     },
     {
@@ -576,7 +588,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 47,
+      'rank': 48,
       'src': 'official'
     },
     {
@@ -588,7 +600,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 48,
+      'rank': 49,
       'src': 'official'
     },
     {
@@ -600,7 +612,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 49,
+      'rank': 50,
       'src': 'official'
     },
     {
@@ -612,7 +624,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 50,
+      'rank': 51,
       'src': 'official'
     },
     {
@@ -624,7 +636,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 51,
+      'rank': 52,
       'src': 'official'
     },
     {
@@ -636,7 +648,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 52,
+      'rank': 53,
       'src': 'official'
     },
     {
@@ -648,7 +660,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 53,
+      'rank': 54,
       'src': 'official'
     },
     {
@@ -660,7 +672,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 54,
+      'rank': 55,
       'src': 'official'
     },
     {
@@ -672,7 +684,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 55,
+      'rank': 56,
       'src': 'official'
     },
     {
@@ -684,7 +696,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 56,
+      'rank': 57,
       'src': 'official'
     },
     {
@@ -696,7 +708,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 57,
+      'rank': 58,
       'src': 'official'
     },
     {
@@ -708,7 +720,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 58,
+      'rank': 59,
       'src': 'official'
     },
     {
@@ -720,7 +732,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 59,
+      'rank': 60,
       'src': 'official'
     },
     {
@@ -732,7 +744,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 60,
+      'rank': 61,
       'src': 'official'
     },
     {
@@ -744,7 +756,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 61,
+      'rank': 62,
       'src': 'official'
     },
     {
@@ -756,7 +768,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 62,
+      'rank': 63,
       'src': 'official'
     },
     {
@@ -768,7 +780,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 63,
+      'rank': 64,
       'src': 'official'
     },
     {
@@ -780,7 +792,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 64,
+      'rank': 65,
       'src': 'official'
     },
     {
@@ -792,7 +804,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 65,
+      'rank': 66,
       'src': 'official'
     },
     {
@@ -804,7 +816,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 66,
+      'rank': 67,
       'src': 'official'
     },
     {
@@ -816,7 +828,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 67,
+      'rank': 68,
       'src': 'official'
     },
     {
@@ -828,7 +840,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 68,
+      'rank': 69,
       'src': 'official'
     },
     {
@@ -840,7 +852,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 69,
+      'rank': 70,
       'src': 'official'
     },
     {
@@ -852,7 +864,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 70,
+      'rank': 71,
       'src': 'official'
     },
     {
@@ -864,7 +876,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 71,
+      'rank': 72,
       'src': 'official'
     },
     {
@@ -876,7 +888,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 72,
+      'rank': 73,
       'src': 'official'
     },
     {
@@ -888,7 +900,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 73,
+      'rank': 74,
       'src': 'official'
     },
     {
@@ -900,7 +912,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 74,
+      'rank': 75,
       'src': 'official'
     },
     {
@@ -912,7 +924,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 75,
+      'rank': 76,
       'src': 'official'
     },
     {
@@ -924,7 +936,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 76,
+      'rank': 77,
       'src': 'official'
     },
     {
@@ -936,7 +948,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 77,
+      'rank': 78,
       'src': 'official'
     },
     {
@@ -948,7 +960,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 78,
+      'rank': 79,
       'src': 'official'
     },
     {
@@ -960,7 +972,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 79,
+      'rank': 80,
       'src': 'official'
     },
     {
@@ -972,7 +984,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 80,
+      'rank': 81,
       'src': 'official'
     },
     {
@@ -984,7 +996,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 81,
+      'rank': 82,
       'src': 'official'
     },
     {
@@ -996,7 +1008,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 82,
+      'rank': 83,
       'src': 'official'
     },
     {
@@ -1008,7 +1020,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 83,
+      'rank': 84,
       'src': 'official'
     },
     {
@@ -1020,7 +1032,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 84,
+      'rank': 85,
       'src': 'official'
     },
     {
@@ -1032,7 +1044,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 85,
+      'rank': 86,
       'src': 'official'
     },
     {
@@ -1044,7 +1056,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 86,
+      'rank': 87,
       'src': 'official'
     },
     {
@@ -1056,7 +1068,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 87,
+      'rank': 88,
       'src': 'official'
     },
     {
@@ -1068,7 +1080,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 88,
+      'rank': 89,
       'src': 'official'
     },
     {
@@ -1080,7 +1092,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 89,
+      'rank': 90,
       'src': 'official'
     },
     {
@@ -1092,7 +1104,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 90,
+      'rank': 91,
       'src': 'official'
     },
     {
@@ -1104,7 +1116,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 91,
+      'rank': 92,
       'src': 'official'
     },
     {
@@ -1116,7 +1128,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 92,
+      'rank': 93,
       'src': 'official'
     },
     {
@@ -1128,7 +1140,7 @@ window.VALSTAXAGENT = {
       'harness': null,
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 93,
+      'rank': 94,
       'src': 'official'
     }
   ]

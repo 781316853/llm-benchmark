@@ -19,7 +19,7 @@ window.PRICING = {
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'updated': '2026-12-08',
-  'refreshedAt': '2026-12-08 13:17',
+  'refreshedAt': '2026-12-09 02:54',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -27,8 +27,8 @@ window.PRICING = {
   },
   'formula': '综合成本(¥/百万token) = cacheHitRate×缓存输入价 + (1−cacheHitRate−outputRatio)×输入价 + outputRatio×输出价',
   'stats': {
-    'planModels': 2844,
-    'withPricing': 2127,
+    'planModels': 2846,
+    'withPricing': 2131,
     'comparable': 1337,
     'models': 126,
     'unresolved': 17,
@@ -1079,7 +1079,7 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'subq-savant-1-4',
+      'id': 'SubQ Savant 1.4',
       'slug': 'subq-savant-1-4',
       'inputCnyPerM': 0.68,
       'cacheCnyPerM': 0.068,

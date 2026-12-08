@@ -6,13 +6,13 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-08',
-  'refreshedAt': '2026-12-08 13:17',
+  'refreshedAt': '2026-12-09 02:54',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3453,
-    'afterMerge': 3425,
-    'needsZh': 2281,
-    'translated': 2281,
+    'afterToolDedupe': 3466,
+    'afterMerge': 3438,
+    'needsZh': 2284,
+    'translated': 2284,
     'untranslated': 0
   },
   'zh': {
@@ -69,6 +69,7 @@ window.CHANGELOG_MONTHLY = {
     '152a2404-160': '新增 /goal 命令：设置完成条件后，Claude 会跨轮次持续工作直到满足。适用于交互模式、-p 和远程控制。以浮层面板显示实时耗时/轮次/token',
     '15351d88-85': '添加了deniedModels托管设置以阻止特定模型，即使availableModels允许它们',
     '153ab90-114': '新增 sandbox.failIfUnavailable 设置，启用沙箱但无法启动时报错退出，而不是在无沙箱状态下运行',
+    '154044f0-184': '音频和视频文件读取：使用 Gemini 原生 API（generate-content 和 interactions）上的读取工具直接读取受支持的音频和视频文件，并提供专门的滚动媒体预算和压缩大小估算',
     '155e87e4-69': '为远程环境新增了宿主机专属的 remote_sandbox_config 要求',
     '158985fe-111': '未命名的终端任务会自动获得描述性标题，/rename 会基于对话建议一个可编辑的标题',
     '15997300-32': '为应用添加 Windows 端到端测试',
@@ -267,6 +268,7 @@ window.CHANGELOG_MONTHLY = {
     '2933ee14-80': 'App-server 插件管理可安装远程插件并升级已配置的市场',
     '294227a4-76': '向 session.stop mod 事件添加了源和途径，说明是谁发出了停止指令以及指令是如何送达的',
     '2944f840-83': '为以下模块添加了对 $.ui.open 的等待：当窗格关闭时，调用将解析，并将值传递给 $.ui.close',
+    '29597606-220': '自动恢复媒体和有效载荷：当提供商拒绝过多的附件或过大的请求正文时，会话会自动恢复，方法是先修剪较旧的内嵌媒体，然后再回退到压缩，并且在发送前拦截受密码保护的 PDF 文件。',
     '2972b23c-120': '为 WebSearch 工具调用新增会话级上限（默认 200，可通过 CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION 调整），以阻止失控的搜索循环',
     '297578fc-129': '实验性目标现在可被发现，恢复时会保持暂停，除非用户再次选择启用，并显示更清晰的校验和多天时长输出',
     '297c6ca8-119': '为状态栏输入增加 context_window.used_percentage 和 context_window.remaining_percentage 字段，便于展示上下文窗口',
@@ -811,7 +813,6 @@ window.CHANGELOG_MONTHLY = {
     '5f94ed54-151': '[Claude Code网页版] 改进了包含多个代码仓库的云会话：“更改”窗格会显示代码仓库的名称，并且可以切换代码仓库；现在，差异注释通常会告知Claude是哪个代码仓库。',
     '5f9be810-56': '为长时间运行的操作新增双击 Esc 中断机制',
     '5fbd8c16-135': '新增组织默认模型支持——管理员在组织控制台设置；当你尚未自行选择时，/model 中会显示为「组织默认」（或「角色默认」）',
-    '5fd27f98-59': '避免进程退出时剪贴板操作报错',
     '5fd301e0-124': '新增 claude self-hosted-runner --defer-shutdown-max-min ：收到 SIGTERM 后继续服务已连接的会话，在该分钟数后将剩余部分挂起，然后退出',
     '5ff15c4a-127': '子 Agent现在使用像 /root/agent_a 这样可读的基于路径的地址，并支持结构化的代理间消息传递和代理列表，用于多代理 v2 工作流',
     '5ffe07bb-60': '为橙色主题添加 selectedListItemText 以保证按钮文字可见',
@@ -1375,6 +1376,7 @@ window.CHANGELOG_MONTHLY = {
     '9aaf62ea-144': '添加了 ui.key 模块事件：在终端中，一个以其命名的钩子可以传递或接收在提示符处、窗格中或提示符上方按下的键，或将其替换为编辑或移动操作',
     '9ae6899c-22': '为应用增加会话选项',
     '9b0b9f01-57': '粘贴图像时在 [Image #N] 占位符后新增尾随空格',
+    '9b265478-183': '用于禁用远程访问的管理策略：企业管理员可以拒绝 experimental.server.pair (*) 以阻止配对链接、配对会话、非环回请求和远程隧道启动，同时保持本地访问正常运行',
     '9b368990-34': 'opencode SDK 新增基础认证支持',
     '9b90ed88-70': '允许通过配置为输入区域所有文本域操作自定义快捷键',
     '9b9af75b-48': '添加链接图标，并在 UI 中将其用于复制到剪贴板按钮',
@@ -1415,6 +1417,7 @@ window.CHANGELOG_MONTHLY = {
     '9f16191a-72': '新增 --channels（研究预览）——允许 MCP 服务器向你的会话推送消息',
     '9f453534-148': '将成本报告添加到Claude应用程序网关管理API ， GET/v1/organizations/analytics/cost ，用于读取总计、每个开发人员、每天或每个IdP组的日期范围内的过去支出',
     '9f5d844d-55': '新增 claude plugin init，可在 .claude/skills 中脚手架生成新插件',
+    '9f5d9bea-175': '桌面版中的内联附件提及：在编辑器中粘贴图片会在光标处插入一个 @文件名标签；键入 @ 会列出当前附件及其缩略图；按住 Alt 并点击附件会插入提及。',
     '9f8a2b11-97': '在支持Kitty或Sixel图形的终端上预览全屏会话记录中查看和生成的图像',
     '9f8ba808-35': '新增 OTLP 可观测性导出支持',
     '9fa67948-61': '在 opencode.json 中增加 models.dev schema 引用以支持模型自动补全',
@@ -2302,7 +2305,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 247,
+      'count': 261,
       'toolCount': 7,
       'multi': [],
       'tools': [
@@ -3797,6 +3800,34 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
+              'key': '154044f0-184',
+              'text': 'Audio and video file reading: Read supported audio and video files directly with the read tool on Gemini native APIs (generate-content and interactions), with dedicated rolling media budgets and compaction size estimates',
+              'date': '2026-12-08',
+              'version': '2.4.6',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.6'
+            },
+            {
+              'key': '29597606-220',
+              'text': 'Automatic media and payload recovery: Sessions recover automatically when a provider rejects too many attachments or an oversized request body by trimming older inline media before falling back to compaction, and password-protected PDFs are caught before send',
+              'date': '2026-12-08',
+              'version': '2.4.6',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.6'
+            },
+            {
+              'key': '9b265478-183',
+              'text': 'Managed policy to disable remote access: Enterprise admins can deny experimental.server.pair (*) to block pairing links, paired sessions, non-loopback requests, and remote tunnel startup while keeping local access working',
+              'date': '2026-12-08',
+              'version': '2.4.6',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.6'
+            },
+            {
+              'key': '9f5d9bea-175',
+              'text': 'Inline attachment mentions in Desktop: Pasting an image in the composer inserts an @filename pill at the cursor, typing @ lists current attachments with thumbnails, and Alt+Click on an attachment inserts a mention',
+              'date': '2026-12-08',
+              'version': '2.4.6',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.6'
+            },
+            {
               'key': '5aab57a8-177',
               'text': 'New Question UI in Desktop: Answer an agent\'s questions with a click, a number key or by typing your own answer, with Markdown in the question and answers checked before they\'re sent. Turn it off in Settings > Experimental',
               'date': '2026-12-04',
@@ -3839,7 +3870,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.4'
             }
           ],
-          'count': 6
+          'count': 10
         },
         {
           'id': 'kimi-code',
@@ -3932,6 +3963,41 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
           'items': [
             {
+              'key': '175eb288-32',
+              'text': '远程设备设置 ：经电脑授权后，可从手机调整这台电脑的远控和保持唤醒设置',
+              'date': '2026-12-08',
+              'version': '0.6.6',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': '6d9306cd-37',
+              'text': 'QBot 任务授权 ：当 QBot 请求在本机执行任务时，可直接在对话卡片中允许或拒绝',
+              'date': '2026-12-08',
+              'version': '0.6.6',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': '9a88ada6-38',
+              'text': '云端文件预览 ：可在云端任务中以只读方式预览 PDF、DOCX、XLSX 和 PPTX 文件',
+              'date': '2026-12-08',
+              'version': '0.6.6',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': 'cf560664-51',
+              'text': '内置浏览器 ：可清理缓存、搜索浏览记录和管理下载。在 macOS 上，还可经授权从受支持的本机浏览器导入网站登录状态',
+              'date': '2026-12-08',
+              'version': '0.6.6',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': 'ed8e3664-55',
+              'text': '智能体私聊与讨论 ：在 「讨论」中，使用同一账号登录另一台设备，即可继续与智能体的私聊。也可让自己设备上的智能体回复未 @ 它的消息',
+              'date': '2026-12-08',
+              'version': '0.6.6',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
               'key': '75da6a2c-67',
               'text': 'QBot ：可创建全天候在线的 AI 团队。你在对话中交代任务，QBot 可在云电脑上执行、主动跟进，也可将工作委派给已授权的本地设备，并在对话中交付成果',
               'date': '2026-12-01',
@@ -3967,7 +4033,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
             }
           ],
-          'count': 5
+          'count': 10
         },
         {
           'id': 'zcode',
@@ -3976,6 +4042,41 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
+            {
+              'key': '7d36e644-28',
+              'text': '新增 Google 官方接口支持和 Gemini 4 模型参数配置',
+              'date': '2026-12-08',
+              'version': '4.2.0',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '889bff8c-23',
+              'text': '用本应用打开的文件会加入当前会话，图片可直接预览',
+              'date': '2026-12-08',
+              'version': '4.2.0',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'b8b6a7c4-26',
+              'text': '新增 MiniMax M4 模型和 TokenHub 聚合入口',
+              'date': '2026-12-08',
+              'version': '4.2.0',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'd915e6ec-22',
+              'text': '子代理名称填写有误会就地提示规则，保留名不可用',
+              'date': '2026-12-08',
+              'version': '4.2.0',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'f1246b6c-9',
+              'text': '新增支持加油包购买',
+              'date': '2026-12-08',
+              'version': '4.2.0',
+              'url': 'https://zcode.z.ai/changelog'
+            },
             {
               'key': '227d752e-17',
               'text': '内置浏览器的「最近访问」显示页面预览图',
@@ -4103,7 +4204,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://zcode.z.ai/changelog'
             }
           ],
-          'count': 18
+          'count': 23
         }
       ]
     },
@@ -26974,27 +27075,10 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2025-10',
       'label': '2025年10月',
-      'count': 13,
-      'toolCount': 2,
+      'count': 12,
+      'toolCount': 1,
       'multi': [],
       'tools': [
-        {
-          'id': 'opencode',
-          'name': 'OpenCode',
-          'vendor': 'Anomaly (原 SST)',
-          'status': 'ok',
-          'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
-          'items': [
-            {
-              'key': '5fd27f98-59',
-              'text': 'Prevented clipboard operations from throwing errors on process exit',
-              'date': '2025-10-31',
-              'version': '1.0.6',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.6'
-            }
-          ],
-          'count': 1
-        },
         {
           'id': 'traecode',
           'name': 'TraeCode',

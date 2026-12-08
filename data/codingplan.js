@@ -14,15 +14,15 @@ window.CODINGPLAN = {
   'supplementUrl': 'https://realapipricing.com/data/points.json',
   'updated': '2026-12-08',
   'siteUpdated': '2026.12.08',
-  'refreshedAt': '2026-12-08 13:17',
+  'refreshedAt': '2026-12-09 02:54',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
-    'rows': 379,
-    'points': 2024,
+    'rows': 377,
+    'points': 2026,
     'aliasMatched': 17,
     'addedPlans': 58,
-    'rowsFromRealapi': 140,
+    'rowsFromRealapi': 137,
     'priceMismatch': 0,
     'skippedTiered': 22,
     'duplicates': 0,
@@ -30,11 +30,11 @@ window.CODINGPLAN = {
     'plans': 162,
     'fromCodingplan': 104,
     'fromRealapi': 58,
-    'plansRows': 2227,
+    'plansRows': 2228,
     'realapi': {
-      'points': 416,
+      'points': 413,
       'plans': 75,
-      'rows': 335,
+      'rows': 332,
       'fixed': 105,
       'duplicates': 26,
       'skipped': 29
@@ -3096,26 +3096,6 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
-          'platform': '字节·方舟 Coding Plan',
-          'model': 'Kimi-K3',
-          'plan': 'Lite',
-          'qualifier': '',
-          'price': '¥40 / 月',
-          'unit': '¥133.3333 / 亿',
-          'usage': '0.3亿',
-          'featured': true
-        },
-        {
-          'platform': '字节·方舟 Coding Plan',
-          'model': 'Kimi-K3',
-          'plan': 'Pro',
-          'qualifier': '',
-          'price': '¥200 / 月',
-          'unit': '¥133.3333 / 亿',
-          'usage': '1.5亿',
-          'featured': true
-        },
-        {
           'platform': 'Kimi',
           'model': 'Kimi-K3',
           'plan': 'Max',
@@ -3952,6 +3932,21 @@ window.CODINGPLAN = {
           'p': null
         },
         {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.32000000000000006,
+          'q': [
+            125,
+            125,
+            125,
+            125
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
+        },
+        {
           'm': 'Kimi-K2.8-Preview',
           't': '',
           'u': 0.9599999999999999,
@@ -4158,6 +4153,21 @@ window.CODINGPLAN = {
           's': 'c',
           'w': null,
           'b': '豆包',
+          'p': null
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.32,
+          'q': [
+            625,
+            625,
+            625,
+            625
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
           'p': null
         },
         {
@@ -4385,6 +4395,21 @@ window.CODINGPLAN = {
           'p': null
         },
         {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.32000000000000006,
+          'q': [
+            1562.5,
+            1562.5,
+            1562.5,
+            1562.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
+        },
+        {
           'm': 'Kimi-K2.8-Preview',
           't': '',
           'u': 0.96,
@@ -4606,6 +4631,21 @@ window.CODINGPLAN = {
           's': 'c',
           'w': null,
           'b': '豆包',
+          'p': null
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.32000000000000006,
+          'q': [
+            3125,
+            3125,
+            3125,
+            3125
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
           'p': null
         },
         {
@@ -4863,21 +4903,6 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'Kimi-K3',
-          't': '',
-          'u': 1.3333333333333333,
-          'q': [
-            null,
-            null,
-            30,
-            null
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'Kimi',
-          'p': null
-        },
-        {
           'm': 'GLM-5.3',
           't': '',
           'u': 0.7333333333333333,
@@ -5079,21 +5104,6 @@ window.CODINGPLAN = {
             null,
             null,
             272.7,
-            null
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'Kimi',
-          'p': null
-        },
-        {
-          'm': 'Kimi-K3',
-          't': '',
-          'u': 1.3333333333333333,
-          'q': [
-            null,
-            null,
-            150,
             null
           ],
           's': 'c',
@@ -6667,42 +6677,40 @@ window.CODINGPLAN = {
         {
           'm': 'Hy4-preview',
           't': '',
-          'u': 0.2038,
+          'u': 0.21237986666666678,
           'q': [
-            35.6,
-            67.2,
-            333.6,
-            515
+            34.2,
+            64.5,
+            320.2,
+            494.3
           ],
-          's': 'r',
-          'w': 'standard',
+          's': 'c',
+          'w': null,
           'b': '腾讯混元',
           'p': [
             5.6712,
             0.2856,
             17.0068
-          ],
-          'd': '2026-09-30'
+          ]
         },
         {
           'm': 'Hy3',
           't': '',
-          'u': 0.0515,
+          'u': 0.04867525000000001,
           'q': [
-            208.6,
-            374.6,
-            1319.2,
-            1700.3
+            417,
+            661.1,
+            1397,
+            1550.4
           ],
-          's': 'r',
-          'w': 'standard',
+          's': 'c',
+          'w': null,
           'b': '腾讯混元',
           'p': [
             0.952,
             0.238,
             3.944
-          ],
-          'd': '2026-09-30'
+          ]
         },
         {
           'm': 'Grok-4.7',
@@ -10001,12 +10009,12 @@ window.CODINGPLAN = {
         {
           'm': 'Claude Sonnet 5.5',
           't': '',
-          'u': 0.0266,
+          'u': 0.0424,
           'q': [
-            589.8,
-            1103.9,
-            5120.3,
-            7567.8
+            369.5,
+            691.5,
+            3207.3,
+            4740.4
           ],
           's': 'r',
           'w': 'anthropic',
@@ -10016,7 +10024,7 @@ window.CODINGPLAN = {
             0.68,
             68
           ],
-          'd': '2026-09-22~2026-09-27'
+          'd': '2026-12-06~2026-12-08'
         },
         {
           'm': 'Claude Haiku 5.5',
@@ -10092,26 +10100,6 @@ window.CODINGPLAN = {
           'w': null,
           'b': 'Claude',
           'p': null
-        },
-        {
-          'm': 'Claude Fable 5.2',
-          't': '',
-          'u': 0.2196,
-          'q': [
-            56.9,
-            109,
-            619.3,
-            1060.5
-          ],
-          's': 'r',
-          'w': 'anthropic',
-          'b': 'Claude',
-          'p': [
-            54.4,
-            1.36,
-            272
-          ],
-          'd': '2026-11-09'
         },
         {
           'm': 'Claude Opus 4.8',

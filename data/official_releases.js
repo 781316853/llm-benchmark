@@ -6,15 +6,15 @@
 // 口径:HLE 只收无工具行;GPQA 只认 GPQA(Diamond),SuperGPQA / MMLU 等不入。
 // 注:图表为图片、或表格结构非常规的发布页无法解析,其分数仍按 official-seeds.js 人工转录(T2)补充。
 window.OFFICIAL_RELEASES = {
-  'updated': '2026-12-05',
-  'refreshedAt': '2026-12-05 21:36',
+  'updated': '2026-12-08',
+  'refreshedAt': '2026-12-09 02:54',
   'sources': [
     'qwen-official',
     'tencent-official',
     'minimax-official'
   ],
   'stats': {
-    'releases': 19,
+    'releases': 20,
     'models': 13,
     'gpqa': 40,
     'hle': 33
@@ -126,6 +126,18 @@ window.OFFICIAL_RELEASES = {
     }
   ],
   'releases': [
+    {
+      'src': 'minimax-official',
+      'vendor': 'MiniMax',
+      'title': 'MiniMax Open-Sources MFlashKV: Chinese-Made SSDs Cut KV Cache Costs by About 99%',
+      'date': '2026-12-07',
+      'url': 'https://www.minimax.io/blog/mflashkv-open',
+      'models': [],
+      'benchmarks': [],
+      'cover': null,
+      'images': [],
+      'scores': null
+    },
     {
       'src': 'minimax-official',
       'vendor': 'MiniMax',
