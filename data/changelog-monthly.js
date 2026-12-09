@@ -5,15 +5,15 @@
 //   tools[].items[] 与 multi[] = key(译文缓存键)/text(源文本)/date/version/url;
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
-  'updated': '2026-12-08',
-  'refreshedAt': '2026-12-09 02:54',
+  'updated': '2026-12-09',
+  'refreshedAt': '2026-12-09 12:57',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3466,
-    'afterMerge': 3438,
-    'needsZh': 2284,
-    'translated': 2284,
-    'untranslated': 0
+    'afterToolDedupe': 3474,
+    'afterMerge': 3446,
+    'needsZh': 2292,
+    'translated': 2283,
+    'untranslated': 9
   },
   'zh': {
     '100a7310-42': '增加在外部应用中打开文件的按钮',
@@ -1007,7 +1007,6 @@ window.CHANGELOG_MONTHLY = {
     '7385a600-141': '新增 OTEL_METRICS_INCLUDE_REPOSITORY，为 OpenTelemetry 指标和事件打上 vcs.* 仓库属性；配合 OTEL_LOG_TOOL_DETAILS 时提交事件会获得 vcs.ref.head.*',
     '73955498-113': '为闲置的后台 shell 命令新增内存压力自动回收（可通过 CLAUDE_CODE_DISABLE_BG_SHELL_PRESSURE_REAP=1 禁用）',
     '73a2fe84-24': '为应用新增自定义滚动视图',
-    '7412d1e4-28': 'TUI 中按 Tab 接受自动补全',
     '741bd78-76': '扩展 Vim 编辑功能，新增字符替换和更多修改动作，如 cw、c$ 和 cc',
     '744b50b9-71': '新增 /timeline 命令，快速跳转到会话历史中的特定消息',
     '74564c4e-333': 'Daybreak是通过--enable cli_daybreak或features.cli_daybreak = true选择加入的； daybreak = true本身是不够的。默认情况下，控件和指示器被隐藏，/daybreak不可用，自动网络路由被省略，即使对于已保存的Daybreak线程也是如此。已保存的偏好设置将保持不变。选择加入路由需要符合条件的ChatGPT登录、OpenAI提供商和广告模式/计划支持',
@@ -2305,7 +2304,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 261,
+      'count': 270,
       'toolCount': 7,
       'multi': [],
       'tools': [
@@ -2313,9 +2312,51 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
+            {
+              'key': '3e0d5b1-98',
+              'text': 'Set tui.max_conversation_width in config.toml to limit the width of conversations and the prompt box on wide terminals. ( )',
+              'date': '2026-12-09',
+              'version': '0.175.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.175.0'
+            },
+            {
+              'key': '500e79be-90',
+              'text': 'Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON. ( )',
+              'date': '2026-12-09',
+              'version': '0.175.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.175.0'
+            },
+            {
+              'key': '77542ecc-89',
+              'text': '/diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. ( , )',
+              'date': '2026-12-09',
+              'version': '0.175.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.175.0'
+            },
+            {
+              'key': '805f3ecc-74',
+              'text': 'Agent Plugins can now declare hooks in plugin.json using the existing hook approval flow. ( )',
+              'date': '2026-12-09',
+              'version': '0.175.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.175.0'
+            },
+            {
+              'key': '93e10c5-52',
+              'text': 'View rate limits reported by custom model providers in /status . ( )',
+              'date': '2026-12-09',
+              'version': '0.175.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.175.0'
+            },
+            {
+              'key': 'b08530ec-96',
+              'text': 'Configure Unicode keyboard shortcuts and explore modifier combinations and action labels in the shortcut guide. ( , )',
+              'date': '2026-12-09',
+              'version': '0.175.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.175.0'
+            },
             {
               'key': '34f70974-169',
               'text': 'Browse local and connected Cloud tasks together in the Agent Command Center. With features.tui_workspace enabled, you can dock and resize the task list beside a full-screen conversation on wide terminals. ( , , )',
@@ -2401,7 +2442,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
             }
           ],
-          'count': 12
+          'count': 18
         },
         {
           'id': 'claude-code',
@@ -2410,6 +2451,27 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
+            {
+              'key': '396ec276-88',
+              'text': 'Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization',
+              'date': '2026-12-08',
+              'version': '2.1.340',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.340'
+            },
+            {
+              'key': '9040530-142',
+              'text': 'Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic\'s Enterprise Admin Console; it\'s used instead of your own gcloud credentials',
+              'date': '2026-12-08',
+              'version': '2.1.340',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.340'
+            },
+            {
+              'key': 'e393f82c-99',
+              'text': 'Added warnings when a plugin that your organization set up can\'t be installed, and when claude -p can\'t save its transcript',
+              'date': '2026-12-08',
+              'version': '2.1.340',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.340'
+            },
             {
               'key': '345f8bdd-151',
               'text': 'Added a warning that auto mode\'s built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don\'t get the server-side check that replaces it',
@@ -3790,7 +3852,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
             }
           ],
-          'count': 197
+          'count': 200
         },
         {
           'id': 'opencode',
@@ -4570,7 +4632,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -7732,7 +7794,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -10081,7 +10143,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -12613,7 +12675,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -14081,7 +14143,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -15029,7 +15091,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -16526,7 +16588,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -17341,7 +17403,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -18618,7 +18680,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -25366,7 +25428,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2025-11',
       'label': '2025年11月',
-      'count': 240,
+      'count': 239,
       'toolCount': 2,
       'multi': [],
       'tools': [
@@ -26946,13 +27008,6 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.9'
             },
             {
-              'key': '7412d1e4-28',
-              'text': 'Tab to accept autocomplete in TUI',
-              'date': '2025-11-01',
-              'version': '1.0.7',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.7'
-            },
-            {
               'key': '844d3c98-60',
               'text': 'Added /exit command to TUI with aliases /quit and /q to exit the application',
               'date': '2025-11-01',
@@ -26981,7 +27036,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.8'
             }
           ],
-          'count': 229
+          'count': 228
         },
         {
           'id': 'traecode',

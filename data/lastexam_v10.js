@@ -1,4 +1,4 @@
-// 数据源:Agents' Last Exam v1.0 历史榜(152 题,厂商官方发布口径,抓取于 2026-12-08)
+// 数据源:Agents' Last Exam v1.0 历史榜(152 题,厂商官方发布口径,抓取于 2026-12-09)
 // 来源:https://www.datalearner.com/benchmarks/agents-last-exam(官方:https://agents-last-exam.org/leaderboard)
 // 用途:权威页版本切换保留;v1.0 与 v1.1(122 题)任务集不同,分数不可直接比较。
 // 字段同 data/lastexam.js;src=datalearner 为厂商官方发布转录。
@@ -7,15 +7,28 @@ window.LASTEXAM_V10 = {
   'url': 'https://www.datalearner.com/benchmarks/agents-last-exam',
   'officialUrl': 'https://agents-last-exam.org/leaderboard',
   'version': 'v1.0',
-  'updated': '2026-12-08',
-  'refreshedAt': '2026-12-09 02:54',
+  'updated': '2026-12-09',
+  'refreshedAt': '2026-12-09 12:57',
   'stats': {
     'tasks': 152,
-    'entries': 45
+    'entries': 46
   },
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'desc': 'Agents\' Last Exam v1.0 历史榜:152 个任务,厂商官方发布口径;与 v1.1(122 题)任务集不同,仅供版本切换对照。',
   'models': [
+    {
+      'model': 'Muse Ember 1.1',
+      'org': null,
+      'score': 66.4,
+      'pass': null,
+      'harness': null,
+      'effort': '最高（工具）',
+      'size': null,
+      'license': '不开源',
+      'date': '2026-12-08',
+      'src': 'datalearner',
+      'version': 'v1.0'
+    },
     {
       'model': 'Claude Opus 5.5',
       'org': 'Anthropic',

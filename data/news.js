@@ -2,17 +2,111 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-08',
+  'updated': '2026-12-09',
   'retentionDays': 2,
   'types': [
     '要闻',
     '开发生态',
     '模型发布',
-    '技术与洞察',
-    '前瞻与传闻',
     '产品应用'
   ],
   'items': [
+    {
+      'date': '2026-12-09',
+      'title': 'Google 发布 Nano Banana 3：支持图层拆分与透明背景',
+      'brief': 'Google 正式发布图像模型 Nano Banana 3 ，主打像素级控图与多轮编辑。',
+      'url': 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-09',
+      'title': 'OpenAI 推出 dotmail，dot 可获得邮箱地址',
+      'brief': 'OpenAI 推出 ChatGPT 的 dotmail 功能，让用户的 dot 拥有自己的邮箱地址。用户可以发送任务、转发邮件或在邮件往来中抄送 dot，让它处理工作并用自己的地址回复，无需将收件箱连接到 ChatGPT。',
+      'url': 'https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-09',
+      'title': 'MiniMax 发布 MiniMax Code 技术报告并开源核心代码',
+      'brief': 'MiniMax 发布 MiniMax Code 技术报告，并以 MIT 协议开源核心代码。该编码 agent 支持终端、 CLI 、 TypeScript 和 Python SDK ，以及通过 ACP 接入编辑器；减少上下文开销等效率优化机制已上线。 MiniMax 称，在使用同一底层模型和统一自动判分器的 230 项任务盲测中， MiniMax Code 得分为 57.59% ，与最高分 Claude Code 的 58.18% 在统…',
+      'url': 'https://mp.weixin.qq.com/s/0L9RHlKzCfA6CMpDa7LLLw',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-09',
+      'title': 'Command Code 上线匿名模型 Crux-Alpha',
+      'brief': 'Command Code 团队推出匿名模型 Crux-Alpha ，订阅用户可在 Command Code 中免费使用，同时向 MOAT 会员免费开放，后者可通过 API 在外部工具或程序中调用。',
+      'url': 'https://x.com/CommandCodeAI/status/2130329522214187352',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-09',
+      'title': 'TRAE 中国版为新用户提供 MiniMax-M4 限免',
+      'brief': 'TRAE 宣布为中国版的新用户 MiniMax-M4 限免活动加场 7 天 。',
+      'url': 'https://mp.weixin.qq.com/s/IJYbFUa6Kei1rbB87gfUMQ',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-09',
+      'title': 'OpenCode Go 和 Go Plus 推出多月订阅优惠',
+      'brief': 'OpenCode 开发人员 Alan Rice 表示， OpenCode 的 Go 和 Go Plus 订阅方案现提供多月优惠。',
+      'url': 'https://x.com/alan__rice/status/2130157379740377522',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-09',
+      'title': 'OpenAI 为 Codex 推出 Capture 插件，可录制并剪辑视频',
+      'brief': 'OpenAI 为 Codex 推出 Capture 插件，用户可用自然语言让 Codex 操作应用、录制并剪辑演示视频，或生成截图及修改前后的对比图，用于展示代码变更。',
+      'url': 'https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-09',
+      'title': 'ChatGPT 学习及开发者文档新增简体中文',
+      'brief': 'OpenAI Codex 亚太区负责人 Derrick Choi 表示， ChatGPT 学习网站和 OpenAI 开发者网站的文档新增多种亚洲语言支持，包括 简体中文、繁体中文、韩语和日语 。',
+      'url': 'https://developers.openai.com',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-09',
+      'title': '蚂蚁百灵发布并开源 Ling-3.2-flash',
+      'brief': '蚂蚁百灵 发布并开源原生多模态模型 Ling-3.2-flash 。',
+      'url': 'https://huggingface.co/inclusionAI/Ling-3.2-flash',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-09',
+      'title': '蚂蚁数科发布并开源 LingDT-Decision-Fast-1.0',
+      'brief': '蚂蚁数科 发布并开源决策模型 LingDT-Decision-Fast-1.0 ，支持二元判断、单选、评分和信息抽取。模型基于 Ling-3.0-tiny 后训练，基座总参数为 79 亿 ，每个 token 激活约 13 亿 参数，生产环境上下文上限为 64K 。',
+      'url': 'https://mp.weixin.qq.com/s/kOi9hOz-WiZU2Lm5LRhrvQ',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-09',
+      'title': 'Meta 发布 Muse Ember 1.1，API 限时免费',
+      'brief': 'Meta 发布 Muse Ember 1.1 ，称其在 agent 、编程和多模态任务上表现优于前代，单次任务成本约为前代的一半。',
+      'url': 'https://research.meta.ai/blog/muse-ember-1-1',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-09',
+      'title': '上海创智学院发布并开源 Nex N3-266B-Base',
+      'brief': '上海 创智学院 发布并开源基座模型 Nex N3-266B-Base ，研究团队以学生为主力，从零完成模型预训练。该模型总参数为 2654 亿 ，每个 token 激活 138 亿 参数，原生支持 100 万 token 上下文。',
+      'url': 'https://mp.weixin.qq.com/s/5_cYgk8mKQCDy6bC7ctFSg',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
     {
       'date': '2026-12-08',
       'title': '阿里发布 HappyWan：单次 45 秒、支持 70 个参考',
@@ -31,67 +125,11 @@ window.NEWS = {
     },
     {
       'date': '2026-12-08',
-      'title': 'OpenAI 等公司发起 Interoperable Context 工作组',
-      'brief': 'OpenAI 、 Notion 、 Microsoft 和 NVIDIA 共同发起 Interoperable Context 工作组，推动用户在不同 AI 工具和 agent 之间共享知识库、文档、指令及 Skills 等信息。',
-      'url': 'https://interoperable-context.org/letter',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-08',
       'title': 'Vidu AI 团队发布并开源 Vidu S3 模型',
       'brief': 'Vidu AI 团队发布并开源 Vidu S3 模型，提供数字人实时互动和视频编辑能力。',
       'url': 'https://github.com/shengshu-ai/Vidu-S3',
       'source': '橘鸦AI早报',
       'type': '模型发布'
-    },
-    {
-      'date': '2026-12-08',
-      'title': 'Cohere 发布并开源语音识别模型 Transcribe 2',
-      'brief': 'Cohere 发布并开源语音识别模型 Transcribe 2 及 Nano 版本，参数分别为 20 亿 和 4.5 亿 ，均采用 Apache 2.0 许可。',
-      'url': 'https://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-08',
-      'title': 'Mistral 发布并开源 Mistral Multimodal Embed',
-      'brief': 'Mistral 发布并开源多模态 embedding 模型 Mistral Multimodal Embed ，该模型也称 Clipstral ，拥有 12.4 亿参数 。该模型将图像、视频和多语言文本映射到同一 embedding 空间，支持跨模态检索、分类和去重，可按原始分辨率处理图像与视频，文本没有固定长度上限。',
-      'url': 'https://mistral.ai/news/mistral-multimodal-embed/',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-08',
-      'title': 'OpenCode 为 OpenCode Go 推出 Step5 限时优惠',
-      'brief': 'OpenCode 宣布，未来 两周 内， OpenCode Go 用户可获得价值 60 美元 的 Step5 使用额度。',
-      'url': 'https://x.com/opencode/status/2129969714910884194',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-08',
-      'title': 'Kimi Code 桌面端支持 Remote SSH，像操作本地一样操作服务器',
-      'brief': 'Kimi Code 桌面端现已支持 Remote SSH ，用户可以在桌面端向远程开发机下达任务、管理会话、编辑文件和查看代码变更，项目文件的读写与 Agent 任务执行都在远程机器上进行。',
-      'url': 'https://mp.weixin.qq.com/s/S8GEbFD0q377eAZ1NaSvqA',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-08',
-      'title': 'Google 为 Gemini 4 新增 SSD 缓存，全局未命中次数减半',
-      'brief': 'Google 为 Gemini API 中的 Gemini 4 模型新增了基于 SSD 的持久化隐式缓存。此前仅存于内存的缓存前缀在移出内存后，可加密保存至 SSD 最多 12 小时 ，且不另收存储费。命中 SSD 缓存的输入 token 同样享受比普通输入低 95% 的费率，缓存按项目隔离。',
-      'url': 'https://x.com/patloeber/status/2129906548365287800',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-08',
-      'title': 'Google DeepMind 员工称 Gemini API 速率限制将提至 3 倍',
-      'brief': 'Google DeepMind 工作人员 Logan Kilpatrick 表示，他要求团队将 Gemini API 的所有速率限制提高至原来的 3 倍 ，预计太平洋时间 12 月 7 日上午 生效。',
-      'url': 'https://x.com/JackWoth98/status/2129920471621853320',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
     },
     {
       'date': '2026-12-08',
@@ -108,54 +146,6 @@ window.NEWS = {
       'url': 'https://labs.google/pomelli',
       'source': '橘鸦AI早报',
       'type': '产品应用'
-    },
-    {
-      'date': '2026-12-07',
-      'title': 'OpenCode 上线 SubQ Savant 1.4，支持 400 万上下文',
-      'brief': 'OpenCode 宣布，Subquadratic 的模型 SubQ Savant 1.4 现已在其平台上线，支持 400 万 上下文，接受文本、图像和 PDF 输入，并称该模型不使用数据进行训练。',
-      'url': 'https://x.com/opencode/status/2129650503659483168',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-07',
-      'title': 'MiniMax 推出 AI 助手 Bunny，已在 MiniMax Code 开放',
-      'brief': 'MiniMax 推出 AI 助手 Bunny ，已在 MiniMax Code 向所有用户开放，可使用最新的 M4 模型，目前处于早期 beta 阶段。',
-      'url': 'https://x.com/MiniMax_Code/status/2129555398558634484',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
-    },
-    {
-      'date': '2026-12-07',
-      'title': 'MiniMax 创始人：M3 失败后全公司转向大模型，M4 或为国内最好模型',
-      'brief': 'MiniMax 创始人兼 CEO 闫俊杰 在伙伴日表示， M3 表现不佳是因为当时只有一个部门在做语言模型，此后公司重构组织、技术与基础设施，全公司投入大语言模型研发。',
-      'url': 'https://mp.weixin.qq.com/s/YID6kupZiGt030gAmuwd3A',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-12-07',
-      'title': '微软 CEO 纳德拉发文：AI 落地别只追最强模型，要按任务算性价比',
-      'brief': '微软 CEO Satya Nadella 发表长文《 The Two Frontiers of Intelligence 》，指出人工智能除了继续推高模型能力上限，更要打通以成本换成果的经济效用。',
-      'url': 'https://snscratchpad.com/posts/two-frontiers-of-intelligence/',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-12-07',
-      'title': 'OpenCode 合并 Google AI Ultra 登录功能，仅限开发构建',
-      'brief': '有用户发现 OpenCode 桌面应用里出现 Google AI Ultra 选项， Google AI Studio 成员 Evan Otero 随后转帖暗示。',
-      'url': 'https://x.com/EvanOtero/status/2129387587781673245',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-07',
-      'title': '美国国家安全局据报考虑广泛限制 AI 企业借助 AI 开展密码学研究',
-      'brief': '据路透社援引知情人士报道，美国国家安全局（ NSA ）正考虑对 AI 企业借助 AI 开展的密码学研究实施广泛限制。潜在措施包括要求从事敏感研究的 AI 行业人员取得美国政府安全许可，限制商业用户使用 AI 寻找密码算法弱点，并要求 NSA 优先审阅 AI 辅助破译的重大发现。',
-      'url': 'https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
     }
   ]
 };

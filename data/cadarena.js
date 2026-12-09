@@ -1,4 +1,4 @@
-// 数据源:CAD Arena(Normal AI · 原生 CAD 平台真实零件重建,抓取于 2026-12-08)
+// 数据源:CAD Arena(Normal AI · 原生 CAD 平台真实零件重建,抓取于 2026-12-09)
 // 来源:https://normal.ai/leaderboard/cad-arena(研究报告:https://normal.ai/research/cadarena)
 // 渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数(本榜即 Normal AI 自建自测的官方榜 T1,无更高优先级渠道)
 // 字段说明:score=总分 0-1(geometry 与 editability 均值);geometry=几何正确性子分;
@@ -13,8 +13,8 @@ window.CADARENA = {
   'officialUrl': 'https://normal.ai/leaderboard/cad-arena',
   'reportUrl': 'https://normal.ai/research/cadarena',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
-  'updated': '2026-12-08',
-  'refreshedAt': '2026-12-09 02:54',
+  'updated': '2026-12-09',
+  'refreshedAt': '2026-12-09 12:57',
   'sourceUpdated': null,
   'stats': {
     'parts': 18,

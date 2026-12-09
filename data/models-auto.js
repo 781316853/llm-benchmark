@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-08',
+  'updated': '2026-12-09',
   'stats': {
-    'total': 367,
-    'knownVendor': 336,
+    'total': 368,
+    'knownVendor': 337,
     'otherVendor': 31,
-    'skippedManual': 2530,
+    'skippedManual': 2532,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -2368,6 +2368,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#6791F2',
       'aliases': [
         'Muse Ember 1.0'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Muse Ember 1.1',
+      'vendor': 'Meta',
+      'color': '#6791F2',
+      'aliases': [
+        'Muse Ember 1.1'
       ],
       'auto': true
     },
