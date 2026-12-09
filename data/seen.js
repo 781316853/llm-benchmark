@@ -398,6 +398,7 @@ window.SEEN = {
     'deepswe|Step 5': '2026-12-04',
     'datalearner|Step 5': '2026-12-04',
     'llm|MiniMax-M4 (max)': '2026-12-04',
-    'tbench|Amazon Ergo 1.0': '2026-12-05'
+    'tbench|Amazon Ergo 1.0': '2026-12-05',
+    'llm|Muse Ember 1.1 (max)': '2026-12-09'
   }
 };

@@ -9,10 +9,10 @@ window.CURSORBENCH = {
   'officialUrl': 'https://cursor.com/cursorbench',
   'version': '4.1',
   'updated': '2026-12-09',
-  'refreshedAt': '2026-12-09 12:57',
+  'refreshedAt': '2026-12-10 05:29',
   'stats': {
-    'entries': 80,
-    'models': 19
+    'entries': 85,
+    'models': 20
   },
   'desc': 'CursorBench 4.1(Cursor 官方):在 Cursor 自家 agent harness 上评测来自真实 Cursor 会话的模糊、跨文件任务(编辑/重构/排查/意图理解/长任务管理/设计一致性),agentic grader 判定、允许多种正确答案;分数越高越好,成本/耗时越低越优。',
   'models': [
@@ -149,6 +149,17 @@ window.CURSORBENCH = {
       'rank': 12
     },
     {
+      'model': 'Muse Ember 1.1',
+      'effort': 'Max',
+      'score': 47.1,
+      'costUsd': 0.06,
+      'tokens': 54930,
+      'steps': 112,
+      'configs': 5,
+      'src': 'official',
+      'rank': 13
+    },
+    {
       'model': 'GPT-6.1 Sol',
       'effort': 'Max',
       'score': 45.2,
@@ -157,7 +168,7 @@ window.CURSORBENCH = {
       'steps': 38,
       'configs': 5,
       'src': 'official',
-      'rank': 13
+      'rank': 14
     },
     {
       'model': 'Grok 4.6',
@@ -168,7 +179,7 @@ window.CURSORBENCH = {
       'steps': 62,
       'configs': 4,
       'src': 'official',
-      'rank': 14
+      'rank': 15
     },
     {
       'model': 'Muse Spark 1.3',
@@ -179,7 +190,7 @@ window.CURSORBENCH = {
       'steps': 113,
       'configs': 6,
       'src': 'official',
-      'rank': 15
+      'rank': 16
     },
     {
       'model': 'GPT-5.6 Sol',
@@ -190,7 +201,7 @@ window.CURSORBENCH = {
       'steps': 100,
       'configs': 5,
       'src': 'official',
-      'rank': 16
+      'rank': 17
     },
     {
       'model': 'GPT-6 Luna',
@@ -201,7 +212,7 @@ window.CURSORBENCH = {
       'steps': 75,
       'configs': 5,
       'src': 'official',
-      'rank': 17
+      'rank': 18
     },
     {
       'model': 'GPT-6.1 Terra None',
@@ -212,7 +223,7 @@ window.CURSORBENCH = {
       'steps': 54,
       'configs': 1,
       'src': 'official',
-      'rank': 18
+      'rank': 19
     },
     {
       'model': 'GPT-6 Luna None',
@@ -223,7 +234,7 @@ window.CURSORBENCH = {
       'steps': 96,
       'configs': 1,
       'src': 'official',
-      'rank': 19
+      'rank': 20
     }
   ],
   'configs': [
@@ -569,6 +580,16 @@ window.CURSORBENCH = {
     },
     {
       'rank': 35,
+      'model': 'Muse Ember 1.1',
+      'effort': 'Max',
+      'score': 47.1,
+      'costUsd': 0.06,
+      'tokens': 54930,
+      'steps': 112,
+      'src': 'official'
+    },
+    {
+      'rank': 36,
       'model': 'GPT-6.1 Terra',
       'effort': 'High',
       'score': 46.7,
@@ -578,7 +599,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 36,
+      'rank': 37,
       'model': 'Gemini 4 Hydrogen',
       'effort': 'Medium',
       'score': 46.4,
@@ -588,7 +609,17 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 37,
+      'rank': 38,
+      'model': 'Muse Ember 1.1',
+      'effort': 'Extra High',
+      'score': 46.2,
+      'costUsd': 0.05,
+      'tokens': 45276,
+      'steps': 98,
+      'src': 'official'
+    },
+    {
+      'rank': 39,
       'model': 'Grok 4.7',
       'effort': 'High',
       'score': 46,
@@ -598,7 +629,17 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 38,
+      'rank': 40,
+      'model': 'Muse Ember 1.1',
+      'effort': 'High',
+      'score': 45.8,
+      'costUsd': 0.04,
+      'tokens': 36704,
+      'steps': 87,
+      'src': 'official'
+    },
+    {
+      'rank': 41,
       'model': 'GPT-6.2 Astra',
       'effort': 'Low',
       'score': 45.7,
@@ -608,7 +649,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 39,
+      'rank': 42,
       'model': 'Gemini 4 Neon',
       'effort': 'Low',
       'score': 45.5,
@@ -618,7 +659,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 40,
+      'rank': 43,
       'model': 'GPT-6.1 Sol',
       'effort': 'Max',
       'score': 45.2,
@@ -628,7 +669,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 41,
+      'rank': 44,
       'model': 'Haiku 5.5',
       'effort': 'Extra High',
       'score': 45.2,
@@ -638,7 +679,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 42,
+      'rank': 45,
       'model': 'Grok 4.6',
       'effort': 'Extra High',
       'score': 44.3,
@@ -648,7 +689,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 43,
+      'rank': 46,
       'model': 'Sonnet 5.5',
       'effort': 'High',
       'score': 43.8,
@@ -658,7 +699,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 44,
+      'rank': 47,
       'model': 'GPT-6.1 Terra',
       'effort': 'Medium',
       'score': 43.6,
@@ -668,7 +709,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 45,
+      'rank': 48,
       'model': 'Opus 5.5',
       'effort': 'Low',
       'score': 42.7,
@@ -678,7 +719,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 46,
+      'rank': 49,
       'model': 'Grok 4.7',
       'effort': 'Medium',
       'score': 42.5,
@@ -688,7 +729,17 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 47,
+      'rank': 50,
+      'model': 'Muse Ember 1.1',
+      'effort': 'Medium',
+      'score': 42.5,
+      'costUsd': 0.03,
+      'tokens': 28416,
+      'steps': 72,
+      'src': 'official'
+    },
+    {
+      'rank': 51,
       'model': 'GPT-6.1 Sol',
       'effort': 'Extra High',
       'score': 42.1,
@@ -698,7 +749,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 48,
+      'rank': 52,
       'model': 'Muse Spark 1.3',
       'effort': 'Max',
       'score': 41.9,
@@ -708,7 +759,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 49,
+      'rank': 53,
       'model': 'GPT-6.1 Sol',
       'effort': 'High',
       'score': 41.6,
@@ -718,7 +769,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 50,
+      'rank': 54,
       'model': 'GPT-6.1 Sol',
       'effort': 'Medium',
       'score': 41.4,
@@ -728,7 +779,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 51,
+      'rank': 55,
       'model': 'Grok 4.6',
       'effort': 'High',
       'score': 41.3,
@@ -738,7 +789,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 52,
+      'rank': 56,
       'model': 'GPT-5.6 Sol',
       'effort': 'Max',
       'score': 40.9,
@@ -748,7 +799,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 53,
+      'rank': 57,
       'model': 'Grok 4.6',
       'effort': 'Medium',
       'score': 38.9,
@@ -758,7 +809,17 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 54,
+      'rank': 58,
+      'model': 'Muse Ember 1.1',
+      'effort': 'Low',
+      'score': 38.6,
+      'costUsd': 0.02,
+      'tokens': 20240,
+      'steps': 57,
+      'src': 'official'
+    },
+    {
+      'rank': 59,
       'model': 'GPT-6.2 Sol',
       'effort': 'Low',
       'score': 38.4,
@@ -768,7 +829,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 55,
+      'rank': 60,
       'model': 'Haiku 5.5',
       'effort': 'High',
       'score': 37.5,
@@ -778,7 +839,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 56,
+      'rank': 61,
       'model': 'GPT-5.6 Sol',
       'effort': 'Extra High',
       'score': 37.4,
@@ -788,7 +849,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 57,
+      'rank': 62,
       'model': 'GPT-6.1 Sol',
       'effort': 'Low',
       'score': 36.7,
@@ -798,7 +859,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 58,
+      'rank': 63,
       'model': 'GPT-6.1 Terra',
       'effort': 'Low',
       'score': 34.9,
@@ -808,7 +869,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 59,
+      'rank': 64,
       'model': 'Muse Spark 1.3',
       'effort': 'Extra High',
       'score': 34.6,
@@ -818,7 +879,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 60,
+      'rank': 65,
       'model': 'Sonnet 5.5',
       'effort': 'Medium',
       'score': 34.3,
@@ -828,7 +889,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 61,
+      'rank': 66,
       'model': 'Haiku 5.5',
       'effort': 'Medium',
       'score': 34.2,
@@ -838,7 +899,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 62,
+      'rank': 67,
       'model': 'GPT-5.6 Sol',
       'effort': 'High',
       'score': 33.2,
@@ -848,7 +909,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 63,
+      'rank': 68,
       'model': 'Grok 4.6',
       'effort': 'Low',
       'score': 33.1,
@@ -858,7 +919,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 64,
+      'rank': 69,
       'model': 'GPT-6 Luna',
       'effort': 'Max',
       'score': 32.8,
@@ -868,7 +929,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 65,
+      'rank': 70,
       'model': 'GPT-6.1 Terra None',
       'effort': null,
       'score': 32.5,
@@ -878,7 +939,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 66,
+      'rank': 71,
       'model': 'Muse Spark 1.3',
       'effort': 'High',
       'score': 32.1,
@@ -888,7 +949,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 67,
+      'rank': 72,
       'model': 'Sonnet 5.5',
       'effort': 'Low',
       'score': 31.8,
@@ -898,7 +959,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 68,
+      'rank': 73,
       'model': 'Grok 4.7',
       'effort': 'Low',
       'score': 31.5,
@@ -908,7 +969,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 69,
+      'rank': 74,
       'model': 'Muse Spark 1.3',
       'effort': 'Medium',
       'score': 31.3,
@@ -918,7 +979,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 70,
+      'rank': 75,
       'model': 'GPT-6 Luna',
       'effort': 'Extra High',
       'score': 31,
@@ -928,7 +989,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 71,
+      'rank': 76,
       'model': 'GPT-6 Luna',
       'effort': 'High',
       'score': 28.9,
@@ -938,7 +999,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 72,
+      'rank': 77,
       'model': 'GPT-5.6 Sol',
       'effort': 'Medium',
       'score': 28.7,
@@ -948,7 +1009,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 73,
+      'rank': 78,
       'model': 'Haiku 5.5',
       'effort': 'Low',
       'score': 27.8,
@@ -958,7 +1019,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 74,
+      'rank': 79,
       'model': 'Muse Spark 1.3',
       'effort': 'Low',
       'score': 27.5,
@@ -968,7 +1029,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 75,
+      'rank': 80,
       'model': 'GPT-6 Luna',
       'effort': 'Medium',
       'score': 25.5,
@@ -978,7 +1039,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 76,
+      'rank': 81,
       'model': 'Gemini 4 Hydrogen',
       'effort': 'Low',
       'score': 23.9,
@@ -988,7 +1049,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 77,
+      'rank': 82,
       'model': 'GPT-5.6 Sol',
       'effort': 'Low',
       'score': 23,
@@ -998,7 +1059,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 78,
+      'rank': 83,
       'model': 'Muse Spark 1.3',
       'effort': 'Minimal',
       'score': 21.3,
@@ -1008,7 +1069,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 79,
+      'rank': 84,
       'model': 'GPT-6 Luna',
       'effort': 'Low',
       'score': 15.6,
@@ -1018,7 +1079,7 @@ window.CURSORBENCH = {
       'src': 'official'
     },
     {
-      'rank': 80,
+      'rank': 85,
       'model': 'GPT-6 Luna None',
       'effort': null,
       'score': 12.1,

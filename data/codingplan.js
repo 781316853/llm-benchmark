@@ -14,7 +14,7 @@ window.CODINGPLAN = {
   'supplementUrl': 'https://realapipricing.com/data/points.json',
   'updated': '2026-12-09',
   'siteUpdated': '2026.12.08',
-  'refreshedAt': '2026-12-09 12:57',
+  'refreshedAt': '2026-12-10 05:29',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
@@ -3616,7 +3616,7 @@ window.CODINGPLAN = {
           'featured': true
         },
         {
-          'platform': 'Antigravity',
+          'platform': 'Google Antigravity',
           'model': 'Claude Opus 5.5',
           'plan': 'Pro',
           'qualifier': '',
@@ -3626,7 +3626,7 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
-          'platform': 'Antigravity',
+          'platform': 'Google Antigravity',
           'model': 'Claude Opus 5.5',
           'plan': 'Ultra 5×',
           'qualifier': '',
@@ -3706,7 +3706,7 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
-          'platform': 'Antigravity',
+          'platform': 'Google Antigravity',
           'model': 'Claude Opus 5.5',
           'plan': 'Ultra 20×',
           'qualifier': '',
@@ -10478,7 +10478,7 @@ window.CODINGPLAN = {
     {
       'slug': 'google-ai-pro',
       'name': 'Pro',
-      'platform': 'Antigravity',
+      'platform': 'Google Antigravity',
       'status': 'open',
       'billing': 'subscription',
       'origin': 'codingplan',
@@ -10587,7 +10587,7 @@ window.CODINGPLAN = {
     {
       'slug': 'google-ai-ultra-5x',
       'name': 'Ultra 5×',
-      'platform': 'Antigravity',
+      'platform': 'Google Antigravity',
       'status': 'open',
       'billing': 'subscription',
       'origin': 'codingplan',
@@ -10696,7 +10696,7 @@ window.CODINGPLAN = {
     {
       'slug': 'google-ai-ultra-20x',
       'name': 'Ultra 20×',
-      'platform': 'Antigravity',
+      'platform': 'Google Antigravity',
       'status': 'open',
       'billing': 'subscription',
       'origin': 'codingplan',

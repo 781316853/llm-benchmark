@@ -6,7 +6,7 @@
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
   'updated': '2026-12-09',
-  'refreshedAt': '2026-12-09 12:57',
+  'refreshedAt': '2026-12-10 05:29',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,10 +18,16 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 25,
-    'datedEntries': 375,
-    'latestDate': '2026-12-04'
+    'datedEntries': 377,
+    'latestDate': '2026-12-09'
   },
   'vendors': [
+    {
+      'vendor': 'Meta',
+      'date': '2026-12-09',
+      'model': 'Muse Ember 1.1',
+      'src': 'ModelDial'
+    },
     {
       'vendor': 'Alibaba',
       'date': '2026-12-04',
@@ -87,12 +93,6 @@ window.RELEASES = {
       'date': '2026-11-10',
       'model': 'Claude Fable 5.2',
       'src': 'ModelDial'
-    },
-    {
-      'vendor': 'Meta',
-      'date': '2026-11-09',
-      'model': 'Muse Ember',
-      'src': 'APEX-1'
     },
     {
       'vendor': 'inclusionAI',

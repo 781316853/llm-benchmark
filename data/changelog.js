@@ -8,7 +8,7 @@
 // 同目录 changelog-monthly.js 由本模块派生:按月份汇总各工具的新增功能(单工具跨版本去重、同月跨工具合并)
 window.CHANGELOG = {
   'updated': '2026-12-09',
-  'refreshedAt': '2026-12-09 12:57',
+  'refreshedAt': '2026-12-10 05:29',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -20,8 +20,17 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-09 12:57',
+      'lastOkAt': '2026-12-10 05:29',
       'entries': [
+        {
+          'version': '0.176.0-alpha.10.1',
+          'title': '0.176.0-alpha.10.1',
+          'date': '2026-12-09',
+          'dateRaw': '2026-12-09T20:35:46Z',
+          'tags': [],
+          'url': 'https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10.1',
+          'body': 'Release 0.176.0-alpha.10.1'
+        },
         {
           'version': '0.175.0',
           'title': '0.175.0',
@@ -1540,8 +1549,17 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-09 12:57',
+      'lastOkAt': '2026-12-10 05:29',
       'entries': [
+        {
+          'version': '2.1.341',
+          'title': 'v2.1.341',
+          'date': '2026-12-09',
+          'dateRaw': '2026-12-09T20:25:55Z',
+          'tags': [],
+          'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.341',
+          'body': '## What\'s changed\n\n- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\'defaultMode\': \'default\'` is at the top level of your managed or user settings; they now start in manual mode\n- Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor\'s telemetry is off in VS Code\n- Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server\'s question sometimes being lost\n- Fixed images sometimes being dropped from the conversation\n- Fixed compaction failing in conversations with many large images, and some turns that read many large files ending with \'Autocompact is thrashing\'\n- Fixed scheduled tasks sometimes running in several sessions at once, or not running in a background session that was restarted\n- Fixed background sessions sometimes repeating their first prompt or a tool call after a restart\n- Fixed background sessions on macOS losing their sign-in and network access after you log out of your Mac; they now restart the next time you open `claude agents`\n- Fixed auto mode denying some actions on models such as Sonnet 5.5 and Haiku 5.5; its notice about billed safety checks now waits for your answer\n- Fixed \'Always allow\' rules being asked for again after you accept a plan in the desktop app or an IDE\n- Fixed resumed sessions sometimes missing earlier messages in `claude -p`, and refusing edits to files that hadn\'t changed\n- Fixed `claude -p` printing a blank line, instead of the error, when a built-in command such as `/compact` fails\n- Fixed `/model` and `/fast` sometimes saying that fast mode is on when it isn\'t\n- Fixed memory growing by a gigabyte or more when Claude edits large files many times in one turn, in the desktop app, VS Code and `claude -p`\n- Fixed Claude working outside its worktree after you rewind or edit a message in the desktop app\n- Fixed Claude\'s `pkill` commands on macOS sometimes ending other sessions in the desktop app\n- Fixed `claude doctor`, `claude update`, `/status` and plugin installs hanging for up to 10 minutes when npm or git doesn\'t respond\n- Fixed freezes when you expand a very large diff, import another agent\'s settings with thousands of MCP servers, or change thousands of files that a `FileChanged` hook watches\n- Fixed finished subagents not getting your messages after you move a session to the background\n- Fixed the agents view forgetting your `/model`, `/effort` and `/fast` choices for new sessions after an update\n- Fixed failed Xcode, Swift and Android Gradle test runs not being marked as failed when their output was piped through another command\n- Fixed Claude Code sometimes undoing another program\'s edit to `settings.json`, and deleting mistyped permission rules before it could warn you about them\n- Fixed MDM and `managed-settings.json` rules, except `cleanupPeriodDays`, being ignored when server settings hold nothing valid; they can now stop startup (`sandbox.failIfUnavailable`)\n- Fixed settings in a macOS managed preferences profile being ignored when they\'re under a `Settings` key; a `cleanupPeriodDays` there now deletes older conversations\n- Fixed Vertex requests being refused since 2.1.340 when your credential file names your own token service; if they still are, set `CLAUDE_CODE_GOOGLE_CREDENTIAL_HOSTS` to its host in the environment\n- Fixed Bedrock requests failing in the desktop app on networks that need a proxy, when your AWS profile assumes a role\n- Fixed `claude --teleport` not accepting session links, and `/teleport` asking you to sign in again when it didn\'t need to\n- Fixed `/code-review` not following a repository\'s REVIEW.md in cloud sessions\n- Fixed cloud sessions sometimes leaving a message unanswered, ignoring Stop, or bringing back a message that a rewind had removed\n- Fixed Claude in Chrome switching to another session\'s browser, and saying that no browser is connected when the connection had stopped answering\n- Fixed the terminal being left unusable when `claude attach` is killed, and the keyboard staying stuck after another program exits; pressing Enter now brings it back\n- Fixed words like \'down\' or \'escape\' acting as keys in menus and questions when you type quickly or dictate\n- Fixed fullscreen mode sometimes not copying the text you selected, and not following new output after you scroll to the bottom\n- Fixed missing items in very long lists, tables inside lists showing as plain text, and Hindi, Bengali and similar text being cut at the right edge of the window\n- Remote Control: Fixed the connection ending after one refused request, and Claude starting again by itself after you press Stop all tasks\n- Remote Control: Fixed session titles changing after a reconnect, and new names not reaching VS Code or the Claude apps\n- Remote Control: Fixed phones and the web not telling you when a safeguard switched the conversation to another model\n- Windows: Fixed commands that Claude runs continuing after you quit the app, and background commands after you rewind\n- Windows: Fixed folders that you trusted in VS Code being asked about again in a terminal, and the other way round\n- Improved compaction speed: `/compact`, auto-compact and `/rewind` now write the summary directly, without a draft first\n- Improved how quickly plugins load when you have many, especially on Windows\n- Improved the agents view: while it\'s open, agents that have finished usually stay ready for up to 4 hours instead of one\n- Improved plan approval: if you start typing while \'Yes\' is selected, your words now go to Claude as feedback\n- Improved Linux and WSL: Claude Code now says why when the sandbox can\'t start\n- Improved cloud sessions: Claude can now tell when your network settings blocked a site, so it\'s less likely to try other sites\n- Improved managed settings: turning auto mode off for your organization now also applies to running sessions, soon after they next enter auto mode\n- Changed sandboxed commands to no longer read saved SSH, cloud and similar logins by default; allow one with `sandbox.filesystem.allowRead`, or all with `sandbox.credentials.preset` set to `\'none\'`\n- Changed for Claude Desktop admins: hiding saved logins is paused in Desktop, except with telemetry off, or on third-party providers where Claude Code\'s own settings turn on the sandbox\n- Changed for Claude Desktop admins: to keep access, set `sandbox.credentials.preset` to `\'none\'` in managed settings; without `parentSettingsBehavior: \'merge\'`, any setting there turns the sandbox off\n- Changed demo mode (`IS_DEMO`) and background sessions to ask for folder trust; to skip it, set `projects[\'<path>\'].hasTrustDialogAccepted` to `true` in `~/.claude.json` (use `/` in Windows paths)\n- Changed Claude to ask before it uses a worktree of another repository, such as a submodule, that you haven\'t trusted\n- Changed `claude -p` to stop before continuing another account\'s or API key\'s session (rolling out). `--allow-account-switch` or `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` lets it continue\n- Changed auto mode to tell Claude to stop only the programs it started, unless you ask it to stop another\n- Changed claude.ai connectors that your organization limits: tools without a setting of their own now ask before every use\n- Changed how MCP sign-in picks its local port: if your provider accepts only one port, set it with `--callback-port`\n- Changed the \'You should know\' plugin to show notes less often\n- Changed key hints in dialogs to lower case, such as `enter to confirm`; update any scripts that look for the old text\n- Gateway: Changed the gateway to start with a warning, instead of not starting, when a `desktop` setting is one that Claude Desktop has removed\n- Windows: Changed Bash to refuse most commands whose backslashes a `PreToolUse` hook doubled. Remove such a hook: since 2.1.340 it isn\'t needed, and it can make `rm` delete the wrong files\n- Windows: Changed Bash commands to ask before they write, move or delete shortcuts (`.lnk`) and system files\n- Self-hosted runner: Added `--health-host 127.0.0.1`, a `/readyz` page on the orchestrator, and metrics for refused model requests and for how sessions are released\n- Self-hosted runner: Added startup warnings for hooks that can\'t run and host config that can\'t be read\n- Self-hosted runner: Fixed sessions failing to start when Anthropic\'s API asked the runner to wait, when their tool lists were very long, and after some failed or leftover git fetches\n- Self-hosted runner: Fixed all sessions ending when the runner ran out of open files, and sessions left running after the runner had an internal error\n- Self-hosted runner: Fixed sessions\' worktrees being deleted when the server or a proxy refused the session, and sessions picking up another conversation\n- Self-hosted runner: Fixed the runner not exiting while a program that a post-session hook started still runs, and ignoring time limits and shutdowns when a hook prints without end\n- Self-hosted runner: Changed the git commands that start a session; a `git` wrapper must allow new ones, such as `symbolic-ref`, `for-each-ref`, `version` and fetches into `refs/worktree/`\n- Self-hosted runner: Changed how sessions with very long tool lists start: a wrapper script must pass on `--session-args-file`, `--sdk-url` and `CLAUDE_CONFIG_DIR`, and start this version or newer\n- [VSCode] Fixed text in the message box being lost when a session reopens after a window reload, or when the Claude tab moves to another window\n- [VSCode] Fixed chats and session history going missing when the open folder is the top of a Windows network share\n- [VSCode] Fixed chats not starting on Amazon Bedrock when the AWS sign-in takes longer than a minute; its link and code now show while you wait\n- [VSCode] Fixed pasted text over 50,000 characters being refused: up to about 150 KB is now attached\n- [VSCode] Fixed \'Something went wrong\' errors when another extension or a page translator changes the chat\'s text\n- [VSCode] Fixed new sessions starting at Extra high effort after you moved the effort slider up to Max\n- [VSCode] Fixed `@terminal` mentions sending another terminal\'s output, or none\n- [VSCode] Fixed links that open Claude Code cutting off or garbling their prompt\n- [VSCode] Fixed Claude in the terminal not knowing which file is open until you click in it\n- [VSCode] Fixed Claude continuing to run after you archive an idle chat from Session history\n- [VSCode] Improved the speed of long chats, and of session history with many sessions\n- [VSCode] Changed permission prompts and questions to leave the keyboard in the message box, so you can keep typing when one appears\n- [VSCode] Changed chats to start only in folders that you trust, including your home folder\n- [Claude Code on the web] Added automatic resuming of subagents after a cloud session restarts; you can still answer their permission prompts\n- [Claude Code on the web] Fixed recurring scheduled tasks sometimes being skipped when their session couldn\'t start, and showing as finished while subagents were still working\n- [Claude Code on the web] Fixed the working indicator and Stop button disappearing after you set a goal with `/goal`\n- [Claude Code on the web] Improved the error when a session can\'t start in a self-hosted environment: it can now say that the repository couldn\'t be prepared or the branch or tag couldn\'t be found\n- [Remote Control] Added \'Compare against\' to a session\'s Changes pane at claude.ai/code, to compare its pushed commits with another GitHub branch\n- [Remote Control] Improved choosing where a new session starts at claude.ai/code: you now pick a computer first, then one of its folders\n- [Claude Tag] Added a read-only level for github.com repositories in admin settings, so Claude can read a repository from Slack but can\'t push or comment\n- [Code Review] Fixed placeholder names in angle brackets, such as an ID in a URL path, sometimes missing from review comments on GitHub'
+        },
         {
           'version': '2.1.340',
           'title': 'v2.1.340',
@@ -4054,17 +4072,39 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-09 12:57',
+      'lastOkAt': '2026-12-10 05:29',
       'entries': [
+        {
+          'version': '2.5.1',
+          'title': 'v2.5.1',
+          'date': '2026-12-09',
+          'dateRaw': '2026-12-09T20:39:51Z',
+          'tags': [
+            'Highlights',
+            'Core',
+            'Improvements',
+            'Bug fixes',
+            'TUI',
+            'Desktop'
+          ],
+          'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.5.1',
+          'body': '### Highlights\n\n- **Faster desktop tab strip**: The titlebar tab strip no longer does work per tab for every other tab, so windows with many open tabs stay responsive. ([#69411](https://github.com/anomalyco/opencode/pull/69411))\n- **Model picker follows other clients**: The composer\'s model and agent pickers update when another client changes the session\'s model or agent. ([#69482](https://github.com/anomalyco/opencode/pull/69482))\n\n### Core\n\n#### Improvements\n\n- Report Claude Agent plan limits as quota errors with their reset time instead of retrying them. ([#69369](https://github.com/anomalyco/opencode/pull/69369))\n- Keep MCP Apps `ui://` resources out of the model\'s resource list. ([#69443](https://github.com/anomalyco/opencode/pull/69443))\n\n#### Bug fixes\n\n- Finish OpenAI structured refusals as a content-filter result, so a refused step shows \'Provider blocked the response\' instead of ending as normal text. ([#69281](https://github.com/anomalyco/opencode/pull/69281))\n- Record interrupted Code Mode sub-calls separately from errors, and repair top-level calls against Code Mode\'s input schema. ([#68000](https://github.com/anomalyco/opencode/pull/68000), [#69414](https://github.com/anomalyco/opencode/pull/69414))\n- Retry the blob hash migration on the next start after a temporary file read error instead of dropping the file. ([#69195](https://github.com/anomalyco/opencode/pull/69195))\n- Only send a string `provider` setting to OpenAI-compatible hosts. ([#69248](https://github.com/anomalyco/opencode/pull/69248))\n- Fail cleanly on Windows when a `.cmd` or `.bat` command gets an argument with a line break (cross-spawn 7.1.2). ([#68515](https://github.com/anomalyco/opencode/pull/68515))\n\n### TUI\n\n#### Bug fixes\n\n- Cut reverts at the reverted message\'s place, so queued and steered prompts after it stay correct. ([#68219](https://github.com/anomalyco/opencode/pull/68219))\n\n### Desktop\n\n#### Bug fixes\n\n- Cut reverts at the reverted message\'s place, so queued and steered prompts after it stay correct. ([#68219](https://github.com/anomalyco/opencode/pull/68219))'
+        },
         {
           'version': '2.5.0',
           'title': 'v2.5.0',
           'date': '2026-12-09',
-          'dateRaw': '2026-12-09T04:04:33Z',
-          'tags': [],
+          'dateRaw': '2026-12-09T05:18:41Z',
+          'tags': [
+            'Highlights',
+            'Core',
+            'Improvements',
+            'Bug fixes',
+            'TUI',
+            'Desktop'
+          ],
           'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.5.0',
-          'body': '版本：v2.5.0',
-          'h': '24bb0170'
+          'body': '### Highlights\n\n- **One connection per remote MCP server**: Remote MCP servers now share one connection across all your open directories instead of opening one per directory, which with many directories open added up to hundreds of connections. Set `pool: false` on a server to opt out. ([#68977](https://github.com/anomalyco/opencode/pull/68977))\n- **Copilot Auto tiers**: Copilot Auto adds Efficiency, Balance and Intelligence variants, and models load for `COPILOT_GITHUB_TOKEN` connections. ([#63093](https://github.com/anomalyco/opencode/pull/63093), [#69152](https://github.com/anomalyco/opencode/pull/69152))\n- **Home search across the server**: Desktop Home search finds sessions by title across the whole server, not only the recent ones. ([#68892](https://github.com/anomalyco/opencode/pull/68892), [#69099](https://github.com/anomalyco/opencode/pull/69099))\n\n### Upgrade notes\n\n- **`plugin.use` policy is stricter.** It now checks what npm actually installs, so a Git or URL plugin needs an allow rule for its exact source (`github:acme/plugin`, `git+https://…`): wildcards such as `allow acme-*` no longer match Git or URL sources, and under `deny *` they\'re blocked. Aliases are checked as the real package (`x@npm:pkg` as `pkg`), and a spec npm can\'t parse is blocked whenever any `plugin.use` deny exists. ([#69172](https://github.com/anomalyco/opencode/pull/69172))\n\n### Core\n\n#### Improvements\n\n- Add Copilot Auto tier variants and stop advertising PDF input for Gemini on Copilot chat completions. ([#63093](https://github.com/anomalyco/opencode/pull/63093), [#69148](https://github.com/anomalyco/opencode/pull/69148))\n- Pool remote MCP servers that use the 2026-07-28 protocol across directories with the same config. Set `pool: false` on a server to keep one connection per directory. ([#68977](https://github.com/anomalyco/opencode/pull/68977))\n- Match non-ASCII words in Code Mode tool search, honor `redirect: \'manual\'` and `\'error\'` in Code Mode `fetch`, and shorten the `execute` description to fit under 2048 characters. ([#69020](https://github.com/anomalyco/opencode/pull/69020), [#69042](https://github.com/anomalyco/opencode/pull/69042), [#69169](https://github.com/anomalyco/opencode/pull/69169))\n\n#### Bug fixes\n\n- Load the Copilot model list for `COPILOT_GITHUB_TOKEN` connections. ([#69152](https://github.com/anomalyco/opencode/pull/69152))\n- Resolve managed config from the machine instead of the launch environment: Windows `ProgramData` on the system drive, and the macOS account name from the OS. ([#69132](https://github.com/anomalyco/opencode/pull/69132), [#69173](https://github.com/anomalyco/opencode/pull/69173))\n- Check `plugin.use` policy against what npm actually installs, including aliases, `..` paths and Git sources. ([#69172](https://github.com/anomalyco/opencode/pull/69172))\n- Start forks and reverts from the instruction state at their boundary, so a revert keeps its prompt cache. ([#69000](https://github.com/anomalyco/opencode/pull/69000))\n- Drop `temperature`, `top_p` and `top_k` for models that reject them, sign Bedrock requests with the provider\'s region, and send empty assistant content on Workers AI tool calls. ([#69016](https://github.com/anomalyco/opencode/pull/69016), [#69242](https://github.com/anomalyco/opencode/pull/69242), [#69017](https://github.com/anomalyco/opencode/pull/69017))\n- Treat Copilot\'s `user_request_timeout` as a request that is too large, so compaction shrinks it instead of retrying. ([#69149](https://github.com/anomalyco/opencode/pull/69149))\n- Report failed, cancelled and expired video jobs as clear failures, and read Google\'s `queued`, `idle`, `requires_action` and `budget_exceeded` video statuses. ([#69276](https://github.com/anomalyco/opencode/pull/69276), [#69300](https://github.com/anomalyco/opencode/pull/69300))\n\n### TUI\n\n#### Improvements\n\n- In the media viewer, `←`/`→` move between items and `⇧` plus the arrows seek 5 seconds or pan a zoomed image. Other app keys stay off while the viewer is open. ([#69107](https://github.com/anomalyco/opencode/pull/69107), [#69212](https://github.com/anomalyco/opencode/pull/69212))\n- Show where `artifact_publish` publishes in its permission prompt. ([#69153](https://github.com/anomalyco/opencode/pull/69153))\n\n#### Bug fixes\n\n- Save pasted images in prompt history to disk instead of inline. ([#69123](https://github.com/anomalyco/opencode/pull/69123), [#69213](https://github.com/anomalyco/opencode/pull/69213))\n\n### Desktop\n\n#### Improvements\n\n- Search sessions by title across the whole server from Home. ([#68892](https://github.com/anomalyco/opencode/pull/68892), [#69099](https://github.com/anomalyco/opencode/pull/69099))\n- Close a project from Settings → Workspaces. Closing a project there or from Home also closes its tabs. ([#69108](https://github.com/anomalyco/opencode/pull/69108), [#69113](https://github.com/anomalyco/opencode/pull/69113))\n\n#### Bug fixes\n\n- Keep Home search from clearing while server results load. ([#69099](https://github.com/anomalyco/opencode/pull/69099))\n- Show the touch composer\'s action bar only while writing, with Stop always reachable. ([#69175](https://github.com/anomalyco/opencode/pull/69175))\n- Leave Settings for another open tab or Home when the tab you came from was closed. ([#69108](https://github.com/anomalyco/opencode/pull/69108))\n\n### SDK\n\n#### Improvements\n\n- Paired sessions stay signed in until the server password changes. ([#69039](https://github.com/anomalyco/opencode/pull/69039))\n- Add the experimental `experimental.mcp.app.resource` and `experimental.mcp.app.call` endpoints, off unless `mcp_apps` is on. ([#68890](https://github.com/anomalyco/opencode/pull/68890))\n\n### Extensions\n\n#### Bug fixes\n\n- Make artifact provider retries safer: Vercel no longer decrypts env values to resume, and Cloudflare rejects bindings that map to the same resource name. ([#69154](https://github.com/anomalyco/opencode/pull/69154))'
         },
         {
           'version': '2.4.6',
@@ -9631,15 +9671,6 @@ window.CHANGELOG = {
           'tags': [],
           'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.9',
           'body': '- Added `/exit` command to TUI with aliases `/quit` and `/q` to exit the application\n- Added command aliases for existing TUI commands: `/summarize` for `/compact`, `/clear` for `/new`, and `/resume`/`/continue` for `/session`\n- Enhanced autocomplete functionality to support command aliases in the TUI'
-        },
-        {
-          'version': '1.0.8',
-          'title': 'v1.0.8',
-          'date': '2025-11-01',
-          'dateRaw': '2025-11-01T15:58:31Z',
-          'tags': [],
-          'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.8',
-          'body': '- Changed delete keybind to Ctrl+D in session list dialog\n- Fixed modified files being empty\n- Added ability to remember sidebar position\n- Added `--prompt` option to TUI\n- Added formatter status display to TUI status dialog\n- Ensured wl-copy is available\n- Fixed TUI clipboard copy errors handling\n- Added toast notification for /share URL copy\n- Made /init a default slash command on server side\n- Fixed /editor command in TUI'
         }
       ]
     },
@@ -9651,7 +9682,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-09 12:57',
+      'lastOkAt': '2026-12-10 05:29',
       'entries': [
         {
           'version': '2.9.1',
@@ -10974,7 +11005,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-09 12:57',
+      'lastOkAt': '2026-12-10 05:29',
       'entries': [
         {
           'version': '0.2.3-alpha.4',
@@ -11683,7 +11714,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-09 12:57',
+      'lastOkAt': '2026-12-10 05:29',
       'entries': [
         {
           'version': '0.6.6',
@@ -11694,12 +11725,12 @@ window.CHANGELOG = {
             '功能',
             '内置浏览器',
             '云端文件预览',
-            'QBot 任务授权',
             '远程设备设置',
-            '智能体私聊与讨论'
+            '智能体私聊与讨论',
+            '优化'
           ],
           'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
-          'body': '跨设备协作与新版内置浏览器\n功能\n- 内置浏览器 ：可清理缓存、搜索浏览记录和管理下载。在 macOS 上，还可经授权从受支持的本机浏览器导入网站登录状态。\n- 云端文件预览 ：可在云端任务中以只读方式预览 PDF、DOCX、XLSX 和 PPTX 文件。\n- QBot 任务授权 ：当 QBot 请求在本机执行任务时，可直接在对话卡片中允许或拒绝。\n- 远程设备设置 ：经电脑授权后，可从手机调整这台电脑的远控和保持唤醒设置。\n- 智能体私聊与讨论 ：在 「讨论」中，使用同一账号登录另一台设备，即可继续与智能体的私聊。也可让自己设备上的智能体回复未 @ 它的消息。\n优化\n- 侧边导航坞 ：导航坞位于应用内时，导航入口默认在上，用量和头像在下。合并两区后，可拖动调整大小和位置。\n- 扩展 ：扩展管理入口已从「设置」移至「扩展」侧栏。\n- 技能启停 ：本机安装的用户级技能可设为「启用」「仅手动调用」或「禁用」。\n- 项目置顶 ：在「项目」侧栏置顶的协作项目，会同步到同一账号的其他设备。\n- 知识中心 ：刷新知识库后，可从上次读到的位置继续阅读。知识卡片会列出其覆盖的文件路径。\n修复\n- 修复 SSH 会话重连失败时，远端已接收的任务可能意外中断的问题。\n- 修复保存项目时因更改冲突而无法关联本机文件夹的问题。\n- 修复连接 QBot 云电脑时，部分额度不足提示未显示账单入口的问题。\n- 修复刷新 Word 文档后可能丢失未保存更改的问题。\n- 修复部分情况下无法在远端设备上预览或分享 Sites 站点的问题。\n2026年12月2日'
+          'body': '跨设备协作与新版内置浏览器\n功能\n- 内置浏览器 ：可清理缓存、搜索浏览记录和管理下载。在 macOS 上，还可经授权从受支持的本机浏览器导入网站登录状态。\n- 云端文件预览 ：可在云端任务中以只读方式预览 PDF、DOCX、XLSX 和 PPTX 文件。\n- Qoder Bot 任务授权 ：当 Qoder Bot 请求在本机执行任务时，可直接在对话卡片中允许或拒绝。\n- 远程设备设置 ：经电脑授权后，可从手机调整这台电脑的远控和保持唤醒设置。\n- 智能体私聊与讨论 ：在 「讨论」中，使用同一账号登录另一台设备，即可继续与智能体的私聊。也可让自己设备上的智能体回复未 @ 它的消息。\n优化\n- 侧边导航坞 ：导航坞位于应用内时，导航入口默认在上，用量和头像在下。合并两区后，可拖动调整大小和位置。\n- 扩展 ：扩展管理入口已从「设置」移至「扩展」侧栏。\n- 技能启停 ：本机安装的用户级技能可设为「启用」「仅手动调用」或「禁用」。\n- 项目置顶 ：在「项目」侧栏置顶的协作项目，会同步到同一账号的其他设备。\n- 知识中心 ：刷新知识库后，可从上次读到的位置继续阅读。知识卡片会列出其覆盖的文件路径。\n修复\n- 修复 SSH 会话重连失败时，远端已接收的任务可能意外中断的问题。\n- 修复保存项目时因更改冲突而无法关联本机文件夹的问题。\n- 修复连接 Qoder Bot 云电脑时，部分额度不足提示未显示账单入口的问题。\n- 修复刷新 Word 文档后可能丢失未保存更改的问题。\n- 修复部分情况下无法在远端设备上预览或分享 Sites 站点的问题。\n2026年12月2日'
         },
         {
           'version': '0.6.2',
@@ -12259,7 +12290,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-09 12:57',
+      'lastOkAt': '2026-12-10 05:29',
       'entries': [
         {
           'version': '3.4.21',
@@ -14667,7 +14698,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-09 12:57',
+      'lastOkAt': '2026-12-10 05:29',
       'entries': [
         {
           'version': '4.2.0',
@@ -14906,8 +14937,17 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-09 12:57',
+      'lastOkAt': '2026-12-10 05:29',
       'entries': [
+        {
+          'version': '5.13.0',
+          'title': '5.13.0 版本发布 🚀（2026-12-09）[灰度中]',
+          'date': '2026-12-09',
+          'dateRaw': '2026-12-09',
+          'tags': [],
+          'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-0-版本发布-🚀-2026-12-09-灰度中',
+          'body': '- 新增自定义菜单打开方式配置，支持内嵌页面或跳转浏览器打开，自建应用在浏览器打开时免授权\n- 新增临时对话，继承主对话上下文且可共享工作文件，适合名词解释、方案对照等不中断主对话的场景\n- 新增连接器推荐与安装引导，对话中可直接唤起使用\n- 新增语音输入错误提示，录音异常时给出明确说明\n- 新增资料库文档与文件夹快捷方式\n- 新增移动端登录与远程连接的独立开关，可按渠道配置生效范围\n- 新增高级用量策略，可在总用量限额基础上叠加单个模型的最高限额\n- 新增企业网盘容量展示\n- 新增企业智能体唤起并预填提示词\n- 新增云端任务创建时选择分组\n- 新增套件强制下发\n- 新增自定义智能体多模型配置，发布后可自行切换模型\n- 新增企业版意见反馈弹窗智能诊断，可管控该入口\n- 优化企业智能体对话页交互，对齐任务场景体验\n- 优化团队工作台的分享与发布，分享与发布分开，发布后可停用或更新，分享内容可置顶找回，并支持发布到灵感社区\n- 优化专家、技能、连接器与套件配置的多语言支持\n- 优化会话分享内容，不再带出模型切换提示\n- 优化启动后侧栏出现较慢的问题\n- 优化专家团同一成员的多次执行，收拢为一行展示\n- 修复切换到 Ask 后新消息被拒绝发送的问题\n- 修复本地模型长时间无响应时对话被显示为中断的问题\n- 修复鸿蒙 PC 窗口最大化与最小化按钮顺序颠倒、窗口控制图标偏小未对齐的问题\n- 修复错误提示未跟随语言显示，仅显示英文的问题\n- 修复专家团子成员详情页只显示单侧问答、一问一答不成对的问题\n- 修复专家团成员派单与回复错位、任务结束后仍显示执行中的问题\n- 修复插件授权成功后仍提示失败，并重复弹出提醒的问题\n- 修复本地数据异常导致应用无法启动的问题\n- 修复旧会话切换后新会话找不到工具的问题\n- 修复偶现消息发送后短暂显示思考中、随后没有任何输出的问题\n- 修复深色模式下内置浏览器页面界面分层异常的问题\n- 修复云电脑会话出现未知错误导致任务失败的问题\n- 修复侧边任务列表出现同名重复分组的问题\n- 修复长任务调用超过 60 秒必定失败的问题\n- 修复付费模型使用内置音频转写时未弹出计费确认的问题\n- 修复右侧面板收起再展开后应用内容消失、并出现两个同名标签的问题\n- 修复卸载插件时勾选同时取消连接器授权、实际未撤销的问题\n- 修复共享路径下文档图片提取失败、修改文件报错的问题\n- 修复远程桌面远端程序被误关闭的问题\n- 修复云任务网络波动断连后卡在思考中的问题\n- 修复连续调用工具陷入循环的问题\n- 修复云端任务创建失败并提示检查网络的问题\n- 修复海外版语言设置缺少西班牙语（欧洲）、越南语、泰语、阿拉伯语的问题\n- 修复偶现进入插件列表显示加载失败的问题\n- 修复多个插件无法安装的问题'
+        },
         {
           'version': '5.12.3',
           'title': '5.12.3 版本发布 🚀（2026-12-04）',

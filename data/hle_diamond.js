@@ -15,7 +15,7 @@ window.HLE_DIAMOND = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '1.0',
   'updated': '2026-12-09',
-  'refreshedAt': '2026-12-09 12:57',
+  'refreshedAt': '2026-12-10 05:29',
   'dataDate': 'October 5, 2026 source observation',
   'scoreLabel': 'Accuracy without tools at high reasoning effort',
   'stats': {
@@ -449,6 +449,20 @@ window.HLE_DIAMOND = {
     },
     {
       'rank': 27,
+      'model': 'Muse Ember 1.1',
+      'org': 'Meta',
+      'score': 29,
+      'effort': 'max',
+      'harness': 'No tools',
+      'context': null,
+      'license': null,
+      'src': 'aa',
+      'date': '2026-12-08',
+      'protocol': '无工具',
+      'protocolNote': 'No tools · max reasoning'
+    },
+    {
+      'rank': 28,
       'model': 'GPT-5.6 Terra',
       'org': 'OpenAI',
       'score': 28.8,
@@ -462,7 +476,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · max reasoning'
     },
     {
-      'rank': 28,
+      'rank': 29,
       'model': 'Inkling 2 Small',
       'org': 'Thinking Machines Lab',
       'score': 28.7,
@@ -476,7 +490,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · xhigh reasoning'
     },
     {
-      'rank': 29,
+      'rank': 30,
       'model': 'MiniMax M3.1 Flash',
       'org': 'MiniMax',
       'score': 28.1,
@@ -490,7 +504,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 30,
+      'rank': 31,
       'model': 'Muse Ember',
       'org': 'Meta',
       'score': 25.1,
@@ -504,7 +518,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · max reasoning'
     },
     {
-      'rank': 31,
+      'rank': 32,
       'model': 'Muse Spark Open',
       'org': 'Meta',
       'score': 24.9,
@@ -521,7 +535,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 32,
+      'rank': 33,
       'model': 'Muse Spark 1.3',
       'org': 'Meta',
       'score': 24.6,
@@ -538,7 +552,21 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 33,
+      'rank': 34,
+      'model': 'Step 5 Preview',
+      'org': 'StepFun',
+      'score': 24.3,
+      'effort': 'default',
+      'harness': 'No tools',
+      'context': null,
+      'license': null,
+      'src': 'aa',
+      'date': '2026-09-18',
+      'protocol': '无工具',
+      'protocolNote': 'No tools · default reasoning'
+    },
+    {
+      'rank': 35,
       'model': 'Qwen3.8 Max 0902',
       'org': 'Alibaba',
       'score': 24,
@@ -552,7 +580,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 34,
+      'rank': 36,
       'model': 'Grok 4.7',
       'org': 'xAI',
       'score': 22.8,
@@ -569,7 +597,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 35,
+      'rank': 37,
       'model': 'ERNIE 5.5 Flash',
       'org': 'Baidu',
       'score': 22.5,
@@ -583,7 +611,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 36,
+      'rank': 38,
       'model': 'GLM 5.3',
       'org': 'Z.AI',
       'score': 22.3,
@@ -600,7 +628,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 37,
+      'rank': 39,
       'model': 'GPT-6 Luna',
       'org': 'OpenAI',
       'score': 22.2,
@@ -614,7 +642,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · max reasoning'
     },
     {
-      'rank': 38,
+      'rank': 40,
       'model': 'Kimi K3',
       'org': 'Moonshot AI',
       'score': 21.7,
@@ -631,7 +659,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 39,
+      'rank': 41,
       'model': 'DeepSeek-V4.1-Flash-1017',
       'org': 'DeepSeek-AI',
       'score': 21.6,
@@ -645,7 +673,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · max reasoning'
     },
     {
-      'rank': 40,
+      'rank': 42,
       'model': 'Grok 4.6',
       'org': 'SpaceXAI',
       'score': 21.5,
@@ -659,7 +687,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · xhigh reasoning'
     },
     {
-      'rank': 41,
+      'rank': 43,
       'model': 'DeepSeek V4 Flash Vision Exp',
       'org': 'DeepSeek',
       'score': 21.1,
@@ -673,7 +701,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · max reasoning'
     },
     {
-      'rank': 42,
+      'rank': 44,
       'model': 'GPT-5.6 Luna',
       'org': 'OpenAI',
       'score': 20.9,
@@ -687,7 +715,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · max reasoning'
     },
     {
-      'rank': 43,
+      'rank': 45,
       'model': 'Claude Haiku 5.5',
       'org': 'Anthropic',
       'score': 20.8,
@@ -704,7 +732,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 44,
+      'rank': 46,
       'model': 'Ergo 1.0',
       'org': 'Amazon',
       'score': 20.5,
@@ -718,7 +746,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 45,
+      'rank': 47,
       'model': 'Qwen3.8 2.4T A95B',
       'org': 'Alibaba',
       'score': 20.1,
@@ -732,7 +760,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 46,
+      'rank': 48,
       'model': 'DeepSeek V4.1 Flash',
       'org': 'DeepSeek',
       'score': 19.1,
@@ -746,7 +774,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · max reasoning'
     },
     {
-      'rank': 47,
+      'rank': 49,
       'model': 'Ling 3.2 Flash',
       'org': 'Ant Group',
       'score': 18.5,
@@ -760,7 +788,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 48,
+      'rank': 50,
       'model': 'GLM 5.3 Flash',
       'org': 'Zhipu AI',
       'score': 18.2,
@@ -774,7 +802,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · max reasoning'
     },
     {
-      'rank': 49,
+      'rank': 51,
       'model': 'Hy4 flash',
       'org': 'Tencent',
       'score': 17.9,
@@ -788,7 +816,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 50,
+      'rank': 52,
       'model': 'GLM 5.2',
       'org': 'Zhipu AI',
       'score': 17.7,
@@ -800,34 +828,6 @@ window.HLE_DIAMOND = {
       'date': '2026-06-16',
       'protocol': '无工具',
       'protocolNote': 'No tools · max reasoning'
-    },
-    {
-      'rank': 51,
-      'model': 'Mistral Large 4',
-      'org': 'Mistral AI',
-      'score': 17.3,
-      'effort': 'high',
-      'harness': 'No tools',
-      'context': null,
-      'license': null,
-      'src': 'aa',
-      'date': '2026-10-29',
-      'protocol': '无工具',
-      'protocolNote': 'No tools · high reasoning'
-    },
-    {
-      'rank': 52,
-      'model': 'Ling 3.1 Flash',
-      'org': 'Ant Group',
-      'score': 17.2,
-      'effort': 'default',
-      'harness': 'No tools',
-      'context': null,
-      'license': null,
-      'src': 'aa',
-      'date': '2026-10-22',
-      'protocol': '无工具',
-      'protocolNote': 'No tools · default reasoning'
     },
     {
       'rank': 53,
@@ -901,6 +901,20 @@ window.HLE_DIAMOND = {
     },
     {
       'rank': 58,
+      'model': 'Mistral Large 4',
+      'org': 'Mistral AI',
+      'score': 15.1,
+      'effort': 'default',
+      'harness': 'No tools',
+      'context': null,
+      'license': null,
+      'src': 'aa',
+      'date': '2026-10-06',
+      'protocol': '无工具',
+      'protocolNote': 'No tools · default reasoning'
+    },
+    {
+      'rank': 59,
       'model': 'Kimi K2.7 Code',
       'org': 'Moonshot AI',
       'score': 14.8,
@@ -910,20 +924,6 @@ window.HLE_DIAMOND = {
       'license': null,
       'src': 'aa',
       'date': '2026-06-12',
-      'protocol': '无工具',
-      'protocolNote': 'No tools · default reasoning'
-    },
-    {
-      'rank': 59,
-      'model': 'GPT-5.5 Instant',
-      'org': 'OpenAI',
-      'score': 14.6,
-      'effort': 'default',
-      'harness': 'No tools',
-      'context': null,
-      'license': null,
-      'src': 'aa',
-      'date': '2026-06-25',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },

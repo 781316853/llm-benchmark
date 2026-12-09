@@ -8,7 +8,7 @@ window.LASTEXAM_V10 = {
   'officialUrl': 'https://agents-last-exam.org/leaderboard',
   'version': 'v1.0',
   'updated': '2026-12-09',
-  'refreshedAt': '2026-12-09 12:57',
+  'refreshedAt': '2026-12-10 05:29',
   'stats': {
     'tasks': 152,
     'entries': 46
@@ -18,7 +18,7 @@ window.LASTEXAM_V10 = {
   'models': [
     {
       'model': 'Muse Ember 1.1',
-      'org': null,
+      'org': 'Meta',
       'score': 66.4,
       'pass': null,
       'harness': null,

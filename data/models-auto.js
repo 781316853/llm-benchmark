@@ -5,8 +5,8 @@ window.MODEL_MAP_AUTO = {
   'updated': '2026-12-09',
   'stats': {
     'total': 368,
-    'knownVendor': 337,
-    'otherVendor': 31,
+    'knownVendor': 338,
+    'otherVendor': 30,
     'skippedManual': 2532,
     'skippedNonModel': 5
   },
@@ -1432,11 +1432,12 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'HungerG',
-      'vendor': '其他',
-      'color': '#9298A1',
+      'vendor': 'StepFun',
+      'color': '#6C4AB6',
       'aliases': [
         'HungerG',
-        'hmodel'
+        'hmodel',
+        'hungerg'
       ],
       'auto': true
     },
@@ -2376,7 +2377,9 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'Meta',
       'color': '#6791F2',
       'aliases': [
-        'Muse Ember 1.1'
+        'Muse Ember 1.1',
+        'Muse Ember 1.1 (max)',
+        'muse-ember-1.1:free'
       ],
       'auto': true
     },

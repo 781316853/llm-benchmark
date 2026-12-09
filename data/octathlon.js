@@ -17,7 +17,7 @@ window.OCTATHLON = {
   'modelsUrl': 'https://octathlon.wendystars.com/decathlon/data/models.json',
   'tasksUrl': 'https://octathlon.wendystars.com/decathlon/data/tasks.json',
   'updated': '2026-12-07',
-  'refreshedAt': '2026-12-09 12:57',
+  'refreshedAt': '2026-12-10 05:29',
   'maxPoints': 100,
   'costSource': {
     'name': 'ModelDial 订阅额度',
@@ -1564,7 +1564,7 @@ window.OCTATHLON = {
     },
     {
       'slug': 'qwen4-max',
-      'name': 'Qwen4 Max Preview',
+      'name': 'Qwen4 Max',
       'vendor': 'Alibaba',
       'agent': 'Qwen Code',
       'effort': 'xhigh',
@@ -1623,7 +1623,7 @@ window.OCTATHLON = {
       'aliases': [
         'Qwen4',
         'Qwen 4 Max',
-        'qwen4-max-preview',
+        'qwen4-max',
         '千问',
         '通义千问'
       ]

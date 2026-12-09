@@ -6,14 +6,14 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-09',
-  'refreshedAt': '2026-12-09 12:57',
+  'refreshedAt': '2026-12-10 05:29',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3474,
-    'afterMerge': 3446,
+    'afterToolDedupe': 3487,
+    'afterMerge': 3459,
     'needsZh': 2292,
-    'translated': 2283,
-    'untranslated': 9
+    'translated': 2277,
+    'untranslated': 15
   },
   'zh': {
     '100a7310-42': '增加在外部应用中打开文件的按钮',
@@ -125,7 +125,6 @@ window.CHANGELOG_MONTHLY = {
     '1ade4644-26': '在 Docker 镜像中添加 ripgrep',
     '1ade5cc7-36': '调整无效目录错误提示',
     '1b0305b0-52': '桌面应用新增自定义命令支持',
-    '1b040524-44': 'TUI 状态对话框新增格式化器状态显示',
     '1b0bf0e0-128': '[VSCode] 新外观中的后台工作得到改进：“显示输出”链接可打开实时输出和“停止”；行名为命令；监视事件显示捕获的行',
     '1b140918-136': '新增了在启用OpenTelemetry事件和指标时开启代码模式的支持；每个工具调用代码都会发送其事件；跟踪仍会将其关闭',
     '1b14e720-46': '添加键盘图标，并将其用于快捷键设置标签页',
@@ -137,7 +136,6 @@ window.CHANGELOG_MONTHLY = {
     '1b3f14c0-55': '桌面应用增加原生剪贴板图片粘贴，并修复文本粘贴',
     '1b40c4c4-139': '[VSCode] 已将打开文件的路径更改为在 VS Code 启动或重新加载后立即随您的下一条消息一起显示，而不仅仅是在其中点击后才显示；claudeCode.attachOpenFile 可将其关闭',
     '1bd35f04-32': '将 GPT-5.4 加入 Codex 允许模型列表',
-    '1bfd19c6-37': '支持记住侧边栏位置',
     '1c00d7a6-49': '在 git 根目录缓存项目 ID 以提升性能',
     '1c0cae28-78': '添加了 codex exec --remote ，用于在现有应用服务器上启动或恢复非交互式会话。（ ）',
     '1c41bd9c-39': '将模型信息纳入任务元数据',
@@ -608,7 +606,6 @@ window.CHANGELOG_MONTHLY = {
     '4774337a-137': '新增 ANTHROPIC_BEDROCK_SERVICE_TIER 环境变量，用于选择 Bedrock 服务层级（default、flex 或 priority），以 X-Amzn-Bedrock-Service-Tier 请求头发送',
     '477deeec-30': '新增 YAML 语言服务器支持',
     '478853e8-52': '在 Web 界面中支持选择项目目录文本',
-    '47bae977-40': '服务端将 /init 设为默认斜杠命令',
     '47c7583c-56': '在系统菜单中添加堆快照选项以调试内存使用',
     '47d0f4d4-114': '新增 CLAUDE_CODE_PLUGIN_PREFER_HTTPS，可通过 HTTPS 而非 SSH 克隆 GitHub 插件源，适用于没有 GitHub SSH 密钥的环境',
     '47ed4448-137': '[VSCode] 修复了插件绘图：链接在每次重绘时失去键盘焦点和点击，并且绘图未在新外观的/compact 输出或已取消的压缩中显示',
@@ -817,7 +814,6 @@ window.CHANGELOG_MONTHLY = {
     '5ff15c4a-127': '子 Agent现在使用像 /root/agent_a 这样可读的基于路径的地址，并支持结构化的代理间消息传递和代理列表，用于多代理 v2 工作流',
     '5ffe07bb-60': '为橙色主题添加 selectedListItemText 以保证按钮文字可见',
     '6002d930-53': '为组织订阅添加 ChatGPT-Account-Id 请求头',
-    '6004aafc-37': '复制 /share URL 时新增 toast 通知',
     '6005f8a2-79': '新增 Claude Opus 5（claude-opus-5），现为默认 Opus 模型——1M 上下文，快速模式每百万 token 输入 10 美元、输出 50 美元',
     '60099e64-155': '[Claude 标签] 改进了 Slack 中 Claude 的“您的 Claude 连接已过期”消息：在链接过期后，按下“重新连接 Claude 账户”现在也可以让您收到一条包含新链接的私信回复。',
     '600d8918-106': '新增了提示，当轻触模式语音听写在15秒内未识别到语音或达到2分钟的限制后自行停止时，会显示此提示。',
@@ -1209,7 +1205,6 @@ window.CHANGELOG_MONTHLY = {
     '8a113b38-107': '新增 /doctor 检查，建议精简已入库的 CLAUDE.md 文件，删去 Claude 可从代码库中推导出的内容',
     '8a18dace-147': '在第三方提供商的 Claude Desktop 会话托管设置中新增了对 CLAUDE_CODE_AUTO_MODE_MODEL 的支持（在 Claude Desktop 包含此版本后生效）',
     '8a2292c8-30': '为应用增加模型设置界面',
-    '8a458960-22': 'TUI 新增 --prompt 选项',
     '8a60df80-63': '为应用新增侧边栏展开动画、悬停预览浮层和更弱的分隔线',
     '8a7859b5-83': '/permissions 现在能识别命名权限配置，并显示已配置的自定义配置',
     '8ab0ac98-142': '在 /status 和 claude doctor 中新增 Organization policy 一行，说明组织策略无法加载的原因，例如代理未放行该端点',
@@ -2098,7 +2093,6 @@ window.CHANGELOG_MONTHLY = {
     'e89b877a-47': '为桌面应用增加 Tauri 本地化支持',
     'e8a2e7b4-42': '为痕迹工具资产上传功能添加了对 .docx 的支持',
     'e8aa9556-187': '在Claude应用程序网关的基岩、顶点、Foundry和其他云上游上添加了对timeouts.upstream_ttfb_ms的支持：您现在设置的值限制了流在那里开始的时间，之后它会故障转移或获得502',
-    'e8ac7b8c-24': '确保 wl-copy 可用',
     'e8d6dc60-56': '增加 shell.env 钩子，用于在工具和 shell 中操作环境变量',
     'e8dd7db8-122': '当OTEL_LOG_TOOL_DETAILS = 1时，向OpenTelemetry TOOL_DECISION事件添加了CLASSIFIER_CATEGORY ，将内置规则命名为匹配的分类器块',
     'e8ea3451-64': '在 Amazon Bedrock 跨区域推理配置中支持 jp. 前缀',
@@ -2304,8 +2298,8 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 270,
-      'toolCount': 7,
+      'count': 289,
+      'toolCount': 8,
       'multi': [],
       'tools': [
         {
@@ -2451,6 +2445,13 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
+            {
+              'key': '78d04948-112',
+              'text': 'Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token',
+              'date': '2026-12-09',
+              'version': '2.1.341',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.341'
+            },
             {
               'key': '396ec276-88',
               'text': 'Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization',
@@ -3852,7 +3853,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
             }
           ],
-          'count': 200
+          'count': 201
         },
         {
           'id': 'opencode',
@@ -3861,6 +3862,41 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
+            {
+              'key': '182904c-102',
+              'text': 'Home search across the server: Desktop Home search finds sessions by title across the whole server, not only the recent ones',
+              'date': '2026-12-09',
+              'version': '2.5.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.5.0'
+            },
+            {
+              'key': '5b487d98-116',
+              'text': 'Copilot Auto tiers: Copilot Auto adds Efficiency, Balance and Intelligence variants, and models load for COPILOT_GITHUB_TOKEN connections',
+              'date': '2026-12-09',
+              'version': '2.5.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.5.0'
+            },
+            {
+              'key': 'c0cf6598-214',
+              'text': 'One connection per remote MCP server: Remote MCP servers now share one connection across all your open directories instead of opening one per directory, which with many directories open added up to hundreds of connections. Set pool: false on a server to opt out',
+              'date': '2026-12-09',
+              'version': '2.5.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.5.0'
+            },
+            {
+              'key': 'e1fbe746-115',
+              'text': 'Model picker follows other clients: The composer\'s model and agent pickers update when another client changes the session\'s model or agent',
+              'date': '2026-12-09',
+              'version': '2.5.1',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.5.1'
+            },
+            {
+              'key': 'e7e4b920-117',
+              'text': 'Faster desktop tab strip: The titlebar tab strip no longer does work per tab for every other tab, so windows with many open tabs stay responsive',
+              'date': '2026-12-09',
+              'version': '2.5.1',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.5.1'
+            },
             {
               'key': '154044f0-184',
               'text': 'Audio and video file reading: Read supported audio and video files directly with the read tool on Gemini native APIs (generate-content and interactions), with dedicated rolling media budgets and compaction size estimates',
@@ -3932,7 +3968,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.4'
             }
           ],
-          'count': 10
+          'count': 15
         },
         {
           'id': 'kimi-code',
@@ -4267,6 +4303,107 @@ window.CHANGELOG_MONTHLY = {
             }
           ],
           'count': 23
+        },
+        {
+          'id': 'workbuddy',
+          'name': 'WorkBuddy',
+          'vendor': '腾讯云',
+          'status': 'ok',
+          'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
+          'items': [
+            {
+              'key': '16cda084-23',
+              'text': '新增自定义智能体多模型配置，发布后可自行切换模型',
+              'date': '2026-12-09',
+              'version': '5.13.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-0-版本发布-🚀-2026-12-09-灰度中'
+            },
+            {
+              'key': '1b87452c-42',
+              'text': '新增临时对话，继承主对话上下文且可共享工作文件，适合名词解释、方案对照等不中断主对话的场景',
+              'date': '2026-12-09',
+              'version': '5.13.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-0-版本发布-🚀-2026-12-09-灰度中'
+            },
+            {
+              'key': '29f91204-22',
+              'text': '新增连接器推荐与安装引导，对话中可直接唤起使用',
+              'date': '2026-12-09',
+              'version': '5.13.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-0-版本发布-🚀-2026-12-09-灰度中'
+            },
+            {
+              'key': '2d640a0e-10',
+              'text': '新增企业网盘容量展示',
+              'date': '2026-12-09',
+              'version': '5.13.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-0-版本发布-🚀-2026-12-09-灰度中'
+            },
+            {
+              'key': '4302ba0c-41',
+              'text': '新增自定义菜单打开方式配置，支持内嵌页面或跳转浏览器打开，自建应用在浏览器打开时免授权',
+              'date': '2026-12-09',
+              'version': '5.13.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-0-版本发布-🚀-2026-12-09-灰度中'
+            },
+            {
+              'key': '4334fcaf-15',
+              'text': '新增企业智能体唤起并预填提示词',
+              'date': '2026-12-09',
+              'version': '5.13.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-0-版本发布-🚀-2026-12-09-灰度中'
+            },
+            {
+              'key': '457eb62c-27',
+              'text': '新增移动端登录与远程连接的独立开关，可按渠道配置生效范围',
+              'date': '2026-12-09',
+              'version': '5.13.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-0-版本发布-🚀-2026-12-09-灰度中'
+            },
+            {
+              'key': '4609992c-21',
+              'text': '新增企业版意见反馈弹窗智能诊断，可管控该入口',
+              'date': '2026-12-09',
+              'version': '5.13.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-0-版本发布-🚀-2026-12-09-灰度中'
+            },
+            {
+              'key': '490daea8-15',
+              'text': '新增资料库文档与文件夹快捷方式',
+              'date': '2026-12-09',
+              'version': '5.13.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-0-版本发布-🚀-2026-12-09-灰度中'
+            },
+            {
+              'key': '9aa2baa0-29',
+              'text': '新增高级用量策略，可在总用量限额基础上叠加单个模型的最高限额',
+              'date': '2026-12-09',
+              'version': '5.13.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-0-版本发布-🚀-2026-12-09-灰度中'
+            },
+            {
+              'key': 'a5fff5b4-8',
+              'text': '新增套件强制下发',
+              'date': '2026-12-09',
+              'version': '5.13.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-0-版本发布-🚀-2026-12-09-灰度中'
+            },
+            {
+              'key': 'e59f5794-13',
+              'text': '新增云端任务创建时选择分组',
+              'date': '2026-12-09',
+              'version': '5.13.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-0-版本发布-🚀-2026-12-09-灰度中'
+            },
+            {
+              'key': 'fc3fcba0-21',
+              'text': '新增语音输入错误提示，录音异常时给出明确说明',
+              'date': '2026-12-09',
+              'version': '5.13.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-0-版本发布-🚀-2026-12-09-灰度中'
+            }
+          ],
+          'count': 13
         }
       ]
     },
@@ -25428,7 +25565,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2025-11',
       'label': '2025年11月',
-      'count': 239,
+      'count': 233,
       'toolCount': 2,
       'multi': [],
       'tools': [
@@ -26966,39 +27103,11 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.13'
             },
             {
-              'key': '1b040524-44',
-              'text': 'Added formatter status display to TUI status dialog',
-              'date': '2025-11-01',
-              'version': '1.0.8',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.8'
-            },
-            {
-              'key': '1bfd19c6-37',
-              'text': 'Added ability to remember sidebar position',
-              'date': '2025-11-01',
-              'version': '1.0.8',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.8'
-            },
-            {
-              'key': '47bae977-40',
-              'text': 'Made /init a default slash command on server side',
-              'date': '2025-11-01',
-              'version': '1.0.8',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.8'
-            },
-            {
               'key': '4fb5f340-38',
               'text': 'Added light mode support to the TUI interface',
               'date': '2025-11-01',
               'version': '1.0.10',
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.10'
-            },
-            {
-              'key': '6004aafc-37',
-              'text': 'Added toast notification for /share URL copy',
-              'date': '2025-11-01',
-              'version': '1.0.8',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.8'
             },
             {
               'key': '66bfe193-64',
@@ -27015,28 +27124,14 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.9'
             },
             {
-              'key': '8a458960-22',
-              'text': 'Added --prompt option to TUI',
-              'date': '2025-11-01',
-              'version': '1.0.8',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.8'
-            },
-            {
               'key': 'b377f12e-98',
               'text': 'Added command aliases for existing TUI commands: /summarize for /compact, /clear for /new, and /resume//continue for /session',
               'date': '2025-11-01',
               'version': '1.0.9',
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.9'
-            },
-            {
-              'key': 'e8ac7b8c-24',
-              'text': 'Ensured wl-copy is available',
-              'date': '2025-11-01',
-              'version': '1.0.8',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.8'
             }
           ],
-          'count': 228
+          'count': 222
         },
         {
           'id': 'traecode',
