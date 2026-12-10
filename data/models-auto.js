@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-09',
+  'updated': '2026-12-10',
   'stats': {
-    'total': 368,
-    'knownVendor': 338,
-    'otherVendor': 30,
-    'skippedManual': 2532,
+    'total': 362,
+    'knownVendor': 335,
+    'otherVendor': 27,
+    'skippedManual': 2526,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -94,15 +94,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Apodex 1.1'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Apodex 1.1 Mini',
-      'vendor': 'Apodex',
-      'color': '#9298A1',
-      'aliases': [
-        'Apodex 1.1 Mini'
       ],
       'auto': true
     },
@@ -332,15 +323,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#E0855F',
       'aliases': [
         'Claude3-Opus'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Cobalt C High 1p00',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Cobalt C High 1p00'
       ],
       'auto': true
     },
@@ -635,15 +617,6 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'EXAONE 4.0 32B',
         'Exaone 4.0 32B'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Ember 1 1',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Ember 1 1'
       ],
       'auto': true
     },
@@ -1497,15 +1470,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Inkling Mini 1117',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Inkling Mini 1117'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Interfaze Beta',
       'vendor': 'Interfaze',
       'color': '#9298A1',
@@ -1743,6 +1707,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#8FD97A',
       'aliases': [
         'Ling 3.0 Flash FP8'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Ling 3.0 Flash Fin',
+      'vendor': 'inclusionAI',
+      'color': '#8FD97A',
+      'aliases': [
+        'Ling 3.0 Flash Fin'
       ],
       'auto': true
     },
@@ -2364,22 +2337,24 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Muse Ember 1 1',
+      'vendor': 'Meta',
+      'color': '#6791F2',
+      'aliases': [
+        'Muse Ember 1 1',
+        'Muse Ember 1.1',
+        'Muse Ember 1.1 (Max)',
+        'Muse Ember 1.1 (max)',
+        'muse-ember-1.1:free'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Muse Ember 1.0',
       'vendor': 'Meta',
       'color': '#6791F2',
       'aliases': [
         'Muse Ember 1.0'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Muse Ember 1.1',
-      'vendor': 'Meta',
-      'color': '#6791F2',
-      'aliases': [
-        'Muse Ember 1.1',
-        'Muse Ember 1.1 (max)',
-        'muse-ember-1.1:free'
       ],
       'auto': true
     },
@@ -2757,16 +2732,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Phi-4-Reasoning',
-      'vendor': 'Microsoft',
-      'color': '#3FA8F0',
-      'aliases': [
-        'Phi-4-Reasoning',
-        'Phi-4-reasoning'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Prime Intellect: INTELLECT-3',
       'vendor': '其他',
       'color': '#9298A1',
@@ -3119,15 +3084,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Qwen3.8 Max Preview',
-      'vendor': 'Alibaba',
-      'color': '#FF9A3D',
-      'aliases': [
-        'Qwen3.8 Max Preview'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Qwen3.8 Omni Flash',
       'vendor': 'Alibaba',
       'color': '#FF9A3D',
@@ -3409,16 +3365,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Ultramarine 1 Flash'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Ultravox V0.6 Llama 3.3 70B',
-      'vendor': 'Fixie AI',
-      'color': '#9298A1',
-      'aliases': [
-        'Ultravox V0.6 Llama 3.3 70B',
-        'Ultravox v0.6 Llama 3.3 70B'
       ],
       'auto': true
     },

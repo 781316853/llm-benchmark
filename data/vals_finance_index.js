@@ -9,15 +9,15 @@ window.VALSFINANCEINDEX = {
   'officialUrl': 'https://www.vals.ai/benchmarks/finance_index',
   'version': '1',
   'updated': '2026-12-08',
-  'refreshedAt': '2026-12-10 05:29',
+  'refreshedAt': '2026-12-10 18:36',
   'stats': {
     'models': 50
   },
   'desc': 'Vals Finance Index(Vals AI):金融各子行业(分析师研究、财务建模、企业税务研究)按占美国 GDP 权重合成的 Agent 金融能力指数。',
   'models': [
     {
-      'id': 'google/cobalt-c-high-1p00',
-      'model': 'Cobalt C High 1p00',
+      'id': 'google/gemini-4-neon',
+      'model': 'Gemini 4 Neon',
       'accuracy': 68.32,
       'costPerTest': 4.875306,
       'latencyS': 1194.965,
@@ -136,8 +136,8 @@ window.VALSFINANCEINDEX = {
       'src': 'official'
     },
     {
-      'id': 'alibaba/qwen3.8-max-internal',
-      'model': 'Qwen3.8 Max Internal',
+      'id': 'alibaba/qwen3.8-max-0902',
+      'model': 'Qwen3.8 Max 0902',
       'accuracy': 61.66,
       'costPerTest': 3.830358,
       'latencyS': 3914.738,
@@ -208,8 +208,8 @@ window.VALSFINANCEINDEX = {
       'src': 'official'
     },
     {
-      'id': 'meta/ember_1_1',
-      'model': 'Ember 1 1',
+      'id': 'meta/muse-ember-1-1',
+      'model': 'Muse Ember 1 1',
       'accuracy': 60.62,
       'costPerTest': 0.041373,
       'latencyS': 289.891,
@@ -532,8 +532,8 @@ window.VALSFINANCEINDEX = {
       'src': 'official'
     },
     {
-      'id': 'thinkingmachines/inkling-mini-1117',
-      'model': 'Inkling Mini 1117',
+      'id': 'thinkingmachines/inkling-2-mini',
+      'model': 'Inkling 2 Mini',
       'accuracy': 50.05,
       'costPerTest': 0.413637,
       'latencyS': 683.592,

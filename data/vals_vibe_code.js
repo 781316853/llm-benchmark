@@ -10,7 +10,7 @@ window.VALSVIBECODE = {
   'officialUrl': 'https://www.vals.ai/benchmarks/vibe-code',
   'version': '1.1.1',
   'updated': '2026-12-08',
-  'refreshedAt': '2026-12-10 05:29',
+  'refreshedAt': '2026-12-10 18:36',
   'harnesses': [
     'OpenHands'
   ],
@@ -44,8 +44,8 @@ window.VALSVIBECODE = {
       'src': 'official'
     },
     {
-      'id': 'google/cobalt-c-high-1p00',
-      'model': 'Cobalt C High 1p00',
+      'id': 'google/gemini-4-neon',
+      'model': 'Gemini 4 Neon',
       'accuracy': 80.23,
       'costPerTest': 6.755234,
       'latencyS': 1418.227,
@@ -260,8 +260,8 @@ window.VALSVIBECODE = {
       'src': 'official'
     },
     {
-      'id': 'meta/ember_1_1',
-      'model': 'Ember 1 1',
+      'id': 'meta/muse-ember-1-1',
+      'model': 'Muse Ember 1 1',
       'accuracy': 70.94,
       'costPerTest': 0.049074,
       'latencyS': 317.096,
@@ -452,8 +452,8 @@ window.VALSVIBECODE = {
       'src': 'official'
     },
     {
-      'id': 'alibaba/qwen3.8-max-internal',
-      'model': 'Qwen3.8 Max Internal',
+      'id': 'alibaba/qwen3.8-max-0902',
+      'model': 'Qwen3.8 Max 0902',
       'accuracy': 64.23,
       'costPerTest': 11.668329,
       'latencyS': 5079.378,
@@ -548,8 +548,8 @@ window.VALSVIBECODE = {
       'src': 'official'
     },
     {
-      'id': 'thinkingmachines/inkling-mini-1117',
-      'model': 'Inkling Mini 1117',
+      'id': 'thinkingmachines/inkling-2-mini',
+      'model': 'Inkling 2 Mini',
       'accuracy': 58,
       'costPerTest': 1.971329,
       'latencyS': 1540.687,

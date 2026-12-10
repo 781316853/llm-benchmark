@@ -9,7 +9,7 @@ window.VALSINDEX = {
   'officialUrl': 'https://www.vals.ai/benchmarks/vals_index',
   'version': '2.2',
   'updated': '2026-12-08',
-  'refreshedAt': '2026-12-10 05:29',
+  'refreshedAt': '2026-12-10 18:36',
   'stats': {
     'models': 47
   },
@@ -40,8 +40,8 @@ window.VALSINDEX = {
       'src': 'official'
     },
     {
-      'id': 'google/cobalt-c-high-1p00',
-      'model': 'Cobalt C High 1p00',
+      'id': 'google/gemini-4-neon',
+      'model': 'Gemini 4 Neon',
       'accuracy': 69.23,
       'costPerTest': 7.404554,
       'latencyS': 1884.677,
@@ -172,8 +172,8 @@ window.VALSINDEX = {
       'src': 'official'
     },
     {
-      'id': 'meta/ember_1_1',
-      'model': 'Ember 1 1',
+      'id': 'meta/muse-ember-1-1',
+      'model': 'Muse Ember 1 1',
       'accuracy': 61.73,
       'costPerTest': 0.142364,
       'latencyS': 1750.175,
@@ -280,8 +280,8 @@ window.VALSINDEX = {
       'src': 'official'
     },
     {
-      'id': 'alibaba/qwen3.8-max-internal',
-      'model': 'Qwen3.8 Max Internal',
+      'id': 'alibaba/qwen3.8-max-0902',
+      'model': 'Qwen3.8 Max 0902',
       'accuracy': 57.47,
       'costPerTest': 8.729516,
       'latencyS': 6345.62,
@@ -508,8 +508,8 @@ window.VALSINDEX = {
       'src': 'official'
     },
     {
-      'id': 'thinkingmachines/inkling-mini-1117',
-      'model': 'Inkling Mini 1117',
+      'id': 'thinkingmachines/inkling-2-mini',
+      'model': 'Inkling 2 Mini',
       'accuracy': 44.03,
       'costPerTest': 3.196755,
       'latencyS': 2835.358,

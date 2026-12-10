@@ -1,4 +1,4 @@
-// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-09
+// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-10
 // 来源:https://www.codingplan.fyi/plans.json + config.json(汇率;https://models.dev/api.json 仅补缺;官方:https://www.codingplan.fyi/?view=usage)
 // 字段说明:models[]=模型级标准价(id=canonical 模型名/slug=源站或 models.dev 键/
 //   inputCnyPerM·cacheCnyPerM·outputCnyPerM=输入·缓存输入·输出单价(人民币/百万 token)/
@@ -18,8 +18,8 @@ window.PRICING = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
-  'updated': '2026-12-09',
-  'refreshedAt': '2026-12-10 05:29',
+  'updated': '2026-12-10',
+  'refreshedAt': '2026-12-10 18:36',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -30,10 +30,10 @@ window.PRICING = {
     'planModels': 2846,
     'withPricing': 2131,
     'comparable': 1337,
-    'models': 126,
+    'models': 127,
     'unresolved': 17,
-    'ranked': 45,
-    'supplemented': 0,
+    'ranked': 46,
+    'supplemented': 1,
     'carriedOver': 1,
     'seeded': 0,
     'missingRanked': 1
@@ -1176,6 +1176,15 @@ window.PRICING = {
       'outputCnyPerM': 1.36,
       'costPerM': 0.05032,
       'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'Muse Ember 1 1',
+      'slug': 'muse-ember-1.1',
+      'inputCnyPerM': 0.476,
+      'cacheCnyPerM': 0.0136,
+      'outputCnyPerM': 2.38,
+      'costPerM': 0.04624,
+      'priceSource': 'models.dev:meta'
     }
   ]
 };

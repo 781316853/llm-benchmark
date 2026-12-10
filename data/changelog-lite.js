@@ -2,8 +2,8 @@
 // 每个工具只保留最近 2 条(页面显示上限)+ entryCount(全量条数);
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
-  'updated': '2026-12-09',
-  'refreshedAt': '2026-12-10 05:29',
+  'updated': '2026-12-10',
+  'refreshedAt': '2026-12-10 18:36',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -15,9 +15,19 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
-      'entryCount': 128,
+      'lastOkAt': '2026-12-10 18:36',
+      'entryCount': 129,
       'entries': [
+        {
+          'version': '0.177.0-alpha.2.1',
+          'title': '0.177.0-alpha.2.1',
+          'date': '2026-12-10',
+          'dateRaw': '2026-12-10T05:34:54Z',
+          'tags': [],
+          'url': 'https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1',
+          'body': '版本 0.177.0-alpha.2.1',
+          'h': 'f38813f0'
+        },
         {
           'version': '0.176.0-alpha.10.1',
           'title': '0.176.0-alpha.10.1',
@@ -25,17 +35,8 @@ window.CHANGELOG = {
           'dateRaw': '2026-12-09T20:35:46Z',
           'tags': [],
           'url': 'https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10.1',
-          'body': 'Release 0.176.0-alpha.10.1'
-        },
-        {
-          'version': '0.175.0',
-          'title': '0.175.0',
-          'date': '2026-12-09',
-          'dateRaw': '2026-12-09T01:56:07Z',
-          'tags': [],
-          'url': 'https://github.com/openai/codex/releases/tag/rust-v0.175.0',
-          'body': '新功能\n- 使用 codex exec --cloud 从脚本运行 Cloud 任务，恢复现有的 Cloud 线程，并将结果以 JSON 格式流式传输。( #65586 )\n- /diff 现在显示整个工作树中已暂存、未暂存和未跟踪的更改，即使是从子目录中。(#65094 、#65211)\n- 在 config.toml 中设置 tui.max_conversation_width ，以限制宽终端上对话和提示框的宽度。( #65216 )\n- 配置Unicode键盘快捷键，并在快捷键指南中探索修饰键组合和操作标签。（ #65112 、#65176 ）\n- 在/status中查看自定义模型提供商报告的速率限制。( #65091 )\n- Agent插件现在可以使用现有的钩子批准流程在plugin.json中声明钩子。( #65316 )\n错误修复\n- 在 WSL 中加载图像预览或从 Windows 剪贴板粘贴图像时，保持 TUI 响应。(#65079、#65083、#65362)\n- 在受支持的终端上，恢复非 ASCII 键盘布局上的 Ctrl+C 和 Ctrl+D。(#65162)\n- 在启动本地会话时保留使用 --add-dir 提供的目录，并尊重其他客户端所做的workspace更改。（ #65084 、 #65087 ）\n- 防止 --approve-for-me 延续到使用 /new 或 /resume 打开的后续对话。( #65563 )\n- 即使输出管道被阻塞，也允许在Unix上运行的本地codex exec被中断。（#65099）\n- 切换主题、重新获得焦点或从外部编辑器返回时，刷新终端颜色。( #65221 、 #65238 )\n文档\n- 记录流式传输助手文本，并通过应用服务器 API 读取提供商特定的支出限额。（ #65167 、#65193 ）\n- 说明如何在阻止 HTTP CONNECT 的网络上为 SSH 隧道选择 WebSocket 传输。( #65212 )\n杂项\n- 弃用 -c 和 --config ，并将其限制为旧版配置键。对于其他设置，请使用专用标志或 config.toml。（#65357）\n- 移除了旧的 codex cloud 和 codex apply 命令。对于非交互式云运行，请使用 codex exec --cloud。(#65173、#65586)\n变更日志\n完整变更日志：rust-v0.174.0...rust-v0.175.0\n- #65066 在替换登录凭据之前验证配置服务器策略 @vishnu-oai\n- #65067 跟踪每个工具贡献者的每步准备工作 @wiltzius-openai\n- #65069 减少文件系统沙盒路径检查中的重复工作 @dkovalenko-oai\n- #65070 允许将 OTLP HTTP 导出到已批准的目标 @karlr-openai\n- #65071 允许在Guardian上下文预算中输入更长的文本 @felixxia-oai\n- #65076 要求 V3 工作线程使用 send_message 报告结果 @jif-oai\n- #65077 为被拦截的 apply_patch 命令运行补丁钩子 @Aismit\n- #65079 在后台加载TUI图像预览并缩小大型JPEG @fcoury-oai\n- #65083 在WSL图像粘贴过程中保持TUI的响应能力 @fcoury-oai\n- #65084 在TUI开始一轮时保留线程所选的工作区 @etraut-openai\n- #65086 修复无项目TUI启动时的精细审批默认值 @etraut-openai\n- #65087 启动本地 TUI 线程时保留 --add-dir @etraut-openai\n- #65091 在/status中显示自定义提供商速率限制 @etraut-openai\n- #65092 对 /model --speed 使用特定于模型的速度 @etraut-openai\n- #65093 修复从管道式安装程序启动时Codex的键盘输入问题 @etraut-openai\n- #65094 使/diff从子目录扩展到整个工作区 @etraut-openai\n- #65099 使本地 Codex 执行在输出阻塞时可中断 @etraut-openai\n- #65101 将远程 MCP 配置读取与功能发现重叠 @bromano-oai\n- #65103 支持使用共享后台服务器的 --search @etraut-openai\n- #65105 将启动预热与第一轮的OpenTelemetry跟踪关联 @wiltzius-openai\n- #65106 在应用服务器启动客户端之间共享运行时注册 @iceweasel-oai\n- #65107 在键盘和鼠标输入之间共享编辑器复制处理 @fcoury-oai\n- #65108 使TUI后台工作与其源应用服务器保持关联 @bc-openai\n- #65109 在fork启动期间稳定TUI工作树测试 @dylan-hurd-oai\n- #65110 统计远程模型目录 ETag 提示结果 @aakash-oai\n- #65111 创建分支时传递最后一个继承的轮次 ID @owenlin0\n- #65112 在TUI快捷键指南中显示修饰符层和操作标签 @bc-openai\n- #65113 在 RPC 延迟测试中等待读取器取消 @owenlin0\n- #65114 将 Noise 中继握手失败视为可重试的断开连接 @kchainani-oai\n- #65115 为执行服务器添加多路复用 stdio 传输 @hesham-oai\n- #65117 为 OAuth 网关保留主身份验证 @shuo-openai\n- #65118 将主机子代理名册包含在初始环境上下文中 @wemmanuel-oai\n- #65119 要求为MCP HTTP标头助手提供本地运行时 @ostrowr\n- #65120 记录 MCP 运行时刷新的原因 @won-openai\n- #65123 测量模型目录查找和 HTTP GET 尝试 @aakash-oai\n- #65126 在 Codex TUI 中内联显示任务打开进度 @imac-oai\n- #65127 避免过时的 GitHub 发布资产重定向 @imac-oai\n- #65128 在压缩过程中保留活动输入上下文的顺序 @dylan-hurd-oai\n- #65130 列出账户技能和兼容云的插件安装 @bc-openai\n- #65134 集中化 CLI 配置标志扩展 @bc-openai\n- #65135 在所有 Codex 客户端中标准化响应请求 ID @anp-oai\n- #65140 为已注册的环境 ID 添加会话范围的别名 @anp-oai\n- #65142 在 codex doctor 中报告工作负载身份验证 @ALVINF-OAI\n- #65145 在工作负载身份登录过程中显示 TLS 故障 @ALVINF-OAI\n- #65146 在预测分支中保留延迟工具声明 @charliemarsh-oai\n- #65154 将TUI重连恢复的范围限定为受影响的后端 @bc-openai\n- #65156 重用转录覆盖层的交互检查，用于其浏览页脚 @fcoury-oai\n- #65157 重用已发现的 OAuth，用于托管网关推理 @arnavpatidar-OAI\n- #65158 在发送WebSocket TURN帧之前刷新工作区的Git状态 @ningyi-oai\n- #65159 处理延迟的终端颜色回复，而不吞没 TUI 输入 @fcoury-oai\n- #65162 修复非 ASCII 键盘布局上的 TUI Ctrl+C 和 Ctrl+D @fcoury-oai\n- #65164 按发起者筛选托管的TUI线程发现@bc-openai\n- #65167 从线程/样本流式传输临时文本 @dylan-hurd-oai\n- #65168 为自定义模型提供商添加每月支出读取 @alexsong-oai\n- #65173 删除 codex cloud 和 codex apply 命令 @yansenzhou-oai\n- #65176 在TUI键绑定中支持Unicode字符 @fcoury-oai\n- #65183 在已身份验证的Responses请求中发送安装ID标头 @tejsudha-openai\n- #65184 在Amazon Bedrock上继承捆绑工具功能 @abhinav-oai\n- #65185 为 Amazon Bedrock Runtime 配置文件启用 Responses Lite @abhinav-oai\n- #65186 添加云语音信令和保护实时诊断 @bc-openai\n- #65188 扩展托管网关的 OAuth 配置 @arnavpatidar-OAI\n- #65190 跨 TUI 后端验证线程身份 @bc-openai\n- #65193 在应用服务器账户速率限制中显示网关支出 @alexsong-oai\n- #65200 要求提供客户端 ID，用于配置服务器 OAuth 发现@arnavpatidar-OAI\n- #65211 在/diff中显示已暂存的更改 @etraut-openai\n- #65212 为 OAuth SSH 隧道添加 WebSocket 备用方案 @apanasenko-oai\n- #65216 为 TUI 对话添加可配置的最大宽度 @charlie-openai\n- #65218 在环境上下文中支持面向模型的 ID @anp-oai\n- #65221 从外部编辑器返回后刷新 TUI 终端颜色 @fcoury-oai\n- #65223 描述混合代码模式下的仅执行工具 @jif-oai\n- #65234 将本地提供商设置与 codex-core 解耦 @jif-oai\n- #65236 将符合条件的 OpenAI 会话默认设置为自动审批审核 @jif-oai\n- #65237 从目标线程设置中解析审批审核人 @jif-oai\n- #65238 在终端主题更改和焦点恢复时刷新 TUI 颜色 @fcoury-oai\n- #65241 线程启动时预取 Git 归属策略 @dkovalenko-oai\n- #65244 对 Guardian v2 软重置使用报告的令牌使用情况 @jif-oai\n- #65254 将 MCP 回调跟踪继续到 Guardian 审核 @bromano-oai\n- #65262 在权限和技能历史记录测试中冻结时钟 @jif-oai\n- #65276 将Guardian故障报告与审核和响应ID关联 @jif-oai\n- #65287 在V1多代理工具中强制执行会话所有权 @ioanbudea-OAI\n- #65297 引入用于将线程消息排队的请求类型 @toml-openai\n- #65299 转录配置文件发生变化时，重建 Guardian 分类器历史记录 @jif-oai\n- #65311 将“限制计算机使用”清理通知限定于轮元数据@malsamiri-oai\n- #65312 在请求的回合中记录 Guardian 令牌使用情况 @sdcoffey\n- #65313 在 Guardian 审核报告中记录输入截断 @jif-oai\n- #65315 将已接受的引导请求关联到活动的轮次跨度 @bromano-oai\n- #65316 支持代理插件中显式声明的钩子 @tsarlandie-oai\n- #65317 在登录状态下显示工作负载身份账户的详细信息 @ALVINF-OAI\n- #65318 在大量新审核后重用 Guardian v2 异步历史记录 @jif-oai\n- #65319 在历史记录和备注工具架构中显示分页游标 @euroelessar\n- #65323 指导 Guardian 重用主题频道名称 @felixxia-oai\n- #65324 在Guardian证据频道中保留累积摘要 @felixxia-oai\n- #65325 在 Guardian 上下文中识别主机选定的 MCP 交接 @rhan-oai\n- #65328 在重试过程中保留附加的 Guardian 审核者会话 @felixxia-oai\n- #65330 在安装遥测中报告远程插件存档验证 @aionescu-oai\n- #65332 简化本地线程读取和元数据解析的推出 @ioanbudea-OAI\n- #65335 在首次订阅时返回 Guardian 通道摘要 @felixxia-oai\n- #65340 在 BackendThreads 中整合保留的 TUI 对话状态 @bc-openai\n- #65341 当回合进入休眠状态时，省略回合中止标记 @owenlin0\n- #65343 将 MCP 刷新与执行器功能发现重叠 @dkovalenko-oai\n- #65348 支持会话范围的 MCP 工具审批 @dermanyang-oai\n- #65351 将超大尺寸的 Guardian 收件箱帖子作为截断证据提供 @felixxia-oai\n- #65352 按序列化 JSON 大小截断 Guardian 证据 @felixxia-oai\n- #65353 向客户端公开托管的本地 Codex 策略 @willwang-openai\n- #65355 使用 mcp 作为 --strict-config 拒绝示例 @yansenzhou-oai\n- #65356 在Turn分析中记录提供商错误的子原因 @yuhan-oai\n- #65357 将 --config 标记为弃用，并将其限制为仅用于旧版密钥 @bc-openai\n- #65359 允许为本地子代理分配父级感知线程 ID @neerajrj-oai\n- #65362 修复 WSL 终端中的剪贴板图像粘贴问题 @fcoury-oai\n- #65364 切换线程时并行加载初始云历史记录 @bc-openai\n- #65367 在Windows TUI中启用带括号的粘贴 @fcoury-oai\n- #65368 在选择加入的TUI列表筛选器中支持Vim编辑 @fcoury-oai\n- #65369 在排队和恢复过程中保留客户端轮次ID @toml-openai\n- #65370 将实时输入来源暴露给MCP工具生命周期钩子 @dominicklim\n- #65371 为宠物和自定义宠物创建添加功能标志 @willwang-openai\n- #65374 在路由速率限制测试中使用 x-request-id @felixxia-oai\n- #65376 在发布时报告第一个匹配的助手文本里程碑 @akak-oai\n- #65401 允许对异步用户消息进行模型目录覆盖 @rhan-oai\n- #65403 在第一次采样之前跟踪世界状态贡献者的延迟 @wiltzius-openai\n- #65406 支持共享后台服务器的 --oss @etraut-openai\n- #65410 将TUI运行时覆盖的范围限定在每个后端@bc-openai\n- #65420 在 rollout 跟踪中保留已接受的助手输出元数据 @maxj-oai\n- #65434 在多环境回合中要求显式工具目标 @anp-oai\n- #65438 在工作线程和分支之间保留面向模型的 ID 别名 @anp-oai\n- #65463 共享托管权限配置文件测试的设置 @jif-oai\n- #65469 在权限配置文件加载器测试中重用 ConfigFixture @jif-oai\n- #65472 将配置夹具从Bazel核心库源代码中排除 @jif-oai\n- #65473 在后台压缩中遵循线程自动压缩设置 @jif-oai\n- #65479 将Ground Guardian v3授权纳入原始说明@felixxia-oai\n- #65483 将 TUI 配置解析测试移至 codex-config @jif-oai\n- #65484 将 ConfigToml 解析测试移至 codex-config @jif-oai\n- #65486 将 MCP 和权限配置文件 TOML 测试移至 codex-config @jif-oai\n- #65488 将配置诊断测试移至 codex-config @jif-oai\n- #65492 将托管要求单元测试移至 codex-config @jif-oai\n- #65493 在 CodexThread 上公开启动工具允许列表 @jif-oai\n- #65494 将配置层优先级测试移至 codex-config @jif-oai\n- #65496 将 macOS 受管首选项加载器测试移至 codex-config @jif-oai\n- #65498 将云配置层测试移至 codex-config @jif-oai\n- #65499 将配置层选择和发现测试移至 codex-config @jif-oai\n- #65500 将项目信任测试移至配置加载器 @jif-oai\n- #65505 将工作树钩子测试移至配置加载器Crate @jif-oai\n- #65510 去除配置层加载器测试设置的重复项 @jif-oai\n- #65511 将核心配置测试拆分为重点模块 @jif-oai\n- #65514 按行为对核心配置测试进行分组 @jif-oai\n- #65517 在 codex-config 中按行为组织配置测试 @jif-oai\n- #65518 在 TypeScript 转换失败测试中等待 Codex CLI 退出 @jif-oai\n- #65520 截断过长的 Guardian 通道描述 @felixxia-oai\n- #65522 在 Guardian 维护中忽略未路由的频道描述 @felixxia-oai\n- #65527 在 Guardian 路由中保留最后一个重复的频道描述 @felixxia-oai\n- #65531 在审核者压缩中跳过 Guardian 历史检查点 @swastik-oai\n- #65533 简化要求和TUI配置测试夹具 @jif-oai\n- #65540 在核心测试之间共享基本配置加载器 @jif-oai\n- #65544 去除重复的代理和MCP配置测试 @jif-oai\n- #65545 简化权限配置文件测试设置 @jif-oai\n- #65550 在托管配置测试中消除重复设置 @jif-oai\n- #65551 保留托管多智能体技能指南，并提供自定义模式提示 @rhan-oai\n- #65552 对网页搜索和服务层配置测试进行参数化 @jif-oai\n- #65554 合并网络权限配置测试 @jif-oai\n- #65555 使用共享夹具简化 MCP 配置测试 @jif-oai\n- #65560 当匹配的直接应用工具启动时，发出回合里程碑 @akak-oai\n- #65561 合并键映射和通知配置编辑测试 @jif-oai\n- #65562 合并配置层测试 @jif-oai\n- #65563 将 --approve-for-me 的范围扩展到初始对话 @etraut-openai\n- #65564 允许对代码模式工具目录格式进行按模型覆盖 @adaley-openai\n- #65569 为审核者分支跳过Guardian历史检查点 @swastik-oai\n- #65570 在回合分析中记录请求授权被拒绝的情况 @yuhan-oai\n- #65571 为每次轮次缓存网页搜索元数据奠定基础 @btraut-openai\n- #65572 显示第一次 WebSocket 重试的长时间等待 @gpeal\n- #65575 去除重复的代理配置测试 @jif-oai\n- #65577 在同步Guardian审核中限制MCP计划操作 @ioanbudea-OAI\n- #65578 跟踪旧版 CLI 配置覆盖使用情况 @bc-openai\n- #65580 在输入更改时刷新自定义状态行并重试读取 @joesavona\n- #65585 在Guardian V2 WebSocket模拟中忽略延迟中断 @jif-oai\n- #65586 在codex exec中支持非交互式云运行 @bc-openai\n- #65588 为关键路径分析事件参数派生克隆 @akak-oai\n- #65589 允许图像编辑使用来自多个环境的引用 @sayan-oai\n- #65590 启动 DA1 超时时，在退出时清空待处理的鼠标报告 @fcoury-oai\n- #65591 在 TUI 侧边栏中显示更清晰的文件预览消息 @fcoury-oai',
-          'h': '1657637c'
+          'body': '版本 0.176.0-alpha.10.1',
+          'h': '8c5893e0'
         }
       ]
     },
@@ -47,7 +48,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
+      'lastOkAt': '2026-12-10 18:36',
       'entryCount': 279,
       'entries': [
         {
@@ -66,7 +67,8 @@ window.CHANGELOG = {
           'dateRaw': '2026-12-08T22:05:51Z',
           'tags': [],
           'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.340',
-          'body': '## What\'s changed\n\n- Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization\n- Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic\'s Enterprise Admin Console; it\'s used instead of your own gcloud credentials\n- Added warnings when a plugin that your organization set up can\'t be installed, and when `claude -p` can\'t save its transcript\n- Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn\'t loaded your organization\'s settings\n- Gateway: Added sign-ins, and each request\'s IP address and user agent, to the audit events\n- Gateway: Added startup warnings for four settings that Claude Desktop stops accepting on December 17, 2026, such as `chatTabEnabled`\n- Fixed Claude Code crashing in Intel (x64) Linux containers on Macs with Apple silicon\n- Fixed messages sometimes missing from a resumed conversation after Claude Code was killed in the middle of a response\n- Fixed Claude Code hanging when git doesn\'t respond, such as when you quit, resume a session or use a worktree\n- Fixed pasted text being lost when you paste twice in quick succession, and some garbled non-English characters\n- Fixed a message you type at startup being taken as your answer to the question about Remote Control\n- Fixed computer use not being available after you sign in until you restart Claude Code\n- Fixed Code Mode sometimes closing questions and permission prompts before you could answer, and holding back your messages while a background agent was busy\n- Fixed Code Mode stopping when it took over 20 seconds to read or edit a file; it now waits up to 5 minutes\n- Fixed long waits with nothing on screen after an API error when telemetry is turned off\n- Fixed auto mode refusing many actions that one of your hooks had changed\n- Fixed MCP tools staying unavailable after a slow reply from a remote server, calls hanging after a bad reply, and results with many images being cut short\n- Fixed HTTP hooks at `localhost` being refused on some computers, and SessionStart hooks\' output not reaching Claude after you edit an earlier message in the desktop app\n- Fixed artifacts that couldn\'t be published after `/clear`, a rewind or a fork, couldn\'t be opened after switching accounts, or were wrongly reported as missing\n- Fixed `pkill` and `kill` commands that Claude runs sometimes crashing the desktop app or ending their own session\n- Fixed Claude being told, in side chats and forks in the desktop app, that running background commands had stopped\n- Fixed `/goal clear` doing nothing in the desktop app while Claude is working\n- Fixed a `grep` or `diff` that was killed being reported as \'No matches found\' or \'Files differ\'\n- Fixed pressing Esc in a cloud session sometimes stopping background agents too\n- Fixed messages to a running subagent being refused in organizations that turn on the security-guidance plugin\n- Fixed some plugins being turned off by an update (regression in 2.1.339)\n- Fixed `claude respawn --all` repeating shell commands that had already run, and leaving finished background sessions on the old version after an update\n- Fixed Ctrl+C and Ctrl+D doing nothing at some prompts, such as the ones about Chrome and Remote Control\n- Fixed a mistyped `maxEffortLevel` or `forceLoginMethod` in managed settings being ignored without a warning\n- Fixed `/logout` not being available on Bedrock, Vertex and Foundry in organizations managed in Anthropic\'s Enterprise Admin Console\n- Fixed Claude Code crashing when `~/.claude.json` contains an invalid value\n- Fixed Claude Code not starting when `NODE_OPTIONS` has `--inspect` in it\n- Fixed workflows sometimes stopping with a \'bad file descriptor\' error\n- Fixed a freeze when a long file or notebook cell is shown in a very narrow window\n- Fixed descriptions of running commands not showing in Hindi, Thai and some other languages\n- Remote Control: Fixed messages being lost when Claude Code closed or restarted before Claude had read them\n- Windows: Fixed tools of local Python MCP servers hanging when they start another program, such as Git\n- Windows: Fixed commands that hang or keep running after you stop them, on an unreachable network drive or over SSH\n- Improved the speed of diffs for small edits in very large files\n- Improved cloud scheduled tasks: if nobody answers when Claude asks to open a web page, it now searches for the page instead\n- Windows: Improved memory use, by about a quarter for each session, and how quickly hooks start on Bedrock, Vertex and Foundry\n- Changed accept edits mode to ask before every `mv`; headless, background and scheduled runs in that mode now need an allow rule such as `Bash(mv *)`\n- Changed auto mode to block browser and simulator actions from MCP servers, such as Playwright clicks, when its safety check flags them, even if a rule allows them\n- Changed computer use on macOS 15 or later to work in the background, so you can keep using your Mac; to go back, change \'How Claude uses the apps you allow\' in `/config`\n- Changed Claude Code to usually stop when a Team or Enterprise login expires, instead of continuing on a saved Console sign-in\n- Changed Remote Control to stop when the computer signs in to a different account, and in the desktop app to start without earlier messages that belong to another account\n- Changed plugins from third-party marketplaces: most edits to a plugin\'s marketplace listing now reach you only with a new version or a reinstall\n- Changed plugin downloads to fail when git can\'t apply an address rewrite (`insteadOf`) from your git template\n- Changed skills, commands, and agents from a project or plugin to not load if the frontmatter at the top of their file is over 64 KB; `/status` names the file\n- Changed Esc to also cancel a workflow that you asked to resume while Claude was working\n- Changed the \'You should know\' plugin to ask why you dismissed a note only about one time in five\n- Windows: Changed how Bash commands treat backslashes, to match Git Bash; check skills and instructions for commands with two backslashes in a row\n- Self-hosted runner: Changed (breaking) sessions to use the cloud provider and sign-in command in `managed-settings.json`, on your cloud bill; before you update, delete any there that you don\'t want\n- Self-hosted runner: Changed the orchestrator to delete the files it wrote to `--debug-dir` when it exits\n- [VSCode] Fixed typed text being lost and clicks being ignored in the chat panel, and keyboard shortcuts acting on the open file after you answer a prompt\n- [VSCode] Fixed the session list showing deleted sessions, and sometimes failing to load Web sessions\n- [VSCode] Fixed suggested tasks starting in your default mode instead of the one their session uses\n- [VSCode] Improved memory use, mostly in long sessions, and fixed a short freeze when a very long session opens\n- [VSCode] Improved how quickly Claude Code first starts after you install the extension, on macOS 14 or later\n- [VSCode] Improved the start screen in the new look: recent sessions now show which one needs your input\n- [Claude Code on the web] Added live output for more commands in some cloud sessions, so you can follow them while they run\n- [Claude Code on the web] Fixed Claude sometimes starting again just after you press Stop in a cloud session\n- [Claude Code on the web] Fixed scheduled tasks for draft pull requests often not running, and one-time tasks missing from the Scheduled tasks page while they run\n- [Claude Code on the web] Fixed the full output of long commands, and files in sessions without a repository, often not opening\n- [Claude Code on the web] Fixed `/output-style` being refused in cloud and Remote Control sessions\n- [Claude Code on the web] Improved files you have open: they now usually update while Claude edits them, not only when it finishes\n- [Claude Code on the web] Improved cloud sessions to accept more images in one message\n- [Claude Code on the web] Improved scheduled tasks that can\'t run because GitHub isn\'t connected: their page now usually says so\n- [Claude Code on the web] Changed archiving an idle cloud session to usually skip the confirmation when background tasks are running; archiving can stop them\n- [Remote Control] Fixed sessions seeming stuck while they wait for an answer that you can only give on your computer; they now say so (requires Claude Code v2.1.326 or later)\n- [Remote Control] Fixed Open in Terminal and `/teleport` sometimes giving you a command that opens an empty session\n- [Remote Control] Fixed claude.ai/code showing a cost of $0.00 for terminal sessions, and hiding unchanged lines with no way to show them\n- [Claude Tag] Added a record in the Compliance API, on Enterprise plans and with Slack IDs, when Claude is first added to or used in a Slack channel\n- [Claude Tag] Fixed an environment\'s setup script running again for most new Slack threads, so Claude can often start sooner\n- [Claude Tag] Fixed Claude sometimes being unable to use a channel\'s GitHub repositories when the environment has limited network access'
+          'body': '## 有哪些变化\n\n- 在托管设置中添加了`lockedEffortLevel` ，以便管理员可以锁定其组织的努力级别\n- 为使用 Vertex AI 且在 Anthropic 的企业管理控制台中进行管理的组织在 `/login` 中添加了 Google 登录功能；该功能将取代您自己的 gcloud 凭据\n- 新增了以下情况的警告：当您所在组织设置的插件无法安装时，以及当`claude -p`无法保存其记录时。\n- Gateway：新增了`managed.require_loaded_settings`，用于拒绝来自其 Claude Code 未加载您组织设置的用户的请求\n- Gateway：将登录以及每个请求的IP地址和用户代理添加到审计事件中\n- Gateway：为 Claude Desktop 于 2026 年 12 月 17 日停止接受的四项设置（例如 `chatTabEnabled`）添加了启动警告\n- 修复了 Claude Code 在搭载 Apple 芯片的 Mac 上运行 Intel (x64) Linux 容器时崩溃的问题\n- 修复了在 Claude Code在回复过程中被终止后，恢复的对话中有时会缺少消息的问题\n- 修复了当 git 不响应时（例如当您退出、恢复会话或使用工作树时）Claude Code 挂起的问题\n- 修复了在短时间内连续粘贴两次时粘贴的文本丢失以及某些非英文字符乱码的问题\n- 修复了您在启动时输入的消息被视为您对有关远程控制的问题的回答的问题\n- 修复了登录后无法使用计算机，直到重新启动 Claude Code 才可使用的问题\n- 修复了代码模式有时会在您回答之前关闭问题和权限提示，并在后台代理忙碌时阻止您发送消息的问题\n- 修复了代码模式在读取或编辑文件超过 20 秒时停止的问题；现在最多等待 5 分钟\n- 修复了在遥测功能关闭时，发生 API 错误后屏幕上长时间无显示的问题\n- 修复了自动模式拒绝您的某个钩子已更改的许多操作的问题\n- 修复了以下问题：远程服务器回复缓慢后 MCP 工具仍不可用；收到错误回复后调用被挂起；结果中许多图像被截断\n- 修复了在某些计算机上`localhost`的HTTP钩子被拒绝的问题，以及在桌面应用中编辑较早的消息后，SessionStart钩子的输出无法送达Claude的问题\n- 修复了以下问题：在执行`/clear`、回溯或分叉后无法发布工件；在切换账户后无法打开工件；或错误地将工件报告为缺失。\n- 修复了 Claude 运行的 `pkill` 和 `kill` 命令有时会导致桌面应用崩溃或结束其自身会话的问题\n- 修复了在桌面应用的侧边聊天和分支中，Claude被告知后台命令已停止运行的问题\n- 修复了在 Claude 工作时，桌面应用中的`/goal clear`命令无任何作用的问题\n- 修复了被终止的`grep`或`diff`被报告为“未找到匹配项”或“文件存在差异”的问题\n- 修复了在云会话中按下 Esc 键有时也会停止后台代理的问题\n- 修复了在启用安全指导插件的组织中，发送给正在运行的子代理的消息被拒绝的问题\n- 修复了某些插件因更新而被关闭的问题（2.1.339 中的回归）\n- 修复了`claude respawn --all`重复执行已运行的 shell 命令，以及更新后在旧版本上保留已完成的后台会话的问题\n- 修复了 Ctrl+C 和 Ctrl+D 在某些提示（例如有关 Chrome 和远程控制的提示）下无反应的问题\n- 修复了托管设置中键入错误的 `maxEffortLevel` 或 `forceLoginMethod` 被忽略且未发出警告的问题\n- 修复了在 Anthropic 的企业管理控制台中管理的组织中，Bedrock、Vertex 和 Foundry 上无法使用 `/logout` 的问题\n- 修复了`~/.claude.json`包含无效值时Claude Code崩溃的问题\n- 修复了当`NODE_OPTIONS`中包含`--inspect`时，Claude Code无法启动的问题\n- 修复了工作流有时因“文件描述符错误”而停止的问题\n- 修复了在非常窄的窗口中显示长文件或笔记本单元格时发生的卡顿问题\n- 修复了正在运行的命令的描述未显示为印地语、泰语和其他一些语言的问题\n- 远程控制：修复了在 Claude 读取消息之前，Claude Code 关闭或重启时消息丢失的问题\n- Windows：修复了本地 Python MCP 服务器的工具在启动其他程序（如 Git）时挂起的问题\n- Windows：修复了在无法访问的网络驱动器上或通过 SSH 停止命令后，命令仍会挂起或继续运行的问题\n- 提高了对超大文件进行小幅编辑时的差异比较速度\n- 改进了云端计划任务：如果 Claude 要求打开网页时无人应答，现在它会改为搜索该网页\n- Windows：改进了内存使用情况，每个会话的内存使用量减少了约四分之一，并提高了钩子在 Bedrock、Vertex 和 Foundry 上的启动速度\n- 已将“接受编辑”模式更改为在每次`mv`之前进行询问；在该模式下，无头、后台和计划运行现在需要一条允许规则，例如`Bash(mv *)`\n- 更改了自动模式，以便在安全检查标记浏览器和模拟器操作（例如 Playwright 点击）时，即使规则允许这些操作，也会阻止来自 MCP 服务器的此类操作\n- 已将 macOS 15 或更高版本上的计算机使用方式更改为在后台运行，以便您可以继续使用 Mac；要恢复原状，请在 `/config` 中更改“Claude 如何使用您允许的应用程序”\n- 已将 Claude Code 改为在团队或企业登录过期时通常停止运行，而不是继续使用已保存的控制台登录信息\n- 更改了远程控制，使其在计算机登录到其他账户时停止，并在桌面应用中更改为在启动时不显示属于其他账户的早期消息\n- 更改了来自第三方应用商店的插件：现在，对插件应用商店条目的多数编辑只有在新版本或重新安装时才会通知您\n- 更改了插件下载行为，当 git 无法应用来自您的 git 模板的地址重写（`insteadOf`）时，下载将失败\n- 更改了项目或插件的技能、命令和代理，如果其文件顶部的 frontmatter 超过 64 KB，则不加载；`/status` 为文件命名\n- 更改了 Esc 键的功能，使其在 Claude 工作时也能取消您要求恢复的工作流\n- 更改了“您应该知道”插件，使其仅在五分之一的情况下询问您为何忽略某条提示\n- Windows：更改了 Bash 命令处理反斜杠的方式，以与 Git Bash 保持一致；请查看有关连续两个反斜杠的命令的技能和说明\n- 自托管 Runner：更改了（破坏性）会话，以便在您的云账单上使用 `managed-settings.json` 中的云提供商和登录命令；在更新之前，请删除其中您不想要的任何内容\n- 自托管 Runner：更改了编排器，使其在退出时删除其写入“--debug-dir”的文件\n- [VSCode] 修复了聊天面板中输入的文本丢失和点击被忽略的问题，以及在您回答提示后键盘快捷键对打开的文件产生作用的问题\n- [VSCode]修复了会话列表显示已删除会话的问题，以及有时无法加载 Web 会话的问题\n- [VSCode]修复了建议任务在默认模式下启动，而不是在其会话所用模式下启动的问题\n- [VSCode] 改进了内存使用情况（主要是在长时间会话中），并修复了打开非常长的会话时短暂卡顿的问题\n- [VSCode] 在 macOS 14 或更高版本上，改进了安装扩展后 Claude Code 首次启动的速度\n- [VSCode] 改进了新外观的启动屏幕：最近的会话现在会显示哪个会话需要您的输入\n- [网页版 Claude Code] 在一些云会话中为更多命令添加了实时输出，以便您在命令运行时跟踪它们\n- [网页版 Claude Code] 修复了在云会话中按下“停止”后，Claude 有时会再次启动的问题\n- [网页版 Claude Code] 修复了草稿拉取请求的计划任务经常不运行的问题，以及一次性任务在运行时未显示在“计划任务”页面上的问题\n- [Claude Code网页版] 修复了长命令的完整输出以及没有代码仓库的会话中的文件通常无法打开的问题\n- [网页版 Claude Code] 修复了云会话和远程控制会话中 `/output-style` 被拒绝的问题\n- [网页版Claude Code] 改进了您已打开的文件：现在，这些文件通常会在Claude编辑时更新，而不仅仅是在编辑完成后更新\n- [Claude Code网页版] 改进了云会话，使一条消息中可以接受更多图像\n- [网页版 Claude Code] 改进了因未连接 GitHub 而无法运行的计划任务：其页面现在通常会显示此信息\n- [网页版 Claude Code] 更改了对空闲云会话的归档操作，通常在后台任务运行时会跳过确认；归档操作可能会停止这些任务\n- [远程控制] 修复了会话在等待您只能在计算机上提供的答案时看似卡住的问题；现在会话会显示此信息（需要 Claude Code v2.1.326 或更高版本）\n- [远程控制] 修复了“在终端中打开”和`/teleport`有时会提供一个打开空会话的命令的问题\n- [远程控制] 修复了 claude.ai/code 显示终端会话的成本为 $0.00，以及隐藏未更改的行且无法显示这些行的问题\n- [Claude 标签] 在 Enterprise 计划中，当 Claude 首次被添加到 Slack 频道或在 Slack 频道中使用时，在合规性 API 中添加了一条记录，并附有 Slack ID。\n- [Claude 标签] 修复了对于大多数新的 Slack 线程，环境的设置脚本会再次运行的问题，因此 Claude 通常可以更快地启动\n- [Claude 标签] 修复了在网络访问受限的环境中，Claude 有时无法使用频道的 GitHub 仓库的问题',
+          'h': '68368515'
         }
       ]
     },
@@ -78,7 +80,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
+      'lastOkAt': '2026-12-10 18:36',
       'entryCount': 500,
       'entries': [
         {
@@ -123,7 +125,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
+      'lastOkAt': '2026-12-10 18:36',
       'entryCount': 104,
       'entries': [
         {
@@ -159,7 +161,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
+      'lastOkAt': '2026-12-10 18:36',
       'entryCount': 47,
       'entries': [
         {
@@ -199,9 +201,25 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
-      'entryCount': 39,
+      'lastOkAt': '2026-12-10 18:36',
+      'entryCount': 40,
       'entries': [
+        {
+          'version': '0.6.8',
+          'title': 'PDF 编辑器',
+          'date': '2026-12-10',
+          'dateRaw': '2026年12月10日',
+          'tags': [
+            'PDF 编辑器',
+            '功能',
+            '提示词优化',
+            '项目与 Issue 引用',
+            '受管 SSH',
+            '优化'
+          ],
+          'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
+          'body': 'PDF 编辑器\n功能\n- PDF 编辑器 ：可在本机编辑 PDF 文字、添加批注、填写表单或签名，也可让智能体生成 PDF 草稿。\n- 提示词优化 ：在设置中开启后，可用当前模型润色草稿。发送前可继续编辑，也可撤销润色。\n- 项目与 Issue 引用 ：在对话中输入 @ ，可搜索并引用有权访问的项目或 Issue。点击引用即可打开。\n- 受管 SSH ：现支持运行 Alpine Linux 等 musl 发行版的 x64 和 ARM64 主机。\n优化\n- Qoder Bot ：可在一条追问中引用多段原文，发送前可逐段预览或移除。\n- SSH 安装与更新 ：自动复用已校验的组件，只传输缺少的文件。安装进度可见，新版本通过连接检查后才会启用。\n- 工作区搜索 ：可在全局搜索中按名称查找本机工作区，并直接在该工作区新建任务。\n- 知识库 ：可固定常用知识库，方便下次打开。固定列表按账号保存。\n修复\n- 修复本机已安装技能较多时，无法从市场安装新技能的问题。\n- 修复 Excel 文件连续保存后仍显示「未保存」的问题。\n- 修复在 Windows 上无法保存部分远端 PPT 草稿的问题。\n- 修复鸿蒙设备启动后才联网时，无法连接其他设备的问题。\n2026年12月8日'
+        },
         {
           'version': '0.6.6',
           'title': '跨设备协作与新版内置浏览器',
@@ -217,22 +235,6 @@ window.CHANGELOG = {
           ],
           'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
           'body': '跨设备协作与新版内置浏览器\n功能\n- 内置浏览器 ：可清理缓存、搜索浏览记录和管理下载。在 macOS 上，还可经授权从受支持的本机浏览器导入网站登录状态。\n- 云端文件预览 ：可在云端任务中以只读方式预览 PDF、DOCX、XLSX 和 PPTX 文件。\n- Qoder Bot 任务授权 ：当 Qoder Bot 请求在本机执行任务时，可直接在对话卡片中允许或拒绝。\n- 远程设备设置 ：经电脑授权后，可从手机调整这台电脑的远控和保持唤醒设置。\n- 智能体私聊与讨论 ：在 「讨论」中，使用同一账号登录另一台设备，即可继续与智能体的私聊。也可让自己设备上的智能体回复未 @ 它的消息。\n优化\n- 侧边导航坞 ：导航坞位于应用内时，导航入口默认在上，用量和头像在下。合并两区后，可拖动调整大小和位置。\n- 扩展 ：扩展管理入口已从「设置」移至「扩展」侧栏。\n- 技能启停 ：本机安装的用户级技能可设为「启用」「仅手动调用」或「禁用」。\n- 项目置顶 ：在「项目」侧栏置顶的协作项目，会同步到同一账号的其他设备。\n- 知识中心 ：刷新知识库后，可从上次读到的位置继续阅读。知识卡片会列出其覆盖的文件路径。\n修复\n- 修复 SSH 会话重连失败时，远端已接收的任务可能意外中断的问题。\n- 修复保存项目时因更改冲突而无法关联本机文件夹的问题。\n- 修复连接 Qoder Bot 云电脑时，部分额度不足提示未显示账单入口的问题。\n- 修复刷新 Word 文档后可能丢失未保存更改的问题。\n- 修复部分情况下无法在远端设备上预览或分享 Sites 站点的问题。\n2026年12月2日'
-        },
-        {
-          'version': '0.6.2',
-          'title': '日常优化',
-          'date': '2026-12-02',
-          'dateRaw': '2026年12月2日',
-          'tags': [
-            '日常优化',
-            '优化',
-            'Forge（Beta）',
-            'QBot',
-            '侧边导航坞',
-            'Remote SSH'
-          ],
-          'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
-          'body': '日常优化\n优化\n- Forge（Beta） ：目标明确、风险较低的任务可直接进入开发并按需验证。遇到需要你决定的问题时，Forge 会通过提问卡片收集答复。\n- QBot ：新建 QBot 的欢迎语和建议问题会跟随界面语言，首次打开时不再显示开场消息的未读分隔线。\n- 侧边导航坞 ：单击分隔线即可打开快捷设置。macOS 窗口内的导航坞支持液态玻璃效果，头像下方的更新下载提示也会随主题配色。\n- Remote SSH ：同一主机上的多个操作可共用一次密码验证，断线重连时也减少重复询问。\n修复\n- 修复部分 SSH 服务器限制连接或通道数时，安装运行组件、操作文件或打开终端失败的问题。\n- 修复受管 SSH 在非 Git 目录中无法发送侧边任务首条消息，以及 Thin SSH 无法选择本机已配置个人模型的问题。\n- 修复 QBot 发送带附件的消息时短暂断线导致发送失败的问题。若仍需重试，正文与附件会保留。\n- 修复本机新任务发送首条消息后终端中断，以及远控任务因工作区不可用而一直未结束的问题。\n- 修复使用 Qoder 内置 Node.js 运行环境的 MCP 服务可能无法启动的问题。\n2026年12月1日'
         }
       ]
     },
@@ -244,7 +246,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
+      'lastOkAt': '2026-12-10 18:36',
       'entryCount': 200,
       'entries': [
         {
@@ -324,7 +326,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
+      'lastOkAt': '2026-12-10 18:36',
       'entryCount': 19,
       'entries': [
         {
@@ -361,7 +363,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
+      'lastOkAt': '2026-12-10 18:36',
       'entryCount': 97,
       'entries': [
         {

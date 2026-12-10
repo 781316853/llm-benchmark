@@ -5,15 +5,15 @@
 //   tools[].items[] 与 multi[] = key(译文缓存键)/text(源文本)/date/version/url;
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
-  'updated': '2026-12-09',
-  'refreshedAt': '2026-12-10 05:29',
+  'updated': '2026-12-10',
+  'refreshedAt': '2026-12-10 18:36',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3487,
-    'afterMerge': 3459,
+    'afterToolDedupe': 3491,
+    'afterMerge': 3463,
     'needsZh': 2292,
-    'translated': 2277,
-    'untranslated': 15
+    'translated': 2292,
+    'untranslated': 0
   },
   'zh': {
     '100a7310-42': '增加在外部应用中打开文件的按钮',
@@ -96,6 +96,7 @@ window.CHANGELOG_MONTHLY = {
     '17e42620-36': '添加超时以防止操作挂起',
     '17fe3f8-119': '在模组自身的$调用中，向next.origin添加了pluginId和isOfficial（如适用）；比较该origin的模组测试正好需要这些新字段',
     '1823ae8c-54': '实验性遥测中新增 userId 和 sessionId 元数据',
+    '182904c-102': '跨服务器主页搜索：桌面主页搜索可在整个服务器中按标题查找会话，而不仅仅是最近的会话',
     '1837b4ea-78': '可使用 codex exec fork 派生会话，并从 TUI 恢复选择器中归档或恢复会话',
     '18479728-52': '应用中新增与删除的文件状态现在计算正确',
     '184fcd78-156': '新增 bashOutputMaxChars 和 taskOutputMaxChars 设置，用于提高 Claude 在输出被保存到文件前以内联方式收到的命令和后台任务输出量，最高 128K 字符',
@@ -444,6 +445,7 @@ window.CHANGELOG_MONTHLY = {
     '39196244-84': '向subagentStatusLine负载添加了agentType ，因此脚本可以区分自定义子 Agent类型',
     '39595df3-98': '新增 experimental.primary_tools 设置，可指定仅主 agent 可用的工具',
     '3967a34e-131': '对所选代码进行评论：现在，在差异和文件查看器中选择代码时，只会选中该代码，以便您可以将其复制，并且所选内容旁边会显示“添加评论”工具栏。',
+    '396ec276-88': '在托管设置中添加了 lockedEffortLevel，以便管理员可以锁定其组织的投入度级别',
     '39953f9c-95': '新增 /plan 的可选描述参数（如 /plan fix the auth bug），进入计划模式并立即开始',
     '39a7364-43': '为桌面应用添加取消共享会话按钮',
     '39aaa04a-33': '侧边栏新增可展开分区',
@@ -494,6 +496,7 @@ window.CHANGELOG_MONTHLY = {
     '3dd7951e-89': '应用服务器客户端可以配置thread/shellCommand超时，包括超过一小时的截止时间',
     '3dde217c-148': '在没有托管设置的计算机上，在您自己的用户设置中添加了对forceLoginMethod: \'gateway\'和forceLoginGatewayUrl的支持，因此/login在Claude应用程序网关上打开',
     '3e00b92c-60': '增加 plansDirectory 设置，可自定义计划文件的存储位置',
+    '3e0d5b1-98': '在 config.toml 中设置 tui.max_conversation_width，以限制宽终端上对话和提示框的宽度。（ ）',
     '3e156697-51': '新增对话框变体菜单并改进子 Agent功能',
     '3e6fccc9-110': '插件目录现合并各仓库的配置，并在报告无效的项目市场时不隐藏有效插件',
     '3e8c980-93': '会话摘要新增文件数量，在新增和删除行数之外显示变更文件数',
@@ -670,6 +673,7 @@ window.CHANGELOG_MONTHLY = {
     '4fe44a44-70': '新增 /plugin list 命令，列出已安装插件，支持 --enabled/--disabled 过滤',
     '4fe4b04a-23': '新增 ocamlformat 支持',
     '4fefc540-123': '新增 sandbox.network.deniedDomains 设置，即使更宽泛的 allowedDomains 通配符原本会允许，也能阻止特定域名',
+    '500e79be-90': '使用 codex exec --cloud 从脚本运行 Cloud 任务，恢复现有的 Cloud 线程，并将结果以 JSON 格式流式传输。( )',
     '501c0f98-104': '在mod的tool.run答案中添加了content和isEnd，以便为工具调用提供Claude文本和图像块，并在其后结束回合。',
     '50246d6c-102': '发现执行器提供的技能并安全读取其关联资源，包括显式选中的技能',
     '502b3d40-141': '[VSCode] 新外观中的工具行已改进：记录的 JSON 列表显示为表格，计划显示其标题，Chrome 中的 Claude 步骤占一行，git diff 将更改的行换行显示',
@@ -775,6 +779,7 @@ window.CHANGELOG_MONTHLY = {
     '5ad34418-45': '添加检查，以处理提供方不存在于模型列表的情况',
     '5ad99b30-132': '[VSCode] 改进了 Bedrock 新外观中的模型菜单：应用程序推理配置文件 ARN 显示为模型系列或短 ID，完整 ARN 显示在工具提示中',
     '5b481934-53': '支持从 .agents/skills 目录读取技能',
+    '5b487d98-116': 'Copilot Auto 等级：Copilot Auto 新增了“高效”、“平衡”和“智能”版本，以及用于 COPILOT_GITHUB_TOKEN 连接的模型加载功能',
     '5b7418a8-29': '模型选择器新增收藏功能',
     '5b82897e-80': '新增 ${CLAUDE_SKILL_DIR} 变量，使技能可在 SKILL.md 内容中引用自身目录',
     '5b850cea-43': '优化整个应用中的错误提示',
@@ -1024,6 +1029,7 @@ window.CHANGELOG_MONTHLY = {
     '77288144-116': '新增了一种通过贵组织身份提供商从 /login、通过 SSH 或在无显示器的 Linux 上完成登录贵组织网关的方式',
     '772947ac-46': '为 InlineTool 和 Task 组件新增 onClick 处理函数',
     '7742554-77': '添加了在插件的语言服务器无法启动时的警告，指明了服务器的名称以及需要检查的内容',
+    '77542ecc-89': '/diff 现在显示整个工作树中已暂存、未暂存和未跟踪的更改，即使来自子目录也是如此。（ 、 ）',
     '77553bb1-35': '为选择提供商对话框增加过渡动画',
     '77558e94-32': '为 copilot 添加适当的变体支持',
     '775aee6c-154': '[VSCode] 新外观下的改进版代理：行中显示代理名称及其任务，代理映射显示每个正在工作的代理的最新步骤并折叠较早的步骤，已完成代理的卡片显示其报告',
@@ -1042,6 +1048,7 @@ window.CHANGELOG_MONTHLY = {
     '784d97e0-54': '降低思考摘要的不透明度，提升可读性',
     '787177b8-42': '为会话标题栏增加 Windows 文件资源管理器图标',
     '78b90322-37': '增加 Vercel AI Gateway 提供商描述',
+    '78d04948-112': '添加了 customHeadersHelper，这是用于将 HTTP 标头添加到模型请求的命令的设置，适用于需要短时效令牌的网关',
     '790fbfc4-39': '为 bash 模式（!）新增文件路径实时自动补全',
     '79285f28-81': '添加了GPT-6 Sol和Luna ，包括Amazon Bedrock支持和旧型号的迁移提示',
     '797b016c-121': '向Claude应用程序网关上游添加了一个可选组列表：只有列出的IdP组中的开发人员也会在故障转移时发送到该上游',
@@ -1098,6 +1105,7 @@ window.CHANGELOG_MONTHLY = {
     '80351418-48': '在会话列表中显示进行中对话的指示',
     '804dd698-84': '处于手动权限模式时在页脚新增灰色徽标，使当前生效模式始终可见',
     '805090b0-80': '[VSCode] 修复了 Cmd/Ctrl+Esc 在欢迎页面、空窗口中或退出登录时无反应的问题',
+    '805f3ecc-74': '代理插件现在可以使用现有的钩子审批流程在 plugin.json 中声明钩子。（ ）',
     '80745bc4-30': '为应用添加西班牙语翻译',
     '80ab100-161': '可从 /hooks 浏览和切换 hooks，可在压缩前后运行，并可添加 PreToolUse 上下文；Codex Apps 认证和符合条件的 MCP elicitations 现通过 TUI/Guardian 流程呈现',
     '80eeca40-59': '在远程控制会话中添加了“查看实时输出”以运行命令',
@@ -1270,6 +1278,7 @@ window.CHANGELOG_MONTHLY = {
     '9006c05f-42': '内置 AI SDK 包以提升性能',
     '901054bc-152': '[Claude Code网页版] 修复了从上传的本地仓库启动的某些云会话在添加另一个仓库后在其外部恢复的问题；现在，它们会在上传的仓库中恢复。',
     '902311bc-24': '为 run 命令增加 --dir 选项',
+    '9040530-142': '在/login中添加了Google登录功能，适用于使用Vertex AI并在Anthropic的企业管理控制台中进行管理的组织；该功能将取代您自己的gcloud凭据',
     '9056bf7d-146': '在对话继续进行之前，在终端中添加了提示，告知对话将在与开始时不同的账号或组织中进行，并提供了退出、更改登录或在副本中继续的选项',
     '9092aed9-76': '为Mantle和Runtime全球/美国航线的Amazon Bedrock模型选择器添加了GPT-6-Astra',
     '90faf1e0-31': '从标题中过滤子会话',
@@ -1305,6 +1314,7 @@ window.CHANGELOG_MONTHLY = {
     '93c93fb4-161': '在终端中添加了空闲压缩：在其一小时的提示缓存过期之前，空闲约54分钟的200K +令牌对话被压缩，因此您的下一封邮件不会重新处理所有内容',
     '93ca0498-20': '重构默认模型',
     '93e0999b-62': '添加重新加载功能，并为 lazy 工具增加重置能力',
+    '93e10c5-52': '在 /status 中查看自定义模型提供商报告的速率限制。（ ）',
     '93eb42f4-41': '文件搜索 API 新增可选 dirs 参数',
     '93f517bc-49': 'TypeScript 语言服务器支持改用 vtsls',
     '93f67548-69': '插件提示中新增 CLI 工具使用检测，在文件模式匹配之外提供额外判断',
@@ -1576,6 +1586,7 @@ window.CHANGELOG_MONTHLY = {
     'affc0b08-45': '为桌面应用添加子 Agent提及支持',
     'b04fd1b4-81': '[VSCode] 在新外观中添加了一行，显示 Claude 仍在编写文件、编辑或命令',
     'b065ad80-133': '在您的claude.ai登录结束时添加了一个警告，并且从蚂蚁身份验证登录登录时继续使用Claude Code ，这会向您的Claude Console组织收取使用费用',
+    'b08530ec-96': '配置 Unicode 键盘快捷键，并在快捷键指南中探索修饰键组合和操作标签。（ 、 ）',
     'b086d48c-117': '使用/copy导航和复制会话记录块，使用Ctrl + Insert复制所选内容，并使用tui.mouse_scroll_speed调整鼠标滚轮滚动',
     'b0a0097c-37': '新增 Clojure 语法高亮支持',
     'b0acd350-37': '调整加载动画，使其不受背景影响',
@@ -1720,6 +1731,7 @@ window.CHANGELOG_MONTHLY = {
     'c0a85e10-22': '增加会话操作测试',
     'c0b43f2b-100': '在客服代表视图中添加了/effort和/fast ，以设置新会话的开始位置；裸/model、/effort或/fast现在会打开一个选择器',
     'c0ca0bac-82': '为模组添加了图片卡片：在终端中，按钮可以同时包含框和图像元素作为一个控件',
+    'c0cf6598-214': '每个远程 MCP 服务器一个连接：远程 MCP 服务器现在在您的所有打开目录中共享一个连接，而不是每个目录打开一个连接，如果打开的目录很多，则连接数量会累积到数百个。在服务器上将 pool 设置为 false 以选择退出',
     'c0d395c8-77': '当MCP服务器在工具调用期间请求更多OAuth范围时，添加了重新身份验证提示',
     'c0ec6182-29': '为应用增加模型设置',
     'c0f47512-121': '在托管设置中新增 pluginTrustMessage，可在安装前显示的插件信任警告后追加组织专属说明',
@@ -2019,6 +2031,7 @@ window.CHANGELOG_MONTHLY = {
     'e16a11ec-187': '默认后台子 Agent：子 Agent现在会立即返回，在后台继续运行，并在闲置时报告。在多个子 Agent同时运行时，您可以继续在父会话中工作。',
     'e1715d6d-63': '添加/claude-api api版本，将Claude API代码移至API版本2026-10-21',
     'e1e74194-45': '支持通过 TaskUpdate 工具删除任务',
+    'e1fbe746-115': '模型选择器遵循其他客户端：当其他客户端更改会话的模型或代理时，撰写器的模型和代理选择器也会更新',
     'e21dac74-104': '向OTel指标、事件和跨度添加了anthropic.plan、anthropic.seat_type、anthropic.provider和anthropic.custom_base_url',
     'e236ed2b-71': '升级至 opentui 0.1.39，支持 ghostty 中 shift/ctrl+return/esc 的自定义 CSI',
     'e237d894-78': '启用 parcel 文件监听并扩展 parcel 忽略规则，改进文件监听效果',
@@ -2035,6 +2048,7 @@ window.CHANGELOG_MONTHLY = {
     'e3459bcb-118': 'App-server 客户端现在可以使用设备码流程启动 ChatGPT 登录，这在浏览器回调登录不可靠或不可用时很有帮助',
     'e34919f0-154': '[Claude Code网页版] 修复了在会话中输入时“启用通知”提示弹出的问题，该问题可能导致您丢失一些内容；现在，该提示会在您暂停输入且消息框为空时才会弹出。',
     'e356c6e4-25': 'read 工具新增 PDF 支持',
+    'e393f82c-99': '添加了以下情况的警告：无法安装贵组织设置的插件，以及 claude -p 无法保存其记录。',
     'e394e34a-137': '在网关运行此版本或更高版本时，为无支出限制的Claude应用程序网关后面的开发人员添加了今天、本周和本月的支出/使用情况',
     'e3a8a4b4-143': '[VSCode] 提高了打开包含非常多轮对话的聊天、包含大量代码块、表格或公式的回复以及在新外观中以深色主题复制长聊天的速度',
     'e3af4309-28': '为会话添加骨架屏加载',
@@ -2083,6 +2097,7 @@ window.CHANGELOG_MONTHLY = {
     'e7c1b55-142': '新增 CLAUDE_CODE_DISABLE_ALTERNATE_SCREEN=1 环境变量，可退出全屏备用屏渲染器，将对话保留在终端原生回滚缓冲区中',
     'e7d34384-58': '在 /install-github-app 更改代码仓库之前添加了确认步骤',
     'e7dd0c40-166': '工作树和Shell模式快捷方式：在macOS上按⌘ ”O” ，在Windows和Linux上按“Ctrl + Alt + O”选择工作树，在“⌘” B或“Ctrl + Alt + B”选择其基本分支。⌘⇧ X或Ctrl + Shift + X现在切换撰写器中的外壳模式',
+    'e7e4b920-117': '更快的桌面标签栏：标题栏标签栏不再对每个标签逐个处理，因此即使打开了多个标签页，窗口仍能保持响应。',
     'e7f77b18-107': '新增 attribution.sessionUrl 设置，在 web 和远程控制会话中省略提交与 PR 里的 claude.ai 会话链接',
     'e83d0afc-102': 'codex doctor 现在为支持场景报告更丰富的环境、Git、终端、app-server 和线程清单诊断信息',
     'e8485e60-137': '添加了availableModelsMatch托管设置：使用“exact” ， availableModels条目仅允许其命名的模型版本，因此新版本将保持阻止状态，直到列出',
@@ -2298,7 +2313,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 289,
+      'count': 293,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -4061,6 +4076,34 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
           'items': [
             {
+              'key': '4d610260-43',
+              'text': '项目与 Issue 引用 ：在对话中输入 @ ，可搜索并引用有权访问的项目或 Issue。点击引用即可打开',
+              'date': '2026-12-10',
+              'version': '0.6.8',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': '7910f1e4-41',
+              'text': 'PDF 编辑器 ：可在本机编辑 PDF 文字、添加批注、填写表单或签名，也可让智能体生成 PDF 草稿',
+              'date': '2026-12-10',
+              'version': '0.6.8',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': '8950aba-41',
+              'text': '受管 SSH ：现支持运行 Alpine Linux 等 musl 发行版的 x64 和 ARM64 主机',
+              'date': '2026-12-10',
+              'version': '0.6.8',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': 'da7ffa3c-36',
+              'text': '提示词优化 ：在设置中开启后，可用当前模型润色草稿。发送前可继续编辑，也可撤销润色',
+              'date': '2026-12-10',
+              'version': '0.6.8',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
               'key': '175eb288-32',
               'text': '远程设备设置 ：经电脑授权后，可从手机调整这台电脑的远控和保持唤醒设置',
               'date': '2026-12-08',
@@ -4131,7 +4174,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
             }
           ],
-          'count': 10
+          'count': 14
         },
         {
           'id': 'zcode',

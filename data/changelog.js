@@ -7,8 +7,8 @@
 //   h=英文原文哈希(仅已翻译条目携带):title/body 为中文译文,原文见 url 指向的源站页面
 // 同目录 changelog-monthly.js 由本模块派生:按月份汇总各工具的新增功能(单工具跨版本去重、同月跨工具合并)
 window.CHANGELOG = {
-  'updated': '2026-12-09',
-  'refreshedAt': '2026-12-10 05:29',
+  'updated': '2026-12-10',
+  'refreshedAt': '2026-12-10 18:36',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -20,8 +20,18 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
+      'lastOkAt': '2026-12-10 18:36',
       'entries': [
+        {
+          'version': '0.177.0-alpha.2.1',
+          'title': '0.177.0-alpha.2.1',
+          'date': '2026-12-10',
+          'dateRaw': '2026-12-10T05:34:54Z',
+          'tags': [],
+          'url': 'https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1',
+          'body': '版本 0.177.0-alpha.2.1',
+          'h': 'f38813f0'
+        },
         {
           'version': '0.176.0-alpha.10.1',
           'title': '0.176.0-alpha.10.1',
@@ -29,7 +39,8 @@ window.CHANGELOG = {
           'dateRaw': '2026-12-09T20:35:46Z',
           'tags': [],
           'url': 'https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10.1',
-          'body': 'Release 0.176.0-alpha.10.1'
+          'body': '版本 0.176.0-alpha.10.1',
+          'h': '8c5893e0'
         },
         {
           'version': '0.175.0',
@@ -1549,7 +1560,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
+      'lastOkAt': '2026-12-10 18:36',
       'entries': [
         {
           'version': '2.1.341',
@@ -1567,7 +1578,8 @@ window.CHANGELOG = {
           'dateRaw': '2026-12-08T22:05:51Z',
           'tags': [],
           'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.340',
-          'body': '## What\'s changed\n\n- Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization\n- Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic\'s Enterprise Admin Console; it\'s used instead of your own gcloud credentials\n- Added warnings when a plugin that your organization set up can\'t be installed, and when `claude -p` can\'t save its transcript\n- Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn\'t loaded your organization\'s settings\n- Gateway: Added sign-ins, and each request\'s IP address and user agent, to the audit events\n- Gateway: Added startup warnings for four settings that Claude Desktop stops accepting on December 17, 2026, such as `chatTabEnabled`\n- Fixed Claude Code crashing in Intel (x64) Linux containers on Macs with Apple silicon\n- Fixed messages sometimes missing from a resumed conversation after Claude Code was killed in the middle of a response\n- Fixed Claude Code hanging when git doesn\'t respond, such as when you quit, resume a session or use a worktree\n- Fixed pasted text being lost when you paste twice in quick succession, and some garbled non-English characters\n- Fixed a message you type at startup being taken as your answer to the question about Remote Control\n- Fixed computer use not being available after you sign in until you restart Claude Code\n- Fixed Code Mode sometimes closing questions and permission prompts before you could answer, and holding back your messages while a background agent was busy\n- Fixed Code Mode stopping when it took over 20 seconds to read or edit a file; it now waits up to 5 minutes\n- Fixed long waits with nothing on screen after an API error when telemetry is turned off\n- Fixed auto mode refusing many actions that one of your hooks had changed\n- Fixed MCP tools staying unavailable after a slow reply from a remote server, calls hanging after a bad reply, and results with many images being cut short\n- Fixed HTTP hooks at `localhost` being refused on some computers, and SessionStart hooks\' output not reaching Claude after you edit an earlier message in the desktop app\n- Fixed artifacts that couldn\'t be published after `/clear`, a rewind or a fork, couldn\'t be opened after switching accounts, or were wrongly reported as missing\n- Fixed `pkill` and `kill` commands that Claude runs sometimes crashing the desktop app or ending their own session\n- Fixed Claude being told, in side chats and forks in the desktop app, that running background commands had stopped\n- Fixed `/goal clear` doing nothing in the desktop app while Claude is working\n- Fixed a `grep` or `diff` that was killed being reported as \'No matches found\' or \'Files differ\'\n- Fixed pressing Esc in a cloud session sometimes stopping background agents too\n- Fixed messages to a running subagent being refused in organizations that turn on the security-guidance plugin\n- Fixed some plugins being turned off by an update (regression in 2.1.339)\n- Fixed `claude respawn --all` repeating shell commands that had already run, and leaving finished background sessions on the old version after an update\n- Fixed Ctrl+C and Ctrl+D doing nothing at some prompts, such as the ones about Chrome and Remote Control\n- Fixed a mistyped `maxEffortLevel` or `forceLoginMethod` in managed settings being ignored without a warning\n- Fixed `/logout` not being available on Bedrock, Vertex and Foundry in organizations managed in Anthropic\'s Enterprise Admin Console\n- Fixed Claude Code crashing when `~/.claude.json` contains an invalid value\n- Fixed Claude Code not starting when `NODE_OPTIONS` has `--inspect` in it\n- Fixed workflows sometimes stopping with a \'bad file descriptor\' error\n- Fixed a freeze when a long file or notebook cell is shown in a very narrow window\n- Fixed descriptions of running commands not showing in Hindi, Thai and some other languages\n- Remote Control: Fixed messages being lost when Claude Code closed or restarted before Claude had read them\n- Windows: Fixed tools of local Python MCP servers hanging when they start another program, such as Git\n- Windows: Fixed commands that hang or keep running after you stop them, on an unreachable network drive or over SSH\n- Improved the speed of diffs for small edits in very large files\n- Improved cloud scheduled tasks: if nobody answers when Claude asks to open a web page, it now searches for the page instead\n- Windows: Improved memory use, by about a quarter for each session, and how quickly hooks start on Bedrock, Vertex and Foundry\n- Changed accept edits mode to ask before every `mv`; headless, background and scheduled runs in that mode now need an allow rule such as `Bash(mv *)`\n- Changed auto mode to block browser and simulator actions from MCP servers, such as Playwright clicks, when its safety check flags them, even if a rule allows them\n- Changed computer use on macOS 15 or later to work in the background, so you can keep using your Mac; to go back, change \'How Claude uses the apps you allow\' in `/config`\n- Changed Claude Code to usually stop when a Team or Enterprise login expires, instead of continuing on a saved Console sign-in\n- Changed Remote Control to stop when the computer signs in to a different account, and in the desktop app to start without earlier messages that belong to another account\n- Changed plugins from third-party marketplaces: most edits to a plugin\'s marketplace listing now reach you only with a new version or a reinstall\n- Changed plugin downloads to fail when git can\'t apply an address rewrite (`insteadOf`) from your git template\n- Changed skills, commands, and agents from a project or plugin to not load if the frontmatter at the top of their file is over 64 KB; `/status` names the file\n- Changed Esc to also cancel a workflow that you asked to resume while Claude was working\n- Changed the \'You should know\' plugin to ask why you dismissed a note only about one time in five\n- Windows: Changed how Bash commands treat backslashes, to match Git Bash; check skills and instructions for commands with two backslashes in a row\n- Self-hosted runner: Changed (breaking) sessions to use the cloud provider and sign-in command in `managed-settings.json`, on your cloud bill; before you update, delete any there that you don\'t want\n- Self-hosted runner: Changed the orchestrator to delete the files it wrote to `--debug-dir` when it exits\n- [VSCode] Fixed typed text being lost and clicks being ignored in the chat panel, and keyboard shortcuts acting on the open file after you answer a prompt\n- [VSCode] Fixed the session list showing deleted sessions, and sometimes failing to load Web sessions\n- [VSCode] Fixed suggested tasks starting in your default mode instead of the one their session uses\n- [VSCode] Improved memory use, mostly in long sessions, and fixed a short freeze when a very long session opens\n- [VSCode] Improved how quickly Claude Code first starts after you install the extension, on macOS 14 or later\n- [VSCode] Improved the start screen in the new look: recent sessions now show which one needs your input\n- [Claude Code on the web] Added live output for more commands in some cloud sessions, so you can follow them while they run\n- [Claude Code on the web] Fixed Claude sometimes starting again just after you press Stop in a cloud session\n- [Claude Code on the web] Fixed scheduled tasks for draft pull requests often not running, and one-time tasks missing from the Scheduled tasks page while they run\n- [Claude Code on the web] Fixed the full output of long commands, and files in sessions without a repository, often not opening\n- [Claude Code on the web] Fixed `/output-style` being refused in cloud and Remote Control sessions\n- [Claude Code on the web] Improved files you have open: they now usually update while Claude edits them, not only when it finishes\n- [Claude Code on the web] Improved cloud sessions to accept more images in one message\n- [Claude Code on the web] Improved scheduled tasks that can\'t run because GitHub isn\'t connected: their page now usually says so\n- [Claude Code on the web] Changed archiving an idle cloud session to usually skip the confirmation when background tasks are running; archiving can stop them\n- [Remote Control] Fixed sessions seeming stuck while they wait for an answer that you can only give on your computer; they now say so (requires Claude Code v2.1.326 or later)\n- [Remote Control] Fixed Open in Terminal and `/teleport` sometimes giving you a command that opens an empty session\n- [Remote Control] Fixed claude.ai/code showing a cost of $0.00 for terminal sessions, and hiding unchanged lines with no way to show them\n- [Claude Tag] Added a record in the Compliance API, on Enterprise plans and with Slack IDs, when Claude is first added to or used in a Slack channel\n- [Claude Tag] Fixed an environment\'s setup script running again for most new Slack threads, so Claude can often start sooner\n- [Claude Tag] Fixed Claude sometimes being unable to use a channel\'s GitHub repositories when the environment has limited network access'
+          'body': '## 有哪些变化\n\n- 在托管设置中添加了`lockedEffortLevel` ，以便管理员可以锁定其组织的努力级别\n- 为使用 Vertex AI 且在 Anthropic 的企业管理控制台中进行管理的组织在 `/login` 中添加了 Google 登录功能；该功能将取代您自己的 gcloud 凭据\n- 新增了以下情况的警告：当您所在组织设置的插件无法安装时，以及当`claude -p`无法保存其记录时。\n- Gateway：新增了`managed.require_loaded_settings`，用于拒绝来自其 Claude Code 未加载您组织设置的用户的请求\n- Gateway：将登录以及每个请求的IP地址和用户代理添加到审计事件中\n- Gateway：为 Claude Desktop 于 2026 年 12 月 17 日停止接受的四项设置（例如 `chatTabEnabled`）添加了启动警告\n- 修复了 Claude Code 在搭载 Apple 芯片的 Mac 上运行 Intel (x64) Linux 容器时崩溃的问题\n- 修复了在 Claude Code在回复过程中被终止后，恢复的对话中有时会缺少消息的问题\n- 修复了当 git 不响应时（例如当您退出、恢复会话或使用工作树时）Claude Code 挂起的问题\n- 修复了在短时间内连续粘贴两次时粘贴的文本丢失以及某些非英文字符乱码的问题\n- 修复了您在启动时输入的消息被视为您对有关远程控制的问题的回答的问题\n- 修复了登录后无法使用计算机，直到重新启动 Claude Code 才可使用的问题\n- 修复了代码模式有时会在您回答之前关闭问题和权限提示，并在后台代理忙碌时阻止您发送消息的问题\n- 修复了代码模式在读取或编辑文件超过 20 秒时停止的问题；现在最多等待 5 分钟\n- 修复了在遥测功能关闭时，发生 API 错误后屏幕上长时间无显示的问题\n- 修复了自动模式拒绝您的某个钩子已更改的许多操作的问题\n- 修复了以下问题：远程服务器回复缓慢后 MCP 工具仍不可用；收到错误回复后调用被挂起；结果中许多图像被截断\n- 修复了在某些计算机上`localhost`的HTTP钩子被拒绝的问题，以及在桌面应用中编辑较早的消息后，SessionStart钩子的输出无法送达Claude的问题\n- 修复了以下问题：在执行`/clear`、回溯或分叉后无法发布工件；在切换账户后无法打开工件；或错误地将工件报告为缺失。\n- 修复了 Claude 运行的 `pkill` 和 `kill` 命令有时会导致桌面应用崩溃或结束其自身会话的问题\n- 修复了在桌面应用的侧边聊天和分支中，Claude被告知后台命令已停止运行的问题\n- 修复了在 Claude 工作时，桌面应用中的`/goal clear`命令无任何作用的问题\n- 修复了被终止的`grep`或`diff`被报告为“未找到匹配项”或“文件存在差异”的问题\n- 修复了在云会话中按下 Esc 键有时也会停止后台代理的问题\n- 修复了在启用安全指导插件的组织中，发送给正在运行的子代理的消息被拒绝的问题\n- 修复了某些插件因更新而被关闭的问题（2.1.339 中的回归）\n- 修复了`claude respawn --all`重复执行已运行的 shell 命令，以及更新后在旧版本上保留已完成的后台会话的问题\n- 修复了 Ctrl+C 和 Ctrl+D 在某些提示（例如有关 Chrome 和远程控制的提示）下无反应的问题\n- 修复了托管设置中键入错误的 `maxEffortLevel` 或 `forceLoginMethod` 被忽略且未发出警告的问题\n- 修复了在 Anthropic 的企业管理控制台中管理的组织中，Bedrock、Vertex 和 Foundry 上无法使用 `/logout` 的问题\n- 修复了`~/.claude.json`包含无效值时Claude Code崩溃的问题\n- 修复了当`NODE_OPTIONS`中包含`--inspect`时，Claude Code无法启动的问题\n- 修复了工作流有时因“文件描述符错误”而停止的问题\n- 修复了在非常窄的窗口中显示长文件或笔记本单元格时发生的卡顿问题\n- 修复了正在运行的命令的描述未显示为印地语、泰语和其他一些语言的问题\n- 远程控制：修复了在 Claude 读取消息之前，Claude Code 关闭或重启时消息丢失的问题\n- Windows：修复了本地 Python MCP 服务器的工具在启动其他程序（如 Git）时挂起的问题\n- Windows：修复了在无法访问的网络驱动器上或通过 SSH 停止命令后，命令仍会挂起或继续运行的问题\n- 提高了对超大文件进行小幅编辑时的差异比较速度\n- 改进了云端计划任务：如果 Claude 要求打开网页时无人应答，现在它会改为搜索该网页\n- Windows：改进了内存使用情况，每个会话的内存使用量减少了约四分之一，并提高了钩子在 Bedrock、Vertex 和 Foundry 上的启动速度\n- 已将“接受编辑”模式更改为在每次`mv`之前进行询问；在该模式下，无头、后台和计划运行现在需要一条允许规则，例如`Bash(mv *)`\n- 更改了自动模式，以便在安全检查标记浏览器和模拟器操作（例如 Playwright 点击）时，即使规则允许这些操作，也会阻止来自 MCP 服务器的此类操作\n- 已将 macOS 15 或更高版本上的计算机使用方式更改为在后台运行，以便您可以继续使用 Mac；要恢复原状，请在 `/config` 中更改“Claude 如何使用您允许的应用程序”\n- 已将 Claude Code 改为在团队或企业登录过期时通常停止运行，而不是继续使用已保存的控制台登录信息\n- 更改了远程控制，使其在计算机登录到其他账户时停止，并在桌面应用中更改为在启动时不显示属于其他账户的早期消息\n- 更改了来自第三方应用商店的插件：现在，对插件应用商店条目的多数编辑只有在新版本或重新安装时才会通知您\n- 更改了插件下载行为，当 git 无法应用来自您的 git 模板的地址重写（`insteadOf`）时，下载将失败\n- 更改了项目或插件的技能、命令和代理，如果其文件顶部的 frontmatter 超过 64 KB，则不加载；`/status` 为文件命名\n- 更改了 Esc 键的功能，使其在 Claude 工作时也能取消您要求恢复的工作流\n- 更改了“您应该知道”插件，使其仅在五分之一的情况下询问您为何忽略某条提示\n- Windows：更改了 Bash 命令处理反斜杠的方式，以与 Git Bash 保持一致；请查看有关连续两个反斜杠的命令的技能和说明\n- 自托管 Runner：更改了（破坏性）会话，以便在您的云账单上使用 `managed-settings.json` 中的云提供商和登录命令；在更新之前，请删除其中您不想要的任何内容\n- 自托管 Runner：更改了编排器，使其在退出时删除其写入“--debug-dir”的文件\n- [VSCode] 修复了聊天面板中输入的文本丢失和点击被忽略的问题，以及在您回答提示后键盘快捷键对打开的文件产生作用的问题\n- [VSCode]修复了会话列表显示已删除会话的问题，以及有时无法加载 Web 会话的问题\n- [VSCode]修复了建议任务在默认模式下启动，而不是在其会话所用模式下启动的问题\n- [VSCode] 改进了内存使用情况（主要是在长时间会话中），并修复了打开非常长的会话时短暂卡顿的问题\n- [VSCode] 在 macOS 14 或更高版本上，改进了安装扩展后 Claude Code 首次启动的速度\n- [VSCode] 改进了新外观的启动屏幕：最近的会话现在会显示哪个会话需要您的输入\n- [网页版 Claude Code] 在一些云会话中为更多命令添加了实时输出，以便您在命令运行时跟踪它们\n- [网页版 Claude Code] 修复了在云会话中按下“停止”后，Claude 有时会再次启动的问题\n- [网页版 Claude Code] 修复了草稿拉取请求的计划任务经常不运行的问题，以及一次性任务在运行时未显示在“计划任务”页面上的问题\n- [Claude Code网页版] 修复了长命令的完整输出以及没有代码仓库的会话中的文件通常无法打开的问题\n- [网页版 Claude Code] 修复了云会话和远程控制会话中 `/output-style` 被拒绝的问题\n- [网页版Claude Code] 改进了您已打开的文件：现在，这些文件通常会在Claude编辑时更新，而不仅仅是在编辑完成后更新\n- [Claude Code网页版] 改进了云会话，使一条消息中可以接受更多图像\n- [网页版 Claude Code] 改进了因未连接 GitHub 而无法运行的计划任务：其页面现在通常会显示此信息\n- [网页版 Claude Code] 更改了对空闲云会话的归档操作，通常在后台任务运行时会跳过确认；归档操作可能会停止这些任务\n- [远程控制] 修复了会话在等待您只能在计算机上提供的答案时看似卡住的问题；现在会话会显示此信息（需要 Claude Code v2.1.326 或更高版本）\n- [远程控制] 修复了“在终端中打开”和`/teleport`有时会提供一个打开空会话的命令的问题\n- [远程控制] 修复了 claude.ai/code 显示终端会话的成本为 $0.00，以及隐藏未更改的行且无法显示这些行的问题\n- [Claude 标签] 在 Enterprise 计划中，当 Claude 首次被添加到 Slack 频道或在 Slack 频道中使用时，在合规性 API 中添加了一条记录，并附有 Slack ID。\n- [Claude 标签] 修复了对于大多数新的 Slack 线程，环境的设置脚本会再次运行的问题，因此 Claude 通常可以更快地启动\n- [Claude 标签] 修复了在网络访问受限的环境中，Claude 有时无法使用频道的 GitHub 仓库的问题',
+          'h': '68368515'
         },
         {
           'version': '2.1.339',
@@ -4072,7 +4084,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
+      'lastOkAt': '2026-12-10 18:36',
       'entries': [
         {
           'version': '2.5.1',
@@ -9682,7 +9694,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
+      'lastOkAt': '2026-12-10 18:36',
       'entries': [
         {
           'version': '2.9.1',
@@ -11005,7 +11017,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
+      'lastOkAt': '2026-12-10 18:36',
       'entries': [
         {
           'version': '0.2.3-alpha.4',
@@ -11714,8 +11726,24 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
+      'lastOkAt': '2026-12-10 18:36',
       'entries': [
+        {
+          'version': '0.6.8',
+          'title': 'PDF 编辑器',
+          'date': '2026-12-10',
+          'dateRaw': '2026年12月10日',
+          'tags': [
+            'PDF 编辑器',
+            '功能',
+            '提示词优化',
+            '项目与 Issue 引用',
+            '受管 SSH',
+            '优化'
+          ],
+          'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
+          'body': 'PDF 编辑器\n功能\n- PDF 编辑器 ：可在本机编辑 PDF 文字、添加批注、填写表单或签名，也可让智能体生成 PDF 草稿。\n- 提示词优化 ：在设置中开启后，可用当前模型润色草稿。发送前可继续编辑，也可撤销润色。\n- 项目与 Issue 引用 ：在对话中输入 @ ，可搜索并引用有权访问的项目或 Issue。点击引用即可打开。\n- 受管 SSH ：现支持运行 Alpine Linux 等 musl 发行版的 x64 和 ARM64 主机。\n优化\n- Qoder Bot ：可在一条追问中引用多段原文，发送前可逐段预览或移除。\n- SSH 安装与更新 ：自动复用已校验的组件，只传输缺少的文件。安装进度可见，新版本通过连接检查后才会启用。\n- 工作区搜索 ：可在全局搜索中按名称查找本机工作区，并直接在该工作区新建任务。\n- 知识库 ：可固定常用知识库，方便下次打开。固定列表按账号保存。\n修复\n- 修复本机已安装技能较多时，无法从市场安装新技能的问题。\n- 修复 Excel 文件连续保存后仍显示「未保存」的问题。\n- 修复在 Windows 上无法保存部分远端 PPT 草稿的问题。\n- 修复鸿蒙设备启动后才联网时，无法连接其他设备的问题。\n2026年12月8日'
+        },
         {
           'version': '0.6.6',
           'title': '跨设备协作与新版内置浏览器',
@@ -12278,7 +12306,7 @@ window.CHANGELOG = {
             '核心能力'
           ],
           'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
-          'body': '你好，世界！\n全新 Qoder，今天正式发布。Qoder 是一个面向所有人、以编程智能体为核心引擎的智能体平台，从想法到实现，轻松搞定。 自 2025 年 8 月 Qoder IDE 首发以来，Qoder 全球用户已超 600 万，服务超 10 万家企业。过去一年，我们看到越来越清晰的趋势： Coding 正在成为数字世界的通用能力。用软件解决问题的人，不再只是开发者，已经扩展到每一个想把想法变成现实的人。与此同时，人与智能体协作的方式也在改变：工作的对象从代码工程变为智能体任务，工作的姿势从亲手生产变为委派与验收。 人们需要的，是一个常驻自己机器、以任务为中心，并且可观察、可干预的操作界面。全新 Qoder，就是我们给出的答案。 核心能力\n- SOTA 模型与多模型策略 ：内置全球顶尖模型，不绑定单一模型。你可以按任务自主选择，也可以交给 Auto 智能调度引擎，在效果、速度和成本之间自动匹配更合适的模型。\n- Harness，把“想得到”变成“做得到” ：Qoder 的 Harness 支持规划、执行、验证与纠错的持续循环。面对长任务和复杂任务，它能记住上下文、根据真实结果调整策略，必要时重试或回滚，并通过分级权限与工具白名单守住安全边界。\n- 在真实任务环境里，把事情做完 ：智能体的工作环境不局限于对话框和代码工程。通过 Browser Use 和 Computer Use 能力，Qoder 可以像你一样操作网页与桌面应用，让智能体在真实环境里把事情做完。\n- 生态扩展与连接器，把智能体的触角伸远 ：原生集成 30+ 插件、20,000+ 技能与 20+ 连接器，把工作台接进你真实的工作环境：代码托管、文档与数据源、协作沟通工具，以及数据库、内部 API、工单与监控这些真正跑着业务的系统，端到端把事情办成。\n- 主动式，从“你驱动它”到“它提醒你” ：没人处理的报错、缺少测试的改动、前后不一致的逻辑，Qoder 会主动带到你面前，由你决定做不做。你依然是做决定的人，但不必再是想起一切的人。\n这只是开始。 我们的方向很清楚：让人必须介入的次数越来越少，同时让结果越来越可信。当 Coding 成为数字世界的通用能力，拥有一个 Coding Agent，就等于拥有把想法变成现实的能力。 我们希望这个能力，属于每一个人。\nQoder CN 更新日志 home page\n简体中文\nQoder CN\n- 更新日志'
+          'body': '你好，世界！\n全新 Qoder，今天正式发布。Qoder 是一个面向所有人、以编程智能体为核心引擎的智能体平台，从想法到实现，轻松搞定。 自 2025 年 8 月 Qoder IDE 首发以来，Qoder 全球用户已超 600 万，服务超 10 万家企业。过去一年，我们看到越来越清晰的趋势： Coding 正在成为数字世界的通用能力。用软件解决问题的人，不再只是开发者，已经扩展到每一个想把想法变成现实的人。与此同时，人与智能体协作的方式也在改变：工作的对象从代码工程变为智能体任务，工作的姿势从亲手生产变为委派与验收。 人们需要的，是一个常驻自己机器、以任务为中心，并且可观察、可干预的操作界面。全新 Qoder，就是我们给出的答案。 核心能力\n- SOTA 模型与多模型策略 ：内置全球顶尖模型，不绑定单一模型。你可以按任务自主选择，也可以交给 Auto 智能调度引擎，在效果、速度和成本之间自动匹配更合适的模型。\n- Harness，把“想得到”变成“做得到” ：Qoder 的 Harness 支持规划、执行、验证与纠错的持续循环。面对长任务和复杂任务，它能记住上下文、根据真实结果调整策略，必要时重试或回滚，并通过分级权限与工具白名单守住安全边界。\n- 在真实任务环境里，把事情做完 ：智能体的工作环境不局限于对话框和代码工程。通过 Browser Use 和 Computer Use 能力，Qoder 可以像你一样操作网页与桌面应用，让智能体在真实环境里把事情做完。\n- 生态扩展与连接器，把智能体的触角伸远 ：原生集成 30+ 插件、20,000+ 技能与 20+ 连接器，把工作台接进你真实的工作环境：代码托管、文档与数据源、协作沟通工具，以及数据库、内部 API、工单与监控这些真正跑着业务的系统，端到端把事情办成。\n- 主动式，从“你驱动它”到“它提醒你” ：没人处理的报错、缺少测试的改动、前后不一致的逻辑，Qoder 会主动带到你面前，由你决定做不做。你依然是做决定的人，但不必再是想起一切的人。\n这只是开始。 我们的方向很清楚：让人必须介入的次数越来越少，同时让结果越来越可信。当 Coding 成为数字世界的通用能力，拥有一个 Coding Agent，就等于拥有把想法变成现实的能力。 我们希望这个能力，属于每一个人。\nQoder CN 更新日志 home page\n简体中文\nQoder CN\n- 更新日志\nself.__next_f.push([1,\'6b:[\\\'$\\\',\\\'$L1c\\\',null,{\\\'id\\\':\\\'2026年08月27日-2\\\',\\\'label\\\':\\\'2026年08月27日\\\',\\\'description\\\':\\\'Qoder 0.1.0\\\',\\\'tags\\\':\\\'$undefined\\\',\\\'isVisible\\\':true,\\\'children\\\':[[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'hello-world\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h3\\\',null,{\\\'children\\\':\\\'你好，世界！\\\'}],[\\\'$\\\',\\\'span\\\',null,{\\\'data-as\\\':\\\'p\\\',\\\'children\\\':\\\'全新 Qoder，今天正式发布。Qoder 是一个面向所有人、以编程智能体为核心引擎的智能体平台，从想法到实现，轻松搞定。\\\'}],[\\\'$\\\',\\\'span\\\',null,{\\\'data-as\\\':\\\'p\\\',\\\'children\\\':\\\'自 2025 年 8 月 Qoder IDE 首发以来，Qoder 全球用户已超 600 万，服务超 10 万家企业。过去一年，我们看到越来越清晰的趋势：\\\'}],[\\\'$\\\',\\\'span\\\',null,{\\\'data-as\\\':\\\'p\\\',\\\'children\\\':\\\'Coding 正在成为数字世界的通用能力。用软件解决问题的人，不再只是开发者，已经扩展到每一个想把想法变成现实的人。与此同时，人与智能体协作的方式也在改变：工作的对象从代码工程变为智能体任务，工作的姿势从亲手生产变为委派与验收。\\\'}],[\\\'$\\\',\\\'span\\\',null,{\\\'data-as\\\':\\\'p\\\',\\\'children\\\':\\\'人们需要的，是一个常驻自己机器、以任务为中心，并且可观察、可干预的操作界面。全新 Qoder，就是我们给出的答案。\\\'}],[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'whats-new\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h3\\\',null,{\\\'children\\\':\\\'核心能力\\\'}],[\\\'$\\\',\\\'ul\\\',null,{\\\'children\\\':[\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':[[\\\'$\\\',\\\'strong\\\',null,{\\\'children\\\':\\\'SOTA 模型与多模型策略\\\'}],\\\'：内置全球顶尖模型，不绑定单一模型。你可以按任务自主选择，也可以交给 Auto 智能调度引擎，在效果、速度和成本之间自动匹配更合适的模型。\\\']}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':[[\\\'$\\\',\\\'strong\\\',null,{\\\'children\\\':\\\'Harness，把“想得到”变成“做得到”\\\'}],\\\'：Qoder 的 Harness 支持规划、执行、验证与纠错的持续循环。面对长任务和复杂任务，它能记住上下文、根据真实结果调整策略，必要时重试或回滚，并通过分级权限与工具白名单守住安全边界。\\\']}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':[[\\\'$\\\',\\\'strong\\\',null,{\\\'children\\\':\\\'在真实任务环境里，把事情做完\\\'}],\\\'：智能体的工作环境不局限于对话框和代码工程。通过 Browser Use 和 Computer Use 能力，Qoder 可以像你一样操作网页与桌面应用，让智能体在真实环境里把事情做完。\\\']}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':[[\\\'$\\\',\\\'strong\\\',null,{\\\'children\\\':\\\'生态扩展与连接器，把智能体的触角伸远\\\'}],\\\'：原生集成 30+ 插件、20,000+ 技能与 20+ 连接器，把工作台接进你真实的工作环境：代码托管、文档与数据源、协作沟通工具，以及数据库、内部 API、工单与监控这些真正跑着业务的系统，端到端把事情办成。\\\']}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':[[\\\'$\\\',\\\'strong\\\',null,{\\\'children\\\':\\\'主动式，从“你驱动它”到“它提醒你”\\\'}],\\\'：没人处理的报错、缺少测试的改动、前后不一致的逻辑，Qoder 会主动带到你面前，由你决定做不做。你依然是做决定的人，但不必再是想起一切的人。\\\']}],\\\'\\\\n\\\']}],[\\\'$\\\',\\\'span\\\',null,{\\\'data-as\\\':\\\'p\\\',\\\'children\\\':\\\'这'
         }
       ]
     },
@@ -12290,7 +12318,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
+      'lastOkAt': '2026-12-10 18:36',
       'entries': [
         {
           'version': '3.4.21',
@@ -14698,7 +14726,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
+      'lastOkAt': '2026-12-10 18:36',
       'entries': [
         {
           'version': '4.2.0',
@@ -14937,7 +14965,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-10 05:29',
+      'lastOkAt': '2026-12-10 18:36',
       'entries': [
         {
           'version': '5.13.0',

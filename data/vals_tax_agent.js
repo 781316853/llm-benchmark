@@ -9,15 +9,15 @@ window.VALSTAXAGENT = {
   'officialUrl': 'https://www.vals.ai/benchmarks/tax_agent_bench',
   'version': '1',
   'updated': '2026-12-08',
-  'refreshedAt': '2026-12-10 05:29',
+  'refreshedAt': '2026-12-10 18:36',
   'stats': {
     'models': 95
   },
   'desc': 'Tax Agent Bench(Vals AI):研究级美国企业税务问题的 Agent 实测,准确率(%)越高越好。',
   'models': [
     {
-      'id': 'google/cobalt-c-high-1p00',
-      'model': 'Cobalt C High 1p00',
+      'id': 'google/gemini-4-neon',
+      'model': 'Gemini 4 Neon',
       'accuracy': 54.89,
       'costPerTest': 4.947756,
       'latencyS': 1389.928,
@@ -64,8 +64,8 @@ window.VALSTAXAGENT = {
       'src': 'official'
     },
     {
-      'id': 'alibaba/qwen3.8-max-internal',
-      'model': 'Qwen3.8 Max Internal',
+      'id': 'alibaba/qwen3.8-max-0902',
+      'model': 'Qwen3.8 Max 0902',
       'accuracy': 49.66,
       'costPerTest': 4.068548,
       'latencyS': 5231.239,
@@ -292,8 +292,8 @@ window.VALSTAXAGENT = {
       'src': 'official'
     },
     {
-      'id': 'meta/ember_1_1',
-      'model': 'Ember 1 1',
+      'id': 'meta/muse-ember-1-1',
+      'model': 'Muse Ember 1 1',
       'accuracy': 34.13,
       'costPerTest': 0.025183,
       'latencyS': 199.98,
@@ -784,8 +784,8 @@ window.VALSTAXAGENT = {
       'src': 'official'
     },
     {
-      'id': 'ant/ling-3.0-flash-af-rc3',
-      'model': 'Ling 3.0 Flash Af Rc3',
+      'id': 'ant/ling-3.0-flash-fin',
+      'model': 'Ling 3.0 Flash Fin',
       'accuracy': 20.6,
       'costPerTest': 0.025079,
       'latencyS': 333.833,
@@ -904,8 +904,8 @@ window.VALSTAXAGENT = {
       'src': 'official'
     },
     {
-      'id': 'thinkingmachines/inkling-mini-1117',
-      'model': 'Inkling Mini 1117',
+      'id': 'thinkingmachines/inkling-2-mini',
+      'model': 'Inkling 2 Mini',
       'accuracy': 14.12,
       'costPerTest': 0.111554,
       'latencyS': 399.61,
