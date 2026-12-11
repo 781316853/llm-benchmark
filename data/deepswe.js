@@ -14,7 +14,7 @@ window.DEEPSWE = {
   url: "https://deepswe.datacurve.ai/",
   channelPolicy: "渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数",
   updated: "2026-12-11",
-  refreshedAt: "2026-12-11 14:02",
+  refreshedAt: "2026-12-12 07:48",
   version: "v1.1",
   stats: { tasks: 113, repos: 91, languages: 5, models: 78 },
   desc: "在原创、长程软件工程任务上评测前沿编码 Agent(无污染、91 仓库、5 种语言)。",

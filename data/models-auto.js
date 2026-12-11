@@ -4,10 +4,10 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-11',
   'stats': {
-    'total': 367,
-    'knownVendor': 340,
+    'total': 369,
+    'knownVendor': 342,
     'otherVendor': 27,
-    'skippedManual': 2632,
+    'skippedManual': 2629,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -770,6 +770,18 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'GPT 6.3 Astra',
+      'vendor': 'OpenAI',
+      'color': '#35C7A4',
+      'aliases': [
+        'GPT 6.3 Astra',
+        'GPT-6.3 Astra',
+        'Gpt 6.3 Astra',
+        'gpt-6.3-astra'
+      ],
+      'auto': true
+    },
+    {
       'id': 'GPT-4 Turbo',
       'vendor': 'OpenAI',
       'color': '#35C7A4',
@@ -1144,6 +1156,16 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Gemini 3.0 Pro (Preview 11-2025)'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Gemini 4 Krypton',
+      'vendor': 'Google',
+      'color': '#6BA5F7',
+      'aliases': [
+        'Gemini 4 Krypton',
+        'gemini-4-krypton'
       ],
       'auto': true
     },
@@ -1893,10 +1915,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'LongCat-2.0',
+      'id': 'LongCat 2.0',
       'vendor': 'Meituan',
       'color': '#DFC24E',
       'aliases': [
+        'LongCat 2.0',
         'LongCat-2.0'
       ],
       'auto': true
@@ -2381,6 +2404,7 @@ window.MODEL_MAP_AUTO = {
         'Muse Ember 1.1',
         'Muse Ember 1.1 (Max)',
         'Muse Ember 1.1 (max)',
+        'muse-ember-1.1',
         'muse-ember-1.1:free'
       ],
       'auto': true

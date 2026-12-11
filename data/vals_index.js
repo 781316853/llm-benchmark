@@ -9,12 +9,24 @@ window.VALSINDEX = {
   'officialUrl': 'https://www.vals.ai/benchmarks/vals_index',
   'version': '2.3',
   'updated': '2026-12-10',
-  'refreshedAt': '2026-12-11 14:02',
+  'refreshedAt': '2026-12-12 07:48',
   'stats': {
-    'models': 30
+    'models': 31
   },
   'desc': 'Vals Index v2.2(Vals AI):把金融、编码、法律、税务四类 Agent 任务的成绩按各行业占美国 GDP 的比重加权合成单一指数,衡量 AI 的潜在经济影响;分数越高越好。',
   'models': [
+    {
+      'id': 'openai/gpt-6.3-astra',
+      'model': 'Gpt 6.3 Astra',
+      'accuracy': 71.74,
+      'costPerTest': 19.695116,
+      'latencyS': 3398.479,
+      'harness': null,
+      'avgInputTokens': 16622918.4,
+      'avgOutputTokens': 122930,
+      'rank': 1,
+      'src': 'official'
+    },
     {
       'id': 'anthropic/claude-fable-5-2',
       'model': 'Claude Fable 5 2',
@@ -24,7 +36,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 31111980.6,
       'avgOutputTokens': 197785,
-      'rank': 1,
+      'rank': 2,
       'src': 'official'
     },
     {
@@ -36,7 +48,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 14907694.5,
       'avgOutputTokens': 214367.2,
-      'rank': 2,
+      'rank': 3,
       'src': 'official'
     },
     {
@@ -48,7 +60,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 77978299.9,
       'avgOutputTokens': 594185.4,
-      'rank': 3,
+      'rank': 4,
       'src': 'official'
     },
     {
@@ -60,7 +72,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 18067320.4,
       'avgOutputTokens': 205831,
-      'rank': 4,
+      'rank': 5,
       'src': 'official'
     },
     {
@@ -72,7 +84,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 59377751.8,
       'avgOutputTokens': 455230.1,
-      'rank': 5,
+      'rank': 6,
       'src': 'official'
     },
     {
@@ -84,7 +96,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 40872830.4,
       'avgOutputTokens': 338154.9,
-      'rank': 6,
+      'rank': 7,
       'src': 'official'
     },
     {
@@ -96,7 +108,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 7080357.8,
       'avgOutputTokens': 90552.5,
-      'rank': 7,
+      'rank': 8,
       'src': 'official'
     },
     {
@@ -108,7 +120,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 8262732.5,
       'avgOutputTokens': 102910.3,
-      'rank': 8,
+      'rank': 9,
       'src': 'official'
     },
     {
@@ -120,7 +132,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 33066100.8,
       'avgOutputTokens': 115734,
-      'rank': 9,
+      'rank': 10,
       'src': 'official'
     },
     {
@@ -132,7 +144,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 9289841.4,
       'avgOutputTokens': 112455.1,
-      'rank': 10,
+      'rank': 11,
       'src': 'official'
     },
     {
@@ -144,7 +156,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 26645923.7,
       'avgOutputTokens': 260977.5,
-      'rank': 11,
+      'rank': 12,
       'src': 'official'
     },
     {
@@ -156,7 +168,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 19957185.5,
       'avgOutputTokens': 158319.6,
-      'rank': 12,
+      'rank': 13,
       'src': 'official'
     },
     {
@@ -168,7 +180,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 17423663.5,
       'avgOutputTokens': 157286.1,
-      'rank': 13,
+      'rank': 14,
       'src': 'official'
     },
     {
@@ -180,7 +192,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 43631341.9,
       'avgOutputTokens': 256905.2,
-      'rank': 14,
+      'rank': 15,
       'src': 'official'
     },
     {
@@ -192,7 +204,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 23051022.9,
       'avgOutputTokens': 78853.2,
-      'rank': 15,
+      'rank': 16,
       'src': 'official'
     },
     {
@@ -204,7 +216,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 37563475.9,
       'avgOutputTokens': 570894.3,
-      'rank': 16,
+      'rank': 17,
       'src': 'official'
     },
     {
@@ -216,7 +228,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 39168789.5,
       'avgOutputTokens': 183386.3,
-      'rank': 17,
+      'rank': 18,
       'src': 'official'
     },
     {
@@ -228,7 +240,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 23785364.4,
       'avgOutputTokens': 157683.2,
-      'rank': 18,
+      'rank': 19,
       'src': 'official'
     },
     {
@@ -240,7 +252,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 23296896.3,
       'avgOutputTokens': 122372.8,
-      'rank': 19,
+      'rank': 20,
       'src': 'official'
     },
     {
@@ -252,7 +264,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 108135962.2,
       'avgOutputTokens': 281324,
-      'rank': 20,
+      'rank': 21,
       'src': 'official'
     },
     {
@@ -264,7 +276,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 33485967.9,
       'avgOutputTokens': 160268.6,
-      'rank': 21,
+      'rank': 22,
       'src': 'official'
     },
     {
@@ -276,7 +288,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 31534915.3,
       'avgOutputTokens': 254366.1,
-      'rank': 22,
+      'rank': 23,
       'src': 'official'
     },
     {
@@ -288,7 +300,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 15214957.5,
       'avgOutputTokens': 107869.6,
-      'rank': 23,
+      'rank': 24,
       'src': 'official'
     },
     {
@@ -300,7 +312,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 62200285.6,
       'avgOutputTokens': 202726.8,
-      'rank': 24,
+      'rank': 25,
       'src': 'official'
     },
     {
@@ -312,7 +324,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 107292647.8,
       'avgOutputTokens': 263048.9,
-      'rank': 25,
+      'rank': 26,
       'src': 'official'
     },
     {
@@ -324,7 +336,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 5908498.7,
       'avgOutputTokens': 41503.4,
-      'rank': 26,
+      'rank': 27,
       'src': 'official'
     },
     {
@@ -336,7 +348,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 20202234.1,
       'avgOutputTokens': 117393.2,
-      'rank': 27,
+      'rank': 28,
       'src': 'official'
     },
     {
@@ -348,7 +360,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 10872559.6,
       'avgOutputTokens': 96482.3,
-      'rank': 28,
+      'rank': 29,
       'src': 'official'
     },
     {
@@ -360,7 +372,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 7481440.5,
       'avgOutputTokens': 64642,
-      'rank': 29,
+      'rank': 30,
       'src': 'official'
     },
     {
@@ -372,7 +384,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 5328391.9,
       'avgOutputTokens': 55979.5,
-      'rank': 30,
+      'rank': 31,
       'src': 'official'
     }
   ]

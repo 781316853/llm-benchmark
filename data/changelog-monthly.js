@@ -6,13 +6,13 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-11',
-  'refreshedAt': '2026-12-11 14:02',
+  'refreshedAt': '2026-12-12 07:48',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3506,
-    'afterMerge': 3478,
-    'needsZh': 2307,
-    'translated': 2307,
+    'afterToolDedupe': 3510,
+    'afterMerge': 3482,
+    'needsZh': 2309,
+    'translated': 2309,
     'untranslated': 0
   },
   'zh': {
@@ -81,6 +81,7 @@ window.CHANGELOG_MONTHLY = {
     '15f70ac4-77': '在轮次结束的耗时行中新增该轮次的完成时间，例如 ✻ Sautéed for 23s · done 6:05 PM',
     '16014620-96': 'macOS 12 会话修复：OpenCode 可以再次在 macOS 12 随附的旧版 SQLite 上保存助手消息',
     '162af8d4-125': '添加了prompt.change mod钩子，当提示框的文本在没有键入编辑的情况下更改时引发：回调历史记录条目、清除、撤消或插件的填充',
+    '162c4750-113': '为 macOS 添加了 sandbox.allowNewRepositories：启用此选项后，沙盒中的命令可以在您的项目内克隆或创建 Git 仓库',
     '16653d88-97': '[VSCode] 改进了新外观中的命令权限卡：现在许多卡片会说明为什么无法选中某个命令或需要注意的事项',
     '166defa0-33': '提交详情（哈希、作者、消息等）',
     '16b90ec7-113': '通过保留本地 $ref/$defs 结构并在暴露前压缩超大 schema，使连接器工具 schema 更可靠',
@@ -619,6 +620,7 @@ window.CHANGELOG_MONTHLY = {
     '47fc8468-128': '添加了CLAUDE_CODE_OVERLOADED_RETRY_BASE_DELAY_MS环境变量，以在重试重载(529)请求时为回退设置更长的基本延迟',
     '480a4188-190': 'GitLab Agent Platform：现已全面支持 GitLab Agent Platform，可自动从你的 GitLab 实例发现工作流模型。工作流模型可通过 WebSocket 使用 opencode 的本地工具（文件读写、shell 等）',
     '484518f0-68': '在钩子事件中新增 agent_id（用于子 Agent）和 agent_type（用于子 Agent和 --agent）',
+    '48b1cc4f-95': 'GPT-6.3 Astra 现在是捆绑目录中的默认模型，可在 Amazon Bedrock 和 Google Vertex AI 上使用。（ ）',
     '48d26a02-101': '在stderr上添加了一行，当它是一个终端时，它会显示claude -p运行在最后一次轮次后保持打开时的等待时间',
     '48d66a10-64': '已安装插件列表增加搜索，输入即可按名称或描述过滤',
     '48db8d28-57': '为插件客户端增加 directory 参数以支持多项目',
@@ -671,7 +673,6 @@ window.CHANGELOG_MONTHLY = {
     '4f6b0ae7-45': '在代码模式中添加了远程控制、/background 和 /fork',
     '4f6e9478-173': '发送报价从评论弹出窗口：在报价弹出窗口中按住⌘或Ctrl将其复选标记转为发送，或按⌘ Enter或Ctrl + Enter ，仅发送该报价和评论，同时保持作曲家的其余部分不变',
     '4faf780c-114': '新增交互式 codex agents 仪表板，可搜索、启动、打开、重命名和停止任务，并支持可配置快捷键',
-    '4fb5f340-38': 'TUI 界面新增浅色模式支持',
     '4fc09160-95': '将对话整理为持久且可手动排序的分区，并增量浏览长会话记录',
     '4fdfc43c-48': '增加 --thinking 标志，在 run 命令中显示推理块',
     '4fe44a44-70': '新增 /plugin list 命令，列出已安装插件，支持 --enabled/--disabled 过滤',
@@ -899,7 +900,6 @@ window.CHANGELOG_MONTHLY = {
     '668246c8-141': '钩子现已稳定，可在 config.toml 和受管 requirements.toml 中内联配置，并且可以观测 MCP 工具以及 apply_patch 和长时间运行的 Bash 会话',
     '66a9ab98-148': '向镜像没有GitHub CLI的云会话添加了内置gh api ，修复了从文件名、jq过滤器或GitHub错误到终端的内置发送控制字符',
     '66bc848c-149': '[代码评审] 修复了代码评审的“添加代码仓库”对话框，该对话框允许您选择列表中已存在的代码仓库，即使其GitHub名称中包含大写字母；现在，该代码仓库已被选中并显示为灰色。',
-    '66bfe193-64': 'TUI 自动补全支持命令别名',
     '66eb9f50-122': 'TUI 可以打开 /side 会话进行快速旁问，排队输入现在支持斜杠命令和 ! shell 提示，即使任务正在运行',
     '66fb8bc0-146': '在 claude_code.tool OTEL span 中新增 agent_id 和 parent_agent_id 属性，并修复 trace 父子关系，使后台子智能体 span 嵌套在派发的 Agent 工具 span 下',
     '67037bc-37': '将 Gemini 思考级别默认设为 high',
@@ -1129,6 +1129,7 @@ window.CHANGELOG_MONTHLY = {
     '81fe72c0-148': '[Claude 标签] 改进了在管理员设置中向 Slack 频道或工作区添加插件和技能的功能：所有者和部分管理员现在可以在此处搜索组织的其他库。',
     '8226a77d-147': '新增 ConfigChange 钩子事件，当会话期间配置文件发生变化时触发，可支持企业安全审计并可选阻止设置变更',
     '8229efda-85': '新增 /dataviz 技能，提供图表与仪表盘设计指导，并附带可运行的调色板校验器',
+    '82445d2c-131': '通过 LLM 网关将正在使用的 Claude Code 应用的名称 cc_entrypoint 添加到请求中的 metadata.user_id；CLAUDE_CODE_ATTRIBUTION_HEADER=0 则不添加',
     '8246d648-102': 'Mobile Composer Dock ：在手机和平板电脑上，作曲家操作现在位于键盘上方的触摸底座中，按钮较大',
     '824a0840-97': '在/status中添加了“应用商店自动更新”行，列出了未获得自动更新的托管应用商店及其原因',
     '8276f934-95': '新增 Bash 权限提示中的提示，指向 auto 模式，并提供一键 Yes, and switch to auto mode 选项',
@@ -1155,7 +1156,6 @@ window.CHANGELOG_MONTHLY = {
     '84077666-118': '向mod的$ .model.fork添加了effort选项，因此无论会话使用什么工作量，快速副作业都可以以较低的工作量运行；结果报告发送的工作量',
     '841a5b8-132': '将gen_ai.usage.*、gen_ai.response.model和gen_ai.operation.name添加到claude_code.llm_request跟踪跨度；gen_ai.usage.input_tokens包含提示缓存令牌',
     '843986cc-113': 'GPT 6.2（需登录 ChatGPT）：GPT 6.2 Sol 和 GPT 6.2 Astra，以及它们的快速版本，现在会在您使用 ChatGPT 登录时出现在模型选择器中。',
-    '844d3c98-60': 'TUI 新增 /exit 命令，并提供 /quit 和 /q 别名用于退出应用',
     '84541b70-60': 'claude_code.lines_of_code.count OTEL 指标新增 model 属性',
     '84901c2c-101': '选择用于语音对话的麦克风、扬声器和麦克风输入通道，并在本地保存首选项',
     '84915b92-116': '在启动时添加了一行命名Claude控制台组织，该组织在Claude Code使用蚂蚁身份验证登录登录的情况下计费',
@@ -1376,6 +1376,7 @@ window.CHANGELOG_MONTHLY = {
     '997b7e64-47': '将 .husky 加入受保护目录（acceptEdits 模式）',
     '998999cc-97': '新增 /plugin 参数自动补全：子命令、已安装插件名以及已知市场中的插件',
     '998e9c5c-103': '增加 auto:N 语法以配置 MCP 工具搜索自动启用阈值，其中 N 为上下文窗口百分比（0-100）',
+    '99bb4e0c-125': '添加了 OTEL_LOG_SYSTEM_PROMPTS，它会在终端和 SDK 会话的 OpenTelemetry 跟踪跨度上显示自定义和附加的系统提示；默认情况下处于禁用状态',
     '99d12658-154': '新增加载提示，引导 Bedrock、Vertex AI、Foundry 和 LLM 网关用户使用 Claude 桌面应用；claude.ai 桌面应用提示现建议使用 /desktop，该命令会提示下载应用',
     '99e0c054-44': '新增 db 命令，用于数据库检查与查询',
     '9a067330-93': '新增 InstructionsLoaded 钩子事件，当 CLAUDE.md 或 .claude/rules/*.md 文件加载到上下文时触发',
@@ -1622,7 +1623,6 @@ window.CHANGELOG_MONTHLY = {
     'b3316df0-158': '[VSCode] 改进了新外观中故障的显示方式：失败的斜杠命令、编辑、读取和 MCP 调用、被阻止的工具调用和崩溃现在会明确说明出错了什么，从未运行的步骤也会如此说明。',
     'b33f5e88-49': '在本地 MCP 传输中包含当前工作目录',
     'b357c099-115': '添加了计划状态协议(OSC 7501)支持：实现该协议的终端可以显示Claude Code是否正在工作、等待您还是已完成',
-    'b377f12e-98': '为现有 TUI 命令新增别名：/summarize 对应 /compact，/clear 对应 /new，/resume 和 /continue 对应 /session',
     'b3896d8c-309': '为所有用户默认启用 MCP 工具搜索自动模式。当 MCP 工具描述超过上下文窗口的 10% 时，将自动延后加载，改为通过 MCPSearch 工具发现，而非预先加载。这可减少配置了大量 MCP 工具用户的上下文占用。用户可在设置的 disallowedTools 中添加 MCPSearch 以禁用此功能',
     'b3927a80-109': '已将名称和数据添加到通过 $.session.append 追加的行，通过 $.session.messages({ name }) 读取；已命名行可能没有内容',
     'b39b6edb-107': '为 Claude apps 网关新增 oidc.scope_on_refresh，适用于仅在再次请求 openid 时刷新才返回 id_token 的 IdP',
@@ -1675,6 +1675,7 @@ window.CHANGELOG_MONTHLY = {
     'b8f5c3ab-93': '新增一次性启动提示，在 macOS 和 Windows 上推荐 Claude Code Desktop（最多显示 3 次，可关闭）',
     'b9014b14-33': '桌面应用现可显示 write 工具输出',
     'b9434902-63': '在编辑对话框中为项目图标添加带上传和删除图标的悬浮浮层',
+    'b94c1fd0-115': '为 Claude 插件卸载和 /plugin 添加了警告，提示当插件的已保存选项或密钥可能未被删除时，接下来该怎么做',
     'b967b6c0-97': '为拖入终端的图片增加源路径元数据，帮助 Claude 了解图片来源',
     'b975a61c-34': '为菜单项增加键盘加速键',
     'b97e641c-38': '为 attach 命令新增 --continue 和 --fork 标志',
@@ -1934,6 +1935,7 @@ window.CHANGELOG_MONTHLY = {
     'd4fd8bd7-58': '在 Dot 对话中查看自动化审核卡片和任务状态。（ ）',
     'd51e762c-156': '为桌面、云和远程控制会话中的运行技能添加了“在后台运行”，第三方提供商除外；其前置事项中的 background: false 会将其保留在对话中',
     'd54ee478-55': '为 Kimi K2.5 模型增加推荐的 topP 和 temperature 设置',
+    'd5698340-130': '已将 error.type、请求设置和工具名称添加到 OpenTelemetry 跨度。失败的轮次现在具有状态错误，因此请检查统计该错误的仪表板和警报',
     'd56c63df-123': '在 PreToolUse 钩子中新增「defer」权限决策 — 无头会话可在工具调用处暂停，并使用 -p --resume 恢复以便钩子重新评估',
     'd57e6419-118': 'Codex 现在可接收定时的 UTC 时间提醒并直接查询当前时间，包括通过客户端提供的 app-server 时钟',
     'd5a9fefc-41': '为设置中的快捷键添加搜索功能',
@@ -2328,7 +2330,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 308,
+      'count': 316,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -2352,6 +2354,13 @@ window.CHANGELOG_MONTHLY = {
               'date': '2026-12-11',
               'version': '0.177.0',
               'url': 'https://github.com/openai/codex/releases/tag/rust-v0.177.0'
+            },
+            {
+              'key': '48b1cc4f-95',
+              'text': 'GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ( )',
+              'date': '2026-12-11',
+              'version': '0.177.3',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.177.3'
             },
             {
               'key': '7fce76c-95',
@@ -2501,7 +2510,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
             }
           ],
-          'count': 23
+          'count': 24
         },
         {
           'id': 'claude-code',
@@ -2510,6 +2519,41 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
+            {
+              'key': '162c4750-113',
+              'text': 'Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project',
+              'date': '2026-12-11',
+              'version': '2.1.346',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.346'
+            },
+            {
+              'key': '82445d2c-131',
+              'text': 'Added cc_entrypoint, the name of the Claude Code app in use, to metadata.user_id in requests through an LLM gateway; CLAUDE_CODE_ATTRIBUTION_HEADER=0 leaves it out',
+              'date': '2026-12-11',
+              'version': '2.1.346',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.346'
+            },
+            {
+              'key': '99bb4e0c-125',
+              'text': 'Added OTEL_LOG_SYSTEM_PROMPTS, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default',
+              'date': '2026-12-11',
+              'version': '2.1.346',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.346'
+            },
+            {
+              'key': 'b94c1fd0-115',
+              'text': 'Added a warning to claude plugin uninstall and /plugin when a plugin\'s saved options or secrets may not have been deleted, with what to do next',
+              'date': '2026-12-11',
+              'version': '2.1.346',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.346'
+            },
+            {
+              'key': 'd5698340-130',
+              'text': 'Added error.type, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it',
+              'date': '2026-12-11',
+              'version': '2.1.346',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.346'
+            },
             {
               'key': '44e3228-138',
               'text': 'Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code',
@@ -3988,7 +4032,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
             }
           ],
-          'count': 211
+          'count': 216
         },
         {
           'id': 'opencode',
@@ -4172,6 +4216,20 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
           'items': [
             {
+              'key': '92852248-64',
+              'text': '支持导入已登录的 DeepSeek 账号的 DeepSeek 会话，并提供 \'聊天模式\' 对话体验，详见 导入 DeepSeek 对话指南 ( @LegGasai',
+              'date': '2026-12-11',
+              'version': '0.3.0-alpha.1',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1'
+            },
+            {
+              'key': 'aa4b09da-34',
+              'text': '支持在设置的远程连接中查看和管理已登录设备与在线状态。 @EricMoin',
+              'date': '2026-12-11',
+              'version': '0.3.0-alpha.1',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1'
+            },
+            {
               'key': '130e3040-86',
               'text': '新增会话续跑插件（实验性），可在重启后自动或显式确认被中断需要继续的会话。 @turtle2099, @CreatixChu, @LegGasai, @imccyu, @tianyicui, @turtle1999',
               'date': '2026-12-05',
@@ -4186,7 +4244,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4'
             }
           ],
-          'count': 2
+          'count': 4
         },
         {
           'id': 'qoder-cn',
@@ -25728,7 +25786,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2025-11',
       'label': '2025年11月',
-      'count': 233,
+      'count': 229,
       'toolCount': 2,
       'multi': [],
       'tools': [
@@ -27264,37 +27322,9 @@ window.CHANGELOG_MONTHLY = {
               'date': '2025-11-02',
               'version': '1.0.13',
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.13'
-            },
-            {
-              'key': '4fb5f340-38',
-              'text': 'Added light mode support to the TUI interface',
-              'date': '2025-11-01',
-              'version': '1.0.10',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.10'
-            },
-            {
-              'key': '66bfe193-64',
-              'text': 'Enhanced autocomplete functionality to support command aliases in the TUI',
-              'date': '2025-11-01',
-              'version': '1.0.9',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.9'
-            },
-            {
-              'key': '844d3c98-60',
-              'text': 'Added /exit command to TUI with aliases /quit and /q to exit the application',
-              'date': '2025-11-01',
-              'version': '1.0.9',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.9'
-            },
-            {
-              'key': 'b377f12e-98',
-              'text': 'Added command aliases for existing TUI commands: /summarize for /compact, /clear for /new, and /resume//continue for /session',
-              'date': '2025-11-01',
-              'version': '1.0.9',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.9'
             }
           ],
-          'count': 222
+          'count': 218
         },
         {
           'id': 'traecode',

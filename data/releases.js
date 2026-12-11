@@ -6,7 +6,7 @@
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
   'updated': '2026-12-11',
-  'refreshedAt': '2026-12-11 14:02',
+  'refreshedAt': '2026-12-12 07:48',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,10 +18,16 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 25,
-    'datedEntries': 475,
-    'latestDate': '2026-12-09'
+    'datedEntries': 476,
+    'latestDate': '2026-12-11'
   },
   'vendors': [
+    {
+      'vendor': 'OpenAI',
+      'date': '2026-12-11',
+      'model': 'GPT 6.3 Astra',
+      'src': 'ModelDial'
+    },
     {
       'vendor': 'Meta',
       'date': '2026-12-09',
@@ -62,12 +68,6 @@ window.RELEASES = {
       'vendor': 'Google',
       'date': '2026-11-19',
       'model': 'Gemini 4 Neon',
-      'src': 'ModelDial'
-    },
-    {
-      'vendor': 'OpenAI',
-      'date': '2026-11-18',
-      'model': 'GPT-6.2 Astra',
       'src': 'ModelDial'
     },
     {
