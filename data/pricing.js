@@ -1,4 +1,4 @@
-// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-10
+// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-11
 // 来源:https://www.codingplan.fyi/plans.json + config.json(汇率;https://models.dev/api.json 仅补缺;官方:https://www.codingplan.fyi/?view=usage)
 // 字段说明:models[]=模型级标准价(id=canonical 模型名/slug=源站或 models.dev 键/
 //   inputCnyPerM·cacheCnyPerM·outputCnyPerM=输入·缓存输入·输出单价(人民币/百万 token)/
@@ -18,8 +18,8 @@ window.PRICING = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
-  'updated': '2026-12-10',
-  'refreshedAt': '2026-12-10 18:36',
+  'updated': '2026-12-11',
+  'refreshedAt': '2026-12-11 14:02',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -31,7 +31,7 @@ window.PRICING = {
     'withPricing': 2131,
     'comparable': 1337,
     'models': 127,
-    'unresolved': 17,
+    'unresolved': 16,
     'ranked': 46,
     'supplemented': 1,
     'carriedOver': 1,
@@ -971,7 +971,7 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'longcat-2-0',
+      'id': 'LongCat-2.0',
       'slug': 'longcat-2-0',
       'inputCnyPerM': 2.04,
       'cacheCnyPerM': 0.0408,

@@ -1,6 +1,6 @@
 // 数据源1:DeepSWE 基准快照(云端抓取)
 // 主渠道:https://deepswe.datacurve.ai/(官方实测榜 T1)
-// 补充:https://www.datalearner.com/benchmarks/deepswe(厂商官方发布 T2,只补缺,官方口径优先;更新于 2026-12-10)
+// 补充:https://www.datalearner.com/benchmarks/deepswe(厂商官方发布 T2,只补缺,官方口径优先;更新于 2026-12-11)
 // 补充:厂商官方发布(博客/模型卡/更新页 T2,人工转录种子层,只补缺失模型,协议不可比仅供参考;Qwen 见 https://developer.aliyun.com/article/1763215,DeepSeek 见 https://api-docs.deepseek.com/zh-cn/updates)
 // 补充:https://aireleasetracker.com/benchmark/deepswe-1.1(第三方聚合 T3,只补缺失模型)
 // 补充:https://llm-stats.com/benchmarks/deepswe(第三方聚合 T3,只补缺失模型)
@@ -13,10 +13,10 @@ window.DEEPSWE = {
   source: "DeepSWE",
   url: "https://deepswe.datacurve.ai/",
   channelPolicy: "渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数",
-  updated: "2026-12-10",
-  refreshedAt: "2026-12-10 18:36",
+  updated: "2026-12-11",
+  refreshedAt: "2026-12-11 14:02",
   version: "v1.1",
-  stats: { tasks: 113, repos: 91, languages: 5, models: 54 },
+  stats: { tasks: 113, repos: 91, languages: 5, models: 78 },
   desc: "在原创、长程软件工程任务上评测前沿编码 Agent(无污染、91 仓库、5 种语言)。",
   models: [
   {
@@ -240,6 +240,36 @@ window.DEEPSWE = {
     'src': 'datalearner'
   },
   {
+    'name': 'ERNIE 5.5 Flash Preview',
+    'effort': '思考模式 High（工具）',
+    'pass1': 71.2,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
+    'name': 'Grok 4.7',
+    'effort': '思考模式 High（工具）',
+    'pass1': 71,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
+    'name': 'Claude Sonnet 5.5',
+    'effort': '最高（工具）',
+    'pass1': 71,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
     'name': 'claude-fable-5',
     'effort': 'xhigh',
     'pass1': 70,
@@ -260,6 +290,16 @@ window.DEEPSWE = {
     'src': 'official'
   },
   {
+    'name': 'Qwen3.8-Max-0902',
+    'effort': '极高强度思考（工具）',
+    'pass1': 69.3,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
     'name': 'glm-5-3',
     'effort': 'max',
     'pass1': 69,
@@ -278,6 +318,46 @@ window.DEEPSWE = {
     'outTok': 81500,
     'steps': 98,
     'src': 'official'
+  },
+  {
+    'name': 'GPT-6 Sol',
+    'effort': '最高（工具）',
+    'pass1': 68.8,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
+    'name': 'MiMo-V2.6-Flash',
+    'effort': '思考模式（工具）',
+    'pass1': 67.9,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
+    'name': 'Step 5 Preview',
+    'effort': '思考模式 High（工具）',
+    'pass1': 67.7,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
+    'name': 'Claude Fable 5.1',
+    'effort': '最高（工具）',
+    'pass1': 67.4,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
   },
   {
     'name': 'grok-4-6',
@@ -310,6 +390,26 @@ window.DEEPSWE = {
     'src': 'official'
   },
   {
+    'name': 'GPT-6 Luna',
+    'effort': '最高（工具）',
+    'pass1': 66.6,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
+    'name': 'Qwen3.8-Flash-Next',
+    'effort': '最高（工具）',
+    'pass1': 65.1,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
     'name': 'gemini-3-7-flash',
     'effort': 'medium',
     'pass1': 65,
@@ -320,24 +420,24 @@ window.DEEPSWE = {
     'src': 'official'
   },
   {
-    'name': 'Hy4 flash',
-    'effort': '—',
+    'name': 'Hy4 Flash',
+    'effort': '思考模式 High（工具）',
     'pass1': 64.6,
     'ci': null,
     'cost': null,
     'outTok': null,
     'steps': null,
-    'src': 'tencent-official'
+    'src': 'datalearner'
   },
   {
     'name': 'Hy4 preview',
-    'effort': '-',
+    'effort': '思考模式 High（工具）',
     'pass1': 64.3,
     'ci': null,
     'cost': null,
     'outTok': null,
     'steps': null,
-    'src': 'llm-stats'
+    'src': 'datalearner'
   },
   {
     'name': 'glm-5-3-flash',
@@ -360,14 +460,84 @@ window.DEEPSWE = {
     'src': 'official'
   },
   {
+    'name': 'DeepSeek-V4-Pro',
+    'effort': '最高（工具）',
+    'pass1': 62.8,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
+    'name': 'Qwen4-35B-A3B',
+    'effort': '思考模式 High（工具）',
+    'pass1': 61.8,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
+    'name': 'Mistral Large 4',
+    'effort': '思考模式（工具）',
+    'pass1': 61.7,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
+    'name': 'SWE-2 Flash',
+    'effort': '思考档位未公开（工具）',
+    'pass1': 60.1,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
+    'name': 'Muse Spark Open',
+    'effort': '极高强度思考（工具）',
+    'pass1': 60,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
+    'name': 'MAI Code 2 Flash',
+    'effort': '最高（工具）',
+    'pass1': 59.9,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
     'name': 'DeepSeek-V4-Flash-Vision-Exp',
-    'effort': '-',
+    'effort': '最高（工具）',
     'pass1': 59.3,
     'ci': null,
     'cost': null,
     'outTok': null,
     'steps': null,
-    'src': 'llm-stats'
+    'src': 'datalearner'
+  },
+  {
+    'name': 'Claude Haiku 5.5',
+    'effort': '思考档位未公开（工具）',
+    'pass1': 59.3,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
   },
   {
     'name': 'claude-opus-4-8',
@@ -410,14 +580,14 @@ window.DEEPSWE = {
     'src': 'official'
   },
   {
-    'name': 'DeepSeek-V4-Flash-0731',
-    'effort': '-',
+    'name': 'DeepSeek V4 Flash 0731',
+    'effort': '最高（工具）',
     'pass1': 54.4,
     'ci': null,
     'cost': null,
     'outTok': null,
     'steps': null,
-    'src': 'llm-stats'
+    'src': 'datalearner'
   },
   {
     'name': 'claude-sonnet-5',
@@ -470,6 +640,16 @@ window.DEEPSWE = {
     'src': 'official'
   },
   {
+    'name': 'Inkling 2 Mini',
+    'effort': '思考模式（工具）',
+    'pass1': 48.2,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
     'name': 'gemini-3-6-flash',
     'effort': 'high',
     'pass1': 47,
@@ -480,6 +660,16 @@ window.DEEPSWE = {
     'src': 'official'
   },
   {
+    'name': 'Beam',
+    'effort': '思考档位未公开（工具）',
+    'pass1': 44.4,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
     'name': 'glm-5-2',
     'effort': 'max',
     'pass1': 44,
@@ -488,6 +678,16 @@ window.DEEPSWE = {
     'outTok': 78175,
     'steps': 129,
     'src': 'official'
+  },
+  {
+    'name': 'Qwen3.8-27B',
+    'effort': '思考模式（工具）',
+    'pass1': 42.2,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
   },
   {
     'name': 'gemini-3-5-flash',
@@ -531,13 +731,23 @@ window.DEEPSWE = {
   },
   {
     'name': 'Hy3',
-    'effort': '-',
+    'effort': '思考模式 High（工具）',
     'pass1': 28,
     'ci': null,
     'cost': null,
     'outTok': null,
     'steps': null,
-    'src': 'llm-stats'
+    'src': 'datalearner'
+  },
+  {
+    'name': 'Nemotron 3.5 Super VL',
+    'effort': '思考档位未公开（工具）',
+    'pass1': 24.7,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
   },
   {
     'name': 'Seed 2.1 Turbo',
@@ -550,6 +760,16 @@ window.DEEPSWE = {
     'src': 'llm-stats'
   },
   {
+    'name': 'Inkling-Small',
+    'effort': '思考档位未公开（工具）',
+    'pass1': 17.4,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
     'name': 'gemini-3-1-pro-preview',
     'effort': 'high',
     'pass1': 12,
@@ -558,6 +778,26 @@ window.DEEPSWE = {
     'outTok': 28369,
     'steps': 76,
     'src': 'official'
+  },
+  {
+    'name': 'Muse Glimmer-30B',
+    'effort': '思考模式（工具）',
+    'pass1': 4.4,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
+    'name': 'Gemma 4 31B',
+    'effort': '思考模式（工具）',
+    'pass1': 0.3,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
   }
 ]
 };

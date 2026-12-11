@@ -2,7 +2,7 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-10',
+  'updated': '2026-12-11',
   'retentionDays': 2,
   'types': [
     '要闻',
@@ -11,6 +11,94 @@ window.NEWS = {
     '产品应用'
   ],
   'items': [
+    {
+      'date': '2026-12-11',
+      'title': 'Anthropic 宣布 Claude Duet 正式向订阅用户开放',
+      'brief': 'Anthropic 宣布工作 agent Claude Duet 结束研究预览，向 150 多个 国家和地区的 Claude Pro 、 Max 、 Ultra 和 Team 订阅用户开放，无需排队。',
+      'url': 'https://claude.com/resources/articles/claude-duet-waitlist-lifted',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-11',
+      'title': 'Muse AI 宣布在中国香港上线',
+      'brief': 'Muse AI 团队宣布， Muse AI 现已在中国香港上线，用户可以通过 Muse AI 官网下载应用。 Muse AI 将这款产品介绍为帮助用户完成事务的个人 AI agent 。',
+      'url': 'https://x.com/Muse/status/2130847074552103313',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-11',
+      'title': '硅基流动披露 siliconflow.cn 遭攻击，部分密钥有泄露风险',
+      'brief': '硅基流动 披露， siliconflow.cn 平台遭遇恶意攻击，部分用户的 API Key 存在被未授权获取的风险，攻击路径目前已阻断。平台建议持有 12 月 9 日 20 点前 创建的旧版 API Key 的用户尽快更换密钥，所有未完成轮转的旧版密钥将于 2027 年 1 月 1 日 失效并清理。',
+      'url': 'https://docs.siliconflow.cn/docs/release-notes/overview',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-11',
+      'title': 'Google 推出两款 Gemini 语音转写模型',
+      'brief': 'Google 发布两款语音转写模型 Gemini Transcribe 1 和 Gemini Transcribe Live 1 ，分别用于录音文件和实时对话。',
+      'url': 'https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-11',
+      'title': 'Google DeepMind 发布 AlphaFold Kinome',
+      'brief': 'Google DeepMind 发布基于 AlphaFold 3 的模型 AlphaFold Kinome ，可预测哪些激酶会修饰蛋白质上的特定位点，帮助研究细胞信号。',
+      'url': 'https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-11',
+      'title': 'Black Forest Labs 发布并开源 FLUNG 8B',
+      'brief': 'Black Forest Labs 发布并开放了其首款语言模型 FLUNG 8B 的权重和代码，供非商业研究使用。',
+      'url': 'https://bfl.ai/research/flung',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-11',
+      'title': 'Zyphra 发布并开源 ZAYA1.5-8B-Diffusion',
+      'brief': 'Zyphra 发布并开源扩散语言模型 ZAYA1.5-8B-Diffusion ，总参数为 8.8B ，激活参数为 1.3B 。该模型采用 Apache 2.0 许可证，支持通过 vLLM 在 NVIDIA Blackwell 、 H200 、 DGX Spark 等硬件上运行。',
+      'url': 'https://zyphra.com/our-work/zaya1.5-8b-diffusion',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-11',
+      'title': '微信视觉团队发布并开源 WeMM-Embedding-Omni',
+      'brief': '微信视觉团队发布并开源全模态向量模型系列 WeMM-Embedding-Omni ，可将文本、图像、视觉文档、音频和视频映射到同一向量空间，支持视频画面与音轨联合编码，以及跨模态交错输入。',
+      'url': 'https://github.com/Tencent/WeMM-Embedding',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-11',
+      'title': 'GitHub 宣布全面开放 Issue artifacts',
+      'brief': 'GitHub 宣布全面开放 Issue artifacts ，用户可以将 agent 生成的内容、计划和研究等上下文直接附加到 Issue。',
+      'url': 'https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-11',
+      'title': '微信小游戏团队推出小游戏开发者助手',
+      'brief': '微信小游戏团队推出 小游戏开发者助手 ，提供 VS Code 扩展和通用 Skill ，支持小游戏预览、代码上传及上线流程。',
+      'url': 'https://mp.weixin.qq.com/s/2q4eTnAGBAizeR6cTXwxUw',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-11',
+      'title': 'Google 更新 SynthID Detector，检查 C2PA 内容凭证',
+      'brief': 'Google 更新 SynthID Detector ，现在会检查上传的图片、视频和音频是否带有 C2PA 内容凭证，同时继续检测 Google 及合作伙伴的 SynthID 隐形水印。合作伙伴包括 OpenAI 、 NVIDIA 、 Kakao 、 Apple 和新加入的 HeyGen 。',
+      'url': 'https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
     {
       'date': '2026-12-10',
       'title': 'Google 启动 Google AI Ultra 第三方编程工具接入试点',
@@ -26,54 +114,6 @@ window.NEWS = {
       'url': 'https://antigravity.google/docs/changelog/',
       'source': '橘鸦AI早报',
       'type': '要闻'
-    },
-    {
-      'date': '2026-12-10',
-      'title': 'OpenAI 披露未发布内部模型，仿真任务得分较前代翻倍',
-      'brief': 'OpenAI 在与 Mazda 的汽车工程合作报告中，公布了尚未公开的 内部模型测试结果 ，并称这一进展为下一代模型解锁了新的前沿能力。',
-      'url': 'https://openai.com/index/mazda-openai-automotive-design-astra',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-10',
-      'title': '南北阁实验室发布并开源 Nanbeige4.3-3B',
-      'brief': '南北阁实验室 发布并开源 Nanbeige4.3-3B ，模型采用 Looped Transformer 架构，拥有 3B 非 Embedding 参数，支持最高 512K 上下文及低延迟非思考模式。实验室称，该模型在 Artificial Analysis 智能指数中取得 15 分 ，位列 20B 以下开源模型第一；在覆盖代码、办公、搜索和推理的 41 项 基准测试中，整体领先多款 9B 和 15B 开源模型。模型权重可通过 Hugg…',
-      'url': 'https://mp.weixin.qq.com/s/Q0tHqVS5GxU3rNl2XHVNng',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-10',
-      'title': 'Ideogram 发布 Ideogram 4.6 Dev 并开放权重',
-      'brief': 'Ideogram 发布图像模型 Ideogram 4.6 Dev 并开放权重，该模型拥有 9.3B 参数，支持自然语言和 JSON 指令，可根据文字生成图像，也能参考多张图片进行多轮编辑。模型可在本地运行和微调，量化版本可装入单张 24 GB GPU 。权重允许非商业使用，以及年收入总计低于 100 万美元 的企业用于商业用途；向他人提供 API 或托管服务需要与 Ideogram 另行签约。',
-      'url': 'https://ideogram.ai/models/4.6-dev',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-10',
-      'title': 'Midjourney 发布 V9 图像模型并更新网站',
-      'brief': 'Midjourney 发布 V9 图像模型并更新网站。 Midjourney 称， V9 改进了图像细节和文字排版，能够理解更长、更复杂的提示词，还新增用于处理高难度任务的 thinking mode 。网站支持用户输入提示词时实时预览图像，并推出新的编辑模型，用 4K 放大器替代原有的 2K 放大器。曾订阅 Midjourney 但目前没有付费订阅的用户，可使用 25 张免费图像额度试用 V9 。',
-      'url': 'https://midjourney.com/updates/version-9',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-10',
-      'title': 'Black Forest Labs 发布 FLUX 3.1 Video',
-      'brief': 'Black Forest Labs 发布视频生成模型 FLUX 3.1 Video ，支持结合图像、音频和视频作为参考，生成视频并保留角色和产品细节。',
-      'url': 'https://x.com/bfl_ai/status/2130707248989307321',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-10',
-      'title': '腾讯混元 3D 发布 Hy3D PolyGen 3.0',
-      'brief': '腾讯混元 3D 发布智能拓扑模型 Hy3D PolyGen 3.0 ，旗舰版与 flash 快速版同步上线，可从图片或高模生成以四边面为主的中低模。 腾讯混元 3D 称，flash 版最快 15 秒 出模；新版空间精度提升至每轴 4096 级，面数上限从 2 万面 提升至 6 万面 ，并支持自动拆分组件。',
-      'url': 'https://mp.weixin.qq.com/s/7OFHe9OYdxh-OrPnpN5d2A',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
     },
     {
       'date': '2026-12-10',
@@ -106,46 +146,6 @@ window.NEWS = {
       'url': 'https://openai.com/index/violence-interventions-in-chatgpt',
       'source': '橘鸦AI早报',
       'type': '产品应用'
-    },
-    {
-      'date': '2026-12-09',
-      'title': 'Google 发布 Nano Banana 3：支持图层拆分与透明背景',
-      'brief': 'Google 正式发布图像模型 Nano Banana 3 ，主打像素级控图与多轮编辑。',
-      'url': 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-09',
-      'title': 'OpenAI 推出 dotmail，dot 可获得邮箱地址',
-      'brief': 'OpenAI 推出 ChatGPT 的 dotmail 功能，让用户的 dot 拥有自己的邮箱地址。用户可以发送任务、转发邮件或在邮件往来中抄送 dot，让它处理工作并用自己的地址回复，无需将收件箱连接到 ChatGPT。',
-      'url': 'https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-09',
-      'title': 'Command Code 上线匿名模型 Crux-Alpha',
-      'brief': 'Command Code 团队推出匿名模型 Crux-Alpha ，订阅用户可在 Command Code 中免费使用，同时向 MOAT 会员免费开放，后者可通过 API 在外部工具或程序中调用。',
-      'url': 'https://x.com/CommandCodeAI/status/2130329522214187352',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-09',
-      'title': 'TRAE 中国版为新用户提供 MiniMax-M4 限免',
-      'brief': 'TRAE 宣布为中国版的新用户 MiniMax-M4 限免活动加场 7 天 。',
-      'url': 'https://mp.weixin.qq.com/s/IJYbFUa6Kei1rbB87gfUMQ',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-09',
-      'title': 'OpenCode Go 和 Go Plus 推出多月订阅优惠',
-      'brief': 'OpenCode 开发人员 Alan Rice 表示， OpenCode 的 Go 和 Go Plus 订阅方案现提供多月优惠。',
-      'url': 'https://x.com/alan__rice/status/2130157379740377522',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
     }
   ]
 };

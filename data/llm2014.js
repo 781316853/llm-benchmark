@@ -13,8 +13,8 @@
 window.LLM2014 = {
   source: "llm2014 Agentic",
   url: "https://llm2014.github.io/llm_benchmark/#category=code_v3&dataset=code_v3%7C2026-12%7C0",
-  updated: "2026-12-10",
-  refreshedAt: "2026-12-10 18:36",
+  updated: "2026-12-11",
+  refreshedAt: "2026-12-11 14:02",
   desc: "个人私有滚动题库的长期跟踪评测,要求从零构建实际应用(MacOS/Flutter/Web/Game/Rust 等)并按通过情况评级。",
   // 官方说明文案(源站 i18n.js):grades=档位说明,projects=项目说明(字母代号 -> 项目构成)
   notes: {
@@ -2313,23 +2313,6 @@ window.LLM2014 = {
         'think': 1
       },
       {
-        'model': 'MiniMax-M4 (max)',
-        'cells': [
-          '4/A(16.99)',
-          '7/A(56.79)',
-          '6/B+(32.45)',
-          'Pending',
-          '7/A(68.01)',
-          'Pending',
-          '22/C(16.79)',
-          '24/C+(49.44)',
-          'C(17.97)'
-        ],
-        'unprompted': 0,
-        'ide': 'Claude Code',
-        'think': 1
-      },
-      {
         'model': 'Gemini 4 Argon (high)',
         'cells': [
           '10/B($0.85)',
@@ -2344,6 +2327,23 @@ window.LLM2014 = {
         ],
         'unprompted': 0,
         'ide': 'OpenCode CLI',
+        'think': 1
+      },
+      {
+        'model': 'MiniMax-M4 (max)',
+        'cells': [
+          '4/A(16.99)',
+          '7/A(56.79)',
+          '6/B+(32.45)',
+          'Timeout(132.23)',
+          '7/A(68.01)',
+          '18/B(53.43)',
+          '22/C(16.79)',
+          '24/C+(49.44)',
+          'C(17.97)'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
         'think': 1
       },
       {

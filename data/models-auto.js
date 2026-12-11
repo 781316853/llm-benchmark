@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-10',
+  'updated': '2026-12-11',
   'stats': {
-    'total': 362,
-    'knownVendor': 335,
+    'total': 367,
+    'knownVendor': 340,
     'otherVendor': 27,
-    'skippedManual': 2526,
+    'skippedManual': 2632,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -356,6 +356,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'DaisyRose-27B',
+      'vendor': 'RadixArk',
+      'color': '#9298A1',
+      'aliases': [
+        'DaisyRose-27B'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Deca 2.5 Mini',
       'vendor': '其他',
       'color': '#9298A1',
@@ -583,6 +592,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Doubao Seed 2.0 Pro',
+      'vendor': '字节跳动Seed团队',
+      'color': '#9298A1',
+      'aliases': [
+        'Doubao Seed 2.0 Pro'
+      ],
+      'auto': true
+    },
+    {
       'id': 'ERNIE 5.0',
       'vendor': '百度',
       'color': '#9298A1',
@@ -645,6 +663,15 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Flint',
         'flint'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Flint 1.1',
+      'vendor': 'Recursive',
+      'color': '#9298A1',
+      'aliases': [
+        'Flint 1.1'
       ],
       'auto': true
     },
@@ -1866,6 +1893,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'LongCat-2.0',
+      'vendor': 'Meituan',
+      'color': '#DFC24E',
+      'aliases': [
+        'LongCat-2.0'
+      ],
+      'auto': true
+    },
+    {
       'id': 'LongCat-Flash-Lite-Sparse',
       'vendor': 'Meituan',
       'color': '#DFC24E',
@@ -2399,8 +2435,7 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'NVIDIA',
       'color': '#9FD12C',
       'aliases': [
-        'Nemotron 3.5 Bolt',
-        'Nemotron 3.5 Bolt (74B A9B 24GB)'
+        'Nemotron 3.5 Bolt'
       ],
       'auto': true
     },
@@ -3196,6 +3231,15 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Solar Mini 4',
         'solar-mini4'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Solar Mini 4.5',
+      'vendor': 'Upstage',
+      'color': '#6FBFB0',
+      'aliases': [
+        'Solar Mini 4.5'
       ],
       'auto': true
     },

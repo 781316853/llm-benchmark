@@ -1,4 +1,4 @@
-// 数据源:HLE-Diamond(Humanity's Last Exam 1,000 题精炼子集,更新于 2026-12-10)
+// 数据源:HLE-Diamond(Humanity's Last Exam 1,000 题精炼子集,更新于 2026-12-11)
 // 主源:https://benchlm.ai/benchmarks/hle-diamond(内嵌 __NEXT_DATA__ 全量榜,无工具 · high reasoning)· https://lastexam.ai/blog/hle-diamond(题集发布博文)
 // 补充源(只补缺不覆盖):https://www.datalearner.com/api/get-benchmark-detail/hle-diamond(T2 转录,全档位) · https://www.benchleader.com/benchmarks/aa_hle_diamond(T3 AA 复测,RSC 全量 201 配置,只取已登记模型)
 // 渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数
@@ -14,19 +14,19 @@ window.HLE_DIAMOND = {
   'officialUrl': 'https://lastexam.ai/blog/hle-diamond',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '1.0',
-  'updated': '2026-12-10',
-  'refreshedAt': '2026-12-10 18:36',
+  'updated': '2026-12-11',
+  'refreshedAt': '2026-12-11 14:02',
   'dataDate': 'October 5, 2026 source observation',
   'scoreLabel': 'Accuracy without tools at high reasoning effort',
   'stats': {
     'tasks': 1000,
-    'entries': 112,
+    'entries': 113,
     'mainEntries': 25,
     'suppDatalearner': 7,
-    'suppAa': 80
+    'suppAa': 81
   },
   'variantNote': 'This is a different question set from original HLE, HLE-Rolling, and HLE-Verified. Highest-effort no-tools and web-and-code runs have separate tables.',
-  'suppNote': '补充 87 个主源未收录的模型(datalearner 转录 7 · AA 复测 80),按只补缺规则入库,档位已在表内逐行标注',
+  'suppNote': '补充 88 个主源未收录的模型(datalearner 转录 7 · AA 复测 81),按只补缺规则入库,档位已在表内逐行标注',
   'desc': 'HLE-Diamond:Humanity\'s Last Exam 的 1,000 题精炼子集(500 道推理题 + 500 道知识题),用作原 2500 题全量集饱和后的更高区分度版本;主源统一为无工具、high reasoning 口径。⚠️ 它与原 HLE(2500 题)、HLE-Rolling、HLE-Verified 是不同题集,分数不可直接比较。主源 benchlm.ai 只收录 25 个模型,故另接两路只补缺渠道(datalearner 转录、AA 复测),补入条目档位可能为 max/xhigh/thinking,已在表内逐行标注,不与主源 high 口径混算。',
   'models': [
     {
@@ -1380,6 +1380,20 @@ window.HLE_DIAMOND = {
     },
     {
       'rank': 92,
+      'model': 'Ling 3.0 Flash Fin',
+      'org': 'Ant Group',
+      'score': 5.4,
+      'effort': 'default',
+      'harness': 'No tools',
+      'context': null,
+      'license': null,
+      'src': 'aa',
+      'date': '2026-09-11',
+      'protocol': '无工具',
+      'protocolNote': 'No tools · default reasoning'
+    },
+    {
+      'rank': 93,
       'model': 'Command A+',
       'org': 'Cohere',
       'score': 5.1,
@@ -1393,7 +1407,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 93,
+      'rank': 94,
       'model': 'Ministral 3 3B',
       'org': 'Mistral AI',
       'score': 5.1,
@@ -1407,7 +1421,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 94,
+      'rank': 95,
       'model': 'Mercury 2.5',
       'org': 'Inception',
       'score': 5.1,
@@ -1421,7 +1435,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 95,
+      'rank': 96,
       'model': 'Qwen3.5-9B',
       'org': 'Alibaba',
       'score': 4.8,
@@ -1435,7 +1449,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · thinking reasoning'
     },
     {
-      'rank': 96,
+      'rank': 97,
       'model': 'gpt-oss-20b',
       'org': 'OpenAI',
       'score': 4.8,
@@ -1449,7 +1463,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 97,
+      'rank': 98,
       'model': 'Solar Pro 4',
       'org': 'Upstage',
       'score': 4.7,
@@ -1463,7 +1477,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 98,
+      'rank': 99,
       'model': 'Mistral Medium 3.5',
       'org': 'Mistral AI',
       'score': 4.7,
@@ -1477,7 +1491,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 99,
+      'rank': 100,
       'model': 'Claude Haiku 4.5',
       'org': 'Anthropic',
       'score': 4.5,
@@ -1491,7 +1505,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · thinking reasoning'
     },
     {
-      'rank': 100,
+      'rank': 101,
       'model': 'Nemotron 3.5 Lightning',
       'org': 'NVIDIA',
       'score': 4.5,
@@ -1505,7 +1519,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 101,
+      'rank': 102,
       'model': 'Mistral Large 3',
       'org': 'Mistral AI',
       'score': 4.5,
@@ -1519,7 +1533,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 102,
+      'rank': 103,
       'model': 'Mistral Small 4',
       'org': 'Mistral AI',
       'score': 4.4,
@@ -1533,7 +1547,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · thinking reasoning'
     },
     {
-      'rank': 103,
+      'rank': 104,
       'model': 'Ministral 3 14B',
       'org': 'Mistral AI',
       'score': 4.4,
@@ -1547,7 +1561,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 104,
+      'rank': 105,
       'model': 'Ministral 3 8B',
       'org': 'Mistral AI',
       'score': 4.4,
@@ -1561,7 +1575,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 105,
+      'rank': 106,
       'model': 'Granite 4.2 30B',
       'org': 'IBM',
       'score': 4.3,
@@ -1575,7 +1589,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 106,
+      'rank': 107,
       'model': 'North Mini Code',
       'org': 'Cohere',
       'score': 4.2,
@@ -1589,7 +1603,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 107,
+      'rank': 108,
       'model': 'Granite 4.2 8B',
       'org': 'IBM',
       'score': 4,
@@ -1603,7 +1617,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 108,
+      'rank': 109,
       'model': 'gpt-oss-120b',
       'org': 'OpenAI',
       'score': 3.8,
@@ -1617,7 +1631,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · high reasoning'
     },
     {
-      'rank': 109,
+      'rank': 110,
       'model': 'LFM3-1.7B',
       'org': 'Liquid AI',
       'score': 3.8,
@@ -1631,7 +1645,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 110,
+      'rank': 111,
       'model': 'MiniCPM5-2B',
       'org': 'OpenBMB',
       'score': 3.8,
@@ -1645,7 +1659,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · default reasoning'
     },
     {
-      'rank': 111,
+      'rank': 112,
       'model': 'Gemma 4 E4B',
       'org': 'Google',
       'score': 3.7,
@@ -1659,7 +1673,7 @@ window.HLE_DIAMOND = {
       'protocolNote': 'No tools · thinking reasoning'
     },
     {
-      'rank': 112,
+      'rank': 113,
       'model': 'Granite 4.2 3B',
       'org': 'IBM',
       'score': 2.9,

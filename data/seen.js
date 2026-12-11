@@ -4,7 +4,7 @@
 // 判定:isNew = 记录存在 且 firstSeen>since 且 0<=(updated-firstSeen)<=7 天。
 window.SEEN = {
   'since': '2026-07-09',
-  'updated': '2026-12-10',
+  'updated': '2026-12-11',
   'entries': {
     'deepswe|claude-fable-5': '2026-07-09',
     'deepswe|gpt-5-5': '2026-07-09',
@@ -400,6 +400,34 @@ window.SEEN = {
     'llm|MiniMax-M4 (max)': '2026-12-04',
     'tbench|Amazon Ergo 1.0': '2026-12-05',
     'llm|Muse Ember 1.1 (max)': '2026-12-09',
-    'tbench|Muse Ember 1.1': '2026-12-10'
+    'tbench|Muse Ember 1.1': '2026-12-10',
+    'deepswe|Hy4 Flash': '2026-12-11',
+    'deepswe|Qwen4-35B-A3B': '2026-12-11',
+    'deepswe|SWE-2 Flash': '2026-12-11',
+    'deepswe|MAI Code 2 Flash': '2026-12-11',
+    'deepswe|Claude Haiku 5.5': '2026-12-11',
+    'deepswe|DeepSeek V4 Flash 0731': '2026-12-11',
+    'deepswe|Inkling 2 Mini': '2026-12-11',
+    'deepswe|Beam': '2026-12-11',
+    'deepswe|Nemotron 3.5 Super VL': '2026-12-11',
+    'deepswe|Inkling-Small': '2026-12-11',
+    'deepswe|Muse Glimmer-30B': '2026-12-11',
+    'deepswe|Gemma 4 31B': '2026-12-11',
+    'datalearner|GPT-6 Luna': '2026-12-11',
+    'datalearner|Hy4 Flash': '2026-12-11',
+    'datalearner|DeepSeek V4 Pro 0813': '2026-12-11',
+    'datalearner|Qwen4-35B-A3B': '2026-12-11',
+    'datalearner|Mistral Large 4': '2026-12-11',
+    'datalearner|SWE-2 Flash': '2026-12-11',
+    'datalearner|Muse Spark Open': '2026-12-11',
+    'datalearner|MAI Code 2 Flash': '2026-12-11',
+    'datalearner|Claude Haiku 5.5': '2026-12-11',
+    'datalearner|DeepSeek V4 Flash 0731': '2026-12-11',
+    'datalearner|Inkling 2 Mini': '2026-12-11',
+    'datalearner|Beam': '2026-12-11',
+    'datalearner|Nemotron 3.5 Super VL': '2026-12-11',
+    'datalearner|Inkling-Small': '2026-12-11',
+    'datalearner|Muse Glimmer-30B': '2026-12-11',
+    'datalearner|Gemma 4 31B': '2026-12-11'
   }
 };

@@ -1,4 +1,4 @@
-// 数据源:FrontierRSI v1.1(frontier-rsi.org,指纹更新 2026-12-10)
+// 数据源:FrontierRSI v1.1(frontier-rsi.org,指纹更新 2026-12-11)
 // 来源:https://frontier-rsi.org/data.js
 // 口径:27 个 RSI 任务(预训练/后训练/推理/内核),每任务 agent 实际改进后按 reward 0-1 打分;
 //      score=跨任务 avg 平均 ×100(%);categories=各领域均分
@@ -7,10 +7,10 @@ window.FRONTIERRSI = {
   'source': 'FrontierRSI v1.1',
   'url': 'https://frontier-rsi.org/data.js',
   'officialUrl': 'https://frontier-rsi.org/',
-  'updated': '2026-12-10',
-  'refreshedAt': '2026-12-10 18:36',
+  'updated': '2026-12-11',
+  'refreshedAt': '2026-12-11 14:02',
   'stats': {
-    'models': 14,
+    'models': 18,
     'tasks': 27
   },
   'desc': 'FrontierRSI v1.1(frontier-rsi.org):评测「模型能不能做改进自己所需的研发」——27 个任务覆盖预训练(优化器/目标函数/架构)、后训练与 harness、推理与服务、H100 内核,agent 需产出可验证的改进,按 reward 0-1 打分;总分是跨任务均值的百分比。',
@@ -151,6 +151,21 @@ window.FRONTIERRSI = {
       'rank': 9
     },
     {
+      'model': 'GLM 5.4',
+      'score': 17.6,
+      'tasks': 27,
+      'harness': 'Claude Code',
+      'effort': 'max',
+      'categories': {
+        'pretrain': 20.7,
+        'posttrain': 3,
+        'inference': 27.2,
+        'kernels': 23.6
+      },
+      'src': 'official',
+      'rank': 10
+    },
+    {
       'model': 'MiniMax M4',
       'score': 15.7,
       'tasks': 27,
@@ -163,7 +178,7 @@ window.FRONTIERRSI = {
         'kernels': 24.2
       },
       'src': 'official',
-      'rank': 10
+      'rank': 11
     },
     {
       'model': 'Kimi K3.1 Pro',
@@ -178,7 +193,7 @@ window.FRONTIERRSI = {
         'kernels': 19
       },
       'src': 'official',
-      'rank': 11
+      'rank': 12
     },
     {
       'model': 'Muse Wonder 1.0',
@@ -193,7 +208,37 @@ window.FRONTIERRSI = {
         'kernels': 16.6
       },
       'src': 'official',
-      'rank': 12
+      'rank': 13
+    },
+    {
+      'model': 'GLM 5.3',
+      'score': 12.4,
+      'tasks': 27,
+      'harness': 'Claude Code',
+      'effort': 'max',
+      'categories': {
+        'pretrain': 8.6,
+        'posttrain': 10.1,
+        'inference': 13.3,
+        'kernels': 16
+      },
+      'src': 'official',
+      'rank': 14
+    },
+    {
+      'model': 'DeepSeek V4.1 Flash',
+      'score': 11.8,
+      'tasks': 27,
+      'harness': 'Claude Code',
+      'effort': 'max',
+      'categories': {
+        'pretrain': 7.9,
+        'posttrain': 6.7,
+        'inference': 13.9,
+        'kernels': 17.2
+      },
+      'src': 'official',
+      'rank': 15
     },
     {
       'model': 'Grok 4.7',
@@ -208,7 +253,7 @@ window.FRONTIERRSI = {
         'kernels': 9.9
       },
       'src': 'official',
-      'rank': 13
+      'rank': 16
     },
     {
       'model': 'Inkling 2 Small',
@@ -223,7 +268,22 @@ window.FRONTIERRSI = {
         'kernels': 14.7
       },
       'src': 'official',
-      'rank': 14
+      'rank': 17
+    },
+    {
+      'model': 'Ernie 5.5 Flash',
+      'score': 7.8,
+      'tasks': 27,
+      'harness': 'Claude Code',
+      'effort': 'high',
+      'categories': {
+        'pretrain': 0,
+        'posttrain': 3,
+        'inference': 8.9,
+        'kernels': 15.7
+      },
+      'src': 'official',
+      'rank': 18
     }
   ]
 };

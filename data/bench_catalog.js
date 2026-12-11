@@ -1,5 +1,5 @@
-// 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2026-12-10)
-// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2026-12-10
+// 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2026-12-11)
+// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2026-12-11
 // 用途:权威基准页章节标题旁标注榜单状态(Active/Near-saturated/Saturated/Retired),
 //   按 id 对齐站内榜单;仅作提示,不参与综合分与命中数。
 // 边界:本文件不含分数。leader/leader_score 属各发布方,站内不从目录取分。
@@ -11,9 +11,9 @@ window.BENCH_CATALOG = {
   'source': 'BenchLeader 基准目录',
   'url': 'https://www.benchleader.com/zh/benchmarks',
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
-  'asOf': '2026-12-10',
-  'updated': '2026-12-10',
-  'refreshedAt': '2026-12-10 18:36',
+  'asOf': '2026-12-11',
+  'updated': '2026-12-11',
+  'refreshedAt': '2026-12-11 14:02',
   'total': 343,
   'benchmarks': [
     {
@@ -331,8 +331,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena WebDev',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 165,
-      'lastResult': '2026-12-08',
+      'configs': 166,
+      'lastResult': '2026-12-10',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_webdev',
       'aliases': [
         'arena',
@@ -361,7 +361,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
       'configs': 75,
-      'lastResult': '2026-12-09',
+      'lastResult': '2026-12-10',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent',
       'inIndex': true,
       'weight': 0.5
@@ -542,7 +542,7 @@ window.BENCH_CATALOG = {
       'name': 'AA Progress Index v1',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 719,
+      'configs': 723,
       'lastResult': '2026-12-10',
       'url': 'https://www.benchleader.com/benchmarks/aa_progress_index',
       'aliases': [
@@ -816,8 +816,8 @@ window.BENCH_CATALOG = {
       'name': 'Vals Index',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 47,
-      'lastResult': '2026-12-08',
+      'configs': 30,
+      'lastResult': '2026-12-10',
       'url': 'https://www.benchleader.com/benchmarks/vals_index'
     },
     {
@@ -898,8 +898,8 @@ window.BENCH_CATALOG = {
       'id': 'matharena_arxivmath',
       'name': 'ArXivMath',
       'publisher': 'MathArena',
-      'status': 'Saturated',
-      'configs': 12,
+      'status': 'Active',
+      'configs': 7,
       'lastResult': null,
       'url': 'https://www.benchleader.com/benchmarks/matharena_arxivmath'
     },
@@ -908,7 +908,7 @@ window.BENCH_CATALOG = {
       'name': 'SmallMath',
       'publisher': 'MathArena',
       'status': 'Saturated',
-      'configs': 28,
+      'configs': 29,
       'lastResult': null,
       'url': 'https://www.benchleader.com/benchmarks/matharena_smallmath'
     },
@@ -916,8 +916,8 @@ window.BENCH_CATALOG = {
       'id': 'matharena_brokenarxiv',
       'name': 'BrokenArXiv',
       'publisher': 'MathArena',
-      'status': 'Near-saturated',
-      'configs': 12,
+      'status': 'Active',
+      'configs': 6,
       'lastResult': null,
       'url': 'https://www.benchleader.com/benchmarks/matharena_brokenarxiv'
     },
@@ -1630,8 +1630,8 @@ window.BENCH_CATALOG = {
       'name': 'Legal Research Bench',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 105,
-      'lastResult': '2026-12-08',
+      'configs': 41,
+      'lastResult': '2026-12-09',
       'url': 'https://www.benchleader.com/benchmarks/vals_legal_research',
       'aliases': [
         'legal research'
@@ -1997,8 +1997,8 @@ window.BENCH_CATALOG = {
       'name': 'Vals Legal Index',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 48,
-      'lastResult': '2026-12-08',
+      'configs': 39,
+      'lastResult': '2026-12-09',
       'url': 'https://www.benchleader.com/benchmarks/vals_legal_index'
     },
     {
@@ -2399,7 +2399,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
       'configs': 75,
-      'lastResult': '2026-12-09',
+      'lastResult': '2026-12-10',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_task'
     },
     {
@@ -3267,7 +3267,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 205,
-      'lastResult': '2026-12-10',
+      'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
         'design arena',
@@ -3281,8 +3281,8 @@ window.BENCH_CATALOG = {
       'name': 'Design Arena Agentic',
       'publisher': 'Design Arena',
       'status': 'Active',
-      'configs': 104,
-      'lastResult': '2026-12-10',
+      'configs': 105,
+      'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/designarena_agentic',
       'aliases': [
         'design arena',
@@ -3297,7 +3297,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 199,
-      'lastResult': '2026-12-10',
+      'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/designarena_code',
       'aliases': [
         'design arena',
@@ -4002,7 +4002,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
       'configs': 75,
-      'lastResult': '2026-12-09',
+      'lastResult': '2026-12-10',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_index',
       'aliases': [
         'arena',
@@ -4015,7 +4015,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
       'configs': 75,
-      'lastResult': '2026-12-09',
+      'lastResult': '2026-12-10',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_praise'
     },
     {
@@ -4024,7 +4024,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
       'configs': 75,
-      'lastResult': '2026-12-09',
+      'lastResult': '2026-12-10',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_steerability'
     },
     {
@@ -4033,7 +4033,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
       'configs': 75,
-      'lastResult': '2026-12-09',
+      'lastResult': '2026-12-10',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_bash'
     },
     {
