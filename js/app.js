@@ -2058,10 +2058,27 @@
       document.getElementById("octaCostSave").addEventListener("click", function () {
         var inst = window.CH.inst("octaCostScatter");
         if (!inst) return;
+        var dataUrl = inst.getDataURL({ type: "png", pixelRatio: 2, backgroundColor: "#fff" });
+        // 走 blob 通道下载:data: URL 直接挂到 <a download> 上,在部分浏览器/受限策略下
+        // 不会派发下载事件,表现就是“点了没反应”。blob 是标准下载路径,稳定得多。
+        var href = dataUrl, objUrl = null;
+        try {
+          var bin = atob(dataUrl.slice(dataUrl.indexOf(",") + 1));
+          var arr = new Uint8Array(bin.length);
+          for (var i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+          objUrl = URL.createObjectURL(new Blob([arr], { type: "image/png" }));
+          href = objUrl;
+        } catch (e) { /* 老浏览器退回 data URL */ }
         var a = document.createElement("a");
-        a.href = inst.getDataURL({ type: "png", pixelRatio: 2, backgroundColor: "#fff" });
+        a.href = href;
         a.download = "octathlon-score-cost.png";
+        a.style.display = "none";
+        document.body.appendChild(a);
         a.click();
+        setTimeout(function () {
+          if (a.parentNode) a.parentNode.removeChild(a);
+          if (objUrl) URL.revokeObjectURL(objUrl);
+        }, 4000);
       });
     }
   }
@@ -4568,7 +4585,7 @@
     modeldial: { src: "data/modeldial.js?v=20261116a", global: "MODELDIAL" },
     releases: { src: "data/releases.js?v=20261119b", global: "RELEASES" },
     aicodingdaily: { src: "data/aicodingdaily.js?v=20261110b", global: "AICODINGDAILY" },
-    octathlon: { src: "data/octathlon.js?v=20261212d", global: "OCTATHLON" },
+    octathlon: { src: "data/octathlon.js?v=20261212f", global: "OCTATHLON" },
     seen: { src: "data/seen.js?v=20261116b", global: "SEEN" },
     news: { src: "data/news.js?v=20260921a", global: "NEWS" },
     // ===== 仅展示榜(权威基准页 / 套餐对比页首屏,其余页面从不加载) =====
