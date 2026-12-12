@@ -2,10 +2,10 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-07',
+  'updated': '2026-12-12',
   'stats': {
-    'total': 365,
-    'knownVendor': 336,
+    'total': 366,
+    'knownVendor': 337,
     'otherVendor': 29,
     'skippedManual': 2530,
     'skippedNonModel': 5
@@ -757,6 +757,15 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'GPT 5.4 Nano 2026 03 17',
         'Gpt 5.4 Nano 2026 03 17'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'GPT 6.3 Astra',
+      'vendor': 'OpenAI',
+      'color': '#35C7A4',
+      'aliases': [
+        'GPT 6.3 Astra'
       ],
       'auto': true
     },
