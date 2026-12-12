@@ -55,7 +55,7 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="preload" href="assets/fonts/saira-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css?v=20261127a" />
-  <link rel="stylesheet" href="css/octathlon.css?v=20261128b" />
+  <link rel="stylesheet" href="css/octathlon.css?v=20261212a" />
   <!-- 矩阵三层悬停联动(数字/整行/整列 + 非交叉区压暗)。2026-11-26 修:
        这两行原先只手工加在 17 个生成页里,下一次 build_pages 从模板重建就被抹掉了(630f690),
        悬停动效随之消失。放进模板后,重新生成、每日刷新都不会再丢。 -->
@@ -77,9 +77,9 @@
        故由 js/app.js 的 renderChangelog() 在首次进入本页时按需注入(缓存戳见 CL_DATA_SRC)。 -->
   <!-- 业务脚本 -->
   <script defer src="js/data.js?v=20261128b"></script>
-  <script defer src="js/charts.js?v=20261030a"></script>
+  <script defer src="js/charts.js?v=20261212a"></script>
   <script defer src="js/compare.js?v=20261127a"></script>
-  <script defer src="js/app.js?v=20261128b"></script>
+  <script defer src="js/app.js?v=20261212a"></script>
   <!-- 引用/导出:页面级「引用此榜单」+ 每表 CSV,表格重建后自动补按钮 -->
   <script defer src="js/export.js?v=20261126a"></script>
   <!-- llm2014 宽表:顶部横向滑动条 + 固定 #/模型列 -->
@@ -461,8 +461,28 @@
         <p class="octa-sub">总分 = 10 个类别按权重相加(每类 10%,类内各题平分);标准评判题由程序校验,主动设计题由两位评分员各评一次取平均。</p>
         <div class="table-wrap"><table id="octaTable" class="data-table"></table></div>
       </div>
+      <div class="octa-sec octa-cost">
+        <div class="octa-cost-head">
+          <h2 class="section-title"><span class="title-index">02</span>成绩与开销</h2>
+          <div class="octa-cost-ctrl">
+            <span class="octa-cost-lab">纵轴<select id="octaCostY" class="select"></select></span>
+            <span class="octa-cost-lab">开销<select id="octaCostX" class="select">
+              <option value="sub">订阅折算</option><option value="api">API 等值</option><option value="token">Token 用量</option>
+            </select></span>
+            <button type="button" class="octa-cost-save" id="octaCostSave">存为图片</button>
+          </div>
+        </div>
+        <p class="octa-sub">横轴开销、纵轴成绩:越靠左上越划算。紫线为帕累托前沿,灰线为厂商内部前沿,其余为前沿下方的点;悬浮看口径,源站未给开销的模型不进图。</p>
+        <div class="octa-cost-figs">
+          <span class="octa-fig octa-fig-front">帕累托前沿</span>
+          <span class="octa-fig octa-fig-vendor">厂商自家的前沿</span>
+          <span class="octa-fig octa-fig-rest">前沿下方</span>
+          <span class="octa-cost-count" id="octaCostCount"></span>
+        </div>
+        <div id="octaCostScatter" class="chart chart-scatter chart-tall"></div>
+      </div>
       <div class="octa-sec">
-        <h2 class="section-title"><span class="title-index">02</span>类别成绩</h2>
+        <h2 class="section-title"><span class="title-index">03</span>类别成绩</h2>
         <p class="octa-sub">10 个类别各占 10 分;悬浮表头可看类别说明。</p>
         <div class="table-wrap"><table id="octaCatTable" class="data-table"></table></div>
       </div>

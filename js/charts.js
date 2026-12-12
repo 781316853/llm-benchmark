@@ -277,6 +277,13 @@
     // 回放因所在页不可见而暂缓的绘制请求;renderPage 每次渲染后调用(队列为空时零开销)
     flush: flushPending,
     // 供 app/compare 取当前主题的品牌色,避免把色值写死在调用方
-    brand: function () { return palette().brand; }
+    brand: function () { return palette().brand; },
+    // 主题取色:给需要自建 option(线图/面积/多系列)的调用方,避免把色值写死在业务代码里
+    // panel 为面板底色(标签描边光晕用),octathlon 皮肤下取 --oct-panel
+    theme: function () {
+      var C = palette();
+      C.panel = tok("--oct-panel", tok("--panel", "#FFFFFF"));
+      return { c: C, a: axisStyle() };
+    }
   };
 })();

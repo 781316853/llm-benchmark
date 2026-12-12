@@ -1882,6 +1882,177 @@
         '<a href="' + esc(src.boardUrl || "") + '" target="_blank" rel="noopener">排行总榜 ↗</a>' +
         (src.aboutUrl ? ' · <a href="' + esc(src.aboutUrl) + '" target="_blank" rel="noopener">挑战赛说明 ↗</a>' : "") +
         (src.repoUrl ? ' · <a href="' + esc(src.repoUrl) + '" target="_blank" rel="noopener">题目与评测脚本 ↗</a>' : "") + '</div>';
+
+    OCTA_COST_CATS = cats;
+    var ySel = document.getElementById("octaCostY");
+    if (ySel && !ySel.options.length) {
+      ySel.innerHTML = '<option value="total">' + esc(T("总分")) + '</option><option value="standard">' + esc(T("标准评判题")) + '</option>' +
+        '<option value="design">' + esc(T("主动设计题")) + '</option>' +
+        cats.map(function (k) { return '<option value="' + esc(k.key) + '">' + esc(T(k.name)) + '</option>'; }).join("");
+    }
+    renderOctaCost(ms);
+  }
+
+  // ===== 成绩与开销:横轴开销口径 × 纵轴成绩指标的帕累托散点 =====
+  // 源站「SCORE × COST」那张图的本地版:x 越左、y 越上越划算,紫线为帕累托前沿,
+  // 灰线为厂商自家前沿,其余点用半透明小圆表示。开销口径可切订阅折算 / API 等值 / Token。
+  var OCTA_COST = { y: "total", x: "sub", bound: false };
+  var OCTA_COST_CATS = [];
+  function octaCostNum(v) { return (v == null || !isFinite(v)) ? null : Number(v); }
+  function octaCostName(m) { return (m.canon && m.canon.id) || m.name; }
+  function octaCostVendor(m) { return (m.canon && m.canon.vendor) || m.vendor || "其他"; }
+  // 任一维缺值即不进图(源站「—」的行),口径与表格里的开销列一致
+  function octaCostPoints(ms) {
+    return ms.map(function (m) {
+      var c = m.cost || {};
+      var x = OCTA_COST.x === "api" ? octaCostNum(c.apiCny)
+        : OCTA_COST.x === "token" ? octaCostNum(c.tokens) : octaCostNum(c.cny);
+      var y = OCTA_COST.y === "total" ? octaCostNum(m.score)
+        : OCTA_COST.y === "standard" ? octaCostNum(m.standard)
+        : OCTA_COST.y === "design" ? octaCostNum(m.design)
+        : octaCostNum((m.categories || {})[OCTA_COST.y]);
+      if (x == null || y == null) return null;
+      return { x: x, y: y, m: m, name: octaCostName(m), vendor: octaCostVendor(m) };
+    }).filter(Boolean);
+  }
+  // 帕累托前沿:按开销升序扫一遍,分数创新高者上榜
+  function octaPareto(pts) {
+    var best = -Infinity;
+    return pts.slice().sort(function (a, b) { return a.x - b.x || b.y - a.y; }).filter(function (p) {
+      if (p.y <= best) return false;
+      best = p.y;
+      return true;
+    });
+  }
+  function octaEn() { return /^en/i.test(document.documentElement.lang || ""); }
+  function octaCompact(v) {
+    if (v == null || !isFinite(v)) return "—";
+    try {
+      return new Intl.NumberFormat(/^en/i.test(document.documentElement.lang || "") ? "en" : "zh-CN",
+        { notation: "compact", maximumFractionDigits: 1 }).format(v);
+    } catch (e) {
+      return v >= 1e8 ? (v / 1e8).toFixed(1) + " 亿" : (v >= 1e4 ? Math.round(v / 1e4) + " 万" : String(Math.round(v)));
+    }
+  }
+  function octaCostAxisLabel(v) {
+    if (OCTA_COST.x === "token") return octaCompact(v);
+    return "¥" + (v >= 100 ? Math.round(v) : Math.round(v * 10) / 10);
+  }
+  function renderOctaCost(ms) {
+    var box = document.getElementById("octaCostScatter");
+    if (!box) return;
+    var C = window.CH.theme ? window.CH.theme() : { c: {}, a: {} };
+    var c = C.c || {}, A = C.a || {};
+    var pts = octaCostPoints(ms);
+    var front = octaPareto(pts);
+    var onFront = {};
+    front.forEach(function (p) { onFront[p.name + "@" + p.x] = 1; });
+    var rest = pts.filter(function (p) { return !onFront[p.name + "@" + p.x]; });
+    // 厂商自家前沿:同一厂商内部的帕累托线,用 null 断点串成一条系列(图例只占一项)
+    var byVendor = {}, segs = [];
+    pts.forEach(function (p) { (byVendor[p.vendor] = byVendor[p.vendor] || []).push(p); });
+    Object.keys(byVendor).forEach(function (v) {
+      var f = byVendor[v].length < 2 ? [] : octaPareto(byVendor[v]);
+      if (f.length < 2) return;
+      f.forEach(function (p) { segs.push([p.x, p.y]); });
+      segs.push([null, null]);
+    });
+    var byName = {};
+    pts.forEach(function (p) { byName[p.name] = p; });
+    var xName = T(OCTA_COST.x === "api" ? "官方 API 等值开销(¥)"
+      : OCTA_COST.x === "token" ? "13 题累计 Token" : "测试开销(¥ · 订阅折算)");
+    var yName = T(OCTA_COST.y === "total" ? "总分"
+      : OCTA_COST.y === "standard" ? "标准评判题"
+      : OCTA_COST.y === "design" ? "主动设计题"
+      : (OCTA_COST_CATS.filter(function (k) { return k.key === OCTA_COST.y; })[0] || {}).name || OCTA_COST.y);
+    var label = { show: true, position: "right", distance: 5, align: "left", color: c.textTertiary, fontSize: 10,
+      textBorderColor: c.panel, textBorderWidth: 2.5 };
+    // 28 个点 + 逐点标签:不走进场动画,否则标签在 600ms 内反复重排,首屏也像没画出来
+    var option = {
+      animation: false,
+      grid: { left: 58, right: 88, top: 26, bottom: 58 },
+      tooltip: { trigger: "item", confine: true, formatter: function (p) {
+        var q = byName[p.value[2]];
+        if (!q) return "";
+        var m = q.m, cost = m.cost || {};
+        var raw = OCTA_COST.x === "token" ? cost.tokens : OCTA_COST.x === "api" ? cost.apiCny : cost.cny;
+        var scale = OCTA_COST.x === "token" ? octaCompact(raw)
+          : "¥" + (raw >= 100 ? Math.round(raw) : Math.round(raw * 10) / 10);
+        var basis = cost.basis === "subscription" ? T("按订阅折算") : cost.basis === "api" ? T("按 API 标价") : "";
+        var plan = cost.plan && cost.plan.name ? " · " + esc(cost.plan.name) : "";
+        var rankTxt = octaEn() ? " · #" + esc(m.rank) : " · 第 " + esc(m.rank) + " 名";
+        return "<b>" + esc(q.name) + "</b> · " + esc(q.vendor) +
+          "<br/>" + T("总分") + " <b>" + esc(m.score) + "</b> · " + T("标准题") + " " + esc(m.standard != null ? m.standard : "—") +
+          " · " + T("设计题") + " " + esc(m.design != null ? m.design : "—") +
+          "<br/>" + T("开销") + " " + esc(scale) + (basis ? "(" + basis + plan + ")" : "") +
+          "<br/>" + T("Token") + " " + esc(octaCompact(cost.tokens)) + " · " + T("TPS") + " " + esc(cost.tps != null ? cost.tps : "—") +
+          "<br/>" + esc(m.agent || "—") + " · " + esc(m.effort || "—") + rankTxt;
+      } },
+      // 注意:主题的 axisStyle 里也带 axisLabel,直接 Object.assign 会把 formatter 盖掉,
+      // 所以轴样式合并后必须再单独写回 axisLabel(保留 formatter)。
+      xAxis: Object.assign({}, {
+        type: "value", min: 0, name: xName, nameLocation: "middle", nameGap: 34,
+        nameTextStyle: { color: c.textTertiary, fontSize: 11 }
+      }, A, { axisLabel: Object.assign({}, (A.axisLabel || {}),
+        { color: c.textDim, fontSize: 10.5, formatter: octaCostAxisLabel }) }),
+      yAxis: Object.assign({}, {
+        type: "value", min: 0, max: 100, name: yName, nameLocation: "end", nameGap: 12,
+        nameTextStyle: { color: c.textTertiary, fontSize: 11, align: "left" }
+      }, A),
+      series: [
+        { name: "厂商自家的前沿", type: "line", data: segs, symbol: "none", smooth: false,
+          connectNulls: false, silent: true, z: 1,
+          lineStyle: { color: c.textTertiary, width: 1, opacity: .5 } },
+        // 前沿线只画线,点归到下面的散点系列里 —— 这样所有标签同属一个系列,
+        // labelLayout.hideOverlap 才能跨“前沿/非前沿”统一避让(分两个系列时会互相压字)。
+        { name: "帕累托前沿", type: "line", z: 3, smooth: false, silent: true, symbol: "none",
+          data: front.map(function (p) { return [p.x, p.y]; }),
+          lineStyle: { color: c.brand, width: 1.8 },
+          areaStyle: { color: c.brand, opacity: .07, origin: "start" } },
+        { name: "模型开销与成绩", type: "scatter", z: 2,
+          data: pts.map(function (p) {
+            var hot = !!onFront[p.name + "@" + p.x];
+            return { value: [p.x, p.y, p.name],
+              symbolSize: hot ? 9 : 7,
+              itemStyle: hot
+                ? { color: c.brand, opacity: 1, borderColor: c.panel, borderWidth: 1.5 }
+                : { color: c.textDim, opacity: .45, borderColor: c.panel, borderWidth: 1 },
+              label: hot ? { color: c.text, fontWeight: 600, fontSize: 10.5 } : {} };
+          }),
+          symbol: "circle",
+          itemStyle: { color: c.textDim, opacity: .45, borderColor: c.panel, borderWidth: 1 },
+          label: Object.assign({}, label, { formatter: function (p) { return p.value[2]; } }),
+          labelLayout: { hideOverlap: true },
+          emphasis: { scale: 1.4, itemStyle: { color: c.brand, opacity: 1 },
+            label: { color: c.text, fontWeight: 600 } } }
+      ]
+    };
+    window.CH.apply("octaCostScatter", option);
+    var miss = ms.length - pts.length;
+    document.getElementById("octaCostCount").textContent = octaEn()
+      ? pts.length + " of " + ms.length + " models plotted" + (miss ? " (" + miss + " without a cost)" : "") +
+        " · " + front.length + " on the frontier"
+      : "入图 " + pts.length + " / " + ms.length + " 个模型" + (miss ? "(" + miss + " 个源站未给开销)" : "") +
+        " · 前沿 " + front.length + " 个";
+    if (!OCTA_COST.bound) {
+      OCTA_COST.bound = true;
+      document.getElementById("octaCostY").addEventListener("change", function (e) {
+        OCTA_COST.y = e.target.value;
+        renderOctaCost(D.octathlon());
+      });
+      document.getElementById("octaCostX").addEventListener("change", function (e) {
+        OCTA_COST.x = e.target.value;
+        renderOctaCost(D.octathlon());
+      });
+      document.getElementById("octaCostSave").addEventListener("click", function () {
+        var inst = window.CH.inst("octaCostScatter");
+        if (!inst) return;
+        var a = document.createElement("a");
+        a.href = inst.getDataURL({ type: "png", pixelRatio: 2, backgroundColor: "#fff" });
+        a.download = "octathlon-score-cost.png";
+        a.click();
+      });
+    }
   }
 
   // ===== 7) 权威基准测试(权威基准) =====
@@ -4386,7 +4557,7 @@
     modeldial: { src: "data/modeldial.js?v=20261116a", global: "MODELDIAL" },
     releases: { src: "data/releases.js?v=20261119b", global: "RELEASES" },
     aicodingdaily: { src: "data/aicodingdaily.js?v=20261110b", global: "AICODINGDAILY" },
-    octathlon: { src: "data/octathlon.js?v=20261124a", global: "OCTATHLON" },
+    octathlon: { src: "data/octathlon.js?v=20261212a", global: "OCTATHLON" },
     seen: { src: "data/seen.js?v=20261116b", global: "SEEN" },
     news: { src: "data/news.js?v=20260921a", global: "NEWS" },
     // ===== 仅展示榜(权威基准页 / 套餐对比页首屏,其余页面从不加载) =====

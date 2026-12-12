@@ -2677,3 +2677,35 @@ html[data-theme="dark"] body {
   background-color: var(--panel);
   background-image: linear-gradient(var(--row-hover), var(--row-hover));
 }
+
+/* ---------- 成绩与开销(octathlon 第 02 节:横轴开销 × 纵轴成绩的帕累托散点) ---------- */
+.octa-cost-head { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.octa-cost-head .section-title { flex: 1 1 auto; margin: 0; }
+.octa-cost-ctrl { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-left: auto; }
+.octa-cost-lab { display: inline-flex; align-items: center; gap: 6px;
+  font-size: var(--fs-2xs); color: var(--oct-ink-3); letter-spacing: .04em; }
+.octa-cost-ctrl .select { height: 30px; padding: 0 26px 0 9px; font-size: var(--fs-2xs);
+  border: 1px solid var(--oct-rule); border-radius: 0; background: var(--oct-panel); color: var(--oct-ink); }
+.octa-cost-save { height: 30px; padding: 0 14px; border: 1px solid var(--oct-ink); border-radius: 0;
+  background: var(--oct-ink); color: var(--oct-panel); font-size: var(--fs-2xs);
+  letter-spacing: .06em; cursor: pointer; transition: background .18s ease, border-color .18s ease; }
+.octa-cost-save:hover { background: var(--oct-blue-solid); border-color: var(--oct-blue-solid); }
+.octa-cost-save:focus-visible { outline: 2px solid var(--oct-blue); outline-offset: 2px; }
+.octa-cost-figs { display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
+  margin: 14px 0 6px; font-size: var(--fs-2xs); color: var(--oct-ink-3); }
+.octa-fig { display: inline-flex; align-items: center; gap: 7px; }
+.octa-fig::before { content: ""; width: 20px; height: 2px; background: currentColor; opacity: .5; }
+.octa-fig-front { color: var(--oct-blue); }
+.octa-fig-front::before { opacity: 1; height: 2px;
+  background: linear-gradient(currentColor, currentColor) no-repeat center / 100% 2px,
+    radial-gradient(currentColor 45%, transparent 46%) no-repeat center / 4px 4px; }
+.octa-fig-vendor { color: var(--oct-ink-3); }
+.octa-fig-vendor::before { background: repeating-linear-gradient(90deg, currentColor 0 3px, transparent 3px 6px); }
+.octa-fig-rest::before { width: 7px; height: 7px; border-radius: 50%; background: currentColor; opacity: .55; }
+.octa-cost-count { margin-left: auto; color: var(--oct-ink-3); font-variant-numeric: tabular-nums; }
+#octaCostScatter { border: 1px solid var(--oct-rule-soft); background: var(--oct-panel); }
+
+@media (max-width: 720px) {
+  .octa-cost-ctrl { width: 100%; margin-left: 0; }
+  #octaCostScatter { height: 420px; }
+}
