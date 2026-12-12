@@ -2069,6 +2069,12 @@
           objUrl = URL.createObjectURL(new Blob([arr], { type: "image/png" }));
           href = objUrl;
         } catch (e) { /* 老浏览器退回 data URL */ }
+        var btn = this, label = btn.textContent;
+        if (btn.dataset.busy !== "1") {          // 点击回执:让"有没有反应"一眼可辨
+          btn.dataset.busy = "1";
+          btn.textContent = document.documentElement.lang === "en" ? "Exporting…" : "导出中…";
+          setTimeout(function () { btn.textContent = label; delete btn.dataset.busy; }, 1200);
+        }
         var a = document.createElement("a");
         a.href = href;
         a.download = "octathlon-score-cost.png";
@@ -4585,7 +4591,7 @@
     modeldial: { src: "data/modeldial.js?v=20261116a", global: "MODELDIAL" },
     releases: { src: "data/releases.js?v=20261119b", global: "RELEASES" },
     aicodingdaily: { src: "data/aicodingdaily.js?v=20261110b", global: "AICODINGDAILY" },
-    octathlon: { src: "data/octathlon.js?v=20261212f", global: "OCTATHLON" },
+    octathlon: { src: "data/octathlon.js?v=20261212g", global: "OCTATHLON" },
     seen: { src: "data/seen.js?v=20261116b", global: "SEEN" },
     news: { src: "data/news.js?v=20260921a", global: "NEWS" },
     // ===== 仅展示榜(权威基准页 / 套餐对比页首屏,其余页面从不加载) =====
