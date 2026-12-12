@@ -2703,7 +2703,7 @@ html[data-theme="dark"] body {
 .octa-fig-vendor::before { background: repeating-linear-gradient(90deg, currentColor 0 3px, transparent 3px 6px); }
 .octa-fig-rest::before { width: 7px; height: 7px; border-radius: 50%; background: currentColor; opacity: .55; }
 .octa-cost-count { margin-left: auto; color: var(--oct-ink-3); font-variant-numeric: tabular-nums; }
-#octaCostScatter { border: 1px solid var(--oct-rule-soft); background: var(--oct-panel); }
+#octaCostScatter { border: 0; background: transparent; }
 
 @media (max-width: 720px) {
   .octa-cost-ctrl { width: 100%; margin-left: 0; }

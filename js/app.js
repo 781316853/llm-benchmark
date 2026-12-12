@@ -1955,7 +1955,9 @@
       var f = byVendor[v].length < 2 ? [] : octaPareto(byVendor[v]);
       if (f.length < 2) return;
       f.forEach(function (p) { segs.push([p.x, p.y]); });
-      segs.push([null, null]);
+      // 用裸 null 断开,而不是 [null,null]:后者在 ECharts 里是一个合法坐标点,
+      // connectNulls:false 不会断线,几条厂商前沿会被连成一条横跨全图的长虚线。
+      segs.push(null);
     });
     var byName = {};
     pts.forEach(function (p) { byName[p.name] = p; });
@@ -1965,12 +1967,12 @@
       : OCTA_COST.y === "standard" ? "标准评判题"
       : OCTA_COST.y === "design" ? "主动设计题"
       : (OCTA_COST_CATS.filter(function (k) { return k.key === OCTA_COST.y; })[0] || {}).name || OCTA_COST.y);
-    var label = { show: true, position: "right", distance: 5, align: "left", color: c.textTertiary, fontSize: 10,
-      textBorderColor: c.panel, textBorderWidth: 2.5 };
+    var label = { show: true, position: "right", distance: 4, align: "left", color: c.textTertiary, fontSize: 9.5,
+      textBorderColor: c.panel, textBorderWidth: 3 };
     // 28 个点 + 逐点标签:不走进场动画,否则标签在 600ms 内反复重排,首屏也像没画出来
     var option = {
       animation: false,
-      grid: { left: 58, right: 88, top: 26, bottom: 58 },
+      grid: { left: 58, right: 88, top: 34, bottom: 58 },
       tooltip: { trigger: "item", confine: true, formatter: function (p) {
         var q = byName[p.value[2]];
         if (!q) return "";
@@ -1992,39 +1994,48 @@
       // 所以轴样式合并后必须再单独写回 axisLabel(保留 formatter)。
       xAxis: Object.assign({}, {
         type: "value", min: 0, name: xName, nameLocation: "middle", nameGap: 34,
-        nameTextStyle: { color: c.textTertiary, fontSize: 11 }
-      }, A, { axisLabel: Object.assign({}, (A.axisLabel || {}),
-        { color: c.textDim, fontSize: 10.5, formatter: octaCostAxisLabel }) }),
+        nameTextStyle: { color: c.textTertiary, fontSize: 10.5 }
+      }, A, {
+        axisTick: { show: false },
+        splitLine: { show: false },
+        axisLine: { lineStyle: { color: c.split || "#ececf0" } },
+        axisLabel: Object.assign({}, (A.axisLabel || {}),
+          { color: c.textTertiary, fontSize: 10, margin: 10, formatter: octaCostAxisLabel }) }),
       yAxis: Object.assign({}, {
         type: "value", min: 0, max: 100, name: yName, nameLocation: "end", nameGap: 12,
-        nameTextStyle: { color: c.textTertiary, fontSize: 11, align: "left" }
-      }, A),
+        nameTextStyle: { color: c.textTertiary, fontSize: 10.5, align: "left" }
+      }, A, {
+        axisTick: { show: false },
+        splitLine: { show: true, lineStyle: { color: c.split || "#f2f2f5", width: 1 } },
+        axisLine: { show: true, lineStyle: { color: c.split || "#ececf0" } },
+        axisLabel: Object.assign({}, (A.axisLabel || {}), { color: c.textTertiary, fontSize: 10 })
+      }),
       series: [
         { name: "厂商自家的前沿", type: "line", data: segs, symbol: "none", smooth: false,
           connectNulls: false, silent: true, z: 1,
-          lineStyle: { color: c.textTertiary, width: 1, opacity: .5 } },
+          lineStyle: { color: c.textTertiary, width: 1, opacity: .55, type: [5, 4] } },
         // 前沿线只画线,点归到下面的散点系列里 —— 这样所有标签同属一个系列,
         // labelLayout.hideOverlap 才能跨“前沿/非前沿”统一避让(分两个系列时会互相压字)。
         { name: "帕累托前沿", type: "line", z: 3, smooth: false, silent: true, symbol: "none",
           data: front.map(function (p) { return [p.x, p.y]; }),
-          lineStyle: { color: c.brand, width: 1.8 },
-          areaStyle: { color: c.brand, opacity: .07, origin: "start" } },
+          lineStyle: { color: c.brand, width: 1.6 },
+          areaStyle: { color: c.brand, opacity: .05, origin: "start" } },
         { name: "模型开销与成绩", type: "scatter", z: 2,
           data: pts.map(function (p) {
             var hot = !!onFront[p.name + "@" + p.x];
             return { value: [p.x, p.y, p.name],
-              symbolSize: hot ? 9 : 7,
+              symbolSize: hot ? 6.5 : 4.5,
               itemStyle: hot
-                ? { color: c.brand, opacity: 1, borderColor: c.panel, borderWidth: 1.5 }
-                : { color: c.textDim, opacity: .45, borderColor: c.panel, borderWidth: 1 },
-              label: hot ? { color: c.text, fontWeight: 600, fontSize: 10.5 } : {} };
+                ? { color: c.brand, opacity: 1, borderColor: c.panel, borderWidth: 1.2 }
+                : { color: c.textTertiary, opacity: 1, borderColor: c.panel, borderWidth: 0 },
+              label: hot ? { color: c.text, fontWeight: 600, fontSize: 10, distance: 6 } : {} };
           }),
           symbol: "circle",
-          itemStyle: { color: c.textDim, opacity: .45, borderColor: c.panel, borderWidth: 1 },
+          itemStyle: { color: c.textTertiary, opacity: 1 },
           label: Object.assign({}, label, { formatter: function (p) { return p.value[2]; } }),
           labelLayout: { hideOverlap: true },
-          emphasis: { scale: 1.4, itemStyle: { color: c.brand, opacity: 1 },
-            label: { color: c.text, fontWeight: 600 } } }
+          emphasis: { scale: 1.6, itemStyle: { color: c.brand, opacity: 1 },
+            label: { color: c.text, fontWeight: 600, fontSize: 10.5 } } }
       ]
     };
     window.CH.apply("octaCostScatter", option);
@@ -4557,7 +4568,7 @@
     modeldial: { src: "data/modeldial.js?v=20261116a", global: "MODELDIAL" },
     releases: { src: "data/releases.js?v=20261119b", global: "RELEASES" },
     aicodingdaily: { src: "data/aicodingdaily.js?v=20261110b", global: "AICODINGDAILY" },
-    octathlon: { src: "data/octathlon.js?v=20261212a", global: "OCTATHLON" },
+    octathlon: { src: "data/octathlon.js?v=20261212d", global: "OCTATHLON" },
     seen: { src: "data/seen.js?v=20261116b", global: "SEEN" },
     news: { src: "data/news.js?v=20260921a", global: "NEWS" },
     // ===== 仅展示榜(权威基准页 / 套餐对比页首屏,其余页面从不加载) =====
