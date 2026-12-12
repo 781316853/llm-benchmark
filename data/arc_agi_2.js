@@ -1,4 +1,4 @@
-// 数据源:ARC-AGI-2(ARC Prize 抽象与推理语料 v2,更新于 2026-12-11)
+// 数据源:ARC-AGI-2(ARC Prize 抽象与推理语料 v2,更新于 2026-12-12)
 // 来源:https://benchlm.ai/benchmarks/arc-agi-2(主源,内嵌 __NEXT_DATA__ 全量榜) · https://arcprize.org/arc-agi/2(ARC Prize 官方)
 // 渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数
 // 口径:半私有集 120 题;源站按推理档位分行,入库时按模型取最优档(effort 字段保留该档位)。
@@ -12,13 +12,13 @@ window.ARC_AGI_2 = {
   'officialUrl': 'https://arcprize.org/arc-agi/2',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': 'ARC-AGI-2',
-  'updated': '2026-12-11',
-  'refreshedAt': '2026-12-12 07:48',
-  'dataDate': 'Captured 2026-12-09',
+  'updated': '2026-12-12',
+  'refreshedAt': '2026-12-12 22:58',
+  'dataDate': 'Captured 2026-12-12',
   'scoreLabel': 'Semi-Private score',
   'stats': {
     'tasks': 120,
-    'entries': 149
+    'entries': 153
   },
   'variantNote': 'ARC-AGI-1, ARC-AGI-2, and the interactive ARC-AGI-3 track are different tests. Match the evaluation split and attempt rule within ARC-AGI-2 before treating a score gap as a model difference.',
   'desc': 'ARC-AGI-2:ARC Prize 的第二代抽象与推理基准,半私有集 120 个网格变换谜题——每题只给若干组「输入网格→输出网格」示例,模型须自行归纳变换规则并套用到新网格,考察的是样本内规则归纳而非知识检索。本表统一取半私有集口径、每个模型取最优推理档位;⚠️ 它与 ARC-AGI-1(同源另一列,头部已饱和)和 ARC-AGI-3(交互式游戏环境)是不同测试,题集与评分规则都不同,分数不可直接比较。源站按推理档位分行,表中 effort 标注该模型取得最高分时所用档位。源站口径原文:ARC-AGI-1, ARC-AGI-2, and the interactive ARC-AGI-3 track are different tests. Match the evaluation split and attempt rule within ARC-AGI-2 before treating a score gap as a model difference.',
@@ -473,7 +473,7 @@ window.ARC_AGI_2 = {
     },
     {
       'rank': 29,
-      'model': 'Claude 4.7',
+      'model': 'Claude Opus 4.7',
       'org': 'Anthropic',
       'score': 75.83,
       'effort': 'max',
@@ -482,7 +482,7 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'Claude 4.7 (Max)',
+      'srcLabel': 'Claude Opus 4.7 (Max)',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation · max reasoning'
@@ -1001,7 +1001,7 @@ window.ARC_AGI_2 = {
     },
     {
       'rank': 62,
-      'model': 'Opus 4.5 (Thinking, 64K)',
+      'model': 'Claude Opus 4.5 (Thinking, 64K)',
       'org': 'Anthropic',
       'score': 37.64,
       'effort': null,
@@ -1010,7 +1010,7 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'Opus 4.5 (Thinking, 64K)',
+      'srcLabel': 'Claude Opus 4.5 (Thinking, 64K)',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
@@ -1033,19 +1033,19 @@ window.ARC_AGI_2 = {
     },
     {
       'rank': 64,
-      'model': 'Gemini 3 Flash Preview',
+      'model': 'Gemini 3 Flash (Preview, High)',
       'org': 'Google',
       'score': 33.61,
-      'effort': 'high',
+      'effort': null,
       'harness': 'Semi-Private evaluation',
       'context': null,
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'Gemini 3 Flash Preview (High)',
+      'srcLabel': 'Gemini 3 Flash (Preview, High)',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
-      'protocolNote': 'Semi-Private evaluation · high reasoning'
+      'protocolNote': 'Semi-Private evaluation'
     },
     {
       'rank': 65,
@@ -1113,7 +1113,7 @@ window.ARC_AGI_2 = {
     },
     {
       'rank': 69,
-      'model': 'Opus 4.5 (Thinking, 16K)',
+      'model': 'Claude Opus 4.5 (Thinking, 16K)',
       'org': 'Anthropic',
       'score': 22.78,
       'effort': null,
@@ -1122,7 +1122,7 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'Opus 4.5 (Thinking, 16K)',
+      'srcLabel': 'Claude Opus 4.5 (Thinking, 16K)',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
@@ -1209,7 +1209,7 @@ window.ARC_AGI_2 = {
     },
     {
       'rank': 75,
-      'model': 'Opus 4.5 (Thinking, 8K)',
+      'model': 'Claude Opus 4.5 (Thinking, 8K)',
       'org': 'Anthropic',
       'score': 13.89,
       'effort': null,
@@ -1218,7 +1218,7 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'Opus 4.5 (Thinking, 8K)',
+      'srcLabel': 'Claude Opus 4.5 (Thinking, 8K)',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
@@ -1241,6 +1241,22 @@ window.ARC_AGI_2 = {
     },
     {
       'rank': 77,
+      'model': 'Gemini 3 Flash (Preview, Medium)',
+      'org': 'Google',
+      'score': 12.78,
+      'effort': null,
+      'harness': 'Semi-Private evaluation',
+      'context': null,
+      'license': null,
+      'src': 'benchlm',
+      'confidence': 0,
+      'srcLabel': 'Gemini 3 Flash (Preview, Medium)',
+      'srcUrl': 'https://arcprize.org/leaderboard',
+      'protocol': '未标注',
+      'protocolNote': 'Semi-Private evaluation'
+    },
+    {
+      'rank': 78,
       'model': 'Kimi K2.5',
       'org': 'Moonshot AI',
       'score': 11.81,
@@ -1256,7 +1272,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 78,
+      'rank': 79,
       'model': 'Gemini 3.5 Flash-Lite',
       'org': 'Google',
       'score': 10.277778,
@@ -1272,7 +1288,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation · high reasoning'
     },
     {
-      'rank': 79,
+      'rank': 80,
       'model': 'GPT-5',
       'org': 'OpenAI',
       'score': 9.86,
@@ -1288,7 +1304,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation · high reasoning'
     },
     {
-      'rank': 80,
+      'rank': 81,
       'model': 'Claude Opus 4 (Thinking 16K)',
       'org': 'Anthropic',
       'score': 8.61,
@@ -1304,8 +1320,8 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 81,
-      'model': 'Opus 4.5 (Thinking, None)',
+      'rank': 82,
+      'model': 'Claude Opus 4.5 (Thinking, None)',
       'org': 'Anthropic',
       'score': 7.78,
       'effort': null,
@@ -1314,13 +1330,13 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'Opus 4.5 (Thinking, None)',
+      'srcLabel': 'Claude Opus 4.5 (Thinking, None)',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 82,
+      'rank': 83,
       'model': 'Claude Sonnet 4.5 (Thinking 16K)',
       'org': 'Anthropic',
       'score': 6.94,
@@ -1336,7 +1352,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 83,
+      'rank': 84,
       'model': 'Claude Sonnet 4.5 (Thinking 8K)',
       'org': 'Anthropic',
       'score': 6.94,
@@ -1352,7 +1368,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 84,
+      'rank': 85,
       'model': 'GPT-5.1 (Thinking, Medium)',
       'org': 'OpenAI',
       'score': 6.53,
@@ -1368,7 +1384,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 85,
+      'rank': 86,
       'model': 'o3',
       'org': 'OpenAI',
       'score': 6.53,
@@ -1384,7 +1400,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation · high reasoning'
     },
     {
-      'rank': 86,
+      'rank': 87,
       'model': 'Tiny Recursion Model (TRM)',
       'org': 'Bespoke',
       'score': 6.25,
@@ -1400,7 +1416,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 87,
+      'rank': 88,
       'model': 'o4-mini',
       'org': 'OpenAI',
       'score': 6.11,
@@ -1416,7 +1432,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation · high reasoning'
     },
     {
-      'rank': 88,
+      'rank': 89,
       'model': 'Claude Sonnet 4 (Thinking 16K)',
       'org': 'Anthropic',
       'score': 5.833333,
@@ -1432,7 +1448,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 89,
+      'rank': 90,
       'model': 'Claude Sonnet 4.5 (Thinking 1K)',
       'org': 'Anthropic',
       'score': 5.83,
@@ -1448,7 +1464,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 90,
+      'rank': 91,
       'model': 'GPT-5.4 Nano',
       'org': 'OpenAI',
       'score': 5.69,
@@ -1464,7 +1480,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation · xhigh reasoning'
     },
     {
-      'rank': 91,
+      'rank': 92,
       'model': 'Grok 4 (Fast Reasoning)',
       'org': 'xAI',
       'score': 5.28,
@@ -1480,7 +1496,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 92,
+      'rank': 93,
       'model': 'Gemini 2.5 Pro (Thinking 32K)',
       'org': 'Google',
       'score': 4.86,
@@ -1496,7 +1512,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 93,
+      'rank': 94,
       'model': 'GLM-5',
       'org': 'Z.ai',
       'score': 4.86,
@@ -1512,9 +1528,9 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 94,
-      'model': 'Minimax M2.5',
-      'org': 'Minimax',
+      'rank': 95,
+      'model': 'MiniMax M2.5',
+      'org': 'MiniMax',
       'score': 4.86,
       'effort': null,
       'harness': 'Semi-Private evaluation',
@@ -1522,14 +1538,14 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'Minimax M2.5',
+      'srcLabel': 'MiniMax M2.5',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 95,
-      'model': 'o3-Pro',
+      'rank': 96,
+      'model': 'o3-pro',
       'org': 'OpenAI',
       'score': 4.86,
       'effort': 'high',
@@ -1538,13 +1554,13 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'o3-Pro (High)',
+      'srcLabel': 'o3-pro (High)',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation · high reasoning'
     },
     {
-      'rank': 96,
+      'rank': 97,
       'model': 'Claude Opus 4 (Thinking 8K)',
       'org': 'Anthropic',
       'score': 4.444444,
@@ -1560,7 +1576,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 97,
+      'rank': 98,
       'model': 'GPT-5 Mini',
       'org': 'OpenAI',
       'score': 4.44,
@@ -1576,7 +1592,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation · high reasoning'
     },
     {
-      'rank': 98,
+      'rank': 99,
       'model': 'Claude Haiku 4.5 (Thinking 32K)',
       'org': 'Anthropic',
       'score': 4.03,
@@ -1592,8 +1608,8 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 99,
-      'model': 'Deepseek V3.2',
+      'rank': 100,
+      'model': 'DeepSeek V3.2',
       'org': 'DeepSeek',
       'score': 4.03,
       'effort': null,
@@ -1602,13 +1618,13 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'Deepseek V3.2',
+      'srcLabel': 'DeepSeek V3.2',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 100,
+      'rank': 101,
       'model': 'Gemini 2.5 Pro (Thinking 16K)',
       'org': 'Google',
       'score': 4.03,
@@ -1624,7 +1640,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 101,
+      'rank': 102,
       'model': 'Claude Sonnet 4.5',
       'org': 'Anthropic',
       'score': 3.75,
@@ -1640,7 +1656,23 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 102,
+      'rank': 103,
+      'model': 'Gemini 3 Flash (Preview, Minimal)',
+      'org': 'Google',
+      'score': 3.33,
+      'effort': null,
+      'harness': 'Semi-Private evaluation',
+      'context': null,
+      'license': null,
+      'src': 'benchlm',
+      'confidence': 0,
+      'srcLabel': 'Gemini 3 Flash (Preview, Minimal)',
+      'srcUrl': 'https://arcprize.org/leaderboard',
+      'protocol': '未标注',
+      'protocolNote': 'Semi-Private evaluation'
+    },
+    {
+      'rank': 104,
       'model': 'Gemini 2.5 Pro (Thinking 8K)',
       'org': 'Google',
       'score': 2.92,
@@ -1656,7 +1688,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 103,
+      'rank': 105,
       'model': 'Claude Haiku 4.5 (Thinking 16K)',
       'org': 'Anthropic',
       'score': 2.78,
@@ -1672,7 +1704,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 104,
+      'rank': 106,
       'model': 'GPT-5 Nano',
       'org': 'OpenAI',
       'score': 2.61,
@@ -1688,7 +1720,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation · high reasoning'
     },
     {
-      'rank': 105,
+      'rank': 107,
       'model': 'ARChitects',
       'org': 'ARC Prize 2024',
       'score': 2.5,
@@ -1704,8 +1736,8 @@ window.ARC_AGI_2 = {
       'protocolNote': 'ARC Prize competition (Kaggle, Private dataset)'
     },
     {
-      'rank': 106,
-      'model': 'Gemini 2.5 Flash (Preview) (Thinking 24K)',
+      'rank': 108,
+      'model': 'Gemini 2.5 Flash (Preview, Thinking 24K)',
       'org': 'Google',
       'score': 2.5,
       'effort': null,
@@ -1714,13 +1746,13 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'Gemini 2.5 Flash (Preview) (Thinking 24K)',
+      'srcLabel': 'Gemini 2.5 Flash (Preview, Thinking 24K)',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 107,
+      'rank': 109,
       'model': 'Claude Sonnet 4 (Thinking 8K)',
       'org': 'Anthropic',
       'score': 2.083333,
@@ -1736,39 +1768,39 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 108,
-      'model': 'Gemini 2.5 Flash (Preview) (Thinking 1K)',
-      'org': 'Google',
-      'score': 2.083333,
-      'effort': null,
-      'harness': 'Semi-Private evaluation',
-      'context': null,
-      'license': null,
-      'src': 'benchlm',
-      'confidence': 0,
-      'srcLabel': 'Gemini 2.5 Flash (Preview) (Thinking 1K)',
-      'srcUrl': 'https://arcprize.org/leaderboard',
-      'protocol': '未标注',
-      'protocolNote': 'Semi-Private evaluation'
-    },
-    {
-      'rank': 109,
-      'model': 'Gemini 2.5 Flash (Preview) (Thinking 8K)',
-      'org': 'Google',
-      'score': 2.083333,
-      'effort': null,
-      'harness': 'Semi-Private evaluation',
-      'context': null,
-      'license': null,
-      'src': 'benchlm',
-      'confidence': 0,
-      'srcLabel': 'Gemini 2.5 Flash (Preview) (Thinking 8K)',
-      'srcUrl': 'https://arcprize.org/leaderboard',
-      'protocol': '未标注',
-      'protocolNote': 'Semi-Private evaluation'
-    },
-    {
       'rank': 110,
+      'model': 'Gemini 2.5 Flash (Preview, Thinking 1K)',
+      'org': 'Google',
+      'score': 2.083333,
+      'effort': null,
+      'harness': 'Semi-Private evaluation',
+      'context': null,
+      'license': null,
+      'src': 'benchlm',
+      'confidence': 0,
+      'srcLabel': 'Gemini 2.5 Flash (Preview, Thinking 1K)',
+      'srcUrl': 'https://arcprize.org/leaderboard',
+      'protocol': '未标注',
+      'protocolNote': 'Semi-Private evaluation'
+    },
+    {
+      'rank': 111,
+      'model': 'Gemini 2.5 Flash (Preview, Thinking 8K)',
+      'org': 'Google',
+      'score': 2.083333,
+      'effort': null,
+      'harness': 'Semi-Private evaluation',
+      'context': null,
+      'license': null,
+      'src': 'benchlm',
+      'confidence': 0,
+      'srcLabel': 'Gemini 2.5 Flash (Preview, Thinking 8K)',
+      'srcUrl': 'https://arcprize.org/leaderboard',
+      'protocol': '未标注',
+      'protocolNote': 'Semi-Private evaluation'
+    },
+    {
+      'rank': 112,
       'model': 'o3-mini',
       'org': 'OpenAI',
       'score': 2.08,
@@ -1784,8 +1816,8 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation · medium reasoning'
     },
     {
-      'rank': 111,
-      'model': 'Gemini 2.5 Flash (Preview) (Thinking 16K)',
+      'rank': 113,
+      'model': 'Gemini 2.5 Flash (Preview, Thinking 16K)',
       'org': 'Google',
       'score': 1.944444,
       'effort': null,
@@ -1794,13 +1826,13 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'Gemini 2.5 Flash (Preview) (Thinking 16K)',
+      'srcLabel': 'Gemini 2.5 Flash (Preview, Thinking 16K)',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 112,
+      'rank': 114,
       'model': 'Nemotron 3.5 Super VL',
       'org': 'NVIDIA',
       'score': 1.944444,
@@ -1816,7 +1848,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation · medium reasoning'
     },
     {
-      'rank': 113,
+      'rank': 115,
       'model': 'GPT-5.1 (Thinking, Low)',
       'org': 'OpenAI',
       'score': 1.94,
@@ -1832,7 +1864,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 114,
+      'rank': 116,
       'model': 'Claude Haiku 4.5 (Thinking 8K)',
       'org': 'Anthropic',
       'score': 1.67,
@@ -1848,7 +1880,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 115,
+      'rank': 117,
       'model': 'Gemini 2.5 Flash (Preview)',
       'org': 'Google',
       'score': 1.666667,
@@ -1864,7 +1896,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 116,
+      'rank': 118,
       'model': 'Icecuber',
       'org': 'ARC Prize 2024',
       'score': 1.6,
@@ -1880,8 +1912,8 @@ window.ARC_AGI_2 = {
       'protocolNote': 'ARC Prize competition (Kaggle, Private dataset)'
     },
     {
-      'rank': 117,
-      'model': 'Deepseek R1',
+      'rank': 119,
+      'model': 'DeepSeek R1',
       'org': 'DeepSeek',
       'score': 1.3,
       'effort': null,
@@ -1890,13 +1922,13 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'Deepseek R1',
+      'srcLabel': 'DeepSeek R1',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 118,
+      'rank': 120,
       'model': 'Gemini 2.0 Flash',
       'org': 'Google',
       'score': 1.3,
@@ -1912,7 +1944,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 119,
+      'rank': 121,
       'model': 'Codex Mini (Latest)',
       'org': 'OpenAI',
       'score': 1.27,
@@ -1928,7 +1960,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 120,
+      'rank': 122,
       'model': 'Claude Haiku 4.5',
       'org': 'Anthropic',
       'score': 1.25,
@@ -1944,7 +1976,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 121,
+      'rank': 123,
       'model': 'Claude Haiku 4.5 (Thinking 1K)',
       'org': 'Anthropic',
       'score': 1.25,
@@ -1960,7 +1992,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 122,
+      'rank': 124,
       'model': 'Claude Opus 4',
       'org': 'Anthropic',
       'score': 1.25,
@@ -1976,7 +2008,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 123,
+      'rank': 125,
       'model': 'Claude Sonnet 4',
       'org': 'Anthropic',
       'score': 1.25,
@@ -1992,7 +2024,23 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 124,
+      'rank': 126,
+      'model': 'Gemini 3 Flash (Preview, Low)',
+      'org': 'Google',
+      'score': 1.25,
+      'effort': null,
+      'harness': 'Semi-Private evaluation',
+      'context': null,
+      'license': null,
+      'src': 'benchlm',
+      'confidence': 0,
+      'srcLabel': 'Gemini 3 Flash (Preview, Low)',
+      'srcUrl': 'https://arcprize.org/leaderboard',
+      'protocol': '未标注',
+      'protocolNote': 'Semi-Private evaluation'
+    },
+    {
+      'rank': 127,
       'model': 'Mercury 3 Preview (Instant)',
       'org': 'Inception',
       'score': 1.25,
@@ -2008,8 +2056,24 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 125,
-      'model': 'Qwen3-235b-a22b Instruct (25/07)',
+      'rank': 128,
+      'model': 'o1-preview',
+      'org': 'OpenAI',
+      'score': 1.25,
+      'effort': null,
+      'harness': 'Semi-Private evaluation',
+      'context': null,
+      'license': null,
+      'src': 'benchlm',
+      'confidence': 0,
+      'srcLabel': 'o1-preview',
+      'srcUrl': 'https://arcprize.org/leaderboard',
+      'protocol': '未标注',
+      'protocolNote': 'Semi-Private evaluation'
+    },
+    {
+      'rank': 129,
+      'model': 'Qwen3-235B-A22B Instruct (25/07)',
       'org': 'Alibaba',
       'score': 1.25,
       'effort': null,
@@ -2018,14 +2082,14 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'Qwen3-235b-a22b Instruct (25/07)',
+      'srcLabel': 'Qwen3-235B-A22B Instruct (25/07)',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 126,
-      'model': 'Deepseek R1 (05/28)',
+      'rank': 130,
+      'model': 'DeepSeek R1 (05/28)',
       'org': 'DeepSeek',
       'score': 1.111111,
       'effort': null,
@@ -2034,14 +2098,14 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'Deepseek R1 (05/28)',
+      'srcLabel': 'DeepSeek R1 (05/28)',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 127,
-      'model': 'Claude 3.7 (8K)',
+      'rank': 131,
+      'model': 'Claude Sonnet 3.7 (8K)',
       'org': 'Anthropic',
       'score': 0.9,
       'effort': null,
@@ -2050,13 +2114,13 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'Claude 3.7 (8K)',
+      'srcLabel': 'Claude Sonnet 3.7 (8K)',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 128,
+      'rank': 132,
       'model': 'Claude Sonnet 4 (Thinking 1K)',
       'org': 'Anthropic',
       'score': 0.833333,
@@ -2072,7 +2136,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 129,
+      'rank': 133,
       'model': 'o1-mini',
       'org': 'OpenAI',
       'score': 0.83,
@@ -2088,7 +2152,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 130,
+      'rank': 134,
       'model': 'Gemini 1.5 Pro',
       'org': 'Google',
       'score': 0.8,
@@ -2104,7 +2168,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 131,
+      'rank': 135,
       'model': 'GPT-4.5',
       'org': 'OpenAI',
       'score': 0.8,
@@ -2120,8 +2184,8 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 132,
-      'model': 'Claude 3.7 (16K)',
+      'rank': 136,
+      'model': 'Claude Sonnet 3.7 (16K)',
       'org': 'Anthropic',
       'score': 0.7,
       'effort': null,
@@ -2130,13 +2194,13 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'Claude 3.7 (16K)',
+      'srcLabel': 'Claude Sonnet 3.7 (16K)',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 133,
+      'rank': 137,
       'model': 'GPT-4.1',
       'org': 'OpenAI',
       'score': 0.42,
@@ -2152,7 +2216,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 134,
+      'rank': 138,
       'model': 'GPT-5.1 (Thinking, None)',
       'org': 'OpenAI',
       'score': 0.42,
@@ -2168,7 +2232,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 135,
+      'rank': 139,
       'model': 'Grok 3 Mini',
       'org': 'xAI',
       'score': 0.42,
@@ -2184,8 +2248,8 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation · low reasoning'
     },
     {
-      'rank': 136,
-      'model': 'Claude 3.7 (1K)',
+      'rank': 140,
+      'model': 'Claude Sonnet 3.7 (1K)',
       'org': 'Anthropic',
       'score': 0.4,
       'effort': null,
@@ -2194,29 +2258,13 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'Claude 3.7 (1K)',
+      'srcLabel': 'Claude Sonnet 3.7 (1K)',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 137,
-      'model': 'Claude 3.7',
-      'org': 'Anthropic',
-      'score': 0,
-      'effort': null,
-      'harness': 'Semi-Private evaluation',
-      'context': null,
-      'license': null,
-      'src': 'benchlm',
-      'confidence': 0,
-      'srcLabel': 'Claude 3.7',
-      'srcUrl': 'https://arcprize.org/leaderboard',
-      'protocol': '未标注',
-      'protocolNote': 'Semi-Private evaluation'
-    },
-    {
-      'rank': 138,
+      'rank': 141,
       'model': 'Claude Opus 4 (Thinking 1K)',
       'org': 'Anthropic',
       'score': 0,
@@ -2232,7 +2280,23 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 139,
+      'rank': 142,
+      'model': 'Claude Sonnet 3.7',
+      'org': 'Anthropic',
+      'score': 0,
+      'effort': null,
+      'harness': 'Semi-Private evaluation',
+      'context': null,
+      'license': null,
+      'src': 'benchlm',
+      'confidence': 0,
+      'srcLabel': 'Claude Sonnet 3.7',
+      'srcUrl': 'https://arcprize.org/leaderboard',
+      'protocol': '未标注',
+      'protocolNote': 'Semi-Private evaluation'
+    },
+    {
+      'rank': 143,
       'model': 'Gemini 2.5 Pro (Thinking 1K)',
       'org': 'Google',
       'score': 0,
@@ -2248,8 +2312,8 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 140,
-      'model': 'GPT-4.1-Mini',
+      'rank': 144,
+      'model': 'GPT-4.1 Mini',
       'org': 'OpenAI',
       'score': 0,
       'effort': null,
@@ -2258,14 +2322,14 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'GPT-4.1-Mini',
+      'srcLabel': 'GPT-4.1 Mini',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 141,
-      'model': 'GPT-4.1-Nano',
+      'rank': 145,
+      'model': 'GPT-4.1 Nano',
       'org': 'OpenAI',
       'score': 0,
       'effort': null,
@@ -2274,13 +2338,13 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'GPT-4.1-Nano',
+      'srcLabel': 'GPT-4.1 Nano',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 142,
+      'rank': 146,
       'model': 'GPT-4o',
       'org': 'OpenAI',
       'score': 0,
@@ -2296,8 +2360,8 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 143,
-      'model': 'GPT-4o-mini',
+      'rank': 147,
+      'model': 'GPT-4o Mini',
       'org': 'OpenAI',
       'score': 0,
       'effort': null,
@@ -2306,13 +2370,13 @@ window.ARC_AGI_2 = {
       'license': null,
       'src': 'benchlm',
       'confidence': 0,
-      'srcLabel': 'GPT-4o-mini',
+      'srcLabel': 'GPT-4o Mini',
       'srcUrl': 'https://arcprize.org/leaderboard',
       'protocol': '未标注',
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 144,
+      'rank': 148,
       'model': 'Grok 3',
       'org': 'xAI',
       'score': 0,
@@ -2328,7 +2392,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 145,
+      'rank': 149,
       'model': 'Llama 4 Maverick',
       'org': 'Meta',
       'score': 0,
@@ -2344,7 +2408,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 146,
+      'rank': 150,
       'model': 'Llama 4 Scout',
       'org': 'Meta',
       'score': 0,
@@ -2360,7 +2424,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 147,
+      'rank': 151,
       'model': 'Magistral Medium',
       'org': 'Mistral',
       'score': 0,
@@ -2376,7 +2440,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 148,
+      'rank': 152,
       'model': 'Magistral Medium (Thinking)',
       'org': 'Mistral',
       'score': 0,
@@ -2392,7 +2456,7 @@ window.ARC_AGI_2 = {
       'protocolNote': 'Semi-Private evaluation'
     },
     {
-      'rank': 149,
+      'rank': 153,
       'model': 'Magistral Small',
       'org': 'Mistral',
       'score': 0,

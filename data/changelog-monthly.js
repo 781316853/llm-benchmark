@@ -5,12 +5,12 @@
 //   tools[].items[] 与 multi[] = key(译文缓存键)/text(源文本)/date/version/url;
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
-  'updated': '2026-12-11',
-  'refreshedAt': '2026-12-12 07:48',
+  'updated': '2026-12-12',
+  'refreshedAt': '2026-12-12 22:58',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3510,
-    'afterMerge': 3482,
+    'afterToolDedupe': 3517,
+    'afterMerge': 3489,
     'needsZh': 2309,
     'translated': 2309,
     'untranslated': 0
@@ -2330,7 +2330,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 316,
+      'count': 323,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -4216,6 +4216,55 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
           'items': [
             {
+              'key': '1050cc78-63',
+              'text': '新增会话状态面板，可将环境、变更请求、子智能体、侧栏对话、后台任务等领域信息聚合或明细展示。 @LegGasai, @Tuyixiang, @imccyu',
+              'date': '2026-12-12',
+              'version': '0.3.0-rc.1',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1'
+            },
+            {
+              'key': '2c3e9114-116',
+              'text': '新增安装和管理 MCP 与 CLI 连接器能力，提供 Linear、Notion、腾讯文档、飞书、企业微信、腾讯会议和钉钉等官方连接器。支持统一管理账号与授权，按需加载 MCP 工具、从 Codex 和 Claude Code 导入 MCP 服务器。 @grllll, @ZiyaZhang',
+              'date': '2026-12-12',
+              'version': '0.3.0-rc.1',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1'
+            },
+            {
+              'key': '4e0d7f2c-96',
+              'text': '新增代码审阅页面：可集中查看和处理本人相关的 PR，页面内可打开会话与智能体协作审阅，单个变更请求也可在右侧边栏标签中打开。 @LegGasai, @shigma, @imccyu, @turtle2099, @ZiyaZhang',
+              'date': '2026-12-12',
+              'version': '0.3.0-rc.1',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1'
+            },
+            {
+              'key': 'd4142ddc-89',
+              'text': '新增 IM 即时通讯插件（实验性）：支持 QQ、Telegram、飞书和 Lark，可扫码创建或绑定机器人，在群聊和私聊中向智能体发起任务、收发文本、富文本及媒体消息。 @shigma, @std-microblock',
+              'date': '2026-12-12',
+              'version': '0.3.0-rc.1',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1'
+            },
+            {
+              'key': 'd7763668-65',
+              'text': '新增 Web 远程连接设置，支持二维码、登录链接和设备配对管理，同时提供插件标准化连接鉴权 API。 @EricMoin, @imccyu, @LegGasai',
+              'date': '2026-12-12',
+              'version': '0.3.0-rc.1',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1'
+            },
+            {
+              'key': 'd815f506-41',
+              'text': '新增时间线插件（实验性）：可查看智能体任务树、阻塞事项和进展报告，会话讨论记录。 @Magolor',
+              'date': '2026-12-12',
+              'version': '0.3.0-rc.1',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1'
+            },
+            {
+              'key': 'd8ed7154-90',
+              'text': '新增侧栏对话（实验性）：可用 /side 从当前会话派生并在右侧栏继续对话，支持重命名、归档和重新打开。 @liukx0205, @turtle2099, @Dudu-0223, @Magolor, @Yifffan, @imccyu',
+              'date': '2026-12-12',
+              'version': '0.3.0-rc.1',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1'
+            },
+            {
               'key': '92852248-64',
               'text': '支持导入已登录的 DeepSeek 账号的 DeepSeek 会话，并提供 \'聊天模式\' 对话体验，详见 导入 DeepSeek 对话指南 ( @LegGasai',
               'date': '2026-12-11',
@@ -4244,7 +4293,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4'
             }
           ],
-          'count': 4
+          'count': 11
         },
         {
           'id': 'qoder-cn',

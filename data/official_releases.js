@@ -6,16 +6,16 @@
 // 口径:HLE 只收无工具行;GPQA 只认 GPQA(Diamond),SuperGPQA / MMLU 等不入。
 // 注:图表为图片、或表格结构非常规的发布页无法解析,其分数仍按 official-seeds.js 人工转录(T2)补充。
 window.OFFICIAL_RELEASES = {
-  'updated': '2026-12-10',
-  'refreshedAt': '2026-12-10 18:36',
+  'updated': '2026-12-12',
+  'refreshedAt': '2026-12-12 22:58',
   'sources': [
     'qwen-official',
     'tencent-official',
     'minimax-official'
   ],
   'stats': {
-    'releases': 21,
-    'models': 13,
+    'releases': 20,
+    'models': 12,
     'gpqa': 40,
     'hle': 33
   },
@@ -67,14 +67,6 @@ window.OFFICIAL_RELEASES = {
       'date': '2026-12-03',
       'title': 'MiniMax M4: The Intelligence Frontier Under Compute Constraints',
       'url': 'https://www.minimax.io/blog/m4'
-    },
-    {
-      'model': 'MiniMax Music 3.0',
-      'vendor': 'MiniMax',
-      'src': 'minimax-official',
-      'date': '2026-08-13',
-      'title': 'MiniMax Music 3.0: Next-Generation Open-Weights, Production-Ready & Versatile Music Model',
-      'url': 'https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model'
     },
     {
       'model': 'Qwen-Drive-1.0',
@@ -525,20 +517,6 @@ window.OFFICIAL_RELEASES = {
         'https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.8-Flash-Next/throughput.png#center',
         'https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.8-Flash-Next/qwen-work-cn.png#center'
       ],
-      'scores': null
-    },
-    {
-      'src': 'minimax-official',
-      'vendor': 'MiniMax',
-      'title': 'MiniMax Music 3.0: Next-Generation Open-Weights, Production-Ready & Versatile Music Model',
-      'date': '2026-08-13',
-      'url': 'https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model',
-      'models': [
-        'MiniMax Music 3.0'
-      ],
-      'benchmarks': [],
-      'cover': null,
-      'images': [],
       'scores': null
     }
   ],

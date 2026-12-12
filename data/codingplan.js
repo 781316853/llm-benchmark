@@ -1,4 +1,4 @@
-// 数据源:套餐与月价 codingplan.fyi(开源 MIT);额度补充 realapipricing.com(开源 MIT,https://github.com/Fei2411/real-api-pricing),更新于 2026-12-11
+// 数据源:套餐与月价 codingplan.fyi(开源 MIT);额度补充 realapipricing.com(开源 MIT,https://github.com/Fei2411/real-api-pricing),更新于 2026-12-12
 // 来源:https://www.codingplan.fyi/plans.json(内嵌 planModels)、config.json、models.json、platforms.json;补充:https://realapipricing.com/data/points.json
 // 字段说明:groups[]=精选模型分组比价行(旧视图);plans[]=全部在售/受限套餐目录
 //   (slug/name/platform/status/billing/origin/fee/currency/feeCny/models[]);
@@ -12,14 +12,14 @@ window.CODINGPLAN = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'supplementUrl': 'https://realapipricing.com/data/points.json',
-  'updated': '2026-12-11',
-  'siteUpdated': '2026.12.08',
-  'refreshedAt': '2026-12-12 07:48',
+  'updated': '2026-12-12',
+  'siteUpdated': '2026.12.12',
+  'refreshedAt': '2026-12-12 22:58',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
     'rows': 377,
-    'points': 2026,
+    'points': 2034,
     'aliasMatched': 17,
     'addedPlans': 58,
     'rowsFromRealapi': 137,
@@ -30,7 +30,7 @@ window.CODINGPLAN = {
     'plans': 162,
     'fromCodingplan': 104,
     'fromRealapi': 58,
-    'plansRows': 2228,
+    'plansRows': 2236,
     'realapi': {
       'points': 413,
       'plans': 75,
@@ -8656,6 +8656,36 @@ window.CODINGPLAN = {
       'dm': 0,
       'models': [
         {
+          'm': 'GPT-6.3-Astra',
+          't': '',
+          'u': 0.2946927803379416,
+          'q': [
+            null,
+            null,
+            461.5,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': null
+        },
+        {
+          'm': 'GPT-6.3-Astra',
+          't': '[Fast]',
+          'u': 0.5893855606758832,
+          'q': [
+            null,
+            null,
+            230.7,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': null
+        },
+        {
           'm': 'GPT-6.2-Astra',
           't': '',
           'u': 0.8840783410138247,
@@ -8970,6 +9000,36 @@ window.CODINGPLAN = {
       'dm': 0,
       'models': [
         {
+          'm': 'GPT-6.3-Astra',
+          't': '',
+          'u': 0.1473463901689708,
+          'q': [
+            null,
+            null,
+            4615,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': null
+        },
+        {
+          'm': 'GPT-6.3-Astra',
+          't': '[Fast]',
+          'u': 0.2946927803379416,
+          'q': [
+            null,
+            null,
+            2307.5,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': null
+        },
+        {
           'm': 'GPT-6.2-Astra',
           't': '',
           'u': 0.44203917050691244,
@@ -9283,6 +9343,36 @@ window.CODINGPLAN = {
       'feeCny': 1360,
       'dm': 0,
       'models': [
+        {
+          'm': 'GPT-6.3-Astra',
+          't': '',
+          'u': 0.1473463901689708,
+          'q': [
+            null,
+            null,
+            9230,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': null
+        },
+        {
+          'm': 'GPT-6.3-Astra',
+          't': '[Fast]',
+          'u': 0.2946927803379416,
+          'q': [
+            null,
+            null,
+            4615,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': null
+        },
         {
           'm': 'GPT-6.2-Astra',
           't': '',
@@ -9612,6 +9702,36 @@ window.CODINGPLAN = {
       'feeCny': 3400,
       'dm': 0,
       'models': [
+        {
+          'm': 'GPT-6.3-Astra',
+          't': '',
+          'u': 0.14734639016897083,
+          'q': [
+            null,
+            null,
+            23074.9,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': null
+        },
+        {
+          'm': 'GPT-6.3-Astra',
+          't': '[Fast]',
+          'u': 0.29469278033794166,
+          'q': [
+            null,
+            null,
+            11537.4,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': null
+        },
         {
           'm': 'GPT-6.2-Astra',
           't': '',

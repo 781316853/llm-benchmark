@@ -6,7 +6,7 @@
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
   'updated': '2026-12-12',
-  'refreshedAt': '2026-12-12 12:58',
+  'refreshedAt': '2026-12-12 22:58',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,10 +18,22 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 25,
-    'datedEntries': 370,
-    'latestDate': '2026-12-04'
+    'datedEntries': 475,
+    'latestDate': '2026-12-11'
   },
   'vendors': [
+    {
+      'vendor': 'OpenAI',
+      'date': '2026-12-11',
+      'model': 'GPT 6.3 Astra',
+      'src': 'ModelDial'
+    },
+    {
+      'vendor': 'Meta',
+      'date': '2026-12-09',
+      'model': 'Muse Ember 1 1',
+      'src': 'ModelDial'
+    },
     {
       'vendor': 'Alibaba',
       'date': '2026-12-04',
@@ -59,12 +71,6 @@ window.RELEASES = {
       'src': 'ModelDial'
     },
     {
-      'vendor': 'OpenAI',
-      'date': '2026-11-18',
-      'model': 'GPT-6.2 Astra',
-      'src': 'ModelDial'
-    },
-    {
       'vendor': 'Microsoft',
       'date': '2026-11-17',
       'model': 'MAI Code 2',
@@ -87,12 +93,6 @@ window.RELEASES = {
       'date': '2026-11-10',
       'model': 'Claude Fable 5.2',
       'src': 'ModelDial'
-    },
-    {
-      'vendor': 'Meta',
-      'date': '2026-11-09',
-      'model': 'Muse Ember',
-      'src': 'APEX-1'
     },
     {
       'vendor': 'inclusionAI',
@@ -140,7 +140,7 @@ window.RELEASES = {
       'vendor': 'Mistral',
       'date': '2026-10-06',
       'model': 'Mistral Large 4',
-      'src': 'APEX-1'
+      'src': 'datalearner'
     },
     {
       'vendor': 'Reflection AI',

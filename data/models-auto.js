@@ -5,9 +5,9 @@ window.MODEL_MAP_AUTO = {
   'updated': '2026-12-12',
   'stats': {
     'total': 366,
-    'knownVendor': 337,
-    'otherVendor': 29,
-    'skippedManual': 2530,
+    'knownVendor': 339,
+    'otherVendor': 27,
+    'skippedManual': 2599,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -94,15 +94,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Apodex 1.1'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Apodex 1.1 Mini',
-      'vendor': 'Apodex',
-      'color': '#9298A1',
-      'aliases': [
-        'Apodex 1.1 Mini'
       ],
       'auto': true
     },
@@ -207,18 +198,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Claude 3.7',
-      'vendor': 'Anthropic',
-      'color': '#E0855F',
-      'aliases': [
-        'Claude 3.7',
-        'Claude 3.7 (16K)',
-        'Claude 3.7 (1K)',
-        'Claude 3.7 (8K)'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Claude 3.7 Sonnet',
       'vendor': 'Anthropic',
       'color': '#E0855F',
@@ -245,15 +224,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#E0855F',
       'aliases': [
         'Claude 4 Sonnet'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Claude 4.7',
-      'vendor': 'Anthropic',
-      'color': '#E0855F',
-      'aliases': [
-        'Claude 4.7'
       ],
       'auto': true
     },
@@ -296,7 +266,10 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'Anthropic',
       'color': '#E0855F',
       'aliases': [
-        'Claude Sonnet 3.7'
+        'Claude Sonnet 3.7',
+        'Claude Sonnet 3.7 (16K)',
+        'Claude Sonnet 3.7 (1K)',
+        'Claude Sonnet 3.7 (8K)'
       ],
       'auto': true
     },
@@ -336,15 +309,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Cobalt C High 1p00',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Cobalt C High 1p00'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Codestral 2 (2501)',
       'vendor': 'Mistral',
       'color': '#FF8A66',
@@ -370,6 +334,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#35C7A4',
       'aliases': [
         'Codex Mini (Latest)'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'DaisyRose-27B',
+      'vendor': 'RadixArk',
+      'color': '#9298A1',
+      'aliases': [
+        'DaisyRose-27B'
       ],
       'auto': true
     },
@@ -428,8 +401,7 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'DeepSeek',
       'color': '#6E8CFF',
       'aliases': [
-        'DeepSeek R1 (05/28)',
-        'Deepseek R1 (05/28)'
+        'DeepSeek R1 (05/28)'
       ],
       'auto': true
     },
@@ -601,6 +573,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Doubao Seed 2.0 Pro',
+      'vendor': '字节跳动Seed团队',
+      'color': '#9298A1',
+      'aliases': [
+        'Doubao Seed 2.0 Pro'
+      ],
+      'auto': true
+    },
+    {
       'id': 'ERNIE 5.0',
       'vendor': '百度',
       'color': '#9298A1',
@@ -663,6 +644,15 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Flint',
         'flint'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Flint 1.1',
+      'vendor': 'Recursive',
+      'color': '#9298A1',
+      'aliases': [
+        'Flint 1.1'
       ],
       'auto': true
     },
@@ -765,7 +755,12 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'OpenAI',
       'color': '#35C7A4',
       'aliases': [
-        'GPT 6.3 Astra'
+        'GPT 6.3 Astra',
+        'GPT-6.3 Astra',
+        'GPT-6.3 Astra（灰度）',
+        'Gpt 6.3 Astra',
+        'gpt-6.3-astra',
+        'gpt-6.3-astra-gray'
       ],
       'auto': true
     },
@@ -795,7 +790,6 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'GPT-4.1 Mini',
         'GPT-4.1 mini',
-        'GPT-4.1-Mini',
         'gpt-4.1-mini'
       ],
       'auto': true
@@ -807,7 +801,6 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'GPT-4.1 Nano',
         'GPT-4.1 nano',
-        'GPT-4.1-Nano',
         'gpt-4.1-nano'
       ],
       'auto': true
@@ -827,8 +820,7 @@ window.MODEL_MAP_AUTO = {
       'color': '#35C7A4',
       'aliases': [
         'GPT-4o Mini',
-        'GPT-4o mini',
-        'GPT-4o-mini'
+        'GPT-4o mini'
       ],
       'auto': true
     },
@@ -1056,10 +1048,10 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Gemini 2.5 Flash',
         'Gemini 2.5 Flash (Preview)',
-        'Gemini 2.5 Flash (Preview) (Thinking 16K)',
-        'Gemini 2.5 Flash (Preview) (Thinking 1K)',
-        'Gemini 2.5 Flash (Preview) (Thinking 24K)',
-        'Gemini 2.5 Flash (Preview) (Thinking 8K)',
+        'Gemini 2.5 Flash (Preview, Thinking 16K)',
+        'Gemini 2.5 Flash (Preview, Thinking 1K)',
+        'Gemini 2.5 Flash (Preview, Thinking 24K)',
+        'Gemini 2.5 Flash (Preview, Thinking 8K)',
         'gemini-2.5-flash'
       ],
       'auto': true
@@ -1144,6 +1136,16 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Gemini 3.0 Pro (Preview 11-2025)'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Gemini 4 Krypton',
+      'vendor': 'Google',
+      'color': '#6BA5F7',
+      'aliases': [
+        'Gemini 4 Krypton',
+        'gemini-4-krypton'
       ],
       'auto': true
     },
@@ -1432,11 +1434,12 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'HungerG',
-      'vendor': '其他',
-      'color': '#9298A1',
+      'vendor': 'StepFun',
+      'color': '#6C4AB6',
       'aliases': [
         'HungerG',
-        'hmodel'
+        'hmodel',
+        'hungerg'
       ],
       'auto': true
     },
@@ -1492,15 +1495,6 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Inkling 2 Mini',
         'inkling-2-mini'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Inkling Mini 1117',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Inkling Mini 1117'
       ],
       'auto': true
     },
@@ -1746,6 +1740,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Ling 3.0 Flash Fin',
+      'vendor': 'inclusionAI',
+      'color': '#8FD97A',
+      'aliases': [
+        'Ling 3.0 Flash Fin'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Ling 3.0 Flash VL',
       'vendor': 'inclusionAI',
       'color': '#8FD97A',
@@ -1888,6 +1891,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Locus'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'LongCat-2.0',
+      'vendor': 'Meituan',
+      'color': '#DFC24E',
+      'aliases': [
+        'LongCat-2.0'
       ],
       'auto': true
     },
@@ -2134,15 +2146,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'MiniMax Music 3.0',
-      'vendor': 'MiniMax',
-      'color': '#FF6F9E',
-      'aliases': [
-        'MiniMax Music 3.0'
-      ],
-      'auto': true
-    },
-    {
       'id': 'MiniMax-M1-40k',
       'vendor': 'MiniMaxAI',
       'color': '#9298A1',
@@ -2363,11 +2366,16 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Muse Ember 1.0',
+      'id': 'Muse Ember 1 1',
       'vendor': 'Meta',
       'color': '#6791F2',
       'aliases': [
-        'Muse Ember 1.0'
+        'Muse Ember 1 1',
+        'Muse Ember 1.1',
+        'Muse Ember 1.1 (Max)',
+        'Muse Ember 1.1 (max)',
+        'muse-ember-1.1',
+        'muse-ember-1.1:free'
       ],
       'auto': true
     },
@@ -2412,8 +2420,7 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'NVIDIA',
       'color': '#9FD12C',
       'aliases': [
-        'Nemotron 3.5 Bolt',
-        'Nemotron 3.5 Bolt (74B A9B 24GB)'
+        'Nemotron 3.5 Bolt'
       ],
       'auto': true
     },
@@ -2745,16 +2752,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Phi-4-Reasoning',
-      'vendor': 'Microsoft',
-      'color': '#3FA8F0',
-      'aliases': [
-        'Phi-4-Reasoning',
-        'Phi-4-reasoning'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Prime Intellect: INTELLECT-3',
       'vendor': '其他',
       'color': '#9298A1',
@@ -2857,6 +2854,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Qwen3-235B-A22B Instruct (25/07)',
+      'vendor': 'Alibaba',
+      'color': '#FF9A3D',
+      'aliases': [
+        'Qwen3-235B-A22B Instruct (25/07)'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Qwen3-235B-A22B-2507',
       'vendor': '阿里巴巴',
       'color': '#9298A1',
@@ -2882,16 +2888,6 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Qwen3-235B-A22B-Thinking-2507',
         'qwen3-235B-a22B-thinking-2507'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Qwen3-235b-A22b Instruct (25/07)',
-      'vendor': 'Alibaba',
-      'color': '#FF9A3D',
-      'aliases': [
-        'Qwen3-235b-A22b Instruct (25/07)',
-        'Qwen3-235b-a22b Instruct (25/07)'
       ],
       'auto': true
     },
@@ -3107,15 +3103,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Qwen3.8 Max Preview',
-      'vendor': 'Alibaba',
-      'color': '#FF9A3D',
-      'aliases': [
-        'Qwen3.8 Max Preview'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Qwen3.8 Omni Flash',
       'vendor': 'Alibaba',
       'color': '#FF9A3D',
@@ -3232,6 +3219,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Solar Mini 4.5',
+      'vendor': 'Upstage',
+      'color': '#6FBFB0',
+      'aliases': [
+        'Solar Mini 4.5'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Solar Mini 4.5 Preview',
       'vendor': 'Upstage',
       'color': '#6FBFB0',
@@ -3333,6 +3329,16 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'SubQ Savant 1.4',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'SubQ Savant 1.4',
+        'subq-savant-1.4-free'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Ternary Bonsai 2 27B',
       'vendor': 'Prism ML',
       'color': '#9298A1',
@@ -3387,16 +3393,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Ultramarine 1 Flash'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Ultravox V0.6 Llama 3.3 70B',
-      'vendor': 'Fixie AI',
-      'color': '#9298A1',
-      'aliases': [
-        'Ultravox V0.6 Llama 3.3 70B',
-        'Ultravox v0.6 Llama 3.3 70B'
       ],
       'auto': true
     },
@@ -3463,6 +3459,16 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'o1-Mini',
         'o1-mini'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'o1-Preview',
+      'vendor': 'OpenAI',
+      'color': '#35C7A4',
+      'aliases': [
+        'o1-Preview',
+        'o1-preview'
       ],
       'auto': true
     },

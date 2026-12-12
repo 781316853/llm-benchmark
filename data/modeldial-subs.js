@@ -1,4 +1,4 @@
-// 数据源:ModelDial 订阅额度(源站 2026-12-11;https://modeldial.com/subscriptions?period=week&view=catalog)
+// 数据源:ModelDial 订阅额度(源站 2026-12-12;https://modeldial.com/subscriptions?period=week&view=catalog)
 // 抓取方式:订阅页 HTML → Next.js chunk 内嵌数据(套餐记录 + 第三方平台目录);页面结构变更会 fail-soft 保留旧文件。
 // 字段:plans[]={slug/alias 可合并到的 codingplan slug/name/nameEn/platform/platformEn/fee/currency/feeCny/dm/legacy/models[]};
 //   models[]={m 模型名/mEn 英文名/t 档位/u ¥每亿/q 四档月额度(仅 95% 单值)/s=m/w 实测|estimate/d 数据日期/a API 等值(USD/月)}。
@@ -10,9 +10,9 @@ window.MODELDIAL_SUBS = {
   'url': 'https://modeldial.com/subscriptions?period=week&view=catalog',
   'host': 'modeldial.com',
   'license': '见源站;引用请标注 ModelDial',
-  'updated': '2026-12-11',
-  'sourceUpdated': '2026-12-11',
-  'refreshedAt': '2026-12-12 07:48',
+  'updated': '2026-12-12',
+  'sourceUpdated': '2026-12-12',
+  'refreshedAt': '2026-12-12 22:58',
   'usdToCnyRate': 6.8,
   'monthlyFactorWeek': 4.333,
   'cacheRatios': [
@@ -24,9 +24,9 @@ window.MODELDIAL_SUBS = {
   'stats': {
     'platforms': 21,
     'plans': 69,
-    'rows': 154,
+    'rows': 158,
     'measuredRows': 19,
-    'estimatedRows': 135,
+    'estimatedRows': 139,
     'firstPartyPlans': 35,
     'thirdPartyPlans': 34,
     'aliasedPlans': 49,
@@ -289,6 +289,23 @@ window.MODELDIAL_SUBS = {
           'b': 'ChatGPT'
         },
         {
+          'm': 'GPT-6.3 Astra',
+          'mEn': 'GPT-6.3 Astra',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-12',
+          'a': 428.13,
+          'q': [
+            null,
+            null,
+            543.3,
+            null
+          ],
+          'u': 25.03,
+          'b': 'ChatGPT'
+        },
+        {
           'm': 'GPT-6.2 Sol',
           'mEn': 'GPT-6.2 Sol',
           't': '',
@@ -423,6 +440,23 @@ window.MODELDIAL_SUBS = {
             null
           ],
           'u': 25.89,
+          'b': 'ChatGPT'
+        },
+        {
+          'm': 'GPT-6.3 Astra',
+          'mEn': 'GPT-6.3 Astra',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-12',
+          'a': 4336.72,
+          'q': [
+            null,
+            null,
+            5503.5,
+            null
+          ],
+          'u': 12.36,
           'b': 'ChatGPT'
         },
         {
@@ -563,6 +597,23 @@ window.MODELDIAL_SUBS = {
           'b': 'ChatGPT'
         },
         {
+          'm': 'GPT-6.3 Astra',
+          'mEn': 'GPT-6.3 Astra',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-12',
+          'a': 8673.44,
+          'q': [
+            null,
+            null,
+            11006.9,
+            null
+          ],
+          'u': 12.36,
+          'b': 'ChatGPT'
+        },
+        {
           'm': 'GPT-6.2 Sol',
           'mEn': 'GPT-6.2 Sol',
           't': '',
@@ -697,6 +748,23 @@ window.MODELDIAL_SUBS = {
             null
           ],
           'u': 26.97,
+          'b': 'ChatGPT'
+        },
+        {
+          'm': 'GPT-6.3 Astra',
+          'mEn': 'GPT-6.3 Astra',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-12',
+          'a': 20822.85,
+          'q': [
+            null,
+            null,
+            26424.9,
+            null
+          ],
+          'u': 12.87,
           'b': 'ChatGPT'
         },
         {

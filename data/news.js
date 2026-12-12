@@ -2,15 +2,113 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-11',
+  'updated': '2026-12-12',
   'retentionDays': 2,
   'types': [
     '要闻',
     '开发生态',
     '模型发布',
-    '产品应用'
+    '技术与洞察',
+    '产品应用',
+    '行业动态'
   ],
   'items': [
+    {
+      'date': '2026-12-12',
+      'title': 'OpenAI 发布 GPT-6.3 Astra，支持原生音视频理解与持续推理',
+      'brief': 'OpenAI 发布旗舰模型 GPT-6.3 Astra ，重点提升编程、视觉设计与专业工作能力。在日常中等推理强度下，Astra 在代码迁移、命令行编程、科学研究、法律与金融分析等多项官方基准测试中表现领先，单任务平均成本显著低于同类竞品；在通用能力与部分前沿编程测试中略逊于部分竞品，但成本优势明显。',
+      'url': 'https://openai.com/index/introducing-gpt-6-3-astra/',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-12',
+      'title': 'OpenAI Codex 将重置订阅用户使用额度',
+      'brief': 'OpenAI Codex 负责人 Tibo 宣布， OpenAI 将为订阅用户重置一次使用额度。重置将于太平洋标准时间 12 月 11 日 20 时 （东八区时间 12 月 12 日 12 时 ）前生效。',
+      'url': 'https://x.com/thsottiaux/status/2131494304573215049',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-12',
+      'title': 'Thinking Machines 开源 Inkling 2 Mini Base',
+      'brief': 'Thinking Machines 发布并开源多模态基础模型 Inkling 2 Mini Base ，供研究者探索模型性格、对齐和后训练方法。该模型接受文本和图像输入，输出文本，总参数为 26.4B ，激活参数为 5.4B ，训练时使用的上下文窗口最高为 512K token 。',
+      'url': 'https://thinkingmachines.ai/news/inkling-2-mini-base/',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-12',
+      'title': 'MiniMax 内部模型 MIM 开启小范围内测',
+      'brief': 'MiniMax 宣布，内部模型 MiniMax Internal Model（MIM） 向受信任的机构、企业和研究人员开放小范围内测。',
+      'url': 'https://platform.minimax.cn/activity/MIM_Companies_Institutions',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-12',
+      'title': 'ACE-Music-V1-Flash 发布，代码开源、权重开放下载',
+      'brief': '音乐生成模型 ACE-Music-V1-Flash 已发布，代码已开源，模型权重可从 Hugging Face 下载。用户只需描述想要的曲风，就能在自己的电脑上生成最长 10 分钟 的歌曲，也可以填入自己写的歌词。',
+      'url': 'https://acemusic.ai/acemusic-v1-flash/',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-12',
+      'title': '商汤科技发布并开源 SenseNova-Realita',
+      'brief': '商汤科技 发布并开源实时交互数字人模型 SenseNova-Realita ，公开模型权重和代码，并提供 API。',
+      'url': 'https://nia.sensetime.com/',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-12',
+      'title': 'DeepSeek Harness 预发布版新增聊天模式',
+      'brief': 'DeepSeek Harness 在 v0.3.0-alpha.1 预发布版中新增了聊天模式。用户可以新建会话，也可以导入 DeepSeek 官网的历史对话，接着之前的话题提问。聊天模式支持思考和联网搜索，用户能查看思考过程和搜索记录。',
+      'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-12',
+      'title': 'OpenCode Go 订阅支持赠送',
+      'brief': '开源 AI 编程工具 OpenCode 支持把 OpenCode Go 订阅送给他人。',
+      'url': 'https://x.com/opencode/status/2131442151129018728',
+      'source': '橘鸦AI早报',
+      'type': '产品应用'
+    },
+    {
+      'date': '2026-12-12',
+      'title': 'Earendil 正式开放 Pi 配套服务 Radius 并推出会员',
+      'brief': '编程工具 Pi 开发商 Earendil 宣布，为开源 AI 编程 Agent 工具 Pi 打造的商业配套服务平台 Radius 结束数月内测，正式全面开放并推出月度会员。',
+      'url': 'https://docs.earendil.com/radius/latest/membership',
+      'source': '橘鸦AI早报',
+      'type': '产品应用'
+    },
+    {
+      'date': '2026-12-12',
+      'title': 'Meta 推出个人 AI 助手评测基准 PSIVal',
+      'brief': 'Meta Superintelligence Labs 推出个人 AI agent 评测基准 PSIVal ，在持续数周至数月的模拟生活场景中考察 agent 完成用户目标的能力。',
+      'url': 'https://research.meta.ai/blog/psival',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-12',
+      'title': 'OpenAI 设立全资子公司奥链（上海）供应链管理有限公司',
+      'brief': '据《财经》报道， OpenAI 在中国设立了首家全资子公司 奥链（上海）供应链管理有限公司 ，注册地位于 上海自贸试验区 。',
+      'url': 'https://zhidx.com/p/619606.html',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-12-12',
+      'title': 'Anthropic 联合创始人 Tom Brown 宣布向美国儿童赠送股份',
+      'brief': 'Anthropic 联合创始人 Tom Brown 宣布，他和妻子 Michelle 将把个人持有的部分 Anthropic 股份赠给近 2000 万 名美国儿童。按 Brown 的说法， 2022 年至 2026 年 出生的孩子将通过各自的 Trump Accounts 收到股份。他说，这只是夫妻俩捐赠的开始，希望更多人参与。',
+      'url': 'https://x.com/NotTomBrown/status/2131402783832056235',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
     {
       'date': '2026-12-11',
       'title': 'Anthropic 宣布 Claude Duet 正式向订阅用户开放',
@@ -45,38 +143,6 @@ window.NEWS = {
     },
     {
       'date': '2026-12-11',
-      'title': 'Google DeepMind 发布 AlphaFold Kinome',
-      'brief': 'Google DeepMind 发布基于 AlphaFold 3 的模型 AlphaFold Kinome ，可预测哪些激酶会修饰蛋白质上的特定位点，帮助研究细胞信号。',
-      'url': 'https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-11',
-      'title': 'Black Forest Labs 发布并开源 FLUNG 8B',
-      'brief': 'Black Forest Labs 发布并开放了其首款语言模型 FLUNG 8B 的权重和代码，供非商业研究使用。',
-      'url': 'https://bfl.ai/research/flung',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-11',
-      'title': 'Zyphra 发布并开源 ZAYA1.5-8B-Diffusion',
-      'brief': 'Zyphra 发布并开源扩散语言模型 ZAYA1.5-8B-Diffusion ，总参数为 8.8B ，激活参数为 1.3B 。该模型采用 Apache 2.0 许可证，支持通过 vLLM 在 NVIDIA Blackwell 、 H200 、 DGX Spark 等硬件上运行。',
-      'url': 'https://zyphra.com/our-work/zaya1.5-8b-diffusion',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-11',
-      'title': '微信视觉团队发布并开源 WeMM-Embedding-Omni',
-      'brief': '微信视觉团队发布并开源全模态向量模型系列 WeMM-Embedding-Omni ，可将文本、图像、视觉文档、音频和视频映射到同一向量空间，支持视频画面与音轨联合编码，以及跨模态交错输入。',
-      'url': 'https://github.com/Tencent/WeMM-Embedding',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-11',
       'title': 'GitHub 宣布全面开放 Issue artifacts',
       'brief': 'GitHub 宣布全面开放 Issue artifacts ，用户可以将 agent 生成的内容、计划和研究等上下文直接附加到 Issue。',
       'url': 'https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga',
@@ -98,54 +164,6 @@ window.NEWS = {
       'url': 'https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/',
       'source': '橘鸦AI早报',
       'type': '开发生态'
-    },
-    {
-      'date': '2026-12-10',
-      'title': 'Google 启动 Google AI Ultra 第三方编程工具接入试点',
-      'brief': 'Google 启动为期 30 天 的试点（截至 2027 年 1 月 9 日 ），允许个人 Google AI Ultra 订阅者在第三方编程工具和 agent 中直接调用 Gemini 模型，Google 不额外收费。首批支持 Amp 、 Vercel 的 fx 、 Hermes Agent 、 omp 、 OpenClaw 、 OpenCode 和 Pi 共 7 款 应用，开放 Gemini 4 Neon 、 Carbon 、 Hy…',
-      'url': 'https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-10',
-      'title': 'Google 修复 Antigravity 的 system proxy 问题',
-      'brief': 'Google Antigravity 最新版修复了在 Windows 和 macOS 上忽略 system proxy 设置的问题。根据 Antigravity 更新日志，此前应用的登录和后端请求会忽略操作系统的 system proxy 设置。',
-      'url': 'https://antigravity.google/docs/changelog/',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-10',
-      'title': 'Claude Code 使用 Bun 提前编译，Bun 团队成员称内存占用下降',
-      'brief': 'Bun 团队成员 Jarred Sumner 表示， Claude Code 现在使用 Bun 提前编译为原生代码，内存和 CPU 占用各降低 40% ，启动速度加快 20% ，二进制文件缩小 22% 。配图将采用提前编译的版本标为 Claude Code 2.1.339 。',
-      'url': 'https://x.com/jarredsumner/status/2130417324733948187',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-10',
-      'title': 'Anthropic 为 Messages API 推出 async tools',
-      'brief': 'Anthropic 为 Messages API 推出 async tools ，支持开发者定义的自定义工具异步运行，让 Claude 在耗时调用期间继续工作并回复用户。开发者可添加 wait 工具，先返回工具仍在运行的状态，待结果就绪后再为同一次调用发送结果。 Claude Managed Agents 的 async tools 同时进入公开测试，启用后，agent 可在内置、 MCP 和自定义工具运行期间继续工作并回复消息。',
-      'url': 'https://platform.claude.com/docs/en/release-notes/overview',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-10',
-      'title': 'Claude 推出 Explore 页面，支持查找和制作 Artifacts',
-      'brief': 'Claude 推出 Explore 页面，供用户查找他人分享的 Artifacts ，并制作自己的版本，网页端和桌面端目前处于测试阶段。',
-      'url': 'https://claude.com/resources/articles/explore-artifacts',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
-    },
-    {
-      'date': '2026-12-10',
-      'title': 'OpenAI 与 Moonshot 为 ChatGPT 推出暴力风险干预措施',
-      'brief': 'OpenAI 与在线安全机构 Moonshot 合作，逐步为全球 ChatGPT 个人账户的 Chat 模式推出暴力风险干预措施。当对话引发对暴力或伤害他人的严重担忧时，ChatGPT 会先发出警告；如果风险持续，可能结束对话。多次对话被结束后，如果后续对话仍出现严重风险，账户可能被暂停使用 24 小时 。',
-      'url': 'https://openai.com/index/violence-interventions-in-chatgpt',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
     }
   ]
 };
