@@ -579,22 +579,6 @@ module.exports = {
       radarUrl: "https://modeldial.com/radar",
       methodUrl: "https://modeldial.com/method"
     },
-    // ===== AI Coding Daily 编码榜(独立标签页;计入总览综合分与命中数)=====
-    aicodingdaily: {
-      // AI Coding Daily(aicodingdaily.com,主办方 Povilas Korop):独立第三方个人实测站,主办方不是被评厂商之一。
-      // 每模型 7 个真实项目 / 27 个 prompt(源站方法论页称全站累计 2000+ 次运行),无隐藏测试可见、无人工反馈;
-      // 总分 0-70 = Laravel 代码质量 20 + React-TS 代码质量 20 + Bug Finding 10 + Edge-case Testing 20,
-      // 另记每 prompt 平均成本(USD,部分模型源站未给)与平均耗时(mm:ss)。
-      // 榜单页为服务端渲染单表格,1 次请求得全表(条数随源站扩榜而变,不在注释与文案里写死)。
-      // 渠道:该站自建自测,无更高优先级渠道可合并,按 T3 第三方评测处理(src=aggregate)。
-      // 注:harness 逐模型不同(Codex CLI / Claude Code / OpenCode / Cursor / Devin / Antigravity / DeepSeek Harness),
-      //     分数是「模型 + 各家 agent」的产物 → 计入综合分但权重压低,详见 sources/aicodingdaily.js 头部说明。
-      url: "https://aicodingdaily.com/leaderboard",
-      host: "aicodingdaily.com", src: "aggregate",
-      methodUrl: "https://aicodingdaily.com/article/llm-coding-leaderboard-my-methodology-and-scoring-formulas",
-      maxPoints: 70,
-      axes: { laravel: 20, reactTs: 20, bugFinding: 10, edgeCase: 20 }
-    },
     // ===== AI 十项全能·定时挑战赛(octathlon.wendystars.com;独立第三方限时 Agent 实测)=====
     octathlon: {
       // 主办方 wendystars(个人站),不是被评厂商之一;测的是「模型 + 各自 agent harness」
@@ -722,7 +706,7 @@ module.exports = {
       //   2026-12-07 新增 CAD Arena 同样排除:cad_arena 为 0-1 的几何+可编辑性综合分,
       //     量纲与百分制通过率不同,且属「3D/CAD 专项能力的另一类评测」,
       //     与编码类主基准混算会产生假告警(与 benchcad 排除理由同类)。
-      excludedSources: ["arena_webdev", "arenaofbias", "arena_agent", "tbench", "tbench_v3", "tbench_v21", "tbscience", "osworld", "lastexam", "arcagi3", "benchcad", "apex", "hle", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontierswe", "modeldial", "automationbench", "aicodingdaily", "octathlon", "aa_coding_agents", "vals_vibe_code", "vals_codemigration", "arc_agi_2", "frontiermath_v2", "critpt", "cad_arena"]
+      excludedSources: ["arena_webdev", "arenaofbias", "arena_agent", "tbench", "tbench_v3", "tbench_v21", "tbscience", "osworld", "lastexam", "arcagi3", "benchcad", "apex", "hle", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontierswe", "modeldial", "automationbench", "octathlon", "aa_coding_agents", "vals_vibe_code", "vals_codemigration", "arc_agi_2", "frontiermath_v2", "critpt", "cad_arena"]
     },
     completeness: {
       // 每条记录必填字段
@@ -737,12 +721,10 @@ module.exports = {
       warnAgeDays: 3,
       alertAgeDays: 7,
       // 按源放宽阈值:周更源 7 天不更新属正常,不能套日更阈值。
-      // AI Coding Daily 源站按周更新:超过 7 天 warn、超过 14 天 alert。
       // Vals AI 两个榜(Vibe Code / Code Migration)按新模型批次更新(非每日),
       // 留更宽缓冲:超过 14 天 warn、超过 30 天 alert。
       // Agent Arena 官方数据集按批次发布(历史快照间隔 1~8 天),超过 7 天 warn、超过 14 天 alert。
       perSource: {
-        aicodingdaily: { warnAgeDays: 7, alertAgeDays: 14 },
         arena_agent: { warnAgeDays: 7, alertAgeDays: 14 },
         // AI 十项全能为按批次举办的定时挑战赛,不是日更榜:超过 14 天 warn、超过 30 天 alert。
         octathlon: { warnAgeDays: 14, alertAgeDays: 30 },

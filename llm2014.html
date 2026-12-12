@@ -80,16 +80,16 @@
        不进首屏脚本清单:该文件保存各源全量历史(实测约 3.4MB),而标签页是低频入口,
        故由 js/app.js 的 renderChangelog() 在首次进入本页时按需注入(缓存戳见 CL_DATA_SRC)。 -->
   <!-- 业务脚本 -->
-  <script defer src="js/data.js?v=20261128b"></script>
+  <script defer src="js/data.js?v=20261212i"></script>
   <script defer src="js/charts.js?v=20261212b"></script>
-  <script defer src="js/compare.js?v=20261127a"></script>
-  <script defer src="js/app.js?v=20261212g"></script>
+  <script defer src="js/compare.js?v=20261212i"></script>
+  <script defer src="js/app.js?v=20261212h"></script>
   <!-- 引用/导出:页面级「引用此榜单」+ 每表 CSV,表格重建后自动补按钮 -->
-  <script defer src="js/export.js?v=20261126a"></script>
+  <script defer src="js/export.js?v=20261212h"></script>
   <!-- llm2014 宽表:顶部横向滑动条 + 固定 #/模型列 -->
   <script defer src="js/table-xscroll.js?v=20261127a"></script>
   <!-- 分享榜单:总览页引用条「分享榜单」按钮 + canvas 分享图(榜单图 / 单模型成绩卡) -->
-  <script defer src="js/share.js?v=20261127a"></script>
+  <script defer src="js/share.js?v=20261212h"></script>
   <!-- 意见反馈交互 -->
   <script defer src="js/feedback.js?v=20260824a"></script>
   <!-- 规格书皮肤动效:入场、滚动揭示、列表 stagger、吸顶导航兜底 -->
@@ -152,7 +152,6 @@
         <a class="tab active" data-tab="llm2014" href="llm2014.html" aria-current="page">llm2014</a>
         <a class="tab" data-tab="modeldial" href="modeldial.html">ModelDial</a>
         <a class="tab" data-tab="arenaofbias" href="arenaofbias.html">亿模亿样</a>
-        <a class="tab" data-tab="aicodingdaily" href="aicodingdaily.html">AI Coding Daily</a>
         <a class="tab" data-tab="octathlon" href="octathlon.html">AI 十项全能</a>
         <a class="tab" data-tab="authority" href="authority.html">权威基准测试</a>
         <a class="tab" data-tab="plans" href="plans.html">套餐对比</a>
@@ -178,7 +177,7 @@
           <span class="hl-hollow">INDEX</span>
           <span class="hl-marker">大模型编码基准整合门户</span>
         </h1>
-        <p class="subtitle">聚合 DeepSWE · llm2014 Agentic · Code Arena·WebDev · Agent Arena · 亿模亿样前端盲评 · Terminal-Bench(4.0/3.0/2.1) · ModelDial 雷达 · AI Coding Daily 独立实测 · AI 十项全能 · AA Coding Agent Index · Code Migration · NL2Repo-Bench · CursorBench · FrontierCode · FrontierSWE 等编码评测,聚焦跨基准模型对比</p>
+        <p class="subtitle">聚合 DeepSWE · llm2014 Agentic · Code Arena·WebDev · Agent Arena · 亿模亿样前端盲评 · Terminal-Bench(4.0/3.0/2.1) · ModelDial 雷达 · AI 十项全能 · AA Coding Agent Index · Code Migration · NL2Repo-Bench · CursorBench · FrontierCode · FrontierSWE 等编码评测,聚焦跨基准模型对比</p>
       </div>
       <div class="topbar-panel">
         <p class="topbar-label"><span aria-hidden="true">//</span> 数据快照 <em>DATA SNAPSHOT</em></p>
@@ -208,8 +207,7 @@
             <span class="oct-tk"><i>06</i>Agent Arena<em>Session uplift</em></span><span class="oct-tk-sep" aria-hidden="true">/</span>
             <span class="oct-tk"><i>07</i>llm2014<em>All-history</em></span><span class="oct-tk-sep" aria-hidden="true">/</span>
             <span class="oct-tk"><i>08</i>亿模亿样<em>Community Elo</em></span><span class="oct-tk-sep" aria-hidden="true">/</span>
-            <span class="oct-tk"><i>09</i>AI Coding Daily<em>Independent</em></span><span class="oct-tk-sep" aria-hidden="true">/</span>
-            <span class="oct-tk"><i>10</i>AI 十项全能<em>13 tasks · 10 categories</em></span><span class="oct-tk-sep" aria-hidden="true">/</span>
+            <span class="oct-tk"><i>09</i>AI 十项全能<em>13 tasks · 10 categories</em></span><span class="oct-tk-sep" aria-hidden="true">/</span>
           </span>
         </div>
       </div>

@@ -20,17 +20,6 @@ window.QUALITY = {
       ]
     },
     {
-      'id': 'aicodingdaily',
-      'name': 'AI Coding Daily',
-      'status': 'ok',
-      'modelCount': 68,
-      'updated': '2026-12-11',
-      'ageDays': 0,
-      'completeness': 1,
-      'fetchAttempts': 1,
-      'errors': []
-    },
-    {
       'id': 'apex',
       'name': 'APEX-1',
       'status': 'ok',
@@ -4397,14 +4386,6 @@ window.QUALITY = {
     }
   ],
   'completeness': {
-    'aicodingdaily': {
-      'rate': 1,
-      'total': 68,
-      'complete': 68,
-      'modelCount': 68,
-      'missingFields': {},
-      'flag': 'ok'
-    },
     'apex': {
       'rate': 1,
       'total': 83,
@@ -4761,13 +4742,6 @@ window.QUALITY = {
       'flag': 'alert',
       'warnAgeDays': 3,
       'alertAgeDays': 7
-    },
-    'aicodingdaily': {
-      'updated': '2026-12-11',
-      'ageDays': 0,
-      'flag': 'ok',
-      'warnAgeDays': 7,
-      'alertAgeDays': 14
     },
     'apex': {
       'updated': '2026-12-11',

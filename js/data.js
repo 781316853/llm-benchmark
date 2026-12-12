@@ -881,22 +881,7 @@
       .map(function (c) { return Object.assign({}, c, { canon: canon(c.model) }); });
   }
 
-  // ===== AI Coding Daily 编码榜(独立标签页;计入综合分(「第三方实测」组计分组之一,权重 7%)与命中数) =====
-  // 主榜为模型级条目:每条取该模型总分最高的 config(模型 × 档位 × harness 组合),按总分降序;
-  // 总分 0-70 = Laravel 20 + React-TS 20 + Bug Finding 10 + Edge-case 20。
-  // 注:harness 逐模型不同(源站「Tested with」列),分数是「模型 + 各家 agent」的产物,故压低权重。
-  function aicodingdaily() {
-    var src = window.AICODINGDAILY || { models: [] };
-    return (src.models || []).slice().sort(function (a, b) { return b.score - a.score; })
-      .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
-  }
-  // config 明细(模型 × 推理档位 × harness,条数随源站扩榜而变):按源站排名升序,供页内明细表展示
-  function aicodingdailyConfigs() {
-    var src = window.AICODINGDAILY || { configs: [] };
-    return (src.configs || []).slice().sort(function (a, b) { return (a.rank || 0) - (b.rank || 0); })
-      .map(function (c) { return Object.assign({}, c, { canon: canon(c.model) }); });
-  }
-
+    // 主榜为模型级条目:每条取该模型总分最高的 config(模型 × 档位 × harness 组合),按总分降序;
   // ===== AI 十项全能·定时挑战赛(独立第三方限时 Agent 实测;独立页与总览矩阵) =====
   // 主榜为模型级条目:score=总分 0-100(13 题按 10 类各 10% 加权),rank=源站名次;
   // standard/design 为两类题得分,categories/tasks 为逐类/逐题分,cost 为测试开销与 Token/TPS。
@@ -1012,20 +997,19 @@
       .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
   }
 
-  // ===== 统一视图:canonical -> {deepswe, llm, webdev, agentarena, tbench, arenaofbias, modeldial, aicodingdaily, octathlon, hle} 用于矩阵/雷达 =====
+  // ===== 统一视图:canonical -> {deepswe, llm, webdev, agentarena, tbench, arenaofbias, modeldial, octathlon, hle} 用于矩阵/雷达 =====
   // deepswe:同名取最高;llm:全历史保序校正分(不再用单月);webdev:同名取最高;
   // agentarena:同名取最高净提升(可为负;2026-10-26 起计入综合分与命中数,权重 9%);
   // tbench:同名取最高(计入综合分与命中数);modeldial:同名取最高(2026-09 起计入综合分与命中数);
   // nl2repo 自 2026-09-19 起,与 benchcad 等其余权威基准一样仅展示、不进统一视图;
   // arenaofbias:同名取最高 Elo;2026-11-27 起仅保留独立榜单展示,不再计入综合分与命中数;
-  // aicodingdaily:同名取最高总分(2026-10-19 起计入综合分与命中数,权重 8%);
   // octathlon:同名取最高总分(2026-11-24 起计入综合分与命中数,权重 8%);
   // hlediamond:同名取最高准确率(2026-11-26 起接替原 HLE 计入综合分与命中数);
   // gpqa:(2026-12-02 起不再写入统一视图,仅「权威基准测试」页经 gpqaDiamond() 取数)
   function unified(llmMonthKey) {
     var map = {}; // canonical id -> entry
     function ensure(c) {
-      if (!map[c.id]) map[c.id] = { id: c.id, vendor: c.vendor, color: c.color, benchCount: 0, frontiercode: null, llm: null, webdev: null, agentarena: null, tbench: null, arenaofbias: null, modeldial: null, aicodingdaily: null, octathlon: null, hlediamond: null, gpqa: null };
+      if (!map[c.id]) map[c.id] = { id: c.id, vendor: c.vendor, color: c.color, benchCount: 0, frontiercode: null, llm: null, webdev: null, agentarena: null, tbench: null, arenaofbias: null, modeldial: null, octathlon: null, hlediamond: null, gpqa: null };
       return map[c.id];
     }
     // FrontierCode:2.0 主榜优先、1.1 只补 2.0 未收录的模型;norm 为版本内 min-max 0-100,
@@ -1105,18 +1089,6 @@
           effort: m.effort, provider: m.provider, rank: m.rank
         };
     });
-    // AI Coding Daily:总分 0-70(四轴之和);源站 models[] 已是模型级最优 config,
-    // 这里再按 canonical 归并一次(同一模型的不同写法取更高总分)。norm 留空 —— 综合分用原生总分定标。
-    aicodingdaily().forEach(function (m) {
-      if (m.score == null) return;
-      var e = ensure(m.canon);
-      if (!e.aicodingdaily || m.score > e.aicodingdaily.score)
-        e.aicodingdaily = {
-          score: m.score, harness: m.harness, costUsd: m.costUsd, timeSec: m.timeSec,
-          laravel: m.laravel, reactTs: m.reactTs, bugFinding: m.bugFinding, edgeCase: m.edgeCase,
-          configs: m.configs, rank: m.rank, name: m.model, effort: m.effort
-        };
-    });
     // AI 十项全能:总分 0-100(13 题按 10 类各 10% 加权);源站 models[] 已是模型级条目,
     // 这里再按 canonical 归并一次(同一模型的不同写法取更高总分)。norm 留空 —— 综合分用原生总分定标。
     octathlon().forEach(function (m) {
@@ -1132,7 +1104,7 @@
         };
     });
     // 统计跨榜命中数:FrontierCode / llm2014 / WebDev / Agent Arena / Terminal-Bench / ModelDial /
-    // AI Coding Daily / AI 十项全能 / HLE-Diamond 共 9 基准组;亿模亿样与 GPQA Diamond 不计命中
+    // AI 十项全能 / HLE-Diamond 共 8 基准组;亿模亿样与 GPQA Diamond 不计命中
     // (2026-12-02 起 GPQA 退出计分与矩阵,仅权威页展示)。
     Object.keys(map).forEach(function (k) {
       var e = map[k];
@@ -1142,23 +1114,21 @@
       if (e.agentarena) e.benchCount++;
       if (e.tbench) e.benchCount++;
       if (e.modeldial) e.benchCount++;
-      if (e.aicodingdaily) e.benchCount++;
       if (e.octathlon) e.benchCount++;
       if (e.hlediamond) e.benchCount++;
     });
     return map;
   }
 
-  // ===== 汇总卡片信息(FrontierCode / llm2014 / WebDev / Agent Arena / 亿模亿样 / Terminal-Bench / ModelDial / AI Coding Daily / AI 十项全能 / HLE-Diamond 共 10 张) =====
+  // ===== 汇总卡片信息(FrontierCode / llm2014 / WebDev / Agent Arena / 亿模亿样 / Terminal-Bench / ModelDial / AI 十项全能 / HLE-Diamond 共 10 张) =====
   function benchSummary() {
-    var fc = window.FRONTIERCODE || {}, lm = window.LLM2014 || {}, wd = window.ARENA_WEBDEV || {}, aa = window.ARENA_AGENT || {}, ab = window.ARENAOFBIAS || {}, tb = window.TBENCH || {}, md = window.MODELDIAL || {}, acd = window.AICODINGDAILY || {}, oct = window.OCTATHLON || {}, hl = window.HLE_DIAMOND || {};
+    var fc = window.FRONTIERCODE || {}, lm = window.LLM2014 || {}, wd = window.ARENA_WEBDEV || {}, aa = window.ARENA_AGENT || {}, ab = window.ARENAOFBIAS || {}, tb = window.TBENCH || {}, md = window.MODELDIAL || {}, oct = window.OCTATHLON || {}, hl = window.HLE_DIAMOND || {};
     var fcList = frontiercodeBoard();
     var fcTop = fcList[0] || { canon: {} };
     var wdTop = wd.models ? webdev()[0] || {} : {};
     var aaTop = arenaAgent()[0] || {};
     var tbTop = tbench()[0] || {};
     var mdTop = modeldial()[0] || {};
-    var acdTop = aicodingdaily()[0] || {};
     var octTop = octathlon()[0] || {};
     var tbN = (tb.models || []).length + ((window.TBENCH_V3 || {}).models || []).length + ((window.TBENCH_V21 || {}).models || []).length;
     var latest = llmMonths().slice(-1)[0];
@@ -1196,10 +1166,6 @@
       { key: "modeldial", name: "ModelDial 雷达", tag: "五轴加权 25/20/25/15/15", url: md.url, updated: md.updated,
         stats: [{ l: "模型", v: (md.models || []).length }, { l: "配置", v: (md.configs || []).length }],
         top: (mdTop.canon ? mdTop.canon.id : mdTop.model) + " · " + (mdTop.overall != null ? mdTop.overall + " / 100" : "—") },
-      // AI Coding Daily:独立第三方实测编码榜(总分 0-70);卡片展示用 canon() 归一后的显示名
-      { key: "aicodingdaily", name: "AI Coding Daily", tag: "独立实测 · 7 项目 / 27 prompt", url: acd.url, updated: acd.updated,
-        stats: [{ l: "模型", v: (acd.models || []).length }, { l: "配置", v: (acd.configs || []).length }],
-        top: (acdTop.canon ? acdTop.canon.id : acdTop.model) + " · " + (acdTop.score != null ? acdTop.score + " / 70" : "—") },
       // AI 十项全能:独立第三方限时 Agent 实测(13 题 / 10 类,总分 0-100);卡片展示用 canon() 归一后的显示名
       { key: "octathlon", name: "AI 十项全能", tag: "独立实测 · 13 题 / 10 类", url: oct.boardUrl || oct.url, updated: oct.updated,
         stats: [{ l: "模型", v: (oct.models || []).length }, { l: "题目", v: (oct.stats && oct.stats.tasks) }],
@@ -1415,7 +1381,6 @@
     arcAgi2: "ARC_AGI_2", frontierMath: "FRONTIERMATH_V2", critpt: "CRITPT",
     nl2repo: "NL2REPO", programbench: "PROGRAMBENCH",
     cursorbench: "CURSORBENCH", frontiercode: "FRONTIERCODE", frontiercodeV11: "FRONTIERCODE_V11", frontierswe: "FRONTIERSWE", automationbench: "AUTOMATIONBENCH", modeldial: "MODELDIAL",
-    aicodingdaily: "AICODINGDAILY",
     octathlon: "OCTATHLON",
     aa_coding_agents: "AACODING",
     vals_codemigration: "VALSCODEMIGRATION",
@@ -1480,8 +1445,6 @@
     automationbench: automationbench,
     modeldial: modeldial,
     modeldialConfigs: modeldialConfigs,
-    aicodingdaily: aicodingdaily,
-    aicodingdailyConfigs: aicodingdailyConfigs,
     octathlon: octathlon,
     aaCodingAgents: aaCodingAgents,
     valscodemigration: valscodemigration,

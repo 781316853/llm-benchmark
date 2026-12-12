@@ -147,7 +147,7 @@
   function maxRefreshedAt() {
     return [D.src.deepswe, D.src.llm, D.src.tbench, D.src.tbscience, D.src.osworld,
       D.src.lastexam, D.src.arcagi3, D.src.benchcad, D.src.hleDiamond, D.src.gpqa, D.src.nl2repo, D.src.programbench,
-      D.src.cursorbench, D.src.frontiercode, D.src.frontierswe, D.src.arena_agent, D.src.arenaofbias, D.src.aicodingdaily, D.src.octathlon, D.src.aa_coding_agents]
+      D.src.cursorbench, D.src.frontiercode, D.src.frontierswe, D.src.arena_agent, D.src.arenaofbias, D.src.octathlon, D.src.aa_coding_agents]
       .map(function (s) { return s && s.refreshedAt; })
       .filter(Boolean).sort().pop();
   }
@@ -187,19 +187,18 @@
     arenaofbias: "前端作品社区盲评 Elo 竞技场",
     tbench: "终端 Agent 评测 · 4.0 / 3.0 / 2.1 合并",
     modeldial: "第三方实测 · 五轴 25/20/25/15/15",
-    aicodingdaily: "独立第三方实测 · 7 项目 27 prompt · 总分 70",
     octathlon: "独立第三方实测 · 13 题 10 类 · 总分 100",
     hlediamond: "前沿知识 HLE-Diamond · 1000 题无工具 high"
   };
-  // 综合分权重口径(2026-12-02 起九组等权):在场 N 个计分组,每组 1/N(当前 9 组各 11.1%)。
+  // 综合分权重口径(2026-12-12 起八组等权):在场 N 个计分组,每组 1/N(当前 8 组各 12.5%)。
   // 文案里的百分比统一从这里取,避免「权重 12.9%」这类硬编码在分组增减后再次走样。
-  var N_GROUPS = (CMP && CMP.groupCount) ? CMP.groupCount() : 9;
-  var W_PCT = (CMP && CMP.groupPct) ? CMP.groupPct() : 11.1;
+  var N_GROUPS = (CMP && CMP.groupCount) ? CMP.groupCount() : 8;
+  var W_PCT = (CMP && CMP.groupPct) ? CMP.groupPct() : 12.5;
   var W_TXT = W_PCT + "%";
-  // 九组等权,各 11.1%(随 CMP.GROUPS 自动跟随;分组增减时这里自动同步)
+  // 八组等权,各 12.5%(随 CMP.GROUPS 自动跟随;分组增减时这里自动同步)
   var BENCH_WEIGHT = {
     frontiercode: W_TXT, llm2014: W_TXT, webdev: W_TXT, agentarena: W_TXT,
-    arenaofbias: "不计分", tbench: W_TXT, modeldial: W_TXT, aicodingdaily: W_TXT,
+    arenaofbias: "不计分", tbench: W_TXT, modeldial: W_TXT,
     octathlon: W_TXT, hlediamond: W_TXT
   };
 
@@ -376,17 +375,10 @@
       tip: "llm2014 全历史保序校正分:难度校正 + 月度保序,同分按最新月份优先;可超过 100 或为负;已计入综合分(九组等权,权重 " + W_TXT + ")与命中数",
       val: function (r) { return (r.llm && r.llm.norm != null) ? r.llm.norm : null; } },
     // 亿模亿样已从矩阵展示与综合分计分组移除,仅保留独立榜单页
-    // AI Coding Daily 与 AI 十项全能合并为一列,格内保留两项原始成绩与各自满分
-    { key: "agentdaily", label: "AI Coding / 十项全能", type: "num", bench: true, grp: "第三方实测", tone: "aicodingdaily",
-      tip: "AI Coding Daily(总分/70)与 AI 十项全能(总分/100)合并展示;格内第一行为 AI Coding Daily,第二行为 AI 十项全能;点击排序按两项归一化百分比的平均值排序,综合分与命中数仍按原两组独立计算",
-      val: function (r) {
-        var ac = r.aicodingdaily && r.aicodingdaily.score;
-        var oc = r.octathlon && r.octathlon.score;
-        var vals = [];
-        if (ac != null && isFinite(ac)) vals.push(ac / 70 * 100);
-        if (oc != null && isFinite(oc)) vals.push(oc);
-        return vals.length ? vals.reduce(function (a, b) { return a + b; }, 0) / vals.length : null;
-      } },
+    // AI 十项全能单列(原「AI Coding / 十项全能」合并列;AI Coding Daily 已于 2026-12-12 下线)
+    { key: "agentdaily", label: "AI 十项全能 (/100)", type: "num", bench: true, grp: "第三方实测", tone: "octathlon",
+      tip: "AI 十项全能(octathlon.wendystars.com):13 题 / 10 类限时 Agent 实测,总分 0-100;计入综合分与命中数",
+      val: function (r) { return (r.octathlon && r.octathlon.score != null) ? r.octathlon.score : null; } },
     { key: "hits",    label: "命中", type: "num", bench: false, val: function (r) { return hitOf(r); } }
   ];
 
@@ -743,7 +735,6 @@
       agentarena: rsrc("arena_agent").length,
       llm: llmAll.rankedCount,
       arenaofbias: rsrc("arenaofbias").length,
-      aicodingdaily: rsrc("aicodingdaily").length,
       octathlon: rsrc("octathlon").length
     };
     // ===== 与参考差值模式 =====
@@ -753,7 +744,6 @@
     // 合并列内仍分别计算两项原始成绩的参考差值(2026-12-02 起 GPQA 退出矩阵,不再参与)
     REL_COLS.push(
       { key: "hlediamond", label: "HLE-Diamond", val: function (e) { return e.hlediamond ? e.hlediamond.score : null; } },
-      { key: "aicodingdaily", label: "AI Coding Daily", val: function (e) { return e.aicodingdaily ? e.aicodingdaily.score : null; } },
       { key: "octathlon", label: "AI 十项全能", val: function (e) { return e.octathlon ? e.octathlon.score : null; } }
     );
     var relRefs = {};
@@ -905,23 +895,6 @@
           scoreSpan("modeldial", r.modeldial.score, "modeldial", r.modeldial.score.toFixed(1), mdParts.join(" · "), null, r.id) +
           (r.modeldial.external ? ' <span class="badge-two" title="源站外部产品参考条目:api_model_ranking_eligible=false">外部</span>' : "");
       }
-      // AI Coding Daily 单元格:总分(0-70);悬浮显示四轴分项/推理档位/harness/耗时/费用
-      var acdHtml = "—";
-      if (r.aicodingdaily) {
-        var ac = r.aicodingdaily, acParts = [];
-        if (ac.laravel != null) acParts.push("Laravel " + ac.laravel);
-        if (ac.reactTs != null) acParts.push("React-TS " + ac.reactTs);
-        if (ac.bugFinding != null) acParts.push("Bug Finding " + ac.bugFinding);
-        if (ac.edgeCase != null) acParts.push("Edge-case " + ac.edgeCase);
-        if (ac.harness) acParts.push("harness " + ac.harness);
-        if (ac.effort) acParts.push("档位 " + ac.effort);
-        if (ac.timeSec != null) acParts.push("耗时 " + fmtDur(ac.timeSec * 1000) + "/prompt");
-        if (ac.costUsd != null) acParts.push("费用 " + fmtUsd(ac.costUsd) + "/prompt");
-        if (ac.configs) acParts.push(ac.configs + " 个配置取最高");
-        acdHtml = rankBadge(ac.rank, "AI Coding Daily", RANK_TOTAL.aicodingdaily) +
-          scoreSpan("aicodingdaily", ac.score, "aicodingdaily", String(ac.score), acParts.join(" · "), null, r.id) +
-          (ac.harness ? ' <span class="cell-cost cell-harness" title="' + esc(ac.harness) + '">' + esc(ac.harness) + '</span>' : "");
-      }
       // AI 十项全能单元格:总分(0-100);悬浮显示两类题得分/开销/Token/TPS/agent/档位/测试日
       var octHtml = "—";
       if (r.octathlon) {
@@ -941,19 +914,10 @@
           scoreSpan("octathlon", oc.score, "octathlon", String(oc.score), ocParts.join(" · "), null, r.id) +
           (oc.agent ? ' <span class="cell-cost cell-harness" title="' + esc(oc.agent) + '">' + esc(oc.agent) + '</span>' : "");
       }
-      // 两项原始成绩上下排列,保留各自满分,不做跨量纲平均
+      // 十项全能原始成绩(总分 0-100);AI Coding Daily 已下线,不再合并展示
       var agentDailyHtml = "—";
-      if ((r.aicodingdaily && r.aicodingdaily.score != null) || (r.octathlon && r.octathlon.score != null)) {
-        var agentDailyRows = [];
-        if (r.aicodingdaily && r.aicodingdaily.score != null) {
-          agentDailyRows.push('<span class="matrix-combined-label">AI Coding Daily</span>' +
-            scoreSpan("aicodingdaily", r.aicodingdaily.score, "aicodingdaily", r.aicodingdaily.score + "/70", acParts.join(" · "), null, r.id));
-        }
-        if (r.octathlon && r.octathlon.score != null) {
-          agentDailyRows.push('<span class="matrix-combined-label">AI 十项全能</span>' +
-            scoreSpan("octathlon", r.octathlon.score, "octathlon", r.octathlon.score + "/100", ocParts.join(" · "), null, r.id));
-        }
-        agentDailyHtml = '<span class="matrix-combined-score">' + agentDailyRows.join("") + '</span>';
+      if (r.octathlon && r.octathlon.score != null) {
+        agentDailyHtml = scoreSpan("octathlon", r.octathlon.score, "octathlon", r.octathlon.score + "/100", ocParts.join(" · "), null, r.id);
       }
       // NEW 判定:基于 FrontierCode / llm2014 / Terminal-Bench 三基准
       var nw = D.isNewAny(null, r.llm && r.llm.name, r.tbench && r.tbench.name);
@@ -1035,7 +999,7 @@
         // Agent Arena 列:净提升带符号上该榜数据色,后随 ±95% 半宽(灰字)
         '<td class="num">' + aaHtml + '</td>' +
         '<td class="num">' + (lm === "-" ? lm : rankBadge(r.llm.rank, "llm2014", RANK_TOTAL.llm) + scoreSpan("llm", r.llm.norm, "llm", lm, "", null, r.id)) + '</td>' +
-        // AI Coding Daily 与 AI 十项全能合并为一列,保留两项原始成绩
+        // 十项全能单列(总分 0-100)
         '<td class="num">' + agentDailyHtml + '</td>' +
         '<td class="num">' + hitOf(r) + '/' + CMP.activeGroupCount() + '</td></tr>';
     });
@@ -1052,7 +1016,7 @@
     // GROUP_TITLES 的键即 MATRIX_COLS 的 grp 值(grp 直接用作分组表头显示名)
     var GROUP_TITLES = {
       "榜单基准": "榜单基准:基准官方实测榜(FrontierCode / Terminal-Bench 4.0/3.0/2.1 / HLE-Diamond)计入综合分与命中数;各榜先按榜内稳健标准分(中位数与 1.4826×MAD 定标、截断 ±3σ)定标,再与其他计分组等权平均(2026-11-26 起:在场 N 组各 1/N,九组时每组 11.1%),按渠道层级合并数据(基准官方实测榜 > 厂商官方发布 > 第三方聚合与镜像)",
-      "第三方实测": "第三方实测:第三方独立实测(ModelDial 雷达,v3 五轴 25/20/25/15/15 合成分,后端/前端/自主交付/审美/可维护;AI Coding Daily 编码榜,7 项目 27 prompt 实测、总分 0-70;AI 十项全能,13 题 10 类限时 Agent 实测,总分 0-100,两项合并为一列展示)、社区盲评与真实使用(Code Arena · WebDev / Agent Arena 净提升)与站主实测口径(llm2014 私有题库全历史保序校正);亿模亿样已退出计分,仅保留独立榜单页;综合分与命中数按当前 9 个计分组计算;各列数值前的 #N 为该模型在对应榜单中的实际名次,悬浮可见榜内条目总数"
+      "第三方实测": "第三方实测:第三方独立实测(ModelDial 雷达,v3 五轴 25/20/25/15/15 合成分,后端/前端/自主交付/审美/可维护;AI 十项全能,13 题 10 类限时 Agent 实测,总分 0-100)、社区盲评与真实使用(Code Arena · WebDev / Agent Arena 净提升)与站主实测口径(llm2014 私有题库全历史保序校正);亿模亿样已退出计分,仅保留独立榜单页;综合分与命中数按当前 8 个计分组计算;各列数值前的 #N 为该模型在对应榜单中的实际名次,悬浮可见榜内条目总数"
     };
     function thAttr(c, extra) {
       var isDefaultComposite = state.sortKey === null && c.key === "composite";
@@ -1180,7 +1144,7 @@
         "参考模型可在工具栏下拉选择,某项无成绩时取排名最靠前且有该成绩的模型(该行原值旁标「基准」);参考行高亮并标「参考线」;综合分/梯队/性价比不变。";
     }
     // 口径细节统一收进下方「阅读说明」
-    note += '\nTerminal-Bench 三版合并计分;ModelDial、AI Coding Daily、AI 十项全能 为第三方实测;Agent Arena 为 LMArena 真实智能体会话净提升;HLE-Diamond 计入综合分与命中数;亿模亿样仅独立展示,不计分;其余权威基准仅参考。';
+    note += '\nTerminal-Bench 三版合并计分;ModelDial、AI 十项全能 为第三方实测;Agent Arena 为 LMArena 真实智能体会话净提升;HLE-Diamond 计入综合分与命中数;亿模亿样仅独立展示,不计分;其余权威基准仅参考。';
     note += '\n订阅成本仅计入月费 ≥ ¥50 的套餐,数据合并套餐对比页的 codingplan 与 ModelDial;Google 优先 Google/Antigravity,Claude 优先官方订阅,千问优先 Qoder/阿里云,腾讯优先 WorkBuddy/腾讯云,zAI 优先智谱/GLM,xAI 优先 Grok/X Subscription;DeepSeek 优先官方价折扣前三平台,Meta 优先高额度平台。';
     var noteEl = document.getElementById("overviewNote");
     noteEl.textContent = note;
@@ -1188,7 +1152,7 @@
     if (state.thirdPartyOnly) {
       var tpNote = document.createElement("span");
       tpNote.className = "note-line";
-      tpNote.textContent = "第三方口径:综合分只按 6 个第三方实测组(WebDev / Agent Arena / ModelDial / AI Coding Daily / AI 十项全能 / llm2014)等权计算,每组 1/6;榜单基准列已隐藏,不参与打分。";
+      tpNote.textContent = "第三方口径:综合分只按 5 个第三方实测组(WebDev / Agent Arena / ModelDial / AI 十项全能 / llm2014)等权计算,每组 1/5;榜单基准列已隐藏,不参与打分。";
       noteEl.insertBefore(tpNote, noteEl.firstChild);
       noteEl.insertBefore(document.createElement("br"), noteEl.firstChild.nextSibling);
     }
@@ -1628,106 +1592,6 @@
       '<div class="note-line"><b>来源</b>' +
         '<a href="' + esc(src.boardUrl || src.url || "") + '" target="_blank" rel="noopener">亿模亿样 · 模型效果对比 ↗</a>' +
         (src.url ? ' · <a href="' + esc(src.url) + '" target="_blank" rel="noopener">公开 API ↗</a>' : '') + '</div>';
-  }
-
-  // ===== 7b) AI Coding Daily 编码榜(独立第三方实测;计分组之一,2026-11-26 起等权) =====
-  // 主榜为模型级条目(每模型取总分最高的「档位 × harness」配置),config 明细另附折叠表。
-  function renderAicodingdaily() {
-    var src = D.src.aicodingdaily || {};
-    var ms = D.aicodingdaily();
-    var cfgs = D.aicodingdailyConfigs();
-    var axes = src.axes || {};
-    var maxPts = src.maxPoints || 70;
-    document.getElementById("acdDesc").innerHTML = paraHtml(src.desc || "") +
-      ((src.updated || src.refreshedAt) ? "<br>" +
-        [(src.updated ? "源站发布 " + esc(src.updated) : ""),
-          (src.refreshedAt ? "本站抓取 " + esc(src.refreshedAt) : ""),
-          ("收录 " + ms.length + " 个模型 / " + cfgs.length + " 条实测配置")]
-          .filter(Boolean).join(" · ") : "");
-    if (!ms.length) {
-      document.getElementById("acdNote").innerHTML =
-        '<div class="note-line"><b>暂无数据</b>抓取失败或尚未生成 data/aicodingdaily.js(待下次每日刷新后恢复)。</div>';
-      return;
-    }
-    // 成本 vs 总分散点:X=每 prompt 平均成本(对数轴)、Y=总分、气泡=平均耗时
-    // 源站对部分模型未给成本(显示 N/A),这些条目不进散点、仍在下表展示
-    var pts = ms.filter(function (m) { return m.costUsd != null && m.score != null; })
-      .map(function (m) { return [m.costUsd, m.score, m.timeSec != null ? m.timeSec / 60 : 1, m.canon.id]; });
-    var costs = pts.map(function (p) { return p[0]; });
-    var scores = pts.map(function (p) { return p[1]; });
-    var span = function (v) { var t = Number(v.toPrecision(1)); return t > 0 ? t : v; };
-    CH.apply("acdScatter", CH.scatterOption([{ name: T("模型"), points: pts }], {
-      xName: T("每 prompt 平均成本($)"), yName: T("总分(0-" + maxPts + ")"),
-      bubble: true, bubbleName: T("耗时"), bubbleScale: 2.2,
-      bubbleFormat: function (min) { return fmtDur(min * 60000); },
-      xFormat: fmtUsd,
-      xLog: true,
-      xMin: span(Math.min.apply(null, costs) / 2.2),
-      xMax: span(Math.max.apply(null, costs) * 1.8),
-      yMin: Math.max(0, Math.floor((Math.min.apply(null, scores) - 6) / 10) * 10),
-      yMax: Math.min(maxPts, Math.ceil((Math.max.apply(null, scores) + 3) / 10) * 10)
-    }));
-    // 主榜表:# / 模型 / 厂商 / 总分 / 四轴 / harness / 档位 / 耗时 / 成本 / 配置数
-    // 总分与四轴是本榜数值(上 bv-aicodingdaily 色);harness/档位/耗时/成本属元数据,保持灰字
-    var rowHtml = function (m) {
-      return '<tr><td class="rank">' + m.rank + '</td>' +
-        '<td>' + vdot(m.canon.vendor) + esc(m.canon.id) + '</td>' +
-        '<td>' + vname(m.canon.vendor) + '</td>' +
-        '<td class="num">' + bvSpan("aicodingdaily", m.score) + '</td>' +
-        '<td class="num">' + bvSpan("aicodingdaily", m.laravel) + '</td>' +
-        '<td class="num">' + bvSpan("aicodingdaily", m.reactTs) + '</td>' +
-        '<td class="num">' + bvSpan("aicodingdaily", m.bugFinding) + '</td>' +
-        '<td class="num">' + bvSpan("aicodingdaily", m.edgeCase) + '</td>' +
-        '<td>' + esc(m.harness || "—") + '</td>' +
-        '<td>' + esc(m.effort || "—") + '</td>' +
-        '<td class="num">' + (m.timeSec != null ? fmtDur(m.timeSec * 1000) : "—") + '</td>' +
-        '<td class="num">' + fmtUsd(m.costUsd) + '</td>' +
-        '<td class="num">' + (m.configs || 1) + '</td></tr>';
-    };
-    var acdHeads = ["#", "模型", "厂商", "总分", "Laravel", "React-TS", "Bug Find", "Edge-case", "Harness", "档位", "耗时", "成本", "配置"];
-    // 4 个分项列 + 总分列同色(总分在第 4 列、分项 5~8 列)
-    fillTable("acdTable", acdHeads, ms.map(rowHtml),
-      headTone(["", "", "", "num", "num", "num", "num", "num", "", "", "num", "num", "num"], 3, 7, "aicodingdaily"));
-    var cfgRows = cfgs.map(function (c) {
-      return '<tr><td class="rank">' + (c.rank != null ? c.rank : "—") + '</td>' +
-        '<td>' + vdot(c.canon.vendor) + esc(c.canon.id) + '</td>' +
-        '<td>' + vname(c.canon.vendor) + '</td>' +
-        '<td class="num">' + bvSpan("aicodingdaily", c.score) + '</td>' +
-        '<td class="num">' + bvSpan("aicodingdaily", c.laravel) + '</td>' +
-        '<td class="num">' + bvSpan("aicodingdaily", c.reactTs) + '</td>' +
-        '<td class="num">' + bvSpan("aicodingdaily", c.bugFinding) + '</td>' +
-        '<td class="num">' + bvSpan("aicodingdaily", c.edgeCase) + '</td>' +
-        '<td>' + esc(c.harness || "—") + '</td>' +
-        '<td>' + esc(c.effort || "—") + '</td>' +
-        '<td class="num">' + (c.timeSec != null ? fmtDur(c.timeSec * 1000) : "—") + '</td>' +
-        '<td class="num">' + fmtUsd(c.costUsd) + '</td></tr>';
-    });
-    fillTable("acdCfgTable", ["#", "模型", "厂商", "总分", "Laravel", "React-TS", "Bug Find", "Edge-case", "Harness", "档位", "耗时", "成本"],
-      cfgRows, headTone(["", "", "", "num", "num", "num", "num", "num", "", "", "num", "num"], 3, 7, "aicodingdaily"));
-    document.getElementById("acdCfgCount").textContent =
-      "共 " + cfgs.length + " 条实测配置(模型 × 推理档位 × harness)";
-    document.getElementById("acdNote").innerHTML =
-      '<div class="note-line"><b>分数口径</b>总分 0-' + maxPts + ' = Laravel 代码质量 ' + (axes.laravel || 20) +
-        ' + React-TS 代码质量 ' + (axes.reactTs || 20) + ' + Bug Finding ' + (axes.bugFinding || 10) +
-        ' + Edge-case Testing ' + (axes.edgeCase || 20) + ';每个 prompt 从项目全新副本起步、模型看不到隐藏测试、无人工反馈,' +
-        '同一模型按推理档位与 harness 组合多次实测,主榜取最高总分配置。</div>' +
-      '<div class="note-line"><b>混口径提醒</b>源站「Tested with」列显示各模型跑在<b>各自</b>的 agent harness 上' +
-        '(' + harnessList(ms).join(" / ") + '),分数同时反映模型能力与脚手架质量,与站内其他基准不是同一协议;' +
-        '主办方为独立第三方(非被评厂商),故计入综合分;2026-11-26 起各计分组等权,不再按分组压低权重。</div>' +
-      '<div class="note-line"><b>成本/耗时口径</b>均为<b>每 prompt</b> 平均值(非每模型总测试成本);源站对 ' +
-        ms.filter(function (m) { return m.costUsd == null; }).length + ' 个模型未给成本(显示「—」),这些条目不进散点图。</div>' +
-      '<div class="note-line"><b>说明</b>已计入总览综合分(「第三方实测」计分组之一,九组等权 ' + W_TXT + ')与命中数(分母 ' +
-        CMP.GROUPS.length + ');上表为模型级 ' + ms.length + ' 条,下方为全部实测配置明细 ' + cfgs.length + ' 条。</div>' +
-      '<div class="note-line"><b>来源</b>' +
-        '<a href="' + esc(src.url || "") + '" target="_blank" rel="noopener">' + esc(src.url || "") + ' ↗</a>' +
-        (src.methodUrl ? ' · <a href="' + esc(src.methodUrl) + '" target="_blank" rel="noopener">方法论与计分公式 ↗</a>' : "") +
-        (src.refreshNote ? ' · ' + esc(src.refreshNote) : "") + '</div>';
-  }
-  // 本页出现过的 harness 清单(去重、按首次出现序),用于「混口径提醒」文案
-  function harnessList(ms) {
-    var out = [];
-    ms.forEach(function (m) { if (m.harness && out.indexOf(m.harness) < 0) out.push(m.harness); });
-    return out;
   }
 
   // ===== 7c) AI 十项全能·定时挑战赛(独立第三方限时 Agent 实测;计分组之一,2026-11-26 起等权) =====
@@ -4590,7 +4454,6 @@
     bench_catalog: { src: "data/bench_catalog.js?v=20261202a", global: "BENCH_CATALOG" },
     modeldial: { src: "data/modeldial.js?v=20261116a", global: "MODELDIAL" },
     releases: { src: "data/releases.js?v=20261119b", global: "RELEASES" },
-    aicodingdaily: { src: "data/aicodingdaily.js?v=20261110b", global: "AICODINGDAILY" },
     octathlon: { src: "data/octathlon.js?v=20261212g", global: "OCTATHLON" },
     seen: { src: "data/seen.js?v=20261116b", global: "SEEN" },
     news: { src: "data/news.js?v=20260921a", global: "NEWS" },
@@ -4641,7 +4504,7 @@
   var BENCH_KEYS = [
     "pricing", "codingplan", "deepswe", "deepswe_v10", "frontiercode", "frontiercodeV11", "llm2014", "arena_webdev", "arena_agent",
     "arenaofbias", "tbench", "tbench_v3", "tbench_v2", "hle_diamond", "gpqa_diamond", "modeldial", "modeldialSubs",
-    "releases", "aicodingdaily", "octathlon", "seen", "news"
+    "releases", "octathlon", "seen", "news"
   ];
   // 总览已把矩阵的 DeepSWE 列换成 FrontierCode;DeepSWE 两版与 GPQA Diamond 在总览不展示,
   // 只在权威页使用,故既不进第二批注入也不额外加载
@@ -4650,11 +4513,10 @@
     // 总览:新闻 + 基准速览(benchSummary 读 10 个榜)+ 矩阵。矩阵要 pricing/hle/deepswe_v10 三列,
     // 但那三列只在矩阵里用,矩阵本身在首屏之下且是懒渲染,故一并留到第二批。
     overview: ["frontiercode", "frontiercodeV11", "llm2014", "arena_webdev", "arena_agent", "arenaofbias", "tbench",
-      "tbench_v3", "tbench_v2", "hle_diamond", "modeldial", "releases", "aicodingdaily", "octathlon", "seen", "news"],
+      "tbench_v3", "tbench_v2", "hle_diamond", "modeldial", "releases", "octathlon", "seen", "news"],
     llm2014: ["llm2014", "seen"],
     modeldial: ["modeldial", "seen"],
     arenaofbias: ["arenaofbias", "seen"],
-    aicodingdaily: ["aicodingdaily", "seen"],
     octathlon: ["octathlon", "seen"],
     // 权威基准页要把 DeepSWE / Terminal-Bench 三版 / HLE / ModelDial 等已计入综合分的榜单
     // 连同自己的 16 个展示型榜源一起渲染,少了这些表会整片空白(2026-11-25 实测发现),
@@ -4871,7 +4733,6 @@
     if (CURRENT_TAB === "llm2014") renderLlm2014(state.llmMonth);
     else if (CURRENT_TAB === "modeldial") renderModeldial();
     else if (CURRENT_TAB === "arenaofbias") renderArenaofbias();
-    else if (CURRENT_TAB === "aicodingdaily") renderAicodingdaily();
     else if (CURRENT_TAB === "octathlon") renderOctathlon();
     staggerRegion(document.querySelector(".page.active"));
     if (window.EXP) EXP.decorate();
@@ -4936,7 +4797,6 @@
     else if (name === "llm2014") renderLlm2014(state.llmMonth);
     else if (name === "modeldial") renderModeldial();
     else if (name === "arenaofbias") renderArenaofbias();
-    else if (name === "aicodingdaily") renderAicodingdaily();
     else if (name === "octathlon") renderOctathlon();
     else if (name === "authority") renderAuthority();
     else if (name === "plans") renderPlans();

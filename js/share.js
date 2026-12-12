@@ -33,7 +33,6 @@
     bench: {
       frontiercode: "FrontierCode", llm: "llm2014 all-history", webdev: "WebDev Elo",
       agentarena: "Agent Arena", tbench: "Terminal-Bench", modeldial: "ModelDial",
-      aicodingdaily: "AI Coding Daily",
       octathlon: "AI Decathlon", hlediamond: "HLE-Diamond"
     },
     dialogTitle: "Share leaderboard", dialogDesc: "Pick a layout, then copy or save the image.",
@@ -75,7 +74,6 @@
     bench: {
       frontiercode: "FrontierCode", llm: "llm2014 全历史", webdev: "WebDev Elo",
       agentarena: "Agent Arena", tbench: "Terminal-Bench", modeldial: "ModelDial",
-      aicodingdaily: "AI Coding Daily",
       octathlon: "AI 十项全能", hlediamond: "HLE-Diamond"
     },
     dialogTitle: "分享榜单", dialogDesc: "选择版式,复制或保存图片。",
@@ -128,15 +126,14 @@
   // 计分基准与权重(2026-12-02 起九组等权,每组 11.1%;GPQA Diamond 已退出计分);缺测显示「—」,不是「—%」
   function pc(v) { return v == null || !isFinite(v) ? "—" : Number(v).toFixed(1) + "%"; }
   var BENCH = [
-    { key: "frontiercode", weight: "11.1%", fmt: pc },
-    { key: "llm", weight: "11.1%", fmt: function (v) { return n1(v); } },
-    { key: "webdev", weight: "11.1%", fmt: function (v) { return v == null ? "—" : String(Math.round(v)); } },
-    { key: "agentarena", weight: "11.1%", fmt: function (v) { return v == null ? "—" : (v > 0 ? "+" : "") + n1(v) + "%"; } },
-    { key: "tbench", weight: "11.1%", fmt: pc },
-    { key: "modeldial", weight: "11.1%", fmt: function (v) { return n1(v); } },
-    { key: "aicodingdaily", weight: "11.1%", fmt: function (v) { return v == null ? "—" : n1(v) + "/70"; } },
-    { key: "octathlon", weight: "11.1%", fmt: function (v) { return v == null ? "—" : n1(v) + "/100"; } },
-    { key: "hlediamond", weight: "11.1%", fmt: pc }
+    { key: "frontiercode", weight: "12.5%", fmt: pc },
+    { key: "llm", weight: "12.5%", fmt: function (v) { return n1(v); } },
+    { key: "webdev", weight: "12.5%", fmt: function (v) { return v == null ? "—" : String(Math.round(v)); } },
+    { key: "agentarena", weight: "12.5%", fmt: function (v) { return v == null ? "—" : (v > 0 ? "+" : "") + n1(v) + "%"; } },
+    { key: "tbench", weight: "12.5%", fmt: pc },
+    { key: "modeldial", weight: "12.5%", fmt: function (v) { return n1(v); } },
+    { key: "octathlon", weight: "12.5%", fmt: function (v) { return v == null ? "—" : n1(v) + "/100"; } },
+    { key: "hlediamond", weight: "12.5%", fmt: pc }
   ];
 
   function n1(v) { return v == null || !isFinite(v) ? "—" : Number(v).toFixed(1); }
@@ -379,8 +376,8 @@
       ctx.fillText(S.legend, 64, legendY);
       setFont(ctx, 19);
       ctx.fillStyle = T.dim;
-      var line1 = "FrontierCode 11.1% · llm2014 11.1% · WebDev 11.1% · Agent Arena 11.1% · Terminal-Bench 11.1%";
-      var line2 = "ModelDial 11.1% · AI Coding Daily 11.1% · " + S.bench.octathlon + " 11.1% · HLE-Diamond 11.1%";
+      var line1 = "FrontierCode 12.5% · llm2014 12.5% · WebDev 12.5% · Agent Arena 12.5% · Terminal-Bench 12.5%";
+      var line2 = "ModelDial 12.5% · " + S.bench.octathlon + " 12.5% · HLE-Diamond 12.5%";
       ctx.fillText(line1, 64, legendY + 38);
       ctx.fillText(line2, 64, legendY + 70);
     }
@@ -631,12 +628,11 @@
         webdev: r.webdev ? r.webdev.score : null,
         agentarena: r.agentarena ? r.agentarena.score : null,
         llm: r.llm ? r.llm.norm : null,
-        aicodingdaily: r.aicodingdaily ? r.aicodingdaily.score : null,
         octathlon: r.octathlon ? r.octathlon.score : null
       };
     });
     var keys = ["FRONTIERCODE", "FRONTIERCODE_V11", "LLM2014", "ARENA_WEBDEV", "ARENA_AGENT", "TBENCH",
-      "MODELDIAL", "AICODINGDAILY", "OCTATHLON", "HLE_DIAMOND", "GPQA_DIAMOND"];
+      "MODELDIAL", "OCTATHLON", "HLE_DIAMOND", "GPQA_DIAMOND"];
     var snap = null;
     keys.forEach(function (k) {
       var g = window[k];
