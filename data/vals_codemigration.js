@@ -9,7 +9,7 @@ window.VALSCODEMIGRATION = {
   'officialUrl': 'https://www.vals.ai/benchmarks/code-migration',
   'version': '1',
   'updated': '2026-10-29',
-  'refreshedAt': '2026-12-07 11:41',
+  'refreshedAt': '2026-12-12 07:48',
   'stats': {
     'models': 79
   },
@@ -484,8 +484,8 @@ window.VALSCODEMIGRATION = {
       'src': 'official'
     },
     {
-      'id': 'meta/muse_spark_1_1',
-      'model': 'Muse Spark 1 1',
+      'id': 'meta/muse-spark-1.1',
+      'model': 'Muse Spark 1.1',
       'accuracy': 31.12,
       'costPerTest': 4.560329,
       'latencyS': 2351.314,
@@ -928,8 +928,8 @@ window.VALSCODEMIGRATION = {
       'src': 'official'
     },
     {
-      'id': 'ant/ling-3.0-flash-af-rc3',
-      'model': 'Ling 3.0 Flash Af Rc3',
+      'id': 'ant/ling-3.0-flash-fin',
+      'model': 'Ling 3.0 Flash Fin',
       'accuracy': 1.82,
       'costPerTest': 0.103478,
       'latencyS': 1770.047,

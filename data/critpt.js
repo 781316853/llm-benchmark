@@ -1,4 +1,4 @@
-// 数据源:CritPt(Critical Physics Tasks 研究级物理推理,更新于 2026-12-07)
+// 数据源:CritPt(Critical Physics Tasks 研究级物理推理,更新于 2026-12-11)
 // 来源:https://benchlm.ai/benchmarks/critpt(主源,内嵌 __NEXT_DATA__ 全量榜;指标由 Artificial Analysis 自建自测)
 // 渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数
 // 口径:研究级物理题正确率(%);源站未逐行标注 harness 与推理档位。
@@ -10,13 +10,13 @@ window.CRITPT = {
   'url': 'https://benchlm.ai/benchmarks/critpt',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '2026',
-  'updated': '2026-12-07',
-  'refreshedAt': '2026-12-07 11:41',
-  'dataDate': 'December 6, 2026',
+  'updated': '2026-12-11',
+  'refreshedAt': '2026-12-12 07:48',
+  'dataDate': 'December 11, 2026',
   'scoreLabel': null,
   'stats': {
     'tasks': null,
-    'entries': 222
+    'entries': 215
   },
   'variantNote': null,
   'desc': 'CritPt(Critical Physics Tasks):研究级物理推理评测,题目面向科研场景而非教科书习题,主指标为正确率(%)。该指标由独立第三方评测机构 Artificial Analysis 自建自测、经 benchlm 转录,与厂商自报口径不同,分数整体偏低(榜首约 35 分)。源站未逐行标注 harness 与推理档位,故本表不做跨模型工具口径的严格比较。',
@@ -317,6 +317,20 @@ window.CRITPT = {
     },
     {
       'rank': 22,
+      'model': 'DeepSeek V4.1 Flash 1017',
+      'org': 'DeepSeek',
+      'score': 24,
+      'effort': null,
+      'harness': null,
+      'context': '1M',
+      'license': 'MIT',
+      'src': 'benchlm',
+      'confidence': 3,
+      'protocol': '未标注',
+      'protocolNote': '源站未标注 harness'
+    },
+    {
+      'rank': 23,
       'model': 'Kimi K3',
       'org': 'Moonshot AI',
       'score': 23.4,
@@ -330,7 +344,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 23,
+      'rank': 24,
       'model': 'GPT-5.4',
       'org': 'OpenAI',
       'score': 23.4,
@@ -344,7 +358,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 24,
+      'rank': 25,
       'model': 'MiniMax M3.1 Flash',
       'org': 'MiniMax',
       'score': 22.3,
@@ -358,7 +372,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 25,
+      'rank': 26,
       'model': 'Claude Opus 4.8',
       'org': 'Anthropic',
       'score': 20.9,
@@ -372,7 +386,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 26,
+      'rank': 27,
       'model': 'GLM-5.2',
       'org': 'Z.AI',
       'score': 20.9,
@@ -386,7 +400,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 27,
+      'rank': 28,
       'model': 'Step 5 Preview',
       'org': 'StepFun',
       'score': 20.9,
@@ -400,7 +414,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 28,
+      'rank': 29,
       'model': 'GPT-5.6 Luna',
       'org': 'OpenAI',
       'score': 20.6,
@@ -414,7 +428,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 29,
+      'rank': 30,
       'model': 'Sage-A1.5',
       'org': 'InternScience',
       'score': 20,
@@ -428,7 +442,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 30,
+      'rank': 31,
       'model': 'GPT-6 Luna',
       'org': 'OpenAI',
       'score': 19.4,
@@ -442,7 +456,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 31,
+      'rank': 32,
       'model': 'GLM-5.3',
       'org': 'Z.AI',
       'score': 19.1,
@@ -456,7 +470,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 32,
+      'rank': 33,
       'model': 'Claude Haiku 5.5',
       'org': 'Anthropic',
       'score': 18.9,
@@ -470,7 +484,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 33,
+      'rank': 34,
       'model': 'Gemini 3.8 Flash',
       'org': 'Google',
       'score': 18.3,
@@ -484,7 +498,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 34,
+      'rank': 35,
       'model': 'DeepSeek V4 Pro',
       'org': 'DeepSeek',
       'score': 18,
@@ -498,7 +512,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 35,
+      'rank': 36,
       'model': 'Ling 3.1 Flash',
       'org': 'InclusionAI',
       'score': 18,
@@ -512,7 +526,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 36,
+      'rank': 37,
       'model': 'Gemini 3.1 Pro',
       'org': 'Google',
       'score': 17.7,
@@ -526,7 +540,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 37,
+      'rank': 38,
       'model': 'Muse Spark 1.2',
       'org': 'Meta',
       'score': 17.7,
@@ -540,7 +554,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 38,
+      'rank': 39,
       'model': 'Grok 4.7',
       'org': 'xAI',
       'score': 17.7,
@@ -550,20 +564,6 @@ window.CRITPT = {
       'license': 'Proprietary',
       'src': 'benchlm',
       'confidence': 3,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 39,
-      'model': 'Qwen3.8 Max Preview',
-      'org': 'Alibaba',
-      'score': 17.7,
-      'effort': null,
-      'harness': null,
-      'context': null,
-      'license': 'Proprietary',
-      'src': 'benchlm',
-      'confidence': 1,
       'protocol': '未标注',
       'protocolNote': '源站未标注 harness'
     },
@@ -639,20 +639,6 @@ window.CRITPT = {
     },
     {
       'rank': 45,
-      'model': 'GPT-5.3-Codex-Spark',
-      'org': 'OpenAI',
-      'score': 16.9,
-      'effort': null,
-      'harness': null,
-      'context': '256K',
-      'license': 'Proprietary',
-      'src': 'benchlm',
-      'confidence': 1,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 46,
       'model': 'DeepSeek V4 Flash 0731',
       'org': 'DeepSeek',
       'score': 16.6,
@@ -666,7 +652,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 47,
+      'rank': 46,
       'model': 'Beam 1.0 501B-A23B',
       'org': 'Reflection AI',
       'score': 16.3,
@@ -680,7 +666,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 48,
+      'rank': 47,
       'model': 'Beam 1.0 501B-A23B NVFP4',
       'org': 'Reflection AI',
       'score': 15.4,
@@ -694,7 +680,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 49,
+      'rank': 48,
       'model': 'Grok 4.5',
       'org': 'xAI',
       'score': 15.4,
@@ -708,7 +694,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 50,
+      'rank': 49,
       'model': 'Muse Spark 1.1',
       'org': 'Meta',
       'score': 15.1,
@@ -722,7 +708,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 51,
+      'rank': 50,
       'model': 'Muse Spark Open',
       'org': 'Meta',
       'score': 14.9,
@@ -736,7 +722,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 52,
+      'rank': 51,
       'model': 'Gemini 3.7 Flash',
       'org': 'Google',
       'score': 14.3,
@@ -750,21 +736,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 53,
-      'model': 'DeepSeek V4.1 Flash 1017',
-      'org': 'DeepSeek',
-      'score': 14.3,
-      'effort': null,
-      'harness': null,
-      'context': '1M',
-      'license': 'MIT',
-      'src': 'benchlm',
-      'confidence': 3,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 54,
+      'rank': 52,
       'model': 'Qwen3.7 Max',
       'org': 'Alibaba',
       'score': 13.4,
@@ -778,7 +750,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 55,
+      'rank': 53,
       'model': 'Gemini 3.5 Flash',
       'org': 'Google',
       'score': 13.1,
@@ -792,7 +764,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 56,
+      'rank': 54,
       'model': 'Claude Opus 4.6 (Adaptive)',
       'org': 'Anthropic',
       'score': 12.6,
@@ -806,7 +778,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 57,
+      'rank': 55,
       'model': 'Claude Opus 4.7',
       'org': 'Anthropic',
       'score': 12,
@@ -820,7 +792,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 58,
+      'rank': 56,
       'model': 'MiMo-V2.6-Flash',
       'org': 'Xiaomi',
       'score': 12,
@@ -834,7 +806,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 59,
+      'rank': 57,
       'model': 'GPT-5.2',
       'org': 'OpenAI',
       'score': 11.6,
@@ -848,7 +820,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 60,
+      'rank': 58,
       'model': 'Muse Spark',
       'org': 'Meta',
       'score': 11.3,
@@ -862,7 +834,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 61,
+      'rank': 59,
       'model': 'Qwen3.8-Flash-Next',
       'org': 'Alibaba',
       'score': 11.1,
@@ -876,7 +848,21 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 62,
+      'rank': 60,
+      'model': 'DeepSeek V4 Flash Vision Exp',
+      'org': 'DeepSeek',
+      'score': 10.9,
+      'effort': null,
+      'harness': null,
+      'context': null,
+      'license': 'Proprietary',
+      'src': 'benchlm',
+      'confidence': 1,
+      'protocol': '未标注',
+      'protocolNote': '源站未标注 harness'
+    },
+    {
+      'rank': 61,
       'model': 'Nemotron 3.5 Super VL 120B A12B',
       'org': 'NVIDIA',
       'score': 10.86,
@@ -890,7 +876,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 63,
+      'rank': 62,
       'model': 'Gemini 3.6 Flash',
       'org': 'Google',
       'score': 10.6,
@@ -904,21 +890,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 64,
-      'model': 'Nemotron 3.5 Super VL 120B A12B NVFP4',
-      'org': 'NVIDIA',
-      'score': 10.6,
-      'effort': null,
-      'harness': null,
-      'context': '1M',
-      'license': null,
-      'src': 'benchlm',
-      'confidence': 3,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 65,
+      'rank': 63,
       'model': 'Kimi K2.7 Code',
       'org': 'Moonshot AI',
       'score': 10,
@@ -932,7 +904,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 66,
+      'rank': 64,
       'model': 'GPT-5.4 mini',
       'org': 'OpenAI',
       'score': 10,
@@ -946,7 +918,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 67,
+      'rank': 65,
       'model': 'Mistral Large 4',
       'org': 'Mistral',
       'score': 10,
@@ -960,7 +932,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 68,
+      'rank': 66,
       'model': 'DeepSeek V4 Pro (High)',
       'org': 'DeepSeek',
       'score': 10,
@@ -974,7 +946,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 69,
+      'rank': 67,
       'model': 'Quasar 438B',
       'org': 'Multiverse Computing',
       'score': 9.4,
@@ -988,7 +960,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 70,
+      'rank': 68,
       'model': 'GPT-5.4 nano',
       'org': 'OpenAI',
       'score': 9.3,
@@ -1002,7 +974,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 71,
+      'rank': 69,
       'model': 'Qwen3.7 Plus',
       'org': 'Alibaba',
       'score': 9.1,
@@ -1016,7 +988,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 72,
+      'rank': 70,
       'model': 'Gemini 3 Pro',
       'org': 'Google',
       'score': 9.1,
@@ -1030,7 +1002,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 73,
+      'rank': 71,
       'model': 'A.X K2',
       'org': 'SK Telecom',
       'score': 8.9,
@@ -1044,7 +1016,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 74,
+      'rank': 72,
       'model': 'GPT-5.2-Codex',
       'org': 'OpenAI',
       'score': 8.7,
@@ -1058,7 +1030,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 75,
+      'rank': 73,
       'model': 'Inkling-Small',
       'org': 'Thinking Machines Lab',
       'score': 8.3,
@@ -1072,7 +1044,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 76,
+      'rank': 74,
       'model': 'Kimi K2.6',
       'org': 'Moonshot AI',
       'score': 8,
@@ -1081,12 +1053,12 @@ window.CRITPT = {
       'context': '256K',
       'license': 'Modified MIT',
       'src': 'benchlm',
-      'confidence': 3,
+      'confidence': 4,
       'protocol': '未标注',
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 77,
+      'rank': 75,
       'model': 'Grok 4.3',
       'org': 'xAI',
       'score': 8,
@@ -1100,7 +1072,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 78,
+      'rank': 76,
       'model': 'Solar Pro 4',
       'org': 'Upstage',
       'score': 6.3,
@@ -1114,7 +1086,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 79,
+      'rank': 77,
       'model': 'GPT-5',
       'org': 'OpenAI',
       'score': 5.7,
@@ -1128,7 +1100,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 80,
+      'rank': 78,
       'model': 'GPT-5.1-Codex',
       'org': 'OpenAI',
       'score': 5.7,
@@ -1142,21 +1114,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 81,
-      'model': 'GPT-5.1-Codex-Max',
-      'org': 'OpenAI',
-      'score': 5.7,
-      'effort': null,
-      'harness': null,
-      'context': '400K',
-      'license': 'Proprietary',
-      'src': 'benchlm',
-      'confidence': 1,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 82,
+      'rank': 79,
       'model': 'Inkling',
       'org': 'Thinking Machines Lab',
       'score': 5.4,
@@ -1170,7 +1128,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 83,
+      'rank': 80,
       'model': 'Qwen3.8-27B',
       'org': 'Alibaba',
       'score': 5.4,
@@ -1184,7 +1142,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 84,
+      'rank': 81,
       'model': 'GPT-5.1',
       'org': 'OpenAI',
       'score': 4.9,
@@ -1198,7 +1156,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 85,
+      'rank': 82,
       'model': 'Hy3',
       'org': 'Tencent',
       'score': 4.9,
@@ -1212,7 +1170,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 86,
+      'rank': 83,
       'model': 'Hy3 Preview',
       'org': 'Tencent',
       'score': 4.9,
@@ -1226,7 +1184,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 87,
+      'rank': 84,
       'model': 'GLM-5.1',
       'org': 'Z.AI',
       'score': 4.6,
@@ -1240,7 +1198,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 88,
+      'rank': 85,
       'model': 'Apodex 1.1',
       'org': 'Apodex',
       'score': 4.6,
@@ -1254,7 +1212,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 89,
+      'rank': 86,
       'model': 'Claude Opus 4.5 Thinking',
       'org': 'Anthropic',
       'score': 4.6,
@@ -1268,21 +1226,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 90,
-      'model': 'Apodex 1.1 Mini',
-      'org': 'Apodex',
-      'score': 4.6,
-      'effort': null,
-      'harness': null,
-      'context': '262K',
-      'license': null,
-      'src': 'benchlm',
-      'confidence': 1,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 91,
+      'rank': 87,
       'model': 'Nemotron 3.5 Bolt 74B-A9B',
       'org': 'NVIDIA',
       'score': 4.3,
@@ -1296,7 +1240,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 92,
+      'rank': 88,
       'model': 'MiMo-V2.5-Pro',
       'org': 'Xiaomi',
       'score': 4,
@@ -1310,7 +1254,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 93,
+      'rank': 89,
       'model': 'MiniMax M3',
       'org': 'MiniMax',
       'score': 3.7,
@@ -1324,7 +1268,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 94,
+      'rank': 90,
       'model': 'Qwen 3.6 Max (preview)',
       'org': 'Alibaba',
       'score': 3.7,
@@ -1338,7 +1282,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 95,
+      'rank': 91,
       'model': 'Kimi K2.5',
       'org': 'Moonshot AI',
       'score': 3.1,
@@ -1352,7 +1296,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 96,
+      'rank': 92,
       'model': 'Nemotron 3 Ultra',
       'org': 'NVIDIA',
       'score': 3.1,
@@ -1366,7 +1310,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 97,
+      'rank': 93,
       'model': 'Qwen3.6 Plus',
       'org': 'Alibaba',
       'score': 2.9,
@@ -1380,7 +1324,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 98,
+      'rank': 94,
       'model': 'Grok 4.1 Fast (Reasoning)',
       'org': 'xAI',
       'score': 2.9,
@@ -1394,7 +1338,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 99,
+      'rank': 95,
       'model': 'Grok 4 Fast (Reasoning)',
       'org': 'xAI',
       'score': 2.9,
@@ -1408,7 +1352,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 100,
+      'rank': 96,
       'model': 'Claude Opus 4.6',
       'org': 'Anthropic',
       'score': 2.8,
@@ -1422,7 +1366,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 101,
+      'rank': 97,
       'model': 'Muse Glimmer 30B',
       'org': 'Meta',
       'score': 2.6,
@@ -1436,7 +1380,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 102,
+      'rank': 98,
       'model': 'Gemini 2.5 Pro',
       'org': 'Google',
       'score': 2.6,
@@ -1450,7 +1394,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 103,
+      'rank': 99,
       'model': 'Step 3.7 Flash',
       'org': 'StepFun',
       'score': 2.3,
@@ -1464,7 +1408,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 104,
+      'rank': 100,
       'model': 'Step 3.5 Flash',
       'org': 'StepFun',
       'score': 2.3,
@@ -1478,7 +1422,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 105,
+      'rank': 101,
       'model': 'GLM-5',
       'org': 'Z.AI',
       'score': 2,
@@ -1492,7 +1436,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 106,
+      'rank': 102,
       'model': 'Ling 3.0 Flash VL',
       'org': 'InclusionAI',
       'score': 2,
@@ -1506,7 +1450,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 107,
+      'rank': 103,
       'model': 'Grok 4',
       'org': 'xAI',
       'score': 2,
@@ -1520,7 +1464,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 108,
+      'rank': 104,
       'model': 'Ling 3.0 Flash',
       'org': 'InclusionAI',
       'score': 1.7,
@@ -1534,7 +1478,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 109,
+      'rank': 105,
       'model': 'Qwen3.5 397B',
       'org': 'Alibaba',
       'score': 1.7,
@@ -1548,7 +1492,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 110,
+      'rank': 106,
       'model': 'GLM-4.7',
       'org': 'Z.AI',
       'score': 1.7,
@@ -1562,7 +1506,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 111,
+      'rank': 107,
       'model': 'Gemini 3 Flash',
       'org': 'Google',
       'score': 1.4,
@@ -1576,7 +1520,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 112,
+      'rank': 108,
       'model': 'Gemma 4 31B',
       'org': 'Google',
       'score': 1.4,
@@ -1590,7 +1534,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 113,
+      'rank': 109,
       'model': 'DeepSeek-R1',
       'org': 'DeepSeek',
       'score': 1.4,
@@ -1604,7 +1548,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 114,
+      'rank': 110,
       'model': 'Gemini 2.5 Flash',
       'org': 'Google',
       'score': 1.4,
@@ -1618,7 +1562,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 115,
+      'rank': 111,
       'model': 'GPT-OSS 20B',
       'org': 'OpenAI',
       'score': 1.4,
@@ -1632,7 +1576,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 116,
+      'rank': 112,
       'model': 'o3',
       'org': 'OpenAI',
       'score': 1.1,
@@ -1646,7 +1590,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 117,
+      'rank': 113,
       'model': 'Qwen3.6-27B',
       'org': 'Alibaba',
       'score': 1.1,
@@ -1660,7 +1604,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 118,
+      'rank': 114,
       'model': 'GPT-OSS 120B',
       'org': 'OpenAI',
       'score': 1.1,
@@ -1674,7 +1618,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 119,
+      'rank': 115,
       'model': 'MiMo-V2-Omni',
       'org': 'Xiaomi',
       'score': 1.1,
@@ -1688,7 +1632,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 120,
+      'rank': 116,
       'model': 'Claude 4 Sonnet',
       'org': 'Anthropic',
       'score': 1.1,
@@ -1702,7 +1646,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 121,
+      'rank': 117,
       'model': 'K-Exaone',
       'org': 'LG AI Research',
       'score': 1.1,
@@ -1716,7 +1660,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 122,
+      'rank': 118,
       'model': 'MiniMax M2.5',
       'org': 'MiniMax',
       'score': 1.1,
@@ -1730,7 +1674,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 123,
+      'rank': 119,
       'model': 'Claude Sonnet 4.6',
       'org': 'Anthropic',
       'score': 0.9,
@@ -1744,7 +1688,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 124,
+      'rank': 120,
       'model': 'Qwen3.5-27B',
       'org': 'Alibaba',
       'score': 0.9,
@@ -1758,7 +1702,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 125,
+      'rank': 121,
       'model': 'Qwen3.5-35B-A3B',
       'org': 'Alibaba',
       'score': 0.9,
@@ -1772,7 +1716,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 126,
+      'rank': 122,
       'model': 'DeepSeek V3.2',
       'org': 'DeepSeek',
       'score': 0.9,
@@ -1786,7 +1730,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 127,
+      'rank': 123,
       'model': 'Claude 3.7 Sonnet Thinking',
       'org': 'Anthropic',
       'score': 0.9,
@@ -1800,7 +1744,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 128,
+      'rank': 124,
       'model': 'Trinity-Large-Thinking',
       'org': 'Arcee AI',
       'score': 0.9,
@@ -1814,21 +1758,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 129,
-      'model': 'Trinity-Large-Preview',
-      'org': 'Arcee AI',
-      'score': 0.9,
-      'effort': null,
-      'harness': null,
-      'context': '512K',
-      'license': null,
-      'src': 'benchlm',
-      'confidence': 1,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 130,
+      'rank': 125,
       'model': 'K-EXAONE 2.0',
       'org': 'LG AI Research',
       'score': 0.9,
@@ -1842,7 +1772,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 131,
+      'rank': 126,
       'model': 'Mercury 2',
       'org': 'Inception',
       'score': 0.8,
@@ -1856,7 +1786,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 132,
+      'rank': 127,
       'model': 'Qwen3.5-122B-A10B',
       'org': 'Alibaba',
       'score': 0.6,
@@ -1870,7 +1800,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 133,
+      'rank': 128,
       'model': 'MiniMax M2.7',
       'org': 'MiniMax',
       'score': 0.6,
@@ -1884,7 +1814,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 134,
+      'rank': 129,
       'model': 'Gemma 4 E4B',
       'org': 'Google',
       'score': 0.6,
@@ -1898,7 +1828,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 135,
+      'rank': 130,
       'model': 'GLM-5V-Turbo',
       'org': 'Z.AI',
       'score': 0.6,
@@ -1912,7 +1842,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 136,
+      'rank': 131,
       'model': 'o4-mini',
       'org': 'OpenAI',
       'score': 0.6,
@@ -1926,7 +1856,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 137,
+      'rank': 132,
       'model': 'Claude Opus 4.5',
       'org': 'Anthropic',
       'score': 0.3,
@@ -1940,7 +1870,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 138,
+      'rank': 133,
       'model': 'Qwen3.6-35B-A3B',
       'org': 'Alibaba',
       'score': 0.3,
@@ -1954,7 +1884,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 139,
+      'rank': 134,
       'model': 'GLM-5-Turbo',
       'org': 'Z.AI',
       'score': 0.3,
@@ -1968,7 +1898,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 140,
+      'rank': 135,
       'model': 'MiMo-V2-Pro',
       'org': 'Xiaomi',
       'score': 0.3,
@@ -1982,7 +1912,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 141,
+      'rank': 136,
       'model': 'o1',
       'org': 'OpenAI',
       'score': 0.3,
@@ -1996,7 +1926,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 142,
+      'rank': 137,
       'model': 'Mistral Small 4',
       'org': 'Mistral',
       'score': 0.3,
@@ -2010,7 +1940,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 143,
+      'rank': 138,
       'model': 'Granite 4.2 30B',
       'org': 'IBM',
       'score': 0.3,
@@ -2024,7 +1954,21 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 144,
+      'rank': 139,
+      'model': 'North Mini Code',
+      'org': 'Cohere',
+      'score': 0.3,
+      'effort': null,
+      'harness': null,
+      'context': '256K',
+      'license': 'Apache-2.0',
+      'src': 'benchlm',
+      'confidence': 2,
+      'protocol': '未标注',
+      'protocolNote': '源站未标注 harness'
+    },
+    {
+      'rank': 140,
       'model': 'Command A+',
       'org': 'Cohere',
       'score': 0.3,
@@ -2038,7 +1982,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 145,
+      'rank': 141,
       'model': 'Granite 4.2 8B',
       'org': 'IBM',
       'score': 0.3,
@@ -2052,7 +1996,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 146,
+      'rank': 142,
       'model': 'Magistral Medium',
       'org': 'Mistral',
       'score': 0.3,
@@ -2066,7 +2010,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 147,
+      'rank': 143,
       'model': 'Sarvam 30B',
       'org': 'Sarvam',
       'score': 0.3,
@@ -2080,7 +2024,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 148,
+      'rank': 144,
       'model': 'MiniCPM5-2B',
       'org': 'OpenBMB',
       'score': 0.3,
@@ -2094,21 +2038,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 149,
-      'model': 'North Mini Code',
-      'org': 'Cohere',
-      'score': 0.3,
-      'effort': null,
-      'harness': null,
-      'context': '256K',
-      'license': 'Apache-2.0',
-      'src': 'benchlm',
-      'confidence': 1,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 150,
+      'rank': 145,
       'model': 'GLM-4.7-Flash',
       'org': 'Z.AI',
       'score': 0.3,
@@ -2122,21 +2052,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 151,
-      'model': 'Gemma 4 12B',
-      'org': 'Google',
-      'score': 0,
-      'effort': null,
-      'harness': null,
-      'context': '256K',
-      'license': 'Apache-2.0',
-      'src': 'benchlm',
-      'confidence': 3,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 152,
+      'rank': 146,
       'model': 'Gemma 4 26B A4B',
       'org': 'Google',
       'score': 0,
@@ -2150,7 +2066,21 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 153,
+      'rank': 147,
+      'model': 'Gemma 4 12B',
+      'org': 'Google',
+      'score': 0,
+      'effort': null,
+      'harness': null,
+      'context': '256K',
+      'license': 'Apache-2.0',
+      'src': 'benchlm',
+      'confidence': 3,
+      'protocol': '未标注',
+      'protocolNote': '源站未标注 harness'
+    },
+    {
+      'rank': 148,
       'model': 'DeepSeek V3 0324',
       'org': 'DeepSeek',
       'score': 0,
@@ -2164,7 +2094,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 154,
+      'rank': 149,
       'model': 'Kimi K2',
       'org': 'Moonshot AI',
       'score': 0,
@@ -2178,7 +2108,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 155,
+      'rank': 150,
       'model': 'GPT-4.1',
       'org': 'OpenAI',
       'score': 0,
@@ -2192,7 +2122,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 156,
+      'rank': 151,
       'model': 'Nemotron 3 Nano Omni 30B A3B',
       'org': 'NVIDIA',
       'score': 0,
@@ -2206,7 +2136,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 157,
+      'rank': 152,
       'model': 'GPT-4o',
       'org': 'OpenAI',
       'score': 0,
@@ -2220,7 +2150,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 158,
+      'rank': 153,
       'model': 'Phi-4',
       'org': 'Microsoft',
       'score': 0,
@@ -2234,7 +2164,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 159,
+      'rank': 154,
       'model': 'Gemma 4 E2B',
       'org': 'Google',
       'score': 0,
@@ -2248,7 +2178,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 160,
+      'rank': 155,
       'model': 'Exaone 4.0 32B',
       'org': 'LG AI Research',
       'score': 0,
@@ -2262,7 +2192,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 161,
+      'rank': 156,
       'model': 'Mistral Medium 3.5 128B',
       'org': 'Mistral',
       'score': 0,
@@ -2276,7 +2206,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 162,
+      'rank': 157,
       'model': 'Qwen3.5-4B',
       'org': 'Alibaba',
       'score': 0,
@@ -2290,7 +2220,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 163,
+      'rank': 158,
       'model': 'Gemini 3.5 Flash-Lite',
       'org': 'Google',
       'score': 0,
@@ -2304,7 +2234,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 164,
+      'rank': 159,
       'model': 'Ling 3.0 Tiny',
       'org': 'InclusionAI',
       'score': 0,
@@ -2318,7 +2248,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 165,
+      'rank': 160,
       'model': 'Nemotron Ultra 253B',
       'org': 'NVIDIA',
       'score': 0,
@@ -2332,7 +2262,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 166,
+      'rank': 161,
       'model': 'Qwen3 Max',
       'org': 'Alibaba',
       'score': 0,
@@ -2346,7 +2276,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 167,
+      'rank': 162,
       'model': 'Llama 3.3 70B',
       'org': 'Meta',
       'score': 0,
@@ -2360,7 +2290,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 168,
+      'rank': 163,
       'model': 'Celeris-1',
       'org': 'Celeris',
       'score': 0,
@@ -2374,7 +2304,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 169,
+      'rank': 164,
       'model': 'Llama 3.1 70B',
       'org': 'Meta',
       'score': 0,
@@ -2388,7 +2318,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 170,
+      'rank': 165,
       'model': 'Llama 4 Maverick',
       'org': 'Meta',
       'score': 0,
@@ -2402,7 +2332,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 171,
+      'rank': 166,
       'model': 'GLM-4.6',
       'org': 'Z.AI',
       'score': 0,
@@ -2416,7 +2346,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 172,
+      'rank': 167,
       'model': 'Mercury 2.5',
       'org': 'Inception',
       'score': 0,
@@ -2430,7 +2360,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 173,
+      'rank': 168,
       'model': 'Grok Code Fast 1',
       'org': 'xAI',
       'score': 0,
@@ -2444,49 +2374,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 174,
-      'model': 'DeepSeek V3.1',
-      'org': 'DeepSeek',
-      'score': 0,
-      'effort': null,
-      'harness': null,
-      'context': '128K',
-      'license': null,
-      'src': 'benchlm',
-      'confidence': 2,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 175,
-      'model': 'MiMo-V2-Flash',
-      'org': 'Xiaomi',
-      'score': 0,
-      'effort': null,
-      'harness': null,
-      'context': '256K',
-      'license': 'MIT',
-      'src': 'benchlm',
-      'confidence': 2,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 176,
-      'model': 'Solar Pro 3',
-      'org': 'Upstage',
-      'score': 0,
-      'effort': null,
-      'harness': null,
-      'context': '128K',
-      'license': 'Proprietary',
-      'src': 'benchlm',
-      'confidence': 2,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 177,
+      'rank': 169,
       'model': 'Claude 3.7 Sonnet',
       'org': 'Anthropic',
       'score': 0,
@@ -2500,7 +2388,49 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 178,
+      'rank': 170,
+      'model': 'DeepSeek V3.1',
+      'org': 'DeepSeek',
+      'score': 0,
+      'effort': null,
+      'harness': null,
+      'context': '128K',
+      'license': null,
+      'src': 'benchlm',
+      'confidence': 2,
+      'protocol': '未标注',
+      'protocolNote': '源站未标注 harness'
+    },
+    {
+      'rank': 171,
+      'model': 'MiMo-V2-Flash',
+      'org': 'Xiaomi',
+      'score': 0,
+      'effort': null,
+      'harness': null,
+      'context': '256K',
+      'license': 'MIT',
+      'src': 'benchlm',
+      'confidence': 2,
+      'protocol': '未标注',
+      'protocolNote': '源站未标注 harness'
+    },
+    {
+      'rank': 172,
+      'model': 'Solar Pro 3',
+      'org': 'Upstage',
+      'score': 0,
+      'effort': null,
+      'harness': null,
+      'context': '128K',
+      'license': 'Proprietary',
+      'src': 'benchlm',
+      'confidence': 2,
+      'protocol': '未标注',
+      'protocolNote': '源站未标注 harness'
+    },
+    {
+      'rank': 173,
       'model': 'GLM-4.5-Air',
       'org': 'Z.AI',
       'score': 0,
@@ -2514,7 +2444,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 179,
+      'rank': 174,
       'model': 'Nemotron 3 Nano 30B',
       'org': 'NVIDIA',
       'score': 0,
@@ -2528,21 +2458,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 180,
-      'model': 'Phi-4-reasoning',
-      'org': 'Microsoft',
-      'score': 0,
-      'effort': null,
-      'harness': null,
-      'context': '32K',
-      'license': null,
-      'src': 'benchlm',
-      'confidence': 1,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 181,
+      'rank': 175,
       'model': 'Llama 4 Scout',
       'org': 'Meta',
       'score': 0,
@@ -2556,7 +2472,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 182,
+      'rank': 176,
       'model': 'Mistral Large 3',
       'org': 'Mistral',
       'score': 0,
@@ -2570,35 +2486,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 183,
-      'model': 'Mistral Large 2',
-      'org': 'Mistral',
-      'score': 0,
-      'effort': null,
-      'harness': null,
-      'context': '128K',
-      'license': 'Proprietary',
-      'src': 'benchlm',
-      'confidence': 1,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 184,
-      'model': 'Mistral Medium 3',
-      'org': 'Mistral',
-      'score': 0,
-      'effort': null,
-      'harness': null,
-      'context': '128K',
-      'license': 'Proprietary',
-      'src': 'benchlm',
-      'confidence': 1,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 185,
+      'rank': 177,
       'model': 'Granite 4.2 3B',
       'org': 'IBM',
       'score': 0,
@@ -2612,7 +2500,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 186,
+      'rank': 178,
       'model': 'GPT-4.1 mini',
       'org': 'OpenAI',
       'score': 0,
@@ -2626,7 +2514,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 187,
+      'rank': 179,
       'model': 'Grok 4.1 Fast',
       'org': 'xAI',
       'score': 0,
@@ -2640,7 +2528,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 188,
+      'rank': 180,
       'model': 'Claude 3 Haiku',
       'org': 'Anthropic',
       'score': 0,
@@ -2654,7 +2542,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 189,
+      'rank': 181,
       'model': 'Ling 2.6 Flash',
       'org': 'InclusionAI',
       'score': 0,
@@ -2668,7 +2556,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 190,
+      'rank': 182,
       'model': 'LFM2.5-2.6B',
       'org': 'LiquidAI',
       'score': 0,
@@ -2682,7 +2570,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 191,
+      'rank': 183,
       'model': 'Magistral Small',
       'org': 'Mistral',
       'score': 0,
@@ -2696,7 +2584,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 192,
+      'rank': 184,
       'model': 'Gemini 2.0 Flash',
       'org': 'Google',
       'score': 0,
@@ -2710,7 +2598,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 193,
+      'rank': 185,
       'model': 'Nemotron 3.5 Lightning 30B A3B NVFP4',
       'org': 'NVIDIA',
       'score': 0,
@@ -2724,7 +2612,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 194,
+      'rank': 186,
       'model': 'Qwen3-Omni-30B-A3B-Instruct',
       'org': 'Alibaba',
       'score': 0,
@@ -2738,7 +2626,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 195,
+      'rank': 187,
       'model': 'Mistral Small 3.1',
       'org': 'Mistral',
       'score': 0,
@@ -2752,7 +2640,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 196,
+      'rank': 188,
       'model': 'Nova Pro',
       'org': 'Amazon',
       'score': 0,
@@ -2766,7 +2654,21 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 197,
+      'rank': 189,
+      'model': 'Mistral Medium 3',
+      'org': 'Mistral',
+      'score': 0,
+      'effort': null,
+      'harness': null,
+      'context': '128K',
+      'license': 'Proprietary',
+      'src': 'benchlm',
+      'confidence': 2,
+      'protocol': '未标注',
+      'protocolNote': '源站未标注 harness'
+    },
+    {
+      'rank': 190,
       'model': 'DeepSeek V3',
       'org': 'DeepSeek',
       'score': 0,
@@ -2780,7 +2682,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 198,
+      'rank': 191,
       'model': 'Gemini 2.5 Flash-Lite',
       'org': 'Google',
       'score': 0,
@@ -2794,7 +2696,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 199,
+      'rank': 192,
       'model': 'Granite-4.0-H-1B',
       'org': 'IBM',
       'score': 0,
@@ -2808,7 +2710,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 200,
+      'rank': 193,
       'model': 'Solar Pro 2',
       'org': 'Upstage',
       'score': 0,
@@ -2822,7 +2724,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 201,
+      'rank': 194,
       'model': 'Gemma 3 27B',
       'org': 'Google',
       'score': 0,
@@ -2836,7 +2738,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 202,
+      'rank': 195,
       'model': 'Exaone 4.0 1.2B',
       'org': 'LG AI Research',
       'score': 0,
@@ -2850,7 +2752,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 203,
+      'rank': 196,
       'model': 'Devstral Small',
       'org': 'Mistral',
       'score': 0,
@@ -2864,7 +2766,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 204,
+      'rank': 197,
       'model': 'Claude 3.5 Haiku',
       'org': 'Anthropic',
       'score': 0,
@@ -2878,7 +2780,21 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 205,
+      'rank': 198,
+      'model': 'Mistral Large 2',
+      'org': 'Mistral',
+      'score': 0,
+      'effort': null,
+      'harness': null,
+      'context': '128K',
+      'license': 'Proprietary',
+      'src': 'benchlm',
+      'confidence': 2,
+      'protocol': '未标注',
+      'protocolNote': '源站未标注 harness'
+    },
+    {
+      'rank': 199,
       'model': 'Sarvam 105B',
       'org': 'Sarvam',
       'score': 0,
@@ -2892,7 +2808,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 206,
+      'rank': 200,
       'model': 'LFM2.5-8B-A1B',
       'org': 'LiquidAI',
       'score': 0,
@@ -2906,35 +2822,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 207,
-      'model': 'Granite-4.0-H-350M',
-      'org': 'IBM',
-      'score': 0,
-      'effort': null,
-      'harness': null,
-      'context': '32K',
-      'license': null,
-      'src': 'benchlm',
-      'confidence': 2,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 208,
-      'model': 'Granite-4.0-350M',
-      'org': 'IBM',
-      'score': 0,
-      'effort': null,
-      'harness': null,
-      'context': '32K',
-      'license': null,
-      'src': 'benchlm',
-      'confidence': 2,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 209,
+      'rank': 201,
       'model': 'GPT-4.1 nano',
       'org': 'OpenAI',
       'score': 0,
@@ -2948,7 +2836,35 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 210,
+      'rank': 202,
+      'model': 'Granite-4.0-H-350M',
+      'org': 'IBM',
+      'score': 0,
+      'effort': null,
+      'harness': null,
+      'context': '32K',
+      'license': null,
+      'src': 'benchlm',
+      'confidence': 2,
+      'protocol': '未标注',
+      'protocolNote': '源站未标注 harness'
+    },
+    {
+      'rank': 203,
+      'model': 'Granite-4.0-350M',
+      'org': 'IBM',
+      'score': 0,
+      'effort': null,
+      'harness': null,
+      'context': '32K',
+      'license': null,
+      'src': 'benchlm',
+      'confidence': 2,
+      'protocol': '未标注',
+      'protocolNote': '源站未标注 harness'
+    },
+    {
+      'rank': 204,
       'model': 'Llama 3.1 405B',
       'org': 'Meta',
       'score': 0,
@@ -2962,7 +2878,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 211,
+      'rank': 205,
       'model': 'LFM2.5-VL-1.6B-Extract',
       'org': 'LiquidAI',
       'score': 0,
@@ -2976,7 +2892,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 212,
+      'rank': 206,
       'model': 'Qwen3-Omni-30B-A3B-Thinking',
       'org': 'Alibaba',
       'score': 0,
@@ -2990,21 +2906,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 213,
-      'model': 'Ultravox v0.6 Llama 3.3 70B',
-      'org': 'Fixie AI',
-      'score': 0,
-      'effort': null,
-      'harness': null,
-      'context': 'N/A',
-      'license': null,
-      'src': 'benchlm',
-      'confidence': 1,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 214,
+      'rank': 207,
       'model': 'GPT-5 mini',
       'org': 'OpenAI',
       'score': 0,
@@ -3018,7 +2920,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 215,
+      'rank': 208,
       'model': 'Ministral 3 14B',
       'org': 'Mistral',
       'score': 0,
@@ -3032,7 +2934,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 216,
+      'rank': 209,
       'model': 'GPT-5 nano',
       'org': 'OpenAI',
       'score': 0,
@@ -3046,7 +2948,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 217,
+      'rank': 210,
       'model': 'MiniMax M1 80k',
       'org': 'MiniMax',
       'score': 0,
@@ -3060,7 +2962,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 218,
+      'rank': 211,
       'model': 'LFM2-24B-A2B',
       'org': 'LiquidAI',
       'score': 0,
@@ -3074,7 +2976,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 219,
+      'rank': 212,
       'model': 'LFM2.5-1.2B-Thinking',
       'org': 'LiquidAI',
       'score': 0,
@@ -3088,7 +2990,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 220,
+      'rank': 213,
       'model': 'Ministral 3 8B',
       'org': 'Mistral',
       'score': 0,
@@ -3102,7 +3004,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 221,
+      'rank': 214,
       'model': 'LFM2.5-1.2B-Instruct',
       'org': 'LiquidAI',
       'score': 0,
@@ -3116,7 +3018,7 @@ window.CRITPT = {
       'protocolNote': '源站未标注 harness'
     },
     {
-      'rank': 222,
+      'rank': 215,
       'model': 'Ministral 3 3B',
       'org': 'Mistral',
       'score': 0,

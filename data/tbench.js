@@ -1,4 +1,4 @@
-// 数据源:Terminal-Bench 4.1(斯坦福/Laude)终端命令行 Agent 评测(更新于 2026-12-07)
+// 数据源:Terminal-Bench 4.1(斯坦福/Laude)终端命令行 Agent 评测(更新于 2026-12-11)
 // 主渠道:https://www.tbench.ai/(官方实测榜 T1;榜单版本由页面标题自动探测,当前 v4.1)
 // 补充:https://www.datalearner.com/benchmarks/terminal-bench-4-0(厂商官方发布 T2,只补缺,官方口径优先)
 // 补充:厂商官方发布自测分种子层(如 DeepSeek 更新页 https://api-docs.deepseek.com/zh-cn/updates,官方榜与 datalearner 均缺时补入)
@@ -8,20 +8,20 @@
 //          score=解决率(%);ci=95% 置信区间;date=模型发布日期;tokens=总 tokens;cost=总成本($);
 //          ver=该条目所属榜单版本(official 条目随官方榜自动更新;datalearner/种子/聚合补缺固定 4.0 口径);
 //          src=数据来源渠道(official=官方榜;datalearner=厂商官方发布补充条目;qwen-official/deepseek-official/tencent-official=厂商官方发布自测分种子,官方榜未收录,无 ci/cost;aireleasetracker=第三方聚合补缺)
-// 版本构成:v4.1:70 / v4.0:41(顶栏 version 为官方榜版本;补充源沿用其自身口径版本)
+// 版本构成:v4.1:71 / v4.0:41(顶栏 version 为官方榜版本;补充源沿用其自身口径版本)
 // 用途:计入总览页综合分(「榜单基准」组,权重 11%)与命中数;「权威基准测试」页完整展示 agent×model 条目。
 window.TBENCH = {
   'source': 'Terminal-Bench',
   'url': 'https://www.tbench.ai/',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '4.1',
-  'updated': '2026-12-07',
-  'refreshedAt': '2026-12-07 11:41',
+  'updated': '2026-12-11',
+  'refreshedAt': '2026-12-12 07:48',
   'stats': {
     'tasks': 66,
-    'entries': 111,
+    'entries': 112,
     'byVersion': {
-      '4.1': 70,
+      '4.1': 71,
       '4.0': 41
     }
   },
@@ -367,6 +367,19 @@ window.TBENCH = {
     },
     {
       'rank': 27,
+      'model': 'Muse Ember 1.1',
+      'agent': 'Muse Code',
+      'effort': 'xhigh',
+      'score': 47.3,
+      'ci': 3.6,
+      'date': 'Dec 7, 2026',
+      'tokens': '4.9B',
+      'cost': '$33.55',
+      'src': 'official',
+      'ver': '4.1'
+    },
+    {
+      'rank': 28,
       'model': 'Muse Wonder',
       'agent': 'Muse Code',
       'effort': 'xhigh',
@@ -379,7 +392,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 28,
+      'rank': 29,
       'model': 'Opus 5',
       'agent': 'Claude Code',
       'effort': 'medium',
@@ -392,7 +405,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 28,
+      'rank': 29,
       'model': 'Qwen4 Max',
       'agent': 'mini-swe-agent',
       'effort': 'xhigh',
@@ -405,7 +418,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 30,
+      'rank': 31,
       'model': 'Fable 5',
       'agent': 'Claude Code',
       'effort': 'max',
@@ -418,7 +431,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 31,
+      'rank': 32,
       'model': 'GLM 5.4',
       'agent': 'Claude Code',
       'effort': 'max',
@@ -431,7 +444,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 32,
+      'rank': 33,
       'model': 'Fable 5.1',
       'agent': 'Claude Code',
       'effort': 'low',
@@ -444,7 +457,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 33,
+      'rank': 34,
       'model': 'GLM-5.3',
       'agent': 'Claude Code',
       'effort': 'max',
@@ -457,7 +470,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 34,
+      'rank': 35,
       'model': 'Haiku 5.5',
       'agent': 'Claude Code',
       'effort': 'max',
@@ -470,7 +483,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 35,
+      'rank': 36,
       'model': 'Grok 4.7',
       'agent': 'Grok Build',
       'effort': 'xhigh',
@@ -483,7 +496,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 36,
+      'rank': 37,
       'model': 'GPT-5.6 Sol',
       'agent': 'Codex',
       'effort': 'max',
@@ -496,7 +509,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 36,
+      'rank': 37,
       'model': 'DeepSeek V4.1 Flash 1017',
       'agent': 'Claude Code',
       'effort': 'max',
@@ -509,7 +522,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 38,
+      'rank': 39,
       'model': 'Hy4',
       'agent': 'Claude Code',
       'effort': 'max',
@@ -522,7 +535,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 39,
+      'rank': 40,
       'model': 'GLM-5.3-Flash',
       'agent': 'Claude Code',
       'effort': 'max',
@@ -535,7 +548,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 40,
+      'rank': 41,
       'model': 'GLM-5.3-Flash',
       'agent': 'Claude Code',
       'effort': 'none',
@@ -548,7 +561,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 41,
+      'rank': 42,
       'model': 'Opus 5',
       'agent': 'Claude Code',
       'effort': 'low',
@@ -561,7 +574,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 42,
+      'rank': 43,
       'model': 'Amazon Ergo 1.0',
       'agent': 'mini-swe-agent',
       'effort': 'max',
@@ -574,7 +587,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 43,
+      'rank': 44,
       'model': 'Muse Ember',
       'agent': 'Muse Code',
       'effort': 'xhigh',
@@ -587,7 +600,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 44,
+      'rank': 45,
       'model': 'Mistral Large 4',
       'agent': 'Claude Code',
       'effort': 'max',
@@ -600,7 +613,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 45,
+      'rank': 46,
       'model': 'Qwen3.8-Max-0902',
       'agent': 'Claude Code',
       'effort': 'max',
@@ -613,7 +626,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 45,
+      'rank': 46,
       'model': 'MiMo V2.6 Pro',
       'agent': 'mini-swe-agent',
       'effort': 'none',
@@ -626,7 +639,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 47,
+      'rank': 48,
       'model': 'Opus 4.8',
       'agent': 'Claude Code',
       'effort': 'max',
@@ -639,7 +652,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 48,
+      'rank': 49,
       'model': 'Kimi K3',
       'agent': 'Claude Code',
       'effort': 'max',
@@ -652,7 +665,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 49,
+      'rank': 50,
       'model': 'Ember-1',
       'agent': 'mini-swe-agent',
       'effort': 'none',
@@ -665,7 +678,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 50,
+      'rank': 51,
       'model': 'GPT-5.6 Terra',
       'agent': 'Codex',
       'effort': 'max',
@@ -678,7 +691,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 51,
+      'rank': 52,
       'model': 'Grok 4.6',
       'agent': 'Grok Build',
       'effort': 'high',
@@ -691,7 +704,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 52,
+      'rank': 53,
       'model': 'Hy4 Preview',
       'agent': 'Claude Code',
       'effort': 'max',
@@ -704,7 +717,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 53,
+      'rank': 54,
       'model': 'Gemini 3.8 Flash',
       'agent': 'mini-SWE-agent',
       'effort': 'high',
@@ -717,7 +730,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 54,
+      'rank': 55,
       'model': 'GPT-5.6 Luna',
       'agent': 'Codex',
       'effort': 'max',
@@ -730,7 +743,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 55,
+      'rank': 56,
       'model': 'MiMo V2.6 Flash',
       'agent': 'mini-swe-agent',
       'effort': 'none',
@@ -743,7 +756,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 56,
+      'rank': 57,
       'model': 'GPT-6 Luna',
       'agent': 'Codex',
       'effort': 'max',
@@ -756,7 +769,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 57,
+      'rank': 58,
       'model': 'Muse Spark 1.3',
       'agent': 'Muse Code',
       'effort': 'xhigh',
@@ -769,7 +782,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 58,
+      'rank': 59,
       'model': 'Inkling Small 2',
       'agent': 'mini-swe-agent',
       'effort': 'xhigh',
@@ -782,7 +795,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 59,
+      'rank': 60,
       'model': 'Gemini 3.7 Flash',
       'agent': 'mini-SWE-agent',
       'effort': 'high',
@@ -795,7 +808,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 59,
+      'rank': 60,
       'model': 'Grok 4.5',
       'agent': 'Grok Build',
       'effort': 'high',
@@ -808,7 +821,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 61,
+      'rank': 62,
       'model': 'Sonnet 5',
       'agent': 'Claude Code',
       'effort': 'max',
@@ -821,7 +834,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 62,
+      'rank': 63,
       'model': 'Hy4 Flash',
       'agent': 'mini-swe-agent',
       'effort': 'none',
@@ -834,7 +847,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 63,
+      'rank': 64,
       'model': 'MiniMax M3',
       'agent': 'mini-swe-agent',
       'effort': 'none',
@@ -847,7 +860,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 64,
+      'rank': 65,
       'model': 'DeepSeek V4 Pro 0813',
       'agent': 'Claude Code',
       'effort': 'max',
@@ -860,7 +873,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 65,
+      'rank': 66,
       'model': 'Beam 1.0',
       'agent': 'mini-swe-agent',
       'effort': 'none',
@@ -873,7 +886,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 66,
+      'rank': 67,
       'model': 'Gemini 3.1 Pro',
       'agent': 'Antigravity CLI',
       'effort': 'high',
@@ -886,7 +899,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 67,
+      'rank': 68,
       'model': 'GPT-5.4 Mini',
       'agent': 'Codex',
       'effort': 'xhigh',
@@ -899,7 +912,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 68,
+      'rank': 69,
       'model': 'Inkling Small',
       'agent': 'mini-swe-agent',
       'effort': 'none',
@@ -912,7 +925,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 69,
+      'rank': 70,
       'model': 'Nemotron 3.5 Super VL',
       'agent': 'mini-swe-agent',
       'effort': 'none',
@@ -925,7 +938,7 @@ window.TBENCH = {
       'ver': '4.1'
     },
     {
-      'rank': 70,
+      'rank': 71,
       'model': 'Inkling',
       'agent': 'mini-swe-agent',
       'effort': 'none',

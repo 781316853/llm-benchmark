@@ -1,4 +1,4 @@
-// 数据源:APEX-1(AI Productivity Index,Mercor,更新于 2026-12-07)
+// 数据源:APEX-1(AI Productivity Index,Mercor,更新于 2026-12-11)
 // 官方榜:https://www.mercor.com/apex/apex-v1-leaderboard/
 // 口径:隐藏 held-out 集 400 题(投行 / 咨询 / 律所 / 全科医生各 100),每题每模型 8 次,
 //   LM judge 按专家 rubric 评分;Mean Score = 所有任务通过标准比例的平均(主排序指标),
@@ -10,8 +10,8 @@ window.APEX = {
   'source': 'APEX-1',
   'url': 'https://www.mercor.com/apex/apex-v1-leaderboard/',
   'officialUrl': 'https://www.mercor.com/apex/apex-v1-leaderboard/',
-  'updated': '2026-12-07',
-  'refreshedAt': '2026-12-07 11:41',
+  'updated': '2026-12-11',
+  'refreshedAt': '2026-12-12 07:48',
   'stats': {
     'tasks': 400,
     'entries': 83
@@ -43,7 +43,7 @@ window.APEX = {
       'meanErr': 2.1,
       'pass1Err': 4.3,
       'effort': 'high',
-      'date': null,
+      'date': '2026-11-10',
       'n': 1600,
       'src': 'official',
       'rank': 2
@@ -56,7 +56,7 @@ window.APEX = {
       'meanErr': 2.2,
       'pass1Err': 4.3,
       'effort': 'xhigh',
-      'date': null,
+      'date': '2026-11-18',
       'n': 1596,
       'src': 'official',
       'rank': 3
@@ -69,7 +69,7 @@ window.APEX = {
       'meanErr': 2.2,
       'pass1Err': 4.2,
       'effort': 'high',
-      'date': null,
+      'date': '2026-11-18',
       'n': 1600,
       'src': 'official',
       'rank': 4
@@ -199,7 +199,7 @@ window.APEX = {
       'meanErr': 2.4,
       'pass1Err': 3.8,
       'effort': 'max',
-      'date': null,
+      'date': '2026-11-17',
       'n': 1600,
       'src': 'official',
       'rank': 14
@@ -277,7 +277,7 @@ window.APEX = {
       'meanErr': 2.4,
       'pass1Err': 3.4,
       'effort': 'max',
-      'date': null,
+      'date': '2026-10-23',
       'n': 1600,
       'src': 'official',
       'rank': 20

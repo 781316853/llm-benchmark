@@ -6,15 +6,15 @@
 // 口径:HLE 只收无工具行;GPQA 只认 GPQA(Diamond),SuperGPQA / MMLU 等不入。
 // 注:图表为图片、或表格结构非常规的发布页无法解析,其分数仍按 official-seeds.js 人工转录(T2)补充。
 window.OFFICIAL_RELEASES = {
-  'updated': '2026-12-05',
-  'refreshedAt': '2026-12-05 21:36',
+  'updated': '2026-12-10',
+  'refreshedAt': '2026-12-10 18:36',
   'sources': [
     'qwen-official',
     'tencent-official',
     'minimax-official'
   ],
   'stats': {
-    'releases': 19,
+    'releases': 21,
     'models': 13,
     'gpqa': 40,
     'hle': 33
@@ -126,6 +126,39 @@ window.OFFICIAL_RELEASES = {
     }
   ],
   'releases': [
+    {
+      'src': 'qwen-official',
+      'vendor': 'Alibaba',
+      'title': 'Qwen-SVG：以纯代码表示统一生成视觉、语言与音频',
+      'date': '2026-12-10',
+      'url': 'https://qwen.ai/blog?id=qwen-svg',
+      'models': [],
+      'benchmarks': [],
+      'cover': 'https://img.alicdn.com/imgextra/i2/O1CN018bZj8KtxGpH29R4a_!!6000000003577-2-tps-1060-636.png',
+      'images': [
+        'https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/master/2b21ec2-20261209T183415Z/assets/Qwen-SVG-Banner-Loop_ZH.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828377255&amp;Signature=oSlkImHiD1Y3Ajbx4W1Y8b%2F2W9I%3D',
+        'https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/ae59879-20261208T181805Z/assets/tea-scene.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828296566&amp;Signature=B0vbPNUceazZ80IEqkWoKvRKPpU%3D',
+        'https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/PixelImage-CodeImage.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828296566&amp;Signature=dl7%2FQQkW%2BrkUz%2B2kM5hdulmdnUg%3D',
+        'https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/master/2b21ec2-20261209T183415Z/assets/Qwen-SVG-p14-keyframe-corridor-EN.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828377255&amp;Signature=sSFwaDzYk1ylAQvQYDn1mVNFGLw%3D',
+        'https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/hope-and-spring-dawn.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828296566&amp;Signature=sbivjIfcpMfCcWRR5JKGEsv%2BMjg%3D',
+        'https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/codeaudio-reconstruction.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828296566&amp;Signature=CoWm1yvIVX3cIGwz95tLklNuS4w%3D',
+        'https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/bezier-and-cosine.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828296566&amp;Signature=esPd787QM2GXfqe48XO%2FPFJKxck%3D',
+        'https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/b164b2e-20261208T191826Z/assets/codeaudio-windowing.gif?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&amp;Expires=1828296566&amp;Signature=QIcrMa3WrsOYz5%2FytM4R8MdCHgE%3D'
+      ],
+      'scores': null
+    },
+    {
+      'src': 'minimax-official',
+      'vendor': 'MiniMax',
+      'title': 'MiniMax Open-Sources MFlashKV: Chinese-Made SSDs Cut KV Cache Costs by About 99%',
+      'date': '2026-12-07',
+      'url': 'https://www.minimax.io/blog/mflashkv-open',
+      'models': [],
+      'benchmarks': [],
+      'cover': null,
+      'images': [],
+      'scores': null
+    },
     {
       'src': 'minimax-official',
       'vendor': 'MiniMax',

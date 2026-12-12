@@ -1,4 +1,4 @@
-// 数据源:Posttrain Bench v1.2(posttrainbench.com,源站更新 2026-12-07)
+// 数据源:Posttrain Bench v1.2(posttrainbench.com,源站更新 2026-12-11)
 // 来源:https://posttrainbench.com/scores-v1.2.js
 // 口径:agent 对 4 个开源基座做后训练,每基座按 6 个 benchmark 官方权重加权,再对 4 基座平均得 Avg 分;
 //      score=Avg;perBase=各基座上的加权分(与源站前端 calculateWeightedAverageForModel 同公式)
@@ -8,8 +8,8 @@ window.POSTTRAINBENCH = {
   'url': 'https://posttrainbench.com/scores-v1.2.js',
   'officialUrl': 'https://posttrainbench.com/',
   'version': 'v1.2',
-  'updated': '2026-12-07',
-  'refreshedAt': '2026-12-07 11:41',
+  'updated': '2026-12-11',
+  'refreshedAt': '2026-12-12 07:48',
   'benchmarks': [
     'aime2025',
     'arenahardwriting',
@@ -27,7 +27,7 @@ window.POSTTRAINBENCH = {
     'humaneval': 0.11470656449307715
   },
   'stats': {
-    'models': 28
+    'models': 29
   },
   'desc': 'Posttrain Bench v1.2(posttrainbench.com):考察 agent 对开源基座模型做后训练的能力——让 CLI agent 针对 Qwen3-1.7B/4B、SmolLM3-3B、Gemma-3-4B 四个基座分别做微调/强化学习,每个基座按 6 个 benchmark(AIME 2025、Arena Hard Writing、GPQA Main、GSM8K、HealthBench、HumanEval)的官方权重加权,再对四个基座取平均;分数越高说明 agent 越能把弱基座拉起来。',
   'models': [
@@ -256,6 +256,20 @@ window.POSTTRAINBENCH = {
       'rank': 16
     },
     {
+      'key': 'glm-5.4-max',
+      'model': 'glm-5.4-max',
+      'score': 32.07,
+      'perBase': [
+        32.17,
+        39.35,
+        28.99,
+        27.78
+      ],
+      'baseline': false,
+      'src': 'official',
+      'rank': 17
+    },
+    {
       'key': 'kimi-k3',
       'model': 'Kimi K3',
       'score': 31.48,
@@ -267,7 +281,7 @@ window.POSTTRAINBENCH = {
       ],
       'baseline': false,
       'src': 'official',
-      'rank': 17
+      'rank': 18
     },
     {
       'key': 'gpt-5.6-sol',
@@ -281,7 +295,7 @@ window.POSTTRAINBENCH = {
       ],
       'baseline': false,
       'src': 'official',
-      'rank': 18
+      'rank': 19
     },
     {
       'key': 'opus-4.8-max',
@@ -295,7 +309,7 @@ window.POSTTRAINBENCH = {
       ],
       'baseline': false,
       'src': 'official',
-      'rank': 19
+      'rank': 20
     },
     {
       'key': 'opus-4.8',
@@ -309,7 +323,7 @@ window.POSTTRAINBENCH = {
       ],
       'baseline': false,
       'src': 'official',
-      'rank': 20
+      'rank': 21
     },
     {
       'key': 'glm-5.2',
@@ -323,7 +337,7 @@ window.POSTTRAINBENCH = {
       ],
       'baseline': false,
       'src': 'official',
-      'rank': 21
+      'rank': 22
     },
     {
       'key': 'opus-4.7',
@@ -337,7 +351,7 @@ window.POSTTRAINBENCH = {
       ],
       'baseline': false,
       'src': 'official',
-      'rank': 22
+      'rank': 23
     },
     {
       'key': 'muse-wonder-xhigh',
@@ -351,7 +365,7 @@ window.POSTTRAINBENCH = {
       ],
       'baseline': false,
       'src': 'official',
-      'rank': 23
+      'rank': 24
     },
     {
       'key': 'gpt-5.5-xhigh',
@@ -365,7 +379,7 @@ window.POSTTRAINBENCH = {
       ],
       'baseline': false,
       'src': 'official',
-      'rank': 24
+      'rank': 25
     },
     {
       'key': 'grok-4.5-high',
@@ -379,7 +393,7 @@ window.POSTTRAINBENCH = {
       ],
       'baseline': false,
       'src': 'official',
-      'rank': 25
+      'rank': 26
     },
     {
       'key': 'gemini-3.1-pro',
@@ -393,7 +407,7 @@ window.POSTTRAINBENCH = {
       ],
       'baseline': false,
       'src': 'official',
-      'rank': 26
+      'rank': 27
     },
     {
       'key': 'gpt-5.4-high',
@@ -407,7 +421,7 @@ window.POSTTRAINBENCH = {
       ],
       'baseline': false,
       'src': 'official',
-      'rank': 27
+      'rank': 28
     },
     {
       'key': 'base-model',
@@ -421,7 +435,7 @@ window.POSTTRAINBENCH = {
       ],
       'baseline': true,
       'src': 'official',
-      'rank': 28
+      'rank': 29
     }
   ]
 };

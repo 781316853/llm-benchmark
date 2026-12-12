@@ -1,4 +1,4 @@
-// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-07
+// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-11
 // 来源:https://www.codingplan.fyi/plans.json + config.json(汇率;https://models.dev/api.json 仅补缺;官方:https://www.codingplan.fyi/?view=usage)
 // 字段说明:models[]=模型级标准价(id=canonical 模型名/slug=源站或 models.dev 键/
 //   inputCnyPerM·cacheCnyPerM·outputCnyPerM=输入·缓存输入·输出单价(人民币/百万 token)/
@@ -18,8 +18,8 @@ window.PRICING = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
-  'updated': '2026-12-07',
-  'refreshedAt': '2026-12-07 11:41',
+  'updated': '2026-12-11',
+  'refreshedAt': '2026-12-12 07:48',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -27,13 +27,13 @@ window.PRICING = {
   },
   'formula': '综合成本(¥/百万token) = cacheHitRate×缓存输入价 + (1−cacheHitRate−outputRatio)×输入价 + outputRatio×输出价',
   'stats': {
-    'planModels': 2759,
-    'withPricing': 2051,
-    'comparable': 1277,
-    'models': 124,
+    'planModels': 2846,
+    'withPricing': 2131,
+    'comparable': 1337,
+    'models': 127,
     'unresolved': 16,
-    'ranked': 45,
-    'supplemented': 2,
+    'ranked': 46,
+    'supplemented': 1,
     'carriedOver': 1,
     'seeded': 0,
     'missingRanked': 1
@@ -242,6 +242,15 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
+      'id': 'Gemini 4 Carbon',
+      'slug': 'gemini-4-carbon',
+      'inputCnyPerM': 27.2,
+      'cacheCnyPerM': 1.36,
+      'outputCnyPerM': 136,
+      'costPerM': 3.196,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
       'id': 'Muse Wonder',
       'slug': 'muse-wonder',
       'inputCnyPerM': 27.2,
@@ -285,15 +294,6 @@ window.PRICING = {
       'outputCnyPerM': 102,
       'costPerM': 2.397,
       'priceSource': 'codingplan.fyi'
-    },
-    {
-      'id': 'GLM-5.4',
-      'slug': 'glm-5.4',
-      'inputCnyPerM': 9.52,
-      'cacheCnyPerM': 1.904,
-      'outputCnyPerM': 29.92,
-      'costPerM': 2.3868,
-      'priceSource': 'models.dev:alibaba'
     },
     {
       'id': 'Qwen3.6-Max',
@@ -343,6 +343,15 @@ window.PRICING = {
     {
       'id': 'GLM-5.3',
       'slug': 'glm-5-3',
+      'inputCnyPerM': 9.52,
+      'cacheCnyPerM': 1.768,
+      'outputCnyPerM': 29.92,
+      'costPerM': 2.2576,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'GLM-5.4',
+      'slug': 'glm-5-4',
       'inputCnyPerM': 9.52,
       'cacheCnyPerM': 1.768,
       'outputCnyPerM': 29.92,
@@ -485,15 +494,6 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'Gemini 4 Carbon',
-      'slug': 'gemini-4-carbon',
-      'inputCnyPerM': 13.6,
-      'cacheCnyPerM': 0.68,
-      'outputCnyPerM': 68,
-      'costPerM': 1.598,
-      'priceSource': 'codingplan.fyi'
-    },
-    {
       'id': 'Inkling',
       'slug': 'inkling',
       'inputCnyPerM': 6.8,
@@ -611,6 +611,15 @@ window.PRICING = {
       'priceSource': 'models.dev:openrouter'
     },
     {
+      'id': 'MiniMax-M3',
+      'slug': 'minimax-m3',
+      'inputCnyPerM': 4.08,
+      'cacheCnyPerM': 0.816,
+      'outputCnyPerM': 16.32,
+      'costPerM': 1.0404,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
       'id': 'Nemotron 3 Ultra',
       'slug': 'nemotron-3-ultra',
       'inputCnyPerM': 4.08,
@@ -683,6 +692,15 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
+      'id': 'MiniMax M4',
+      'slug': 'minimax-m4',
+      'inputCnyPerM': 5.44,
+      'cacheCnyPerM': 0.34,
+      'outputCnyPerM': 21.08,
+      'costPerM': 0.6732,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
       'id': 'glm-5-3-flashx',
       'slug': 'glm-5-3-flashx',
       'inputCnyPerM': 2.516,
@@ -711,12 +729,12 @@ window.PRICING = {
     },
     {
       'id': 'Amazon Ergo',
-      'slug': 'amazon/ergo-1.0',
+      'slug': 'ergo-1-0',
       'inputCnyPerM': 6.8,
       'cacheCnyPerM': 0.204,
       'outputCnyPerM': 20.4,
       'costPerM': 0.6018,
-      'priceSource': 'models.dev:openrouter'
+      'priceSource': 'codingplan.fyi'
     },
     {
       'id': 'Gemini 3 Flash Preview',
@@ -739,15 +757,6 @@ window.PRICING = {
     {
       'id': 'MiniMax-M2.7',
       'slug': 'minimax-m2-7',
-      'inputCnyPerM': 2.04,
-      'cacheCnyPerM': 0.408,
-      'outputCnyPerM': 8.16,
-      'costPerM': 0.5202,
-      'priceSource': 'codingplan.fyi'
-    },
-    {
-      'id': 'MiniMax-M3',
-      'slug': 'minimax-m3',
       'inputCnyPerM': 2.04,
       'cacheCnyPerM': 0.408,
       'outputCnyPerM': 8.16,
@@ -953,6 +962,15 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
+      'id': 'LongCat 2.0',
+      'slug': 'longcat-2-0',
+      'inputCnyPerM': 2.04,
+      'cacheCnyPerM': 0.0408,
+      'outputCnyPerM': 8.16,
+      'costPerM': 0.17136,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
       'id': 'LongCat 2.5',
       'slug': 'longcat-2-5',
       'inputCnyPerM': 2.04,
@@ -962,12 +980,12 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'longcat-2-0',
-      'slug': 'longcat-2-0',
-      'inputCnyPerM': 2.04,
-      'cacheCnyPerM': 0.0408,
-      'outputCnyPerM': 8.16,
-      'costPerM': 0.17136,
+      'id': 'Qwen3.8-Flash',
+      'slug': 'qwen-3-8-flash',
+      'inputCnyPerM': 1.088,
+      'cacheCnyPerM': 0.1088,
+      'outputCnyPerM': 3.196,
+      'costPerM': 0.1683,
       'priceSource': 'codingplan.fyi'
     },
     {
@@ -977,15 +995,6 @@ window.PRICING = {
       'cacheCnyPerM': 0.136,
       'outputCnyPerM': 2.04,
       'costPerM': 0.16694,
-      'priceSource': 'codingplan.fyi'
-    },
-    {
-      'id': 'Qwen3.8-Flash',
-      'slug': 'qwen-3-8-flash',
-      'inputCnyPerM': 1.02,
-      'cacheCnyPerM': 0.1088,
-      'outputCnyPerM': 3.196,
-      'costPerM': 0.16524,
       'priceSource': 'codingplan.fyi'
     },
     {
@@ -1063,6 +1072,15 @@ window.PRICING = {
     {
       'id': 'GPT-6 Luna',
       'slug': 'gpt-6-luna',
+      'inputCnyPerM': 0.68,
+      'cacheCnyPerM': 0.068,
+      'outputCnyPerM': 3.4,
+      'costPerM': 0.1122,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'SubQ Savant 1.4',
+      'slug': 'subq-savant-1-4',
       'inputCnyPerM': 0.68,
       'cacheCnyPerM': 0.068,
       'outputCnyPerM': 3.4,
@@ -1158,6 +1176,15 @@ window.PRICING = {
       'outputCnyPerM': 1.36,
       'costPerM': 0.05032,
       'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'Muse Ember 1 1',
+      'slug': 'muse-ember-1.1',
+      'inputCnyPerM': 0.476,
+      'cacheCnyPerM': 0.0136,
+      'outputCnyPerM': 2.38,
+      'costPerM': 0.04624,
+      'priceSource': 'models.dev:meta'
     }
   ]
 };
