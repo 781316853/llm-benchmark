@@ -2,17 +2,74 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-12',
+  'updated': '2026-12-13',
   'retentionDays': 2,
   'types': [
     '要闻',
     '开发生态',
     '模型发布',
     '技术与洞察',
+    '前瞻与传闻',
     '产品应用',
     '行业动态'
   ],
   'items': [
+    {
+      'date': '2026-12-13',
+      'title': 'OpenAI 发布 12 篇数学手稿，涉及 abc 猜想和广义黎曼猜想',
+      'brief': 'OpenAI 在数学研究仓库新增 12 篇 手稿，并提交了 Lean 形式化材料。根据仓库更新说明，其中一篇手稿尝试证明，对任意数域，其戴德金 ζ 函数的所有非平凡零点都位于临界线上。当数域取有理数域时，这一命题就是黎曼猜想。',
+      'url': 'https://github.com/openai/math/blob/main/history.md',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-13',
+      'title': 'OpenAI：GPT-6.3 Astra 使用增长迅速，一度掉速，已恢复',
+      'brief': 'OpenAI 员工 Tibo 表示， GPT-6.3 Astra 在订阅方案中的默认和快速两档速度一度略有下降，目前恢复至目标范围。',
+      'url': 'https://x.com/thsottiaux/status/2131869234397696476',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-13',
+      'title': 'OpenAI 工作人员称 GPT-6.3 Astra 可按时间要求调整回答',
+      'brief': 'OpenAI 工作人员 Tibo 发帖介绍， GPT-6.3 Astra 能够较好地响应用户提出的时间限制。',
+      'url': 'https://x.com/thsottiaux/status/2131634402371518654',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-13',
+      'title': 'Anthropic 更新 Claude 状态页统计方式',
+      'brief': 'Anthropic 更新 Claude 状态页，改用请求成功占比计算服务可用性，取代此前根据已发布事故记录估算的方式。页面分别展示 Claude API 、 claude.ai 和 Claude Code 的可用性，公开的数据最长可追溯 12 个月 。',
+      'url': 'https://x.com/ClaudeDevs/status/2131425756920304017',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-13',
+      'title': '网传 Gemini 开放中国大陆实为旧标注，仅限 Workspace 网页版',
+      'brief': '近期社区与部分媒体热议“ Google 放宽中国大陆使用 Gemini 限制”，核查显示这一说法属于对旧政策的再传播，并非近期调整。',
+      'url': 'https://support.google.com/gemini/answer/13575153?hl=en',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
+    {
+      'date': '2026-12-13',
+      'title': 'Google DeepMind 成员称 Neon 下一版本将修复设计差距',
+      'brief': 'Google DeepMind 成员 Logan Kilpatrick 表示， Neon 存在设计方面的已知差距，下一版本将修复这一问题。',
+      'url': 'https://x.com/OfficialLoganK/status/2131575212621881850',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
+    {
+      'date': '2026-12-13',
+      'title': 'OpenAI 推迟公布首款消费级硬件，2027 年亮相',
+      'brief': '据 Fortune 报道， OpenAI 与前 Apple 设计师 Jony Ive 合作开发的首款消费级硬件推迟至 2027 年 公布。该设备原计划在 2026 年 亮相，此前预计于 2027 年 发售； OpenAI 确认不再计划在 2026 年 公布这款设备。',
+      'url': 'https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
     {
       'date': '2026-12-12',
       'title': 'OpenAI 发布 GPT-6.3 Astra，支持原生音视频理解与持续推理',
@@ -108,62 +165,6 @@ window.NEWS = {
       'url': 'https://x.com/NotTomBrown/status/2131402783832056235',
       'source': '橘鸦AI早报',
       'type': '行业动态'
-    },
-    {
-      'date': '2026-12-11',
-      'title': 'Anthropic 宣布 Claude Duet 正式向订阅用户开放',
-      'brief': 'Anthropic 宣布工作 agent Claude Duet 结束研究预览，向 150 多个 国家和地区的 Claude Pro 、 Max 、 Ultra 和 Team 订阅用户开放，无需排队。',
-      'url': 'https://claude.com/resources/articles/claude-duet-waitlist-lifted',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-11',
-      'title': 'Muse AI 宣布在中国香港上线',
-      'brief': 'Muse AI 团队宣布， Muse AI 现已在中国香港上线，用户可以通过 Muse AI 官网下载应用。 Muse AI 将这款产品介绍为帮助用户完成事务的个人 AI agent 。',
-      'url': 'https://x.com/Muse/status/2130847074552103313',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-11',
-      'title': '硅基流动披露 siliconflow.cn 遭攻击，部分密钥有泄露风险',
-      'brief': '硅基流动 披露， siliconflow.cn 平台遭遇恶意攻击，部分用户的 API Key 存在被未授权获取的风险，攻击路径目前已阻断。平台建议持有 12 月 9 日 20 点前 创建的旧版 API Key 的用户尽快更换密钥，所有未完成轮转的旧版密钥将于 2027 年 1 月 1 日 失效并清理。',
-      'url': 'https://docs.siliconflow.cn/docs/release-notes/overview',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-11',
-      'title': 'Google 推出两款 Gemini 语音转写模型',
-      'brief': 'Google 发布两款语音转写模型 Gemini Transcribe 1 和 Gemini Transcribe Live 1 ，分别用于录音文件和实时对话。',
-      'url': 'https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-11',
-      'title': 'GitHub 宣布全面开放 Issue artifacts',
-      'brief': 'GitHub 宣布全面开放 Issue artifacts ，用户可以将 agent 生成的内容、计划和研究等上下文直接附加到 Issue。',
-      'url': 'https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-11',
-      'title': '微信小游戏团队推出小游戏开发者助手',
-      'brief': '微信小游戏团队推出 小游戏开发者助手 ，提供 VS Code 扩展和通用 Skill ，支持小游戏预览、代码上传及上线流程。',
-      'url': 'https://mp.weixin.qq.com/s/2q4eTnAGBAizeR6cTXwxUw',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-11',
-      'title': 'Google 更新 SynthID Detector，检查 C2PA 内容凭证',
-      'brief': 'Google 更新 SynthID Detector ，现在会检查上传的图片、视频和音频是否带有 C2PA 内容凭证，同时继续检测 Google 及合作伙伴的 SynthID 隐形水印。合作伙伴包括 OpenAI 、 NVIDIA 、 Kakao 、 Apple 和新加入的 HeyGen 。',
-      'url': 'https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
     }
   ]
 };

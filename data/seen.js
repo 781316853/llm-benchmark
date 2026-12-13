@@ -4,7 +4,7 @@
 // 判定:isNew = 记录存在 且 firstSeen>since 且 0<=(updated-firstSeen)<=7 天。
 window.SEEN = {
   'since': '2026-07-09',
-  'updated': '2026-12-12',
+  'updated': '2026-12-13',
   'entries': {
     'deepswe|claude-fable-5': '2026-07-09',
     'deepswe|gpt-5-5': '2026-07-09',
@@ -429,6 +429,7 @@ window.SEEN = {
     'datalearner|Gemma 4 31B': '2026-12-12',
     'tbench|GPT-6.3 Astra': '2026-12-12',
     'tbench|Muse Ember 1.1': '2026-12-12',
-    'llm|Muse Ember 1.1 (max)': '2026-12-12'
+    'llm|Muse Ember 1.1 (max)': '2026-12-12',
+    'llm|GPT-6.3 Astra (high)': '2026-12-13'
   }
 };

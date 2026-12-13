@@ -1,4 +1,4 @@
-// 数据源:Vibe Code Bench v1.1.1(Vals AI,源站更新 2026-12-09)
+// 数据源:Vibe Code Bench v1.1.1(Vals AI,源站更新 2026-12-11)
 // 来源:https://www.vals.ai/benchmarks/vibe-code(源站 /vibe-code 会自动跳到当前版;2026-12-03 起为 v1.1.1)
 // 字段:models[]=模型级主榜(按 accuracy 降序);accuracy=准确率(%);costPerTest=每测试平均成本($);
 //      latencyS=每测试平均耗时(秒);harness=实测所用 harness(源站以 OpenHands 为主)
@@ -9,13 +9,13 @@ window.VALSVIBECODE = {
   'url': 'https://www.vals.ai/benchmarks/vibe-code',
   'officialUrl': 'https://www.vals.ai/benchmarks/vibe-code',
   'version': '1.1.1',
-  'updated': '2026-12-09',
-  'refreshedAt': '2026-12-12 22:58',
+  'updated': '2026-12-11',
+  'refreshedAt': '2026-12-13 14:33',
   'harnesses': [
     'OpenHands'
   ],
   'stats': {
-    'models': 56
+    'models': 57
   },
   'desc': 'Vibe Code Bench v1.1.1(Vals AI):从零构建 Web 应用的真实编码 Agent 实测,每份应用规格配 20-60 条隐藏自动化测试,模型在隔离容器中最多跑 5 小时或 1000 轮;本版条目全部跑在 OpenHands harness 上,主指标为准确率(%),另记每测试平均成本与平均耗时。',
   'models': [
@@ -344,6 +344,18 @@ window.VALSVIBECODE = {
       'src': 'official'
     },
     {
+      'id': 'amazon/ergo-1.0-2026-12-11',
+      'model': 'Ergo 1.0 2026 12 11',
+      'accuracy': 68.51,
+      'costPerTest': 2.441396,
+      'latencyS': 2105.401,
+      'harness': 'OpenHands',
+      'avgInputTokens': null,
+      'avgOutputTokens': null,
+      'rank': 28,
+      'src': 'official'
+    },
+    {
       'id': 'kimi/kimi-k3',
       'model': 'Kimi K3',
       'accuracy': 68.5,
@@ -352,7 +364,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 28,
+      'rank': 29,
       'src': 'official'
     },
     {
@@ -364,7 +376,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 29,
+      'rank': 30,
       'src': 'official'
     },
     {
@@ -376,7 +388,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 30,
+      'rank': 31,
       'src': 'official'
     },
     {
@@ -388,7 +400,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 31,
+      'rank': 32,
       'src': 'official'
     },
     {
@@ -400,7 +412,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 32,
+      'rank': 33,
       'src': 'official'
     },
     {
@@ -412,7 +424,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 33,
+      'rank': 34,
       'src': 'official'
     },
     {
@@ -424,7 +436,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 34,
+      'rank': 35,
       'src': 'official'
     },
     {
@@ -436,7 +448,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 35,
+      'rank': 36,
       'src': 'official'
     },
     {
@@ -448,7 +460,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 36,
+      'rank': 37,
       'src': 'official'
     },
     {
@@ -460,7 +472,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 37,
+      'rank': 38,
       'src': 'official'
     },
     {
@@ -472,7 +484,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 38,
+      'rank': 39,
       'src': 'official'
     },
     {
@@ -484,7 +496,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 39,
+      'rank': 40,
       'src': 'official'
     },
     {
@@ -496,7 +508,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 40,
+      'rank': 41,
       'src': 'official'
     },
     {
@@ -508,7 +520,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 41,
+      'rank': 42,
       'src': 'official'
     },
     {
@@ -520,7 +532,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 42,
+      'rank': 43,
       'src': 'official'
     },
     {
@@ -532,7 +544,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 43,
+      'rank': 44,
       'src': 'official'
     },
     {
@@ -544,7 +556,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 44,
+      'rank': 45,
       'src': 'official'
     },
     {
@@ -556,7 +568,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 45,
+      'rank': 46,
       'src': 'official'
     },
     {
@@ -568,7 +580,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 46,
+      'rank': 47,
       'src': 'official'
     },
     {
@@ -580,7 +592,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 47,
+      'rank': 48,
       'src': 'official'
     },
     {
@@ -592,7 +604,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 48,
+      'rank': 49,
       'src': 'official'
     },
     {
@@ -604,7 +616,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 49,
+      'rank': 50,
       'src': 'official'
     },
     {
@@ -616,7 +628,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 50,
+      'rank': 51,
       'src': 'official'
     },
     {
@@ -628,7 +640,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 51,
+      'rank': 52,
       'src': 'official'
     },
     {
@@ -640,7 +652,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 52,
+      'rank': 53,
       'src': 'official'
     },
     {
@@ -652,7 +664,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 53,
+      'rank': 54,
       'src': 'official'
     },
     {
@@ -664,7 +676,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 54,
+      'rank': 55,
       'src': 'official'
     },
     {
@@ -676,7 +688,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 55,
+      'rank': 56,
       'src': 'official'
     },
     {
@@ -688,7 +700,7 @@ window.VALSVIBECODE = {
       'harness': 'OpenHands',
       'avgInputTokens': null,
       'avgOutputTokens': null,
-      'rank': 56,
+      'rank': 57,
       'src': 'official'
     }
   ]

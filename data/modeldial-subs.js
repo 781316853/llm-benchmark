@@ -10,9 +10,9 @@ window.MODELDIAL_SUBS = {
   'url': 'https://modeldial.com/subscriptions?period=week&view=catalog',
   'host': 'modeldial.com',
   'license': '见源站;引用请标注 ModelDial',
-  'updated': '2026-12-12',
+  'updated': '2026-12-13',
   'sourceUpdated': '2026-12-12',
-  'refreshedAt': '2026-12-12 22:58',
+  'refreshedAt': '2026-12-13 14:33',
   'usdToCnyRate': 6.8,
   'monthlyFactorWeek': 4.333,
   'cacheRatios': [

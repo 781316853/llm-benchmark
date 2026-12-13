@@ -2,8 +2,8 @@
 // 每个工具只保留最近 2 条(页面显示上限)+ entryCount(全量条数);
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
-  'updated': '2026-12-12',
-  'refreshedAt': '2026-12-12 22:58',
+  'updated': '2026-12-13',
+  'refreshedAt': '2026-12-13 14:33',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -15,9 +15,19 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-12 22:58',
-      'entryCount': 134,
+      'lastOkAt': '2026-12-13 14:33',
+      'entryCount': 135,
       'entries': [
+        {
+          'version': '0.177.4',
+          'title': '0.177.4',
+          'date': '2026-12-12',
+          'dateRaw': '2026-12-12T22:01:05Z',
+          'tags': [],
+          'url': 'https://github.com/openai/codex/releases/tag/rust-v0.177.4',
+          'body': '更新日志\n完整变更日志：rust-v0.177.3...rust-v0.177.4',
+          'h': '75a41e5c'
+        },
         {
           'version': '0.177.3',
           'title': '0.177.3',
@@ -27,16 +37,6 @@ window.CHANGELOG = {
           'url': 'https://github.com/openai/codex/releases/tag/rust-v0.177.3',
           'body': '新功能\n- GPT-6.3 Astra 现在是捆绑目录中的默认模型，可在 Amazon Bedrock 和 Google Vertex AI 上使用。( #67276 )\n错误修复\n- 隐藏 Bedrock 和 Vertex AI 上不受支持的“持续推理”选项，以及 Vertex AI 上的“快速”模式。（#67276）\n变更日志\n完整变更日志：rust-v0.177.1...rust-v0.177.3',
           'h': 'afad62d1'
-        },
-        {
-          'version': '0.177.2',
-          'title': 'rust-v0.177.2',
-          'date': '2026-12-11',
-          'dateRaw': '2026-12-11T19:32:44Z',
-          'tags': [],
-          'url': 'https://github.com/openai/codex/releases/tag/rust-v0.177.2',
-          'body': '0.177.2 版本',
-          'h': '7ba151e'
         }
       ]
     },
@@ -48,7 +48,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-12 22:58',
+      'lastOkAt': '2026-12-13 14:33',
       'entryCount': 281,
       'entries': [
         {
@@ -80,7 +80,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-12 22:58',
+      'lastOkAt': '2026-12-13 14:33',
       'entryCount': 500,
       'entries': [
         {
@@ -113,7 +113,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-12 22:58',
+      'lastOkAt': '2026-12-13 14:33',
       'entryCount': 105,
       'entries': [
         {
@@ -149,7 +149,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-12 22:58',
+      'lastOkAt': '2026-12-13 14:33',
       'entryCount': 50,
       'entries': [
         {
@@ -188,7 +188,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-12 22:58',
+      'lastOkAt': '2026-12-13 14:33',
       'entryCount': 41,
       'entries': [
         {
@@ -232,7 +232,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-12 22:58',
+      'lastOkAt': '2026-12-13 14:33',
       'entryCount': 200,
       'entries': [
         {
@@ -312,7 +312,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-12 22:58',
+      'lastOkAt': '2026-12-13 14:33',
       'entryCount': 19,
       'entries': [
         {
@@ -349,7 +349,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-12 22:58',
+      'lastOkAt': '2026-12-13 14:33',
       'entryCount': 98,
       'entries': [
         {

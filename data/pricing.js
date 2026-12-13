@@ -1,4 +1,4 @@
-// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-12
+// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-13
 // 来源:https://www.codingplan.fyi/plans.json + config.json(汇率;https://models.dev/api.json 仅补缺;官方:https://www.codingplan.fyi/?view=usage)
 // 字段说明:models[]=模型级标准价(id=canonical 模型名/slug=源站或 models.dev 键/
 //   inputCnyPerM·cacheCnyPerM·outputCnyPerM=输入·缓存输入·输出单价(人民币/百万 token)/
@@ -18,8 +18,8 @@ window.PRICING = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
-  'updated': '2026-12-12',
-  'refreshedAt': '2026-12-12 22:58',
+  'updated': '2026-12-13',
+  'refreshedAt': '2026-12-13 14:33',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -27,12 +27,12 @@ window.PRICING = {
   },
   'formula': '综合成本(¥/百万token) = cacheHitRate×缓存输入价 + (1−cacheHitRate−outputRatio)×输入价 + outputRatio×输出价',
   'stats': {
-    'planModels': 2854,
-    'withPricing': 2131,
-    'comparable': 1337,
-    'models': 126,
+    'planModels': 2980,
+    'withPricing': 2242,
+    'comparable': 1448,
+    'models': 127,
     'unresolved': 16,
-    'ranked': 38,
+    'ranked': 39,
     'supplemented': 0,
     'carriedOver': 1,
     'seeded': 0,
@@ -44,17 +44,35 @@ window.PRICING = {
   'desc': '模型 API 标价快照(输入 / 缓存输入 / 输出三档单价,¥/百万 token),主源 codingplan.fyi,排名模型主源缺价时由 models.dev 官方 provider 优先补齐,仍缺价时按厂商官网标准价种子补入(priceSource 标注来源),按源站统一工作负载(95% 缓存命中、0.5% 输出占比)折算每百万 token 综合成本,供总览矩阵「性价比」列使用。',
   'models': [
     {
-      'id': 'Claude Fable 5',
-      'slug': 'claude-fable-5',
-      'inputCnyPerM': 68,
-      'cacheCnyPerM': 6.8,
-      'outputCnyPerM': 340,
-      'costPerM': 11.22,
+      'id': 'GPT-6 Astra',
+      'slug': 'gpt-6-astra',
+      'inputCnyPerM': 136,
+      'cacheCnyPerM': 13.6,
+      'outputCnyPerM': 510,
+      'costPerM': 21.59,
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'GPT-6 Astra',
-      'slug': 'gpt-6-astra',
+      'id': 'GPT 6.3 Astra',
+      'slug': 'gpt-6-3-astra',
+      'inputCnyPerM': 108.8,
+      'cacheCnyPerM': 5.44,
+      'outputCnyPerM': 408,
+      'costPerM': 12.104,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'GPT-6.2 Astra',
+      'slug': 'gpt-6-2-astra',
+      'inputCnyPerM': 108.8,
+      'cacheCnyPerM': 5.44,
+      'outputCnyPerM': 408,
+      'costPerM': 12.104,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'Claude Fable 5',
+      'slug': 'claude-fable-5',
       'inputCnyPerM': 68,
       'cacheCnyPerM': 6.8,
       'outputCnyPerM': 340,
@@ -68,15 +86,6 @@ window.PRICING = {
       'cacheCnyPerM': 6.8,
       'outputCnyPerM': 81.6,
       'costPerM': 8.092,
-      'priceSource': 'codingplan.fyi'
-    },
-    {
-      'id': 'GPT-6.2 Astra',
-      'slug': 'gpt-6-2-astra',
-      'inputCnyPerM': 54.4,
-      'cacheCnyPerM': 2.72,
-      'outputCnyPerM': 272,
-      'costPerM': 6.392,
       'priceSource': 'codingplan.fyi'
     },
     {
@@ -962,8 +971,8 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'LongCat 2.5',
-      'slug': 'longcat-2-5',
+      'id': 'LongCat 2.0',
+      'slug': 'longcat-2-0',
       'inputCnyPerM': 2.04,
       'cacheCnyPerM': 0.0408,
       'outputCnyPerM': 8.16,
@@ -971,8 +980,8 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'LongCat-2.0',
-      'slug': 'longcat-2-0',
+      'id': 'LongCat 2.5',
+      'slug': 'longcat-2-5',
       'inputCnyPerM': 2.04,
       'cacheCnyPerM': 0.0408,
       'outputCnyPerM': 8.16,

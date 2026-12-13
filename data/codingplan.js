@@ -1,4 +1,4 @@
-// 数据源:套餐与月价 codingplan.fyi(开源 MIT);额度补充 realapipricing.com(开源 MIT,https://github.com/Fei2411/real-api-pricing),更新于 2026-12-12
+// 数据源:套餐与月价 codingplan.fyi(开源 MIT);额度补充 realapipricing.com(开源 MIT,https://github.com/Fei2411/real-api-pricing),更新于 2026-12-13
 // 来源:https://www.codingplan.fyi/plans.json(内嵌 planModels)、config.json、models.json、platforms.json;补充:https://realapipricing.com/data/points.json
 // 字段说明:groups[]=精选模型分组比价行(旧视图);plans[]=全部在售/受限套餐目录
 //   (slug/name/platform/status/billing/origin/fee/currency/feeCny/models[]);
@@ -12,14 +12,14 @@ window.CODINGPLAN = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'supplementUrl': 'https://realapipricing.com/data/points.json',
-  'updated': '2026-12-12',
-  'siteUpdated': '2026.12.12',
-  'refreshedAt': '2026-12-12 22:58',
+  'updated': '2026-12-13',
+  'siteUpdated': '2026.12.13',
+  'refreshedAt': '2026-12-13 14:33',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
-    'rows': 377,
-    'points': 2034,
+    'rows': 378,
+    'points': 2049,
     'aliasMatched': 17,
     'addedPlans': 58,
     'rowsFromRealapi': 137,
@@ -30,7 +30,7 @@ window.CODINGPLAN = {
     'plans': 162,
     'fromCodingplan': 104,
     'fromRealapi': 58,
-    'plansRows': 2236,
+    'plansRows': 2251,
     'realapi': {
       'points': 413,
       'plans': 75,
@@ -378,16 +378,6 @@ window.CODINGPLAN = {
           'featured': true
         },
         {
-          'platform': 'WorkBuddy / CodeBuddy',
-          'model': 'DeepSeek-V4.1-Flash',
-          'plan': '旗舰版',
-          'qualifier': '',
-          'price': '¥700 / 月',
-          'unit': '¥4.2563 / 亿',
-          'usage': '164.5亿',
-          'featured': false
-        },
-        {
           'platform': 'OpenCode',
           'model': 'GLM-5.3-Flash',
           'plan': 'Go',
@@ -406,16 +396,6 @@ window.CODINGPLAN = {
           'unit': '¥4.6588 / 亿',
           'usage': '8.37亿',
           'featured': true
-        },
-        {
-          'platform': 'WorkBuddy / CodeBuddy',
-          'model': 'DeepSeek-V4.1-Flash',
-          'plan': '高级版',
-          'qualifier': '',
-          'price': '¥140 / 月',
-          'unit': '¥4.7292 / 亿',
-          'usage': '29.6亿',
-          'featured': false
         },
         {
           'platform': 'Command Code',
@@ -465,16 +445,6 @@ window.CODINGPLAN = {
           'price': '¥122.4 / 月',
           'unit': '¥5.2308 / 亿',
           'usage': '23.4亿',
-          'featured': false
-        },
-        {
-          'platform': 'WorkBuddy / CodeBuddy',
-          'model': 'DeepSeek-V4.1-Flash',
-          'plan': '标准版',
-          'qualifier': '',
-          'price': '¥70 / 月',
-          'unit': '¥5.3203 / 亿',
-          'usage': '13.2亿',
           'featured': false
         },
         {
@@ -3179,7 +3149,7 @@ window.CODINGPLAN = {
           'platform': 'Command Code',
           'model': 'GPT-6.1-Sol',
           'plan': 'Max 10×',
-          'qualifier': '',
+          'qualifier': '[≤272K]',
           'price': '¥680 / 月',
           'unit': '¥165.937 / 亿',
           'usage': '4.1亿',
@@ -3189,7 +3159,7 @@ window.CODINGPLAN = {
           'platform': 'Command Code',
           'model': 'GPT-6.1-Sol',
           'plan': 'Max 20×',
-          'qualifier': '',
+          'qualifier': '[≤272K]',
           'price': '¥1,360 / 月',
           'unit': '¥165.937 / 亿',
           'usage': '8.2亿',
@@ -3566,6 +3536,26 @@ window.CODINGPLAN = {
           'featured': true
         },
         {
+          'platform': 'Command Code',
+          'model': 'GPT-6.1-Sol',
+          'plan': 'Max 10×',
+          'qualifier': '[>272K]',
+          'price': '¥680 / 月',
+          'unit': '¥314.874 / 亿',
+          'usage': '2.16亿',
+          'featured': false
+        },
+        {
+          'platform': 'Command Code',
+          'model': 'GPT-6.1-Sol',
+          'plan': 'Max 20×',
+          'qualifier': '[>272K]',
+          'price': '¥1,360 / 月',
+          'unit': '¥314.874 / 亿',
+          'usage': '4.32亿',
+          'featured': false
+        },
+        {
           'platform': 'TRAE 国际版',
           'model': 'GPT-6.1-Sol',
           'plan': 'Lite',
@@ -3739,7 +3729,7 @@ window.CODINGPLAN = {
           'platform': 'Command Code',
           'model': 'GPT-6-Astra',
           'plan': 'Max 10×',
-          'qualifier': '',
+          'qualifier': '[≤272K]',
           'price': '¥680 / 月',
           'unit': '¥1,151.07 / 亿',
           'usage': '0.591亿',
@@ -3749,7 +3739,7 @@ window.CODINGPLAN = {
           'platform': 'Command Code',
           'model': 'GPT-6-Astra',
           'plan': 'Max 20×',
-          'qualifier': '',
+          'qualifier': '[≤272K]',
           'price': '¥1,360 / 月',
           'unit': '¥1,151.07 / 亿',
           'usage': '1.18亿',
@@ -3823,6 +3813,26 @@ window.CODINGPLAN = {
           'price': '¥408 / 月',
           'unit': '¥2,217.14 / 亿',
           'usage': '0.184亿',
+          'featured': false
+        },
+        {
+          'platform': 'Command Code',
+          'model': 'GPT-6-Astra',
+          'plan': 'Max 10×',
+          'qualifier': '[>272K]',
+          'price': '¥680 / 月',
+          'unit': '¥2,217.14 / 亿',
+          'usage': '0.307亿',
+          'featured': false
+        },
+        {
+          'platform': 'Command Code',
+          'model': 'GPT-6-Astra',
+          'plan': 'Max 20×',
+          'qualifier': '[>272K]',
+          'price': '¥1,360 / 月',
+          'unit': '¥2,217.14 / 亿',
+          'usage': '0.613亿',
           'featured': false
         },
         {
@@ -8658,11 +8668,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.3-Astra',
           't': '',
-          'u': 0.2946927803379416,
+          'u': 0.2740642857142857,
           'q': [
             null,
             null,
-            461.5,
+            496.2,
             null
           ],
           's': 'c',
@@ -8673,11 +8683,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.3-Astra',
           't': '[Fast]',
-          'u': 0.5893855606758832,
+          'u': 0.5481285714285714,
           'q': [
             null,
             null,
-            230.7,
+            248.1,
             null
           ],
           's': 'c',
@@ -8688,11 +8698,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '',
-          'u': 0.8840783410138247,
+          'u': 0.8221928571428572,
           'q': [
             null,
             null,
-            153.8,
+            165.4,
             null
           ],
           's': 'c',
@@ -8703,11 +8713,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '[Fast]',
-          'u': 1.7681566820276493,
+          'u': 1.6443857142857143,
           'q': [
             null,
             null,
-            76.9,
+            82.7,
             null
           ],
           's': 'c',
@@ -9002,11 +9012,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.3-Astra',
           't': '',
-          'u': 0.1473463901689708,
+          'u': 0.13703214285714285,
           'q': [
             null,
             null,
-            4615,
+            4962.3,
             null
           ],
           's': 'c',
@@ -9017,11 +9027,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.3-Astra',
           't': '[Fast]',
-          'u': 0.2946927803379416,
+          'u': 0.2740642857142857,
           'q': [
             null,
             null,
-            2307.5,
+            2481.2,
             null
           ],
           's': 'c',
@@ -9032,11 +9042,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '',
-          'u': 0.44203917050691244,
+          'u': 0.41109642857142864,
           'q': [
             null,
             null,
-            1538.3,
+            1654.1,
             null
           ],
           's': 'c',
@@ -9047,11 +9057,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '[Fast]',
-          'u': 0.8840783410138249,
+          'u': 0.8221928571428573,
           'q': [
             null,
             null,
-            769.2,
+            827.1,
             null
           ],
           's': 'c',
@@ -9346,11 +9356,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.3-Astra',
           't': '',
-          'u': 0.1473463901689708,
+          'u': 0.13703214285714285,
           'q': [
             null,
             null,
-            9230,
+            9924.7,
             null
           ],
           's': 'c',
@@ -9361,11 +9371,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.3-Astra',
           't': '[Fast]',
-          'u': 0.2946927803379416,
+          'u': 0.2740642857142857,
           'q': [
             null,
             null,
-            4615,
+            4962.3,
             null
           ],
           's': 'c',
@@ -9376,11 +9386,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '',
-          'u': 0.44203917050691244,
+          'u': 0.41109642857142864,
           'q': [
             null,
             null,
-            3076.7,
+            3308.2,
             null
           ],
           's': 'c',
@@ -9391,11 +9401,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '[Fast]',
-          'u': 0.8840783410138249,
+          'u': 0.8221928571428573,
           'q': [
             null,
             null,
-            1538.3,
+            1654.1,
             null
           ],
           's': 'c',
@@ -9705,11 +9715,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.3-Astra',
           't': '',
-          'u': 0.14734639016897083,
+          'u': 0.13703214285714288,
           'q': [
             null,
             null,
-            23074.9,
+            24811.7,
             null
           ],
           's': 'c',
@@ -9720,11 +9730,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.3-Astra',
           't': '[Fast]',
-          'u': 0.29469278033794166,
+          'u': 0.27406428571428576,
           'q': [
             null,
             null,
-            11537.4,
+            12405.8,
             null
           ],
           's': 'c',
@@ -9735,11 +9745,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '',
-          'u': 0.44203917050691244,
+          'u': 0.41109642857142864,
           'q': [
             null,
             null,
-            7691.6,
+            8270.6,
             null
           ],
           's': 'c',
@@ -9750,11 +9760,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '[Fast]',
-          'u': 0.8840783410138249,
+          'u': 0.8221928571428573,
           'q': [
             null,
             null,
-            3845.8,
+            4135.3,
             null
           ],
           's': 'c',
@@ -9765,11 +9775,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '[Ultrafast]',
-          'u': 2.652235023041475,
+          'u': 2.466578571428572,
           'q': [
             null,
             null,
-            1281.9,
+            1378.4,
             null
           ],
           's': 'c',
@@ -16591,7 +16601,7 @@ window.CODINGPLAN = {
         },
         {
           'm': 'GPT-6.2-Sol',
-          't': '',
+          't': '[≤272K]',
           'u': 1.6593700000000007,
           'q': [
             9.4,
@@ -16606,6 +16616,25 @@ window.CODINGPLAN = {
             13.6,
             0.68,
             68
+          ]
+        },
+        {
+          'm': 'GPT-6.2-Sol',
+          't': '[>272K]',
+          'u': 3.148740000000001,
+          'q': [
+            4.7,
+            8.9,
+            43.2,
+            65.6
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            27.2,
+            1.36,
+            102
           ]
         },
         {
@@ -18068,7 +18097,7 @@ window.CODINGPLAN = {
         },
         {
           'm': 'GPT-6-Astra',
-          't': '',
+          't': '[≤272K]',
           'u': 11.510700000000002,
           'q': [
             9.6,
@@ -18086,8 +18115,27 @@ window.CODINGPLAN = {
           ]
         },
         {
+          'm': 'GPT-6-Astra',
+          't': '[>272K]',
+          'u': 22.171400000000002,
+          'q': [
+            4.8,
+            8.6,
+            30.7,
+            39.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            136,
+            13.6,
+            510
+          ]
+        },
+        {
           'm': 'GPT-6.1-Sol',
-          't': '',
+          't': '[≤272K]',
           'u': 1.6593700000000007,
           'q': [
             47.2,
@@ -18102,6 +18150,25 @@ window.CODINGPLAN = {
             13.6,
             0.68,
             68
+          ]
+        },
+        {
+          'm': 'GPT-6.1-Sol',
+          't': '[>272K]',
+          'u': 3.148740000000001,
+          'q': [
+            23.7,
+            44.6,
+            216,
+            328
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            27.2,
+            1.36,
+            102
           ]
         },
         {
@@ -18999,7 +19066,7 @@ window.CODINGPLAN = {
         },
         {
           'm': 'GPT-6.2-Astra',
-          't': '',
+          't': '[≤272K]',
           'u': 6.637480000000003,
           'q': [
             11.8,
@@ -19017,8 +19084,27 @@ window.CODINGPLAN = {
           ]
         },
         {
+          'm': 'GPT-6.2-Astra',
+          't': '[>272K]',
+          'u': 12.594960000000004,
+          'q': [
+            5.9,
+            11.1,
+            54,
+            82
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            108.8,
+            5.44,
+            408
+          ]
+        },
+        {
           'm': 'GPT-6.2-Sol',
-          't': '',
+          't': '[≤272K]',
           'u': 1.6593700000000007,
           'q': [
             47.2,
@@ -19033,6 +19119,25 @@ window.CODINGPLAN = {
             13.6,
             0.68,
             68
+          ]
+        },
+        {
+          'm': 'GPT-6.2-Sol',
+          't': '[>272K]',
+          'u': 3.148740000000001,
+          'q': [
+            23.7,
+            44.6,
+            216,
+            328
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            27.2,
+            1.36,
+            102
           ]
         },
         {
@@ -19242,6 +19347,44 @@ window.CODINGPLAN = {
             2.04,
             0.204,
             6.8
+          ]
+        },
+        {
+          'm': 'GPT-6.3-Astra',
+          't': '[≤272K]',
+          'u': 6.637480000000003,
+          'q': [
+            11.8,
+            22.1,
+            102.4,
+            151.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            54.4,
+            2.72,
+            272
+          ]
+        },
+        {
+          'm': 'GPT-6.3-Astra',
+          't': '[>272K]',
+          'u': 12.594960000000004,
+          'q': [
+            5.9,
+            11.1,
+            54,
+            82
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            108.8,
+            5.44,
+            408
           ]
         }
       ]
@@ -20514,7 +20657,7 @@ window.CODINGPLAN = {
         },
         {
           'm': 'GPT-6-Astra',
-          't': '',
+          't': '[≤272K]',
           'u': 11.510700000000002,
           'q': [
             19.1,
@@ -20532,8 +20675,27 @@ window.CODINGPLAN = {
           ]
         },
         {
+          'm': 'GPT-6-Astra',
+          't': '[>272K]',
+          'u': 22.171400000000002,
+          'q': [
+            9.6,
+            17.3,
+            61.3,
+            79.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            136,
+            13.6,
+            510
+          ]
+        },
+        {
           'm': 'GPT-6.1-Sol',
-          't': '',
+          't': '[≤272K]',
           'u': 1.6593700000000007,
           'q': [
             94.4,
@@ -20548,6 +20710,25 @@ window.CODINGPLAN = {
             13.6,
             0.68,
             68
+          ]
+        },
+        {
+          'm': 'GPT-6.1-Sol',
+          't': '[>272K]',
+          'u': 3.148740000000001,
+          'q': [
+            47.4,
+            89.2,
+            431.9,
+            656
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            27.2,
+            1.36,
+            102
           ]
         },
         {
@@ -21445,7 +21626,7 @@ window.CODINGPLAN = {
         },
         {
           'm': 'GPT-6.2-Astra',
-          't': '',
+          't': '[≤272K]',
           'u': 6.637480000000003,
           'q': [
             23.6,
@@ -21463,8 +21644,27 @@ window.CODINGPLAN = {
           ]
         },
         {
+          'm': 'GPT-6.2-Astra',
+          't': '[>272K]',
+          'u': 12.594960000000004,
+          'q': [
+            11.8,
+            22.3,
+            108,
+            164
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            108.8,
+            5.44,
+            408
+          ]
+        },
+        {
           'm': 'GPT-6.2-Sol',
-          't': '',
+          't': '[≤272K]',
           'u': 1.6593700000000007,
           'q': [
             94.4,
@@ -21479,6 +21679,25 @@ window.CODINGPLAN = {
             13.6,
             0.68,
             68
+          ]
+        },
+        {
+          'm': 'GPT-6.2-Sol',
+          't': '[>272K]',
+          'u': 3.148740000000001,
+          'q': [
+            47.4,
+            89.2,
+            431.9,
+            656
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            27.2,
+            1.36,
+            102
           ]
         },
         {
@@ -21688,6 +21907,44 @@ window.CODINGPLAN = {
             0.68,
             0.068,
             3.4
+          ]
+        },
+        {
+          'm': 'GPT-6.3-Astra',
+          't': '[≤272K]',
+          'u': 6.637480000000003,
+          'q': [
+            23.6,
+            44.2,
+            204.9,
+            302.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            54.4,
+            2.72,
+            272
+          ]
+        },
+        {
+          'm': 'GPT-6.3-Astra',
+          't': '[>272K]',
+          'u': 12.594960000000004,
+          'q': [
+            11.8,
+            22.3,
+            108,
+            164
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            108.8,
+            5.44,
+            408
           ]
         }
       ]
@@ -29684,7 +29941,7 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'DeepSeek-V4.1-Flash',
+          'm': 'DeepSeek-V4.1-Flash-1017',
           't': '',
           'u': 0.053203167183998146,
           'q': [
@@ -29938,7 +30195,7 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'DeepSeek-V4.1-Flash',
+          'm': 'DeepSeek-V4.1-Flash-1017',
           't': '',
           'u': 0.0472917041635539,
           'q': [
@@ -30192,7 +30449,7 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'DeepSeek-V4.1-Flash',
+          'm': 'DeepSeek-V4.1-Flash-1017',
           't': '',
           'u': 0.04256253374719851,
           'q': [
@@ -34469,25 +34726,6 @@ window.CODINGPLAN = {
           ]
         },
         {
-          'm': 'Claude Opus 4.8',
-          't': '[Fast]',
-          'u': 6.884307857142858,
-          'q': [
-            6.2,
-            11.2,
-            38.5,
-            49.3
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'Claude',
-          'p': [
-            68,
-            6.8,
-            340
-          ]
-        },
-        {
           'm': 'Claude Fable 5',
           't': '',
           'u': 6.884307857142858,
@@ -34942,6 +35180,44 @@ window.CODINGPLAN = {
             1.02,
             102
           ]
+        },
+        {
+          'm': 'GPT-6.3-Astra',
+          't': '[≤272K]',
+          'u': 4.07498742857143,
+          'q': [
+            7.5,
+            14,
+            65.1,
+            96.2
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            54.4,
+            2.72,
+            272
+          ]
+        },
+        {
+          'm': 'GPT-6.3-Astra',
+          't': '[>272K]',
+          'u': 7.771117714285715,
+          'q': [
+            3.7,
+            7,
+            34.1,
+            51.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            108.8,
+            5.44,
+            408
+          ]
         }
       ]
     },
@@ -35335,25 +35611,6 @@ window.CODINGPLAN = {
             13.6,
             0.68,
             68
-          ]
-        },
-        {
-          'm': 'Claude Opus 4.8',
-          't': '[Fast]',
-          'u': 6.178225000000002,
-          'q': [
-            17.8,
-            31.9,
-            110.1,
-            140.8
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'Claude',
-          'p': [
-            68,
-            6.8,
-            340
           ]
         },
         {
@@ -35810,6 +36067,44 @@ window.CODINGPLAN = {
             20.4,
             1.02,
             102
+          ]
+        },
+        {
+          'm': 'GPT-6.3-Astra',
+          't': '[≤272K]',
+          'u': 3.657040000000001,
+          'q': [
+            21.4,
+            40.1,
+            185.9,
+            274.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            54.4,
+            2.72,
+            272
+          ]
+        },
+        {
+          'm': 'GPT-6.3-Astra',
+          't': '[>272K]',
+          'u': 6.974080000000002,
+          'q': [
+            10.7,
+            20.1,
+            97.5,
+            148.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'ChatGPT',
+          'p': [
+            108.8,
+            5.44,
+            408
           ]
         }
       ]

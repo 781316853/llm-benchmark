@@ -2,11 +2,11 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-12',
+  'updated': '2026-12-13',
   'stats': {
-    'total': 366,
+    'total': 367,
     'knownVendor': 339,
-    'otherVendor': 27,
+    'otherVendor': 28,
     'skippedManual': 2599,
     'skippedNonModel': 5
   },
@@ -629,6 +629,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Ergo 1.0 2026 12 11',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'Ergo 1.0 2026 12 11'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Fable5',
       'vendor': '其他',
       'color': '#9298A1',
@@ -757,6 +766,8 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'GPT 6.3 Astra',
         'GPT-6.3 Astra',
+        'GPT-6.3 Astra (Max)',
+        'GPT-6.3 Astra (high)',
         'GPT-6.3 Astra（灰度）',
         'Gpt 6.3 Astra',
         'gpt-6.3-astra',
@@ -1895,10 +1906,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'LongCat-2.0',
+      'id': 'LongCat 2.0',
       'vendor': 'Meituan',
       'color': '#DFC24E',
       'aliases': [
+        'LongCat 2.0',
         'LongCat-2.0'
       ],
       'auto': true
