@@ -13,8 +13,8 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-13',
   'updated': '2026-12-13',
-  'refreshedAt': '2026-12-13 14:33',
-  'total': 344,
+  'refreshedAt': '2026-12-14 07:58',
+  'total': 346,
   'benchmarks': [
     {
       'id': 'gpqa_diamond',
@@ -542,7 +542,7 @@ window.BENCH_CATALOG = {
       'name': 'AA Progress Index v1',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 727,
+      'configs': 730,
       'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/aa_progress_index',
       'aliases': [
@@ -816,7 +816,7 @@ window.BENCH_CATALOG = {
       'name': 'Vals Index',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 31,
+      'configs': 32,
       'lastResult': '2026-12-12',
       'url': 'https://www.benchleader.com/benchmarks/vals_index'
     },
@@ -1590,7 +1590,7 @@ window.BENCH_CATALOG = {
       'name': 'Finance Agent v2.1',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 51,
+      'configs': 52,
       'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/vals_finance_agent_21'
     },
@@ -1599,7 +1599,7 @@ window.BENCH_CATALOG = {
       'name': 'Vals Finance Index',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 51,
+      'configs': 52,
       'lastResult': '2026-12-12',
       'url': 'https://www.benchleader.com/benchmarks/vals_finance_index'
     },
@@ -1608,7 +1608,7 @@ window.BENCH_CATALOG = {
       'name': 'Harvey\'s Legal Agent Benchmark v1.1',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 49,
+      'configs': 50,
       'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/vals_hlab',
       'aliases': [
@@ -1633,6 +1633,18 @@ window.BENCH_CATALOG = {
       'configs': 107,
       'lastResult': '2026-12-12',
       'url': 'https://www.benchleader.com/benchmarks/vals_legal_research',
+      'aliases': [
+        'legal research'
+      ]
+    },
+    {
+      'id': 'vals_legal_research_v2',
+      'name': 'Legal Research Bench v2',
+      'publisher': 'Vals AI',
+      'status': 'Active',
+      'configs': 43,
+      'lastResult': '2026-12-12',
+      'url': 'https://www.benchleader.com/benchmarks/vals_legal_research_v2',
       'aliases': [
         'legal research'
       ]
@@ -1692,7 +1704,7 @@ window.BENCH_CATALOG = {
       'name': 'MysteryMechanism',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 38,
+      'configs': 39,
       'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/vals_mystery_mechanism',
       'aliases': [
@@ -1816,7 +1828,7 @@ window.BENCH_CATALOG = {
       'name': 'Tax Agent Bench',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 96,
+      'configs': 97,
       'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/vals_tax_agent',
       'aliases': [
@@ -1938,7 +1950,7 @@ window.BENCH_CATALOG = {
       'name': 'Vibe Code Bench v1.1.1',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 56,
+      'configs': 57,
       'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/vals_vibe_code_111'
     },
@@ -3279,7 +3291,7 @@ window.BENCH_CATALOG = {
       'name': 'Design Arena Website',
       'publisher': 'Design Arena',
       'status': 'Active',
-      'configs': 206,
+      'configs': 207,
       'lastResult': '2026-12-13',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
@@ -3521,9 +3533,23 @@ window.BENCH_CATALOG = {
       'name': 'FrontierPhysics (AA)',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 43,
-      'lastResult': '2026-12-02',
+      'configs': 47,
+      'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/aa_frontierphysics'
+    },
+    {
+      'id': 'aa_calendarbench',
+      'name': 'AA-CalendarBench',
+      'publisher': 'Artificial Analysis',
+      'status': 'Active',
+      'configs': 45,
+      'lastResult': '2026-11-30',
+      'url': 'https://www.benchleader.com/benchmarks/aa_calendarbench',
+      'aliases': [
+        'calendar bench',
+        'calendar',
+        'scheduling'
+      ]
     },
     {
       'id': 'aa_global_mmlu_lite',

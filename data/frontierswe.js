@@ -13,7 +13,7 @@ window.FRONTIERSWE = {
   'epochUrl': 'https://epoch.ai/benchmarks/frontierswe',
   'version': 'v2',
   'updated': '2026-12-13',
-  'refreshedAt': '2026-12-13 14:33',
+  'refreshedAt': '2026-12-14 07:58',
   'stats': {
     'tasks': 34,
     'entries': 28,

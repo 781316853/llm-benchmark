@@ -12,7 +12,7 @@ window.MODELDIAL_SUBS = {
   'license': '见源站;引用请标注 ModelDial',
   'updated': '2026-12-13',
   'sourceUpdated': '2026-12-12',
-  'refreshedAt': '2026-12-13 14:33',
+  'refreshedAt': '2026-12-14 07:58',
   'usdToCnyRate': 6.8,
   'monthlyFactorWeek': 4.333,
   'cacheRatios': [

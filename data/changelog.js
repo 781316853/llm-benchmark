@@ -8,7 +8,7 @@
 // 同目录 changelog-monthly.js 由本模块派生:按月份汇总各工具的新增功能(单工具跨版本去重、同月跨工具合并)
 window.CHANGELOG = {
   'updated': '2026-12-13',
-  'refreshedAt': '2026-12-13 14:33',
+  'refreshedAt': '2026-12-14 07:58',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -20,7 +20,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-13 14:33',
+      'lastOkAt': '2026-12-14 07:58',
       'entries': [
         {
           'version': '0.177.4',
@@ -1616,7 +1616,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-13 14:33',
+      'lastOkAt': '2026-12-14 07:58',
       'entries': [
         {
           'version': '2.1.346',
@@ -4158,7 +4158,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-13 14:33',
+      'lastOkAt': '2026-12-14 07:58',
       'entries': [
         {
           'version': 'daemon-v0.6.1',
@@ -9770,7 +9770,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-13 14:33',
+      'lastOkAt': '2026-12-14 07:58',
       'entries': [
         {
           'version': '2.10.0',
@@ -11105,7 +11105,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-13 14:33',
+      'lastOkAt': '2026-12-14 07:58',
       'entries': [
         {
           'version': '0.3.0-rc.1',
@@ -11854,7 +11854,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-13 14:33',
+      'lastOkAt': '2026-12-14 07:58',
       'entries': [
         {
           'version': '0.6.9',
@@ -12461,7 +12461,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-13 14:33',
+      'lastOkAt': '2026-12-14 07:58',
       'entries': [
         {
           'version': '3.4.21',
@@ -14869,7 +14869,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-13 14:33',
+      'lastOkAt': '2026-12-14 07:58',
       'entries': [
         {
           'version': '4.2.0',
@@ -15108,7 +15108,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-13 14:33',
+      'lastOkAt': '2026-12-14 07:58',
       'entries': [
         {
           'version': '5.13.1',
