@@ -5,12 +5,12 @@
 //   tools[].items[] 与 multi[] = key(译文缓存键)/text(源文本)/date/version/url;
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
-  'updated': '2026-12-13',
-  'refreshedAt': '2026-12-14 07:58',
+  'updated': '2026-12-14',
+  'refreshedAt': '2026-12-14 22:40',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3517,
-    'afterMerge': 3489,
+    'afterToolDedupe': 3518,
+    'afterMerge': 3490,
     'needsZh': 2309,
     'translated': 2309,
     'untranslated': 0
@@ -2330,7 +2330,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 323,
+      'count': 324,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -4216,6 +4216,13 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
           'items': [
             {
+              'key': 'b5f63b8d-69',
+              'text': '自动电脑操作（Computer Use）功能可在插件页的「内置插件配置」中开启。 @CreatixChu, @Tuyixiang, @Dudu-0223, @he-yufeng',
+              'date': '2026-12-14',
+              'version': '0.3.0-rc.2',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2'
+            },
+            {
               'key': '1050cc78-63',
               'text': '新增会话状态面板，可将环境、变更请求、子智能体、侧栏对话、后台任务等领域信息聚合或明细展示。 @LegGasai, @Tuyixiang, @imccyu',
               'date': '2026-12-12',
@@ -4293,7 +4300,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4'
             }
           ],
-          'count': 11
+          'count': 12
         },
         {
           'id': 'qoder-cn',

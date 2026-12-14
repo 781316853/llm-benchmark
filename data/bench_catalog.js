@@ -1,5 +1,5 @@
-// 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2026-12-13)
-// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2026-12-13
+// 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2026-12-14)
+// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2026-12-14
 // 用途:权威基准页章节标题旁标注榜单状态(Active/Near-saturated/Saturated/Retired),
 //   按 id 对齐站内榜单;仅作提示,不参与综合分与命中数。
 // 边界:本文件不含分数。leader/leader_score 属各发布方,站内不从目录取分。
@@ -11,9 +11,9 @@ window.BENCH_CATALOG = {
   'source': 'BenchLeader 基准目录',
   'url': 'https://www.benchleader.com/zh/benchmarks',
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
-  'asOf': '2026-12-13',
-  'updated': '2026-12-13',
-  'refreshedAt': '2026-12-14 07:58',
+  'asOf': '2026-12-14',
+  'updated': '2026-12-14',
+  'refreshedAt': '2026-12-14 22:40',
   'total': 346,
   'benchmarks': [
     {
@@ -331,8 +331,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena WebDev',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 166,
-      'lastResult': '2026-12-10',
+      'configs': 168,
+      'lastResult': '2026-12-13',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_webdev',
       'aliases': [
         'arena',
@@ -542,7 +542,7 @@ window.BENCH_CATALOG = {
       'name': 'AA Progress Index v1',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 730,
+      'configs': 734,
       'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/aa_progress_index',
       'aliases': [
@@ -3292,7 +3292,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 207,
-      'lastResult': '2026-12-13',
+      'lastResult': '2026-12-14',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
         'design arena',
@@ -3307,7 +3307,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 106,
-      'lastResult': '2026-12-13',
+      'lastResult': '2026-12-14',
       'url': 'https://www.benchleader.com/benchmarks/designarena_agentic',
       'aliases': [
         'design arena',
@@ -3322,7 +3322,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 200,
-      'lastResult': '2026-12-13',
+      'lastResult': '2026-12-14',
       'url': 'https://www.benchleader.com/benchmarks/designarena_code',
       'aliases': [
         'design arena',
@@ -3399,7 +3399,7 @@ window.BENCH_CATALOG = {
       'publisher': 'RoboDojo',
       'status': 'Active',
       'configs': 3,
-      'lastResult': '2026-12-10',
+      'lastResult': '2026-12-14',
       'url': 'https://www.benchleader.com/benchmarks/robodojo_sim',
       'aliases': [
         'robodojo',
@@ -3533,7 +3533,7 @@ window.BENCH_CATALOG = {
       'name': 'FrontierPhysics (AA)',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 47,
+      'configs': 63,
       'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/aa_frontierphysics'
     },
@@ -3623,8 +3623,8 @@ window.BENCH_CATALOG = {
       'name': 'HealthBench Professional (AA)',
       'publisher': 'OpenAI',
       'status': 'Active',
-      'configs': 37,
-      'lastResult': '2026-11-18',
+      'configs': 38,
+      'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/aa_healthbench_professional'
     },
     {
@@ -3641,8 +3641,8 @@ window.BENCH_CATALOG = {
       'name': 'MKA (AA)',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 26,
-      'lastResult': '2026-11-18',
+      'configs': 27,
+      'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/aa_mka'
     },
     {

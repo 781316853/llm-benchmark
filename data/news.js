@@ -2,18 +2,95 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-13',
+  'updated': '2026-12-14',
   'retentionDays': 2,
   'types': [
     '要闻',
     '开发生态',
-    '模型发布',
-    '技术与洞察',
     '前瞻与传闻',
-    '产品应用',
     '行业动态'
   ],
   'items': [
+    {
+      'date': '2026-12-14',
+      'title': 'Google Antigravity 被指高强度写盘，反复重写后台日志',
+      'brief': '多名开发者近期曝光， Google AI 开发工具 Antigravity 2.40.0 及命令行工具 agy CLI 存在高强度写盘漏洞， Windows 、 macOS 和 Linux 均有报告。',
+      'url': 'https://discuss.ai.google.dev/t/antigravity-is-about-to-kill-my-ssd/208954',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-14',
+      'title': 'OpenAI 员工确认 GPT-6.3 Astra 三倍用量政策将长期生效',
+      'brief': 'OpenAI 员工 Tibo 在 X 平台回复用户时确认， GPT-6.3 Astra 的 3 倍 用量并非限时活动，而是该模型的长期固定规则。',
+      'url': 'https://x.com/thsottiaux/status/2131981965352116608',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-14',
+      'title': 'Google 员工称 Gemni 4 Neon 很快提供持久模式',
+      'brief': 'Google DeepMind 技术人员 Logan Kilpatrick 表示，Neon 很快也会提供持久模式。他是在回复用户 David Marcus 的帖文时作出上述表态的。此前， David Marcus 称赞 Astra 6.3 在这一模式下的表现，认为它非常出色。',
+      'url': 'https://x.com/OfficialLoganK/status/2131969954228633668',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-14',
+      'title': 'MiniMax 为 M Plan 上线 DeepSeek-V4.1-Flash',
+      'brief': 'MiniMax 宣布，为回应用户对 MiniMax M4 消耗较快的反馈并丰富选择，鉴于该公司认为 DeepSeek Flash 是目前国产最好的 Flash 模型，官方订阅“ M Plan ”全档位上线自部署的 DeepSeek-V4.1-Flash 。',
+      'url': 'https://mp.weixin.qq.com/s/fKaKM2HxsXkFTxJJfubkvw',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-14',
+      'title': 'Anthropic 明确跨对话审查，Claude 安卓新版现新检测',
+      'brief': 'Anthropic 于 12 月 10 日 生效新版消费级隐私政策，明确可使用包含 AI 模型 在内的自动化系统，跨对话与账户审查潜在风险；即便用户关闭模型训练，被安全审查标记或主动反馈的内容仍可用于改进模型。',
+      'url': 'https://www.anthropic.com/legal/privacy',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-12-14',
+      'title': 'Anthropic CEO 专访谈基因编辑进展与 AI 自加速研发风险',
+      'brief': 'Anthropic 首席执行官 Dario Amodei 在 12 月 13 日 播出的 CBS《60 Minutes》专访中称，AI 模型以自组织方式学习，人们并不清楚其内部运作机理，更像“种植植物”而非“设计桥梁”。',
+      'url': 'https://cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-12-14',
+      'title': '密码学研究者呼吁 Anthropic、OpenAI 向同行开放前沿 AI 模型',
+      'brief': '超过 75 名 密码学研究人员发表联名声明，呼吁 Anthropic 和 OpenAI 调整模型使用限制，在采取针对性防滥用措施的前提下，向密码学界提供前沿 AI 模型的使用权限。',
+      'url': 'https://cryptography-letter.ai/',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-12-14',
+      'title': '报道称美国国家安全官员与 AI 公司讨论前沿 AI 管控方案',
+      'brief': '据 Axios 报道，美国国家安全官员正与顶尖 AI 公司私下讨论加强对前沿 AI 的管控，可能将前沿研究列为机密，或加强联邦监管和安全措施。讨论中的选项还包括向企业派驻国家安全人员，以及要求企业在部署最先进模型前获得联邦批准。',
+      'url': 'https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
+    {
+      'date': '2026-12-14',
+      'title': '报道称 Anthropic 考虑收购时询问目标公司员工对 AI 安全的看法',
+      'brief': '据 The Information 报道， Anthropic 考虑收购初创公司时，会询问目标公司员工对 AI 安全 的看法。 Anthropic 还会询问他们，相比 Anthropic 的使命，金钱是否更能激励他们。',
+      'url': 'https://x.com/theinformation/status/2132113351668818239',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
+    {
+      'date': '2026-12-14',
+      'title': 'Claude 桌面应用据报出现 Merge Chat and Code 测试选项',
+      'brief': '据 TestingCatalog 报道， Claude 的 macOS 桌面应用测试界面出现“Merge Chat and Code”选项， Anthropic 可能在桌面应用中整合聊天和 Claude Code 。',
+      'url': 'https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude/',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
     {
       'date': '2026-12-13',
       'title': 'OpenAI 发布 12 篇数学手稿，涉及 abc 猜想和广义黎曼猜想',
@@ -40,14 +117,6 @@ window.NEWS = {
     },
     {
       'date': '2026-12-13',
-      'title': 'Anthropic 更新 Claude 状态页统计方式',
-      'brief': 'Anthropic 更新 Claude 状态页，改用请求成功占比计算服务可用性，取代此前根据已发布事故记录估算的方式。页面分别展示 Claude API 、 claude.ai 和 Claude Code 的可用性，公开的数据最长可追溯 12 个月 。',
-      'url': 'https://x.com/ClaudeDevs/status/2131425756920304017',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-13',
       'title': '网传 Gemini 开放中国大陆实为旧标注，仅限 Workspace 网页版',
       'brief': '近期社区与部分媒体热议“ Google 放宽中国大陆使用 Gemini 限制”，核查显示这一说法属于对旧政策的再传播，并非近期调整。',
       'url': 'https://support.google.com/gemini/answer/13575153?hl=en',
@@ -61,110 +130,6 @@ window.NEWS = {
       'url': 'https://x.com/OfficialLoganK/status/2131575212621881850',
       'source': '橘鸦AI早报',
       'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-13',
-      'title': 'OpenAI 推迟公布首款消费级硬件，2027 年亮相',
-      'brief': '据 Fortune 报道， OpenAI 与前 Apple 设计师 Jony Ive 合作开发的首款消费级硬件推迟至 2027 年 公布。该设备原计划在 2026 年 亮相，此前预计于 2027 年 发售； OpenAI 确认不再计划在 2026 年 公布这款设备。',
-      'url': 'https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-12',
-      'title': 'OpenAI 发布 GPT-6.3 Astra，支持原生音视频理解与持续推理',
-      'brief': 'OpenAI 发布旗舰模型 GPT-6.3 Astra ，重点提升编程、视觉设计与专业工作能力。在日常中等推理强度下，Astra 在代码迁移、命令行编程、科学研究、法律与金融分析等多项官方基准测试中表现领先，单任务平均成本显著低于同类竞品；在通用能力与部分前沿编程测试中略逊于部分竞品，但成本优势明显。',
-      'url': 'https://openai.com/index/introducing-gpt-6-3-astra/',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-12',
-      'title': 'OpenAI Codex 将重置订阅用户使用额度',
-      'brief': 'OpenAI Codex 负责人 Tibo 宣布， OpenAI 将为订阅用户重置一次使用额度。重置将于太平洋标准时间 12 月 11 日 20 时 （东八区时间 12 月 12 日 12 时 ）前生效。',
-      'url': 'https://x.com/thsottiaux/status/2131494304573215049',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-12',
-      'title': 'Thinking Machines 开源 Inkling 2 Mini Base',
-      'brief': 'Thinking Machines 发布并开源多模态基础模型 Inkling 2 Mini Base ，供研究者探索模型性格、对齐和后训练方法。该模型接受文本和图像输入，输出文本，总参数为 26.4B ，激活参数为 5.4B ，训练时使用的上下文窗口最高为 512K token 。',
-      'url': 'https://thinkingmachines.ai/news/inkling-2-mini-base/',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-12',
-      'title': 'MiniMax 内部模型 MIM 开启小范围内测',
-      'brief': 'MiniMax 宣布，内部模型 MiniMax Internal Model（MIM） 向受信任的机构、企业和研究人员开放小范围内测。',
-      'url': 'https://platform.minimax.cn/activity/MIM_Companies_Institutions',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-12',
-      'title': 'ACE-Music-V1-Flash 发布，代码开源、权重开放下载',
-      'brief': '音乐生成模型 ACE-Music-V1-Flash 已发布，代码已开源，模型权重可从 Hugging Face 下载。用户只需描述想要的曲风，就能在自己的电脑上生成最长 10 分钟 的歌曲，也可以填入自己写的歌词。',
-      'url': 'https://acemusic.ai/acemusic-v1-flash/',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-12',
-      'title': '商汤科技发布并开源 SenseNova-Realita',
-      'brief': '商汤科技 发布并开源实时交互数字人模型 SenseNova-Realita ，公开模型权重和代码，并提供 API。',
-      'url': 'https://nia.sensetime.com/',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-12',
-      'title': 'DeepSeek Harness 预发布版新增聊天模式',
-      'brief': 'DeepSeek Harness 在 v0.3.0-alpha.1 预发布版中新增了聊天模式。用户可以新建会话，也可以导入 DeepSeek 官网的历史对话，接着之前的话题提问。聊天模式支持思考和联网搜索，用户能查看思考过程和搜索记录。',
-      'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-12',
-      'title': 'OpenCode Go 订阅支持赠送',
-      'brief': '开源 AI 编程工具 OpenCode 支持把 OpenCode Go 订阅送给他人。',
-      'url': 'https://x.com/opencode/status/2131442151129018728',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
-    },
-    {
-      'date': '2026-12-12',
-      'title': 'Earendil 正式开放 Pi 配套服务 Radius 并推出会员',
-      'brief': '编程工具 Pi 开发商 Earendil 宣布，为开源 AI 编程 Agent 工具 Pi 打造的商业配套服务平台 Radius 结束数月内测，正式全面开放并推出月度会员。',
-      'url': 'https://docs.earendil.com/radius/latest/membership',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
-    },
-    {
-      'date': '2026-12-12',
-      'title': 'Meta 推出个人 AI 助手评测基准 PSIVal',
-      'brief': 'Meta Superintelligence Labs 推出个人 AI agent 评测基准 PSIVal ，在持续数周至数月的模拟生活场景中考察 agent 完成用户目标的能力。',
-      'url': 'https://research.meta.ai/blog/psival',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-12-12',
-      'title': 'OpenAI 设立全资子公司奥链（上海）供应链管理有限公司',
-      'brief': '据《财经》报道， OpenAI 在中国设立了首家全资子公司 奥链（上海）供应链管理有限公司 ，注册地位于 上海自贸试验区 。',
-      'url': 'https://zhidx.com/p/619606.html',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-12-12',
-      'title': 'Anthropic 联合创始人 Tom Brown 宣布向美国儿童赠送股份',
-      'brief': 'Anthropic 联合创始人 Tom Brown 宣布，他和妻子 Michelle 将把个人持有的部分 Anthropic 股份赠给近 2000 万 名美国儿童。按 Brown 的说法， 2022 年至 2026 年 出生的孩子将通过各自的 Trump Accounts 收到股份。他说，这只是夫妻俩捐赠的开始，希望更多人参与。',
-      'url': 'https://x.com/NotTomBrown/status/2131402783832056235',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
     }
   ]
 };

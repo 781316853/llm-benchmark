@@ -5,8 +5,8 @@
 // 用途:总览页「厂商新模型发布倒计时」;天数由前端按本机日期计算。
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
-  'updated': '2026-12-13',
-  'refreshedAt': '2026-12-14 07:58',
+  'updated': '2026-12-14',
+  'refreshedAt': '2026-12-14 22:40',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,10 +18,16 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 25,
-    'datedEntries': 475,
-    'latestDate': '2026-12-11'
+    'datedEntries': 476,
+    'latestDate': '2026-12-14'
   },
   'vendors': [
+    {
+      'vendor': 'DeepSeek',
+      'date': '2026-12-14',
+      'model': 'DeepSeek V4.1 Flash (1214)',
+      'src': 'ModelDial'
+    },
     {
       'vendor': 'OpenAI',
       'date': '2026-12-11',
@@ -123,12 +129,6 @@ window.RELEASES = {
       'date': '2026-10-19',
       'model': 'Mercury 3',
       'src': 'Terminal-Bench'
-    },
-    {
-      'vendor': 'DeepSeek',
-      'date': '2026-10-17',
-      'model': 'DeepSeek V4.1 Flash 1017',
-      'src': 'ModelDial'
     },
     {
       'vendor': 'NVIDIA',
