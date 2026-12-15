@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-14',
+  'updated': '2026-12-15',
   'stats': {
-    'total': 368,
-    'knownVendor': 340,
+    'total': 369,
+    'knownVendor': 341,
     'otherVendor': 28,
-    'skippedManual': 2598,
+    'skippedManual': 2599,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -502,6 +502,7 @@ window.MODEL_MAP_AUTO = {
       'color': '#6E8CFF',
       'aliases': [
         'DeepSeek V4.1 Flash (1214)',
+        'DeepSeek V4.1 Flash 1214',
         'DeepSeek V4.1 Flash 1214 (max)',
         'deepseek-v4.1-flash-1214'
       ],
@@ -3436,6 +3437,16 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'V0-1.5-Md',
         'v0-1.5-md'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Xing4.1-Preview',
+      'vendor': 'China Telecom',
+      'color': '#63A6F2',
+      'aliases': [
+        'Xing4.1-Preview',
+        'xing4.1-preview'
       ],
       'auto': true
     },

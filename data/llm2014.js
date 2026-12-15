@@ -13,8 +13,8 @@
 window.LLM2014 = {
   source: "llm2014 Agentic",
   url: "https://llm2014.github.io/llm_benchmark/#category=code_v3&dataset=code_v3%7C2026-12%7C0",
-  updated: "2026-12-14",
-  refreshedAt: "2026-12-14 22:40",
+  updated: "2026-12-15",
+  refreshedAt: "2026-12-15 16:37",
   desc: "个人私有滚动题库的长期跟踪评测,要求从零构建实际应用(MacOS/Flutter/Web/Game/Rust 等)并按通过情况评级。",
   // 官方说明文案(源站 i18n.js):grades=档位说明,projects=项目说明(字母代号 -> 项目构成)
   notes: {
@@ -2335,9 +2335,9 @@ window.LLM2014 = {
           '7/B+(12.39)',
           '7/A(13.86)',
           'Pass',
-          'Pending',
+          '6/A(6.89)',
           '9/B+(9.04)',
-          'Pending',
+          '10/B(11.66)',
           '12/C(1.49)',
           '34/C(9.9)',
           'C(1.20)'

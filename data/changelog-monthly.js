@@ -5,14 +5,14 @@
 //   tools[].items[] 与 multi[] = key(译文缓存键)/text(源文本)/date/version/url;
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
-  'updated': '2026-12-14',
-  'refreshedAt': '2026-12-14 22:40',
+  'updated': '2026-12-15',
+  'refreshedAt': '2026-12-15 16:37',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3518,
-    'afterMerge': 3490,
-    'needsZh': 2309,
-    'translated': 2309,
+    'afterToolDedupe': 3535,
+    'afterMerge': 3507,
+    'needsZh': 2322,
+    'translated': 2322,
     'untranslated': 0
   },
   'zh': {
@@ -481,6 +481,7 @@ window.CHANGELOG_MONTHLY = {
     '3c507f38-110': '新增 10 种语言的语音 STT 支持（共 20 种）——俄语、波兰语、土耳其语、荷兰语、乌克兰语、希腊语、捷克语、丹麦语、瑞典语、挪威语',
     '3c55b05c-23': '为应用增加翻译',
     '3c5f4ae8-163': '新增 fallbackModel 设置，可在主模型过载或不可用时按顺序尝试最多三个回退模型；--fallback-model 现也适用于交互式会话',
+    '3c77f138-146': '添加了允许自动模式阻止的操作的提示，当 Claude 在没有该提示的情况下停止时显示。对于终端中的命令，按 ctrl+x y 可始终允许该命令，或按 ctrl+x o 可允许该命令一次',
     '3c87b0fd-50': '通过 WebSocket 将 app-server 连接到远程 Code Mode 主机',
     '3c89a710-39': '在 v2 响应中暴露会话位置数据',
     '3c93aad9-76': '新增了对跨环境使用同名 MCP 服务器的实验性支持。（ ）',
@@ -941,6 +942,7 @@ window.CHANGELOG_MONTHLY = {
     '6a2c13d4-97': '打包的 Codex 构建可在受支持的 macOS 和 Linux 目标上发现并使用内置的修补版 zsh 助手',
     '6a3cb700-108': '为/code-review添加了文件夹级REVIEW.md支持：本地评审也会遵循已提交更改上方文件夹中的REVIEW.md文件',
     '6a5996b4-239': '新增沙箱凭据掩码选项：针对结构化环境值的 extract 和 onExtractNoMatch，支持 JWT 感知掩码的 decode: \'jwt\' 与 maskClaims，以及用于 AWS SigV4 重新签名的 awsPairs/sigv4；这些需要 network.tlsTerminate，且仅从用户、托管或 --settings 设置中生效',
+    '6a5e42c-142': '从 Bedrock、Vertex、Foundry 和其他云上的 MCP 服务器（测试版）添加了技能，但如果管理员在托管设置中将 disableDirectMcpSkills 设置为 false，则不会在 claude -p 中添加技能',
     '6a77e420-71': '在支持的Mac上为本地TUI会话中的MCP请求添加了Touch ID验证',
     '6a7bb30-31': '添加按项目覆盖 MCP 配置',
     '6a9dc2cc-50': 'AUR 构建时检查 glibc 与 musl 系统兼容性',
@@ -978,6 +980,7 @@ window.CHANGELOG_MONTHLY = {
     '6ed1e4c-69': '添加了 $.ui.render，以便模组可以绘制其他模组封装、重新设置样式或替换的组件',
     '6ed4634-55': '添加错误提示，引导用户重新通过 Copilot 认证',
     '6ef1b922-38': '在 ! 命令中启用 shell 别名展开',
+    '6f15b18a-156': '在 macOS、Linux 和 WSL 上添加了检查，即使在脚本中，也会拒绝删除您的主文件夹、整个磁盘或顶级系统文件夹；不适用于自托管 Runner 或临时配置文件夹',
     '6f18a3e0-121': '在云端和自托管 Runner 会话中添加了通知，用于提示无法获取插件市场，因为其代码仓库不是会话的代码仓库之一。',
     '6f3c04c0-143': '已添加到OpenTelemetry： canonical_model ，它在每个提供商上以相同的方式命名模型、每个请求的成本和上下文窗口大小，以及一个用于未加载插件的事件。',
     '6f5bb088-105': '[VSCode] 修复了“了解 Claude Code”清单中要求处于“自动”模式的用户自动切换到“编辑”模式的问题，并重命名了该步骤',
@@ -991,6 +994,7 @@ window.CHANGELOG_MONTHLY = {
     '70624d30-93': '新增 claude remote-control 子命令，面向外部构建，使所有用户都能使用本地环境服务',
     '706cb2a0-38': '为 @ 附件功能添加冒烟测试',
     '7080aa60-138': '新增 --safe-mode 标志（及 CLAUDE_CODE_SAFE_MODE），以禁用所有自定义项（CLAUDE.md、插件、技能、hooks、MCP 服务器）启动 Claude Code 用于问题排查',
+    '708dcfdc-162': '通过设备管理添加公司登录：在托管设置中设置 inferenceIdpOidc 和 ANTHROPIC_BASE_URL，用户通过您的身份提供商登录，无需 apiKeyHelper 脚本',
     '70b6aa30-107': '刷新生成的协议模型和通知，并保留在启动响应之前到达的完成事件',
     '70c2ea58-60': '为 Vertex AI 新增 GOOGLE_VERTEX_LOCATION 环境变量支持',
     '70e72dc2-46': '提供商配置新增 setCacheKey 选项',
@@ -1004,6 +1008,7 @@ window.CHANGELOG_MONTHLY = {
     '7207f3c4-70': '[VSCode] 改进了模式菜单中“手动”、“自动编辑”和“自动”的描述',
     '7240c17c-20': '新增提示槽位功能',
     '72769cac-42': '为自动补全添加鼠标悬停与点击支持',
+    '727e3d24-124': '在企业版管理控制台登录信息过期前 7 天添加了警告：在启动时、在 claude -p 的 stderr 中，以及在 claude auth status 中以日期的形式显示。',
     '72867374-80': '添加了 /rc 和 /remote，用于管理本地遥控器，并从 TUI 显示设备配对码。（ ）',
     '72897498-35': '在 macOS 上添加重启与重新加载菜单项',
     '72e905b8-149': '在Bedrock、Vertex和Foundry上添加了监视器工具和插件监视器，以及禁用遥测或非必要流量时；长前景睡眠现在也被阻止',
@@ -1028,6 +1033,7 @@ window.CHANGELOG_MONTHLY = {
     '75a469e8-56': '为模组添加了$.fs.remove、$.fs.rename、$.fs.copy和$.fs.write上的字节写入',
     '75a4b484-54': '为 ACP tool_call_update 事件添加 kind、title 和 rawInput 字段',
     '75bfdc4-43': '新增 Alibaba 提供商支持并带缓存支持',
+    '75f3017c-103': '添加了/eval-builder （付费版Claude套餐的测试版），用于测试您过去的拉取请求中的/code-review ，并查看REVIEW.md的更改是否有帮助',
     '75f900fc-133': '添加了/claude-api managed-agents-secure ，将Managed Agents代理的设置与Anthropic发布的安全指南进行比较，无需更改任何内容',
     '761394b0-23': '添加 Prisma 语言服务器',
     '7664e268-74': '为技能增加 ${CLAUDE_SESSION_ID} 字符串替换，用于获取当前会话 ID',
@@ -1045,6 +1051,7 @@ window.CHANGELOG_MONTHLY = {
     '779829e4-62': '新增 /usage 视图，可查看按日、按周和累计的账户 token 活动',
     '77b21fd4-26': '新增 VS Code Insiders 支持',
     '77c32e5a-118': '为 PostToolUse 新增 hook continueOnBlock 配置项——设为 true 可将 hook 的拒绝原因反馈给 Claude 并继续该轮次',
+    '77c49f38-151': '在分支、VS Code 和 Claude Desktop 的子 Agent中，以及 Bedrock、Vertex 和 Foundry 上的两个应用中添加了 MCP 任务（长时间运行的工具调用）；设置 CLAUDE_CODE_DISABLE_MCP_TASKS=1 可将其关闭',
     '77c9c004-87': '在 bun 缺陷修复前临时使用 strip-ansi 包修复 TUI 输出中的 ANSI 字符显示',
     '77d46972-65': '通过/daemon更新本地后台服务器，或使用--no-daemon绕过它',
     '77dd99ac-17': '新增 Flexoki 主题',
@@ -1089,6 +1096,7 @@ window.CHANGELOG_MONTHLY = {
     '7d6509d0-125': '在 --ax-screen-reader 模式下，为按词和按行删除（Option+Delete、Ctrl+W、Cmd+Backspace、Ctrl+U、Ctrl+K）新增已删除文本的屏幕阅读器播报',
     '7ddb31a8-89': '[VSCode] 修复了新外观中忽略用户settings.json中chat.editor.fontSize值为12和14的问题',
     '7de13a63-46': '对话框打开时阻止快捷键执行',
+    '7de91abc-125': '为使用API密钥或控制台账户登录的用户添加了/desktop和claude --desktop；/desktop会在复制您的会话到Claude Desktop之前征求您的同意。',
     '7df35168-82': '新增仅限 Windows 的保护，使 window.getComputedStyle 回退到 document.documentElement',
     '7dffe7e0-33': 'SSE 事件不再使用 Tauri HTTP',
     '7e087aef-88': '[VSCode] 修复了代理的转录文本问题，该问题导致在自动模式下，子 Agent的报告周围显示了本应显示给 Claude 的文本。',
@@ -1341,6 +1349,7 @@ window.CHANGELOG_MONTHLY = {
     '95058944-91': '当 TUI 通过远程传输连接时，/status 显示远程连接详情和服务器版本',
     '9513a478-187': '11 个新主题和对比度校准：桌面版新增了 Modus、Alabaster、VS Code、Cyberdream、Poimandres、Oxocarbon、Sakura、Espresso、Witch Hazel、E-Ink 和 Dune，并对所有 35 个现有非默认主题进行了 WCAG 2.2 对比度校准',
     '951c441c-40': '新增支持推理的 Mistral Medium 3.5',
+    '9547b21d-108': '添加了警告：在移除插件市场或运行 claude 插件修剪时，无法删除插件的已保存选项或密钥',
     '954a7a3c-31': '将 Gemini 3 Flash 添加到快速模型列表',
     '9573bf02-31': '新会话使用代理的模型和变体',
     '958d4684-123': '新增 CLAUDE_CLIENT_PRESENCE_FILE 环境变量：指向一个标记文件即可在你在电脑前时屏蔽移动端推送通知',
@@ -1697,6 +1706,7 @@ window.CHANGELOG_MONTHLY = {
     'bb14b720-145': '在提示框底部增加 PR 审查状态指示器，以彩色圆点加可点击链接显示当前分支的 PR 状态（已批准、需要修改、待处理或草稿）',
     'bb1f1fbc-48': '通过 ACP 暴露会话模型和模式配置选项',
     'bb673a7a-117': '在Claude应用程序网关的上游、另一个AWS帐户中的角色以及每个开发人员的AWS成本归因中添加了assume_role',
+    'bba66bf8-123': '在无法访问收集器时，为通过HTTP进行的OpenTelemetry导出添加了重试功能，并支持IPv6地址和端点中的user:password@。',
     'bbe3af9c-28': '在区域前缀模型中添加 nova-2',
     'bbf158e8-36': '为桌面应用添加提供方图标',
     'bc165af8-40': '为桌面应用添加统一 diff 开关',
@@ -1942,6 +1952,7 @@ window.CHANGELOG_MONTHLY = {
     'd5afb27f-81': '新增 CLAUDE_CODE_DISABLE_1M_CONTEXT 环境变量，用于禁用 1M 上下文窗口支持',
     'd5cac6b0-112': 'app-server 集成现在可读取账户 token 用量，Codex 身份验证在 CLI 和 app-server 流程中支持 v2 个人访问令牌',
     'd5e65e72-57': '添加 fork 斜杠命令，在 TUI 中通过键盘便捷分叉会话',
+    'd5edba94-127': '在对话继续进行之前，如果对话所使用的账户或组织与开始时不同，则在 VS Code 和后台会话中添加提示（正在推出）',
     'd612f0a0-128': '[VSCode] 修复了新外观中的使用额度横幅在额度重置后仍显示已达到额度的问题，并在使用额度开启时在其警告中添加了备注。',
     'd683ea88-100': '代码模式的工具声明现在包含 MCP outputSchema 细节，使结构化工具结果的类型更精确',
     'd6a9170-84': 'Vim模式支持草稿中的/和?搜索，突出显示匹配项，并使用n和N重复导航',
@@ -2167,6 +2178,7 @@ window.CHANGELOG_MONTHLY = {
     'ed5651c9-46': '让 JDTLS 在 Windows 上使用正确的配置目录',
     'ed596f8-38': '为 Trinity 模型增加专用系统提示',
     'ed784d7c-82': '在对话记录、拒绝提示和 /permissions 最近拒绝列表中新增了自动模式拒绝原因',
+    'ed8aee18-67': '在 Claude 的 Artifact 工具中添加了搜索功能，以便其能够按标题查找您的 Artifact。',
     'ed9b4840-40': '在桌面端为侧边栏切换按钮添加 8px 左边距',
     'edad25c7-88': '新增外部代理会话导入，包括后台导入和导入会话的标题处理',
     'edd2ddd4-161': '在Claude应用程序网关上游添加了assume_role ：网关调用Bedrock作为通过STS承担的IAM角色，如果需要，在另一个AWS帐户中，可选每个开发人员一个会话',
@@ -2219,6 +2231,7 @@ window.CHANGELOG_MONTHLY = {
     'f38818d0-36': '为 GitHub Action 新增可选提示输入',
     'f39665d0-66': '新增 /thinking 斜杠命令，用于在 OpenTUI 中切换思考区块可见性',
     'f3af25a0-55': '编辑含摘要内容的提示词时恢复完整文本',
+    'f3e3cda0-88': '为/logout和Claude身份验证注销添加了警告，其中列出了无法撤销的MCP服务器登录',
     'f3ec42a9-90': '新增保存到磁盘的工具结果 1 GB 上限；会话内预览会提示已保存文件被截断',
     'f3f9d392-154': '[Claude 标签] 修复了未加标签的频道线程回复有时在自托管 Runner 失败后会话重启时无法送达 Claude 的问题；现在，这些回复将送达下一个 Runner。',
     'f3fb38c8-62': '为 Venice 增加 temperature、topP、topK 和 smallOption 参数支持',
@@ -2330,7 +2343,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 324,
+      'count': 341,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -2519,6 +2532,97 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
+            {
+              'key': '3c77f138-146',
+              'text': 'Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow it once',
+              'date': '2026-12-14',
+              'version': '2.1.347',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.347'
+            },
+            {
+              'key': '6a5e42c-142',
+              'text': 'Added skills from MCP servers (beta) on Bedrock, Vertex, Foundry and other clouds, though not in claude -p, if an admin sets disableDirectMcpSkills to false in managed settings',
+              'date': '2026-12-14',
+              'version': '2.1.347',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.347'
+            },
+            {
+              'key': '6f15b18a-156',
+              'text': 'Added a check on macOS, Linux and WSL that refuses to rm your home folder, the whole disk or a top-level system folder, even in a script; not on self-hosted runners or with a temporary config folder',
+              'date': '2026-12-14',
+              'version': '2.1.347',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.347'
+            },
+            {
+              'key': '708dcfdc-162',
+              'text': 'Added company sign-in through device management: set inferenceIdpOidc and ANTHROPIC_BASE_URL in managed settings, and people sign in through your identity provider with no apiKeyHelper script',
+              'date': '2026-12-14',
+              'version': '2.1.347',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.347'
+            },
+            {
+              'key': '727e3d24-124',
+              'text': 'Added a warning in the last 7 days before an Enterprise Admin Console sign-in expires: at startup, on stderr in claude -p, and as a date in claude auth status',
+              'date': '2026-12-14',
+              'version': '2.1.347',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.347'
+            },
+            {
+              'key': '75f3017c-103',
+              'text': 'Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps',
+              'date': '2026-12-14',
+              'version': '2.1.347',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.347'
+            },
+            {
+              'key': '77c49f38-151',
+              'text': 'Added MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry; CLAUDE_CODE_DISABLE_MCP_TASKS=1 turns them off',
+              'date': '2026-12-14',
+              'version': '2.1.347',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.347'
+            },
+            {
+              'key': '7de91abc-125',
+              'text': 'Added /desktop and claude --desktop for people signed in with an API key or a Console account; /desktop asks before it copies your session to Claude Desktop',
+              'date': '2026-12-14',
+              'version': '2.1.347',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.347'
+            },
+            {
+              'key': '9547b21d-108',
+              'text': 'Added a warning when removing a plugin marketplace or running claude plugin prune can\'t delete a plugin\'s saved options or secrets',
+              'date': '2026-12-14',
+              'version': '2.1.347',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.347'
+            },
+            {
+              'key': 'bba66bf8-123',
+              'text': 'Added retries to OpenTelemetry exports over HTTP when the collector can\'t be reached, and support for IPv6 addresses and user:password@ in endpoints',
+              'date': '2026-12-14',
+              'version': '2.1.347',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.347'
+            },
+            {
+              'key': 'd5edba94-127',
+              'text': 'Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)',
+              'date': '2026-12-14',
+              'version': '2.1.347',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.347'
+            },
+            {
+              'key': 'ed8aee18-67',
+              'text': 'Added search to Claude\'s Artifact tool, so that it can find your artifacts by title',
+              'date': '2026-12-14',
+              'version': '2.1.347',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.347'
+            },
+            {
+              'key': 'f3e3cda0-88',
+              'text': 'Added a warning to /logout and claude auth logout that names the MCP server logins that could not be revoked',
+              'date': '2026-12-14',
+              'version': '2.1.347',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.347'
+            },
             {
               'key': '162c4750-113',
               'text': 'Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project',
@@ -4032,7 +4136,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
             }
           ],
-          'count': 216
+          'count': 229
         },
         {
           'id': 'opencode',
@@ -4418,6 +4522,34 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
             {
+              'key': '1b6a70e0-20',
+              'text': '可关闭工作流的自动继续，设置在重启后仍保留',
+              'date': '2026-12-15',
+              'version': '4.2.1',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '4bc34534-18',
+              'text': '工作流因用量上限暂停时会显示提醒卡片',
+              'date': '2026-12-15',
+              'version': '4.2.1',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '79d376a-21',
+              'text': '会话操作支持撤销与重做，误归档、置顶可一键撤回',
+              'date': '2026-12-15',
+              'version': '4.2.1',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'bb48ea0-18',
+              'text': '已有资源包时额度提示不再显示购买入口',
+              'date': '2026-12-15',
+              'version': '4.2.1',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
               'key': '7d36e644-28',
               'text': '新增 Google 官方接口支持和 Gemini 4 模型参数配置',
               'date': '2026-12-08',
@@ -4579,7 +4711,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://zcode.z.ai/changelog'
             }
           ],
-          'count': 23
+          'count': 27
         },
         {
           'id': 'workbuddy',

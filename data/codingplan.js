@@ -1,4 +1,4 @@
-// 数据源:套餐与月价 codingplan.fyi(开源 MIT);额度补充 realapipricing.com(开源 MIT,https://github.com/Fei2411/real-api-pricing),更新于 2026-12-14
+// 数据源:套餐与月价 codingplan.fyi(开源 MIT);额度补充 realapipricing.com(开源 MIT,https://github.com/Fei2411/real-api-pricing),更新于 2026-12-15
 // 来源:https://www.codingplan.fyi/plans.json(内嵌 planModels)、config.json、models.json、platforms.json;补充:https://realapipricing.com/data/points.json
 // 字段说明:groups[]=精选模型分组比价行(旧视图);plans[]=全部在售/受限套餐目录
 //   (slug/name/platform/status/billing/origin/fee/currency/feeCny/models[]);
@@ -12,9 +12,9 @@ window.CODINGPLAN = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'supplementUrl': 'https://realapipricing.com/data/points.json',
-  'updated': '2026-12-14',
+  'updated': '2026-12-15',
   'siteUpdated': '2026.12.13',
-  'refreshedAt': '2026-12-14 22:40',
+  'refreshedAt': '2026-12-15 16:37',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
@@ -1478,6 +1478,36 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
+          'platform': 'Kimi',
+          'model': 'Kimi-K2.8-Preview',
+          'plan': 'Pro',
+          'qualifier': '',
+          'price': '¥199 / 月',
+          'unit': '¥26.6122 / 亿',
+          'usage': '7.48亿',
+          'featured': true
+        },
+        {
+          'platform': 'Kimi',
+          'model': 'Kimi-K2.8-Preview',
+          'plan': 'Max',
+          'qualifier': '',
+          'price': '¥699 / 月',
+          'unit': '¥29.2116 / 亿',
+          'usage': '23.9亿',
+          'featured': true
+        },
+        {
+          'platform': 'Kimi',
+          'model': 'Kimi-K2.8-Preview',
+          'plan': 'Ultra',
+          'qualifier': '',
+          'price': '¥1,399 / 月',
+          'unit': '¥29.2325 / 亿',
+          'usage': '47.9亿',
+          'featured': true
+        },
+        {
           'platform': '天翼云 · 积分制',
           'model': 'DeepSeek-V4-Flash-0731',
           'plan': '100000积分',
@@ -1548,16 +1578,6 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
-          'platform': 'Kimi',
-          'model': 'Kimi-K2.8-Preview',
-          'plan': 'Pro',
-          'qualifier': '',
-          'price': '¥199 / 月',
-          'unit': '¥40.118 / 亿',
-          'usage': '4.96亿',
-          'featured': true
-        },
-        {
           'platform': '天翼云 · 积分制',
           'model': 'DeepSeek-V4-Flash-0731',
           'plan': '10000积分',
@@ -1626,26 +1646,6 @@ window.CODINGPLAN = {
           'unit': '¥43.7719 / 亿',
           'usage': '11.4亿',
           'featured': false
-        },
-        {
-          'platform': 'Kimi',
-          'model': 'Kimi-K2.8-Preview',
-          'plan': 'Max',
-          'qualifier': '',
-          'price': '¥699 / 月',
-          'unit': '¥44.0365 / 亿',
-          'usage': '15.9亿',
-          'featured': true
-        },
-        {
-          'platform': 'Kimi',
-          'model': 'Kimi-K2.8-Preview',
-          'plan': 'Ultra',
-          'qualifier': '',
-          'price': '¥1,399 / 月',
-          'unit': '¥44.068 / 亿',
-          'usage': '31.7亿',
-          'featured': true
         },
         {
           'platform': '天翼云 · 积分制',
@@ -1856,6 +1856,16 @@ window.CODINGPLAN = {
           'unit': '¥65.6579 / 亿',
           'usage': '7.6亿',
           'featured': false
+        },
+        {
+          'platform': 'Kimi',
+          'model': 'Kimi-K2.8-Preview',
+          'plan': 'Plus',
+          'qualifier': '',
+          'price': '¥99 / 月',
+          'unit': '¥66.1962 / 亿',
+          'usage': '1.5亿',
+          'featured': true
         },
         {
           'platform': '字节·方舟 Coding Plan',
@@ -2128,16 +2138,6 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
-          'platform': 'Kimi',
-          'model': 'Kimi-K2.8-Preview',
-          'plan': 'Plus',
-          'qualifier': '',
-          'price': '¥99 / 月',
-          'unit': '¥99.7909 / 亿',
-          'usage': '0.992亿',
-          'featured': true
-        },
-        {
           'platform': 'WorkBuddy / CodeBuddy',
           'model': 'Kimi-K2.8-Preview',
           'plan': '标准版',
@@ -2248,11 +2248,21 @@ window.CODINGPLAN = {
         {
           'platform': 'Codex',
           'model': 'GPT-6.1-Sol',
+          'plan': 'Pro $500',
+          'qualifier': '',
+          'price': '¥3,400 / 月',
+          'unit': '¥7.1116 / 亿',
+          'usage': '478.1亿',
+          'featured': true
+        },
+        {
+          'platform': 'Codex',
+          'model': 'GPT-6.1-Sol',
           'plan': 'Pro $100',
           'qualifier': '',
           'price': '¥680 / 月',
-          'unit': '¥6.7831 / 亿',
-          'usage': '100.2亿',
+          'unit': '¥7.1116 / 亿',
+          'usage': '95.6亿',
           'featured': true
         },
         {
@@ -2261,18 +2271,8 @@ window.CODINGPLAN = {
           'plan': 'Pro $200',
           'qualifier': '',
           'price': '¥1,360 / 月',
-          'unit': '¥6.7831 / 亿',
-          'usage': '200.5亿',
-          'featured': true
-        },
-        {
-          'platform': 'Codex',
-          'model': 'GPT-6.1-Sol',
-          'plan': 'Pro $500',
-          'qualifier': '',
-          'price': '¥3,400 / 月',
-          'unit': '¥6.7831 / 亿',
-          'usage': '501.2亿',
+          'unit': '¥7.1116 / 亿',
+          'usage': '191.2亿',
           'featured': true
         },
         {
@@ -2321,28 +2321,8 @@ window.CODINGPLAN = {
           'plan': 'Plus',
           'qualifier': '',
           'price': '¥136 / 月',
-          'unit': '¥13.5662 / 亿',
-          'usage': '10亿',
-          'featured': true
-        },
-        {
-          'platform': 'Codex',
-          'model': 'GPT-6.1-Sol',
-          'plan': 'Pro $100',
-          'qualifier': '[Fast]',
-          'price': '¥680 / 月',
-          'unit': '¥16.9577 / 亿',
-          'usage': '40.1亿',
-          'featured': true
-        },
-        {
-          'platform': 'Codex',
-          'model': 'GPT-6.1-Sol',
-          'plan': 'Pro $200',
-          'qualifier': '[Fast]',
-          'price': '¥1,360 / 月',
-          'unit': '¥16.9577 / 亿',
-          'usage': '80.2亿',
+          'unit': '¥14.2232 / 亿',
+          'usage': '9.56亿',
           'featured': true
         },
         {
@@ -2351,8 +2331,28 @@ window.CODINGPLAN = {
           'plan': 'Pro $500',
           'qualifier': '[Fast]',
           'price': '¥3,400 / 月',
-          'unit': '¥16.9577 / 亿',
-          'usage': '200.5亿',
+          'unit': '¥17.779 / 亿',
+          'usage': '191.2亿',
+          'featured': true
+        },
+        {
+          'platform': 'Codex',
+          'model': 'GPT-6.1-Sol',
+          'plan': 'Pro $100',
+          'qualifier': '[Fast]',
+          'price': '¥680 / 月',
+          'unit': '¥17.779 / 亿',
+          'usage': '38.2亿',
+          'featured': true
+        },
+        {
+          'platform': 'Codex',
+          'model': 'GPT-6.1-Sol',
+          'plan': 'Pro $200',
+          'qualifier': '[Fast]',
+          'price': '¥1,360 / 月',
+          'unit': '¥17.779 / 亿',
+          'usage': '76.5亿',
           'featured': true
         },
         {
@@ -2363,6 +2363,16 @@ window.CODINGPLAN = {
           'price': '¥1,078 / 月',
           'unit': '¥19.9257 / 亿',
           'usage': '54.1亿',
+          'featured': true
+        },
+        {
+          'platform': 'Kimi',
+          'model': 'Kimi-K3',
+          'plan': 'Pro',
+          'qualifier': '[≤256K]',
+          'price': '¥199 / 月',
+          'unit': '¥20.171 / 亿',
+          'usage': '9.87亿',
           'featured': true
         },
         {
@@ -2383,6 +2393,26 @@ window.CODINGPLAN = {
           'price': '¥199 / 月',
           'unit': '¥22.1111 / 亿',
           'usage': '9亿',
+          'featured': true
+        },
+        {
+          'platform': 'Kimi',
+          'model': 'Kimi-K3',
+          'plan': 'Max',
+          'qualifier': '[≤256K]',
+          'price': '¥699 / 月',
+          'unit': '¥22.1413 / 亿',
+          'usage': '31.6亿',
+          'featured': true
+        },
+        {
+          'platform': 'Kimi',
+          'model': 'Kimi-K3',
+          'plan': 'Ultra',
+          'qualifier': '[≤256K]',
+          'price': '¥1,399 / 月',
+          'unit': '¥22.1571 / 亿',
+          'usage': '63.1亿',
           'featured': true
         },
         {
@@ -2491,8 +2521,8 @@ window.CODINGPLAN = {
           'plan': 'Plus',
           'qualifier': '[Fast]',
           'price': '¥136 / 月',
-          'unit': '¥33.9155 / 亿',
-          'usage': '4.01亿',
+          'unit': '¥35.5579 / 亿',
+          'usage': '3.82亿',
           'featured': true
         },
         {
@@ -2513,6 +2543,16 @@ window.CODINGPLAN = {
           'price': '¥1,078 / 月',
           'unit': '¥39.8514 / 亿',
           'usage': '27.1亿',
+          'featured': true
+        },
+        {
+          'platform': 'Kimi',
+          'model': 'Kimi-K3',
+          'plan': 'Pro',
+          'qualifier': '',
+          'price': '¥199 / 月',
+          'unit': '¥40.3421 / 亿',
+          'usage': '4.93亿',
           'featured': true
         },
         {
@@ -2596,6 +2636,26 @@ window.CODINGPLAN = {
           'featured': true
         },
         {
+          'platform': 'Kimi',
+          'model': 'Kimi-K3',
+          'plan': 'Max',
+          'qualifier': '',
+          'price': '¥699 / 月',
+          'unit': '¥44.2825 / 亿',
+          'usage': '15.8亿',
+          'featured': true
+        },
+        {
+          'platform': 'Kimi',
+          'model': 'Kimi-K3',
+          'plan': 'Ultra',
+          'qualifier': '',
+          'price': '¥1,399 / 月',
+          'unit': '¥44.3142 / 亿',
+          'usage': '31.6亿',
+          'featured': true
+        },
+        {
           'platform': '智谱AI',
           'model': 'GLM-5.3',
           'plan': '新Pro',
@@ -2626,13 +2686,23 @@ window.CODINGPLAN = {
           'featured': true
         },
         {
+          'platform': 'Kimi',
+          'model': 'Kimi-K3',
+          'plan': 'Plus',
+          'qualifier': '[≤256K]',
+          'price': '¥99 / 月',
+          'unit': '¥50.1742 / 亿',
+          'usage': '1.97亿',
+          'featured': true
+        },
+        {
           'platform': 'Codex',
           'model': 'GPT-6.1-Sol',
           'plan': 'Pro $500',
           'qualifier': '[Ultrafast]',
           'price': '¥3,400 / 月',
-          'unit': '¥54.2647 / 亿',
-          'usage': '62.7亿',
+          'unit': '¥56.8927 / 亿',
+          'usage': '59.8亿',
           'featured': true
         },
         {
@@ -2656,16 +2726,6 @@ window.CODINGPLAN = {
           'featured': true
         },
         {
-          'platform': 'Kimi',
-          'model': 'Kimi-K3',
-          'plan': 'Pro',
-          'qualifier': '[≤256K]',
-          'price': '¥199 / 月',
-          'unit': '¥61.302 / 亿',
-          'usage': '3.25亿',
-          'featured': true
-        },
-        {
           'platform': '智谱国际版',
           'model': 'GLM-5.3',
           'plan': '新Lite',
@@ -2674,26 +2734,6 @@ window.CODINGPLAN = {
           'unit': '¥63.3481 / 亿',
           'usage': '1.93亿',
           'featured': false
-        },
-        {
-          'platform': 'Kimi',
-          'model': 'Kimi-K3',
-          'plan': 'Max',
-          'qualifier': '[≤256K]',
-          'price': '¥699 / 月',
-          'unit': '¥67.2897 / 亿',
-          'usage': '10.4亿',
-          'featured': true
-        },
-        {
-          'platform': 'Kimi',
-          'model': 'Kimi-K3',
-          'plan': 'Ultra',
-          'qualifier': '[≤256K]',
-          'price': '¥1,399 / 月',
-          'unit': '¥67.3379 / 亿',
-          'usage': '20.8亿',
-          'featured': true
         },
         {
           'platform': '字节·方舟 Coding Plan',
@@ -2906,6 +2946,16 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
+          'platform': 'Kimi',
+          'model': 'Kimi-K3',
+          'plan': 'Plus',
+          'qualifier': '',
+          'price': '¥99 / 月',
+          'unit': '¥100.3484 / 亿',
+          'usage': '0.987亿',
+          'featured': true
+        },
+        {
           'platform': 'WorkBuddy / CodeBuddy',
           'model': 'GLM-5.3',
           'plan': '标准版',
@@ -3026,16 +3076,6 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
-          'platform': 'Kimi',
-          'model': 'Kimi-K3',
-          'plan': 'Pro',
-          'qualifier': '',
-          'price': '¥199 / 月',
-          'unit': '¥122.604 / 亿',
-          'usage': '1.62亿',
-          'featured': true
-        },
-        {
           'platform': '超算 · Token Plan',
           'model': 'GLM-5.3',
           'plan': '旗舰版',
@@ -3066,26 +3106,6 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
-          'platform': 'Kimi',
-          'model': 'Kimi-K3',
-          'plan': 'Max',
-          'qualifier': '',
-          'price': '¥699 / 月',
-          'unit': '¥134.5795 / 亿',
-          'usage': '5.19亿',
-          'featured': true
-        },
-        {
-          'platform': 'Kimi',
-          'model': 'Kimi-K3',
-          'plan': 'Ultra',
-          'qualifier': '',
-          'price': '¥1,399 / 月',
-          'unit': '¥134.6758 / 亿',
-          'usage': '10.4亿',
-          'featured': true
-        },
-        {
           'platform': '超算 · Token Plan',
           'model': 'GLM-5.3',
           'plan': '标准版',
@@ -3104,16 +3124,6 @@ window.CODINGPLAN = {
           'unit': '¥138.6855 / 亿',
           'usage': '5.05亿',
           'featured': false
-        },
-        {
-          'platform': 'Kimi',
-          'model': 'Kimi-K3',
-          'plan': 'Plus',
-          'qualifier': '[≤256K]',
-          'price': '¥99 / 月',
-          'unit': '¥152.4849 / 亿',
-          'usage': '0.649亿',
-          'featured': true
         },
         {
           'platform': 'Command Code',
@@ -3524,16 +3534,6 @@ window.CODINGPLAN = {
           'unit': '¥270.84 / 亿',
           'usage': '—',
           'featured': false
-        },
-        {
-          'platform': 'Kimi',
-          'model': 'Kimi-K3',
-          'plan': 'Plus',
-          'qualifier': '',
-          'price': '¥99 / 月',
-          'unit': '¥304.9698 / 亿',
-          'usage': '0.325亿',
-          'featured': true
         },
         {
           'platform': 'Command Code',
@@ -5722,12 +5722,12 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3.1-Pro',
           't': '[≤256K]',
-          'u': 2.5922436177516412,
+          'u': 1.0566200715840006,
           'q': [
-            3.3,
-            6.3,
-            38.2,
-            69.5
+            8.3,
+            16,
+            93.7,
+            164.8
           ],
           's': 'c',
           'w': null,
@@ -5737,12 +5737,12 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K2.8-Preview',
           't': '',
-          'u': 0.99790923191138,
+          'u': 0.6619615200000004,
           'q': [
-            9.2,
-            17.6,
-            99.2,
-            168.7
+            14.3,
+            27.2,
+            149.6,
+            248.8
           ],
           's': 'c',
           'w': null,
@@ -5772,11 +5772,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3',
           't': '[≤256K]',
-          'u': 1.52484918691273,
+          'u': 0.5017421376000003,
           'q': [
             null,
             null,
-            64.9,
+            197.3,
             null
           ],
           's': 'c',
@@ -5821,11 +5821,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3.1-Pro',
           't': '',
-          'u': 1.0421343028940941,
+          'u': 0.4247826146368002,
           'q': [
             null,
             null,
-            191,
+            468.5,
             null
           ],
           's': 'c',
@@ -5836,11 +5836,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3.1-Pro',
           't': '[高速]',
-          'u': 2.0842686057881883,
+          'u': 0.8495652292736005,
           'q': [
             null,
             null,
-            95.5,
+            234.2,
             null
           ],
           's': 'c',
@@ -5851,12 +5851,12 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K2.8-Preview',
           't': '',
-          'u': 0.40117967101083757,
+          'u': 0.26612190400000013,
           'q': [
-            46,
-            88,
-            496,
-            843.5
+            71.4,
+            136.2,
+            747.8,
+            1244.2
           ],
           's': 'c',
           'w': null,
@@ -5886,11 +5886,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3',
           't': '[≤256K]',
-          'u': 0.6130201781729965,
+          'u': 0.20171047552000013,
           'q': [
             null,
             null,
-            324.6,
+            986.6,
             null
           ],
           's': 'c',
@@ -5901,11 +5901,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K2.7-Code-HighSpeed',
           't': '',
-          'u': 2.4070780260650255,
+          'u': 0.7983657120000005,
           'q': [
             null,
             null,
-            82.7,
+            249.3,
             null
           ],
           's': 'c',
@@ -5950,11 +5950,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3.1-Pro',
           't': '',
-          'u': 1.1439256873790387,
+          'u': 0.46627363007400024,
           'q': [
             null,
             null,
-            611.1,
+            1499.1,
             null
           ],
           's': 'c',
@@ -5965,11 +5965,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3.1-Pro',
           't': '[高速]',
-          'u': 2.2878513747580773,
+          'u': 0.9325472601480005,
           'q': [
             null,
             null,
-            305.5,
+            749.6,
             null
           ],
           's': 'c',
@@ -5980,12 +5980,12 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K2.8-Preview',
           't': '',
-          'u': 0.4403652481730143,
+          'u': 0.29211559500000017,
           'q': [
-            147.2,
-            281.7,
-            1587.3,
-            2699.1
+            228.4,
+            436,
+            2392.9,
+            3981.5
           ],
           's': 'c',
           'w': null,
@@ -6015,11 +6015,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3',
           't': '[≤256K]',
-          'u': 0.6728974631641403,
+          'u': 0.22141272360000014,
           'q': [
             null,
             null,
-            1038.8,
+            3157,
             null
           ],
           's': 'c',
@@ -6030,11 +6030,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K2.7-Code-HighSpeed',
           't': '',
-          'u': 2.642191489038086,
+          'u': 0.8763467850000005,
           'q': [
             null,
             null,
-            264.6,
+            797.6,
             null
           ],
           's': 'c',
@@ -6079,11 +6079,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3.1-Pro',
           't': '',
-          'u': 1.1447439460967634,
+          'u': 0.46660715913700024,
           'q': [
             null,
             null,
-            1222.1,
+            2998.2,
             null
           ],
           's': 'c',
@@ -6094,11 +6094,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3.1-Pro',
           't': '[高速]',
-          'u': 2.289487892193527,
+          'u': 0.9332143182740005,
           'q': [
             null,
             null,
-            611.1,
+            1499.1,
             null
           ],
           's': 'c',
@@ -6109,12 +6109,12 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K2.8-Preview',
           't': '',
-          'u': 0.4406802447739964,
+          'u': 0.2923245475000002,
           'q': [
-            294.4,
-            563.5,
-            3174.6,
-            5398.1
+            456.8,
+            871.9,
+            4785.8,
+            7963
           ],
           's': 'c',
           'w': null,
@@ -6144,11 +6144,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K3',
           't': '[≤256K]',
-          'u': 0.6733787918216254,
+          'u': 0.22157110180000014,
           'q': [
             null,
             null,
-            2077.6,
+            6314,
             null
           ],
           's': 'c',
@@ -6159,11 +6159,11 @@ window.CODINGPLAN = {
         {
           'm': 'Kimi-K2.7-Code-HighSpeed',
           't': '',
-          'u': 2.6440814686439786,
+          'u': 0.8769736425000005,
           'q': [
             null,
             null,
-            529.1,
+            1595.3,
             null
           ],
           's': 'c',
@@ -8668,11 +8668,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.3-Astra',
           't': '',
-          'u': 0.2740642857142857,
+          'u': 0.28446342857142876,
           'q': [
             null,
             null,
-            496.2,
+            478.1,
             null
           ],
           's': 'c',
@@ -8683,11 +8683,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.3-Astra',
           't': '[Fast]',
-          'u': 0.5481285714285714,
+          'u': 0.5689268571428575,
           'q': [
             null,
             null,
-            248.1,
+            239,
             null
           ],
           's': 'c',
@@ -8698,11 +8698,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '',
-          'u': 0.8221928571428572,
+          'u': 0.8533902857142863,
           'q': [
             null,
             null,
-            165.4,
+            159.4,
             null
           ],
           's': 'c',
@@ -8713,11 +8713,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '[Fast]',
-          'u': 1.6443857142857143,
+          'u': 1.7067805714285726,
           'q': [
             null,
             null,
-            82.7,
+            79.7,
             null
           ],
           's': 'c',
@@ -8728,11 +8728,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Sol',
           't': '',
-          'u': 0.15073535714285716,
+          'u': 0.14223171428571435,
           'q': [
             null,
             null,
-            902.2,
+            956.2,
             null
           ],
           's': 'c',
@@ -8743,11 +8743,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Sol',
           't': '[Fast]',
-          'u': 0.3014707142857143,
+          'u': 0.2844634285714287,
           'q': [
             null,
             null,
-            451.1,
+            478.1,
             null
           ],
           's': 'c',
@@ -8758,11 +8758,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Sol',
           't': '',
-          'u': 0.13566182142857144,
+          'u': 0.14223171428571435,
           'q': [
             null,
             null,
-            1002.5,
+            956.2,
             null
           ],
           's': 'c',
@@ -8773,11 +8773,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Terra',
           't': '',
-          'u': 0.06783091071428572,
+          'u': 0.07111585714285718,
           'q': [
             null,
             null,
-            2005,
+            1912.4,
             null
           ],
           's': 'c',
@@ -8893,11 +8893,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Sol',
           't': '[Fast]',
-          'u': 0.3391545535714286,
+          'u': 0.3555792857142859,
           'q': [
             null,
             null,
-            401,
+            382.5,
             null
           ],
           's': 'c',
@@ -8983,11 +8983,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Terra',
           't': '[Fast]',
-          'u': 0.1695772767857143,
+          'u': 0.17778964285714294,
           'q': [
             null,
             null,
-            802,
+            764.9,
             null
           ],
           's': 'c',
@@ -9012,11 +9012,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.3-Astra',
           't': '',
-          'u': 0.13703214285714285,
+          'u': 0.14223171428571435,
           'q': [
             null,
             null,
-            4962.3,
+            4780.9,
             null
           ],
           's': 'c',
@@ -9027,11 +9027,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.3-Astra',
           't': '[Fast]',
-          'u': 0.2740642857142857,
+          'u': 0.2844634285714287,
           'q': [
             null,
             null,
-            2481.2,
+            2390.5,
             null
           ],
           's': 'c',
@@ -9042,11 +9042,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '',
-          'u': 0.41109642857142864,
+          'u': 0.42669514285714316,
           'q': [
             null,
             null,
-            1654.1,
+            1593.6,
             null
           ],
           's': 'c',
@@ -9057,11 +9057,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '[Fast]',
-          'u': 0.8221928571428573,
+          'u': 0.8533902857142863,
           'q': [
             null,
             null,
-            827.1,
+            796.8,
             null
           ],
           's': 'c',
@@ -9072,11 +9072,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Sol',
           't': '',
-          'u': 0.07536767857142858,
+          'u': 0.07111585714285718,
           'q': [
             null,
             null,
-            9022.4,
+            9561.9,
             null
           ],
           's': 'c',
@@ -9087,11 +9087,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Sol',
           't': '[Fast]',
-          'u': 0.15073535714285716,
+          'u': 0.14223171428571435,
           'q': [
             null,
             null,
-            4511.2,
+            4780.9,
             null
           ],
           's': 'c',
@@ -9102,12 +9102,12 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Sol',
           't': '',
-          'u': 0.06783091071428574,
+          'u': 0.07111585714285718,
           'q': [
-            1621.7,
-            2902,
-            10024.9,
-            12822.6
+            null,
+            null,
+            9561.9,
+            null
           ],
           's': 'c',
           'w': null,
@@ -9117,11 +9117,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Terra',
           't': '',
-          'u': 0.03391545535714287,
+          'u': 0.03555792857142859,
           'q': [
             null,
             null,
-            20049.9,
+            19123.7,
             null
           ],
           's': 'c',
@@ -9134,10 +9134,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.41109642857142864,
           'q': [
-            267.6,
-            478.8,
+            null,
+            null,
             1654.1,
-            2115.7
+            null
           ],
           's': 'c',
           'w': null,
@@ -9149,10 +9149,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.08221928571428572,
           'q': [
-            1337.9,
-            2394.1,
+            null,
+            null,
             8270.6,
-            10578.6
+            null
           ],
           's': 'c',
           'w': null,
@@ -9164,10 +9164,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.004110964285714286,
           'q': [
-            26757.7,
-            47882.2,
+            null,
+            null,
             165411.3,
-            211572.6
+            null
           ],
           's': 'c',
           'w': null,
@@ -9179,10 +9179,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.10580982142857143,
           'q': [
-            1065.9,
-            1900,
+            null,
+            null,
             6426.6,
-            8153.2
+            null
           ],
           's': 'c',
           'w': null,
@@ -9194,10 +9194,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.008464785714285716,
           'q': [
-            13323.5,
-            23750.6,
+            null,
+            null,
             80332.8,
-            101914.8
+            null
           ],
           's': 'c',
           'w': null,
@@ -9209,10 +9209,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.08464785714285716,
           'q': [
-            1332.3,
-            2375.1,
+            null,
+            null,
             8033.3,
-            10191.5
+            null
           ],
           's': 'c',
           'w': null,
@@ -9237,11 +9237,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Sol',
           't': '[Fast]',
-          'u': 0.16957727678571433,
+          'u': 0.17778964285714294,
           'q': [
             null,
             null,
-            4010,
+            3824.7,
             null
           ],
           's': 'c',
@@ -9327,11 +9327,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Terra',
           't': '[Fast]',
-          'u': 0.08478863839285716,
+          'u': 0.08889482142857147,
           'q': [
             null,
             null,
-            8019.9,
+            7649.5,
             null
           ],
           's': 'c',
@@ -9356,11 +9356,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.3-Astra',
           't': '',
-          'u': 0.13703214285714285,
+          'u': 0.14223171428571435,
           'q': [
             null,
             null,
-            9924.7,
+            9561.9,
             null
           ],
           's': 'c',
@@ -9371,11 +9371,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.3-Astra',
           't': '[Fast]',
-          'u': 0.2740642857142857,
+          'u': 0.2844634285714287,
           'q': [
             null,
             null,
-            4962.3,
+            4780.9,
             null
           ],
           's': 'c',
@@ -9386,11 +9386,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '',
-          'u': 0.41109642857142864,
+          'u': 0.42669514285714316,
           'q': [
             null,
             null,
-            3308.2,
+            3187.3,
             null
           ],
           's': 'c',
@@ -9401,11 +9401,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '[Fast]',
-          'u': 0.8221928571428573,
+          'u': 0.8533902857142863,
           'q': [
             null,
             null,
-            1654.1,
+            1593.6,
             null
           ],
           's': 'c',
@@ -9416,11 +9416,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Sol',
           't': '',
-          'u': 0.07536767857142858,
+          'u': 0.07111585714285718,
           'q': [
             null,
             null,
-            18044.9,
+            19123.7,
             null
           ],
           's': 'c',
@@ -9431,11 +9431,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Sol',
           't': '[Fast]',
-          'u': 0.15073535714285716,
+          'u': 0.14223171428571435,
           'q': [
             null,
             null,
-            9022.4,
+            9561.9,
             null
           ],
           's': 'c',
@@ -9446,11 +9446,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Sol',
           't': '[Ultrafast]',
-          'u': 0.45220607142857155,
+          'u': 0.42669514285714316,
           'q': [
             null,
             null,
-            3007.5,
+            3187.3,
             null
           ],
           's': 'c',
@@ -9461,12 +9461,12 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Sol',
           't': '',
-          'u': 0.06783091071428574,
+          'u': 0.07111585714285718,
           'q': [
-            3243.4,
-            5803.9,
-            20049.9,
-            25645.2
+            null,
+            null,
+            19123.7,
+            null
           ],
           's': 'c',
           'w': null,
@@ -9476,11 +9476,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Terra',
           't': '',
-          'u': 0.03391545535714287,
+          'u': 0.03555792857142859,
           'q': [
             null,
             null,
-            40099.7,
+            38247.4,
             null
           ],
           's': 'c',
@@ -9493,10 +9493,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.41109642857142864,
           'q': [
-            535.2,
-            957.6,
+            null,
+            null,
             3308.2,
-            4231.5
+            null
           ],
           's': 'c',
           'w': null,
@@ -9508,10 +9508,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.08221928571428572,
           'q': [
-            2675.8,
-            4788.2,
+            null,
+            null,
             16541.1,
-            21157.3
+            null
           ],
           's': 'c',
           'w': null,
@@ -9523,10 +9523,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.004110964285714286,
           'q': [
-            53515.4,
-            95764.4,
+            null,
+            null,
             330822.6,
-            423145.2
+            null
           ],
           's': 'c',
           'w': null,
@@ -9538,10 +9538,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.08464785714285716,
           'q': [
-            2664.7,
-            4750.1,
+            null,
+            null,
             16066.6,
-            20383
+            null
           ],
           's': 'c',
           'w': null,
@@ -9553,10 +9553,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.10580982142857143,
           'q': [
-            2131.8,
-            3800.1,
+            null,
+            null,
             12853.2,
-            16306.4
+            null
           ],
           's': 'c',
           'w': null,
@@ -9568,10 +9568,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.008464785714285716,
           'q': [
-            26647,
-            47501.1,
+            null,
+            null,
             160665.6,
-            203829.5
+            null
           ],
           's': 'c',
           'w': null,
@@ -9596,11 +9596,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Sol',
           't': '[Fast]',
-          'u': 0.16957727678571433,
+          'u': 0.17778964285714294,
           'q': [
             null,
             null,
-            8019.9,
+            7649.5,
             null
           ],
           's': 'c',
@@ -9686,11 +9686,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Terra',
           't': '[Fast]',
-          'u': 0.08478863839285716,
+          'u': 0.08889482142857147,
           'q': [
             null,
             null,
-            16039.9,
+            15299,
             null
           ],
           's': 'c',
@@ -9715,11 +9715,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.3-Astra',
           't': '',
-          'u': 0.13703214285714288,
+          'u': 0.14223171428571432,
           'q': [
             null,
             null,
-            24811.7,
+            23904.7,
             null
           ],
           's': 'c',
@@ -9730,11 +9730,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.3-Astra',
           't': '[Fast]',
-          'u': 0.27406428571428576,
+          'u': 0.28446342857142864,
           'q': [
             null,
             null,
-            12405.8,
+            11952.3,
             null
           ],
           's': 'c',
@@ -9745,11 +9745,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '',
-          'u': 0.41109642857142864,
+          'u': 0.42669514285714305,
           'q': [
             null,
             null,
-            8270.6,
+            7968.2,
             null
           ],
           's': 'c',
@@ -9760,11 +9760,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '[Fast]',
-          'u': 0.8221928571428573,
+          'u': 0.8533902857142861,
           'q': [
             null,
             null,
-            4135.3,
+            3984.1,
             null
           ],
           's': 'c',
@@ -9775,11 +9775,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Astra',
           't': '[Ultrafast]',
-          'u': 2.466578571428572,
+          'u': 2.560170857142858,
           'q': [
             null,
             null,
-            1378.4,
+            1328,
             null
           ],
           's': 'c',
@@ -9790,11 +9790,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Sol',
           't': '',
-          'u': 0.07536767857142858,
+          'u': 0.07111585714285716,
           'q': [
             null,
             null,
-            45112.2,
+            47809.3,
             null
           ],
           's': 'c',
@@ -9805,11 +9805,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Sol',
           't': '[Fast]',
-          'u': 0.15073535714285716,
+          'u': 0.14223171428571432,
           'q': [
             null,
             null,
-            22556.1,
+            23904.7,
             null
           ],
           's': 'c',
@@ -9820,11 +9820,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.2-Sol',
           't': '[Ultrafast]',
-          'u': 0.45220607142857155,
+          'u': 0.42669514285714305,
           'q': [
             null,
             null,
-            7518.7,
+            7968.2,
             null
           ],
           's': 'c',
@@ -9835,12 +9835,12 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Sol',
           't': '',
-          'u': 0.06783091071428574,
+          'u': 0.07111585714285716,
           'q': [
-            8108.4,
-            14509.8,
-            50124.6,
-            64112.9
+            null,
+            null,
+            47809.3,
+            null
           ],
           's': 'c',
           'w': null,
@@ -9850,11 +9850,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Terra',
           't': '',
-          'u': 0.03391545535714287,
+          'u': 0.03555792857142858,
           'q': [
             null,
             null,
-            100249.3,
+            95618.6,
             null
           ],
           's': 'c',
@@ -9867,10 +9867,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.41109642857142864,
           'q': [
-            1337.9,
-            2394.1,
+            null,
+            null,
             8270.6,
-            10578.6
+            null
           ],
           's': 'c',
           'w': null,
@@ -9882,10 +9882,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.08221928571428573,
           'q': [
-            6689.4,
-            11970.6,
+            null,
+            null,
             41352.8,
-            52893.2
+            null
           ],
           's': 'c',
           'w': null,
@@ -9897,10 +9897,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.004110964285714286,
           'q': [
-            133788.6,
-            239411.1,
+            null,
+            null,
             827056.6,
-            1057863
+            null
           ],
           's': 'c',
           'w': null,
@@ -9912,10 +9912,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.10580982142857144,
           'q': [
-            5329.4,
-            9500.2,
+            null,
+            null,
             32133.1,
-            40765.9
+            null
           ],
           's': 'c',
           'w': null,
@@ -9927,10 +9927,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.008464785714285716,
           'q': [
-            66617.4,
-            118752.8,
+            null,
+            null,
             401664,
-            509573.8
+            null
           ],
           's': 'c',
           'w': null,
@@ -9955,11 +9955,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Sol',
           't': '[Ultrafast]',
-          'u': 0.5426472857142859,
+          'u': 0.5689268571428573,
           'q': [
             null,
             null,
-            6265.6,
+            5976.2,
             null
           ],
           's': 'c',
@@ -9985,11 +9985,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Sol',
           't': '[Fast]',
-          'u': 0.16957727678571433,
+          'u': 0.1777896428571429,
           'q': [
             null,
             null,
-            20049.9,
+            19123.7,
             null
           ],
           's': 'c',
@@ -10032,10 +10032,10 @@ window.CODINGPLAN = {
           't': '',
           'u': 0.08464785714285716,
           'q': [
-            6661.7,
-            11875.3,
+            null,
+            null,
             40166.4,
-            50957.4
+            null
           ],
           's': 'c',
           'w': null,
@@ -10090,11 +10090,11 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1-Terra',
           't': '[Fast]',
-          'u': 0.08478863839285716,
+          'u': 0.08889482142857145,
           'q': [
             null,
             null,
-            40099.7,
+            38247.4,
             null
           ],
           's': 'c',

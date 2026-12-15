@@ -2,8 +2,8 @@
 // 每个工具只保留最近 2 条(页面显示上限)+ entryCount(全量条数);
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
-  'updated': '2026-12-14',
-  'refreshedAt': '2026-12-14 22:40',
+  'updated': '2026-12-15',
+  'refreshedAt': '2026-12-15 16:37',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -15,28 +15,28 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-14 22:40',
-      'entryCount': 135,
+      'lastOkAt': '2026-12-15 16:37',
+      'entryCount': 137,
       'entries': [
         {
-          'version': '0.177.4',
-          'title': '0.177.4',
-          'date': '2026-12-12',
-          'dateRaw': '2026-12-12T22:01:05Z',
+          'version': '0.178.0-alpha.5.2',
+          'title': '0.178.0-alpha.5.2',
+          'date': '2026-12-15',
+          'dateRaw': '2026-12-15T03:50:10Z',
           'tags': [],
-          'url': 'https://github.com/openai/codex/releases/tag/rust-v0.177.4',
-          'body': '更新日志\n完整变更日志：rust-v0.177.3...rust-v0.177.4',
-          'h': '75a41e5c'
+          'url': 'https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2',
+          'body': '0.178.0-alpha.5.2 版本',
+          'h': '2ae0801e'
         },
         {
-          'version': '0.177.3',
-          'title': '0.177.3',
-          'date': '2026-12-11',
-          'dateRaw': '2026-12-11T23:28:18Z',
+          'version': '0.178.0-alpha.5.1',
+          'title': '0.178.0-alpha.5.1',
+          'date': '2026-12-14',
+          'dateRaw': '2026-12-14T22:20:57Z',
           'tags': [],
-          'url': 'https://github.com/openai/codex/releases/tag/rust-v0.177.3',
-          'body': '新功能\n- GPT-6.3 Astra 现在是捆绑目录中的默认模型，可在 Amazon Bedrock 和 Google Vertex AI 上使用。( #67276 )\n错误修复\n- 隐藏 Bedrock 和 Vertex AI 上不受支持的“持续推理”选项，以及 Vertex AI 上的“快速”模式。（#67276）\n变更日志\n完整变更日志：rust-v0.177.1...rust-v0.177.3',
-          'h': 'afad62d1'
+          'url': 'https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.1',
+          'body': '0.178.0-alpha.5.1 版本',
+          'h': 'ef40cea0'
         }
       ]
     },
@@ -48,9 +48,19 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-14 22:40',
-      'entryCount': 281,
+      'lastOkAt': '2026-12-15 16:37',
+      'entryCount': 282,
       'entries': [
+        {
+          'version': '2.1.347',
+          'title': 'v2.1.347',
+          'date': '2026-12-14',
+          'dateRaw': '2026-12-14T19:55:28Z',
+          'tags': [],
+          'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.347',
+          'body': '## 有哪些变化\n\n- 新增了`/eval-builder`（付费版Claude套餐的测试版），用于在您过去的拉取请求上测试`/code-review`，并查看`REVIEW.md`的更改是否有帮助\n- 添加了允许自动模式阻止的操作的提示，当 Claude 在没有该提示的情况下停止时显示。对于终端中的命令，按`ctrl+x y`始终允许该命令，或按`ctrl+x o`允许该命令一次\n- 在对话继续进行到与开始时不同的账户或组织之前，在 VS Code 和后台会话中添加了提示（正在推出）\n- 在 macOS、Linux 和 WSL 上添加了一项检查，该检查拒绝“rm”您的主文件夹、整个磁盘或顶级系统文件夹，即使在脚本中也是如此；不适用于自托管 Runner 或临时配置文件夹\n- 为使用 API 密钥或控制台账户登录的用户添加了 `/desktop` 和 `claude --desktop`；`/desktop` 会在将您的会话复制到 Claude Desktop 之前进行询问\n- 新增了通过设备管理进行公司登录的功能：在托管设置中设置`inferenceIdpOidc`和`ANTHROPIC_BASE_URL`，用户即可通过您的身份提供商登录，无需`apiKeyHelper`脚本。\n- 添加了来自 Bedrock、Vertex、Foundry 和其他云上的 MCP 服务器（测试版）的技能，但不在 `claude -p` 中。如果管理员在托管设置中将 `disableDirectMcpSkills` 设置为 `false`，则会添加这些技能。\n- 在分支中、VS Code 和 Claude Desktop 中的子代理中，以及 Bedrock、Vertex 和 Foundry 上的两个应用中添加了 MCP 任务（长时间运行的工具调用）；`CLAUDE_CODE_DISABLE_MCP_TASKS=1` 可将其禁用\n- 在企业管理控制台登录过期前 7 天内添加了警告：在启动时、在 `claude -p` 的标准错误输出中，以及在 `claude auth status` 中以日期的形式显示\n- 新增了在无法访问收集器时通过 HTTP 重试 OpenTelemetry 导出的功能，以及对 IPv6 地址和端点中“user:password@”的支持\n- 为Claude的工件工具添加了搜索功能，以便其能够按标题查找您的工件\n- 添加了警告，提示在删除插件市场或运行`claude plugin prune`时无法删除插件的已保存选项或密钥\n- 为`/logout`和`claude auth logout`添加了警告，指明无法撤销的MCP服务器登录\n- 修复了在输入`/compact`后或在紧接新提示之前运行压缩时，Claude 被告知继续执行其上一项任务且不向您提问的问题\n- 修复了自动模式在决定允许什么时忽略您所说内容的问题：对于正在运行的子代理，在终端中当您拒绝提示或计划时，以及在网关后面回答Claude的问题时。\n- 修复了`WebFetch`允许规则未涵盖Claude通过子代理读取的页面：自动模式会逐一审核，并且针对`Agent`的`ask`规则会让它们提问，否则在`claude -p`中会失败。\n- 修复了当防火墙、代理或组织政策拒绝请求（403）时，Claude Code提示您运行`/login`或登录的问题\n- 修复了在 `/mcp` 中重新进行身份验证会导致您退出某些服务器的问题；要撤销旧令牌，请先选择“清除身份验证”（anthropics/claude-code#113862）\n- 修复了以下问题：当 HTTP 服务器的第一个 MCP 工具列表被截断，或者在 Claude Code 加载 MCP 工具时这些工具发生变化，导致整个会话期间 MCP 工具缺失或过时。\n- 修复了在 Claude Code 列出其工具之前，来自频道（`--channels`）的消息在终端中丢失的问题\n- 修复了工作树中的`claude --continue`打开旧版Claude Desktop对话的问题，以及`/resume`将已停止的后台对话列出两次或向Claude提供旧版`CLAUDE.md`的问题\n- 修复了`/rewind`导致已删除消息启动的代理仍在运行的问题，以及未提示文件没有可用备份的问题；现在，如果`--rewind-files`未恢复任何内容，则会以状态 1 退出。\n- 修复了Claude覆盖其未读取的已保存记忆，或另一个会话添加到`MEMORY.md`的行的问题\n- 修复了Claude删除或覆盖Jupyter笔记本中没有ID的单元格的错误单元格的问题\n- 修复了以下问题：如果您停止子代理，但随后从 Claude 应用收到一条延迟消息，则子代理会重新启动；有时点击“立即发送”会停止子代理，而不是将其移至后台\n- 修复了子代理无法写入名称以“report”、“summary”、“findings”或“analysis”开头的 `.md` 文件的问题（anthropics/claude-code#44657、anthropics/claude-code#81475）\n- 修复了子代理和工具无法打开您在 Claude 工作时发送的图片的问题\n- 修复了技能和命令中的固定价格（如“$20”）被参数覆盖的问题；“$N”现在是一位数，因此对于后面的参数，请使用“$ARGUMENTS[10]”（anthropics/claude-code#87109）\n- 修复了您自己的`enabledPlugins`设置中的插件在尚未安装到您的计算机上时无法加载的问题（anthropics/claude-code#76759），以及claude.ai插件在短`claude -p`运行时始终无法加载的问题\n- 修复了在管理员从服务器托管设置中移除`disableSideloadFlags`后，带有`--plugin-dir`、`--mcp-config`或`--agents`的会话仍被拒绝的问题\n- 修复了附加到`CLAUDE_ENV_FILE`的`SessionStart`钩子在每次恢复和压缩时都会添加相同的行，这可能导致每个Bash命令都失败\n- 修复了以下问题：`SessionStart` 钩子消息在 `/clear` 后不显示；`mcp_tool` 钩子的纯文本在提示中未传达给 Claude；插件 `InstructionsLoaded` 钩子在 `claude -p` 启动时不运行\n- 修复了当钩子的`watchPaths`指定一个庞大文件夹时，或在启动时您的键绑定文件非常大时，输入会冻结数秒的问题\n- 修复了在启动时按下 Enter 键发送消息，接受尝试全屏的建议，导致 Claude Code 重启并丢失消息的问题\n- 修复了以下问题：在`/effort`之后或在丢弃或重写effort设置的网关之后的压缩中，每次轮次都失败；当回退到旧模型时，在LiteLLM之后的轮次也失败。\n- 修复了在 `/ultrareview` 开始时按 Esc 键，显示“已取消”，但审核仍在运行且可能向您收费的问题；现在它会停止审核，或者提示无法停止\n- 修复了`/cost`和状态行报告提示缓存未命中（在Claude询问顾问后未发生）的问题（anthropics/claude-code#114031）\n- 修复了红色“自动更新失败”行在您退出前一直显示的问题，即使之后的更新检查已成功\n- 修复了`claude -p`中的计划模式在提供计划之前花费回合来寻找不存在的工具的问题\n- 修复了`claude purge`声称会删除其保留的内存（例如工作树的内存）的问题；现在它会就保留的内容发出警告。\n- 修复了在 Claude Code 创建工作树后，如果仓库的 `core.hooksPath` 以 `~` 开头，其 Git 钩子将不再运行的问题。\n- 修复了在 tmux 和 iTerm2 窗格中按下 `←` 或运行 `/background`、`/tui`、`/setup-bedrock` 或 `/setup-vertex` 时，其中的队友离开其团队的问题\n- 修复了路径列表，例如“@./`：在 Windows 上，按 Tab 键会关闭列表，而按 Enter 或 Tab 键可能会覆盖另一个单词或选择一个名称相似的文件\n- 修复了全屏模式下复制的文本包含“@”和“/”菜单后面的多余行，或“跳转到底部”标签下缺少单词的问题\n- 修复了窄窗口截断`/memory`中的文件名和`/model`中的默认模型，以及隐藏网页搜索的“不再询问”的问题\n- 修复了屏幕阅读器模式：后台会话中的提示仅接受 Esc 键，并且 VoiceOver 会跳过 macOS 终端中的新文本\n- 修复了`/design-sync`遗漏一些字体、组件和文档，以及裁剪一些吐司和对话框的问题\n- 修复了在磁盘未报告可用inode数量时，将命令失败归咎于inode不足的问题（anthropics/claude-code#113387）\n- 修复了因公司证书限制其覆盖的IP地址而导致的连接失败问题\n- 针对模组的修复：被压缩钩子移除的消息在恢复时会再次出现，来自某些第三方模型的工具调用会丢失，并且 claude.ai 连接器会要求再次登录\n- macOS：修复了在设置通配符“Read”拒绝规则时，沙盒化命令在网络和云驱动器上需要数分钟才能启动的问题（2.1.346 中的回归）\n- Linux：修复了 Claude Code 在启动时因 seccomp 配置文件阻止 `personality` 系统调用而崩溃的问题\n- 远程控制：修复了以下问题：尽管您在 Claude 开始执行消息之前按下了“停止”，但该消息仍在运行；在等待自动模式提示时，Claude Desktop 和 VS Code 会话显示为闲置状态。\n- Windows：修复了安装 Astrill VPN 时启动时发生的崩溃问题\n- Windows：修复了文件夹和文件链接在您无法看到的资源管理器窗口中打开的问题\n- 改进了 Bedrock、Google Cloud 和 Claude 应用网关上的 `/effort` 和 `ultrathink`：在使用较新模型时，更改 effort 会保留提示缓存，而 `ultrathink` 会以 xhigh 速度运行\n- 改进了在 Bedrock、Vertex 和 Foundry 上的阅读功能，以及在遥测关闭时的阅读功能：Claude 可以打开您 @ 提及的短篇 PDF，阅读长篇 PDF 的前 10 页，并一次性查找多达 500 个文件\n- 在 Bedrock、Vertex 和 Foundry 上以及在遥测关闭的情况下改进了压缩功能：Claude 会被告知哪些技能被截断，以便它可以重新加载这些技能\n- 改进了全屏模式下的鼠标使用体验：滚动条、面板关闭按钮和滑块箭头更易于点击\n- 改进了屏幕阅读器模式：标题和引号会说明其内容，“/”和“@”会说明建议的数量，macOS 终端中的 VoiceOver 会在每条回复完成后读出该回复。\n- Windows：缩短了映射网络驱动器上项目的启动时间\n- 已更改（破坏性）`CLAUDE_CONFIG_DIR`：设置此项后，`~/.claude` 指令将停止加载。要保留这些指令，请将 `@~/.claude/CLAUDE.md` 添加到其 `CLAUDE.md` 中，并将`rules` 链接到 `~/.claude/rules`\n- 更改（破坏性）TLS，拒绝未标记为证书颁发机构或仅限其他用途的受信任根证书和中间证书。重新颁发这些证书并移除旧的副本\n- 更改（破坏性）Bash 允许规则，例如 `Bash(rm *)` 和 `Bash(sed *)`，当 `xargs` 运行这些命令时，不再涵盖这些命令：现在它们会询问，或者在 `claude -p` 中被拒绝。\n- 已更改（重大变更）Agent SDK 应用和 Claude Code GitHub Actions：包含 shell 语法（如 `$` 或括号）的只读 Bash 命令现在需要应用的权限或 `Bash` 允许规则\n- 更改了计划模式，以便在计划之前更频繁地征求您的意见，因为您想要什么并不明确\n- 已将`/remote-control<message>`更改为开启远程控制并向Claude发送消息；要为会话命名，请使用`/rename`。`/remote-control off`现在用于关闭远程控制。\n- 更改了`claude remote-control --only-plugins claude-science`：root用户可以使用`--dangerously-skip-sandbox`选项，它会在存在作业调度程序时询问GPU，并且大多数更新都不会引发此询问\n- 将写在一个或两个大写字母之后的`$N`（例如`ID$1`）改为在技能和命令中保持原样；改用`$ARGUMENTS[1]`。\n- 更改了`/logout`和`claude auth logout`，以要求 MCP 服务器在可能的情况下撤销最近使用的登录；部分服务器还会让您在其他电脑上退出登录\n- 更改了不带目标的 `/code-review`，使其仅审核 Graphite 或 git-town 堆栈的当前分支。对于所有内容：`/code-review origin/main...HEAD plus uncommitted changes`\n- 更改了`/code-review`的结果：与安全或您的`REVIEW.md`相关的结果都已标记，并且“重要”标签已移除，因为任何未标记的结果都是重要的。\n- 更改了对网关后以及 Bedrock、Vertex 和 Foundry 上发生的未知 400 错误的恢复方式：Claude Code 会重试一次，然后禁用可选的 API 功能，直到执行 `/clear` 命令为止。\n- 已将Bedrock、Google Cloud和Claude应用的网关请求更改为再携带一个beta标头。如果代理拒绝，请让其通过，或者使用`CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1`全部丢弃。\n- 将自定义基础 URL、网关、Bedrock、Vertex 和 Foundry 的首次响应等待时间从 5 至 6 分钟改为 5 分钟。要等待更长时间，请调高`CLAUDE_STREAM_IDLE_TIMEOUT_MS`\n- 当您登录到Claude时，Claude从连接器和网页保存的已更改文件：只有您才能在macOS和Linux上读取这些文件，并且macOS和Windows会将它们标记为已下载\n- 更改了 Claude 的 `PATH`，以用于新的 `rm` 检查：如果您和 Claude 交替进行操作，且 Bazel 8 或更早版本会进行重建，请在其配置中设置 `--action_env=PATH=<your PATH>` 和 `--host_action_env=PATH=<your PATH>`\n- 更改了 OpenTelemetry `claude_code.llm_request` 跨度：`gen_ai.request.model` 去掉了 `[1m]` 标签，`gen_ai.response.id` 现在是消息 ID，在失败的请求中不存在\n- 更改了网关提示标头：tmux 或 iTerm2 窗格中的队友现在发送 `x-claude-code-request-class: subagent` 而不是 `main`\n- 更改了模块，以使加载和重新加载等常规行不出现在记录中；失败仍会显示\n- 自托管 Runner：添加了无需重启的密钥轮换功能：编排器从“`--environment-secret-file`”中选取新的密钥\n- 自托管 Runner：为 Linux 上的内存不足情况添加了日志警告和两个 `/metrics` 指标，以及 `GET /healthz` 中的 `connected` 和 `last_error`，它们显示了 Runner 未进行轮询的原因\n- 自托管 Runner：修复了在读取一个会话的输出失败时 Runner 退出并停止其所有会话的问题\n- 自托管 Runner：更改了使用 `--nested-model-access` 和服务器托管设置的（破坏性）会话：拒绝在其中启动的旧版 Claude Code。请更新或关闭该选项\n- [VSCode] 添加了“显示较早消息”按钮，用于在重新打开的压缩会话和非常长的会话中显示较早的消息\n- [VSCode] 为新外观添加了 `claudeCode.transcriptWidth` 设置（窄、中或宽），现在默认使用更宽的选项卡\n- [VSCode] 新外观新增内容：聊天会话历史记录中的“删除”按钮 (anthropics/claude-code#91945) 以及提示缓存的剩余分钟数 (anthropics/claude-code#115157)\n- [VSCode] 修复了 Claude 在您 @ 提及的文件中遗漏未保存更改的问题\n- [VSCode] 修复了回溯代码在发送消息前删除您已键入但未保存的文本的问题\n- [VSCode] 修复了以下问题：当您立即保存或在接受之前文件发生更改时，对建议差异的编辑会丢失；以及保存时格式化速度缓慢导致 Claude 的下一次编辑丢失。\n- [VSCode] 修复了在您未回答问题或权限提示后，重新打开的对话缺少后续轮次的对话的问题\n- [VSCode] 修复了在返回面板中的会话时或在终止终端后，终端中进行的轮次丢失的问题\n- [VSCode] 修复了`/model`提示已切换回会话的第一个模型，而提示却一直转到另一个模型的问题\n- [VSCode]修复了在您分叉或回溯会话后，子代理丢失其先前工作（“未找到记录”）的问题\n- [VSCode] 修复了 Claude 无法使用 `@browser` 打开的 Chrome 标签页或您从其列表中选择的标签页的问题；除非您选择了某个页面，否则 `/clear` 会关闭该标签页\n- [VSCode] 修复了在“search.followSymlinks”关闭的情况下，@-提及建议跟随链接的问题，以及在非常大的文件夹中，文件缺失或完全匹配的名称排名靠后的问题\n- [VSCode] 修复了粘贴到行首的代码在发送时丢失第一行缩进的问题\n- [VSCode] 修复了已重命名会话在收到大消息后恢复旧名称的问题\n- [VSCode] 修复了麦克风按钮在开始录音前看起来已就绪的问题，导致您的第一句话丢失\n- [VSCode]修复了正在运行、执行后台任务或使用远程控制的会话在您关闭 VS Code 的遥测设置后仍会发送使用情况事件的问题\n- [VSCode] 已在新外观中修复：在打开的提示下输入的文本从第五行开始消失，并且 Cursor 的侧边栏中缺少“会话历史记录”和“新建会话”\n- [VSCode] 修复了在新外观下，当套餐选项卡打开时，套餐链接无反应的问题 (anthropics/claude-code#116606)\n- [VSCode] 提高了新外观的运行速度：打开和切换长会话、查找以及 `@` 后面的文件列表，现在这些功能都会在您键入时更新\n- [网页版Claude Code] 在团队版和企业版套餐中添加了“所有者”设置，可用于关闭个人云环境，以便成员只能在与组织共享的云环境中开始新会话\n- [网页版Claude Code] 添加了“全部下载”按钮，用于Claude在云会话中一次性向您发送多个文件的情况\n- [网页版 Claude Code] 修复了 MCP 服务器的表单或链接请求未在自托管 Runner 上的会话中显示的问题，这可能导致 Claude 等待直至超时\n- [Claude Code网页版] 修复了一些云会话提供编辑无法保存的环境设置的问题\n- [网页版 Claude Code] 修复了计划任务在以 Claude 的问题结束时显示为已完成的问题\n- 【远程控制】修复了终端会话断开连接后，有时看起来像是 Claude 在您发送消息后进行了回复的问题；现在页面会显示消息需等待重新连接后才能发送。',
+          'h': '69904474'
+        },
         {
           'version': '2.1.346',
           'title': 'v2.1.346',
@@ -59,16 +69,6 @@ window.CHANGELOG = {
           'tags': [],
           'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.346',
           'body': '## What\'s changed\n\n- Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project\n- Added a warning to `claude plugin uninstall` and `/plugin` when a plugin\'s saved options or secrets may not have been deleted, with what to do next\n- Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default\n- Added `error.type`, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it\n- Added `cc_entrypoint`, the name of the Claude Code app in use, to `metadata.user_id` in requests through an LLM gateway; `CLAUDE_CODE_ATTRIBUTION_HEADER=0` leaves it out\n- Fixed Claude often ignoring your next message after you press Esc on `/compact` or a `!` command, or `/rewind` to a command\n- Fixed \'Summarize from here\' in `/rewind` losing part of the conversation when you pick a message that comes before an earlier summary\n- Fixed long conversations failing with \'Prompt is too long\' after a large `CLAUDE.md` changes, and summaries being cut off at the end when the model reaches its output limit\n- Fixed deleting a background session in `claude agents` also deleting a worktree that another session uses, with its uncommitted changes\n- Fixed cloud and self-hosted sessions sometimes running an old message again after you press Stop, and Stop not ending a `/loop` that sets its own pace\n- Fixed subagents ending early, without a result, after they start a Monitor, and sometimes losing their task when they\'re resumed\n- Fixed commands with a `timeout` over 10 minutes being stopped early in `claude -p`, the Agent SDK and cloud sessions\n- Fixed Claude sometimes undoing your edits to a file it wrote, after you mention only some lines of that file\n- Fixed changes you make in VS Code\'s diff being dropped when you answer Yes in the terminal, and an edit that waits for your approval being rejected when another agent finishes\n- Fixed the `@` list attaching the wrong file, or none, for some names with non-English letters, symbols or spaces\n- Fixed Grep missing matches at the end of a line in files with Windows (CRLF) line endings\n- Fixed Claude not being able to read part of a Jupyter notebook that\'s too large to read whole\n- Fixed picking a built-in command such as `/login` in the `/` menu running a skill of the same name\n- Fixed built-in commands such as `/plan` and `/goal` running twice when a new message interrupts a `UserPromptSubmit` hook\n- Fixed Claude not getting a folder\'s `AGENTS.md` after you `/cd` into it, and `InstructionsLoaded` hooks not firing for a subfolder\'s `AGENTS.md` when Claude reads a file there\n- Fixed skills with `context: fork` reporting only success when their agent hit `maxTurns`, or when `general-purpose` ran because their agent wasn\'t loaded\n- Fixed Claude Code telling you to run `/login` when the API refuses a request for another reason, such as a blocked IP address\n- Fixed earlier thinking and the prompt cache being lost when you resume a conversation behind a gateway that has its own names for models\n- Fixed Claude not seeing changes to an MCP server\'s tools until it reconnects, when the server doesn\'t declare `tools.listChanged`\n- Fixed an organization\'s effort cap of `low` or `medium` not applying when `CLAUDE_CODE_EFFORT_LEVEL` is `auto` or `unset`, or effort is a number\n- Fixed Claude still starting workflows after you turn Ultracode off in a conversation that was compacted\n- Fixed `/code-review` of a branch in a shallow clone reporting changes that the branch never made\n- Fixed `claude plugin eval` in a terminal using an `ANTHROPIC_API_KEY` that you declined, instead of your claude.ai login\n- Fixed an extra billed request at startup when `ANTHROPIC_AUTH_TOKEN` holds a Claude apps gateway token outside gateway mode; spend warnings in those sessions now wait for the first reply\n- Fixed `/desktop` failing when you run it before your first message\n- Fixed forking a `/btw` side question with `f` asking the question a second time\n- Fixed `cp` and `sed` asking for permission to edit files in skill, agent, command and `--plugin-dir` folders when they only read them\n- Fixed `claude agents` showing a resumed background session twice, and the error for an outdated session not giving the `claude respawn` command that restarts it\n- Fixed `claude purge` reporting success when it can\'t read a transcript folder; it now lists the folder and exits with status 1\n- Fixed copied text missing or repeating lines in fullscreen mode when you scroll or drag past the edge while selecting, or make the window shorter\n- Fixed the cursor jumping out of the prompt while you type when an MCP server\'s form is waiting\n- Fixed mods\' floating boxes covering warnings and queued messages, and clicks landing on the wrong row in fullscreen in VS Code\'s terminal while a mod shows a clickable element\n- Fixed web search failing with a 400 error on Vertex AI when Claude Code doesn\'t recognize the model ID\n- Fixed requests with tools failing on Bedrock when the endpoint refuses the `eager_input_streaming` field\n- Fixed plugin marketplaces on Bitbucket failing over SSH on a computer that trusts only one of `bitbucket.org` and `ssh.bitbucket.org`\n- Fixed the error for adding an Anthropic web address as a plugin marketplace, which now names the official marketplace to add instead (anthropics/claude-code#64795)\n- Fixed Git over SSH failing in the sandbox despite `allowRead` on your key, when `~/.ssh` or its files are symlinks or `allowRead` also lists `~`\n- macOS: Fixed \'Not logged in\' at startup and remote MCP servers asking you to sign in again when the keychain is slow, and the keychain locking again after you enter its password\n- macOS: Fixed `sysctl` failing in the sandbox for values that the sandbox allows, such as `hw.ncpu`; ones that it refuses are now left out of the output with no error\n- Linux: Fixed sandboxed commands silently losing what they write to a hidden `~/.ssh`, `~/.aws` or `~/.okta`; most such writes now fail with an error\n- Remote Control: Fixed messages that you type in a terminal being lost when the Claude app opens the same conversation again\n- Remote Control: Fixed each notification starting a turn that fails after your stored sign-in expires, in terminal and `claude -p` sessions\n- Windows: Fixed scripts that Claude pipes to another program in Windows PowerShell 5.1 losing their first command, and mouse hover in fullscreen in older versions of Windows Terminal\n- Windows: Fixed MCP servers added in a terminal missing in VS Code for the same folder, and the other way round\n- Improved npm 12 installs: when npm skips Claude Code\'s install script, the error now gives the command that fixes it, and `claude` exits with status 126\n- Improved cloud sessions: when your network settings block a site, Claude can now use an allowed official source for the same thing, or ask you to allow the site\n- macOS: Improved home-folder searches to cause fewer \'access data from other apps\' prompts: Claude\'s built-in `rg` now skips `~/Library/Containers` and `~/Library/Group Containers`\n- Windows: Improved how soon PowerShell commands start on Bedrock, Vertex and Foundry, and with telemetry off; `CLAUDE_CODE_DISABLE_SHELL_HEAD_START=1` turns this off\n- Changed auto mode to check Claude\'s edits to scripts that your `PreToolUse` and `PermissionRequest` hooks run\n- Changed `claude -p` with text or JSON output to exit with status 1, not 0, when a skill or custom command can\'t build its prompt, such as when its shell command fails\n- Changed `claude mcp get` to hide secret header and environment values, such as `Authorization` tokens; scripts that read them now get `[REDACTED]`\n- Changed results of background MCP tools over 50,000 characters to be saved to a file, to use less context; a tool can raise this with `anthropic/maxResultSizeChars`\n- Changed the sandbox on macOS and Linux to keep Claude Code\'s own program read-only; if your project installs Claude Code or the Agent SDK, run `npm ci` or update that package outside the sandbox\n- Changed `OTEL_LOG_TOOL_DETAILS` to also put the names of the tools offered to the model on OpenTelemetry trace spans\n- Changed `claude plugin validate` to report files in a plugin\'s `bin/` folder as a note, not a warning, so `--strict` no longer fails on them\n- Changed Bedrock on AWS GovCloud, where `ANTHROPIC_BEDROCK_BASE_URL` names its host, to show long file writes as they\'re made; `CLAUDE_CODE_ENABLE_FINE_GRAINED_TOOL_STREAMING=0` turns it off\n- Linux: Changed (breaking) the sandbox to start your system\'s `bwrap` and `socat` even if others come first on `PATH`; managed `sandbox.bwrapPath` and `sandbox.socatPath` pick others\n- Self-hosted runner: Added a daily log warning, from 30 days before the environment secret expires, and a metric with its expiry time\n- Self-hosted runner: Added `claude_code_self_hosted_runner_session_queue_wait_seconds`, how long sessions waited for a runner, to each runner\'s `/metrics`\n- Self-hosted runner: Added a log line that says what to do when a session can\'t start because git has no credentials\n- Self-hosted runner: Fixed most cases of a session resumed on a kept disk undoing a teammate\'s work: if a file its branch added differs or uses a git filter, it starts from its original branch again\n- Self-hosted runner: Fixed a setup or Stop hook running twice at once when user settings list it in the background and project settings in the foreground\n- [VSCode] Added support for MCP servers that ask you to open a link, such as a sign-in page, and for their forms in the panel\'s old look\n- [VSCode] Fixed Claude\'s edit missing from an open file, or lost at your next save, when you type in the file at the same time\n- [VSCode] Fixed unsent text in a Claude tab being lost when VS Code restarts its extensions\n- [VSCode] Fixed chats missing from the session list, and blank after a reload, when their prompts begin with a tag such as `<task>` and no title was made\n- [VSCode] Fixed a double-click on a collapsed permission prompt\'s arrow pressing one of its answers\n- [VSCode] Fixed typing `/review` or `/new` running a built-in command instead of your own command of that name\n- [VSCode] Fixed Rewind code deleting or reverting files that only the original session edited, in a session forked at a message sent while Claude was working\n- [VSCode] Fixed session groups disappearing when you change groups in two windows of the same repository\n- [VSCode] Fixed the extension being blocked as modified in Cursor when signature verification is on\n- [VSCode] Fixed selected lines staying attached to your next message in Claude Code\'s terminal after you close their file (anthropics/claude-code#58886)\n- [VSCode] Fixed voice dictation being off while `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC` is set, and its shortcut not working on Hindi, Bengali, Tamil and similar keyboards\n- [VSCode] Fixed session search not finding two-character Chinese, Japanese and Korean words in messages\n- [VSCode] Fixed file links such as `__init__.py` in Claude\'s replies losing their underscores\n- [VSCode] Improved how quickly chats open when git is slow to start\n- [VSCode] Changed a turn that a window reload interrupts to go on in the mode you sent it in, instead of in Manual\n- [VSCode] Changed the usage bars to warn at the same percentages as claude.ai'
-        },
-        {
-          'version': '2.1.345',
-          'title': 'v2.1.345',
-          'date': '2026-12-10',
-          'dateRaw': '2026-12-10T22:04:55Z',
-          'tags': [],
-          'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.345',
-          'body': '## 有哪些变化\n\n- 新增了一种恢复失败或已停止工作流的方法：在`/workflows`中按`p`。已完成的代理不会再次运行\n- 新增了 Shift + 单击功能，以便在全屏模式下无需拖动即可选择文本。点击起始位置，然后按住 Shift 键并点击结束位置。适用于将 Shift+单击传递给 Claude Code 的终端\n- 为订阅用户添加了提示，告知快速模式会消耗使用额度：在启动时（如果已启用）以及在`/fast`中显示。\n- 为被 Safeguards 标记为密码分析的消息添加了自动模型切换功能：Fable 5.2 切换为 Fable 5.1，Opus 5.5 切换为 Opus 5\n- 为在 Anthropic 企业管理控制台中管理的组织，在 `/login` 中添加了 Workforce Identity (Vertex AI) 和 Microsoft Entra ID (Foundry) 登录；它将取代 gcloud 或 az\n- 将`permissions.webFetchAllowRulesSkipAsk`添加到托管设置中：即使有规则要求Claude询问所有其他网站，Claude也会在不询问的情况下抓取您允许的网站\n- 添加了托管设置`sandbox.allowManagedExcludedCommandsOnly`：使用该设置后，只有管理员才能将命令从沙盒中排除\n- 将`model`和`context_window.context_window_size`添加到工具、权限和Stop钩子接收的内容中\n- 已添加到OpenTelemetry：`canonical_model`，它在每个提供商上以相同的方式命名模型，每个请求的成本和上下文窗口大小，以及针对未加载插件的事件\n- 在Bedrock和Vertex上添加了警告，提示您的区域设置与您的模型不匹配，或者只有部分模型设置具有`[1m]`\n- 修复了 Node.js 18 和 20 上的 `npm install` 安装 2.1.197（6 月发布的版本）的问题：除非您锁定版本，否则现在将获得最新版本\n- 修复了当您的 MCP 工具对于单个请求来说过大时，对话卡在“提示过长”的问题（anthropics/claude-code#102389）\n- 修复了在您更正 MCP 服务器的设置后，这些服务器会被跳过长达 15 分钟的问题，以及在您的电脑从睡眠状态唤醒时，对本地 MCP 服务器的长时间调用会超时的问题\n- 修复了在 macOS 和 Linux 上，当 Claude Code 停止本地 MCP 服务器时，有时会终止不相关程序的问题\n- 修复了以下问题：当插件的市场无法读取时，重命名后插件会被卸载；当市场更新导致`marketplace.json`文件出错后，插件不再加载。\n- 修复了在从未打开过 Claude Code 的计算机上，官方插件的“claude plugin install”命令失败的问题\n- 修复了 Bitbucket 从 bitbucket.org 迁移到 ssh.bitbucket.org 后，Bitbucket 上的插件市场通过 SSH 访问失败的问题\n- 修复了 Bedrock、Vertex 和 Foundry 上的 `/model` 命令将您留在您的账户无法使用的模型上，并隐藏您所在模型的其他版本的问题\n- 修复了当管理员设置了默认模型时，对于已保存模型的企业版成员，`/model` 显示和运行的默认模型不正确的问题\n- 修复了在`ANTHROPIC_BASE_URL`网关后切换到另一个模型ID的已恢复对话，这可能会导致您的下一条消息失败\n- 修复了在拒绝 Claude 对文件的编辑后，回溯功能会覆盖您自己对该文件所做更改的问题\n- 修复了当API拒绝图片和文档时，这些图片和文档会在不通知的情况下从对话中移除的问题\n- 修复了后台钩子静默失败的问题：现在，当钩子失败时，您会看到相关提示，并且Claude会收到以代码2退出的`async`钩子的消息\n- 修复了项目设置中的钩子在 `/cd` 后获取错误的 `$CLAUDE_PROJECT_DIR`，以及 `SessionStart` 钩子创建的 CLAUDE.md 未被读取的问题\n- 修复了当`~/.claude/rules`文件夹包含Claude Code无法读取的链接时，该文件夹中的规则被忽略的问题\n- 修复了工作区会话和子代理拒绝普通 Bash 命令（如循环和 `source`）的问题\n- 修复了并行子代理的 Bash 命令在 `git status` 较慢的仓库中等待的问题，有时等待时间长达数分钟\n- 修复了计划任务中的子代理获取整个任务，有时会执行所有任务的问题（anthropics/claude-code#115578）\n- 修复了子代理的工作树在其后台工作结束后仍保持锁定状态，或在子代理完成时有消息到达时被删除的问题\n- 修复了在您回退、重试或编辑消息后，Claude 等待已完成的后台代理的问题\n- 修复了“停止”和“Esc”无法结束“立即发送”按钮已移至后台的命令的问题\n- 修复了在“claude agents”中输入“/stop”会启动新会话的问题；现在，它会提示您打开您要的会话，并在该会话中运行“/stop”\n- 修复了长时间后台会话在重启后的第一次交互时卡住的问题\n- 修复了在分支或提交未签出时，`/code-review` 在每次读取时都会请求权限的问题\n- 修复了当 Claude 调用刚刚使用“写入”或“编辑”功能保存在现有技能文件夹中的技能时出现的“未知技能”错误。\n- 修复了自动模式阻止普通工作的问题，该问题表现为自动模式似乎绕过了 Claude Code 本身已禁用的工具，例如 Windows 上的 PowerShell\n- 修复了在您关闭自动记忆功能后，Claude 仍在开放的对话中保存记忆的问题\n- 修复了当`~/.claude/projects`或其中的项目文件夹是符号链接时，`claude purge`报告成功但仍留下数据的问题；现在它将以状态 1 退出，并列出需要手动删除的内容。\n- 修复了在 Claude 编辑超大文件会话中，每次提示时内存使用率过高的问题\n- 修复了小窗口或窄窗口隐藏以下内容的问题：问题和`/model`中的所选选项、MCP 工具提示中的“不再询问”以及`/config`中的长设置名称\n- 修复了在全屏模式下进行选择时滚动会导致复制的文本重复或顺序错乱的问题\n- 修复了在主文件夹中启动 Claude Code 时，macOS 无明显原因要求访问您的文件夹的问题\n- 修复了沙盒命令在 Linux 上有时无法启动的问题，该问题发生在无法写入的文件夹位于无法读取的文件夹内时（anthropics/claude-code#111621）\n- 修复了 Linux 上的 `CLAUDE_CODE_SUBPROCESS_ENV_SCRUB` 阻止 Bash 加载 `~/.profile` 的问题\n- 修复了`/voice on`被拒绝为未知模式的问题（anthropics/claude-code#113361）\n- 修复了`modelPicker`设置中的`opusplan`行未显示在`/model`中的问题（anthropics/claude-code#89690）\n- 修复了OpenTelemetry的活动时间将计算机在回复期间休眠的时间也计入在内的问题（anthropics/claude-code#109242）\n- 修复了云和远程控制会话有时会在权限提示上无限等待、忽略模型切换或替换您选择的权限模式的问题\n- 远程控制：修复了在时钟超前的计算机上一次请求被拒绝后会话即告结束的问题，以及“claude remote-control”将屏幕代码写入日志文件的问题\n- 远程控制：修复了在终端或 VS Code 关闭时重命名会话，但会话仍保留旧名称的问题\n- Windows：修复了日语、中文和韩语的命令输出乱码问题，以及 PowerShell 中的下载和 zip 命令速度缓慢的问题\n- Windows：修复了计算机从睡眠状态唤醒时子代理和工作流出现故障的问题\n- 改进了启动过程：提示现在最多可以提前 2 秒显示\n- 改进的屏幕阅读器模式：MCP 问题和表单、选项卡和 `/diff` 现在会告知所选内容，并且 Ctrl+C 可清除提示中的文本字段\n- 改进的屏幕阅读器模式：向上键和向下键可在“/”和“@”建议之间移动，并且只有当您使用方向键选中命令或键入其全名时，Enter 键才会运行该命令\n- 改进了自动会话标题：现在会以工作目标命名\n- `ANTHROPIC_BASE_URL`代理背后的成本有所改善：子代理的状态行现在使用的token数量大大减少\n- 已更改计划模式：Claude 现在决定是否使用“探索”和“计划”代理，并且仅在正确的方法不明确时才建议使用计划模式\n- 更改了 Claude 向您提问后的行为：在同一条回复中，Claude 原先计划的其他操作将不再执行，而是根据您的回答重新做出决定\n- 更改了自动记忆功能：Claude 可以再次根据您要求其记住的指令（例如“提交后始终推送”）采取行动，而无需每次都询问\n- 将`/release-notes`更改为`/changelog`，该命令显示自您上次更新以来的新内容，并且可以进行搜索；旧名称仍然有效\n- 将`claude login`和`claude logout`改为指向`claude auth login`和`claude auth logout`，而不是启动会话\n- 已将自动模式更改为忽略来自技能、命令和代理的钩子的批准；您的设置和插件中的钩子仍可批准\n- 将自动模式更改为像检查其他命令一样检查沙盒中的 Bash 命令：`sandbox.autoAllowBashIfSandboxed` 不再批准它们，并且针对所有 `Bash` 的询问规则也会询问它们\n- 更改了 Bedrock 和 Vertex 上的 `/model`，使其还列出比使用 `ANTHROPIC_DEFAULT_OPUS_MODEL` 等设置固定的版本更早的版本；使用 `modelPicker` 设置您自己的列表\n- 更改了 macOS 托管首选项配置文件：“设置”下的“cleanupPeriodDays”和“desktopSessionCleanupPeriodDays”再次被忽略，与 2.1.341 之前的情况相同。在“设置”之外设置它们\n- 更改了 macOS 上的计算机使用方式：当您输入新的提示时，Claude 可以再次使用您在过去 24 小时内允许的应用程序\n- 更改了沙盒，使其在您的 PATH 中查找 `@anthropic-ai/sandbox-runtime`；如果 Java 工具失去网络连接，请使用 `--prefix ~/.npm-global` 重新安装\n- 更改了（自 2.1.283 起存在重大变更）包含无效值的托管 `sandbox` 设置：这些设置不再被忽略，并且可以限制命令或阻止启动。`claude doctor` 列出了大多数此类值\n- 针对 Workforce Identity 管理员的变更：在用户更新之前，请向您的身份提供商注册以 `/gateway-sign-in/callback` 结尾的重定向地址，否则他们将无法登录\n- 针对 Claude Desktop 管理员的更改：当只有 `allowedWorkspaceFolders` 启用沙盒时，“代码”选项卡中的沙盒命令可以再次读取已保存的 SSH 和云登录信息\n- Windows：将`claude purge`更改为在少数设置中保留数据并以状态 1 退出，例如`~/.claude`链接到网络共享；其输出列出了需要手动删除的内容\n- 自托管 Runner：添加了有关会话启动的每个步骤所需时间的日志行和指标，以及有关失败的 `PreToolUse` 钩子未检查的工具调用的日志行和指标\n- 自托管 Runner：添加了警告，提示 Anthropic 停止尝试为会话启动 Runner，以及 `--exec-path` 指定的文件无法运行时的情况\n- 自托管 Runner：修复了使用 `--push-outcome-on-release` 的会话在慢速推送后丢失提交的问题\n- 自托管 Runner：修复了 Runner 在遇到无法处理的输出时退出，以及在没有可用临时文件夹的情况下占用会话的问题；现在，有工作指令的 Runner 会持续尝试注册。\n- 自托管 Runner：使用“--push-outcome-on-release”更改了保留磁盘上的恢复会话：当您提交时，旧的副本可能会撤消队友的工作。为每个会话使用新磁盘\n- 自托管 Runner：更改了（破坏性）Claude Code 传递给 Git 的内容。如果您将自己的`git`脚本放在git的位置，并且该脚本会阻止其不认识的内容，则会话和插件安装可能会失败。\n- 自托管 Runner：更改了（重大变更）在 macOS 和 Linux 上可以编辑 Runner 的 `--base-dir` 的用户：其他沙盒会话必须在其内部启动，或者在用户设置或托管设置中允许该操作\n- 自托管 Runner：更改了（重大变更）使用 `--hooks-dir` 的 Runner：如果该文件夹挂起或出现错误 60 秒，Runner 或会话现在可能无法启动\n- 自托管 Runner：更改（重大变更，在 2.1.283 中）包装器的 `--system-prompt` 或 `--append-system-prompt` 文本，以添加到服务器的提示中。要替换它，请使用该标志的 `-file` 形式\n- 自托管 Runner：已更改（自 2.1.283 起存在重大变更）位于检查 TLS 的代理之后的 Anthropic 管理的 Git：将 `GIT_SSL_CAINFO` 设置为其 CA 文件，因为 `GIT_SSL_NO_VERIFY` 可能不再足够\n- 自托管 Runner：更改了`--push-outcome-on-release`：慢速推送最多可保持其会话 15 分钟。让 Runner 有至少 110 秒的时间停止\n- 自托管 Runner：更改了按需 Runner：它们会不断尝试注册，而 `/healthz` 在此期间不予响应。为存活性探测提供两分钟或更长时间\n- 自托管 Runner：更改了主机 `settings.json` 中的后台钩子，即使项目列出了相同的钩子，也能运行；请仅在一个位置列出该钩子，否则它可能会运行两次。\n- 自托管 Runner：更改了可能与您的警报匹配的日志行：在 Runner 退出时查找“account workload drained”，并查找“RefreshToken call:”和“IssueSessionToken call:”\n- [VSCode] 添加了工具，让 Claude 可以查看您最近的终端命令及其输出，并列出您打开的标签页；权限规则可以每次都询问，也可以将其关闭\n- [VSCode] 修复了在权限提示下输入消息后按两次 Enter 键即可批准请求的问题\n- [VSCode] 修复了每次打开窗口时会话列表都会启动 MCP 服务器并运行会话钩子的一个问题\n- [VSCode] 修复了 Claude 读取非常大文件的一部分时窗口冻结的问题\n- [VSCode] 修复了在 Claude 面板中输入 `/model` 后，系统未将模型保存用于新聊天的问题\n- [VSCode] 修复了 Bedrock、Vertex 和 Foundry 上的模型选择器将您停留在您的账户无法使用的模型上的问题\n- [VSCode] 修复了聊天在权限提示自行关闭时从您正在输入内容的文件或聊天中抢占键盘的问题\n- [VSCode] 修复了在您已登录到另一个组织时登录到您所在公司组织的请求被拒绝的问题，以及 MCP 服务器的“重新打开登录页面”导致页面失效的问题\n- [VSCode] 改进了 Claude 回复时的 CPU 使用情况，以及长时间压缩会话的打开速度\n- [VSCode] 改进了短聊天面板中的权限提示和问题：“否”和“提交”按钮不再经常超出视野范围\n- [网页版 Claude Code] 在大多数新的云端会话和远程控制会话中，为正在运行的子代理面板添加了消息框（远程控制需要 Claude Code v2.1.339 或更高版本）\n- [网页版 Claude Code] 当自托管环境中的排队会话被排除在已失败的 Runner 之外时，为管理员添加了“在任何 Runner 上重试”选项\n- [Claude Code网页版] 修复了在云会话中添加代码仓库时，Claude 工作期间侧边面板中不显示任何内容的问题；现在，您选择的代码仓库会立即显示在那里。\n- [网页版 Claude Code] 改进了 /autocompact：您设置的大小现在将保存，以便在同一模型的大多数后续云会话中使用（在终端或 VS Code 中，需要 v2.1.340 或更高版本）\n- [网页版 Claude Code] 改进了一次性、立即运行和 API 触发的计划任务运行：大多数在启动时遇到临时问题的情况现在都会重试，而不是直接失败。\n- [网页版 Claude Code] 改进了在云会话中 Claude 无法访问您所需的仓库时显示的卡片：现在它可以为仓库命名，并且“查看如何解决”将打开对您 GitHub 访问权限的检查\n- [网页版 Claude Code] 改进了因您的 GitHub 邮箱未经验证而导致无法加载仓库或分支时的消息：该消息现已链接到 GitHub 的邮箱设置\n- [远程控制] 在 claude.ai/code 的模型菜单中添加了快速模式开关，在支持快速模式的会话中显示（需要 Claude Code v2.1.340 或更高版本）\n- [Claude标签] 将Slack中的Claude标签从测试版更改为在团队版和企业版套餐中普遍可用',
-          'h': '72a0f86c'
         }
       ]
     },
@@ -80,7 +80,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-14 22:40',
+      'lastOkAt': '2026-12-15 16:37',
       'entryCount': 500,
       'entries': [
         {
@@ -113,7 +113,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-14 22:40',
+      'lastOkAt': '2026-12-15 16:37',
       'entryCount': 105,
       'entries': [
         {
@@ -149,7 +149,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-14 22:40',
+      'lastOkAt': '2026-12-15 16:37',
       'entryCount': 51,
       'entries': [
         {
@@ -194,7 +194,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-14 22:40',
+      'lastOkAt': '2026-12-15 16:37',
       'entryCount': 41,
       'entries': [
         {
@@ -238,7 +238,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-14 22:40',
+      'lastOkAt': '2026-12-15 16:37',
       'entryCount': 200,
       'entries': [
         {
@@ -318,9 +318,21 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-14 22:40',
-      'entryCount': 19,
+      'lastOkAt': '2026-12-15 16:37',
+      'entryCount': 20,
       'entries': [
+        {
+          'version': '4.2.1',
+          'title': '4.2.1',
+          'date': '2026-12-15',
+          'dateRaw': '发布于 2026年12月15日',
+          'tags': [
+            '新功能',
+            '问题修复'
+          ],
+          'url': 'https://zcode.z.ai/changelog',
+          'body': '新功能\n- 会话操作支持撤销与重做，误归档、置顶可一键撤回\n- 工作流因用量上限暂停时会显示提醒卡片\n- 可关闭工作流的自动继续，设置在重启后仍保留\n- 已有资源包时额度提示不再显示购买入口\n问题修复\n- 修复 Windows 安装后文件默认打开方式被错误更改的问题\n- 修复团队套餐可能误用他人席位密钥的问题\n- 修复重复回复被拦截时请求未及时中止的问题\n- 修复会话进行中消息偶发停止刷新的问题\n- 修复模型不可用时需发送消息才能看到报错的问题\n- 修复电脑操作观察结果重复、中文乱码及多处过时提示的问题\n- 电脑操作填写网页表单后会明确提示结果是否已生效\n- 修复特定引号写法导致命令解析卡住无响应的问题\n- 修复日志导出和文件读取时中文被截断乱码的问题\n- 收紧命令权限，git 切换目录仅限当前仓库\n- 连接测试上报不再包含自定义的服务地址\n- 修复草稿目录缺失时新建任务失败的问题\n- 修复窄窗口下供应商菜单竖排、截断和遮挡的问题\n- 修复切换会话或重启后思考时长显示错误的问题\n- 修复大型工作流图部分子任务和箭头显示不全的问题\n- 修复工作流自动恢复后推理档位变化的问题\n- 修复设置中记忆目录与项目匹配错误的问题\n- 修复 Linux 版启动时子进程环境变量异常的问题'
+        },
         {
           'version': '4.2.0',
           'title': '4.2.0',
@@ -332,18 +344,6 @@ window.CHANGELOG = {
           ],
           'url': 'https://zcode.z.ai/changelog',
           'body': '新功能\n- 新增支持加油包购买\n- 新增 Google 官方接口支持和 Gemini 4 模型参数配置\n- 新增 MiniMax M4 模型和 TokenHub 聚合入口\n- 用本应用打开的文件会加入当前会话，图片可直接预览\n- 子代理名称填写有误会就地提示规则，保留名不可用\n问题修复\n- 优化 agent 在输出或思考过程中陷入重复问题\n- Windows 卸载与更新清理前先校验清单，不再误删用户文件\n- 升级时的数据迁移更稳妥，被中断或损坏也能恢复\n- 默认模式下，修改记忆文件前会先请求确认，避免未授权修改\n- 工作流脚本只能执行已声明的命令，伪造请求会被拦截\n- 工作流设置变更后，已打开的草稿也会同步生效\n- API 密钥无效时会明确提示配置问题，不再模糊报错\n- 修复 Windows 125% 缩放下密钥输入框下划线不显示的问题\n- 修复 Linux 窗口静止时圆角被裁剪的问题\n- 远程服务器升级失败后会显示真实状态和失败原因\n- 修复 Z.AI 登录令牌不保存的问题，并增加登录提示\n- 修复 SFTP 上传中连接断开导致挂起的问题\n- 分支对比更可靠，超大改动自动截断、子目录项目也准确\n- 冲突文件可正常查看与最新版本的差异\n- 展开一个对比文件不再收起其他文件\n- 修复更改数据目录后项目记忆读取位置错误的问题\n- 上传反馈的日志会统一脱敏，处理失败也不上传原文\n- 钩子缺少脚本入口时会说明原因，并指引正确写法\n- 描述超长的技能现在能正常加载\n- 残留未删干净的 Git 工作树可以重新删除\n- 登录页默认区域按系统语言判断，手动选择会被记住\n- 会话附件上限从 8 个提升到 10 个，与手机端一致\n- 修复分组工具记录缺少图标的问题'
-        },
-        {
-          'version': '4.1.2',
-          'title': '4.1.2',
-          'date': '2026-12-01',
-          'dateRaw': '发布于 2026年12月1日',
-          'tags': [
-            '新功能',
-            '问题修复'
-          ],
-          'url': 'https://zcode.z.ai/changelog',
-          'body': '新功能\n- 远程项目支持工作树，并可在设置的「工作树」页面统一管理\n- 右侧面板新建标签页时新增搜索和访问，可快速访问浏览器或查找文件和功能\n- 文本、PDF、视频和 Office 附件可直接在右侧面板预览\n- MCP 设置新增开关，同项目的会话可共用一个进程\n- 主智能体选择 GLM-5.4 模型，内置子智能体选择「默认」时自动组合采用 GLM-5.3-Flash 模型\n- 后台子智能体回复后可继续执行自身任务，状态显示更准确\n- 超过 10 页的 PDF 改为分页引用，由模型按需读取\n- 浏览器任务可操控你的 Chrome 或 Edge，并支持设置默认浏览器\n- 智能体最新一轮的文件改动会保留，可直接进入审查\n- 并行任务显示各阶段数量与失败汇总\n- 目录和「变更」区新增 Git 菜单，可快速提交和推送\n- 新增西班牙语、巴西葡语等五种界面语言\n- 大文本预览上限提升到 512 KB，超出时可打开原文件\n- 内置浏览器的「最近访问」显示页面预览图\n- 对话注释不再限制最多 8 条\n- JS 代码引用了跨调用的变量时，结果会附加提示\n- 停止或删除分享前会提示附件访问的剩余时限\n- 优化图标、间距、滚动条等界面细节\n问题修复\n- 修复特殊字符文本导致会话卡死、无法继续的问题\n- 修复技能目录含无法读取条目时应用崩溃的问题\n- 修复切换深浅色主题后代码块颜色不刷新的问题\n- 修复恢复待安装更新时可能下载已下架版本的问题\n- 修复 Windows 更新校验偶发失败导致无法安装的问题\n- 修复「复制到新工作树」在文件变更后失败的问题\n- 修复工作树任务中浏览器接管报错的问题\n- 手机和网页远程控制可正常打开工作树中的任务\n- 重新发送编辑内容时，可选择是否回退文件改动\n- 修复草稿恢复时输入框已有内容被清空的问题\n- 修复编辑后重发的消息执行内容不正确的问题\n- 修复新建会话后侧边栏未定位到新会话的问题\n- 修复 Windows 旧版源工作区会话无法恢复的问题\n- 远程连接能正确识别 Windows 自带的命令行\n- 修复 .ts 文件被误当作视频打开的问题\n- 修复本机链接紧贴中文标点时预览卡吞掉后文的问题\n- 修复代码评论遇特殊引号时正文显示异常的问题\n- 修复评论框输入中点击外部被误关闭的问题\n- 修复文件右键菜单加载打开方式时选项跳动的问题\n- 打开配置了 Git 过滤器的仓库不再触发外部程序\n- 修复未推送改动统计遗漏未提交文件的问题\n- 修复手动取消归档的会话又被自动归档的问题\n- 修复自定义模型档位失效时新建任务的显示问题\n- 修复创建会话接口无法指定思考档位的问题\n- 修复窄窗口下仓库导航位置跳动的问题\n- 修复部分报错固定显示中文、不跟随界面语言的问题\n- 修复自动化与插件市场页缺少窗口按钮的问题\n- 修复会话中模型切换提示显示不准确的问题\n- 内置浏览器打开本地非网页文件时改为文件预览\n- 修复预览页面打开与写回文件缺少校验的问题'
         }
       ]
     },
@@ -355,7 +355,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-14 22:40',
+      'lastOkAt': '2026-12-15 16:37',
       'entryCount': 98,
       'entries': [
         {
