@@ -780,10 +780,12 @@ window.MODEL_MAP_AUTO = {
         'GPT-6.3 Astra',
         'GPT-6.3 Astra (Max)',
         'GPT-6.3 Astra (high)',
+        'GPT-6.3 Astra (max)',
         'GPT-6.3 Astra（灰度）',
         'Gpt 6.3 Astra',
         'gpt-6.3-astra',
-        'gpt-6.3-astra-gray'
+        'gpt-6.3-astra-gray',
+        'gpt-6.3-astra-max'
       ],
       'auto': true
     },

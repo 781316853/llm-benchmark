@@ -8,7 +8,7 @@ window.FRONTIERCS = {
   'url': 'https://frontier-cs.org/assets/js/fcs2-data.js',
   'officialUrl': 'https://frontier-cs.org/',
   'updated': 'December 12, 2026',
-  'refreshedAt': '2026-12-15 16:37',
+  'refreshedAt': '2026-12-15 20:54',
   'stats': {
     'models': 28
   },

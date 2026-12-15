@@ -10,7 +10,7 @@ window.VALSVIBECODE = {
   'officialUrl': 'https://www.vals.ai/benchmarks/vibe-code',
   'version': '1.1.1',
   'updated': '2026-12-11',
-  'refreshedAt': '2026-12-15 16:37',
+  'refreshedAt': '2026-12-15 20:54',
   'harnesses': [
     'OpenHands'
   ],

@@ -3,7 +3,7 @@
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
   'updated': '2026-12-15',
-  'refreshedAt': '2026-12-15 16:37',
+  'refreshedAt': '2026-12-15 20:54',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -15,7 +15,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-15 16:37',
+      'lastOkAt': '2026-12-15 20:54',
       'entryCount': 137,
       'entries': [
         {
@@ -48,7 +48,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-15 16:37',
+      'lastOkAt': '2026-12-15 20:54',
       'entryCount': 282,
       'entries': [
         {
@@ -80,7 +80,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-15 16:37',
+      'lastOkAt': '2026-12-15 20:54',
       'entryCount': 500,
       'entries': [
         {
@@ -113,7 +113,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-15 16:37',
+      'lastOkAt': '2026-12-15 20:54',
       'entryCount': 105,
       'entries': [
         {
@@ -149,7 +149,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-15 16:37',
+      'lastOkAt': '2026-12-15 20:54',
       'entryCount': 51,
       'entries': [
         {
@@ -194,7 +194,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-15 16:37',
+      'lastOkAt': '2026-12-15 20:54',
       'entryCount': 41,
       'entries': [
         {
@@ -238,7 +238,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-15 16:37',
+      'lastOkAt': '2026-12-15 20:54',
       'entryCount': 200,
       'entries': [
         {
@@ -318,7 +318,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-15 16:37',
+      'lastOkAt': '2026-12-15 20:54',
       'entryCount': 20,
       'entries': [
         {
@@ -355,7 +355,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-15 16:37',
+      'lastOkAt': '2026-12-15 20:54',
       'entryCount': 98,
       'entries': [
         {

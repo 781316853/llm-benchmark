@@ -188,7 +188,7 @@ window.QUALITY = {
       'id': 'designarena',
       'name': 'DesignArena',
       'status': 'ok',
-      'modelCount': 213,
+      'modelCount': 214,
       'updated': '2026-12-15',
       'ageDays': 0,
       'completeness': 1,
@@ -234,7 +234,7 @@ window.QUALITY = {
       'id': 'frontiermath_v2',
       'name': 'FrontierMath v2',
       'status': 'ok',
-      'modelCount': 79,
+      'modelCount': 80,
       'updated': '2026-12-15',
       'ageDays': 0,
       'completeness': 1,
@@ -545,11 +545,11 @@ window.QUALITY = {
         'vals_tax_agent'
       ],
       'scores': {
-        'designarena': 1226,
+        'designarena': 1227,
         'vals_tax_agent': 6.18
       },
-      'mean': 616.1,
-      'stddev': 609.91,
+      'mean': 616.6,
+      'stddev': 610.41,
       'flag': 'alert'
     },
     {
@@ -811,11 +811,11 @@ window.QUALITY = {
         'gpqa_diamond'
       ],
       'scores': {
-        'designarena': 1204,
+        'designarena': 1205,
         'gpqa_diamond': 82.4
       },
-      'mean': 643.2,
-      'stddev': 560.8,
+      'mean': 643.7,
+      'stddev': 561.3,
       'flag': 'alert'
     },
     {
@@ -843,11 +843,11 @@ window.QUALITY = {
         'gpqa_diamond'
       ],
       'scores': {
-        'designarena': 1198.75,
+        'designarena': 1199,
         'gpqa_diamond': 88.1
       },
-      'mean': 643.4,
-      'stddev': 555.32,
+      'mean': 643.6,
+      'stddev': 555.45,
       'flag': 'alert'
     },
     {
@@ -979,11 +979,11 @@ window.QUALITY = {
         'gpqa_diamond'
       ],
       'scores': {
-        'designarena': 1178,
+        'designarena': 1179,
         'gpqa_diamond': 75
       },
-      'mean': 626.5,
-      'stddev': 551.5,
+      'mean': 627,
+      'stddev': 552,
       'flag': 'alert'
     },
     {
@@ -998,12 +998,12 @@ window.QUALITY = {
       ],
       'scores': {
         'deepswe_v10': 18,
-        'designarena': 1313,
+        'designarena': 1314,
         'gpqa_diamond': 86.2,
         'lastexam_v10': 28.1
       },
-      'mean': 361.3,
-      'stddev': 550.07,
+      'mean': 361.6,
+      'stddev': 550.5,
       'flag': 'alert'
     },
     {
@@ -1219,6 +1219,28 @@ window.QUALITY = {
       'flag': 'alert'
     },
     {
+      'canonId': 'Kimi-K2.6',
+      'name': 'kimi-k2-6',
+      'vendor': 'Moonshot',
+      'sources': [
+        'deepswe_v10',
+        'designarena',
+        'gpqa_diamond',
+        'lastexam_v10',
+        'vals_tax_agent'
+      ],
+      'scores': {
+        'deepswe_v10': 24,
+        'designarena': 1315,
+        'gpqa_diamond': 90.5,
+        'lastexam_v10': 21.7,
+        'vals_tax_agent': 12.4
+      },
+      'mean': 292.7,
+      'stddev': 511.9,
+      'flag': 'alert'
+    },
+    {
       'canonId': 'Qwen3.7-Max',
       'name': 'qwen3-7-max',
       'vendor': 'Alibaba',
@@ -1238,28 +1260,6 @@ window.QUALITY = {
       },
       'mean': 295,
       'stddev': 511.78,
-      'flag': 'alert'
-    },
-    {
-      'canonId': 'Kimi-K2.6',
-      'name': 'kimi-k2-6',
-      'vendor': 'Moonshot',
-      'sources': [
-        'deepswe_v10',
-        'designarena',
-        'gpqa_diamond',
-        'lastexam_v10',
-        'vals_tax_agent'
-      ],
-      'scores': {
-        'deepswe_v10': 24,
-        'designarena': 1314,
-        'gpqa_diamond': 90.5,
-        'lastexam_v10': 21.7,
-        'vals_tax_agent': 12.4
-      },
-      'mean': 292.5,
-      'stddev': 511.5,
       'flag': 'alert'
     },
     {
@@ -1463,11 +1463,11 @@ window.QUALITY = {
         'gpqa_diamond'
       ],
       'scores': {
-        'designarena': 1072,
+        'designarena': 1073,
         'gpqa_diamond': 81.1
       },
-      'mean': 576.6,
-      'stddev': 495.45,
+      'mean': 577.1,
+      'stddev': 495.95,
       'flag': 'alert'
     },
     {
@@ -1575,6 +1575,60 @@ window.QUALITY = {
       'flag': 'alert'
     },
     {
+      'canonId': 'Muse Ember 1 1',
+      'name': 'Muse Ember 1.1',
+      'vendor': 'Meta',
+      'sources': [
+        'designarena',
+        'hle_diamond',
+        'lastexam_v10',
+        'vals_finance_agent',
+        'vals_finance_index',
+        'vals_emb',
+        'vals_tax_agent'
+      ],
+      'scores': {
+        'designarena': 1436,
+        'hle_diamond': 29,
+        'lastexam_v10': 66.4,
+        'vals_finance_agent': 64.17,
+        'vals_finance_index': 60.62,
+        'vals_emb': 73.61,
+        'vals_tax_agent': 34.13
+      },
+      'mean': 252,
+      'stddev': 483.62,
+      'flag': 'alert'
+    },
+    {
+      'canonId': 'GPT 6.3 Astra',
+      'name': 'GPT-6.3 Astra (max)',
+      'vendor': 'OpenAI',
+      'sources': [
+        'designarena',
+        'frontiercs',
+        'hle_diamond',
+        'vals_index',
+        'vals_finance_agent',
+        'vals_finance_index',
+        'vals_emb',
+        'vals_tax_agent'
+      ],
+      'scores': {
+        'designarena': 1522,
+        'frontiercs': 64.4,
+        'hle_diamond': 66.3,
+        'vals_index': 71.74,
+        'vals_finance_agent': 65.95,
+        'vals_finance_index': 62.32,
+        'vals_emb': 78.24,
+        'vals_tax_agent': 31.03
+      },
+      'mean': 245.2,
+      'stddev': 482.74,
+      'flag': 'alert'
+    },
+    {
       'canonId': 'Mistral Large 4 Oss',
       'name': 'Mistral Large 4 (OSS)',
       'vendor': 'Mistral',
@@ -1660,32 +1714,6 @@ window.QUALITY = {
       },
       'mean': 526.7,
       'stddev': 476.35,
-      'flag': 'alert'
-    },
-    {
-      'canonId': 'Muse Ember 1 1',
-      'name': 'Muse Ember 1.1',
-      'vendor': 'Meta',
-      'sources': [
-        'designarena',
-        'hle_diamond',
-        'lastexam_v10',
-        'vals_finance_agent',
-        'vals_finance_index',
-        'vals_emb',
-        'vals_tax_agent'
-      ],
-      'scores': {
-        'designarena': 1415,
-        'hle_diamond': 29,
-        'lastexam_v10': 66.4,
-        'vals_finance_agent': 64.17,
-        'vals_finance_index': 60.62,
-        'vals_emb': 73.61,
-        'vals_tax_agent': 34.13
-      },
-      'mean': 249,
-      'stddev': 476.28,
       'flag': 'alert'
     },
     {
@@ -2031,6 +2059,36 @@ window.QUALITY = {
       'flag': 'alert'
     },
     {
+      'canonId': 'MiniMax M4',
+      'name': 'MiniMax-M4',
+      'vendor': 'MiniMax',
+      'sources': [
+        'designarena',
+        'frontiercs',
+        'frontierrsi',
+        'hle_diamond',
+        'vals_index',
+        'vals_finance_agent',
+        'vals_finance_index',
+        'vals_emb',
+        'vals_tax_agent'
+      ],
+      'scores': {
+        'designarena': 1418,
+        'frontiercs': 46.8,
+        'frontierrsi': 15.7,
+        'hle_diamond': 43.7,
+        'vals_index': 61.9,
+        'vals_finance_agent': 66.67,
+        'vals_finance_index': 63.74,
+        'vals_emb': 72.83,
+        'vals_tax_agent': 44.51
+      },
+      'mean': 203.8,
+      'stddev': 429.6,
+      'flag': 'alert'
+    },
+    {
       'canonId': 'Mercury 3',
       'name': 'Mercury 3',
       'vendor': 'Inception',
@@ -2054,36 +2112,6 @@ window.QUALITY = {
       },
       'mean': 226.4,
       'stddev': 428.95,
-      'flag': 'alert'
-    },
-    {
-      'canonId': 'MiniMax M4',
-      'name': 'MiniMax-M4',
-      'vendor': 'MiniMax',
-      'sources': [
-        'designarena',
-        'frontiercs',
-        'frontierrsi',
-        'hle_diamond',
-        'vals_index',
-        'vals_finance_agent',
-        'vals_finance_index',
-        'vals_emb',
-        'vals_tax_agent'
-      ],
-      'scores': {
-        'designarena': 1412,
-        'frontiercs': 46.8,
-        'frontierrsi': 15.7,
-        'hle_diamond': 43.7,
-        'vals_index': 61.9,
-        'vals_finance_agent': 66.67,
-        'vals_finance_index': 63.74,
-        'vals_emb': 72.83,
-        'vals_tax_agent': 44.51
-      },
-      'mean': 203.1,
-      'stddev': 427.72,
       'flag': 'alert'
     },
     {
@@ -2141,38 +2169,6 @@ window.QUALITY = {
       'flag': 'alert'
     },
     {
-      'canonId': 'GPT-6.2 Sol',
-      'name': 'GPT-6.2 Sol',
-      'vendor': 'OpenAI',
-      'sources': [
-        'designarena',
-        'frontiercs',
-        'frontierrsi',
-        'gpqa_diamond',
-        'hle_diamond',
-        'vals_index',
-        'vals_finance_agent',
-        'vals_finance_index',
-        'vals_emb',
-        'vals_tax_agent'
-      ],
-      'scores': {
-        'designarena': 1460,
-        'frontiercs': 53.3,
-        'frontierrsi': 19.5,
-        'gpqa_diamond': 96,
-        'hle_diamond': 58.3,
-        'vals_index': 65,
-        'vals_finance_agent': 58.91,
-        'vals_finance_index': 56.66,
-        'vals_emb': 74.29,
-        'vals_tax_agent': 24.84
-      },
-      'mean': 196.7,
-      'stddev': 421.62,
-      'flag': 'alert'
-    },
-    {
       'canonId': 'Grok 4.5',
       'name': 'Grok 4.5',
       'vendor': 'xAI',
@@ -2198,6 +2194,38 @@ window.QUALITY = {
       },
       'mean': 208.7,
       'stddev': 419.38,
+      'flag': 'alert'
+    },
+    {
+      'canonId': 'GPT-6.2 Sol',
+      'name': 'GPT-6.2 Sol',
+      'vendor': 'OpenAI',
+      'sources': [
+        'designarena',
+        'frontiercs',
+        'frontierrsi',
+        'gpqa_diamond',
+        'hle_diamond',
+        'vals_index',
+        'vals_finance_agent',
+        'vals_finance_index',
+        'vals_emb',
+        'vals_tax_agent'
+      ],
+      'scores': {
+        'designarena': 1448,
+        'frontiercs': 53.3,
+        'frontierrsi': 19.5,
+        'gpqa_diamond': 96,
+        'hle_diamond': 58.3,
+        'vals_index': 65,
+        'vals_finance_agent': 58.91,
+        'vals_finance_index': 56.66,
+        'vals_emb': 74.29,
+        'vals_tax_agent': 24.84
+      },
+      'mean': 195.5,
+      'stddev': 418.03,
       'flag': 'alert'
     },
     {
@@ -2351,13 +2379,13 @@ window.QUALITY = {
         'datalearner': 51.8,
         'deepswe_v11': 52,
         'deepswe_v10': 56,
-        'designarena': 1235,
+        'designarena': 1235.75,
         'gpqa_diamond': 89.9,
         'lastexam_v10': 37.3,
         'posttrainbench': 17.76
       },
-      'mean': 220,
-      'stddev': 414.87,
+      'mean': 220.1,
+      'stddev': 415.14,
       'flag': 'alert'
     },
     {
@@ -2435,45 +2463,15 @@ window.QUALITY = {
       'scores': {
         'datalearner': 74.9,
         'deepswe_v11': 74.9,
-        'designarena': 1305,
+        'designarena': 1304.5,
         'hle_diamond': 32.7,
         'vals_finance_agent': 64.71,
         'vals_finance_index': 58.05,
         'vals_emb': 66.18,
         'vals_tax_agent': 34.4
       },
-      'mean': 213.9,
-      'stddev': 412.7,
-      'flag': 'alert'
-    },
-    {
-      'canonId': 'Gemini 4 Hydrogen',
-      'name': 'Gemini 4 Hydrogen',
-      'vendor': 'Google',
-      'sources': [
-        'designarena',
-        'frontiercs',
-        'gpqa_diamond',
-        'hle_diamond',
-        'vals_index',
-        'vals_finance_agent',
-        'vals_finance_index',
-        'vals_emb',
-        'vals_tax_agent'
-      ],
-      'scores': {
-        'designarena': 1377,
-        'frontiercs': 46.8,
-        'gpqa_diamond': 96.78,
-        'hle_diamond': 52.6,
-        'vals_index': 67.3,
-        'vals_finance_agent': 65.12,
-        'vals_finance_index': 66.14,
-        'vals_emb': 75.8,
-        'vals_tax_agent': 52.31
-      },
-      'mean': 211.1,
-      'stddev': 412.45,
+      'mean': 213.8,
+      'stddev': 412.53,
       'flag': 'alert'
     },
     {
@@ -2494,14 +2492,44 @@ window.QUALITY = {
         'datalearner': 50.94,
         'deepswe_v11': 59,
         'deepswe_v10': 58,
-        'designarena': 1296,
+        'designarena': 1297,
         'gpqa_diamond': 93.6,
         'lastexam_v10': 45.1,
         'posttrainbench': 30.83,
         'vals_tax_agent': 30
       },
-      'mean': 207.9,
-      'stddev': 411.67,
+      'mean': 208.1,
+      'stddev': 412.01,
+      'flag': 'alert'
+    },
+    {
+      'canonId': 'Gemini 4 Hydrogen',
+      'name': 'Gemini 4 Hydrogen',
+      'vendor': 'Google',
+      'sources': [
+        'designarena',
+        'frontiercs',
+        'gpqa_diamond',
+        'hle_diamond',
+        'vals_index',
+        'vals_finance_agent',
+        'vals_finance_index',
+        'vals_emb',
+        'vals_tax_agent'
+      ],
+      'scores': {
+        'designarena': 1375,
+        'frontiercs': 46.8,
+        'gpqa_diamond': 96.78,
+        'hle_diamond': 52.6,
+        'vals_index': 67.3,
+        'vals_finance_agent': 65.12,
+        'vals_finance_index': 66.14,
+        'vals_emb': 75.8,
+        'vals_tax_agent': 52.31
+      },
+      'mean': 210.9,
+      'stddev': 411.82,
       'flag': 'alert'
     },
     {
@@ -2533,38 +2561,6 @@ window.QUALITY = {
       'flag': 'alert'
     },
     {
-      'canonId': 'Qwen4-Max',
-      'name': 'Qwen4-Max',
-      'vendor': 'Alibaba',
-      'sources': [
-        'datalearner',
-        'deepswe_v11',
-        'designarena',
-        'frontiercs',
-        'hle_diamond',
-        'posttrainbench',
-        'vals_finance_agent',
-        'vals_finance_index',
-        'vals_emb',
-        'vals_tax_agent'
-      ],
-      'scores': {
-        'datalearner': 75.7,
-        'deepswe_v11': 75.7,
-        'designarena': 1422,
-        'frontiercs': 43.8,
-        'hle_diamond': 44.9,
-        'posttrainbench': 36.72,
-        'vals_finance_agent': 66.68,
-        'vals_finance_index': 61.99,
-        'vals_emb': 70.83,
-        'vals_tax_agent': 40.35
-      },
-      'mean': 193.9,
-      'stddev': 409.62,
-      'flag': 'alert'
-    },
-    {
       'canonId': 'Muse Spark Open',
       'name': 'Muse Spark Open',
       'vendor': 'Meta',
@@ -2592,6 +2588,38 @@ window.QUALITY = {
       },
       'mean': 198.7,
       'stddev': 408.18,
+      'flag': 'alert'
+    },
+    {
+      'canonId': 'Qwen4-Max',
+      'name': 'Qwen4-Max',
+      'vendor': 'Alibaba',
+      'sources': [
+        'datalearner',
+        'deepswe_v11',
+        'designarena',
+        'frontiercs',
+        'hle_diamond',
+        'posttrainbench',
+        'vals_finance_agent',
+        'vals_finance_index',
+        'vals_emb',
+        'vals_tax_agent'
+      ],
+      'scores': {
+        'datalearner': 75.7,
+        'deepswe_v11': 75.7,
+        'designarena': 1415,
+        'frontiercs': 43.8,
+        'hle_diamond': 44.9,
+        'posttrainbench': 36.72,
+        'vals_finance_agent': 66.68,
+        'vals_finance_index': 61.99,
+        'vals_emb': 70.83,
+        'vals_tax_agent': 40.35
+      },
+      'mean': 193.2,
+      'stddev': 407.53,
       'flag': 'alert'
     },
     {
@@ -2642,14 +2670,14 @@ window.QUALITY = {
         'datalearner': 48.56,
         'deepswe_v11': 70,
         'deepswe_v10': 69.6,
-        'designarena': 1281,
+        'designarena': 1282,
         'gpqa_diamond': 93.31,
         'hle_diamond': 28.8,
         'lastexam_v10': 50.7,
         'vals_tax_agent': 30.04
       },
-      'mean': 209,
-      'stddev': 405.68,
+      'mean': 209.1,
+      'stddev': 406.01,
       'flag': 'alert'
     },
     {
@@ -2760,7 +2788,7 @@ window.QUALITY = {
       'scores': {
         'datalearner': 74.3,
         'deepswe_v11': 74.3,
-        'designarena': 1461,
+        'designarena': 1462,
         'frontierrsi': 27.4,
         'hle_diamond': 74.3,
         'posttrainbench': 44.64,
@@ -2770,8 +2798,8 @@ window.QUALITY = {
         'vals_emb': 77.38,
         'vals_tax_agent': 32.09
       },
-      'mean': 188.1,
-      'stddev': 402.9,
+      'mean': 188.2,
+      'stddev': 403.18,
       'flag': 'alert'
     },
     {
@@ -2803,6 +2831,34 @@ window.QUALITY = {
       'flag': 'alert'
     },
     {
+      'canonId': 'Inkling',
+      'name': 'Inkling',
+      'vendor': 'Thinking Machines',
+      'sources': [
+        'designarena',
+        'gpqa_diamond',
+        'hle_diamond',
+        'vals_index',
+        'vals_finance_agent',
+        'vals_finance_index',
+        'vals_emb',
+        'vals_tax_agent'
+      ],
+      'scores': {
+        'designarena': 1245,
+        'gpqa_diamond': 88.26,
+        'hle_diamond': 10.6,
+        'vals_index': 28.31,
+        'vals_finance_agent': 49.87,
+        'vals_finance_index': 38.25,
+        'vals_emb': 40.97,
+        'vals_tax_agent': 15.29
+      },
+      'mean': 189.6,
+      'stddev': 399.55,
+      'flag': 'alert'
+    },
+    {
       'canonId': 'Grok 4.7',
       'name': 'Grok 4.7',
       'vendor': 'xAI',
@@ -2830,34 +2886,6 @@ window.QUALITY = {
       },
       'mean': 191,
       'stddev': 399.4,
-      'flag': 'alert'
-    },
-    {
-      'canonId': 'Inkling',
-      'name': 'Inkling',
-      'vendor': 'Thinking Machines',
-      'sources': [
-        'designarena',
-        'gpqa_diamond',
-        'hle_diamond',
-        'vals_index',
-        'vals_finance_agent',
-        'vals_finance_index',
-        'vals_emb',
-        'vals_tax_agent'
-      ],
-      'scores': {
-        'designarena': 1244,
-        'gpqa_diamond': 88.26,
-        'hle_diamond': 10.6,
-        'vals_index': 28.31,
-        'vals_finance_agent': 49.87,
-        'vals_finance_index': 38.25,
-        'vals_emb': 40.97,
-        'vals_tax_agent': 15.29
-      },
-      'mean': 189.4,
-      'stddev': 399.22,
       'flag': 'alert'
     },
     {
@@ -2976,7 +3004,7 @@ window.QUALITY = {
         'vals_tax_agent'
       ],
       'scores': {
-        'designarena': 1432,
+        'designarena': 1434,
         'frontiercs': 57.5,
         'frontierrsi': 32.5,
         'gpqa_diamond': 96.28,
@@ -2988,8 +3016,8 @@ window.QUALITY = {
         'vals_emb': 76.46,
         'vals_tax_agent': 54.89
       },
-      'mean': 187.5,
-      'stddev': 393.9,
+      'mean': 187.6,
+      'stddev': 394.47,
       'flag': 'alert'
     },
     {
@@ -3111,7 +3139,7 @@ window.QUALITY = {
       'scores': {
         'datalearner': 78.8,
         'deepswe_v11': 78.8,
-        'designarena': 1446,
+        'designarena': 1445,
         'frontiercs': 34,
         'frontierrsi': 13.5,
         'hle_diamond': 34.7,
@@ -3122,8 +3150,8 @@ window.QUALITY = {
         'vals_emb': 72.5,
         'vals_tax_agent': 36.27
       },
-      'mean': 167.4,
-      'stddev': 386.09,
+      'mean': 167.3,
+      'stddev': 385.82,
       'flag': 'alert'
     },
     {
@@ -3218,7 +3246,7 @@ window.QUALITY = {
       'scores': {
         'datalearner': 72.06,
         'deepswe_v11': 74,
-        'designarena': 1445.5,
+        'designarena': 1446.5,
         'frontiercs': 51.4,
         'frontierrsi': 18.1,
         'gpqa_diamond': 96.26,
@@ -3230,8 +3258,8 @@ window.QUALITY = {
         'vals_emb': 72.68,
         'vals_tax_agent': 20.72
       },
-      'mean': 163.7,
-      'stddev': 370.59,
+      'mean': 163.8,
+      'stddev': 370.86,
       'flag': 'alert'
     },
     {
@@ -3269,44 +3297,6 @@ window.QUALITY = {
       'flag': 'alert'
     },
     {
-      'canonId': 'Claude Opus 5.5',
-      'name': 'Claude Opus 5.5',
-      'vendor': 'Anthropic',
-      'sources': [
-        'datalearner',
-        'deepswe_v11',
-        'designarena',
-        'frontiercs',
-        'frontierrsi',
-        'hle_diamond',
-        'lastexam_v10',
-        'posttrainbench',
-        'vals_index',
-        'vals_finance_agent',
-        'vals_finance_index',
-        'vals_emb',
-        'vals_tax_agent'
-      ],
-      'scores': {
-        'datalearner': 74.2,
-        'deepswe_v11': 74.2,
-        'designarena': 1439,
-        'frontiercs': 54.1,
-        'frontierrsi': 30.2,
-        'hle_diamond': 54.6,
-        'lastexam_v10': 63.2,
-        'posttrainbench': 43.8,
-        'vals_index': 68.6,
-        'vals_finance_agent': 67.85,
-        'vals_finance_index': 65.34,
-        'vals_emb': 75.84,
-        'vals_tax_agent': 44.54
-      },
-      'mean': 165.8,
-      'stddev': 367.78,
-      'flag': 'alert'
-    },
-    {
       'canonId': 'Beam',
       'name': 'Beam',
       'vendor': 'Reflection AI',
@@ -3336,6 +3326,44 @@ window.QUALITY = {
       },
       'mean': 167.4,
       'stddev': 367.54,
+      'flag': 'alert'
+    },
+    {
+      'canonId': 'Claude Opus 5.5',
+      'name': 'Claude Opus 5.5',
+      'vendor': 'Anthropic',
+      'sources': [
+        'datalearner',
+        'deepswe_v11',
+        'designarena',
+        'frontiercs',
+        'frontierrsi',
+        'hle_diamond',
+        'lastexam_v10',
+        'posttrainbench',
+        'vals_index',
+        'vals_finance_agent',
+        'vals_finance_index',
+        'vals_emb',
+        'vals_tax_agent'
+      ],
+      'scores': {
+        'datalearner': 74.2,
+        'deepswe_v11': 74.2,
+        'designarena': 1438,
+        'frontiercs': 54.1,
+        'frontierrsi': 30.2,
+        'hle_diamond': 54.6,
+        'lastexam_v10': 63.2,
+        'posttrainbench': 43.8,
+        'vals_index': 68.6,
+        'vals_finance_agent': 67.85,
+        'vals_finance_index': 65.34,
+        'vals_emb': 75.84,
+        'vals_tax_agent': 44.54
+      },
+      'mean': 165.7,
+      'stddev': 367.51,
       'flag': 'alert'
     },
     {
@@ -3502,7 +3530,7 @@ window.QUALITY = {
       'scores': {
         'datalearner': 77.9,
         'deepswe_v11': 77.9,
-        'designarena': 1381,
+        'designarena': 1382,
         'frontiercs': 50.5,
         'frontierrsi': 20.8,
         'gpqa_diamond': 96.4,
@@ -3515,47 +3543,7 @@ window.QUALITY = {
         'vals_tax_agent': 49.22
       },
       'mean': 161.5,
-      'stddev': 352.58,
-      'flag': 'alert'
-    },
-    {
-      'canonId': 'GPT-6.1 Sol',
-      'name': 'GPT-6.1 Sol',
-      'vendor': 'OpenAI',
-      'sources': [
-        'datalearner',
-        'deepswe_v11',
-        'designarena',
-        'frontiercs',
-        'frontierrsi',
-        'gpqa_diamond',
-        'hle_diamond',
-        'lastexam_v10',
-        'posttrainbench',
-        'vals_index',
-        'vals_finance_agent',
-        'vals_finance_index',
-        'vals_emb',
-        'vals_tax_agent'
-      ],
-      'scores': {
-        'datalearner': 75.2,
-        'deepswe_v11': 75.2,
-        'designarena': 1412,
-        'frontiercs': 44.1,
-        'frontierrsi': 19.7,
-        'gpqa_diamond': 95.39,
-        'hle_diamond': 53.2,
-        'lastexam_v10': 58.6,
-        'posttrainbench': 38.79,
-        'vals_index': 62.55,
-        'vals_finance_agent': 61.82,
-        'vals_finance_index': 55.81,
-        'vals_emb': 71.09,
-        'vals_tax_agent': 21.75
-      },
-      'mean': 153.2,
-      'stddev': 349.69,
+      'stddev': 352.84,
       'flag': 'alert'
     },
     {
@@ -3582,7 +3570,7 @@ window.QUALITY = {
         'datalearner': 68.5,
         'deepswe_v11': 69,
         'deepswe_v10': 67.5,
-        'designarena': 1409,
+        'designarena': 1410,
         'frontiercs': 27.3,
         'gpqa_diamond': 93.54,
         'hle_diamond': 21.7,
@@ -3595,7 +3583,47 @@ window.QUALITY = {
         'vals_tax_agent': 33.37
       },
       'mean': 151,
-      'stddev': 349.45,
+      'stddev': 349.71,
+      'flag': 'alert'
+    },
+    {
+      'canonId': 'GPT-6.1 Sol',
+      'name': 'GPT-6.1 Sol',
+      'vendor': 'OpenAI',
+      'sources': [
+        'datalearner',
+        'deepswe_v11',
+        'designarena',
+        'frontiercs',
+        'frontierrsi',
+        'gpqa_diamond',
+        'hle_diamond',
+        'lastexam_v10',
+        'posttrainbench',
+        'vals_index',
+        'vals_finance_agent',
+        'vals_finance_index',
+        'vals_emb',
+        'vals_tax_agent'
+      ],
+      'scores': {
+        'datalearner': 75.2,
+        'deepswe_v11': 75.2,
+        'designarena': 1410,
+        'frontiercs': 44.1,
+        'frontierrsi': 19.7,
+        'gpqa_diamond': 95.39,
+        'hle_diamond': 53.2,
+        'lastexam_v10': 58.6,
+        'posttrainbench': 38.79,
+        'vals_index': 62.55,
+        'vals_finance_agent': 61.82,
+        'vals_finance_index': 55.81,
+        'vals_emb': 71.09,
+        'vals_tax_agent': 21.75
+      },
+      'mean': 153.1,
+      'stddev': 349.17,
       'flag': 'alert'
     },
     {
@@ -3622,7 +3650,7 @@ window.QUALITY = {
         'datalearner': 75.5,
         'deepswe_v11': 75.5,
         'deepswe_v10': 75.5,
-        'designarena': 1406,
+        'designarena': 1407,
         'frontiercs': 32.3,
         'frontierrsi': 13.6,
         'gpqa_diamond': 94.2,
@@ -3634,8 +3662,8 @@ window.QUALITY = {
         'vals_emb': 70,
         'vals_tax_agent': 24.87
       },
-      'mean': 151.3,
-      'stddev': 348.7,
+      'mean': 151.4,
+      'stddev': 348.96,
       'flag': 'alert'
     },
     {
@@ -4257,32 +4285,6 @@ window.QUALITY = {
       'flag': 'alert'
     },
     {
-      'canonId': 'GPT 6.3 Astra',
-      'name': 'GPT-6.3 Astra',
-      'vendor': 'OpenAI',
-      'sources': [
-        'frontiercs',
-        'hle_diamond',
-        'vals_index',
-        'vals_finance_agent',
-        'vals_finance_index',
-        'vals_emb',
-        'vals_tax_agent'
-      ],
-      'scores': {
-        'frontiercs': 64.4,
-        'hle_diamond': 74.6,
-        'vals_index': 71.74,
-        'vals_finance_agent': 65.95,
-        'vals_finance_index': 62.32,
-        'vals_emb': 78.24,
-        'vals_tax_agent': 31.03
-      },
-      'mean': 64,
-      'stddev': 14.49,
-      'flag': 'alert'
-    },
-    {
       'canonId': 'Ling 3.0 Flash Fin',
       'name': 'Ling 3.0 Flash Fin',
       'vendor': 'inclusionAI',
@@ -4544,9 +4546,9 @@ window.QUALITY = {
     },
     'designarena': {
       'rate': 1,
-      'total': 213,
-      'complete': 213,
-      'modelCount': 213,
+      'total': 214,
+      'complete': 214,
+      'modelCount': 214,
       'missingFields': {},
       'flag': 'ok'
     },
@@ -4568,9 +4570,9 @@ window.QUALITY = {
     },
     'frontiermath_v2': {
       'rate': 1,
-      'total': 79,
-      'complete': 79,
-      'modelCount': 79,
+      'total': 80,
+      'complete': 80,
+      'modelCount': 80,
       'missingFields': {},
       'flag': 'ok'
     },
@@ -5130,7 +5132,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'designarena,vals_tax_agent',
-      'message': 'Grok 4.3 跨源分数标准差 609.91(>10)'
+      'message': 'Grok 4.3 跨源分数标准差 610.41(>10)'
     },
     {
       'level': 'error',
@@ -5226,7 +5228,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'designarena,gpqa_diamond',
-      'message': 'DeepSeek-V3.2 跨源分数标准差 560.8(>10)'
+      'message': 'DeepSeek-V3.2 跨源分数标准差 561.3(>10)'
     },
     {
       'level': 'error',
@@ -5238,7 +5240,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'designarena,gpqa_diamond',
-      'message': 'GPT-5.1 (High) 跨源分数标准差 555.32(>10)'
+      'message': 'GPT-5.1 (High) 跨源分数标准差 555.45(>10)'
     },
     {
       'level': 'error',
@@ -5286,13 +5288,13 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'designarena,gpqa_diamond',
-      'message': 'GLM 4.5 Air 跨源分数标准差 551.5(>10)'
+      'message': 'GLM 4.5 Air 跨源分数标准差 552(>10)'
     },
     {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'deepswe_v10,designarena,gpqa_diamond,lastexam_v10',
-      'message': 'glm-5-1 跨源分数标准差 550.07(>10)'
+      'message': 'glm-5-1 跨源分数标准差 550.5(>10)'
     },
     {
       'level': 'error',
@@ -5370,13 +5372,13 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'deepswe_v10,designarena,gpqa_diamond,lastexam_v10,vals_tax_agent',
-      'message': 'qwen3-7-max 跨源分数标准差 511.78(>10)'
+      'message': 'kimi-k2-6 跨源分数标准差 511.9(>10)'
     },
     {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'deepswe_v10,designarena,gpqa_diamond,lastexam_v10,vals_tax_agent',
-      'message': 'kimi-k2-6 跨源分数标准差 511.5(>10)'
+      'message': 'qwen3-7-max 跨源分数标准差 511.78(>10)'
     },
     {
       'level': 'error',
@@ -5442,7 +5444,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'designarena,gpqa_diamond',
-      'message': 'qwen3-235B-a22B-thinking-2507 跨源分数标准差 495.45(>10)'
+      'message': 'qwen3-235B-a22B-thinking-2507 跨源分数标准差 495.95(>10)'
     },
     {
       'level': 'error',
@@ -5483,6 +5485,18 @@ window.QUALITY = {
     {
       'level': 'error',
       'dimension': 'consistency',
+      'sourceId': 'designarena,hle_diamond,lastexam_v10,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
+      'message': 'Muse Ember 1.1 跨源分数标准差 483.62(>10)'
+    },
+    {
+      'level': 'error',
+      'dimension': 'consistency',
+      'sourceId': 'designarena,frontiercs,hle_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
+      'message': 'GPT-6.3 Astra (max) 跨源分数标准差 482.74(>10)'
+    },
+    {
+      'level': 'error',
+      'dimension': 'consistency',
       'sourceId': 'designarena,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
       'message': 'Mistral Large 4 (OSS) 跨源分数标准差 481.45(>10)'
     },
@@ -5503,12 +5517,6 @@ window.QUALITY = {
       'dimension': 'consistency',
       'sourceId': 'designarena,gpqa_diamond',
       'message': 'GPT-4.1 nano 跨源分数标准差 476.35(>10)'
-    },
-    {
-      'level': 'error',
-      'dimension': 'consistency',
-      'sourceId': 'designarena,hle_diamond,lastexam_v10,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Muse Ember 1.1 跨源分数标准差 476.28(>10)'
     },
     {
       'level': 'error',
@@ -5603,14 +5611,14 @@ window.QUALITY = {
     {
       'level': 'error',
       'dimension': 'consistency',
-      'sourceId': 'designarena,gpqa_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Mercury 3 跨源分数标准差 428.95(>10)'
+      'sourceId': 'designarena,frontiercs,frontierrsi,hle_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
+      'message': 'MiniMax-M4 跨源分数标准差 429.6(>10)'
     },
     {
       'level': 'error',
       'dimension': 'consistency',
-      'sourceId': 'designarena,frontiercs,frontierrsi,hle_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'MiniMax-M4 跨源分数标准差 427.72(>10)'
+      'sourceId': 'designarena,gpqa_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
+      'message': 'Mercury 3 跨源分数标准差 428.95(>10)'
     },
     {
       'level': 'error',
@@ -5627,14 +5635,14 @@ window.QUALITY = {
     {
       'level': 'error',
       'dimension': 'consistency',
-      'sourceId': 'designarena,frontiercs,frontierrsi,gpqa_diamond,hle_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'GPT-6.2 Sol 跨源分数标准差 421.62(>10)'
+      'sourceId': 'datalearner,deepswe_v11,deepswe_v10,designarena,gpqa_diamond,lastexam_v10,posttrainbench,vals_tax_agent',
+      'message': 'Grok 4.5 跨源分数标准差 419.38(>10)'
     },
     {
       'level': 'error',
       'dimension': 'consistency',
-      'sourceId': 'datalearner,deepswe_v11,deepswe_v10,designarena,gpqa_diamond,lastexam_v10,posttrainbench,vals_tax_agent',
-      'message': 'Grok 4.5 跨源分数标准差 419.38(>10)'
+      'sourceId': 'designarena,frontiercs,frontierrsi,gpqa_diamond,hle_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
+      'message': 'GPT-6.2 Sol 跨源分数标准差 418.03(>10)'
     },
     {
       'level': 'error',
@@ -5670,7 +5678,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'datalearner,deepswe_v11,deepswe_v10,designarena,gpqa_diamond,lastexam_v10,posttrainbench',
-      'message': 'GPT-5.4 跨源分数标准差 414.87(>10)'
+      'message': 'GPT-5.4 跨源分数标准差 415.14(>10)'
     },
     {
       'level': 'error',
@@ -5688,19 +5696,19 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'datalearner,deepswe_v11,designarena,hle_diamond,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Hy4 跨源分数标准差 412.7(>10)'
-    },
-    {
-      'level': 'error',
-      'dimension': 'consistency',
-      'sourceId': 'designarena,frontiercs,gpqa_diamond,hle_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Gemini 4 Hydrogen 跨源分数标准差 412.45(>10)'
+      'message': 'Hy4 跨源分数标准差 412.53(>10)'
     },
     {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'datalearner,deepswe_v11,deepswe_v10,designarena,gpqa_diamond,lastexam_v10,posttrainbench,vals_tax_agent',
-      'message': 'Claude Opus 4.8 跨源分数标准差 411.67(>10)'
+      'message': 'Claude Opus 4.8 跨源分数标准差 412.01(>10)'
+    },
+    {
+      'level': 'error',
+      'dimension': 'consistency',
+      'sourceId': 'designarena,frontiercs,gpqa_diamond,hle_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
+      'message': 'Gemini 4 Hydrogen 跨源分数标准差 411.82(>10)'
     },
     {
       'level': 'error',
@@ -5711,14 +5719,14 @@ window.QUALITY = {
     {
       'level': 'error',
       'dimension': 'consistency',
-      'sourceId': 'datalearner,deepswe_v11,designarena,frontiercs,hle_diamond,posttrainbench,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Qwen4-Max 跨源分数标准差 409.62(>10)'
+      'sourceId': 'datalearner,deepswe_v11,designarena,gpqa_diamond,hle_diamond,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
+      'message': 'Muse Spark Open 跨源分数标准差 408.18(>10)'
     },
     {
       'level': 'error',
       'dimension': 'consistency',
-      'sourceId': 'datalearner,deepswe_v11,designarena,gpqa_diamond,hle_diamond,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Muse Spark Open 跨源分数标准差 408.18(>10)'
+      'sourceId': 'datalearner,deepswe_v11,designarena,frontiercs,hle_diamond,posttrainbench,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
+      'message': 'Qwen4-Max 跨源分数标准差 407.53(>10)'
     },
     {
       'level': 'error',
@@ -5730,7 +5738,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'datalearner,deepswe_v11,deepswe_v10,designarena,gpqa_diamond,hle_diamond,lastexam_v10,vals_tax_agent',
-      'message': 'GPT-5.6 Terra 跨源分数标准差 405.68(>10)'
+      'message': 'GPT-5.6 Terra 跨源分数标准差 406.01(>10)'
     },
     {
       'level': 'error',
@@ -5754,7 +5762,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'datalearner,deepswe_v11,designarena,frontierrsi,hle_diamond,posttrainbench,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Claude Fable 5.2 跨源分数标准差 402.9(>10)'
+      'message': 'Claude Fable 5.2 跨源分数标准差 403.18(>10)'
     },
     {
       'level': 'error',
@@ -5765,14 +5773,14 @@ window.QUALITY = {
     {
       'level': 'error',
       'dimension': 'consistency',
-      'sourceId': 'datalearner,deepswe_v11,designarena,frontierrsi,hle_diamond,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Grok 4.7 跨源分数标准差 399.4(>10)'
+      'sourceId': 'designarena,gpqa_diamond,hle_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
+      'message': 'Inkling 跨源分数标准差 399.55(>10)'
     },
     {
       'level': 'error',
       'dimension': 'consistency',
-      'sourceId': 'designarena,gpqa_diamond,hle_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Inkling 跨源分数标准差 399.22(>10)'
+      'sourceId': 'datalearner,deepswe_v11,designarena,frontierrsi,hle_diamond,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
+      'message': 'Grok 4.7 跨源分数标准差 399.4(>10)'
     },
     {
       'level': 'error',
@@ -5796,7 +5804,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'designarena,frontiercs,frontierrsi,gpqa_diamond,hle_diamond,posttrainbench,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Gemini 4 Neon 跨源分数标准差 393.9(>10)'
+      'message': 'Gemini 4 Neon 跨源分数标准差 394.47(>10)'
     },
     {
       'level': 'error',
@@ -5820,7 +5828,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'datalearner,deepswe_v11,designarena,frontiercs,frontierrsi,hle_diamond,posttrainbench,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Muse Wonder 跨源分数标准差 386.09(>10)'
+      'message': 'Muse Wonder 跨源分数标准差 385.82(>10)'
     },
     {
       'level': 'error',
@@ -5838,7 +5846,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'datalearner,deepswe_v11,designarena,frontiercs,frontierrsi,gpqa_diamond,hle_diamond,lastexam_v10,posttrainbench,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'GPT-6 Astra 跨源分数标准差 370.59(>10)'
+      'message': 'GPT-6 Astra 跨源分数标准差 370.86(>10)'
     },
     {
       'level': 'error',
@@ -5849,14 +5857,14 @@ window.QUALITY = {
     {
       'level': 'error',
       'dimension': 'consistency',
-      'sourceId': 'datalearner,deepswe_v11,designarena,frontiercs,frontierrsi,hle_diamond,lastexam_v10,posttrainbench,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Claude Opus 5.5 跨源分数标准差 367.78(>10)'
+      'sourceId': 'datalearner,deepswe_v11,designarena,gpqa_diamond,hle_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
+      'message': 'Beam 跨源分数标准差 367.54(>10)'
     },
     {
       'level': 'error',
       'dimension': 'consistency',
-      'sourceId': 'datalearner,deepswe_v11,designarena,gpqa_diamond,hle_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Beam 跨源分数标准差 367.54(>10)'
+      'sourceId': 'datalearner,deepswe_v11,designarena,frontiercs,frontierrsi,hle_diamond,lastexam_v10,posttrainbench,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
+      'message': 'Claude Opus 5.5 跨源分数标准差 367.51(>10)'
     },
     {
       'level': 'error',
@@ -5886,25 +5894,25 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'datalearner,deepswe_v11,designarena,frontiercs,frontierrsi,gpqa_diamond,hle_diamond,lastexam_v10,posttrainbench,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Gemini 4 Argon 跨源分数标准差 352.58(>10)'
-    },
-    {
-      'level': 'error',
-      'dimension': 'consistency',
-      'sourceId': 'datalearner,deepswe_v11,designarena,frontiercs,frontierrsi,gpqa_diamond,hle_diamond,lastexam_v10,posttrainbench,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'GPT-6.1 Sol 跨源分数标准差 349.69(>10)'
+      'message': 'Gemini 4 Argon 跨源分数标准差 352.84(>10)'
     },
     {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'datalearner,deepswe_v11,deepswe_v10,designarena,frontiercs,gpqa_diamond,hle_diamond,lastexam_v10,posttrainbench,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Kimi K3 跨源分数标准差 349.45(>10)'
+      'message': 'Kimi K3 跨源分数标准差 349.71(>10)'
+    },
+    {
+      'level': 'error',
+      'dimension': 'consistency',
+      'sourceId': 'datalearner,deepswe_v11,designarena,frontiercs,frontierrsi,gpqa_diamond,hle_diamond,lastexam_v10,posttrainbench,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
+      'message': 'GPT-6.1 Sol 跨源分数标准差 349.17(>10)'
     },
     {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'datalearner,deepswe_v11,deepswe_v10,designarena,frontiercs,frontierrsi,gpqa_diamond,hle_diamond,lastexam_v10,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Kimi K3.1 Pro 跨源分数标准差 348.7(>10)'
+      'message': 'Kimi K3.1 Pro 跨源分数标准差 348.96(>10)'
     },
     {
       'level': 'error',
@@ -6085,12 +6093,6 @@ window.QUALITY = {
       'dimension': 'consistency',
       'sourceId': 'vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
       'message': 'Ergo 1.0 2026 12 11 跨源分数标准差 15.08(>10)'
-    },
-    {
-      'level': 'error',
-      'dimension': 'consistency',
-      'sourceId': 'frontiercs,hle_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'GPT-6.3 Astra 跨源分数标准差 14.49(>10)'
     }
   ]
 };
