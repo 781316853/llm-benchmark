@@ -19,7 +19,7 @@ window.PRICING = {
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'updated': '2026-12-16',
-  'refreshedAt': '2026-12-16 15:05',
+  'refreshedAt': '2026-12-17 03:03',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -27,13 +27,13 @@ window.PRICING = {
   },
   'formula': '综合成本(¥/百万token) = cacheHitRate×缓存输入价 + (1−cacheHitRate−outputRatio)×输入价 + outputRatio×输出价',
   'stats': {
-    'planModels': 2980,
-    'withPricing': 2221,
-    'comparable': 1448,
-    'models': 128,
+    'planModels': 3000,
+    'withPricing': 2249,
+    'comparable': 1462,
+    'models': 129,
     'unresolved': 16,
     'ranked': 41,
-    'supplemented': 1,
+    'supplemented': 0,
     'carriedOver': 1,
     'seeded': 0,
     'missingRanked': 1
@@ -971,15 +971,6 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'DeepSeek V4.1 Flash (1214)',
-      'slug': 'deepseek-v4.1-flash-1214',
-      'inputCnyPerM': 2.04,
-      'cacheCnyPerM': 0.0408,
-      'outputCnyPerM': 8.16,
-      'costPerM': 0.17136,
-      'priceSource': 'models.dev:alibaba'
-    },
-    {
       'id': 'LongCat 2.0',
       'slug': 'longcat-2-0',
       'inputCnyPerM': 2.04,
@@ -1061,6 +1052,15 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
+      'id': 'Spark-X2.6',
+      'slug': 'spark-x2-6',
+      'inputCnyPerM': 0.9,
+      'cacheCnyPerM': 0.08,
+      'outputCnyPerM': 3.6,
+      'costPerM': 0.1345,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
       'id': 'Inkling 2 Mini',
       'slug': 'inkling-2-mini',
       'inputCnyPerM': 0.51,
@@ -1117,6 +1117,15 @@ window.PRICING = {
     {
       'id': 'DeepSeek V4 Flash Vision Exp',
       'slug': 'deepseek-v4-flash-vision-exp',
+      'inputCnyPerM': 1.02,
+      'cacheCnyPerM': 0.0204,
+      'outputCnyPerM': 4.08,
+      'costPerM': 0.08568,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'DeepSeek V4.1 Flash (1214)',
+      'slug': 'deepseek-v4-1-flash-1214',
       'inputCnyPerM': 1.02,
       'cacheCnyPerM': 0.0204,
       'outputCnyPerM': 4.08,

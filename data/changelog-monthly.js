@@ -6,13 +6,13 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-16',
-  'refreshedAt': '2026-12-16 15:05',
+  'refreshedAt': '2026-12-17 03:03',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3546,
-    'afterMerge': 3518,
-    'needsZh': 2333,
-    'translated': 2333,
+    'afterToolDedupe': 3551,
+    'afterMerge': 3523,
+    'needsZh': 2337,
+    'translated': 2337,
     'untranslated': 0
   },
   'zh': {
@@ -955,6 +955,7 @@ window.CHANGELOG_MONTHLY = {
     '6b357d1b-66': '支持从使用它的 LSP 服务器（包括 C# 和 Kotlin）拉取诊断',
     '6b735fec-154': '新增插件市场命令源：本地命令（例如 IDE）打印插件目录，每个会话重新解析并应用，无需重启；mode: \'link\' 则就地使用',
     '6b75c520-42': '新增实验性 chat.messages.transform 钩子',
+    '6b7c5972-133': '新增了 Claude Platform，这是一个内置插件，可在您构建时在 Pro、Max 和 Ultra 的交互式终端会话中搜索 Claude API 文档；您可以在 /plugin 中将其关闭',
     '6b84c8f8-22': '应用中新的标签页样式',
     '6b95fae8-159': '新增 claude mcp login 和 claude mcp logout，可在 CLI 中认证 MCP 服务器而无需打开交互式 /mcp 菜单，并支持 --no-browser 与 stdin 重定向以通过 SSH 完成',
     '6bab4844-88': '在插件上添加了一个注释/plugin ，因为另一个启用的插件具有相同的名称',
@@ -1274,6 +1275,7 @@ window.CHANGELOG_MONTHLY = {
     '8dcb5560-30': '正确缩进换行的待办项',
     '8dea3198-146': '新增 forceRemoteSettingsRefresh 策略设置：设置后，CLI 会阻塞启动直到重新获取远程受管设置，若获取失败则退出（失败即关闭）',
     '8df63b98-112': '默认情况下启用语音对话，包括F8切换、/voice设置选取器以及适用于Linux和Windows的捆绑音频运行时',
+    '8e1f980c-89': '在 MCP 服务器或 claude.ai 连接器在工具调用期间要求身份验证时，添加了登录提示',
     '8e3b1060-130': '新增 WorktreeCreate 和 WorktreeRemove 钩子事件，使代理工作树隔离创建或删除工作树时可自定义 VCS 的建立和清理',
     '8e4f308c-38': '添加在 Web 界面中打开项目的能力',
     '8e6a24c8-64': 'GPT-6.1 SOL现在是捆绑和Amazon Bedrock目录中的默认型号',
@@ -1660,6 +1662,7 @@ window.CHANGELOG_MONTHLY = {
     'b54f1862-101': '添加了lasts：“transcript”到$.state.set，因此mod的值在恢复和分叉时会返回，接着是回滚并保留压缩',
     'b5dca23c-49': '新增 diff_style 选项，可禁用分栏 diff 显示',
     'b6084841-48': '优先显示以用户输入开头的 fuzzysort 结果',
+    'b62d77cc-87': '添加了 CLAUDE_CODE_WEB_SEARCH_MODEL，用于选择运行网页搜索并汇总结果的模型',
     'b643b48f-156': '新增 /claude-api cost-optimize，用于分析现有项目的 Claude API 支出，并逐一进行可度量的改动来应用各项成本优化手段（缓存、token 卫生、批处理、effort、模型选择）',
     'b64d50e4-84': '目标功能现已默认启用，由专用存储支撑，并跨活动轮次跟踪进度',
     'b69ef5d6-119': '向mod的turn.step钩子的结果添加了serverToolUses ：工具调用API运行本身（顾问） ，每个都有其id、name、input、start和end',
@@ -2078,6 +2081,7 @@ window.CHANGELOG_MONTHLY = {
     'e288bac4-103': '实时客户端可显式追加语音、控制 Codex 回复如何进入对话，并省略启动上下文',
     'e29829a9-102': '新增 modelOverrides 设置，可将模型选择器条目映射到自定义提供方的模型 ID（如 Bedrock 推理配置文件 ARN）',
     'e2a2b264-58': '新增 Cedar 策略文件（.cedar、.cedarpolicy）的语法高亮',
+    'e2a66e74-84': '新增了订阅来自 MCP 服务器的事件（Pro、Max 和 Ultra 版的自选加入测试版）。请在以下网址查看和分享反馈：',
     'e2a777d8-52': '在从会话对话框分叉时新增全会话选项',
     'e2dc848c-24': '为应用增加提供商设置',
     'e33c2b50-130': '使 --profile 成为 CLI、TUI 权限和沙盒流程中的主要配置选择器，旧版配置会通过迁移指引被拒绝',
@@ -2354,7 +2358,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 352,
+      'count': 357,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -2585,6 +2589,34 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
+            {
+              'key': '6b7c5972-133',
+              'text': 'Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin',
+              'date': '2026-12-16',
+              'version': '2.1.349',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.349'
+            },
+            {
+              'key': '8e1f980c-89',
+              'text': 'Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call',
+              'date': '2026-12-16',
+              'version': '2.1.349',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.349'
+            },
+            {
+              'key': 'b62d77cc-87',
+              'text': 'Added CLAUDE_CODE_WEB_SEARCH_MODEL to choose the model that runs web searches and summarizes the results',
+              'date': '2026-12-16',
+              'version': '2.1.349',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.349'
+            },
+            {
+              'key': 'e2a66e74-84',
+              'text': 'Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See and share feedback at',
+              'date': '2026-12-16',
+              'version': '2.1.349',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.349'
+            },
             {
               'key': '669e5368-78',
               'text': 'Added a note field to permission prompts in screen reader mode. Select an option, then press Tab',
@@ -4224,7 +4256,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
             }
           ],
-          'count': 234
+          'count': 238
         },
         {
           'id': 'opencode',
@@ -4408,6 +4440,13 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
           'items': [
             {
+              'key': '5c40d724-47',
+              'text': '默认启用自动电脑操作（CUA）插件，并优化智能体和用户引导提醒。 @Tuyixiang, @CreatixChu',
+              'date': '2026-12-16',
+              'version': '0.3.0-rc.3',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3'
+            },
+            {
               'key': 'b5f63b8d-69',
               'text': '自动电脑操作（Computer Use）功能可在插件页的「内置插件配置」中开启。 @CreatixChu, @Tuyixiang, @Dudu-0223, @he-yufeng',
               'date': '2026-12-14',
@@ -4492,7 +4531,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4'
             }
           ],
-          'count': 12
+          'count': 13
         },
         {
           'id': 'qoder-cn',

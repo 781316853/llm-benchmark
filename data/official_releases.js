@@ -6,15 +6,15 @@
 // 口径:HLE 只收无工具行;GPQA 只认 GPQA(Diamond),SuperGPQA / MMLU 等不入。
 // 注:图表为图片、或表格结构非常规的发布页无法解析,其分数仍按 official-seeds.js 人工转录(T2)补充。
 window.OFFICIAL_RELEASES = {
-  'updated': '2026-12-12',
-  'refreshedAt': '2026-12-12 22:58',
+  'updated': '2026-12-16',
+  'refreshedAt': '2026-12-17 03:03',
   'sources': [
     'qwen-official',
     'tencent-official',
     'minimax-official'
   ],
   'stats': {
-    'releases': 20,
+    'releases': 21,
     'models': 12,
     'gpqa': 40,
     'hle': 33
@@ -118,6 +118,18 @@ window.OFFICIAL_RELEASES = {
     }
   ],
   'releases': [
+    {
+      'src': 'minimax-official',
+      'vendor': 'MiniMax',
+      'title': 'Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale',
+      'date': '2026-12-16',
+      'url': 'https://www.minimax.io/blog/m4-rl-mopd',
+      'models': [],
+      'benchmarks': [],
+      'cover': null,
+      'images': [],
+      'scores': null
+    },
     {
       'src': 'qwen-official',
       'vendor': 'Alibaba',

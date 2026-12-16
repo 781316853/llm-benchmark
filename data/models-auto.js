@@ -4,10 +4,10 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-16',
   'stats': {
-    'total': 369,
+    'total': 371,
     'knownVendor': 341,
-    'otherVendor': 28,
-    'skippedManual': 2603,
+    'otherVendor': 30,
+    'skippedManual': 2604,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -103,6 +103,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#35C7A4',
       'aliases': [
         'Astra'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Astra For Law',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'Astra For Law'
       ],
       'auto': true
     },
@@ -504,8 +513,10 @@ window.MODEL_MAP_AUTO = {
         'DeepSeek V4.1 Flash (1214)',
         'DeepSeek V4.1 Flash 1214',
         'DeepSeek V4.1 Flash 1214 (max)',
+        'DeepSeek-V4.1-Flash (1214)',
         'DeepSeek-V4.1-Flash-1214',
         'Deepseek V4.1 Flash 1214',
+        'deepseek-v4-1-flash-1214',
         'deepseek-v4.1-flash-1214'
       ],
       'auto': true
@@ -1503,6 +1514,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Hunyuan-TurboS'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Hydra 1 Flash',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'Hydra 1 Flash'
       ],
       'auto': true
     },
