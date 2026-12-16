@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-15',
+  'updated': '2026-12-16',
   'stats': {
     'total': 369,
     'knownVendor': 341,
     'otherVendor': 28,
-    'skippedManual': 2599,
+    'skippedManual': 2603,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -504,6 +504,8 @@ window.MODEL_MAP_AUTO = {
         'DeepSeek V4.1 Flash (1214)',
         'DeepSeek V4.1 Flash 1214',
         'DeepSeek V4.1 Flash 1214 (max)',
+        'DeepSeek-V4.1-Flash-1214',
+        'Deepseek V4.1 Flash 1214',
         'deepseek-v4.1-flash-1214'
       ],
       'auto': true

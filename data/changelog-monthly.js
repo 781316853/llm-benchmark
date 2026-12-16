@@ -5,14 +5,14 @@
 //   tools[].items[] 与 multi[] = key(译文缓存键)/text(源文本)/date/version/url;
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
-  'updated': '2026-12-15',
-  'refreshedAt': '2026-12-15 20:54',
+  'updated': '2026-12-16',
+  'refreshedAt': '2026-12-16 15:05',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3535,
-    'afterMerge': 3507,
-    'needsZh': 2322,
-    'translated': 2322,
+    'afterToolDedupe': 3546,
+    'afterMerge': 3518,
+    'needsZh': 2333,
+    'translated': 2333,
     'untranslated': 0
   },
   'zh': {
@@ -99,6 +99,7 @@ window.CHANGELOG_MONTHLY = {
     '1823ae8c-54': '实验性遥测中新增 userId 和 sessionId 元数据',
     '182904c-102': '跨服务器主页搜索：桌面主页搜索可在整个服务器中按标题查找会话，而不仅仅是最近的会话',
     '1837b4ea-78': '可使用 codex exec fork 派生会话，并从 TUI 恢复选择器中归档或恢复会话',
+    '184031e8-99': '/status 显示受支持的提供商和网关的月度支出。当您达到支出限额的 70% 和 85% 时，Codex 会向您发出警告',
     '18479728-52': '应用中新增与删除的文件状态现在计算正确',
     '184fcd78-156': '新增 bashOutputMaxChars 和 taskOutputMaxChars 设置，用于提高 Claude 在输出被保存到文件前以内联方式收到的命令和后台任务输出量，最高 128K 字符',
     '1851d1ce-49': '为侧边栏新建会话与工作区按钮添加提示',
@@ -614,6 +615,7 @@ window.CHANGELOG_MONTHLY = {
     '4774337a-137': '新增 ANTHROPIC_BEDROCK_SERVICE_TIER 环境变量，用于选择 Bedrock 服务层级（default、flex 或 priority），以 X-Amzn-Bedrock-Service-Tier 请求头发送',
     '477deeec-30': '新增 YAML 语言服务器支持',
     '478853e8-52': '在 Web 界面中支持选择项目目录文本',
+    '47a25b8c-126': '在受支持的聊天中，单独运行 /goal，然后发送您的任务。使用 /persistent 切换持久模式，使用 Tab 键控制当前回合，即使在休眠状态下也可以。',
     '47c7583c-56': '在系统菜单中添加堆快照选项以调试内存使用',
     '47d0f4d4-114': '新增 CLAUDE_CODE_PLUGIN_PREFER_HTTPS，可通过 HTTPS 而非 SSH 克隆 GitHub 插件源，适用于没有 GitHub SSH 密钥的环境',
     '47ed4448-137': '[VSCode] 修复了插件绘图：链接在每次重绘时失去键盘焦点和点击，并且绘图未在新外观的/compact 输出或已取消的压缩中显示',
@@ -703,6 +705,7 @@ window.CHANGELOG_MONTHLY = {
     '51f91354-56': 'web 命令实现网络 IP 获取以支持远程访问',
     '523005cf-297': '新增 claude_code.assistant_response OpenTelemetry 日志事件，包含模型的回复文本。除非设置 OTEL_LOG_ASSISTANT_RESPONSES=1，否则会脱敏；该变量未设置时遵循 OTEL_LOG_USER_PROMPTS，因此已记录提示内容的部署在升级后将开始接收到回复内容——设置 OTEL_LOG_ASSISTANT_RESPONSES=0 可仅保留提示',
     '523f20e5-125': '新增 pluginSuggestionMarketplaces 管理设置：管理员可允许通过上下文感知提示推荐其插件的组织市场',
+    '5243ad3c-133': 'codex exec --json 报告之前缺失的工具调用、钩子提示和子 Agent活动。它还会为警告添加标签，以便脚本能够将它们与错误区分开来。',
     '52595504-142': '会话现在可从 TUI 用 /archive 归档，或从 CLI 用 codex archive / codex unarchive；已归档会话在恢复前无法被 resume/fork',
     '529021b8-80': '在Claude Code Desktop的终端中添加了可点击的文件名和带标签的链接（macOS和Linux）',
     '5290f32c-27': '新增 F# 语言服务器支持',
@@ -899,6 +902,7 @@ window.CHANGELOG_MONTHLY = {
     '665b3754-33': '为 markdown 元素增加 streaming 属性',
     '666e867c-49': 'TUI：切换会话时自动滚动到底部',
     '668246c8-141': '钩子现已稳定，可在 config.toml 和受管 requirements.toml 中内联配置，并且可以观测 MCP 工具以及 apply_patch 和长时间运行的 Bash 会话',
+    '669e5368-78': '在屏幕阅读器模式下，为权限提示添加了备注字段。选择一个选项，然后按 Tab 键',
     '66a9ab98-148': '向镜像没有GitHub CLI的云会话添加了内置gh api ，修复了从文件名、jq过滤器或GitHub错误到终端的内置发送控制字符',
     '66bc848c-149': '[代码评审] 修复了代码评审的“添加代码仓库”对话框，该对话框允许您选择列表中已存在的代码仓库，即使其GitHub名称中包含大写字母；现在，该代码仓库已被选中并显示为灰色。',
     '66eb9f50-122': 'TUI 可以打开 /side 会话进行快速旁问，排队输入现在支持斜杠命令和 ! shell 提示，即使任务正在运行',
@@ -1149,6 +1153,7 @@ window.CHANGELOG_MONTHLY = {
     '82c59b64-23': '规范化 Esc 快捷键',
     '82c8a1e0-119': '[Claude Tag] 修复了 Claude Tag 的支出限额页面上的限额框中输入的逗号丢失的问题，因此 62,50 变成了 6250；62,50 现在显示错误，无法保存',
     '82df7c46-145': '在 MCP OAuth 认证期间新增手动粘贴 URL 的备用方案。如果自动 localhost 重定向不生效，可粘贴回调 URL 完成认证',
+    '82e11b2d-157': 'Windows 用户现在可以通过实验性的 /agents 集成打开云端聊天。在云端聊天中，键入 $ 可选择已上传的技能、内置的 ChatGPT 技能或来自已安装插件的技能',
     '83229571-168': '百分比压缩缓冲区：在opencode.json中设置\'compaction\': {\'buffer\': \'20%\'} ，以保持每个模型的上下文窗口份额自由，因此一个设置适合具有小窗口和大窗口的模型。令牌计数仍然有效',
     '8322fd60-23': '启用 exa 代码/网络搜索',
     '832fd190-143': '新增警告：当工作流代理、派生技能、斜杠命令或恢复的后台代理请求的子 Agent模型受限制而改由父模型运行时提示',
@@ -1230,6 +1235,7 @@ window.CHANGELOG_MONTHLY = {
     '8a113b38-107': '新增 /doctor 检查，建议精简已入库的 CLAUDE.md 文件，删去 Claude 可从代码库中推导出的内容',
     '8a18dace-147': '在第三方提供商的 Claude Desktop 会话托管设置中新增了对 CLAUDE_CODE_AUTO_MODE_MODEL 的支持（在 Claude Desktop 包含此版本后生效）',
     '8a2292c8-30': '为应用增加模型设置界面',
+    '8a4849f0-146': '对于未配置模型的符合条件的个人和企业账户，新聊天默认使用 GPT-6.3 Astra。在此会话中选择“试用”即可切换，无需更改您已保存的默认设置',
     '8a60df80-63': '为应用新增侧边栏展开动画、悬停预览浮层和更弱的分隔线',
     '8a7859b5-83': '/permissions 现在能识别命名权限配置，并显示已配置的自定义配置',
     '8ab0ac98-142': '在 /status 和 claude doctor 中新增 Organization policy 一行，说明组织策略无法加载的原因，例如代理未放行该端点',
@@ -1572,6 +1578,7 @@ window.CHANGELOG_MONTHLY = {
     'abe7b1fa-43': '为应用增加 Shift+Tab 键盘快捷键',
     'ac01a7f0-35': '在桌面应用中添加 Iosevka 作为字体选项',
     'ac10af3c-86': '新增通过 OPENCODE_DISABLE_TERMINAL_TITLE 环境变量禁用终端标题的能力',
+    'ac332ad0-112': '已将附件添加到 UserPromptSubmit 钩子的输入中：与提示一起发送的图像和文档，每个图像都有一个文件路径',
     'ac43da0c-46': '调整 bash 工具行为，更好地支持 SHELL 变量',
     'ac440630-78': '新增 OPENCODE_EXPERIMENTAL_OUTPUT_TOKEN_MAX 环境变量，可覆盖 32k 默认值',
     'ac85c74-125': '新建默认模型选取器：从重新设计的模型选取器中搜索收藏夹、最近的模型、提供程序和变体，这现在是桌面中的默认值',
@@ -1706,9 +1713,11 @@ window.CHANGELOG_MONTHLY = {
     'bb14b720-145': '在提示框底部增加 PR 审查状态指示器，以彩色圆点加可点击链接显示当前分支的 PR 状态（已批准、需要修改、待处理或草稿）',
     'bb1f1fbc-48': '通过 ACP 暴露会话模型和模式配置选项',
     'bb673a7a-117': '在Claude应用程序网关的上游、另一个AWS帐户中的角色以及每个开发人员的AWS成本归因中添加了assume_role',
+    'bba56a84-119': '添加了 CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP：设置此项后，claude -p 会从最新的有效备份中恢复损坏的 ~/.claude.json，而不是退出',
     'bba66bf8-123': '在无法访问收集器时，为通过HTTP进行的OpenTelemetry导出添加了重试功能，并支持IPv6地址和端点中的user:password@。',
     'bbe3af9c-28': '在区域前缀模型中添加 nova-2',
     'bbf158e8-36': '为桌面应用添加提供方图标',
+    'bc02c7d0-138': '当托管钩子无法运行、超时或返回无效的JSON时，如果claude -p继续运行，则在stderr中添加警告（在Windows上，仅在终端中以文本形式输出）',
     'bc165af8-40': '为桌面应用添加统一 diff 开关',
     'bc19efe8-17': '新增禅模式功能',
     'bc42ba24-43': 'opencode models 输出按字母顺序排序',
@@ -1905,6 +1914,7 @@ window.CHANGELOG_MONTHLY = {
     'cf323336-50': '通过 server.cors 配置选项新增 CORS 白名单支持',
     'cf605764-29': '将会话上下文移至右上角',
     'cf96fc1c-116': '[VSCode] 在新外观中，在右键菜单和命令面板中，为回复中选定的文本添加了“引用”和“旁注”按钮。',
+    'cf9b3570-123': '添加了在全屏模式下选择文本和打开链接的按键：在空提示符处按 Shift+向左键会显示一个可供选择的光标，按 Ctrl+] 会打开其下方的链接',
     'cfaa72c4-24': '为会话添加默认图标',
     'cff0a02c-91': '已将 unsetOptionCount 添加到 claude 插件安装 --json 结果中：尚未设置的 userConfig 选项数量',
     'cff8a4c8-35': '新增在 TUI 中切换 MCP 服务器的能力',
@@ -1978,6 +1988,7 @@ window.CHANGELOG_MONTHLY = {
     'd917ca8c-160': '已将 claude_code_self_hosted_runner_order_to_registered_seconds 添加到自托管 Runner 的 /metrics 中：从发出工作指令到接受注册的秒数，适用于 Orchestrator 生成的 Runner。',
     'd921edc9-102': '权限配置现在可在 TUI 会话、用户回合、MCP 沙箱状态、shell 提权和 app-server API 之间往返传递',
     'd92bb34-53': '为 MCP 工具附件补充缺失的 id、sessionID 和 messageID',
+    'd93142c0-101': '在本地聊天中从/statusline选择自定义MCP页脚，无需启用实验性设置或重启Codex',
     'd93cc430-150': '向CLAUDE应用程序网关添加了CLAUDE_GATEWAY_LOG_FORMAT = json ：对于从字段读取级别的日志收集器，操作日志行将成为具有严重性、时间和消息的JSON',
     'd95cd80f-112': '在全屏TUI中配置选择复制和右键单击粘贴。复制的会话记录选择现在保留Markdown格式',
     'd9725c93-29': '为 OpenCode 增加代理描述',
@@ -2343,7 +2354,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 341,
+      'count': 352,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -2354,6 +2365,48 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
+            {
+              'key': '184031e8-99',
+              'text': '/status shows monthly spending for supported providers and gateways. Codex warns you at 70% and 85% of your spending limit',
+              'date': '2026-12-15',
+              'version': '0.178.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.178.0'
+            },
+            {
+              'key': '47a25b8c-126',
+              'text': 'In supported chats, run /goal on its own, then send your task. Use /persistent to toggle Persistent mode and Tab to steer the current turn, even while it sleeps',
+              'date': '2026-12-15',
+              'version': '0.178.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.178.0'
+            },
+            {
+              'key': '5243ad3c-133',
+              'text': 'codex exec --json reports previously missing tool calls, hook prompts, and subagent activity. It also labels warnings so scripts can distinguish them from errors',
+              'date': '2026-12-15',
+              'version': '0.178.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.178.0'
+            },
+            {
+              'key': '82e11b2d-157',
+              'text': 'Windows users can now open Cloud chats through the experimental /agents integration. In Cloud chats, type $ to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins',
+              'date': '2026-12-15',
+              'version': '0.178.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.178.0'
+            },
+            {
+              'key': '8a4849f0-146',
+              'text': 'New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try in this thread to switch without changing your saved default',
+              'date': '2026-12-15',
+              'version': '0.178.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.178.0'
+            },
+            {
+              'key': 'd93142c0-101',
+              'text': 'Choose a custom MCP footer from /statusline in local chats without enabling an experimental setting or restarting Codex',
+              'date': '2026-12-15',
+              'version': '0.178.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.178.0'
+            },
             {
               'key': '1dab7008-78',
               'text': 'Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( , , )',
@@ -2523,7 +2576,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
             }
           ],
-          'count': 24
+          'count': 30
         },
         {
           'id': 'claude-code',
@@ -2532,6 +2585,41 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
+            {
+              'key': '669e5368-78',
+              'text': 'Added a note field to permission prompts in screen reader mode. Select an option, then press Tab',
+              'date': '2026-12-15',
+              'version': '2.1.348',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.348'
+            },
+            {
+              'key': 'ac332ad0-112',
+              'text': 'Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image',
+              'date': '2026-12-15',
+              'version': '2.1.348',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.348'
+            },
+            {
+              'key': 'bba56a84-119',
+              'text': 'Added CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP: with it set, claude -p restores a damaged ~/.claude.json from its newest good backup instead of exiting',
+              'date': '2026-12-15',
+              'version': '2.1.348',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.348'
+            },
+            {
+              'key': 'bc02c7d0-138',
+              'text': 'Added a warning on stderr when claude -p continues although a managed hook couldn\'t run, timed out or returned invalid JSON (on Windows, only with text output in a terminal)',
+              'date': '2026-12-15',
+              'version': '2.1.348',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.348'
+            },
+            {
+              'key': 'cf9b3570-123',
+              'text': 'Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it',
+              'date': '2026-12-15',
+              'version': '2.1.348',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.348'
+            },
             {
               'key': '3c77f138-146',
               'text': 'Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow it once',
@@ -4136,7 +4224,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
             }
           ],
-          'count': 229
+          'count': 234
         },
         {
           'id': 'opencode',

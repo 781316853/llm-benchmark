@@ -1,4 +1,4 @@
-// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-15
+// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-16
 // 来源:https://www.codingplan.fyi/plans.json + config.json(汇率;https://models.dev/api.json 仅补缺;官方:https://www.codingplan.fyi/?view=usage)
 // 字段说明:models[]=模型级标准价(id=canonical 模型名/slug=源站或 models.dev 键/
 //   inputCnyPerM·cacheCnyPerM·outputCnyPerM=输入·缓存输入·输出单价(人民币/百万 token)/
@@ -18,8 +18,8 @@ window.PRICING = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
-  'updated': '2026-12-15',
-  'refreshedAt': '2026-12-15 20:54',
+  'updated': '2026-12-16',
+  'refreshedAt': '2026-12-16 15:05',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -30,10 +30,10 @@ window.PRICING = {
     'planModels': 2980,
     'withPricing': 2221,
     'comparable': 1448,
-    'models': 127,
+    'models': 128,
     'unresolved': 16,
-    'ranked': 39,
-    'supplemented': 0,
+    'ranked': 41,
+    'supplemented': 1,
     'carriedOver': 1,
     'seeded': 0,
     'missingRanked': 1
@@ -969,6 +969,15 @@ window.PRICING = {
       'outputCnyPerM': 5.916,
       'costPerM': 0.185946,
       'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'DeepSeek V4.1 Flash (1214)',
+      'slug': 'deepseek-v4.1-flash-1214',
+      'inputCnyPerM': 2.04,
+      'cacheCnyPerM': 0.0408,
+      'outputCnyPerM': 8.16,
+      'costPerM': 0.17136,
+      'priceSource': 'models.dev:alibaba'
     },
     {
       'id': 'LongCat 2.0',

@@ -2,16 +2,102 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-15',
+  'updated': '2026-12-16',
   'retentionDays': 2,
   'types': [
     '要闻',
     '开发生态',
-    '模型发布',
-    '前瞻与传闻',
-    '行业动态'
+    '模型发布'
   ],
   'items': [
+    {
+      'date': '2026-12-16',
+      'title': 'ChatGPT dotmail 向 Plus 用户开放，dot 现可向他人收发邮件',
+      'brief': 'OpenAI 宣布 ChatGPT 的 dotmail 现已向 Plus 用户开放，此前该功能已面向 Pro 、 Business 推出并在 Enterprise 开启预览。',
+      'url': 'https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-16',
+      'title': 'Antigravity 更新修复后台磁盘写入过多问题',
+      'brief': 'Antigravity 团队成员 Varun Mohan 表示， Google 的 AI 开发工具 Antigravity 推出 2.40.1 版本，修复后台磁盘写入过多的问题。',
+      'url': 'https://x.com/rodydavis/status/2132622219469853165',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-16',
+      'title': 'Google 发布 Lyria 4 音乐模型，支持歌曲编辑',
+      'brief': 'Google 发布音乐生成和编辑模型 Lyria 4 ，可生成最长 5 分钟 的 48 kHz 立体声歌曲，支持基于录音创作、编辑片段和 stem ，以及改写或翻译歌词。',
+      'url': 'https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-16',
+      'title': 'Google 发布决策模型 Gemini Decision 2',
+      'brief': 'Google 发布决策模型 Gemini Decision 2 ，支持文本、图像、音频、视频和 PDF 输入。',
+      'url': 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-16',
+      'title': '爱诗科技发布视频生成模型 PixVerse V7',
+      'brief': '爱诗科技发布视频生成模型 PixVerse V7 ，用户可通过 PixVerse 的网页、移动 App 和 API 使用。 PixVerse 表示， V7 的测试模式可一次生成最长 60 秒 、最高 2K 且带原生音频的连续视频，单次最多包含 40 个镜头 。 V7 支持以 0.1 秒 为粒度设置画面和声音的时间点，也可组合文本、图像、音频与视频作为参考。',
+      'url': 'https://pixverse.ai/en/blog/pixverse-unveils-v7',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-16',
+      'title': '腾讯混元上线 3D 生成模型 Hy3D 3.6 flash',
+      'brief': '腾讯 混元上线 3D 生成模型 Hy3D 3.6 flash ，可将文本或图片转化为三维资产，目前可通过 腾讯云 TokenHub 和 腾讯游戏 旗下资产生成平台 LAP 使用。',
+      'url': 'https://mp.weixin.qq.com/s/Bxr2mzynpsHg9uM_XoeDxA',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-16',
+      'title': 'OpenCode 免费提供 DeepSeek V4.1 Flash 1214',
+      'brief': 'OpenCode 宣布，深度求索的 DeepSeek V4.1 Flash 1214 现可在 OpenCode 中免费使用。官方未说明免费截止日期。',
+      'url': 'https://x.com/opencode/status/2132808706794668426',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-16',
+      'title': 'Anthropic 恢复 Claude Code 虚拟伙伴功能',
+      'brief': 'Anthropic 恢复 Claude Code 的虚拟伙伴功能， Pro、Max 和 Ultra 订阅用户可在终端、桌面 App 的 Code 标签页及网页端使用，开放至 2027 年 1 月 3 日（UTC） 。',
+      'url': 'https://code.claude.com/docs/en/buddy',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-16',
+      'title': 'Anthropic 为 Claude Code 推出语音对话，开启公测',
+      'brief': 'Anthropic 为 Claude Code 推出语音对话功能，面向 Pro、Max、Ultra 和 Team 订阅用户开启公开测试。',
+      'url': 'https://claude.com/changelog',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-16',
+      'title': 'Google 为部分 Workspace 用户开放 Antigravity',
+      'brief': 'Google 向符合条件的 Workspace 用户开放 Antigravity ，开发者可用工作账号登录，无需配置 Google Cloud 。',
+      'url': 'https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-16',
+      'title': 'Google 开始为 AI Studio 推出数据库查看与应用分析',
+      'brief': 'Google 正在为 AI Studio 推出 Cloud Firestore 数据库查看器和应用分析功能，并提高应用免费发布的数量上限。',
+      'url': 'https://developers.googleblog.com/publish-more-apps-google-ai-studio/',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
     {
       'date': '2026-12-15',
       'title': '深度求索发布并开源 DeepSeek-V4.1-Flash-1214',
@@ -38,147 +124,11 @@ window.NEWS = {
     },
     {
       'date': '2026-12-15',
-      'title': 'Google 推出 Gemini agent，向 4 国符合条件用户免费推送',
-      'brief': 'Google 宣布推出全新 Gemini agent ，即日起率先向美国、加拿大、澳大利亚和韩国年满 18 周岁 的个人 Google 账号免费推送（明年初扩展至更多国家），覆盖 Android 、 iOS 、网页、 macOS 和 Windows ； Workspace 教育及企业账号暂不支持。',
-      'url': 'https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-15',
       'title': '可灵推出视频模型 Kling 4.5 Preview',
       'brief': '快手 旗下可灵推出视频模型 Kling 4.5 Preview ，向订阅用户开放体验，并向部分企业客户和开发者开放 API 接入，支持 MCP 和 CLI 调用。',
       'url': 'https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access',
       'source': '橘鸦AI早报',
       'type': '模型发布'
-    },
-    {
-      'date': '2026-12-15',
-      'title': '豆包工作上线 Seed 2.2 Preview',
-      'brief': '豆包工作 上线 Seed 2.2 Preview ，介绍中的模型选择菜单将其显示为 豆包 2.2 Preview 。据介绍，该模型较上一代增加音频输入，多模态理解能力增强，在面向专业工作的 Agent 能力方面表现突出。',
-      'url': 'https://mp.weixin.qq.com/s/JBQ8yD8bTQDrkfNA78I5Zg',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-15',
-      'title': '商汤发布 SenseNova 6.9 Flash，支持 3D 场景与视频创作',
-      'brief': '商汤 发布多模态模型 SenseNova 6.9 Flash ，支持构建 3D 场景和通过代码生成视频。',
-      'url': 'https://sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-15',
-      'title': 'Fish Audio 发布开放权重语音系统 Realtime1-Mini',
-      'brief': 'Fish Audio 发布实时语音系统 Realtime1-Mini ，开放核心模型权重。该系统可直接理解通话音频、调用工具并用语音回应，目前仅完成英语通话测试。',
-      'url': 'https://s.fish.audio/837d8h',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-15',
-      'title': '腾讯混元发布语音识别模型 Hy ASR 3.0',
-      'brief': '腾讯混元 发布语音识别模型 Hy ASR 3.0 ，可识别普通话、英语和多种汉语方言，结合上下文区分同音词，并覆盖长录音、嘈杂环境等场景。',
-      'url': 'https://mp.weixin.qq.com/s/K9F7wCSn4kw8zqslthpndA',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-15',
-      'title': 'Anthropic 更新 Claude Code，本地会话支持后台生成摘要',
-      'brief': 'Anthropic 更新 Claude Code 的 auto-compact 功能， Claude 会在本地会话的上下文填满前，在后台生成摘要。',
-      'url': 'https://x.com/ClaudeDevs/status/2132513194094846332',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-15',
-      'title': 'Anthropic 推出 /eval-builder 公开测试版',
-      'brief': 'Anthropic 在 Claude Code 推出 /eval-builder 公开测试版， Claude 订阅用户可用仓库中的历史 PR 测试代码审查命令 /code-review 。',
-      'url': 'https://code.claude.com/docs/en/eval-builder',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-14',
-      'title': 'Google Antigravity 被指高强度写盘，反复重写后台日志',
-      'brief': '多名开发者近期曝光， Google AI 开发工具 Antigravity 2.40.0 及命令行工具 agy CLI 存在高强度写盘漏洞， Windows 、 macOS 和 Linux 均有报告。',
-      'url': 'https://discuss.ai.google.dev/t/antigravity-is-about-to-kill-my-ssd/208954',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-14',
-      'title': 'OpenAI 员工确认 GPT-6.3 Astra 三倍用量政策将长期生效',
-      'brief': 'OpenAI 员工 Tibo 在 X 平台回复用户时确认， GPT-6.3 Astra 的 3 倍 用量并非限时活动，而是该模型的长期固定规则。',
-      'url': 'https://x.com/thsottiaux/status/2131981965352116608',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-14',
-      'title': 'Google 员工称 Gemni 4 Neon 很快提供持久模式',
-      'brief': 'Google DeepMind 技术人员 Logan Kilpatrick 表示，Neon 很快也会提供持久模式。他是在回复用户 David Marcus 的帖文时作出上述表态的。此前， David Marcus 称赞 Astra 6.3 在这一模式下的表现，认为它非常出色。',
-      'url': 'https://x.com/OfficialLoganK/status/2131969954228633668',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-14',
-      'title': 'MiniMax 为 M Plan 上线 DeepSeek-V4.1-Flash',
-      'brief': 'MiniMax 宣布，为回应用户对 MiniMax M4 消耗较快的反馈并丰富选择，鉴于该公司认为 DeepSeek Flash 是目前国产最好的 Flash 模型，官方订阅“ M Plan ”全档位上线自部署的 DeepSeek-V4.1-Flash 。',
-      'url': 'https://mp.weixin.qq.com/s/fKaKM2HxsXkFTxJJfubkvw',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-14',
-      'title': 'Anthropic 明确跨对话审查，Claude 安卓新版现新检测',
-      'brief': 'Anthropic 于 12 月 10 日 生效新版消费级隐私政策，明确可使用包含 AI 模型 在内的自动化系统，跨对话与账户审查潜在风险；即便用户关闭模型训练，被安全审查标记或主动反馈的内容仍可用于改进模型。',
-      'url': 'https://www.anthropic.com/legal/privacy',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-12-14',
-      'title': 'Anthropic CEO 专访谈基因编辑进展与 AI 自加速研发风险',
-      'brief': 'Anthropic 首席执行官 Dario Amodei 在 12 月 13 日 播出的 CBS《60 Minutes》专访中称，AI 模型以自组织方式学习，人们并不清楚其内部运作机理，更像“种植植物”而非“设计桥梁”。',
-      'url': 'https://cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-12-14',
-      'title': '密码学研究者呼吁 Anthropic、OpenAI 向同行开放前沿 AI 模型',
-      'brief': '超过 75 名 密码学研究人员发表联名声明，呼吁 Anthropic 和 OpenAI 调整模型使用限制，在采取针对性防滥用措施的前提下，向密码学界提供前沿 AI 模型的使用权限。',
-      'url': 'https://cryptography-letter.ai/',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-12-14',
-      'title': '报道称美国国家安全官员与 AI 公司讨论前沿 AI 管控方案',
-      'brief': '据 Axios 报道，美国国家安全官员正与顶尖 AI 公司私下讨论加强对前沿 AI 的管控，可能将前沿研究列为机密，或加强联邦监管和安全措施。讨论中的选项还包括向企业派驻国家安全人员，以及要求企业在部署最先进模型前获得联邦批准。',
-      'url': 'https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-14',
-      'title': '报道称 Anthropic 考虑收购时询问目标公司员工对 AI 安全的看法',
-      'brief': '据 The Information 报道， Anthropic 考虑收购初创公司时，会询问目标公司员工对 AI 安全 的看法。 Anthropic 还会询问他们，相比 Anthropic 的使命，金钱是否更能激励他们。',
-      'url': 'https://x.com/theinformation/status/2132113351668818239',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-14',
-      'title': 'Claude 桌面应用据报出现 Merge Chat and Code 测试选项',
-      'brief': '据 TestingCatalog 报道， Claude 的 macOS 桌面应用测试界面出现“Merge Chat and Code”选项， Anthropic 可能在桌面应用中整合聊天和 Claude Code 。',
-      'url': 'https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude/',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
     }
   ]
 };
