@@ -2,7 +2,7 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-16',
+  'updated': '2026-12-17',
   'retentionDays': 2,
   'types': [
     '要闻',
@@ -97,38 +97,6 @@ window.NEWS = {
       'url': 'https://developers.googleblog.com/publish-more-apps-google-ai-studio/',
       'source': '橘鸦AI早报',
       'type': '开发生态'
-    },
-    {
-      'date': '2026-12-15',
-      'title': '深度求索发布并开源 DeepSeek-V4.1-Flash-1214',
-      'brief': '深度求索发布并开源 DeepSeek-V4.1-Flash-1214 ，官方网页端、App 与 API 已同步切换，开发者仍以 deepseek-flash 调用，方式和价格不变。',
-      'url': 'https://api-docs.deepseek.com/zh-cn/news/news261214',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-15',
-      'title': 'OpenAI 正式合并 ChatGPT 的 Chat 和 Work',
-      'brief': 'OpenAI 将 ChatGPT 的 Chat 和 Work 合并，用户可在同一对话中提问，以中等或更高推理建站、制作幻灯片和操作网页。',
-      'url': 'https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-15',
-      'title': 'OpenAI 推出 ChatGPT Mac 版 Skydive',
-      'brief': 'OpenAI 在 ChatGPT macOS 桌面应用推出 Skydive ，基于 GPT-6.1 Terra 重构底层传输，用持续的桌面实时视频流与语音流取代过去的逐次截图循环。',
-      'url': 'https://openai.com/index/meet-skydive',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-15',
-      'title': '可灵推出视频模型 Kling 4.5 Preview',
-      'brief': '快手 旗下可灵推出视频模型 Kling 4.5 Preview ，向订阅用户开放体验，并向部分企业客户和开发者开放 API 接入，支持 MCP 和 CLI 调用。',
-      'url': 'https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
     }
   ]
 };

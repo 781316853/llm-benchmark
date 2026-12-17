@@ -1,4 +1,4 @@
-// 数据源:APEX-1(AI Productivity Index,Mercor,更新于 2026-12-16)
+// 数据源:APEX-1(AI Productivity Index,Mercor,更新于 2026-12-17)
 // 官方榜:https://www.mercor.com/apex/apex-v1-leaderboard/
 // 口径:隐藏 held-out 集 400 题(投行 / 咨询 / 律所 / 全科医生各 100),每题每模型 8 次,
 //   LM judge 按专家 rubric 评分;Mean Score = 所有任务通过标准比例的平均(主排序指标),
@@ -10,8 +10,8 @@ window.APEX = {
   'source': 'APEX-1',
   'url': 'https://www.mercor.com/apex/apex-v1-leaderboard/',
   'officialUrl': 'https://www.mercor.com/apex/apex-v1-leaderboard/',
-  'updated': '2026-12-16',
-  'refreshedAt': '2026-12-17 03:03',
+  'updated': '2026-12-17',
+  'refreshedAt': '2026-12-17 09:29',
   'stats': {
     'tasks': 400,
     'entries': 83
@@ -355,7 +355,7 @@ window.APEX = {
       'meanErr': 2.5,
       'pass1Err': 3.6,
       'effort': 'max',
-      'date': null,
+      'date': '2026-11-17',
       'n': 1600,
       'src': 'official',
       'rank': 26

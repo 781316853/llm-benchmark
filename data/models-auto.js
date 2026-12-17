@@ -2,10 +2,10 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-16',
+  'updated': '2026-12-17',
   'stats': {
-    'total': 371,
-    'knownVendor': 341,
+    'total': 372,
+    'knownVendor': 342,
     'otherVendor': 30,
     'skippedManual': 2604,
     'skippedNonModel': 5
@@ -687,6 +687,16 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Flint 1.1'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Fugu Max V2',
+      'vendor': 'Sakana AI',
+      'color': '#9298A1',
+      'aliases': [
+        'Fugu Max V2',
+        'Fugu Max v2'
       ],
       'auto': true
     },
