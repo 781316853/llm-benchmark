@@ -6,13 +6,13 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-17',
-  'refreshedAt': '2026-12-18 00:46',
+  'refreshedAt': '2026-12-18 06:21',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3563,
-    'afterMerge': 3535,
-    'needsZh': 2349,
-    'translated': 2349,
+    'afterToolDedupe': 3577,
+    'afterMerge': 3549,
+    'needsZh': 2363,
+    'translated': 2363,
     'untranslated': 0
   },
   'zh': {
@@ -26,6 +26,7 @@ window.CHANGELOG_MONTHLY = {
     '109c12e4-14': '同步 LSP 更新',
     '10c0cf10-180': '新增交互式 Bedrock 设置向导，可在登录界面选择「3rd-party platform」时访问 — 引导你完成 AWS 认证、区域配置、凭证验证和模型固定',
     '10c318bc-69': '现在输入 @ 默认会打开统一提及菜单，可用于文件、插件和技能',
+    '10d1f648-117': '任务栏徽章和浏览器对话框：将已归档会话排除在未读徽章之外，并修复浏览器基本身份验证和 JS 提示中输入延迟的问题',
     '10d72240-149': '为 claude 远程控制添加了 --settings 参数，该参数会将设置文件应用于其启动的每个会话；如果文件发生更改，则在您重新启动 claude 远程控制之前，不会启动新的会话。',
     '11388838-39': '在桌面应用的响应式菜单中添加主页图标',
     '1142ef0-158': '[Claude Code网页版] 修复了新云会话的分支列表：现在，Enter键将选择您输入的内容或唯一匹配项，并且您的选择将在Anthropic托管环境中的一个代码仓库中保持不变。',
@@ -138,6 +139,7 @@ window.CHANGELOG_MONTHLY = {
     '1b386a34-35': '添加max和ultra reasoning-effort值',
     '1b3f14c0-55': '桌面应用增加原生剪贴板图片粘贴，并修复文本粘贴',
     '1b40c4c4-139': '[VSCode] 已将打开文件的路径更改为在 VS Code 启动或重新加载后立即随您的下一条消息一起显示，而不仅仅是在其中点击后才显示；claudeCode.attachOpenFile 可将其关闭',
+    '1b6d8bc-120': '在 OpenTelemetry 的 tool、skill_activated 和 plugin_loaded 事件中添加了 OTEL_LOG_TOOL_NAMES，用于记录 MCP、技能和插件名称，但不记录工具输入。',
     '1bd35f04-32': '将 GPT-5.4 加入 Codex 允许模型列表',
     '1c00d7a6-49': '在 git 根目录缓存项目 ID 以提升性能',
     '1c0cae28-78': '添加了 codex exec --remote ，用于在现有应用服务器上启动或恢复非交互式会话。（ ）',
@@ -167,7 +169,6 @@ window.CHANGELOG_MONTHLY = {
     '1f0aa070-54': '添加单实例插件以避免多个桌面窗口',
     '1f0b47a0-245': '默认情况下，转录内容更简洁：TUI 现在将每次运行的工具调用和思考内容汇总到一个可折叠的活动行中，因此答案更容易理解。要再次查看每个步骤，请在设置中将“详细程度”设置为“中”或“高”，或在 TUI 配置中设置 session.verbosity；现有设置将保留。',
     '1f13fff8-31': '为应用添加日语翻译',
-    '1f191a4-50': '升级至 Bun 1.3.1，提升性能与稳定性',
     '1f3483e4-59': 'TUI（终端用户界面）支持滚动加速',
     '1f554f57-39': '允许在自动补全中使用行号和范围',
     '1f8b2b0c-21': '为 grep 工具增加 ctx.abort',
@@ -379,6 +380,7 @@ window.CHANGELOG_MONTHLY = {
     '31de0cb0-151': '弹出式设置和色板主题选择器：将设置弹出到其专用窗口，实现跨窗口实时同步，并在可搜索的弹出窗口中浏览主题，该窗口提供 5 色色板和实时预览功能',
     '31ec58-134': '[VSCode] 当Claude单独位于一个宽度为800像素或更宽的本地窗口中时，将差异更改为在对话旁边打开，这样它们就不会再隐藏请求',
     '32018921-75': '使用现有凭据通过托管网关导出OpenTelemetry信号。（ ）',
+    '32094c50-100': '为/claude-api技能添加了Rust：在Rust项目中，Claude现在使用Anthropic Rust SDK，而不是建议使用cURL',
     '323962a4-23': '补充应用中缺失的工具提示',
     '3246dc48-106': '远程插件现已默认启用，目录条目更丰富，支持 npm 市场来源，并显示远程/本地版本',
     '3264fb90-34': '对提示中的文件引用去重',
@@ -579,6 +581,7 @@ window.CHANGELOG_MONTHLY = {
     '437f63d8-56': '新增适用于 Windows 的 PowerShell 工具，作为选择加入的预览版。了解更多请访问',
     '43938220-94': 'Codex可以并行运行独立的只读工具，包括技能、记忆和对话历史查找',
     '43ec668a-96': '为 $.ui.toast 添加了位置、键和优先级选项，因此模组可以保留、替换和移除通知栏中的一行。',
+    '4432a560-142': '在 Google Cloud 上的 Claude 模型（由 Anthropic 管理）中添加了快速模式（/fast），但 Claude Desktop 除外；适用于 Opus 5.5 和最新的 Fable；如果被拒绝，则会降级为标准速度',
     '443e1934-79': '带有缓存工具列表的可选 stdio MCP 服务器现在默认在第一次工具调用时启动',
     '446dbfb0-89': '新增 /cd 命令，可将会话移动到新的工作目录，且不在会话中途破坏提示缓存',
     '4487cf38-38': '会话聊天新增可选滚动条',
@@ -746,6 +749,7 @@ window.CHANGELOG_MONTHLY = {
     '558a47d0-137': '支持从 --add-dir 标志指定的其他目录加载 CLAUDE.md 文件（需设置 CLAUDE_CODE_ADDITIONAL_DIRECTORIES_CLAUDE_MD=1）',
     '558bcf6c-144': '新增 /remote-control 和 claude remote-control 的可选名称参数（/remote-control My Project 或 --name \'My Project\'），可设置显示在 claude.ai/code 中的自定义会话标题',
     '559c4300-129': 'Python SDK 现支持一等公民式认证，包括 API 密钥登录、ChatGPT 浏览器和设备码流程、账户检查和登出 API',
+    '559ef120-132': '当 macOS 的文件监视服务使用过多内存，或者即使没有启动文件，您的 shell 也启动缓慢时，为 /doctor 和 claude doctor 添加了警告',
     '559fb984-139': '[Claude 标签] 修复了 Claude 从频道中启动任务并在开始时立即失败时，Slack 线程有时保持静默的问题；Claude 现在会发布失败通知。',
     '55a65079-85': '添加了CODEX DOCTOR --network-only ，用于重点配置、连接和WebSocket诊断',
     '55c4cd30-128': '已将 oidc.groups_jsonpath 添加到 Claude 应用网关，以便使用 JSONPath（RFC 9535）的一个小子集从对象列表的匹配条目中读取组。',
@@ -911,6 +915,7 @@ window.CHANGELOG_MONTHLY = {
     '669e5368-78': '在屏幕阅读器模式下，为权限提示添加了备注字段。选择一个选项，然后按 Tab 键',
     '66a9ab98-148': '向镜像没有GitHub CLI的云会话添加了内置gh api ，修复了从文件名、jq过滤器或GitHub错误到终端的内置发送控制字符',
     '66bc848c-149': '[代码评审] 修复了代码评审的“添加代码仓库”对话框，该对话框允许您选择列表中已存在的代码仓库，即使其GitHub名称中包含大写字母；现在，该代码仓库已被选中并显示为灰色。',
+    '66c94a7-110': '在设置文件中新增了对 MCP 工具的某个参数（例如 mcp__github__create_pull_request(repo:acme*)）的拒绝和询问规则的支持。',
     '66eb9f50-122': 'TUI 可以打开 /side 会话进行快速旁问，排队输入现在支持斜杠命令和 ! shell 提示，即使任务正在运行',
     '66fb8bc0-146': '在 claude_code.tool OTEL span 中新增 agent_id 和 parent_agent_id 属性，并修复 trace 父子关系，使后台子智能体 span 嵌套在派发的 Agent 工具 span 下',
     '67037bc-37': '将 Gemini 思考级别默认设为 high',
@@ -979,6 +984,7 @@ window.CHANGELOG_MONTHLY = {
     '6d1cfe64-156': '新增 PreModelSwitch 和 PostModelSwitch 钩子事件（可阻止、确认或注释模型切换）；SessionStart 恢复钩子现会收到会话陈旧程度和预估的重新缓存成本',
     '6d520974-111': '添加了一个中断钩子事件，该事件在回合中断时触发，并说明是人、另一个会话还是系统停止了回合',
     '6d5906bd-107': '新增 CLAUDE_CODE_NO_FLICKER=1 环境变量，可选择启用带虚拟化回滚缓冲的无闪烁 alt-screen 渲染',
+    '6d623cfc-117': 'macOS 主题色和自定义主题：恢复 macOS 的长按主题色选择器，并从配置文件夹加载自定义桌面主题 JSON 文件',
     '6d640dd8-67': '本机美人鱼渲染支持更多的流程图边缘、标签和节点组',
     '6d6db568-67': '添加 OPENCODE_DISABLE_FILETIME_CHECK 标志以跳过文件修改时间检查',
     '6d953d8-121': '/status 打开一个分标签页的报告，其中包含实时使用情况、速率限制以及当前聊天已确认的权限。复制单个字段或整个报告。（ 、 ）',
@@ -988,6 +994,7 @@ window.CHANGELOG_MONTHLY = {
     '6e171414-27': '应用的布局改进',
     '6e18c118-35': '在会话导出中添加助手元数据',
     '6e1fb2d0-121': '新增对嵌入 Claude Code 的应用的支持，以便启用策略插件的 allowManagedModsOnly 选项；管理员的管理设置仍具有优先权',
+    '6e702da0-94': '添加了 sandbox.network.allowLocalPorts，以便让 macOS 上的沙盒命令连接到特定的本地主机端口',
     '6ed1e4c-69': '添加了 $.ui.render，以便模组可以绘制其他模组封装、重新设置样式或替换的组件',
     '6ed4634-55': '添加错误提示，引导用户重新通过 Copilot 认证',
     '6ef1b922-38': '在 ! 命令中启用 shell 别名展开',
@@ -1060,6 +1067,7 @@ window.CHANGELOG_MONTHLY = {
     '77558e94-32': '为 copilot 添加适当的变体支持',
     '775aee6c-154': '[VSCode] 新外观下的改进版代理：行中显示代理名称及其任务，代理映射显示每个正在工作的代理的最新步骤并折叠较早的步骤，已完成代理的卡片显示其报告',
     '778e51b4-48': '新增 macOS 受管偏好设置，用于 MDM 强制配置',
+    '778fcf9f-148': '新增了pluginRedirects托管设置：组织可以将用户从插件迁移至其所托管的商店中的经过审核的副本，同时保留其启用状态和非密钥选项',
     '779829e4-62': '新增 /usage 视图，可查看按日、按周和累计的账户 token 活动',
     '77b21fd4-26': '新增 VS Code Insiders 支持',
     '77c32e5a-118': '为 PostToolUse 新增 hook continueOnBlock 配置项——设为 true 可将 hook 的拒绝原因反馈给 Claude 并继续该轮次',
@@ -1144,6 +1152,7 @@ window.CHANGELOG_MONTHLY = {
     '81471c8c-145': 'HookMetadata将其处理程序包装在.root中。将访问权限（如hook.command ）替换为hook.root.command ，在读取特定于处理程序的字段之前检查hook.root.handler_type',
     '817d2350-44': '在桌面应用中添加自动接受编辑开关',
     '8182b4c5-89': '在符合条件的 workspace 中，可在 /status、状态行和终端标题中查看预估的线程额度或费用',
+    '81bfda8c-117': 'Wayland 和 Linux 浏览器修复：记住 Wayland 窗口大小、最大化和全屏状态，并在 umask 0002 下启动浏览器引擎',
     '81e0486c-100': '新增 CLAUDE_CODE_DISABLE_MOUSE_CLICKS，可在全屏模式下禁用鼠标点击/拖拽/悬停，同时保留滚轮滚动',
     '81e37aa5-94': '新增了 Claude Fable 5.2（claude-fable-5-2），现在是默认的 Fable 模型——100 万上下文，每百万个 token 8 美元/40 美元，每百万个 token 缓存读取 0.20 美元',
     '81fe72c0-148': '[Claude 标签] 改进了在管理员设置中向 Slack 频道或工作区添加插件和技能的功能：所有者和部分管理员现在可以在此处搜索组织的其他库。',
@@ -1617,7 +1626,6 @@ window.CHANGELOG_MONTHLY = {
     'af29f000-51': '统一会话面板内容的左侧内边距',
     'af2cbe86-35': '在会话查看器中支持 SVG 预览',
     'af3e15f8-188': '在Claude应用程序网关基岩上游添加了guardrail.input_tagging ，它将Amazon基岩护栏的提示攻击过滤器所需的输入标记中的提示包裹起来； all_messages_and_system还标记了系统提示',
-    'af59579c-54': '将对话框选择快捷键移至输入框，提升使用体验',
     'af60820-46': '为每个提供程序/型号添加可配置的提示缓存TTL',
     'af643804-53': '新增远程 MCP 服务器可配置的 OAuth 重定向 URI',
     'af7a35d0-31': '为应用添加快捷键提示组件',
@@ -1673,6 +1681,7 @@ window.CHANGELOG_MONTHLY = {
     'b62d77cc-87': '添加了 CLAUDE_CODE_WEB_SEARCH_MODEL，用于选择运行网页搜索并汇总结果的模型',
     'b643b48f-156': '新增 /claude-api cost-optimize，用于分析现有项目的 Claude API 支出，并逐一进行可度量的改动来应用各项成本优化手段（缓存、token 卫生、批处理、effort、模型选择）',
     'b64d50e4-84': '目标功能现已默认启用，由专用存储支撑，并跨活动轮次跟踪进度',
+    'b65a8e4-135': '为 /diff 添加了会话存储库的选项卡，例如使用 /add-dir 添加的选项卡，以及为在包含多个存储库的文件夹中启动的会话添加了 /diff 支持',
     'b69ef5d6-119': '向mod的turn.step钩子的结果添加了serverToolUses ：工具调用API运行本身（顾问） ，每个都有其id、name、input、start和end',
     'b6f0c15c-57': '明确通用 agent 可执行多个并行任务',
     'b7036fed-128': 'codex remote-control 现在像前台命令一样运行，等待就绪、报告机器状态，并保留显式的守护进程式启动/停止命令',
@@ -1917,6 +1926,7 @@ window.CHANGELOG_MONTHLY = {
     'ce4a89cc-44': '为应用增加实验性 OpenTUI markdown 组件',
     'ce86f540-77': '添加了 $.session.load ，供模组在回合之间恢复、清除、分支或回溯对话',
     'ce8acf69-50': '新增对 Razor、.cshtml 和 C# 脚本文件的 Roslyn LSP 支持',
+    'ce9c744-115': 'Web UI 身份验证和崩溃修复：为反向代理身份验证发送同源凭据，保护启动 Wasm 预热，并修复 Firefox 子 Agent崩溃问题',
     'cea03dad-54': '增加 diff 虚拟化，提升大型 diff 的性能',
     'cee5fdf4-145': '已将 x-claude-code-managed-settings-checksum 添加到网关提示标头；在托管设置将 CLAUDE_CODE_GATEWAY_HINT_HEADERS=1 的情况下发送，包括已将该值设置为 1 的情况',
     'cefda574-39': '桌面客户端新增启动错误显示',
@@ -1968,6 +1978,7 @@ window.CHANGELOG_MONTHLY = {
     'd4fd8bd7-58': '在 Dot 对话中查看自动化审核卡片和任务状态。（ ）',
     'd51e762c-156': '为桌面、云和远程控制会话中的运行技能添加了“在后台运行”，第三方提供商除外；其前置事项中的 background: false 会将其保留在对话中',
     'd54ee478-55': '为 Kimi K2.5 模型增加推荐的 topP 和 temperature 设置',
+    'd5563660-143': '添加了 /code-review --stack ，以便在一次运行中审核一个分支及其堆叠的分支，并将结果按分支分组。使用 --comment 时，每个发现都会进入其所在分支的拉取请求',
     'd5698340-130': '已将 error.type、请求设置和工具名称添加到 OpenTelemetry 跨度。失败的轮次现在具有状态错误，因此请检查统计该错误的仪表板和警报',
     'd56c63df-123': '在 PreToolUse 钩子中新增「defer」权限决策 — 无头会话可在工具调用处暂停，并使用 -p --resume 恢复以便钩子重新评估',
     'd57e6419-118': 'Codex 现在可接收定时的 UTC 时间提醒并直接查询当前时间，包括通过客户端提供的 app-server 时钟',
@@ -2014,6 +2025,7 @@ window.CHANGELOG_MONTHLY = {
     'dad4876c-145': '为在 Anthropic 的企业管理控制台中管理的组织添加了 /status 行：他们选择的 AWS 配置文件，以及他们的登录方式与您自己的 ANTHROPIC_BASE_URL 的关系。',
     'dadd849c-20': '为应用添加设置页面',
     'db2cf168-232': '基于 Git 的会话审查：新增基于 Git 的会话审查模式，用户可直接在 opencode 中审查未提交的更改和分支差异。Git 更改现在是默认审查来源，桌面审查树会与所选来源保持同步',
+    'db605762-100': '在 CLAUDE_CONFIG_DIR 以 ~ 开头时，在启动时添加了警告：它不会被展开，因此每个项目都有自己的配置文件夹',
     'db6abf6b-94': '添加了 $.session.messages({ id }) ，供模组读取自上次压缩以来正在运行的会话的行，每行都有一个句柄',
     'dbb4eaf8-70': '在全屏模式下新增点击展开已折叠的队友和代理消息',
     'dbb809c2-33': '增加右键点击的项目上下文菜单',
@@ -2272,6 +2284,7 @@ window.CHANGELOG_MONTHLY = {
     'f5179dbc-161': '[Claude Code网页版] 改进了“计划任务”对话框：“计划任务”页面上的模板通常在打开时已填写完毕，并且仓库通常位于“触发器”下方，而不是在“高级设置”中。',
     'f524a4d8-33': '为侧边栏增加全高悬停效果',
     'f583b68c-42': '为 read 工具增加目录读取能力',
+    'f5d86b14-58': 'MCP 应用已恢复：在桌面版中重新启用实验性 MCP 应用支持',
     'f6246c28-107': '已将 isPromptCovered 添加到用于绘制模组窗格的属性中，以告知其何时有对话框或字段遮挡提示',
     'f63dab7c-90': '新增加载提示，建议使用 /focus 获得仅含你的提示、一行工作摘要和回复的视图',
     'f65b8dc-104': '独立安装更加自包含，codex app 现在可在 Windows 和 Intel Mac 上正确打开或安装 Desktop',
@@ -2299,6 +2312,7 @@ window.CHANGELOG_MONTHLY = {
     'f8c591fb-98': '支持 Windows 包管理器（winget）安装方式，并提供自动检测和更新说明',
     'f8ceb2b8-90': '为模组添加了$.session.waitUntil，因此claude -p和SDK在退出时最多等待30秒，以便模组注册工作完成',
     'f8e19230-87': '新增 NVIDIA 作为内置提供商选项，包括连接文档和必需的归属请求头',
+    'f8f470-174': '“主页”回归：“主页”回归桌面侧边栏和标题栏，按天列出每个项目的会话，按服务器分组，使用 Alt+Home/Cmd+B 打开。“设置”现在位于“主页”上，不再位于侧边栏和标题栏上',
     'f947d17a-163': '新增 requiredMinimumVersion 和 requiredMaximumVersion 管理设置：版本超出允许范围时 Claude Code 拒绝启动，并引导用户使用已批准的版本',
     'f949de78-37': '为应用添加行选择功能',
     'f9764b50-59': '使“The socket connection was closed unexpectedly”错误可重试',
@@ -2370,7 +2384,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 374,
+      'count': 390,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -2601,6 +2615,76 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
+            {
+              'key': '1b6d8bc-120',
+              'text': 'Added OTEL_LOG_TOOL_NAMES to log MCP, skill and plugin names, without tool inputs, in OpenTelemetry\'s tool, skill_activated and plugin_loaded events',
+              'date': '2026-12-17',
+              'version': '2.1.352',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.352'
+            },
+            {
+              'key': '32094c50-100',
+              'text': 'Added Rust to the /claude-api skill: in Rust projects, Claude now uses the Anthropic SDK for Rust instead of suggesting cURL',
+              'date': '2026-12-17',
+              'version': '2.1.352',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.352'
+            },
+            {
+              'key': '4432a560-142',
+              'text': 'Added fast mode (/fast) on Claude Models on Google Cloud (Anthropic managed), except in Claude Desktop, for Opus 5.5 and the newest Fable; it falls back to standard speed if refused',
+              'date': '2026-12-17',
+              'version': '2.1.352',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.352'
+            },
+            {
+              'key': '559ef120-132',
+              'text': 'Added warnings to /doctor and claude doctor when macOS\'s file-watching service uses too much memory or your shell is slow to start even without its startup files',
+              'date': '2026-12-17',
+              'version': '2.1.352',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.352'
+            },
+            {
+              'key': '66c94a7-110',
+              'text': 'Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*)',
+              'date': '2026-12-17',
+              'version': '2.1.352',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.352'
+            },
+            {
+              'key': '6e702da0-94',
+              'text': 'Added sandbox.network.allowLocalPorts to let sandboxed commands on macOS connect to specific localhost ports',
+              'date': '2026-12-17',
+              'version': '2.1.352',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.352'
+            },
+            {
+              'key': '778fcf9f-148',
+              'text': 'Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options',
+              'date': '2026-12-17',
+              'version': '2.1.352',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.352'
+            },
+            {
+              'key': 'b65a8e4-135',
+              'text': 'Added tabs to /diff for your session\'s repositories, such as one added with /add-dir, and /diff support for sessions started in a folder that holds several repositories',
+              'date': '2026-12-17',
+              'version': '2.1.352',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.352'
+            },
+            {
+              'key': 'd5563660-143',
+              'text': 'Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch\'s pull request',
+              'date': '2026-12-17',
+              'version': '2.1.352',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.352'
+            },
+            {
+              'key': 'db605762-100',
+              'text': 'Added a warning at startup when CLAUDE_CONFIG_DIR starts with ~: it isn\'t expanded, so each project gets its own config folder',
+              'date': '2026-12-17',
+              'version': '2.1.352',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.352'
+            },
             {
               'key': '6b7c5972-133',
               'text': 'Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin',
@@ -4268,7 +4352,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
             }
           ],
-          'count': 238
+          'count': 248
         },
         {
           'id': 'opencode',
@@ -4277,6 +4361,13 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
+            {
+              'key': '10d1f648-117',
+              'text': 'Taskbar badge and browser dialogs: Exclude archived sessions from unread badges and fix delayed typing in browser Basic Auth and JS prompts',
+              'date': '2026-12-17',
+              'version': '2.6.3',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.3'
+            },
             {
               'key': '1c16a780-118',
               'text': 'Input and Firefox sharpness: Fix Linux fcitx5 IME, macOS double-space period and Russian Ctrl+,/., Ctrl+Insert copy, and blurry 4K Firefox rendering',
@@ -4320,6 +4411,13 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.0'
             },
             {
+              'key': '6d623cfc-117',
+              'text': 'macOS accents and custom themes: Restore the macOS press-and-hold accent picker and load custom desktop theme JSON files from config folders',
+              'date': '2026-12-17',
+              'version': '2.6.3',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.3'
+            },
+            {
               'key': '6fa8689c-92',
               'text': 'WSL and Linux startup: Fix WSL sidecar hangs on Windows and fall back to the bundled Linux CLI when staging fails',
               'date': '2026-12-17',
@@ -4332,6 +4430,13 @@ window.CHANGELOG_MONTHLY = {
               'date': '2026-12-17',
               'version': '2.6.0',
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.0'
+            },
+            {
+              'key': '81bfda8c-117',
+              'text': 'Wayland and Linux browser fixes: Remember Wayland window size, maximized, and fullscreen state, and start the browser engine under umask 0002',
+              'date': '2026-12-17',
+              'version': '2.6.3',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.3'
             },
             {
               'key': '8229e198-252',
@@ -4376,6 +4481,13 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.0'
             },
             {
+              'key': 'ce9c744-115',
+              'text': 'Web UI auth and crash fixes: Send same-origin credentials for reverse-proxy auth, guard startup Wasm warm-up, and fix a Firefox subagent crash',
+              'date': '2026-12-17',
+              'version': '2.6.3',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.3'
+            },
+            {
               'key': 'dc8fa50e-233',
               'text': 'Goodbye Electron: Native Desktop and Web on Rune: Up to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid motion, zero Chromium at launch, automatic v2.5.1 migration, and the same app in your browser',
               'date': '2026-12-17',
@@ -4388,6 +4500,20 @@ window.CHANGELOG_MONTHLY = {
               'date': '2026-12-17',
               'version': '2.6.1',
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.1'
+            },
+            {
+              'key': 'f5d86b14-58',
+              'text': 'MCP Apps restored: Re-enable experimental MCP Apps support in Desktop',
+              'date': '2026-12-17',
+              'version': '2.6.3',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.3'
+            },
+            {
+              'key': 'f8f470-174',
+              'text': 'Home is back: Home returns to the Desktop sidebar and titlebar, listing every project\'s sessions by day, grouped by server, with Alt+Home / Cmd+B to open it. Settings now lives on Home instead of the sidebar and titlebar',
+              'date': '2026-12-17',
+              'version': '2.6.3',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.3'
             },
             {
               'key': 'ff9899ec-243',
@@ -4502,7 +4628,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.4'
             }
           ],
-          'count': 32
+          'count': 38
         },
         {
           'id': 'kimi-code',
@@ -26232,7 +26358,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2025-11',
       'label': '2025年11月',
-      'count': 224,
+      'count': 222,
       'toolCount': 2,
       'multi': [],
       'tools': [
@@ -27686,25 +27812,11 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.21'
             },
             {
-              'key': '1f191a4-50',
-              'text': 'Upgraded to Bun 1.3.1 for improved performance and stability',
-              'date': '2025-11-03',
-              'version': '1.0.15',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.15'
-            },
-            {
               'key': '93eb42f4-41',
               'text': 'Added optional dirs parameter to file search API',
               'date': '2025-11-03',
               'version': '1.0.16',
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.16'
-            },
-            {
-              'key': 'af59579c-54',
-              'text': 'Moved dialog select keybind to input for better user experience',
-              'date': '2025-11-03',
-              'version': '1.0.15',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.15'
             },
             {
               'key': 'b70d48c-74',
@@ -27735,7 +27847,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.18'
             }
           ],
-          'count': 213
+          'count': 211
         },
         {
           'id': 'traecode',

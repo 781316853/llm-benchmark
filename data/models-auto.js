@@ -4,9 +4,9 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-17',
   'stats': {
-    'total': 371,
-    'knownVendor': 342,
-    'otherVendor': 29,
+    'total': 373,
+    'knownVendor': 343,
+    'otherVendor': 30,
     'skippedManual': 2606,
     'skippedNonModel': 5
   },
@@ -103,6 +103,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#35C7A4',
       'aliases': [
         'Astra'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Astra For Law',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'Astra For Law'
       ],
       'auto': true
     },
@@ -2200,6 +2209,16 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'MiniMax-M1-40k'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'MiniMax-M4-Highspeed',
+      'vendor': 'MiniMax',
+      'color': '#FF6F9E',
+      'aliases': [
+        'MiniMax-M4-Highspeed',
+        'minimax-m4-highspeed'
       ],
       'auto': true
     },
