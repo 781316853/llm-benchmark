@@ -1,5 +1,5 @@
 // 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2026-12-17)
-// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2026-12-16
+// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2026-12-17
 // 用途:权威基准页章节标题旁标注榜单状态(Active/Near-saturated/Saturated/Retired),
 //   按 id 对齐站内榜单;仅作提示,不参与综合分与命中数。
 // 边界:本文件不含分数。leader/leader_score 属各发布方,站内不从目录取分。
@@ -11,9 +11,9 @@ window.BENCH_CATALOG = {
   'source': 'BenchLeader 基准目录',
   'url': 'https://www.benchleader.com/zh/benchmarks',
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
-  'asOf': '2026-12-16',
+  'asOf': '2026-12-17',
   'updated': '2026-12-17',
-  'refreshedAt': '2026-12-17 09:29',
+  'refreshedAt': '2026-12-17 16:41',
   'total': 349,
   'benchmarks': [
     {
@@ -3292,7 +3292,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 209,
-      'lastResult': '2026-12-16',
+      'lastResult': '2026-12-17',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
         'design arena',
@@ -3307,7 +3307,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 107,
-      'lastResult': '2026-12-16',
+      'lastResult': '2026-12-17',
       'url': 'https://www.benchleader.com/benchmarks/designarena_agentic',
       'aliases': [
         'design arena',
@@ -3322,7 +3322,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 202,
-      'lastResult': '2026-12-16',
+      'lastResult': '2026-12-17',
       'url': 'https://www.benchleader.com/benchmarks/designarena_code',
       'aliases': [
         'design arena',
@@ -3399,7 +3399,7 @@ window.BENCH_CATALOG = {
       'publisher': 'RoboDojo',
       'status': 'Active',
       'configs': 3,
-      'lastResult': '2026-12-15',
+      'lastResult': '2026-12-16',
       'url': 'https://www.benchleader.com/benchmarks/robodojo_sim',
       'aliases': [
         'robodojo',
@@ -3568,8 +3568,8 @@ window.BENCH_CATALOG = {
       'name': 'FrontierPhysics (AA)',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 89,
-      'lastResult': '2026-12-11',
+      'configs': 90,
+      'lastResult': '2026-12-14',
       'url': 'https://www.benchleader.com/benchmarks/aa_frontierphysics'
     },
     {

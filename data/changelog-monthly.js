@@ -6,13 +6,13 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-17',
-  'refreshedAt': '2026-12-17 09:29',
+  'refreshedAt': '2026-12-17 16:41',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3551,
-    'afterMerge': 3523,
-    'needsZh': 2337,
-    'translated': 2337,
+    'afterToolDedupe': 3549,
+    'afterMerge': 3521,
+    'needsZh': 2335,
+    'translated': 2335,
     'untranslated': 0
   },
   'zh': {
@@ -1346,7 +1346,6 @@ window.CHANGELOG_MONTHLY = {
     '93f67548-69': '插件提示中新增 CLI 工具使用检测，在文件模式匹配之外提供额外判断',
     '93ff76e3-117': 'Codex 可通过 macOS 和 Windows 系统代理路由身份验证和 Responses API 流量，包括 PAC 和 WPAD 配置',
     '9434a9a8-150': '[远程控制] 修复了在子文件夹中启动 Claude Code 时，会话的“更改”窗格中某些文件无法打开或打开错误文件的问题；需要 Claude Code v2.1.292 或更高版本',
-    '943cefe4-74': '选择对话框选项时阻止 Enter 默认行为以避免冲突',
     '94849c7b-39': '为对话框增加可选的过渡动画',
     '949c5b98-131': '[Claude Code网页版] 改进了云环境设置中的“允许的域名”框：该框会变大以显示更多列表内容，而不是在显示几行后就要滚动。',
     '949c8744-142': '添加了--marketplace到claude插件安装：根据需要添加市场，根据与claude插件市场添加相同的策略检查，然后从中安装插件',
@@ -1480,7 +1479,6 @@ window.CHANGELOG_MONTHLY = {
     'a1d51928-125': '实验性工作树支持允许您使用--worktree或/worktree为新的或分叉的会话创建独立的签出，然后浏览并恢复它们',
     'a1ee96e0-76': '增加 TUI 中的会话宽度，以容纳更长的代码块并提升可读性',
     'a1f868d4-38': '默认模型遵循服务端建议',
-    'a1f96b34-44': '升级至 opentui 0.1.32，启用 kitty keyboard',
     'a204a7cc-88': '新增显式回退模型处理，并阻止在不可用时直接调用 opencode 提供商',
     'a225ec90-34': '为 shell 脚本添加 shfmt 格式化器',
     'a240f4b8-86': 'GPT-6.2 系统提示：GPT-6.2 Sol 和 Astra 以及 gpt-latest 别名使用为 GPT-6.2 编写的系统提示。',
@@ -26101,7 +26099,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2025-11',
       'label': '2025年11月',
-      'count': 229,
+      'count': 227,
       'toolCount': 2,
       'multi': [],
       'tools': [
@@ -27611,25 +27609,11 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.13'
             },
             {
-              'key': '943cefe4-74',
-              'text': 'Prevented default Enter key behavior when selecting dialog options to avoid conflicts',
-              'date': '2025-11-02',
-              'version': '1.0.11',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.11'
-            },
-            {
               'key': '9d06833c-41',
               'text': 'Added nightowl theme back after opentui release',
               'date': '2025-11-02',
               'version': '1.0.12',
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.12'
-            },
-            {
-              'key': 'a1f96b34-44',
-              'text': 'Upgraded to opentui 0.1.32, activating kitty keyboard',
-              'date': '2025-11-02',
-              'version': '1.0.11',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.11'
             },
             {
               'key': 'e3e3aeff-39',
@@ -27639,7 +27623,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.13'
             }
           ],
-          'count': 218
+          'count': 216
         },
         {
           'id': 'traecode',

@@ -11,50 +11,82 @@ window.NEWS = {
   ],
   'items': [
     {
-      'date': '2026-12-16',
-      'title': 'ChatGPT dotmail 向 Plus 用户开放，dot 现可向他人收发邮件',
-      'brief': 'OpenAI 宣布 ChatGPT 的 dotmail 现已向 Plus 用户开放，此前该功能已面向 Pro 、 Business 推出并在 Enterprise 开启预览。',
-      'url': 'https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email',
+      'date': '2026-12-17',
+      'title': 'Google 推出网络安全模型 Gemini Titanium',
+      'brief': 'Google 推出网络安全模型 Gemini Titanium ，支持漏洞发现、修复、渗透测试及恶意软件逆向分析等任务。 Google 称，早期测试的研究人员和团队在 48 小时 内借助模型发现并报告了 100 多个 零日漏洞。',
+      'url': 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/',
       'source': '橘鸦AI早报',
       'type': '要闻'
     },
     {
-      'date': '2026-12-16',
-      'title': 'Antigravity 更新修复后台磁盘写入过多问题',
-      'brief': 'Antigravity 团队成员 Varun Mohan 表示， Google 的 AI 开发工具 Antigravity 推出 2.40.1 版本，修复后台磁盘写入过多的问题。',
-      'url': 'https://x.com/rodydavis/status/2132622219469853165',
+      'date': '2026-12-17',
+      'title': 'Google 发布 Gemini Live 1 和 Live Duplex 1',
+      'brief': 'Google 推出了实时音视频对话模型 Gemini Live 1 和 Gemini Live Duplex 1 ，后者主要针对英语优化。',
+      'url': 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/',
       'source': '橘鸦AI早报',
       'type': '要闻'
     },
     {
-      'date': '2026-12-16',
-      'title': 'Google 发布 Lyria 4 音乐模型，支持歌曲编辑',
-      'brief': 'Google 发布音乐生成和编辑模型 Lyria 4 ，可生成最长 5 分钟 的 48 kHz 立体声歌曲，支持基于录音创作、编辑片段和 stem ，以及改写或翻译歌词。',
-      'url': 'https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/',
+      'date': '2026-12-17',
+      'title': 'Google 更新 Windows 版 Gemini，支持连接本地文件夹',
+      'brief': 'Google 为 Windows 桌面端 Gemini 推出迷你聊天、窗口共享和连接本地文件夹功能。',
+      'url': 'https://x.com/GeminiApp/status/2133248076739661946',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-17',
+      'title': '字节跳动发布 Seedance 2.6，双版本并行并预告 3.0 春节前后推出',
+      'brief': '字节跳动旗下 火山引擎 在原动力大会发布视频生成模型 Seedance 2.6 ，推出旗舰版和 Flash 版。火山引擎总裁 谭待 表示，团队在训练下一代模型时发现部分能力可直接平移，因此决定先推出 2.6；模型 API 将于近期上线。',
+      'url': 'https://mp.weixin.qq.com/s/-zMuO5BAnWieU9AL2IoIJg',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-17',
+      'title': '字节发布 Seed 与 Coze 2.2 Turbo，Kuka-T 身份公开',
+      'brief': '字节跳动 在 火山方舟 上线了 Seed-2.2-turbo 与 Coze-2.2-turbo 两款深度思考模型。',
+      'url': 'https://ark.volcengine.com/region:cn-beijing/docs/model-release-announcement?cb=20261216',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-17',
+      'title': '字节跳动发布 Doubao Seed World 1.0 Preview，邀测中',
+      'brief': '字节跳动 在 火山方舟 发布实时交互世界模型 Doubao Seed World 1.0 Preview ，目前正在邀测。',
+      'url': 'https://ark.volcengine.com/region:cn-beijing/docs/seed-world-1-0',
       'source': '橘鸦AI早报',
       'type': '模型发布'
     },
     {
-      'date': '2026-12-16',
-      'title': 'Google 发布决策模型 Gemini Decision 2',
-      'brief': 'Google 发布决策模型 Gemini Decision 2 ，支持文本、图像、音频、视频和 PDF 输入。',
-      'url': 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/',
+      'date': '2026-12-17',
+      'title': 'TypeSafe AI 发布 Jev 1.16，改进图像和长上下文处理',
+      'brief': 'TypeSafe AI 推出决策模型 Jev 1.16 ，新版本改进了图像和长上下文处理，并已接入 Vercel AI Gateway 。',
+      'url': 'https://x.com/typesafeai/status/2133332272858415115',
       'source': '橘鸦AI早报',
       'type': '模型发布'
     },
     {
-      'date': '2026-12-16',
-      'title': '爱诗科技发布视频生成模型 PixVerse V7',
-      'brief': '爱诗科技发布视频生成模型 PixVerse V7 ，用户可通过 PixVerse 的网页、移动 App 和 API 使用。 PixVerse 表示， V7 的测试模式可一次生成最长 60 秒 、最高 2K 且带原生音频的连续视频，单次最多包含 40 个镜头 。 V7 支持以 0.1 秒 为粒度设置画面和声音的时间点，也可组合文本、图像、音频与视频作为参考。',
-      'url': 'https://pixverse.ai/en/blog/pixverse-unveils-v7',
+      'date': '2026-12-17',
+      'title': 'Comfy 发布 Comfy Tatami 并开放模型权重',
+      'brief': 'Comfy 发布材质估计模型 Comfy Tatami ，并以 Apache 2.0 许可开放权重，允许免费商用。',
+      'url': 'https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material',
       'source': '橘鸦AI早报',
       'type': '模型发布'
     },
     {
-      'date': '2026-12-16',
-      'title': '腾讯混元上线 3D 生成模型 Hy3D 3.6 flash',
-      'brief': '腾讯 混元上线 3D 生成模型 Hy3D 3.6 flash ，可将文本或图片转化为三维资产，目前可通过 腾讯云 TokenHub 和 腾讯游戏 旗下资产生成平台 LAP 使用。',
-      'url': 'https://mp.weixin.qq.com/s/Bxr2mzynpsHg9uM_XoeDxA',
+      'date': '2026-12-17',
+      'title': 'ElevenLabs 发布 Eleven Dubbing v2.5 配音模型',
+      'brief': 'ElevenLabs 发布配音模型 Eleven Dubbing v2.5 ，支持 90 多种语言 ，可保留原说话者的声音、情绪和表演。',
+      'url': 'https://elevenlabs.io/blog/eleven-dubbing-v2-5',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-17',
+      'title': 'Perplexity 发布 Hydra 1 Flash 并开放权重',
+      'brief': 'Perplexity 发布研究模型 Hydra 1 Flash 并开放权重，同时开源配套运行框架和命令行工具。模型基于智谱 GLM-5.3-Flash ，拥有 321B 参数，通过异步强化学习训练，支持多个智能体利用共享消息板分工、搜索网页并核查资料。',
+      'url': 'https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research',
       'source': '橘鸦AI早报',
       'type': '模型发布'
     },

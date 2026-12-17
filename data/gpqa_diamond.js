@@ -13,11 +13,11 @@ window.GPQA_DIAMOND = {
   'officialUrl': 'https://github.com/idavidrein/gpqa',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'updated': '2026-12-17',
-  'refreshedAt': '2026-12-17 09:29',
+  'refreshedAt': '2026-12-17 16:41',
   'stats': {
     'tasks': 198,
     'entries': 270,
-    'datalearner': 284,
+    'datalearner': 282,
     'benchlm': 91
   },
   'desc': 'GPQA Diamond:研究生级科学问答基准的 198 题高质量子集(生物 / 物理 / 化学),题目由领域专家编写、四选一随机猜测基线 25%;本表 score 为正确率(%),统一无工具口径。主源为 datalearner 转录的厂商官方发布成绩(292 条,覆盖开源与部分闭源);benchlm.ai 镜像只补主源未收录的模型(90 条),两源模型池互补。',
@@ -335,22 +335,13 @@ window.GPQA_DIAMOND = {
       'rank': 35
     },
     {
-      'model': 'GPT-5.6 Terra',
-      'org': 'OpenAI',
-      'score': 93.3081,
-      'license': '不开源',
-      'protocol': '无工具',
-      'src': 'datalearner',
-      'rank': 36
-    },
-    {
       'model': 'GPT-5.2',
       'org': 'OpenAI',
       'score': 93.2,
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 37
+      'rank': 36
     },
     {
       'model': 'GPT-5.2 Pro',
@@ -359,7 +350,7 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 38
+      'rank': 37
     },
     {
       'model': 'Inkling 2 Small',
@@ -368,7 +359,7 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 39
+      'rank': 38
     },
     {
       'model': 'Gemini 3.5 Flash',
@@ -377,14 +368,14 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 40
+      'rank': 39
     },
     {
       'model': 'Ornith-1.5-397B',
       'org': 'Ornith AI',
       'score': 92.8,
       'src': 'benchlm',
-      'rank': 41,
+      'rank': 40,
       'protocol': '无工具'
     },
     {
@@ -394,7 +385,7 @@ window.GPQA_DIAMOND = {
       'license': '有条件免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 42
+      'rank': 41
     },
     {
       'model': 'Qwen3.7 Max',
@@ -403,14 +394,14 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 43
+      'rank': 42
     },
     {
       'model': 'Pareto 26.10 Preview',
       'org': 'Unbiased',
       'score': 92.4,
       'src': 'benchlm',
-      'rank': 44,
+      'rank': 43,
       'protocol': '无工具'
     },
     {
@@ -420,13 +411,13 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 45
+      'rank': 44
     },
     {
       'model': 'Gemini-3 Pro',
       'score': 91.9,
       'src': 'qwen-official',
-      'rank': 46
+      'rank': 45
     },
     {
       'model': 'GLM-5.2',
@@ -435,7 +426,7 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 47
+      'rank': 46
     },
     {
       'model': 'Qwen3.8-Flash-Next',
@@ -444,22 +435,13 @@ window.GPQA_DIAMOND = {
       'license': '有条件免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 48
+      'rank': 47
     },
     {
       'model': 'Qwen3.8-Flash',
       'score': 91.7,
       'src': 'qwen-official',
-      'rank': 49
-    },
-    {
-      'model': 'GPT-5.6 Luna',
-      'org': 'OpenAI',
-      'score': 91.6035,
-      'license': '不开源',
-      'protocol': '无工具',
-      'src': 'datalearner',
-      'rank': 50
+      'rank': 48
     },
     {
       'model': 'Claude Opus 4.6',
@@ -468,14 +450,14 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 51
+      'rank': 49
     },
     {
       'model': 'Qwen3.8-Omni-Flash',
       'org': 'Alibaba',
       'score': 91,
       'src': 'benchlm',
-      'rank': 52,
+      'rank': 50,
       'protocol': '无工具'
     },
     {
@@ -485,14 +467,14 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 53
+      'rank': 51
     },
     {
       'model': 'DeepSeek V4.1 Flash 1017',
       'org': 'DeepSeek',
       'score': 90.9,
       'src': 'benchlm',
-      'rank': 54,
+      'rank': 52,
       'protocol': '无工具'
     },
     {
@@ -500,7 +482,7 @@ window.GPQA_DIAMOND = {
       'org': 'Reflection AI',
       'score': 90.6,
       'src': 'benchlm',
-      'rank': 55,
+      'rank': 53,
       'protocol': '无工具'
     },
     {
@@ -510,7 +492,7 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 56
+      'rank': 54
     },
     {
       'model': 'Kimi K2.6',
@@ -519,13 +501,13 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 57
+      'rank': 55
     },
     {
       'model': 'K2.6 Thinking',
       'score': 90.5,
       'src': 'qwen-official',
-      'rank': 58
+      'rank': 56
     },
     {
       'model': 'Gemini 3.0 Flash',
@@ -534,7 +516,7 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 59
+      'rank': 57
     },
     {
       'model': 'Qwen 3.6 Plus Preview',
@@ -543,7 +525,7 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 60
+      'rank': 58
     },
     {
       'model': 'Hy3',
@@ -552,28 +534,28 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 61
+      'rank': 59
     },
     {
       'model': 'Particle-1',
       'org': 'Particle AI',
       'score': 90.4,
       'src': 'benchlm',
-      'rank': 62,
+      'rank': 60,
       'protocol': '无工具'
     },
     {
       'model': 'Qwen3.6-Plus',
       'score': 90.4,
       'src': 'qwen-official',
-      'rank': 63
+      'rank': 61
     },
     {
       'model': 'Beam 1.0 501B-A23B FP8',
       'org': 'Reflection AI',
       'score': 90.3,
       'src': 'benchlm',
-      'rank': 64,
+      'rank': 62,
       'protocol': '无工具'
     },
     {
@@ -583,7 +565,7 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 65
+      'rank': 63
     },
     {
       'model': 'Claude Sonnet 4.6',
@@ -592,14 +574,14 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 66
+      'rank': 64
     },
     {
       'model': 'Interfaze Beta',
       'org': 'Interfaze',
       'score': 89.9,
       'src': 'benchlm',
-      'rank': 67,
+      'rank': 65,
       'protocol': '无工具'
     },
     {
@@ -607,7 +589,7 @@ window.GPQA_DIAMOND = {
       'org': 'NVIDIA',
       'score': 89.9,
       'src': 'benchlm',
-      'rank': 68,
+      'rank': 66,
       'protocol': '无工具'
     },
     {
@@ -617,14 +599,14 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 69
+      'rank': 67
     },
     {
       'model': 'Nemotron 3.5 Super VL 120B A12B',
       'org': 'NVIDIA',
       'score': 89.52,
       'src': 'benchlm',
-      'rank': 70,
+      'rank': 68,
       'protocol': '无工具'
     },
     {
@@ -634,14 +616,14 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 71
+      'rank': 69
     },
     {
       'model': 'Inkling-Small',
       'org': 'Thinking Machines Lab',
       'score': 89.5,
       'src': 'benchlm',
-      'rank': 72,
+      'rank': 70,
       'protocol': '无工具'
     },
     {
@@ -649,7 +631,7 @@ window.GPQA_DIAMOND = {
       'org': 'Reflection AI',
       'score': 89.3,
       'src': 'benchlm',
-      'rank': 73,
+      'rank': 71,
       'protocol': '无工具'
     },
     {
@@ -657,7 +639,7 @@ window.GPQA_DIAMOND = {
       'org': 'Inception',
       'score': 89.23,
       'src': 'benchlm',
-      'rank': 74,
+      'rank': 72,
       'protocol': '无工具'
     },
     {
@@ -667,14 +649,14 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 75
+      'rank': 73
     },
     {
       'model': 'Ornith-1.5-35B-A3B',
       'org': 'Ornith AI',
       'score': 89.2,
       'src': 'benchlm',
-      'rank': 76,
+      'rank': 74,
       'protocol': '无工具'
     },
     {
@@ -682,7 +664,7 @@ window.GPQA_DIAMOND = {
       'org': 'DeepSeek',
       'score': 89.1,
       'src': 'benchlm',
-      'rank': 77,
+      'rank': 75,
       'protocol': '无工具'
     },
     {
@@ -692,14 +674,14 @@ window.GPQA_DIAMOND = {
       'license': '有条件免费商用；提供模型服务且连续12个月合计营收超过2000万美元须与Meta另签协议',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 78
+      'rank': 76
     },
     {
       'model': 'Solar Pro 4',
       'org': 'Upstage',
       'score': 89,
       'src': 'benchlm',
-      'rank': 79,
+      'rank': 77,
       'protocol': '无工具'
     },
     {
@@ -709,14 +691,14 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 80
+      'rank': 78
     },
     {
       'model': 'Nemotron 3.5 Bolt 74B-A9B BF16',
       'org': 'NVIDIA',
       'score': 88.83,
       'src': 'benchlm',
-      'rank': 81,
+      'rank': 79,
       'protocol': '无工具'
     },
     {
@@ -726,14 +708,14 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 82
+      'rank': 80
     },
     {
       'model': 'Grok 4.20',
       'org': 'xAI',
       'score': 88.5,
       'src': 'benchlm',
-      'rank': 83,
+      'rank': 81,
       'protocol': '无工具'
     },
     {
@@ -743,7 +725,7 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 84
+      'rank': 82
     },
     {
       'model': 'Qwen3.5-397B-A17B',
@@ -752,14 +734,14 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 85
+      'rank': 83
     },
     {
       'model': 'OrcaCyber-Nano-1.0',
       'org': 'OrcaRouter',
       'score': 88.28,
       'src': 'benchlm',
-      'rank': 86,
+      'rank': 84,
       'protocol': '无工具'
     },
     {
@@ -769,7 +751,7 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 87
+      'rank': 85
     },
     {
       'model': 'GPT-5.1',
@@ -778,14 +760,14 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 88
+      'rank': 86
     },
     {
       'model': 'DeepSeek V4 Flash 0731',
       'org': 'DeepSeek',
       'score': 88.1,
       'src': 'benchlm',
-      'rank': 89,
+      'rank': 87,
       'protocol': '无工具'
     },
     {
@@ -795,7 +777,7 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 90
+      'rank': 88
     },
     {
       'model': 'Kimi K2.5',
@@ -804,13 +786,13 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 91
+      'rank': 89
     },
     {
       'model': 'K2.5-1T-A32B',
       'score': 87.6,
       'src': 'qwen-official',
-      'rank': 92
+      'rank': 90
     },
     {
       'model': 'Qwen3-Max-Thinking',
@@ -819,22 +801,31 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 93
+      'rank': 91
     },
     {
       'model': 'DeepSeek V4 Flash (High)',
       'org': 'DeepSeek',
       'score': 87.4,
       'src': 'benchlm',
-      'rank': 94,
+      'rank': 92,
       'protocol': '无工具'
+    },
+    {
+      'model': 'GPT-5.6 Terra',
+      'org': 'OpenAI',
+      'score': 87.3737,
+      'license': '不开源',
+      'protocol': '无工具',
+      'src': 'datalearner',
+      'rank': 93
     },
     {
       'model': 'Hy3 Preview',
       'org': 'Tencent',
       'score': 87.2,
       'src': 'benchlm',
-      'rank': 95,
+      'rank': 94,
       'protocol': '无工具'
     },
     {
@@ -844,7 +835,7 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 96
+      'rank': 95
     },
     {
       'model': 'Opus 4.5',
@@ -853,14 +844,14 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 97
+      'rank': 96
     },
     {
       'model': 'MiniMax M2.7',
       'org': 'MiniMax',
       'score': 87,
       'src': 'benchlm',
-      'rank': 98,
+      'rank': 97,
       'protocol': '无工具'
     },
     {
@@ -868,7 +859,7 @@ window.GPQA_DIAMOND = {
       'org': 'NVIDIA',
       'score': 87,
       'src': 'benchlm',
-      'rank': 99,
+      'rank': 98,
       'protocol': '无工具'
     },
     {
@@ -878,7 +869,7 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 100
+      'rank': 99
     },
     {
       'model': 'Qwen4-35B-A3B',
@@ -887,14 +878,14 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 101
+      'rank': 100
     },
     {
       'model': 'Nemotron 3.5 Bolt 74B-A9B',
       'org': 'NVIDIA',
       'score': 86.43,
       'src': 'benchlm',
-      'rank': 102,
+      'rank': 101,
       'protocol': '无工具'
     },
     {
@@ -904,14 +895,14 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 103
+      'rank': 102
     },
     {
       'model': 'Ornith-1.5-9B',
       'org': 'Ornith AI',
       'score': 86.4,
       'src': 'benchlm',
-      'rank': 104,
+      'rank': 103,
       'protocol': '无工具'
     },
     {
@@ -921,14 +912,14 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 105
+      'rank': 104
     },
     {
       'model': 'Solar Open 2',
       'org': 'Upstage',
       'score': 86.3,
       'src': 'benchlm',
-      'rank': 106,
+      'rank': 105,
       'protocol': '无工具'
     },
     {
@@ -938,13 +929,13 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 107
+      'rank': 106
     },
     {
       'model': 'GLM-5.1 Thinking',
       'score': 86.2,
       'src': 'qwen-official',
-      'rank': 108
+      'rank': 107
     },
     {
       'model': 'GPT-5',
@@ -953,7 +944,7 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 109
+      'rank': 108
     },
     {
       'model': 'GLM-5',
@@ -962,19 +953,19 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 110
+      'rank': 109
     },
     {
       'model': 'Qwen3.6-35BA3B',
       'score': 86,
       'src': 'qwen-official',
-      'rank': 111
+      'rank': 110
     },
     {
       'model': 'Qwen3.5-Plus-NoThinking',
       'score': 85.9,
       'src': 'qwen-official',
-      'rank': 112
+      'rank': 111
     },
     {
       'model': 'Claude Fable 5',
@@ -983,14 +974,14 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 113
+      'rank': 112
     },
     {
       'model': 'Ternary Bonsai 2 27B',
       'org': 'Prism ML',
       'score': 85.76,
       'src': 'benchlm',
-      'rank': 114,
+      'rank': 113,
       'protocol': '无工具'
     },
     {
@@ -1000,7 +991,7 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 115
+      'rank': 114
     },
     {
       'model': 'GLM-4.7',
@@ -1009,14 +1000,14 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 116
+      'rank': 115
     },
     {
       'model': 'A.X K2',
       'org': 'SK Telecom',
       'score': 85.6,
       'src': 'benchlm',
-      'rank': 117,
+      'rank': 116,
       'protocol': '无工具'
     },
     {
@@ -1026,7 +1017,7 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 118
+      'rank': 117
     },
     {
       'model': 'MiniMax M2.5',
@@ -1035,14 +1026,14 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 119
+      'rank': 118
     },
     {
       'model': 'Ripple-65B Preview',
       'org': 'Ricursive Intelligence',
       'score': 85.2,
       'src': 'benchlm',
-      'rank': 120,
+      'rank': 119,
       'protocol': '无工具'
     },
     {
@@ -1050,7 +1041,7 @@ window.GPQA_DIAMOND = {
       'org': 'InclusionAI',
       'score': 84.97,
       'src': 'benchlm',
-      'rank': 121,
+      'rank': 120,
       'protocol': '无工具'
     },
     {
@@ -1060,7 +1051,7 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 122
+      'rank': 121
     },
     {
       'model': 'Claude Sonnet 3.7',
@@ -1069,7 +1060,7 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 123
+      'rank': 122
     },
     {
       'model': 'Grok-3 - Reasoning Beta',
@@ -1078,7 +1069,7 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 124
+      'rank': 123
     },
     {
       'model': 'Kimi K2 Thinking',
@@ -1087,7 +1078,7 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 125
+      'rank': 124
     },
     {
       'model': 'MiniCPM5-15B-A2.5B',
@@ -1096,7 +1087,7 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 126
+      'rank': 125
     },
     {
       'model': 'Gemma 4 31B',
@@ -1105,7 +1096,7 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 127
+      'rank': 126
     },
     {
       'model': 'MAI-Thinking-1',
@@ -1114,13 +1105,13 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 128
+      'rank': 127
     },
     {
       'model': 'Qwen3.5-35BA3B',
       'score': 84.2,
       'src': 'qwen-official',
-      'rank': 129
+      'rank': 128
     },
     {
       'model': 'Grok-3 mini - Reasoning',
@@ -1129,7 +1120,7 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 130
+      'rank': 129
     },
     {
       'model': 'Gemini 2.5 Pro Experimental 03-25',
@@ -1138,7 +1129,7 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 131
+      'rank': 130
     },
     {
       'model': 'o3-pro',
@@ -1147,21 +1138,21 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 132
+      'rank': 131
     },
     {
       'model': 'Ling 3.0 Flash FP8',
       'org': 'InclusionAI',
       'score': 84,
       'src': 'benchlm',
-      'rank': 133,
+      'rank': 132,
       'protocol': '无工具'
     },
     {
       'model': 'Qwen3.5-Omni-Plus',
       'score': 83.9,
       'src': 'qwen-official',
-      'rank': 134
+      'rank': 133
     },
     {
       'model': 'Muse Glimmer-30B',
@@ -1170,7 +1161,7 @@ window.GPQA_DIAMOND = {
       'license': '免费商用授权',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 135
+      'rank': 134
     },
     {
       'model': 'Gemini 3.5 Flash-Lite',
@@ -1179,7 +1170,7 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 136
+      'rank': 135
     },
     {
       'model': 'OpenAI o3',
@@ -1188,7 +1179,7 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 137
+      'rank': 136
     },
     {
       'model': 'Gemini-2.5-Pro-Preview-05-06',
@@ -1197,7 +1188,7 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 138
+      'rank': 137
     },
     {
       'model': 'Gemini 2.5 Flash',
@@ -1206,13 +1197,22 @@ window.GPQA_DIAMOND = {
       'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 139
+      'rank': 138
     },
     {
       'model': 'DeepSeek V3.2',
       'org': 'DeepSeek-AI',
       'score': 82.4,
       'license': '免费商用授权',
+      'protocol': '无工具',
+      'src': 'datalearner',
+      'rank': 139
+    },
+    {
+      'model': 'GPT-5.6 Luna',
+      'org': 'OpenAI',
+      'score': 82.3232,
+      'license': '不开源',
       'protocol': '无工具',
       'src': 'datalearner',
       'rank': 140

@@ -19,7 +19,7 @@ window.PRICING = {
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'updated': '2026-12-17',
-  'refreshedAt': '2026-12-17 09:29',
+  'refreshedAt': '2026-12-17 16:41',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -30,10 +30,10 @@ window.PRICING = {
     'planModels': 3000,
     'withPricing': 2249,
     'comparable': 1462,
-    'models': 129,
+    'models': 130,
     'unresolved': 16,
-    'ranked': 41,
-    'supplemented': 0,
+    'ranked': 42,
+    'supplemented': 1,
     'carriedOver': 1,
     'seeded': 0,
     'missingRanked': 1
@@ -1203,6 +1203,15 @@ window.PRICING = {
       'outputCnyPerM': 1.36,
       'costPerM': 0.05032,
       'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'Muse Ember 1 1',
+      'slug': 'muse-ember-1.1',
+      'inputCnyPerM': 0.476,
+      'cacheCnyPerM': 0.0136,
+      'outputCnyPerM': 2.38,
+      'costPerM': 0.04624,
+      'priceSource': 'models.dev:meta'
     }
   ]
 };

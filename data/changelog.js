@@ -8,7 +8,7 @@
 // 同目录 changelog-monthly.js 由本模块派生:按月份汇总各工具的新增功能(单工具跨版本去重、同月跨工具合并)
 window.CHANGELOG = {
   'updated': '2026-12-17',
-  'refreshedAt': '2026-12-17 09:29',
+  'refreshedAt': '2026-12-17 16:41',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -20,17 +20,17 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-17 09:29',
+      'lastOkAt': '2026-12-17 16:41',
       'entries': [
         {
           'version': '0.179.0-alpha.5.1',
-          'title': 'rust-v0.179.0-alpha.5.1',
+          'title': '0.179.0-alpha.5.1',
           'date': '2026-12-17',
-          'dateRaw': '2026-12-17T00:36:09Z',
+          'dateRaw': '2026-12-17T02:10:05Z',
           'tags': [],
           'url': 'https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1',
           'body': '0.179.0-alpha.5.1 版本',
-          'h': 'bc7e41bc'
+          'h': '151723b9'
         },
         {
           'version': '0.178.0',
@@ -1680,7 +1680,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-17 09:29',
+      'lastOkAt': '2026-12-17 16:41',
       'entries': [
         {
           'version': '2.1.351',
@@ -4268,8 +4268,18 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-17 09:29',
+      'lastOkAt': '2026-12-17 16:41',
       'entries': [
+        {
+          'version': '2.6.0',
+          'title': 'v2.6.0',
+          'date': '2026-12-17',
+          'dateRaw': '2026-12-17T07:44:48Z',
+          'tags': [],
+          'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.0',
+          'body': '版本：v2.6.0',
+          'h': 'a0c0ad50'
+        },
         {
           'version': 'daemon-v0.6.1',
           'title': '进程守护程序 v0.6.1',
@@ -4282,13 +4292,12 @@ window.CHANGELOG = {
         },
         {
           'version': 'daemon v0.6.1',
-          'title': '进程守护程序 v0.6.1',
+          'title': 'process-daemon v0.6.1',
           'date': '2026-12-11',
           'dateRaw': '2026-12-11T22:48:24Z',
           'tags': [],
           'url': 'https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1',
-          'body': 'opencode-pty 0.6.1（协议 9），来自 packages/process-daemon，以 @opencode/pty@0.6.1 发布到 npm。',
-          'h': '1ef61bb8'
+          'body': 'opencode-pty 0.6.1 (protocol 9) from packages/process-daemon, published to npm as @opencode/pty@0.6.1.'
         },
         {
           'version': '2.5.1',
@@ -9860,15 +9869,6 @@ window.CHANGELOG = {
           'tags': [],
           'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.12',
           'body': '- Fixed duplicate plugin subscriptions\n- Fixed typos in documentation and code comments\n- Added nightowl theme back after opentui release'
-        },
-        {
-          'version': '1.0.11',
-          'title': 'v1.0.11',
-          'date': '2025-11-02',
-          'dateRaw': '2025-11-02T09:19:09Z',
-          'tags': [],
-          'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.11',
-          'body': '- Fixed dialog functionality\n- Prevented default Enter key behavior when selecting dialog options to avoid conflicts\n- Upgraded to opentui 0.1.32, activating kitty keyboard'
         }
       ]
     },
@@ -9880,7 +9880,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-17 09:29',
+      'lastOkAt': '2026-12-17 16:41',
       'entries': [
         {
           'version': '2.10.1',
@@ -11227,7 +11227,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-17 09:29',
+      'lastOkAt': '2026-12-17 16:41',
       'entries': [
         {
           'version': '0.3.0-rc.3',
@@ -12007,7 +12007,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-17 09:29',
+      'lastOkAt': '2026-12-17 16:41',
       'entries': [
         {
           'version': '0.6.9',
@@ -12614,7 +12614,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-17 09:29',
+      'lastOkAt': '2026-12-17 16:41',
       'entries': [
         {
           'version': '3.4.21',
@@ -15022,7 +15022,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-17 09:29',
+      'lastOkAt': '2026-12-17 16:41',
       'entries': [
         {
           'version': '4.2.1',
@@ -15273,8 +15273,17 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-17 09:29',
+      'lastOkAt': '2026-12-17 16:41',
       'entries': [
+        {
+          'version': '5.13.2',
+          'title': '5.13.2 版本发布 🚀（2026-12-17）[灰度中]',
+          'date': '2026-12-17',
+          'dateRaw': '2026-12-17',
+          'tags': [],
+          'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-2-版本发布-🚀-2026-12-17-灰度中',
+          'body': '- 优化桌面端个人微信分享检测机制，改为展开分享菜单时按需检测，减少窗口切换与文件预览时的界面卡顿\n- 优化长会话历史消息恢复能力，默认可保留并回放的历史记录上限提升至 2000 条\n- 修复分享会话后点击「回 WorkBuddy 继续聊」未回到首页且输入框预填内容丢失的问题\n- 修复任务分组关联 Git 目录后创建分支失败的问题\n- 修复资料库页面使用「一键做同款」时因数据权限校验受阻导致无法正常复刻的问题\n- 修复资料库产物上传及分享时默认可见范围未遵循系统默认权限设置的问题\n- 修复长会话短暂停顿后继续对话时历史上下文被异常裁剪、导致积分消耗异常升高的问题\n- 修复专家团及子任务在会话间来回切换或查看成员详情时，已完成任务的积分消耗重复累计并异常上涨的问题\n- 修复本地会话使用资料库上传等内置工具时偶现提示「工具不存在」导致写入失败的问题\n- 修复已发布的存量网页应用因类型校验被限制而无法继续发布的问题，同时明确新建应用仅支持绑定单一类型\n- 修复多图预览与页面优化任务中 AI 反复看图、进度停滞并导致积分异常高消耗的问题'
+        },
         {
           'version': '5.13.1',
           'title': '5.13.1 版本发布 🚀（2026-12-10）',

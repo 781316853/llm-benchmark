@@ -16,7 +16,7 @@ window.TBENCH_V21 = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '2.1',
   'updated': '2026-12-17',
-  'refreshedAt': '2026-12-17 09:29',
+  'refreshedAt': '2026-12-17 16:41',
   'stats': {
     'tasks': 89,
     'entries': 85
@@ -283,20 +283,6 @@ window.TBENCH_V21 = {
     },
     {
       'rank': 20,
-      'model': 'GPT-5.6 Terra',
-      'agent': null,
-      'effort': '最高（无工具）',
-      'score': 87.4,
-      'ci': null,
-      'date': '2026-06-26',
-      'tokens': null,
-      'cost': '$ 2.00 / $ 12.00',
-      'org': 'OpenAI',
-      'size': '—',
-      'src': 'datalearner'
-    },
-    {
-      'rank': 21,
       'model': 'Qwen3.8-Max',
       'agent': null,
       'effort': '极高强度思考（工具）',
@@ -310,7 +296,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 22,
+      'rank': 21,
       'model': 'Qwen3.8-Flash-Next',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -323,7 +309,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 23,
+      'rank': 22,
       'model': 'Gemini 3.7 Flash',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -337,7 +323,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 24,
+      'rank': 23,
       'model': 'Hy4 preview',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -351,7 +337,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 25,
+      'rank': 24,
       'model': 'Muse Spark 1.3',
       'agent': null,
       'effort': '极高强度思考（工具）',
@@ -365,7 +351,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 26,
+      'rank': 25,
       'model': 'Inkling 2 Small',
       'agent': null,
       'effort': '极高强度思考（工具）',
@@ -378,7 +364,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 27,
+      'rank': 26,
       'model': 'Kimi K3',
       'agent': null,
       'effort': '最高（工具）',
@@ -392,7 +378,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 28,
+      'rank': 27,
       'model': 'Step 5 Preview',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -405,7 +391,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 29,
+      'rank': 28,
       'model': 'GPT-6.1 Sol',
       'agent': null,
       'effort': '最高（工具）',
@@ -418,21 +404,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 30,
-      'model': 'GPT-5.6 Luna',
-      'agent': null,
-      'effort': '最高（无工具）',
-      'score': 84.7,
-      'ci': null,
-      'date': '2026-06-26',
-      'tokens': null,
-      'cost': '$ 0.20 / $ 1.20',
-      'org': 'OpenAI',
-      'size': '—',
-      'src': 'datalearner'
-    },
-    {
-      'rank': 31,
+      'rank': 29,
       'model': 'MAI Code 2',
       'agent': null,
       'effort': '最高（工具）',
@@ -446,7 +418,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 32,
+      'rank': 30,
       'model': 'GLM-5.3-Flash',
       'agent': null,
       'effort': '最高（工具）',
@@ -460,7 +432,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 33,
+      'rank': 31,
       'model': 'DeepSeek-V4-Flash-Vision-Exp',
       'agent': null,
       'effort': '最高（工具）',
@@ -474,7 +446,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 34,
+      'rank': 32,
       'model': 'GPT-6 Sol',
       'agent': null,
       'effort': '最高（工具）',
@@ -487,7 +459,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 35,
+      'rank': 33,
       'model': 'GPT-5.5',
       'agent': null,
       'effort': '极高强度思考（工具）',
@@ -500,7 +472,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 36,
+      'rank': 34,
       'model': 'Muse Spark 1.2',
       'agent': null,
       'effort': null,
@@ -514,7 +486,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 37,
+      'rank': 35,
       'model': 'DeepSeek V4 Flash 0731',
       'agent': null,
       'effort': '最高（工具）',
@@ -528,7 +500,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 38,
+      'rank': 36,
       'model': 'Solar Mini 4.5',
       'agent': null,
       'effort': null,
@@ -542,7 +514,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 39,
+      'rank': 37,
       'model': 'GPT-6 Luna',
       'agent': null,
       'effort': '思考档位未公开（工具）',
@@ -555,7 +527,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 40,
+      'rank': 38,
       'model': 'Ember-1',
       'agent': null,
       'effort': null,
@@ -569,7 +541,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 41,
+      'rank': 39,
       'model': 'GLM-5.2',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -583,7 +555,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 42,
+      'rank': 40,
       'model': 'Claude Sonnet 5',
       'agent': null,
       'effort': '极高强度思考（工具）',
@@ -596,7 +568,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 43,
+      'rank': 41,
       'model': 'Beam',
       'agent': null,
       'effort': '思考档位未公开（工具）',
@@ -609,7 +581,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 44,
+      'rank': 42,
       'model': 'Beam 1.0',
       'agent': null,
       'effort': null,
@@ -623,7 +595,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 45,
+      'rank': 43,
       'model': 'Muse Spark 1.1',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -637,7 +609,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 46,
+      'rank': 44,
       'model': 'Grok 4.5',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -651,7 +623,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 47,
+      'rank': 45,
       'model': 'Claude Opus 4.8',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -664,7 +636,21 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 48,
+      'rank': 46,
+      'model': 'GPT-5.6 Terra',
+      'agent': null,
+      'effort': '最高（工具）',
+      'score': 78.4,
+      'ci': null,
+      'date': '2026-06-26',
+      'tokens': null,
+      'cost': '$ 2.00 / $ 12.00',
+      'org': 'OpenAI',
+      'size': '—',
+      'src': 'datalearner'
+    },
+    {
+      'rank': 47,
       'model': 'MAI Code 2 Flash',
       'agent': null,
       'effort': '最高（工具）',
@@ -678,7 +664,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 49,
+      'rank': 48,
       'model': 'Gemini 3.6 Flash',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -692,7 +678,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 50,
+      'rank': 49,
       'model': 'Muse Spark Open',
       'agent': null,
       'effort': '极高强度思考（工具）',
@@ -703,6 +689,20 @@ window.TBENCH_V21 = {
       'cost': '$ 1.25 / $ 4.25',
       'org': 'Facebook AI研究实验室',
       'size': '816B',
+      'src': 'datalearner'
+    },
+    {
+      'rank': 50,
+      'model': 'GPT-5.6 Luna',
+      'agent': null,
+      'effort': '最高（工具）',
+      'score': 75.7,
+      'ci': null,
+      'date': '2026-06-26',
+      'tokens': null,
+      'cost': '$ 0.20 / $ 1.20',
+      'org': 'OpenAI',
+      'size': '—',
       'src': 'datalearner'
     },
     {
