@@ -4,10 +4,10 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-17',
   'stats': {
-    'total': 372,
+    'total': 371,
     'knownVendor': 342,
-    'otherVendor': 30,
-    'skippedManual': 2604,
+    'otherVendor': 29,
+    'skippedManual': 2606,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -103,15 +103,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#35C7A4',
       'aliases': [
         'Astra'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Astra For Law',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Astra For Law'
       ],
       'auto': true
     },

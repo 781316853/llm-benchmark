@@ -6,13 +6,13 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-17',
-  'refreshedAt': '2026-12-17 16:41',
+  'refreshedAt': '2026-12-18 00:46',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3549,
-    'afterMerge': 3521,
-    'needsZh': 2335,
-    'translated': 2335,
+    'afterToolDedupe': 3563,
+    'afterMerge': 3535,
+    'needsZh': 2349,
+    'translated': 2349,
     'untranslated': 0
   },
   'zh': {
@@ -141,6 +141,7 @@ window.CHANGELOG_MONTHLY = {
     '1bd35f04-32': '将 GPT-5.4 加入 Codex 允许模型列表',
     '1c00d7a6-49': '在 git 根目录缓存项目 ID 以提升性能',
     '1c0cae28-78': '添加了 codex exec --remote ，用于在现有应用服务器上启动或恢复非交互式会话。（ ）',
+    '1c16a780-118': '输入和 Firefox 锐度：修复 Linux fcitx5 输入法、macOS 双空格句号以及俄语 Ctrl+,/。、Ctrl+Insert 复制以及模糊的 4K Firefox 渲染',
     '1c41bd9c-39': '将模型信息纳入任务元数据',
     '1c5eb018-20': '为 Linux 发布 tar.gz',
     '1c64f576-199': '插件市场自动化更丰富、更及时：codex plugin marketplace list --json 现在会包含每个市场来源，插件列表可先返回缓存的远程目录，再在后台刷新',
@@ -160,6 +161,7 @@ window.CHANGELOG_MONTHLY = {
     '1e16abcc-43': '调整 Minimax m2 的 topK，并添加 Minimax m2.1 的 topP',
     '1e3d3324-36': '向自定义工具暴露 Instance.directory',
     '1e61f00a-75': '新增对日语输入法全角空格输入的支持，用于复选框选择',
+    '1e8b201c-251': '浏览器标签页静音控件和视频播放：内置浏览器现在在隔离的沙盒中运行，可在 macOS、Windows 和 Linux 上播放 H.264、AAC 和 HEVC 视频，并在首次启动时导入您的 Electron Cookie。有声音的标签页会显示一个扬声器徽章，可一键静音；代理打开的页面默认情况下会静音',
     '1e8c97c5-47': '在/config中添加了一条备注，说明其他设置覆盖某行的情况',
     '1efe1ed4-95': '[VSCode] 更改了 MCP 服务器对话框，以便对于无法连接的服务器提供“在身份验证前重新连接”选项',
     '1f0aa070-54': '添加单实例插件以避免多个桌面窗口',
@@ -360,6 +362,7 @@ window.CHANGELOG_MONTHLY = {
     '2fcfc29c-34': '暂时移除撤销/重做快捷键',
     '30074644-81': '[VSCode] 在新外观中，在每个计划任务轮次的开头添加了一个框，其中包含时间与提示',
     '3014fce0-38': '为应用添加国际化支持',
+    '3043afa4-229': '默认情况下为两级子 Agent：子 Agent现在可以直接委派给自己的子 Agent，默认嵌套级别从 1 提升至 2，并且一般允许生成子级子 Agent。本地会话还可以直接创建其他会话并向其发送消息，无需启用标志',
     '304a2e28-147': '[VSCode] 修复了新外观中的差异：最初为空，第二次点击时关闭；在某些主题中，已删除的行显示为浅色；docstring 下方的字符串颜色；-> 或 --force 内的代码换行。',
     '305184a4-42': '消息接口允许不指定 limit',
     '305692e8-69': '在帮助菜单中增加外部编辑器快捷键（Ctrl+G），提升可发现性',
@@ -449,6 +452,7 @@ window.CHANGELOG_MONTHLY = {
     '39196244-84': '向subagentStatusLine负载添加了agentType ，因此脚本可以区分自定义子 Agent类型',
     '39595df3-98': '新增 experimental.primary_tools 设置，可指定仅主 agent 可用的工具',
     '3967a34e-131': '对所选代码进行评论：现在，在差异和文件查看器中选择代码时，只会选中该代码，以便您可以将其复制，并且所选内容旁边会显示“添加评论”工具栏。',
+    '396a045a-226': '经过改进的侧边栏和导航：顶部选项卡仍为默认设置，精简的导航布局现已取代旧版侧边栏和收件箱视图。在“设置” → “偏好设置”（布局和选项卡位置）下，在选项卡（顶部或侧边）和新的侧边栏列表（已固定的和最近的）之间切换',
     '396ec276-88': '在托管设置中添加了 lockedEffortLevel，以便管理员可以锁定其组织的投入度级别',
     '39953f9c-95': '新增 /plan 的可选描述参数（如 /plan fix the auth bug），进入计划模式并立即开始',
     '39a7364-43': '为桌面应用添加取消共享会话按钮',
@@ -852,11 +856,13 @@ window.CHANGELOG_MONTHLY = {
     '6172b7f8-157': '远程执行设置现在支持为已批准的 OpenAI 主机注册 CODEX_API_KEY，远程控制 WebSocket 使用短期服务器令牌而非 ChatGPT 访问令牌',
     '617f5ce4-122': '新增 claude self-hosted-runner --client-label（或 SELF_HOSTED_RUNNER_CLIENT_LABEL），用于覆盖 runner 注册时使用的标签（默认：主机名）',
     '6183e080-27': '支持为每个模型自定义 API URL',
+    '619efdb8-98': '浏览器 Cookie 和崩溃修复：修复 macOS v2.5.1 Cookie 导入重试以及在地址栏中输入非 ASCII 文本时发生的崩溃。',
     '61b74e10-98': '已将 REVIEW.md 支持添加到 /code-review：本地评审现在遵循您存储库默认分支上的根 REVIEW.md',
     '61c14a6b-127': '新增 CLAUDE_CODE_ENABLE_FEEDBACK_SURVEY_FOR_OTEL，为通过 OpenTelemetry 收集反馈的企业重新启用会话质量调查',
     '61cf6c25-103': '/usage 现在可显示并兑换已获得的用量上限重置额度，支持确认、重试和可用状态刷新',
     '61da066c-98': '添加了CLAUDE_CODE_WORKFLOW_SUBAGENT_MODEL ，以便在一个模型上运行每个工作流程代理，而其他子 Agent保留其工作流程代理',
     '61e55ac8-122': '[Claude 标签] 修复了 Claude 的 Slack 通知，该通知显示其环境不可用，但链接到没有该设置的页面；现在它链接到 Claude 标签设置',
+    '61f595a8-249': '更丰富的图像生成和实时视频进度：向 generate_image 传递最多 16 张参考图像（从 8 张增加到 16 张）以及宽高比和分辨率（1K、2K、4K），并保留所有返回的图像，而不仅仅是第一张。活动渲染在 TUI 编辑器（按 Ctrl+D 取消）和桌面活动胶囊中实时显示进度',
     '61f6a35f-86': '添加 chat.headers 钩子，并更新 codex 与 copilot 插件以使用该钩子（感谢 @ananas-viber 发现）',
     '61fce264-156': '[VSCode] 改进了新外观中的工作行：它会显示已用时间，并提示Claude正在思考、Claude Code正在启动、慢速停止钩子正在运行，或者服务器过载或无响应',
     '620f11d8-29': '为提供方测试添加插件模拟',
@@ -990,6 +996,7 @@ window.CHANGELOG_MONTHLY = {
     '6f3c04c0-143': '已添加到OpenTelemetry： canonical_model ，它在每个提供商上以相同的方式命名模型、每个请求的成本和上下文窗口大小，以及一个用于未加载插件的事件。',
     '6f5bb088-105': '[VSCode] 修复了“了解 Claude Code”清单中要求处于“自动”模式的用户自动切换到“编辑”模式的问题，并重命名了该步骤',
     '6f679006-49': 'TUI：修复时长计算中 user.time 的空值检查',
+    '6fa8689c-92': 'WSL 和 Linux 启动：修复 WSL 侧车在 Windows 上挂起的问题，并在暂存失败时回退到捆绑的 Linux CLI',
     '6fce0ce-62': '为 zhipuai-coding-plan 启用思考，并修复韩语输入法截断问题',
     '7027c3cc-16': '新增 Vercel 主题',
     '7030d4c8-41': '支持 MCP 工具输出中的资源内容类型',
@@ -1000,6 +1007,7 @@ window.CHANGELOG_MONTHLY = {
     '706cb2a0-38': '为 @ 附件功能添加冒烟测试',
     '7080aa60-138': '新增 --safe-mode 标志（及 CLAUDE_CODE_SAFE_MODE），以禁用所有自定义项（CLAUDE.md、插件、技能、hooks、MCP 服务器）启动 Claude Code 用于问题排查',
     '708dcfdc-162': '通过设备管理添加公司登录：在托管设置中设置 inferenceIdpOidc 和 ANTHROPIC_BASE_URL，用户通过您的身份提供商登录，无需 apiKeyHelper 脚本',
+    '70ac06cb-229': 'MCP 服务器技能、网关和公司登录：已连接的 MCP 服务器现在会公开自己的技能（ : ），无需使用标志。LiteLLM、Kong AI Gateway 和公司登录（身份）也默认启用，同时通过 providers. .discovery 为自定义提供商提供自动模型发现功能。',
     '70b6aa30-107': '刷新生成的协议模型和通知，并保留在启动响应之前到达的完成事件',
     '70c2ea58-60': '为 Vertex AI 新增 GOOGLE_VERTEX_LOCATION 环境变量支持',
     '70e72dc2-46': '提供商配置新增 setCacheKey 选项',
@@ -1027,7 +1035,6 @@ window.CHANGELOG_MONTHLY = {
     '73955498-113': '为闲置的后台 shell 命令新增内存压力自动回收（可通过 CLAUDE_CODE_DISABLE_BG_SHELL_PRESSURE_REAP=1 禁用）',
     '73a2fe84-24': '为应用新增自定义滚动视图',
     '741bd78-76': '扩展 Vim 编辑功能，新增字符替换和更多修改动作，如 cw、c$ 和 cc',
-    '744b50b9-71': '新增 /timeline 命令，快速跳转到会话历史中的特定消息',
     '74564c4e-333': 'Daybreak是通过--enable cli_daybreak或features.cli_daybreak = true选择加入的； daybreak = true本身是不够的。默认情况下，控件和指示器被隐藏，/daybreak不可用，自动网络路由被省略，即使对于已保存的Daybreak线程也是如此。已保存的偏好设置将保持不变。选择加入路由需要符合条件的ChatGPT登录、OpenAI提供商和广告模式/计划支持',
     '746648-100': '点击搜索结果和转录文本中的会话链接，即可在终端中打开已保存的会话和嵌套的代理。',
     '74dded50-74': '[VSCode]修复了浮动编辑器窗口重新打开速度较慢时扩展无法启动的问题',
@@ -1141,6 +1148,7 @@ window.CHANGELOG_MONTHLY = {
     '81e37aa5-94': '新增了 Claude Fable 5.2（claude-fable-5-2），现在是默认的 Fable 模型——100 万上下文，每百万个 token 8 美元/40 美元，每百万个 token 缓存读取 0.20 美元',
     '81fe72c0-148': '[Claude 标签] 改进了在管理员设置中向 Slack 频道或工作区添加插件和技能的功能：所有者和部分管理员现在可以在此处搜索组织的其他库。',
     '8226a77d-147': '新增 ConfigChange 钩子事件，当会话期间配置文件发生变化时触发，可支持企业安全审计并可选阻止设置变更',
+    '8229e198-252': '实验性 Psychoscript GUI 插件：使用零编译纯 JavaScript (.js) 插件和 plugin.toml 清单扩展 OpenCode Desktop，采用与我们的内置浏览器、终端和审核插件相同的合约。使用 opencode plugin add 进行安装，批准权限，并使用 --plugin-hot 进行实时重载',
     '8229efda-85': '新增 /dataviz 技能，提供图表与仪表盘设计指导，并附带可运行的调色板校验器',
     '82445d2c-131': '通过 LLM 网关将正在使用的 Claude Code 应用的名称 cc_entrypoint 添加到请求中的 metadata.user_id；CLAUDE_CODE_ATTRIBUTION_HEADER=0 则不添加',
     '8246d648-102': 'Mobile Composer Dock ：在手机和平板电脑上，作曲家操作现在位于键盘上方的触摸底座中，按钮较大',
@@ -1419,7 +1427,6 @@ window.CHANGELOG_MONTHLY = {
     '9c951014-49': '为 File.read 和 File.list 添加路径遍历防护',
     '9ca59a30-44': '为应用添加端到端测试工具',
     '9cffcbc0-149': '改进插件工作流，包含市场安装、远程包缓存、远程卸载、插件捆绑的钩子、钩子启用状态以及外部代理配置导入',
-    '9d06833c-41': 'opentui 发布后重新加入 nightowl 主题',
     '9d157c30-48': '增加 Ctrl+G 时编辑器启动失败的错误提示',
     '9d2192d8-136': '/plugins 现在将远程插件组织为 OpenAI 精选、工作区和共享给我三个分区，同时符合条件的轮次可推荐并安装相关插件',
     '9d47b300-155': '[Claude Tag] 在 Claude Tag 管理设置中的 Slack 工作区和频道页面菜单中添加了“将设置复制到……”，以便将其中附加的访问权限包分享给其他工作区和频道',
@@ -1498,10 +1505,12 @@ window.CHANGELOG_MONTHLY = {
     'a3453000-150': '在 strictKnownMarketplaces 和 blockedMarketplaces 托管设置中新增所有者通配条目（\'owner/*\'），用于允许或阻止 GitHub 组织下的所有市场仓库',
     'a34aab30-56': '为 Tauri 桌面应用增加国际化支持',
     'a362b348-45': '为 Windows CLI 和桌面端新增 ARM64 发布目标',
+    'a367482a-208': '标签页分离和重新打开已关闭的窗口：在标签页模式下，将任何标签页从标签栏中拖出，使其成为独立的窗口，或将其拖放到另一个窗口中。通过“撤消”提示恢复已关闭的窗口，并使用 Cmd/Ctrl+Shift+T 重新打开已关闭的草稿标签页（包含附件），最长可保留 7 天',
     'a3835ff4-53': '降低粘贴摘要阈值，较短内容也会触发',
     'a397a2-178': 'MCP 服务器在连接中断后仍可正常运行：当 MCP 服务器断开连接时，其工具仍可使用，并在下一次调用时重新连接，并且新会话将使用每台服务器的已保存工具列表启动，而无需等待服务器连接。',
     'a3bff61c-47': '添加超大对话框尺寸，并将其用于设置弹窗',
     'a4043e7c-97': '新增 claude plugin prune 以移除孤立自动安装的插件依赖；plugin uninstall --prune 会级联执行',
+    'a4208e90-264': '自动化工作台和实时编辑：在全宽工作台中管理自动化，内联显示完整脚本和参数，并在“详情”侧面板中检查会话的自动化。在不丢失历史记录或状态的情况下就地编辑自动化，并设置可选的超时时间（30 秒的代码上限现已取消）',
     'a429aeec-44': '重新启用文件/agent 提及的虚拟 extmarks',
     'a431d2ec-119': '新增 CLAUDE_CODE_WORKFLOW_MAX_CONCURRENT_AGENTS（1–256），用于提高 Workflow 工具每次运行的并发代理上限，适用于推理受限的扇出',
     'a453c22c-73': '为 List 搜索添加 hideIcon 与 class 选项，并自定义搜索弹窗输入框样式',
@@ -1603,6 +1612,7 @@ window.CHANGELOG_MONTHLY = {
     'aeaac284-38': '升级至 opentui v0.1.36（依赖更新）',
     'aebfbaf0-29': '为应用添加更多端到端测试',
     'aed3a354-125': 'app-server 集成可利用初始轮次页面恢复线程、查看更丰富的 MCP 服务器状态，并用 codex app-server --stdio 启动 stdio 模式',
+    'aeddffbc-88': '十六进制听写和声音：修复 Windows 上丢失的十六进制转录，并恢复 44.1 kHz 通知声音',
     'aeeca84-65': '为 List 组件添加 onFilter 回调，并在搜索时隐藏添加服务器行',
     'af29f000-51': '统一会话面板内容的左侧内边距',
     'af2cbe86-35': '在会话查看器中支持 SVG 预览',
@@ -1740,6 +1750,7 @@ window.CHANGELOG_MONTHLY = {
     'be487c98-106': '[网页版 Claude Code] 解决了在已计划任务的页面中删除该任务后，点击浏览器的“后退”按钮会打开“未找到”页面的问题',
     'be50acc8-58': '为窄屏添加浮层侧边栏以改善移动端体验',
     'be534d08-87': '新增 /import，可从 Claude Code 选择性导入初始设置、项目配置和近期聊天',
+    'be60abf4-281': 'GPT-6.3 Astra提示、持久模式和缓存统计：在所有地方使用专用的GPT-6.3 Astra系统提示，外加一个持久模式变体，针对OpenAI API密钥以及ChatGPT或Codex登录提供截止日期提醒。受支持的聊天补全模型在更新时会保持提示缓存完好无损，TUI 会显示实时缓存命中率和子 Agent支出',
     'be999f98-53': '添加 LiteLLM 代理提供方选项以显式兼容',
     'beb81f4a-153': '新增通过 _meta[\'anthropic/maxResultSizeChars\'] 注解覆盖 MCP 工具结果持久化的方式（最高 500K），使 DB schema 等较大结果可以不经截断直接通过',
     'bf02307c-56': '新增从主代理系统提示中隐藏子 Agent的能力',
@@ -1758,6 +1769,7 @@ window.CHANGELOG_MONTHLY = {
     'c069ed78-81': '自定义状态行可以将项目左对齐、居中对齐或右对齐，也可以将它们分散在终端宽度上。（ 、 ）',
     'c06fb878-32': '新增 agent 循环结束时间显示',
     'c0734a5c-85': '配置了 awsAuthRefresh 时，/login 新增「Claude Platform on AWS - refresh credentials」选项',
+    'c078928-254': '自动压缩与官方提供商保持一致：长时间会话现在会在变慢和变贵之前进行压缩。1M上下文的Claude模型会在接近36.7万个token时自动压缩（与Anthropic的默认值一致，而非85万个），而直接使用OpenAI API密钥时，GPT-6.1+ Sol和Terra的上限为Codex的50万个token窗口。您可随时在配置中选择退出',
     'c07a2a28-30': '数据库打开时执行 WAL checkpoint',
     'c0896316-42': '新增 explore agent，用于快速浏览代码库',
     'c096dff8-63': '新增 OPENCODE_EXPERIMENTAL_DISABLE_COPY_ON_SELECT 环境变量',
@@ -2016,6 +2028,7 @@ window.CHANGELOG_MONTHLY = {
     'dc655fac-40': '在应用中为命令和文件添加统一搜索',
     'dc6764d3-97': '新增托管的 Amazon Bedrock API key 身份验证，并为 CLI 和 MCP OAuth 凭据提供加密本地存储',
     'dc736d82-42': '为 Tauri 桌面应用添加 CORS 例外',
+    'dc8fa50e-233': '告别 Electron：Rune 上的原生桌面和 Web：速度提升高达 100 倍，在 Windows 任务管理器中 CPU 占用低至 40 MB、GPU 占用低至 90 MB，安装程序体积缩小多达 40%。我们在 Rune 上用 Rust 取代了 Electron，实现了流畅的动画效果、启动时零 Chromium 占用、自动迁移至 v2.5.1，并且在您的浏览器中提供相同的应用程序。',
     'dc9f6a20-266': '新增 worktree.baseRef 设置（fresh | head），用于选择 --worktree、EnterWorktree 和智能体隔离 worktree 从 origin/ 还是本地 HEAD 分支。注意：默认值 fresh 会将 EnterWorktree 的基础改回 origin/（自 2.1.128 起为本地 HEAD）——设置 worktree.baseRef: \'head\' 可在新 worktree 中保留未推送的提交',
     'dcb438d9-98': '当列表包含超过 25 个模型时，在/model中添加了搜索框，用于匹配名称和模型 ID；按 ↓ 键可使用 s 键和数字键 ( ) ( )',
     'dcb9bbc0-74': 'MCP 工具现在可以交互式请求身份验证，无需实验性开关',
@@ -2094,7 +2107,6 @@ window.CHANGELOG_MONTHLY = {
     'e3b8ac34-97': '在运行中工作流的状态行中新增当前默认工作流规模，并提示可通过 /config 修改',
     'e3bc3e58-110': '快捷键支持 super 修饰键（Command/Windows 键），可使用 super+z 撤销、super+shift+z 重做',
     'e3c384d4-119': '在 statusline JSON 的 workspace 部分新增 added_dirs，将通过 /add-dir 添加的目录暴露给外部脚本（anthropics/claude-code',
-    'e3e3aeff-39': '重新加入子会话循环切换功能',
     'e40e37e8-135': '通过可配置的子智能体模型、推理级别、并发数、可恢复的角色以及改进的智能体导航，稳定了需手动启用的多智能体 V2 体验',
     'e42ac734-53': '为 TextField 组件增加默认剪贴板复制功能',
     'e44382cc-89': '在全球、美国和欧盟地区为 Vertex 添加了快速模式，如果 Vertex 拒绝，则降级为标准速度',
@@ -2213,6 +2225,7 @@ window.CHANGELOG_MONTHLY = {
     'ef97c7f8-91': '[VSCode] 修复了在会话列表中重命名会话时，会话的自动标题替换正在输入的名称的问题',
     'efa73f5-66': '增加 $0、$1 等简写，用于在自定义命令中访问单个参数',
     'efa78354-90': '当策略的 maxEffortLevel 不是有效的工作量级别时，在 Claude 应用网关中添加了启动警告',
+    'efb65718-104': 'Web UI 升级修复：恢复 v2.5.1 Web 选项卡和设置，显示真实版本和频道，并延迟加载二级 Wasm 代码块',
     'eff492f0-195': '侧面板选项卡快捷方式：右键单击侧面板选项卡，然后选择右侧的关闭选项卡。⌘ W现在会关闭侧面板选项卡，无论焦点在哪里，都会关闭；钚W或Ctrl + Alt + W会始终关闭会话选项卡； ⌘⇧ T会重新打开上一个关闭的选项卡，无论它在哪里',
     'f0737144-53': 'models 命令新增 --refresh 参数，用于刷新模型列表',
     'f07f4fbc-107': '在/plugin和claude插件中添加了一个注释，用于验证在组织管理Claude代码时跳过的mod钩子的命名',
@@ -2349,6 +2362,7 @@ window.CHANGELOG_MONTHLY = {
     'ff608654-22': '添加 MCP 资源支持',
     'ff911348-46': '在模型选择对话框中隐藏 GPT-5 Nano 模型',
     'ff964404-71': '新增繁体中文支持，并将中文重命名为中文（简体）',
+    'ff9899ec-243': '更小的增量更新和 AppImage 自动更新：桌面版更新现在应用经过验证的二进制增量，而不是在每次发布时重新下载完整的应用程序。可写入的 Linux AppImage 和解包的 .tar.zst 安装程序会在原处更新，Linux 构建的目标是 glibc 2.31，Nix 获得了原生桌面软件包',
     'ffab42a0-139': '[Claude Code网页版] 修复了计划任务在保存时使用空白筛选条件，导致刚刚添加的GitHub触发器丢失的问题；现在保存时会在空白条件处停止。',
     'ffe04204-29': '为应用增加技能斜杠命令'
   },
@@ -2356,7 +2370,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 357,
+      'count': 374,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -4264,6 +4278,125 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
+              'key': '1c16a780-118',
+              'text': 'Input and Firefox sharpness: Fix Linux fcitx5 IME, macOS double-space period and Russian Ctrl+,/., Ctrl+Insert copy, and blurry 4K Firefox rendering',
+              'date': '2026-12-17',
+              'version': '2.6.1',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.1'
+            },
+            {
+              'key': '1e8b201c-251',
+              'text': 'Browser Tab Mute Controls and Video Playback: The built-in browser now runs in an isolated sandbox with H.264, AAC, and HEVC playback on macOS, Windows, and Linux, importing your Electron cookies on first start. Audible tabs show a speaker badge with one-click mute, and agent-opened pages start muted by default',
+              'date': '2026-12-17',
+              'version': '2.6.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.0'
+            },
+            {
+              'key': '3043afa4-229',
+              'text': 'Two Levels of Subagents by Default: Subagents can now delegate to their own subagents out of the box, with default nesting raised from 1 to 2 and general allowed to spawn child subagents. Local sessions can also create and message other sessions directly without enabling a flag',
+              'date': '2026-12-17',
+              'version': '2.6.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.0'
+            },
+            {
+              'key': '396a045a-226',
+              'text': 'Reworked Sidebar and Navigation: Top tabs remain the default, and a streamlined Navigation layout now replaces the legacy sidebar and Inbox view. Switch between Tabs (Top or Side) and the new Sidebar list (Pinned and Recent) under Settings → Preferences (Layout and Tab position)',
+              'date': '2026-12-17',
+              'version': '2.6.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.0'
+            },
+            {
+              'key': '619efdb8-98',
+              'text': 'Browser cookies and crash fix: Fix macOS v2.5.1 cookie import retries and a crash typing non-ASCII text in the address bar',
+              'date': '2026-12-17',
+              'version': '2.6.1',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.1'
+            },
+            {
+              'key': '61f595a8-249',
+              'text': 'Richer Image Generation and Live Video Progress: Pass up to 16 reference images (up from 8) plus aspect and resolution (1K, 2K, 4K) to generate_image, and keep every returned image instead of only the first. Active renders stream live progress in the TUI composer (ctrl+d to cancel) and Desktop\'s activity capsule',
+              'date': '2026-12-17',
+              'version': '2.6.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.0'
+            },
+            {
+              'key': '6fa8689c-92',
+              'text': 'WSL and Linux startup: Fix WSL sidecar hangs on Windows and fall back to the bundled Linux CLI when staging fails',
+              'date': '2026-12-17',
+              'version': '2.6.1',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.1'
+            },
+            {
+              'key': '70ac06cb-229',
+              'text': 'MCP Server Skills, Gateways, and Company Sign-In: Connected MCP servers now expose their own skills ( : ) without a flag. LiteLLM, Kong AI Gateway, and company sign-in (identities) also ship on by default, alongside automatic model discovery for custom providers via providers. .discovery',
+              'date': '2026-12-17',
+              'version': '2.6.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.0'
+            },
+            {
+              'key': '8229e198-252',
+              'text': 'Experimental Psychoscript GUI Plugins: Extend OpenCode Desktop with zero-build plain JavaScript (.js) plugins and a plugin.toml manifest, using the same contract our built-in browser, terminal, and review plugins run on. Install with opencode plugin add, approve permissions, and live-reload with --plugin-hot',
+              'date': '2026-12-17',
+              'version': '2.6.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.0'
+            },
+            {
+              'key': 'a367482a-208',
+              'text': 'Tab Tear-Out and Reopen Closed Windows: In Tabs mode, pull any tab off the strip into its own window or drop it into another window. Restore closed windows from the Undo toast, and reopen closed draft tabs (with attachments) for up to 7 days with Cmd/Ctrl+Shift+T',
+              'date': '2026-12-17',
+              'version': '2.6.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.0'
+            },
+            {
+              'key': 'a4208e90-264',
+              'text': 'Automations Workbench and Live Edits: Manage automations in a full-width workbench showing full scripts and arguments inline, and inspect a session\'s automations inside the Details side panel. Edit automations in place without losing history or state, and set an optional timeout now that the 30-second code cap is gone',
+              'date': '2026-12-17',
+              'version': '2.6.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.0'
+            },
+            {
+              'key': 'aeddffbc-88',
+              'text': 'Hex dictation and sounds: Fix dropped Hex transcripts on Windows and restore 44.1 kHz notification sounds',
+              'date': '2026-12-17',
+              'version': '2.6.1',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.1'
+            },
+            {
+              'key': 'be60abf4-281',
+              'text': 'GPT-6.3 Astra Prompt, Persistent Mode, and Cache Stats: Use a dedicated system prompt for GPT-6.3 Astra everywhere, plus a persistent variant with deadline reminders on OpenAI API keys and ChatGPT or Codex sign-ins. Supported Chat Completions models keep prompt caches intact on updates, and the TUI shows live cache-hit rates and subagent spend',
+              'date': '2026-12-17',
+              'version': '2.6.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.0'
+            },
+            {
+              'key': 'c078928-254',
+              'text': 'Auto-Compaction Matches Official Providers: Long sessions now compact before they grow slow and expensive. 1M-context Claude models auto-compact near 367k tokens (matching Anthropic\'s default instead of 850k), and direct OpenAI API keys cap GPT-6.1+ Sol and Terra at Codex\'s 500k window. Opt out anytime in config',
+              'date': '2026-12-17',
+              'version': '2.6.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.0'
+            },
+            {
+              'key': 'dc8fa50e-233',
+              'text': 'Goodbye Electron: Native Desktop and Web on Rune: Up to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid motion, zero Chromium at launch, automatic v2.5.1 migration, and the same app in your browser',
+              'date': '2026-12-17',
+              'version': '2.6.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.0'
+            },
+            {
+              'key': 'efb65718-104',
+              'text': 'Web UI upgrade fixes: Restore v2.5.1 web tabs and settings, show the real version and channel, and lazy-load secondary Wasm chunks',
+              'date': '2026-12-17',
+              'version': '2.6.1',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.1'
+            },
+            {
+              'key': 'ff9899ec-243',
+              'text': 'Smaller Delta Updates and AppImage Auto-Updates: Desktop updates now apply verified binary deltas instead of re-downloading the full app each release. Writable Linux AppImages and unpacked .tar.zst installs update in place, Linux builds target glibc 2.31, and Nix gains a native desktop package',
+              'date': '2026-12-17',
+              'version': '2.6.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.0'
+            },
+            {
               'key': '182904c-102',
               'text': 'Home search across the server: Desktop Home search finds sessions by title across the whole server, not only the recent ones',
               'date': '2026-12-09',
@@ -4369,7 +4502,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.4'
             }
           ],
-          'count': 15
+          'count': 32
         },
         {
           'id': 'kimi-code',
@@ -26099,7 +26232,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2025-11',
       'label': '2025年11月',
-      'count': 227,
+      'count': 224,
       'toolCount': 2,
       'multi': [],
       'tools': [
@@ -27600,30 +27733,9 @@ window.CHANGELOG_MONTHLY = {
               'date': '2025-11-03',
               'version': '1.0.18',
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.18'
-            },
-            {
-              'key': '744b50b9-71',
-              'text': 'Added /timeline command to quickly navigate to specific messages in session history',
-              'date': '2025-11-02',
-              'version': '1.0.13',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.13'
-            },
-            {
-              'key': '9d06833c-41',
-              'text': 'Added nightowl theme back after opentui release',
-              'date': '2025-11-02',
-              'version': '1.0.12',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.12'
-            },
-            {
-              'key': 'e3e3aeff-39',
-              'text': 'Added back child session cycle functionality',
-              'date': '2025-11-02',
-              'version': '1.0.13',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.13'
             }
           ],
-          'count': 216
+          'count': 213
         },
         {
           'id': 'traecode',
