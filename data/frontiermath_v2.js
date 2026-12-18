@@ -13,7 +13,7 @@ window.FRONTIERMATH_V2 = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': 'v2 (Tiers 1-3)',
   'updated': '2026-12-18',
-  'refreshedAt': '2026-12-19 00:25',
+  'refreshedAt': '2026-12-19 04:41',
   'dataDate': 'December 18, 2026',
   'scoreLabel': null,
   'stats': {
@@ -47,7 +47,7 @@ window.FRONTIERMATH_V2 = {
       'context': '1.05M',
       'license': 'Proprietary',
       'src': 'benchlm',
-      'confidence': 1,
+      'confidence': 2,
       'protocol': '未标注',
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },

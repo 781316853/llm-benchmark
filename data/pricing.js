@@ -19,7 +19,7 @@ window.PRICING = {
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'updated': '2026-12-18',
-  'refreshedAt': '2026-12-19 00:25',
+  'refreshedAt': '2026-12-19 04:41',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -27,9 +27,9 @@ window.PRICING = {
   },
   'formula': '综合成本(¥/百万token) = cacheHitRate×缓存输入价 + (1−cacheHitRate−outputRatio)×输入价 + outputRatio×输出价',
   'stats': {
-    'planModels': 3000,
-    'withPricing': 2249,
-    'comparable': 1462,
+    'planModels': 3001,
+    'withPricing': 2250,
+    'comparable': 1455,
     'models': 130,
     'unresolved': 16,
     'ranked': 42,
@@ -458,6 +458,15 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
+      'id': 'Gemini 3.8 Flash',
+      'slug': 'gemini-3-8-flash',
+      'inputCnyPerM': 10.2,
+      'cacheCnyPerM': 1.02,
+      'outputCnyPerM': 51,
+      'costPerM': 1.683,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
       'id': 'Kimi-K2.7-Code',
       'slug': 'kimi-k2-7-code',
       'inputCnyPerM': 6.46,
@@ -662,15 +671,6 @@ window.PRICING = {
       'cacheCnyPerM': 0.51,
       'outputCnyPerM': 30.6,
       'costPerM': 0.867,
-      'priceSource': 'codingplan.fyi'
-    },
-    {
-      'id': 'Gemini 3.8 Flash',
-      'slug': 'gemini-3-8-flash',
-      'inputCnyPerM': 5.1,
-      'cacheCnyPerM': 0.51,
-      'outputCnyPerM': 25.5,
-      'costPerM': 0.8415,
       'priceSource': 'codingplan.fyi'
     },
     {
@@ -971,6 +971,15 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
+      'id': 'DeepSeek V4.1 Flash (1214)',
+      'slug': 'deepseek-v4-1-flash-1214',
+      'inputCnyPerM': 2.04,
+      'cacheCnyPerM': 0.0408,
+      'outputCnyPerM': 8.16,
+      'costPerM': 0.17136,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
       'id': 'LongCat 2.0',
       'slug': 'longcat-2-0',
       'inputCnyPerM': 2.04,
@@ -1117,15 +1126,6 @@ window.PRICING = {
     {
       'id': 'DeepSeek V4 Flash Vision Exp',
       'slug': 'deepseek-v4-flash-vision-exp',
-      'inputCnyPerM': 1.02,
-      'cacheCnyPerM': 0.0204,
-      'outputCnyPerM': 4.08,
-      'costPerM': 0.08568,
-      'priceSource': 'codingplan.fyi'
-    },
-    {
-      'id': 'DeepSeek V4.1 Flash (1214)',
-      'slug': 'deepseek-v4-1-flash-1214',
       'inputCnyPerM': 1.02,
       'cacheCnyPerM': 0.0204,
       'outputCnyPerM': 4.08,

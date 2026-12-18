@@ -6,7 +6,7 @@
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
   'updated': '2026-12-18',
-  'refreshedAt': '2026-12-19 00:25',
+  'refreshedAt': '2026-12-19 04:41',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,10 +18,16 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 25,
-    'datedEntries': 477,
-    'latestDate': '2026-12-14'
+    'datedEntries': 478,
+    'latestDate': '2026-12-18'
   },
   'vendors': [
+    {
+      'vendor': 'Google',
+      'date': '2026-12-18',
+      'model': 'Gemini Helium',
+      'src': 'ModelDial'
+    },
     {
       'vendor': 'DeepSeek',
       'date': '2026-12-14',
@@ -68,12 +74,6 @@ window.RELEASES = {
       'vendor': 'zAI',
       'date': '2026-11-23',
       'model': 'GLM-5.4',
-      'src': 'ModelDial'
-    },
-    {
-      'vendor': 'Google',
-      'date': '2026-11-19',
-      'model': 'Gemini 4 Neon',
       'src': 'ModelDial'
     },
     {

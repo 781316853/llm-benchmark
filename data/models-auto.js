@@ -1242,7 +1242,8 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'Google',
       'color': '#6BA5F7',
       'aliases': [
-        'Gemini Helium'
+        'Gemini Helium',
+        'gemini-helium'
       ],
       'auto': true
     },

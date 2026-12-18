@@ -6,13 +6,13 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-18',
-  'refreshedAt': '2026-12-19 00:25',
+  'refreshedAt': '2026-12-19 04:41',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3586,
-    'afterMerge': 3558,
-    'needsZh': 2372,
-    'translated': 2372,
+    'afterToolDedupe': 3594,
+    'afterMerge': 3566,
+    'needsZh': 2380,
+    'translated': 2380,
     'untranslated': 0
   },
   'zh': {
@@ -582,6 +582,7 @@ window.CHANGELOG_MONTHLY = {
     '436d5735-141': '工具发现和图像生成现在默认启用，提供更高细节的图像处理，并为 MCP 和 js_repl 图像输出支持原始细节元数据',
     '437f63d8-56': '新增适用于 Windows 的 PowerShell 工具，作为选择加入的预览版。了解更多请访问',
     '43938220-94': 'Codex可以并行运行独立的只读工具，包括技能、记忆和对话历史查找',
+    '43a6cd09-150': '在 macOS 和 Linux 上添加了 Claude Doctor 警告，针对您自己的设置中的 Windows 风格沙盒路径，以及针对将您自己的沙盒设置关闭的托管 sandbox.enabled: false',
     '43ec668a-96': '为 $.ui.toast 添加了位置、键和优先级选项，因此模组可以保留、替换和移除通知栏中的一行。',
     '4432a560-142': '在 Google Cloud 上的 Claude 模型（由 Anthropic 管理）中添加了快速模式（/fast），但 Claude Desktop 除外；适用于 Opus 5.5 和最新的 Fable；如果被拒绝，则会降级为标准速度',
     '443e1934-79': '带有缓存工具列表的可选 stdio MCP 服务器现在默认在第一次工具调用时启动',
@@ -672,6 +673,7 @@ window.CHANGELOG_MONTHLY = {
     '4d843688-125': '新增用于输出模态、对话完成事件、原始回合项注入和符号链接感知文件系统元数据的实时与 app-server API',
     '4d8dd291-55': '在 Bedrock 中支持区域和 bearer token 配置',
     '4d9b20c8-88': '为 Slack MCP 发送消息工具调用新增紧凑的 Slack #channel 标题，带可点击的频道链接',
+    '4df38564-96': '在 Ghostty、kitty 和 foot 的全屏模式下，为按钮和链接添加了手形指针，第三方提供商除外',
     '4e15f960-56': '在 Copilot 设备认证中添加 OAuth 轮询安全余量',
     '4e724358-105': '启用 features.image_generation_animation 以生成或编辑动画 GIF，并可选择帧数和时间控制。（ ）',
     '4e968f7e-63': '在 /doctor 中新增对被杀会话遗留的过期沙箱掩码文件的警告',
@@ -898,6 +900,7 @@ window.CHANGELOG_MONTHLY = {
     '6433e2e0-35': '增加侧边栏导航的端到端测试',
     '643e94e4-140': '选择加入的终端工作区支持多个侧边聊天选项卡。使用键盘或鼠标在它们之间切换，并在重启 Codex 后重新打开已保存的本地侧边聊天。（ 、 、 ）',
     '64477ad6-136': '[远程控制] 修复了将非主分支的默认分支与主分支进行比较的一些会话，这些会话可能会列出该会话从未进行的更改，并提供“创建 PR”选项。',
+    '644ae8c8-60': '添加了 ctrl+x d，用于拒绝被阻止的网站或命令并转到下一个提示',
     '6452af98-93': 'app-server 客户端可以检查环境、列出后代线程，并在指定轮次处对历史分叉',
     '6459f057-105': '受特性开关控制的独立图像生成扩展可通过原生 Codex 图像产物完成流程运行',
     '64a34d76-70': '让插件 MCP 加载同时接受 .mcp.json 中的 mcpServers 和顶层服务器映射',
@@ -1072,6 +1075,7 @@ window.CHANGELOG_MONTHLY = {
     '77553bb1-35': '为选择提供商对话框增加过渡动画',
     '77558e94-32': '为 copilot 添加适当的变体支持',
     '775aee6c-154': '[VSCode] 新外观下的改进版代理：行中显示代理名称及其任务，代理映射显示每个正在工作的代理的最新步骤并折叠较早的步骤，已完成代理的卡片显示其报告',
+    '7771a878-147': '已在 Ghostty 和 kitty 中为全屏转录添加了缩略图，第三方提供商除外；点击可放大，或将 CLAUDE_CODE_IMAGE_THUMBNAILS 设置为 0 以关闭缩略图',
     '778e51b4-48': '新增 macOS 受管偏好设置，用于 MDM 强制配置',
     '778fcf9f-148': '新增了pluginRedirects托管设置：组织可以将用户从插件迁移至其所托管的商店中的经过审核的副本，同时保留其启用状态和非密钥选项',
     '779829e4-62': '新增 /usage 视图，可查看按日、按周和累计的账户 token 活动',
@@ -1250,6 +1254,7 @@ window.CHANGELOG_MONTHLY = {
     '898c1bcd-47': '在管理模型对话框中增加「连接提供商」按钮',
     '89907b20-90': '为 claude agents 新增针对不受信任目录的工作区信任提示，与 claude 的行为一致',
     '89afd938-154': '[Claude Tag] 修复了“添加频道规则”和“自动加入频道”中的捆绑包摘要，其中未包含连接器和域；现在，它们会统计捆绑包的连接器、代码仓库和允许的域。',
+    '89b5990f-127': '添加了 Claude Opus 4.1 的停用警告，该模型将于 2027 年 1 月 8 日在 Bedrock 上停用，并已于 2026 年 9 月 14 日在 Vertex 上停用；请使用 /model 切换',
     '89baf660-134': '新增 gatewayInternalNetworks 托管设置，允许管理员允许 /login 登录位于组织自有公网 IPv4 网段的 Claude apps 网关',
     '89c03358-81': '新增 Interrupt 钩子，可在活动顶层轮次被中断时运行命令或 MCP 处理器',
     '89c0ff0-100': '新增 CLAUDE_CODE_OTEL_CONTENT_MAX_LENGTH，用于配置 OpenTelemetry 内容属性 60 KB 的截断上限',
@@ -1683,6 +1688,7 @@ window.CHANGELOG_MONTHLY = {
     'b533f72a-64': '应用程序服务器客户端可以在设置或登录时选择 Amazon Bedrock Runtime',
     'b540d334-29': '新增 Julia 语言服务器支持',
     'b54f1862-101': '添加了lasts：“transcript”到$.state.set，因此mod的值在恢复和分叉时会返回，接着是回滚并保留压缩',
+    'b5bc3c94-107': '在“Claude 诊断工具”中添加了“Chrome 中的 Claude”部分，该部分会显示贵组织何时因政策禁用该工具，并指明政策密钥',
     'b5dca23c-49': '新增 diff_style 选项，可禁用分栏 diff 显示',
     'b6084841-48': '优先显示以用户输入开头的 fuzzysort 结果',
     'b62d77cc-87': '添加了 CLAUDE_CODE_WEB_SEARCH_MODEL，用于选择运行网页搜索并汇总结果的模型',
@@ -1818,6 +1824,7 @@ window.CHANGELOG_MONTHLY = {
     'c24b5507-53': '引入用于分享会话的新企业版 Web 界面',
     'c26045a8-38': '新增 Grok 资源耗尽时的重试处理',
     'c27c2df4-129': '为模组添加了对 $.prompt.submit 和 next.origin.isByPerson 的同意：作为对您的按键、键入的命令或回答的回复而发送的提示计为由您发起的轮次。',
+    'c2815674-80': '新增了工具提示，当鼠标悬停在全屏模式下的链接上时，会显示该链接的地址，第三方提供商除外',
     'c2a73727-54': '优化消息时间戳，非当天时显示日期',
     'c2b23795-132': '在无头 stream-json 的 init 事件中新增 mcp_server_errors，列出因配置校验被跳过的 --mcp-config 条目；终端运行时会打印启动警告',
     'c2ea20b4-39': '支持在 MCP 工具响应中返回图片',
@@ -1978,6 +1985,7 @@ window.CHANGELOG_MONTHLY = {
     'd3aeada-76': '新增 codex remote-control pair 命令，可从运行中的守护进程生成手动配对码',
     'd3b6cc54-83': '为 UserPromptSubmit 钩子新增 hookSpecificOutput.sessionTitle，用于设置会话标题',
     'd3cf8190-104': '[网页版Claude Code] 在云会话中添加了“回退”前的确认提示，因为云会话中没有“撤消”功能，并提供了“不再显示”选项',
+    'd3f25748-103': '已将 earlier_results 添加到 claude -p --output-format json：当后台工作开始另一轮时，前几轮的答案',
     'd4282c10-84': '现在可检测全局 pnunen 安装，使诊断和更新使用正确的包管理器',
     'd42c48-75': '改进安装脚本：优化视觉效果、自定义进度条和后续步骤指引',
     'd45e8c3c-95': '当省略 config_server.oauth 时，Codex 会自动发现由配置服务器发布的 OAuth 端点。（ ）',
@@ -2393,7 +2401,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 401,
+      'count': 409,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -2666,6 +2674,62 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
+            {
+              'key': '43a6cd09-150',
+              'text': 'Added claude doctor warnings on macOS and Linux for Windows-style sandbox paths in your own settings, and for a managed sandbox.enabled: false that turns off your own sandbox setting',
+              'date': '2026-12-18',
+              'version': '2.1.353',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.353'
+            },
+            {
+              'key': '4df38564-96',
+              'text': 'Added a hand pointer over buttons and links in fullscreen in Ghostty, kitty and foot, except on third-party providers',
+              'date': '2026-12-18',
+              'version': '2.1.353',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.353'
+            },
+            {
+              'key': '644ae8c8-60',
+              'text': 'Added ctrl+x d to deny a blocked site or command and go on to the next prompt',
+              'date': '2026-12-18',
+              'version': '2.1.353',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.353'
+            },
+            {
+              'key': '7771a878-147',
+              'text': 'Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set CLAUDE_CODE_IMAGE_THUMBNAILS=0 to turn them off',
+              'date': '2026-12-18',
+              'version': '2.1.353',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.353'
+            },
+            {
+              'key': '89b5990f-127',
+              'text': 'Added retirement warnings for Claude Opus 4.1, which retires on Bedrock on January 8, 2027 and was retired on Vertex on September 14, 2026; use /model to switch',
+              'date': '2026-12-18',
+              'version': '2.1.353',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.353'
+            },
+            {
+              'key': 'b5bc3c94-107',
+              'text': 'Added a Claude in Chrome section to claude doctor that shows when your organization\'s policy disables it and names the policy key',
+              'date': '2026-12-18',
+              'version': '2.1.353',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.353'
+            },
+            {
+              'key': 'c2815674-80',
+              'text': 'Added tooltips that show a link\'s address on hover in fullscreen, except on third-party providers',
+              'date': '2026-12-18',
+              'version': '2.1.353',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.353'
+            },
+            {
+              'key': 'd3f25748-103',
+              'text': 'Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn',
+              'date': '2026-12-18',
+              'version': '2.1.353',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.353'
+            },
             {
               'key': '1b6d8bc-120',
               'text': 'Added OTEL_LOG_TOOL_NAMES to log MCP, skill and plugin names, without tool inputs, in OpenTelemetry\'s tool, skill_activated and plugin_loaded events',
@@ -4403,7 +4467,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
             }
           ],
-          'count': 248
+          'count': 256
         },
         {
           'id': 'opencode',
