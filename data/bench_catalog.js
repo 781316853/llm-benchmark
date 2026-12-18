@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-18',
   'updated': '2026-12-18',
-  'refreshedAt': '2026-12-18 09:37',
+  'refreshedAt': '2026-12-18 16:35',
   'total': 349,
   'benchmarks': [
     {
@@ -360,8 +360,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 77,
-      'lastResult': '2026-12-15',
+      'configs': 75,
+      'lastResult': '2026-12-17',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent',
       'inIndex': true,
       'weight': 0.5
@@ -2423,8 +2423,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Task Completion',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 77,
-      'lastResult': '2026-12-15',
+      'configs': 79,
+      'lastResult': '2026-12-17',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_task'
     },
     {
@@ -3102,7 +3102,7 @@ window.BENCH_CATALOG = {
       'name': 'AutomationBench',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 321,
+      'configs': 322,
       'lastResult': '2026-12-17',
       'url': 'https://www.benchleader.com/benchmarks/aa_automationbench'
     },
@@ -4089,8 +4089,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Index',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 77,
-      'lastResult': '2026-12-15',
+      'configs': 75,
+      'lastResult': '2026-12-17',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_index',
       'aliases': [
         'arena',
@@ -4102,8 +4102,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Praise vs Complaint',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 77,
-      'lastResult': '2026-12-15',
+      'configs': 79,
+      'lastResult': '2026-12-17',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_praise'
     },
     {
@@ -4111,8 +4111,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Steerability',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 77,
-      'lastResult': '2026-12-15',
+      'configs': 79,
+      'lastResult': '2026-12-17',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_steerability'
     },
     {

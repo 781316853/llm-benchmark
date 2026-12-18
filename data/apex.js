@@ -11,7 +11,7 @@ window.APEX = {
   'url': 'https://www.mercor.com/apex/apex-v1-leaderboard/',
   'officialUrl': 'https://www.mercor.com/apex/apex-v1-leaderboard/',
   'updated': '2026-12-18',
-  'refreshedAt': '2026-12-18 09:37',
+  'refreshedAt': '2026-12-18 16:35',
   'stats': {
     'tasks': 400,
     'entries': 83

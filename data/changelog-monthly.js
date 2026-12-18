@@ -6,14 +6,14 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-18',
-  'refreshedAt': '2026-12-18 09:37',
+  'refreshedAt': '2026-12-18 16:35',
   'stats': {
     'months': 22,
     'afterToolDedupe': 3583,
     'afterMerge': 3555,
     'needsZh': 2369,
-    'translated': 2363,
-    'untranslated': 6
+    'translated': 2369,
+    'untranslated': 0
   },
   'zh': {
     '100a7310-42': '增加在外部应用中打开文件的按钮',
@@ -51,6 +51,7 @@ window.CHANGELOG_MONTHLY = {
     '13359ee0-83': '已将 requiredByOrganization 添加到 claude 插件列表 --json，用于您的组织所需的插件',
     '1346f0b0-51': '自定义 TUI 状态行可以包含重命名后的线程标题',
     '1370fb01-71': '在 /agents 中为有活动子 Agent实例的Agent 类型新增 ● N running 指示符',
+    '13a41adf-92': '在代理概览中置顶云端任务，当共享版块不可用时，可使用设备本地置顶功能。（ 、 ）',
     '13ac69d4-111': 'app-server 客户端可在线程和轮次级别将多智能体委派配置为禁用、仅显式请求或主动发起',
     '141bf660-39': '补充状态消息缺失的翻译',
     '141d82f8-146': '自定义模型提供商现在可以动态获取和刷新短期 bearer token，而不再局限于配置或环境变量中的静态凭证',
@@ -791,6 +792,7 @@ window.CHANGELOG_MONTHLY = {
     '59ef5510-116': '[Claude Tag] 在 Claude Tag 管理设置的顶部添加了“已关联的应用程序”部分，其中显示您的 Slack 关联，并提供一个用于管理该关联的按钮',
     '5a08c388-124': '实时 V2 现在可以在任务仍在运行时流式传输后台代理进度，并将后续响应排队，直到当前响应完成',
     '5a113d9c-57': '应用服务器客户端可以从特定项目分页线程历史记录',
+    '5a34f48-78': '从 macOS 和 Linux 的 TUI 侧边栏打开文件，并在桌面文件管理器中显示。（ 、 ）',
     '5a391fc-153': '跨平台远程执行现在会保留执行器原生的工作目录和 shell，包括跨 app-server 和 exec-server 边界的文件系统权限路径',
     '5a713d00-126': '在提示输入框中新增 emoji 短代码自动补全：输入 :heart: 可插入对应表情，输入 :hea 可获得建议——可通过 emojiCompletionEnabled 设置禁用',
     '5aab57a8-177': '桌面版新问题界面：只需点击、按数字键或输入您自己的答案，即可回答客服代表的问题。问题和答案中包含 Markdown 语法，且在发送前会经过检查。在「设置」>「实验性功能」中关闭此功能',
@@ -941,6 +943,7 @@ window.CHANGELOG_MONTHLY = {
     '688b0305-64': '插件CLI可以从远程市场中列出、安装和删除插件',
     '68992d24-135': '新增 keybindingFlavor 设置：设为 \'readline\' 后，提示中的 Ctrl+W 会像 Bash 一样删除到上一个空白符；默认值（\'classic\'）不变',
     '68aa6380-117': '[Claude Code网页版] 修复了在云会话中，gh api --paginate 在 github.com 仓库列表（例如其“问题”）的第一页之后出现故障的问题。',
+    '69036161-54': '在分组的转录条目中展开单个命令。（ ）',
     '6929b34d-165': 'TUI 现提供更丰富的会话控制和显示：数据驱动的服务层级命令、混合 token 用量、权限/审批模式、生效的工作区根目录以及自适应 Markdown 表格',
     '693292a8-103': '从“设置”更新插件：打开“设置”›“扩展”，点击“检查更新”，然后点击任何有新版本的插件旁的“更新”。',
     '693511bc-95': '新增 Elicitation 和 ElicitationResult 钩子，可在响应发送回之前拦截并覆盖',
@@ -1857,6 +1860,7 @@ window.CHANGELOG_MONTHLY = {
     'c65c3853-26': '在语言区域匹配器中新增英语',
     'c67e11d7-65': '添加了codex queue --resume ，以便在队列消息后恢复未加载的线程',
     'c684d4f4-90': '速率限制横幅提供用于检查使用情况、管理积分、重置限制和管理计划的操作',
+    'c69b2760-80': '按 Ctrl+X，然后按 o，即可隐藏两侧边栏，专注于对话，同时不会丢失草稿。（ ）',
     'c6c1e580-73': '新增 /powerup — 通过动画演示讲解 Claude Code 功能的交互式课程',
     'c6f69980-113': '为模组的 $.model.complete 调用添加了架构和思考，用于 JSON 回复和扩展思考；结果现在会指明作出回复的模型',
     'c6faf00-101': '在状态行 JSON 输入中新增 workspace.git_worktree，当前目录位于链接的 git 工作树内时会设置',
@@ -1908,6 +1912,7 @@ window.CHANGELOG_MONTHLY = {
     'cbbc0300-48': '增加可自定义的 spinner 动词设置（spinnerVerbs）',
     'cbdd5694-127': '为自托管 runner 的派生和会话失败新增结构化失败类别，可区分钩子错误、runner 崩溃和配置错误',
     'cbe13524-135': '新增 codex marketplace add 以及 app-server 支持，可从 GitHub、git URL、本地目录和直接的 marketplace.json URL 安装插件市场',
+    'cbf449a8-43': '使用 /mcp login 时自动补全 MCP 服务器名称。（ ）',
     'cc6ed570-137': '为子智能体派生新增每会话上限（默认 200，可用 CLAUDE_CODE_MAX_SUBAGENTS_PER_SESSION 覆盖），以阻止失控的委派循环；/clear 会重置该额度',
     'ccab66e7-91': '@ 提及现在在一个选择器中搜索文件、目录、插件和技能，由 app-server 插件元数据支撑',
     'ccbca3dc-34': '新增为项目设置颜色的能力',
@@ -2027,6 +2032,7 @@ window.CHANGELOG_MONTHLY = {
     'db2cf168-232': '基于 Git 的会话审查：新增基于 Git 的会话审查模式，用户可直接在 opencode 中审查未提交的更改和分支差异。Git 更改现在是默认审查来源，桌面审查树会与所选来源保持同步',
     'db605762-100': '在 CLAUDE_CONFIG_DIR 以 ~ 开头时，在启动时添加了警告：它不会被展开，因此每个项目都有自己的配置文件夹',
     'db6abf6b-94': '添加了 $.session.messages({ id }) ，供模组读取自上次压缩以来正在运行的会话的行，每行都有一个句柄',
+    'db9e7058-74': '使用 Vim 风格的移动操作来复制转录文本，并在选择模式下按 Enter 键打开链接。（ 、 ）',
     'dbb4eaf8-70': '在全屏模式下新增点击展开已折叠的队友和代理消息',
     'dbb809c2-33': '增加右键点击的项目上下文菜单',
     'dbc84cbc-58': '新增 opencode import 命令，从 JSON 导出文件恢复会话',

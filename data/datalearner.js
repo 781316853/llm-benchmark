@@ -192,14 +192,6 @@ window.DATALEARNER = {
       'license': '闭源'
     },
     {
-      'name': 'Claude Opus 5',
-      'score': 73.2,
-      'mode': '极高强度思考（工具）',
-      'date': '2026-07-24',
-      'params': '未知',
-      'license': '闭源'
-    },
-    {
       'name': 'SWE-2',
       'score': 73,
       'mode': '思考档位未公开（工具）',
@@ -509,7 +501,7 @@ window.DATALEARNER = {
       'mode': '思考模式 High（工具）',
       'date': '2026-11-16',
       'params': '2240亿',
-      'license': '已宣布 · 待发布'
+      'license': '有条件商用'
     },
     {
       'name': 'GPT-5.5',

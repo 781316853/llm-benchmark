@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-17',
+  'updated': '2026-12-18',
   'stats': {
-    'total': 373,
-    'knownVendor': 343,
-    'otherVendor': 30,
-    'skippedManual': 2606,
+    'total': 375,
+    'knownVendor': 346,
+    'otherVendor': 29,
+    'skippedManual': 2601,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -63,7 +63,7 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'Amazon Ergo 1.0',
-      'vendor': '其他',
+      'vendor': 'Amazon',
       'color': '#9298A1',
       'aliases': [
         'Amazon Ergo 1.0'
@@ -569,6 +569,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'DeepSeek-V4.1-Flash-20261214 (Max)',
+      'vendor': 'DeepSeek',
+      'color': '#6E8CFF',
+      'aliases': [
+        'DeepSeek-V4.1-Flash-20261214 (Max)'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Devstral Medium',
       'vendor': 'Mistral',
       'color': '#FF8A66',
@@ -802,6 +811,7 @@ window.MODEL_MAP_AUTO = {
         'GPT 6.3 Astra',
         'GPT-6.3 Astra',
         'GPT-6.3 Astra (Max)',
+        'GPT-6.3 Astra (Medium)',
         'GPT-6.3 Astra (high)',
         'GPT-6.3 Astra (max)',
         'GPT-6.3 Astra（灰度）',
@@ -2444,6 +2454,15 @@ window.MODEL_MAP_AUTO = {
         'Muse Ember 1.1 (max)',
         'muse-ember-1.1',
         'muse-ember-1.1:free'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Muse Ember 1.0 (Max)',
+      'vendor': 'Meta',
+      'color': '#6791F2',
+      'aliases': [
+        'Muse Ember 1.0 (Max)'
       ],
       'auto': true
     },

@@ -1,4 +1,4 @@
-// 数据源:ModelDial 订阅额度(源站 2026-12-12;https://modeldial.com/subscriptions?period=week&view=catalog)
+// 数据源:ModelDial 订阅额度(源站 2026-12-18;https://modeldial.com/subscriptions?period=week&view=catalog)
 // 抓取方式:订阅页 HTML → Next.js chunk 内嵌数据(套餐记录 + 第三方平台目录);页面结构变更会 fail-soft 保留旧文件。
 // 字段:plans[]={slug/alias 可合并到的 codingplan slug/name/nameEn/platform/platformEn/fee/currency/feeCny/dm/legacy/models[]};
 //   models[]={m 模型名/mEn 英文名/t 档位/u ¥每亿/q 四档月额度(仅 95% 单值)/s=m/w 实测|estimate/d 数据日期/a API 等值(USD/月)}。
@@ -11,8 +11,8 @@ window.MODELDIAL_SUBS = {
   'host': 'modeldial.com',
   'license': '见源站;引用请标注 ModelDial',
   'updated': '2026-12-18',
-  'sourceUpdated': '2026-12-12',
-  'refreshedAt': '2026-12-18 09:37',
+  'sourceUpdated': '2026-12-18',
+  'refreshedAt': '2026-12-18 16:35',
   'usdToCnyRate': 6.8,
   'monthlyFactorWeek': 4.333,
   'cacheRatios': [
@@ -33,7 +33,7 @@ window.MODELDIAL_SUBS = {
     'appendedPlans': 20,
     'skippedRecords': {
       'archived': 21,
-      'historical': 72,
+      'historical': 75,
       'missingPrice': 4,
       'otherGroup': 40,
       'noQuota': 10,
@@ -448,15 +448,15 @@ window.MODELDIAL_SUBS = {
           't': '',
           's': 'm',
           'w': 'estimate',
-          'd': '2026-12-12',
-          'a': 4336.72,
+          'd': '2026-12-18',
+          'a': 2374.67,
           'q': [
             null,
             null,
-            5503.5,
+            3013.5,
             null
           ],
-          'u': 12.36,
+          'u': 22.57,
           'b': 'ChatGPT'
         },
         {
@@ -602,15 +602,15 @@ window.MODELDIAL_SUBS = {
           't': '',
           's': 'm',
           'w': 'estimate',
-          'd': '2026-12-12',
-          'a': 8673.44,
+          'd': '2026-12-18',
+          'a': 4749.33,
           'q': [
             null,
             null,
-            11006.9,
+            6027.1,
             null
           ],
-          'u': 12.36,
+          'u': 22.56,
           'b': 'ChatGPT'
         },
         {
@@ -756,15 +756,15 @@ window.MODELDIAL_SUBS = {
           't': '',
           's': 'm',
           'w': 'estimate',
-          'd': '2026-12-12',
-          'a': 20822.85,
+          'd': '2026-12-18',
+          'a': 11128,
           'q': [
             null,
             null,
-            26424.9,
+            14121.8,
             null
           ],
-          'u': 12.87,
+          'u': 24.08,
           'b': 'ChatGPT'
         },
         {

@@ -10,10 +10,10 @@ window.OSWORLD = {
   'officialUrl': 'https://osworld-v2.xlang.ai/',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'updated': '2026-12-18',
-  'refreshedAt': '2026-12-18 09:37',
+  'refreshedAt': '2026-12-18 16:35',
   'stats': {
     'tasks': 108,
-    'entries': 77
+    'entries': 74
   },
   'desc': 'OSWorld 2.0:108 个长时程、端到端的桌面计算机使用工作流(人类中位耗时约 1.6 小时,平均约 318 次工具调用),按二进制完成率与部分得分(检查点达成比例)双口径计分;因二进制完成率极低,榜单按部分得分排序。',
   'models': [
@@ -63,15 +63,6 @@ window.OSWORLD = {
       'src': 'datalearner'
     },
     {
-      'system': 'Claude Opus 5',
-      'note': '极高强度思考（工具）',
-      'score': 70.14,
-      'org': 'Anthropic',
-      'reported': '2026-07-24',
-      'url': null,
-      'src': 'datalearner'
-    },
-    {
       'system': 'Gemini 4 Argon',
       'note': '最高（工具）',
       'score': 69.2,
@@ -97,15 +88,6 @@ window.OSWORLD = {
       'reported': 'Sep 2026',
       'url': 'https://snorkel.ai/leaderboard/os-world-2-0/',
       'src': 'mirror'
-    },
-    {
-      'system': 'Claude Opus 5',
-      'note': '极高强度思考（工具）',
-      'score': 67.67,
-      'org': 'Anthropic',
-      'reported': '2026-07-24',
-      'url': null,
-      'src': 'datalearner'
     },
     {
       'system': 'Muse Spark 1.3',
@@ -430,15 +412,6 @@ window.OSWORLD = {
       'reported': 'Jun 2026',
       'url': 'https://osworld-v2.xlang.ai/',
       'src': 'mirror'
-    },
-    {
-      'system': 'Claude Opus 5',
-      'note': '极高强度思考（工具）',
-      'score': 33.38,
-      'org': 'Anthropic',
-      'reported': '2026-07-24',
-      'url': null,
-      'src': 'datalearner'
     },
     {
       'system': 'Claude Opus 5',
