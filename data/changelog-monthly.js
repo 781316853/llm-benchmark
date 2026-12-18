@@ -6,13 +6,13 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-18',
-  'refreshedAt': '2026-12-18 16:35',
+  'refreshedAt': '2026-12-19 00:25',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3583,
-    'afterMerge': 3555,
-    'needsZh': 2369,
-    'translated': 2369,
+    'afterToolDedupe': 3586,
+    'afterMerge': 3558,
+    'needsZh': 2372,
+    'translated': 2372,
     'untranslated': 0
   },
   'zh': {
@@ -268,6 +268,7 @@ window.CHANGELOG_MONTHLY = {
     '28c28791-146': '在 Stop 和 SubagentStop 钩子输入中新增 last_assistant_message 字段，提供最终助手响应文本，使钩子无需解析对话记录文件即可访问',
     '28d09ce9-53': '钩子现可异步运行命令并调用 MCP 工具',
     '28d0cbb1-96': '添加了一次性备注，当计划模式在大多数编辑或命令之前不会询问时，因为绕过权限可用',
+    '28ebbba6-266': '默认情况下使用统一的模型选择器：桌面现在默认情况下同时打开“收藏夹”、“最近使用”和模型目录，停用实验性的“模型收藏夹”切换按钮，同时保留您已保存的收藏夹和顺序。各行在模型旁边显示工作量，悬停时显示截取的标签和优惠到期日期，且“免费”仅显示一次',
     '290c1bf8-89': '新增对 claude-cli://open?q= 深链接中多行提示的支持（编码的换行符 %0A 不再被拒绝）',
     '291f4094-33': '在设置中增加提供商描述',
     '292d4ae6-82': '向代理工具添加了投入量参数，因此Claude在您要求的投入量级别运行子 Agent',
@@ -683,6 +684,7 @@ window.CHANGELOG_MONTHLY = {
     '4f66d674-151': '添加了allowClaudeInChromeWithManagedMcp托管设置，以允许claude --chrome与专用的managed-mcp.json一起运行； Chrome被阻止时显示的错误现在将其命名为',
     '4f6b0ae7-45': '在代码模式中添加了远程控制、/background 和 /fork',
     '4f6e9478-173': '发送报价从评论弹出窗口：在报价弹出窗口中按住⌘或Ctrl将其复选标记转为发送，或按⌘ Enter或Ctrl + Enter ，仅发送该报价和评论，同时保持作曲家的其余部分不变',
+    '4f92cf14-122': '性能和可靠性修复：更快的渲染和联网速度，以及对 Web 草稿、终端、WSL 路径、词法分析器挂起和辅助功能的修复',
     '4faf780c-114': '新增交互式 codex agents 仪表板，可搜索、启动、打开、重命名和停止任务，并支持可配置快捷键',
     '4fc09160-95': '将对话整理为持久且可手动排序的分区，并增量浏览长会话记录',
     '4fdfc43c-48': '增加 --thinking 标志，在 run 命令中显示推理块',
@@ -925,6 +927,7 @@ window.CHANGELOG_MONTHLY = {
     '671c96d8-89': '桌面中更快的长会话：流式回复和长对话现在可以大大减少渲染工作',
     '672d6088-111': '新增对插件的后台监控支持，通过顶层 monitors 清单键实现，在会话开始时或技能调用时自动启用',
     '67329b5c-92': 'app-server 主机可在运行时提供 Codex 身份验证，并将成功登录重定向到托管页面',
+    '67402348-239': '扩展的 GUI 插件 SDK：Desktop 扩展了其实验性 GUI 插件 SDK，增加了零构建 TypeScript 和 JSX、新的插槽和菜单、ui.canvas、ui.chart、六个新小部件以及 WGSL 着色器和色彩滤镜。还增加了跨插件注册表、64 MiB 限制存储空间和范围限定的命令权限',
     '67626e84-129': '[网页版Claude Code] 改进了管理设置中的默认环境列表：环境被归入“Anthropic托管”和“自托管”标题下',
     '6762e1ea-60': '为 Select 组件添加 triggerStyle 属性，并应用于字体选择器',
     '67784eb0-100': '新增 claude agents --json，可将活动 Claude 会话以 JSON 列出，便于脚本使用（tmux-resurrect、状态栏、会话选择器）',
@@ -1259,6 +1262,7 @@ window.CHANGELOG_MONTHLY = {
     '8a4849f0-146': '对于未配置模型的符合条件的个人和企业账户，新聊天默认使用 GPT-6.3 Astra。在此会话中选择“试用”即可切换，无需更改您已保存的默认设置',
     '8a60df80-63': '为应用新增侧边栏展开动画、悬停预览浮层和更弱的分隔线',
     '8a7859b5-83': '/permissions 现在能识别命名权限配置，并显示已配置的自定义配置',
+    '8aabaa64-195': '网页版支持更多浏览器：OpenCode Web 现在可在 Safari 和 iOS 17.4+、Firefox 112+ 以及 Chrome/Edge 114+ 上运行，使网页版应用能够兼容更多桌面和移动浏览器。“不支持的浏览器”通知也已在所有 62 个语言版本中进行了本地化',
     '8ab0ac98-142': '在 /status 和 claude doctor 中新增 Organization policy 一行，说明组织策略无法加载的原因，例如代理未放行该端点',
     '8ace5b2a-156': '[Claude Code网页版] 已更改取消关联GitHub账户的操作，不再关闭其代码仓库中成员自己的定时任务；以Claude代理身份运行的任务仍处于关闭状态。',
     '8ae0d5c8-111': '添加了一个maxProseWidth设置，该设置在宽端子中限制Claude散文的宽度，而表格和代码块保持全宽',
@@ -1361,7 +1365,6 @@ window.CHANGELOG_MONTHLY = {
     '93ca0498-20': '重构默认模型',
     '93e0999b-62': '添加重新加载功能，并为 lazy 工具增加重置能力',
     '93e10c5-52': '在 /status 中查看自定义模型提供商报告的速率限制。（ ）',
-    '93eb42f4-41': '文件搜索 API 新增可选 dirs 参数',
     '93f517bc-49': 'TypeScript 语言服务器支持改用 vtsls',
     '93f67548-69': '插件提示中新增 CLI 工具使用检测，在文件模式匹配之外提供额外判断',
     '93ff76e3-117': 'Codex 可通过 macOS 和 Windows 系统代理路由身份验证和 Responses API 流量，包括 PAC 和 WPAD 配置',
@@ -1403,6 +1406,7 @@ window.CHANGELOG_MONTHLY = {
     '97e7d215-22': '新增桌面端审查流程',
     '980a9b3d-114': '在全屏模式下将鼠标支持添加到更多列表：滚轮滚动/skills列表，可以单击/plugin中的技能状态选项',
     '981657ec-30': '将 worktree 加入插件工具上下文',
+    '986167c4-264': '会话侧边栏回归并经过整合：您可以按自己的方式进行设置：保留顶部的标签页，或切换到侧边栏，以您自己的顺序（或所有最近的会话）查看简洁、未分组的已打开标签页列表。想要更有条理？您可以按项目对已打开的标签页进行分组，添加共享分区，或使用“隐藏”功能按状态（未读、正在运行、最近）对“最近”进行分组——所有这些都是可选的。',
     '98c84070-96': '在编辑器标签页中增加带路径的工具提示、关闭图标前 6px 间距，并将文件名截断长度改为 14 个字符',
     '98cb5a84-305': '手动构建或后期连接的回合手柄从其连接点接收事件。较早的输出不会重播，因此收集的结果可能是部分的；完成后附加可能会引发TransportClosedError。使用thread.read (include_turns = True)保存历史记录。thread.turn (...)直接返回的句柄保留其请求发送时的事件',
     '98df6608-86': '主题中新增可选的 selectedListItemText 元素，并提供基于亮度的回退方案以解决问题',
@@ -1963,7 +1967,6 @@ window.CHANGELOG_MONTHLY = {
     'd2651e36-60': '桌面应用新增图片预览并对文件上传去重',
     'd2791c3b-36': '为 Windows PTY 增加默认 UTF-8 编码',
     'd2b0108c-81': '自托管 Runner：已将 --health-host 127.0.0.1 添加到编排器，用于其运行状况和指标页面',
-    'd2b2d700-48': '优化任务显示，展示子智能体类型信息',
     'd2c9e060-42': '在桌面端的 sidecar 参数中恢复 -i 标志',
     'd2e31e18-38': '新增对仅主题插件包的支持',
     'd2ec193c-64': '为 Windows FileTime 断言新增 50ms 的 NTFS 修改时间精度容差',
@@ -2390,7 +2393,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 396,
+      'count': 401,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -4410,6 +4413,41 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
+              'key': '28ebbba6-266',
+              'text': 'Unified model picker by default: Desktop now opens Favorites, Recent, and the model catalog together by default, retiring the experimental Model favorites toggle while preserving your saved favorites and order. Rows show effort beside the model, hover reveals clipped labels and offer expiry dates, and Free appears once',
+              'date': '2026-12-18',
+              'version': '2.6.4',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.4'
+            },
+            {
+              'key': '4f92cf14-122',
+              'text': 'Performance and reliability fixes: Faster rendering and networking, plus fixes for web drafts, terminals, WSL paths, lexer hangs, and accessibility',
+              'date': '2026-12-18',
+              'version': '2.6.4',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.4'
+            },
+            {
+              'key': '67402348-239',
+              'text': 'Expanded GUI plugin SDK: Desktop expands its experimental GUI plugin SDK with zero-build TypeScript and JSX, new slots and menus, ui.canvas, ui.chart, six new widgets, and WGSL shaders and color filters. Also adds cross-plugin registries, confined 64 MiB storage, and scoped command permissions',
+              'date': '2026-12-18',
+              'version': '2.6.4',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.4'
+            },
+            {
+              'key': '8aabaa64-195',
+              'text': 'Broader browser support on Web: OpenCode Web now works on Safari and iOS 17.4+, Firefox 112+, and Chrome/Edge 114+, bringing the web app to more desktop and mobile browsers. The unsupported-browser notice is also localized across all 62 locales',
+              'date': '2026-12-18',
+              'version': '2.6.4',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.4'
+            },
+            {
+              'key': '986167c4-264',
+              'text': 'Sessions sidebar is back and consolidated: Set it up your way: stick with top Tabs, or flip to the sidebar for a clean, ungrouped list of open tabs in your own order (or all recent sessions). Want more structure? Group open tabs by project, add shared sections, or group Recent by status (Unread, Running, Recent) with Hide — all optional',
+              'date': '2026-12-18',
+              'version': '2.6.4',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.4'
+            },
+            {
               'key': '10d1f648-117',
               'text': 'Taskbar badge and browser dialogs: Exclude archived sessions from unread badges and fix delayed typing in browser Basic Auth and JS prompts',
               'date': '2026-12-17',
@@ -4676,7 +4714,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.4'
             }
           ],
-          'count': 38
+          'count': 43
         },
         {
           'id': 'kimi-code',
@@ -26406,7 +26444,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2025-11',
       'label': '2025年11月',
-      'count': 222,
+      'count': 220,
       'toolCount': 2,
       'multi': [],
       'tools': [
@@ -27860,13 +27898,6 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.21'
             },
             {
-              'key': '93eb42f4-41',
-              'text': 'Added optional dirs parameter to file search API',
-              'date': '2025-11-03',
-              'version': '1.0.16',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.16'
-            },
-            {
               'key': 'b70d48c-74',
               'text': 'Added new web command that starts a headless opencode server and opens the web interface',
               'date': '2025-11-03',
@@ -27881,13 +27912,6 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.18'
             },
             {
-              'key': 'd2b2d700-48',
-              'text': 'Enhanced task display to show subagent type information',
-              'date': '2025-11-03',
-              'version': '1.0.16',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.16'
-            },
-            {
               'key': 'fbef60a0-48',
               'text': 'Added support for Ctrl+_ key combination in keybind parser',
               'date': '2025-11-03',
@@ -27895,7 +27919,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.18'
             }
           ],
-          'count': 211
+          'count': 209
         },
         {
           'id': 'traecode',

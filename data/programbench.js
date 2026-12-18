@@ -10,7 +10,7 @@ window.PROGRAMBENCH = {
   'metric': 'almost',
   'metricLabel': 'Almost resolved (≥95%)',
   'updated': '2026-12-18',
-  'refreshedAt': '2026-12-18 16:35',
+  'refreshedAt': '2026-12-19 00:25',
   'stats': {
     'tasks': 200,
     'entries': 47

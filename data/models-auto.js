@@ -4,10 +4,10 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-18',
   'stats': {
-    'total': 375,
-    'knownVendor': 346,
+    'total': 380,
+    'knownVendor': 351,
     'otherVendor': 29,
-    'skippedManual': 2601,
+    'skippedManual': 2600,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -1198,12 +1198,12 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Gemini 4 Krypton',
+      'id': 'Gemini 4 Helium',
       'vendor': 'Google',
       'color': '#6BA5F7',
       'aliases': [
-        'Gemini 4 Krypton',
-        'gemini-4-krypton'
+        'Gemini 4 Helium',
+        'gemini-4-helium'
       ],
       'auto': true
     },
@@ -1216,6 +1216,51 @@ window.MODEL_MAP_AUTO = {
         'Gemini 4 Neon (xHigh)',
         'Gemini 4 Neon (xhigh)',
         'gemini-4-neon'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Gemini Argon',
+      'vendor': 'Google',
+      'color': '#6BA5F7',
+      'aliases': [
+        'Gemini Argon'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Gemini Carbon',
+      'vendor': 'Google',
+      'color': '#6BA5F7',
+      'aliases': [
+        'Gemini Carbon'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Gemini Helium',
+      'vendor': 'Google',
+      'color': '#6BA5F7',
+      'aliases': [
+        'Gemini Helium'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Gemini Hydrogen',
+      'vendor': 'Google',
+      'color': '#6BA5F7',
+      'aliases': [
+        'Gemini Hydrogen'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Gemini Neon',
+      'vendor': 'Google',
+      'color': '#6BA5F7',
+      'aliases': [
+        'Gemini Neon'
       ],
       'auto': true
     },
