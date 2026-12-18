@@ -2,7 +2,7 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-17',
+  'updated': '2026-12-18',
   'retentionDays': 2,
   'types': [
     '要闻',
@@ -10,6 +10,86 @@ window.NEWS = {
     '模型发布'
   ],
   'items': [
+    {
+      'date': '2026-12-18',
+      'title': 'Anthropic 公开 Claude 参与提出的数百项生物学猜想，资助科学家验证',
+      'brief': 'Anthropic 上线了开放目录 Claude Conjectures ，首批公布 数百项 分子生物学猜想。研究团队先使用内部模型 Model 4 开展了 7 周 研究，随后换用 Model 7 。接下来的 4 周 里，团队发现了约 75% 最终入选的猜想。按相同的输出 token 数计算，获得最高两档评分的研究线索数量也增至此前约 10 倍 。',
+      'url': 'https://www.anthropic.com/conjectures',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-18',
+      'title': 'Claude 测试电脑端跨应用语音输入和手机端双向翻译',
+      'brief': 'Anthropic 在 Claude 桌面端推出 Quick Write 测试版。启用后，用户可以在其他应用里按住快捷键口述，文字会出现在光标处。用户也可以让 Claude 起草文本，或改写选中的文字。',
+      'url': 'https://claude.com/resources/articles/talk-instead-of-type',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-18',
+      'title': 'Mistral 联合 NVIDIA 推出 Mistral 5 Flash 与 Nano 预览版权重',
+      'brief': 'Mistral 推出 Mistral 5 系列预览版，首批包括 Flash 和 Nano 两款模型，并开放权重。',
+      'url': 'https://mistral.ai/news/mistral-5/',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-18',
+      'title': '腾讯发布 Hy Image3.5 正式版，新增视觉指代、透明图与组图生成',
+      'brief': '腾讯发布混元新一代图像生成与编辑模型 Hy Image3.5 正式版。相比 9 月 预览版，正式版提升了文生图可控性与细节真实感，大幅增强多轮编辑一致性，能更好地保留未改动区域与此前修改，并支持更多小语种。',
+      'url': 'https://hy.tencent.com/research/hy-image35',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-18',
+      'title': '千问 AI 平台上线 HappyWan 4K 与 4K HDR 模式',
+      'brief': '千问 AI 平台上线了视频生成模型 HappyWan 的 4K 与 4K HDR 模式，创作者及企业用户可申请通过 API 接入。',
+      'url': 'https://mp.weixin.qq.com/s/HR1bdnHNxNe48HyYfoLv9w',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-18',
+      'title': 'Meta 推出语音模型 Muse Realtime Voice 并开放 API',
+      'brief': 'Meta 推出语音到语音模型 Muse Realtime Voice ，开发者可以通过 Meta Model API 将其接入应用，构建语音助手。',
+      'url': 'https://research.meta.ai/blog/muse-realtime-voice',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-18',
+      'title': 'Meta 发布音乐分离模型 DeFormer，开放代码和权重供非商用',
+      'brief': 'Meta 发布了音乐分离模型 DeFormer ，可将立体声混合音频拆分为 12 条音轨，覆盖人声、鼓、贝斯、钢琴、吉他和弦乐等。',
+      'url': 'https://github.com/facebookresearch/DeFormer',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-18',
+      'title': 'Google 更新 Antigravity CLI 1.6.0，新增 Agent View',
+      'brief': 'Google 将 Antigravity CLI 更新至 1.6.0 ，新增 Agent View 和共享本地服务器，方便用户在终端管理并行的 agent 会话。',
+      'url': 'https://antigravity.google/blog/agent-view-in-antigravity-cli/',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-18',
+      'title': 'Claude Code 桌面版可在不中断任务的情况下回复消息',
+      'brief': 'Claude 开发团队宣布，桌面版 Claude Code 正在逐步支持边执行任务边回复消息。用户可以在任务进行中询问进度或提出新的要求，无需暂停任务或等到任务结束。 Claude 收到消息后会快速回复，原有任务会继续运行。',
+      'url': 'https://x.com/ClaudeDevs/status/2133656801111679125',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-18',
+      'title': 'OpenCode 宣布桌面版从零重写，支持三大系统',
+      'brief': 'OpenCode 宣布， OpenCode Desktop 已从零重写为原生应用，支持 macOS 、 Windows 和 Linux ，不再使用 Electron 。',
+      'url': 'https://x.com/opencode/status/2133552919609778442',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
     {
       'date': '2026-12-17',
       'title': 'Google 推出网络安全模型 Gemini Titanium',
@@ -33,102 +113,6 @@ window.NEWS = {
       'url': 'https://x.com/GeminiApp/status/2133248076739661946',
       'source': '橘鸦AI早报',
       'type': '要闻'
-    },
-    {
-      'date': '2026-12-17',
-      'title': '字节跳动发布 Seedance 2.6，双版本并行并预告 3.0 春节前后推出',
-      'brief': '字节跳动旗下 火山引擎 在原动力大会发布视频生成模型 Seedance 2.6 ，推出旗舰版和 Flash 版。火山引擎总裁 谭待 表示，团队在训练下一代模型时发现部分能力可直接平移，因此决定先推出 2.6；模型 API 将于近期上线。',
-      'url': 'https://mp.weixin.qq.com/s/-zMuO5BAnWieU9AL2IoIJg',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-17',
-      'title': '字节发布 Seed 与 Coze 2.2 Turbo，Kuka-T 身份公开',
-      'brief': '字节跳动 在 火山方舟 上线了 Seed-2.2-turbo 与 Coze-2.2-turbo 两款深度思考模型。',
-      'url': 'https://ark.volcengine.com/region:cn-beijing/docs/model-release-announcement?cb=20261216',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-17',
-      'title': '字节跳动发布 Doubao Seed World 1.0 Preview，邀测中',
-      'brief': '字节跳动 在 火山方舟 发布实时交互世界模型 Doubao Seed World 1.0 Preview ，目前正在邀测。',
-      'url': 'https://ark.volcengine.com/region:cn-beijing/docs/seed-world-1-0',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-17',
-      'title': 'TypeSafe AI 发布 Jev 1.16，改进图像和长上下文处理',
-      'brief': 'TypeSafe AI 推出决策模型 Jev 1.16 ，新版本改进了图像和长上下文处理，并已接入 Vercel AI Gateway 。',
-      'url': 'https://x.com/typesafeai/status/2133332272858415115',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-17',
-      'title': 'Comfy 发布 Comfy Tatami 并开放模型权重',
-      'brief': 'Comfy 发布材质估计模型 Comfy Tatami ，并以 Apache 2.0 许可开放权重，允许免费商用。',
-      'url': 'https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-17',
-      'title': 'ElevenLabs 发布 Eleven Dubbing v2.5 配音模型',
-      'brief': 'ElevenLabs 发布配音模型 Eleven Dubbing v2.5 ，支持 90 多种语言 ，可保留原说话者的声音、情绪和表演。',
-      'url': 'https://elevenlabs.io/blog/eleven-dubbing-v2-5',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-17',
-      'title': 'Perplexity 发布 Hydra 1 Flash 并开放权重',
-      'brief': 'Perplexity 发布研究模型 Hydra 1 Flash 并开放权重，同时开源配套运行框架和命令行工具。模型基于智谱 GLM-5.3-Flash ，拥有 321B 参数，通过异步强化学习训练，支持多个智能体利用共享消息板分工、搜索网页并核查资料。',
-      'url': 'https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-16',
-      'title': 'OpenCode 免费提供 DeepSeek V4.1 Flash 1214',
-      'brief': 'OpenCode 宣布，深度求索的 DeepSeek V4.1 Flash 1214 现可在 OpenCode 中免费使用。官方未说明免费截止日期。',
-      'url': 'https://x.com/opencode/status/2132808706794668426',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-16',
-      'title': 'Anthropic 恢复 Claude Code 虚拟伙伴功能',
-      'brief': 'Anthropic 恢复 Claude Code 的虚拟伙伴功能， Pro、Max 和 Ultra 订阅用户可在终端、桌面 App 的 Code 标签页及网页端使用，开放至 2027 年 1 月 3 日（UTC） 。',
-      'url': 'https://code.claude.com/docs/en/buddy',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-16',
-      'title': 'Anthropic 为 Claude Code 推出语音对话，开启公测',
-      'brief': 'Anthropic 为 Claude Code 推出语音对话功能，面向 Pro、Max、Ultra 和 Team 订阅用户开启公开测试。',
-      'url': 'https://claude.com/changelog',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-16',
-      'title': 'Google 为部分 Workspace 用户开放 Antigravity',
-      'brief': 'Google 向符合条件的 Workspace 用户开放 Antigravity ，开发者可用工作账号登录，无需配置 Google Cloud 。',
-      'url': 'https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-16',
-      'title': 'Google 开始为 AI Studio 推出数据库查看与应用分析',
-      'brief': 'Google 正在为 AI Studio 推出 Cloud Firestore 数据库查看器和应用分析功能，并提高应用免费发布的数量上限。',
-      'url': 'https://developers.googleblog.com/publish-more-apps-google-ai-studio/',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
     }
   ]
 };

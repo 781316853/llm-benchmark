@@ -1,4 +1,4 @@
-// 数据源:FrontierSWE v2(Epoch AI 官方 · 超长周期软件工程评测,更新于 2026-12-17)
+// 数据源:FrontierSWE v2(Epoch AI 官方 · 超长周期软件工程评测,更新于 2026-12-18)
 // 来源:https://www.frontierswe.com/(方法学:https://www.frontierswe.com/blog/v2)
 // 补充参考:https://epoch.ai/benchmarks/frontierswe
 // 字段:score=mean@5(%);best/worst=每任务五次试验的最优/最差均值(%);
@@ -12,8 +12,8 @@ window.FRONTIERSWE = {
   'blogUrl': 'https://www.frontierswe.com/blog/v2',
   'epochUrl': 'https://epoch.ai/benchmarks/frontierswe',
   'version': 'v2',
-  'updated': '2026-12-17',
-  'refreshedAt': '2026-12-18 06:21',
+  'updated': '2026-12-18',
+  'refreshedAt': '2026-12-18 09:37',
   'stats': {
     'tasks': 34,
     'entries': 28,
@@ -29,7 +29,7 @@ window.FRONTIERSWE = {
       'best': 79.2,
       'worst': 62,
       'costUsd': 168.78,
-      'durationS': 59481,
+      'durationS': 58864,
       'costCaveat': null,
       'src': 'official',
       'rank': 1
@@ -55,7 +55,7 @@ window.FRONTIERSWE = {
       'best': 70.3,
       'worst': 53.6,
       'costUsd': 96.13,
-      'durationS': 47711,
+      'durationS': 45528,
       'costCaveat': null,
       'src': 'official',
       'rank': 3
@@ -68,7 +68,7 @@ window.FRONTIERSWE = {
       'best': 71.5,
       'worst': 52,
       'costUsd': 98.87,
-      'durationS': 51292,
+      'durationS': 50754,
       'costCaveat': null,
       'src': 'official',
       'rank': 4
@@ -81,7 +81,7 @@ window.FRONTIERSWE = {
       'best': 71.7,
       'worst': 50.9,
       'costUsd': 110.45,
-      'durationS': 57621,
+      'durationS': 57824,
       'costCaveat': null,
       'src': 'official',
       'rank': 5
@@ -94,7 +94,7 @@ window.FRONTIERSWE = {
       'best': 66.7,
       'worst': 56.2,
       'costUsd': 61.93,
-      'durationS': 45284,
+      'durationS': 45713,
       'costCaveat': null,
       'src': 'official',
       'rank': 6
@@ -120,7 +120,7 @@ window.FRONTIERSWE = {
       'best': 64.3,
       'worst': 44.5,
       'costUsd': 129.36,
-      'durationS': 38021,
+      'durationS': 38485,
       'costCaveat': 'Cache hit rate is much lower due to a non-production setting.',
       'src': 'official',
       'rank': 8
@@ -133,7 +133,7 @@ window.FRONTIERSWE = {
       'best': 61.3,
       'worst': 45.3,
       'costUsd': 61.79,
-      'durationS': 40976,
+      'durationS': 37539,
       'costCaveat': null,
       'src': 'official',
       'rank': 9
@@ -172,7 +172,7 @@ window.FRONTIERSWE = {
       'best': 52.8,
       'worst': 34.5,
       'costUsd': 20.55,
-      'durationS': 44699,
+      'durationS': 44111,
       'costCaveat': null,
       'src': 'official',
       'rank': 12
@@ -211,7 +211,7 @@ window.FRONTIERSWE = {
       'best': 40.6,
       'worst': 17.7,
       'costUsd': 97.22,
-      'durationS': 61507,
+      'durationS': 61327,
       'costCaveat': null,
       'src': 'official',
       'rank': 15
@@ -237,7 +237,7 @@ window.FRONTIERSWE = {
       'best': 37.6,
       'worst': 13.9,
       'costUsd': 109.71,
-      'durationS': 66481,
+      'durationS': 66053,
       'costCaveat': null,
       'src': 'official',
       'rank': 17
@@ -263,7 +263,7 @@ window.FRONTIERSWE = {
       'best': 37.3,
       'worst': 12.9,
       'costUsd': 243.43,
-      'durationS': 49536,
+      'durationS': 49798,
       'costCaveat': null,
       'src': 'official',
       'rank': 19
@@ -276,7 +276,7 @@ window.FRONTIERSWE = {
       'best': 37.2,
       'worst': 13.1,
       'costUsd': 11.84,
-      'durationS': 50250,
+      'durationS': 50670,
       'costCaveat': null,
       'src': 'official',
       'rank': 20
@@ -289,7 +289,7 @@ window.FRONTIERSWE = {
       'best': 31.2,
       'worst': 10.3,
       'costUsd': 34.14,
-      'durationS': 28361,
+      'durationS': 28594,
       'costCaveat': null,
       'src': 'official',
       'rank': 21
@@ -302,7 +302,7 @@ window.FRONTIERSWE = {
       'best': 31.6,
       'worst': 9.5,
       'costUsd': 38.75,
-      'durationS': 26204,
+      'durationS': 25855,
       'costCaveat': null,
       'src': 'official',
       'rank': 22
@@ -315,7 +315,7 @@ window.FRONTIERSWE = {
       'best': 28.4,
       'worst': 8.6,
       'costUsd': 11.03,
-      'durationS': 58986,
+      'durationS': 58705,
       'costCaveat': null,
       'src': 'official',
       'rank': 23
@@ -328,7 +328,7 @@ window.FRONTIERSWE = {
       'best': 26.8,
       'worst': 8.1,
       'costUsd': 51.27,
-      'durationS': 69703,
+      'durationS': 69988,
       'costCaveat': null,
       'src': 'official',
       'rank': 24
@@ -341,7 +341,7 @@ window.FRONTIERSWE = {
       'best': 24.3,
       'worst': 8.7,
       'costUsd': 55.14,
-      'durationS': 66332,
+      'durationS': 66740,
       'costCaveat': null,
       'src': 'official',
       'rank': 25
@@ -354,7 +354,7 @@ window.FRONTIERSWE = {
       'best': 26.5,
       'worst': 7,
       'costUsd': 8.57,
-      'durationS': 53527,
+      'durationS': 53396,
       'costCaveat': null,
       'src': 'official',
       'rank': 26

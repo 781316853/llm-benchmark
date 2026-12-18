@@ -5,15 +5,15 @@
 //   tools[].items[] 与 multi[] = key(译文缓存键)/text(源文本)/date/version/url;
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
-  'updated': '2026-12-17',
-  'refreshedAt': '2026-12-18 06:21',
+  'updated': '2026-12-18',
+  'refreshedAt': '2026-12-18 09:37',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3577,
-    'afterMerge': 3549,
-    'needsZh': 2363,
+    'afterToolDedupe': 3583,
+    'afterMerge': 3555,
+    'needsZh': 2369,
     'translated': 2363,
-    'untranslated': 0
+    'untranslated': 6
   },
   'zh': {
     '100a7310-42': '增加在外部应用中打开文件的按钮',
@@ -2384,7 +2384,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 390,
+      'count': 396,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -2395,6 +2395,48 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
+            {
+              'key': '13a41adf-92',
+              'text': 'Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. ( , )',
+              'date': '2026-12-17',
+              'version': '0.179.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.179.0'
+            },
+            {
+              'key': '5a34f48-78',
+              'text': 'Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. ( , )',
+              'date': '2026-12-17',
+              'version': '0.179.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.179.0'
+            },
+            {
+              'key': '69036161-54',
+              'text': 'Expand individual commands within grouped transcript entries. ( )',
+              'date': '2026-12-17',
+              'version': '0.179.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.179.0'
+            },
+            {
+              'key': 'c69b2760-80',
+              'text': 'Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. ( )',
+              'date': '2026-12-17',
+              'version': '0.179.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.179.0'
+            },
+            {
+              'key': 'cbf449a8-43',
+              'text': 'Autocomplete MCP server names when using /mcp login . ( )',
+              'date': '2026-12-17',
+              'version': '0.179.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.179.0'
+            },
+            {
+              'key': 'db9e7058-74',
+              'text': 'Use Vim-style motions to copy transcript text and press Enter to open links in select mode. ( , )',
+              'date': '2026-12-17',
+              'version': '0.179.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.179.0'
+            },
             {
               'key': '184031e8-99',
               'text': '/status shows monthly spending for supported providers and gateways. Codex warns you at 70% and 85% of your spending limit',
@@ -2606,7 +2648,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
             }
           ],
-          'count': 30
+          'count': 36
         },
         {
           'id': 'claude-code',
