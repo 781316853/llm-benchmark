@@ -13,24 +13,24 @@ window.CODINGPLAN = {
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'supplementUrl': 'https://realapipricing.com/data/points.json',
   'updated': '2026-12-19',
-  'siteUpdated': '2026.12.15',
-  'refreshedAt': '2026-12-19 16:16',
+  'siteUpdated': '2026.12.19',
+  'refreshedAt': '2026-12-19 22:26',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
-    'rows': 377,
-    'points': 2074,
+    'rows': 374,
+    'points': 2070,
     'aliasMatched': 17,
     'addedPlans': 58,
     'rowsFromRealapi': 137,
     'priceMismatch': 0,
     'skippedTiered': 22,
     'duplicates': 0,
-    'emptyPlans': 48,
-    'plans': 163,
-    'fromCodingplan': 105,
+    'emptyPlans': 47,
+    'plans': 164,
+    'fromCodingplan': 106,
     'fromRealapi': 58,
-    'plansRows': 2276,
+    'plansRows': 2274,
     'realapi': {
       'points': 413,
       'plans': 75,
@@ -3306,36 +3306,6 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
-          'platform': '字节·方舟 Agent Plan',
-          'model': 'Kimi-K3',
-          'plan': 'Medium',
-          'qualifier': '',
-          'price': '¥200 / 月',
-          'unit': '¥200 / 亿',
-          'usage': '1亿',
-          'featured': false
-        },
-        {
-          'platform': '字节·方舟 Agent Plan',
-          'model': 'Kimi-K3',
-          'plan': 'Large',
-          'qualifier': '',
-          'price': '¥500 / 月',
-          'unit': '¥200 / 亿',
-          'usage': '2.5亿',
-          'featured': false
-        },
-        {
-          'platform': '字节·方舟 Agent Plan',
-          'model': 'Kimi-K3',
-          'plan': 'Max',
-          'qualifier': '',
-          'price': '¥1,000 / 月',
-          'unit': '¥200 / 亿',
-          'usage': '5亿',
-          'featured': false
-        },
-        {
           'platform': 'GitHub',
           'model': 'Claude Opus 5.5',
           'plan': 'Pro+',
@@ -4186,21 +4156,6 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'Kimi-K3',
-          't': '',
-          'u': 2,
-          'q': [
-            100,
-            100,
-            100,
-            100
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'Kimi',
-          'p': null
-        },
-        {
           'm': 'GLM-5.3',
           't': '',
           'u': 0.8999999999999999,
@@ -4440,21 +4395,6 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'Kimi-K3',
-          't': '',
-          'u': 2,
-          'q': [
-            250,
-            250,
-            250,
-            250
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'Kimi',
-          'p': null
-        },
-        {
           'm': 'GLM-5.3',
           't': '',
           'u': 0.9,
@@ -4687,21 +4627,6 @@ window.CODINGPLAN = {
             1041.7,
             1041.7,
             1041.7
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'Kimi',
-          'p': null
-        },
-        {
-          'm': 'Kimi-K3',
-          't': '',
-          'u': 2,
-          'q': [
-            500,
-            500,
-            500,
-            500
           ],
           's': 'c',
           'w': null,
@@ -10965,6 +10890,58 @@ window.CODINGPLAN = {
       ]
     },
     {
+      'slug': 'google-ai-free',
+      'name': '免费个人版',
+      'platform': 'Google Antigravity',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'codingplan',
+      'fee': null,
+      'currency': '$',
+      'feeCny': null,
+      'dm': 0,
+      'models': [
+        {
+          'm': 'Gemini Helium',
+          't': '',
+          'u': null,
+          'q': [
+            6.3,
+            11.8,
+            54.6,
+            80.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Gemini',
+          'p': [
+            10.2,
+            0.51,
+            51
+          ]
+        },
+        {
+          'm': 'Gemini 4 Hydrogen',
+          't': '',
+          'u': null,
+          'q': [
+            6.3,
+            11.8,
+            54.6,
+            80.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Gemini',
+          'p': [
+            10.2,
+            0.51,
+            51
+          ]
+        }
+      ]
+    },
+    {
       'slug': 'google-ai-pro',
       'name': 'Pro',
       'platform': 'Google Antigravity',
@@ -11012,6 +10989,25 @@ window.CODINGPLAN = {
             27.2,
             1.36,
             136
+          ]
+        },
+        {
+          'm': 'Gemini Helium',
+          't': '',
+          'u': 0.05182938484375001,
+          'q': [
+            302.1,
+            565.4,
+            2622.7,
+            3876.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Gemini',
+          'p': [
+            10.2,
+            0.51,
+            51
           ]
         },
         {
@@ -11124,6 +11120,25 @@ window.CODINGPLAN = {
           ]
         },
         {
+          'm': 'Gemini Helium',
+          't': '',
+          'u': 0.05185012696875001,
+          'q': [
+            1510.6,
+            2827.2,
+            13113.4,
+            19381.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Gemini',
+          'p': [
+            10.2,
+            0.51,
+            51
+          ]
+        },
+        {
           'm': 'Gemini 4 Hydrogen',
           't': '',
           'u': 0.05185012696875001,
@@ -11230,6 +11245,25 @@ window.CODINGPLAN = {
             27.2,
             1.36,
             136
+          ]
+        },
+        {
+          'm': 'Gemini Helium',
+          't': '',
+          'u': 0.025926359867187505,
+          'q': [
+            6042.5,
+            11308.8,
+            52453.6,
+            77525.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Gemini',
+          'p': [
+            10.2,
+            0.51,
+            51
           ]
         },
         {
@@ -28147,21 +28181,6 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'MiniMax-M2.7',
-          't': '',
-          'u': 1.1142500000000002,
-          'q': [
-            35,
-            35,
-            35,
-            35
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'MiniMax',
-          'p': null
-        },
-        {
           'm': 'MiniMax-M3',
           't': '[≤512K]',
           'u': 0.5434800000000001,
@@ -28563,21 +28582,6 @@ window.CODINGPLAN = {
           's': 'c',
           'w': null,
           'b': 'DeepSeek',
-          'p': null
-        },
-        {
-          'm': 'MiniMax-M2.7',
-          't': '',
-          'u': 0.99,
-          'q': [
-            100,
-            100,
-            100,
-            100
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'MiniMax',
           'p': null
         },
         {
@@ -28985,21 +28989,6 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'MiniMax-M2.7',
-          't': '',
-          'u': 0.9343500000000001,
-          'q': [
-            320,
-            320,
-            320,
-            320
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'MiniMax',
-          'p': null
-        },
-        {
           'm': 'MiniMax-M3',
           't': '[≤512K]',
           'u': 0.5434800000000002,
@@ -29401,21 +29390,6 @@ window.CODINGPLAN = {
           's': 'c',
           'w': null,
           'b': 'DeepSeek',
-          'p': null
-        },
-        {
-          'm': 'MiniMax-M2.7',
-          't': '',
-          'u': 0.9214999999999999,
-          'q': [
-            650,
-            650,
-            650,
-            650
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'MiniMax',
           'p': null
         },
         {
@@ -31053,7 +31027,7 @@ window.CODINGPLAN = {
       'slug': 'trae-intl-lite-2026',
       'name': 'Lite',
       'platform': 'TRAE 国际版',
-      'status': 'open',
+      'status': 'restricted',
       'billing': 'subscription',
       'origin': 'codingplan',
       'fee': 8,

@@ -19,7 +19,7 @@ window.PRICING = {
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'updated': '2026-12-19',
-  'refreshedAt': '2026-12-19 16:16',
+  'refreshedAt': '2026-12-19 22:26',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -27,10 +27,10 @@ window.PRICING = {
   },
   'formula': '综合成本(¥/百万token) = cacheHitRate×缓存输入价 + (1−cacheHitRate−outputRatio)×输入价 + outputRatio×输出价',
   'stats': {
-    'planModels': 3001,
-    'withPricing': 2250,
-    'comparable': 1455,
-    'models': 130,
+    'planModels': 2990,
+    'withPricing': 2247,
+    'comparable': 1459,
+    'models': 131,
     'unresolved': 16,
     'ranked': 42,
     'supplemented': 1,
@@ -586,6 +586,15 @@ window.PRICING = {
     {
       'id': 'Gemini 4 Hydrogen',
       'slug': 'gemini-4-hydrogen',
+      'inputCnyPerM': 10.2,
+      'cacheCnyPerM': 0.51,
+      'outputCnyPerM': 51,
+      'costPerM': 1.1985,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'Gemini Helium',
+      'slug': 'gemini-helium',
       'inputCnyPerM': 10.2,
       'cacheCnyPerM': 0.51,
       'outputCnyPerM': 51,

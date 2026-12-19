@@ -20,7 +20,7 @@ window.TBSCIENCE = {
   'leaderboard': 'mirror',
   'actionId': '40d4165d2db225603adb98bf66cbe6fee358edb2d4',
   'updated': '2026-12-19',
-  'refreshedAt': '2026-12-19 16:16',
+  'refreshedAt': '2026-12-19 22:26',
   'stats': {
     'tasks': 70,
     'trialsPerTask': 3,

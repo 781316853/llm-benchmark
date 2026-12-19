@@ -9,7 +9,7 @@ window.VALSCODEMIGRATION = {
   'officialUrl': 'https://www.vals.ai/benchmarks/code-migration',
   'version': '1',
   'updated': '2026-10-29',
-  'refreshedAt': '2026-12-19 16:16',
+  'refreshedAt': '2026-12-19 22:26',
   'stats': {
     'models': 79
   },
