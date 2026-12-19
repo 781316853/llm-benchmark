@@ -6,13 +6,13 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-19',
-  'refreshedAt': '2026-12-20 02:40',
+  'refreshedAt': '2026-12-20 07:15',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3600,
-    'afterMerge': 3572,
-    'needsZh': 2380,
-    'translated': 2380,
+    'afterToolDedupe': 3603,
+    'afterMerge': 3575,
+    'needsZh': 2383,
+    'translated': 2383,
     'untranslated': 0
   },
   'zh': {
@@ -458,6 +458,7 @@ window.CHANGELOG_MONTHLY = {
     '3967a34e-131': '对所选代码进行评论：现在，在差异和文件查看器中选择代码时，只会选中该代码，以便您可以将其复制，并且所选内容旁边会显示“添加评论”工具栏。',
     '396a045a-226': '经过改进的侧边栏和导航：顶部选项卡仍为默认设置，精简的导航布局现已取代旧版侧边栏和收件箱视图。在“设置” → “偏好设置”（布局和选项卡位置）下，在选项卡（顶部或侧边）和新的侧边栏列表（已固定的和最近的）之间切换',
     '396ec276-88': '在托管设置中添加了 lockedEffortLevel，以便管理员可以锁定其组织的投入度级别',
+    '397ebb11-139': '可配置的提示快捷键：在“设置”›“快捷键”›“提示”中，您可以重新绑定所有五个发送和换行操作，包括使用 Mod+Enter 发送和使用 Enter 换行',
     '39953f9c-95': '新增 /plan 的可选描述参数（如 /plan fix the auth bug），进入计划模式并立即开始',
     '39a7364-43': '为桌面应用添加取消共享会话按钮',
     '39aaa04a-33': '侧边栏新增可展开分区',
@@ -726,6 +727,7 @@ window.CHANGELOG_MONTHLY = {
     '52ae319c-33': '为聊天消息输入添加 variant 字段',
     '52c3c494-35': '格式化器支持 uv 格式',
     '52e05228-49': '在选择服务器对话框中为移除服务器添加图标按钮',
+    '5317c48-141': '默认使用 Gemini Helium：新的 Google AI Plan 会话和原生 TUI 登录现在默认选择高强度 Gemini Helium，同时保留您配置的默认设置',
     '531eceec-145': '当您的会员等级适用于该模型且您使用 claude.ai 账户登录时，您的网络验证计划会员等级已添加到启动页标题中，位于模型名称旁边。',
     '532fe3fc-24': '新增消息删除端点',
     '533fdd4c-106': '将virtualText添加到mod的提示装饰：在提示框中绘制的文本从未进入草稿或提交的提示',
@@ -1445,6 +1447,7 @@ window.CHANGELOG_MONTHLY = {
     '9bdd8ca0-92': '远程执行器注册现在可使用标准 Codex 认证，而无需单独的注册表凭证流程',
     '9c053c33-118': '新增 settings.autoMode.hard_deny，用于自动模式分类器规则，可无视用户意图或允许例外而无条件阻止',
     '9c12d398-126': '新增可从 Claude 应用派生出由 claude --remote-control 或 /remote-control 启动的会话；派生会话在你电脑上作为后台会话运行',
+    '9c8b8310-135': '全宽文件预览：在渲染的 Markdown 和 HTML 预览中使用新的“全宽”工具栏按钮来填充文件面板；您的选择在重新启动后仍将保留',
     '9c951014-49': '为 File.read 和 File.list 添加路径遍历防护',
     '9ca59a30-44': '为应用添加端到端测试工具',
     '9cffcbc0-149': '改进插件工作流，包含市场安装、远程包缓存、远程卸载、插件捆绑的钩子、钩子启用状态以及外部代理配置导入',
@@ -1698,7 +1701,6 @@ window.CHANGELOG_MONTHLY = {
     'b69ef5d6-119': '向mod的turn.step钩子的结果添加了serverToolUses ：工具调用API运行本身（顾问） ，每个都有其id、name、input、start和end',
     'b6f0c15c-57': '明确通用 agent 可执行多个并行任务',
     'b7036fed-128': 'codex remote-control 现在像前台命令一样运行，等待就绪、报告机器状态，并保留显式的守护进程式启动/停止命令',
-    'b70d48c-74': '新增 web 命令，启动无头 opencode 服务器并打开 Web 界面',
     'b734360c-93': '在 claude_code.llm_request OpenTelemetry 追踪 span 中新增 effort 属性，与 api_request 事件一致',
     'b75b6af0-37': '入门指南框新增关闭按钮',
     'b775a1b8-133': '管理员可以通过在托管 requirements.toml 或本地 MDM 策略中设置 features.daemon_updates = false 来阻止计划更新和手动守护进程更新。（ ）',
@@ -1729,6 +1731,7 @@ window.CHANGELOG_MONTHLY = {
     'b975a61c-34': '为菜单项增加键盘加速键',
     'b97e641c-38': '为 attach 命令新增 --continue 和 --fork 标志',
     'b99a3de3-174': '远程与 app-server 工作流现在支持出站 websocket 传输、远程 --cd 转发、运行时远程控制启用、沙箱感知的文件系统 API，以及实验性的 codex exec-server 子命令',
+    'b9a292d0-150': '项目侧边栏操作：将鼠标悬停在项目组的标题上，即可在该项目中开始会话；右键单击标题，即可执行批量操作，例如将会话标记为已读、隐藏会话或关闭标签页',
     'b9a6c264-76': '新增取消并确认步骤：移除不可用的粘贴内容会改变命令文本时进行确认',
     'b9bb0bf0-147': '在聊天旁边查看/比较差异，并打开文件引用，其中突出显示了整个被引用的行范围。受支持的终端还可以在回复中直接预览本地 Markdown 图像。（ 、 、 ）',
     'b9c99788-28': '升级了 OpenRouter SDK 包',
@@ -2401,7 +2404,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 415,
+      'count': 419,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -4477,6 +4480,34 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
+              'key': '397ebb11-139',
+              'text': 'Configurable Prompt Shortcuts: In Settings › Shortcuts › Prompt, you can rebind all five send and newline actions, including using Mod+Enter to send and Enter for a newline',
+              'date': '2026-12-19',
+              'version': '2.6.5',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.5'
+            },
+            {
+              'key': '5317c48-141',
+              'text': 'Gemini Helium by Default: New Google AI plan sessions and native TUI sign-ins now select Gemini Helium at high effort by default, while preserving your configured default',
+              'date': '2026-12-19',
+              'version': '2.6.5',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.5'
+            },
+            {
+              'key': '9c8b8310-135',
+              'text': 'Full-Width File Previews: Use the new Full width toolbar button in rendered Markdown and HTML previews to fill the file panel; your choice persists across restarts',
+              'date': '2026-12-19',
+              'version': '2.6.5',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.5'
+            },
+            {
+              'key': 'b9a292d0-150',
+              'text': 'Project Sidebar Actions: Hover a project group’s header to start a session in that project, or right-click it for bulk actions such as marking sessions read, hiding them, or closing tabs',
+              'date': '2026-12-19',
+              'version': '2.6.5',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.5'
+            },
+            {
               'key': '28ebbba6-266',
               'text': 'Unified model picker by default: Desktop now opens Favorites, Recent, and the model catalog together by default, retiring the experimental Model favorites toggle while preserving your saved favorites and order. Rows show effort beside the model, hover reveals clipped labels and offer expiry dates, and Free appears once',
               'date': '2026-12-18',
@@ -4778,7 +4809,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.4'
             }
           ],
-          'count': 43
+          'count': 47
         },
         {
           'id': 'kimi-code',
@@ -26550,7 +26581,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2025-11',
       'label': '2025年11月',
-      'count': 220,
+      'count': 219,
       'toolCount': 2,
       'multi': [],
       'tools': [
@@ -28004,13 +28035,6 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.21'
             },
             {
-              'key': 'b70d48c-74',
-              'text': 'Added new web command that starts a headless opencode server and opens the web interface',
-              'date': '2025-11-03',
-              'version': '1.0.17',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.17'
-            },
-            {
               'key': 'c7250e18-42',
               'text': 'Added copy last assistant message to session menu',
               'date': '2025-11-03',
@@ -28025,7 +28049,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.18'
             }
           ],
-          'count': 209
+          'count': 208
         },
         {
           'id': 'traecode',
