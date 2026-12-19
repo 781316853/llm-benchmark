@@ -6,11 +6,11 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-19',
-  'refreshedAt': '2026-12-19 09:29',
+  'refreshedAt': '2026-12-19 16:16',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3594,
-    'afterMerge': 3566,
+    'afterToolDedupe': 3600,
+    'afterMerge': 3572,
     'needsZh': 2380,
     'translated': 2380,
     'untranslated': 0
@@ -2401,7 +2401,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 409,
+      'count': 415,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -4948,6 +4948,48 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
           'items': [
             {
+              'key': '4e28264c-25',
+              'text': '设备引用 ：在本机任务中输入 @ ，即可选择并引用已连接的设备',
+              'date': '2026-12-18',
+              'version': '0.6.11',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': '588cb98-39',
+              'text': 'Qoder Bot ：指定企业的用户可申请企业可信云电脑，并通过企业内网连接云电脑桌面',
+              'date': '2026-12-18',
+              'version': '0.6.11',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': '5d50712c-38',
+              'text': '自定义指令 ：可在「设置 → 管理 → 自定义指令」中设置本机通用指令，也可为各工作区单独设置指令',
+              'date': '2026-12-18',
+              'version': '0.6.11',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': '69b6f276-41',
+              'text': '企业代理认证 ：手动配置代理时可单独填写账号和密码。使用 PAC 时，可为不同代理分别设置凭据',
+              'date': '2026-12-18',
+              'version': '0.6.11',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': 'bbcb8edc-42',
+              'text': '云端建站 ：新建云端任务时，输入 /sites 即可选择模板和风格。建站后可在预览中标注并继续修改',
+              'date': '2026-12-18',
+              'version': '0.6.11',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
+              'key': 'f7098293-50',
+              'text': '百炼一键授权 ：通过 BYOK 添加百炼 Token Plan 模型时，可直接在浏览器中授权，无需手动填写 API Key',
+              'date': '2026-12-18',
+              'version': '0.6.11',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
               'key': '4d610260-43',
               'text': '项目与 Issue 引用 ：在对话中输入 @ ，可搜索并引用有权访问的项目或 Issue。点击引用即可打开',
               'date': '2026-12-10',
@@ -5046,7 +5088,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
             }
           ],
-          'count': 14
+          'count': 20
         },
         {
           'id': 'zcode',

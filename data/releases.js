@@ -6,7 +6,7 @@
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
   'updated': '2026-12-19',
-  'refreshedAt': '2026-12-19 09:29',
+  'refreshedAt': '2026-12-19 16:16',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,7 +18,7 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 25,
-    'datedEntries': 479,
+    'datedEntries': 482,
     'latestDate': '2026-12-18'
   },
   'vendors': [
@@ -29,9 +29,15 @@ window.RELEASES = {
       'src': 'ModelDial'
     },
     {
+      'vendor': 'Meta',
+      'date': '2026-12-18',
+      'model': 'Muse Glimmer 1.5',
+      'src': 'Terminal-Bench'
+    },
+    {
       'vendor': 'Mistral',
       'date': '2026-12-17',
-      'model': 'Mistral 5 Nano',
+      'model': 'Mistral 5 Flash',
       'src': 'ModelDial'
     },
     {
@@ -44,12 +50,6 @@ window.RELEASES = {
       'vendor': 'OpenAI',
       'date': '2026-12-11',
       'model': 'GPT 6.3 Astra',
-      'src': 'ModelDial'
-    },
-    {
-      'vendor': 'Meta',
-      'date': '2026-12-09',
-      'model': 'Muse Ember 1 1',
       'src': 'ModelDial'
     },
     {

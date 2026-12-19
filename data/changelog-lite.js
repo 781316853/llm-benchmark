@@ -3,7 +3,7 @@
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
   'updated': '2026-12-19',
-  'refreshedAt': '2026-12-19 09:29',
+  'refreshedAt': '2026-12-19 16:16',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -15,7 +15,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entryCount': 141,
       'entries': [
         {
@@ -48,7 +48,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entryCount': 288,
       'entries': [
         {
@@ -81,7 +81,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entryCount': 500,
       'entries': [
         {
@@ -126,7 +126,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entryCount': 106,
       'entries': [
         {
@@ -163,7 +163,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entryCount': 53,
       'entries': [
         {
@@ -204,9 +204,25 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
-      'entryCount': 41,
+      'lastOkAt': '2026-12-19 16:16',
+      'entryCount': 42,
       'entries': [
+        {
+          'version': '0.6.11',
+          'title': '自定义指令与云端建站',
+          'date': '2026-12-18',
+          'dateRaw': '2026年12月18日',
+          'tags': [
+            '自定义指令与云端建站',
+            '功能',
+            '自定义指令',
+            '云端建站',
+            '设备引用',
+            '百炼一键授权'
+          ],
+          'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
+          'body': '自定义指令与云端建站\n功能\n- 自定义指令 ：可在「设置 → 管理 → 自定义指令」中设置本机通用指令，也可为各工作区单独设置指令。\n- 云端建站 ：新建云端任务时，输入 /sites 即可选择模板和风格。建站后可在预览中标注并继续修改。\n- 设备引用 ：在本机任务中输入 @ ，即可选择并引用已连接的设备。\n- 百炼一键授权 ：通过 BYOK 添加百炼 Token Plan 模型时，可直接在浏览器中授权，无需手动填写 API Key。\n- Qoder Bot ：指定企业的用户可申请企业可信云电脑，并通过企业内网连接云电脑桌面。\n- 企业代理认证 ：手动配置代理时可单独填写账号和密码。使用 PAC 时，可为不同代理分别设置凭据。\n优化\n- Qoder 使用助手 ：提供本机已有文件夹的完整路径，即可让助手将其添加为工作区。\n- 任务管理 ：可让智能体重命名任务，或向其他任务发送消息并指定插话或排队。\n- 追问建议 ：Qoder 会根据当前任务可用的技能和插件推荐下一步操作，按 Tab 即可采纳建议并填入输入框。\n- 侧边任务 ：可将侧边任务标签拖入输入框进行引用，也可将选中的文字添加到主对话草稿。\n- 手机远控 ：发送消息时可沿用电脑端的插话或排队设置。支持折叠多张自动化卡片，重新打开对话后可继续回答智能体的提问。\n修复\n- 修复切换自定义模型失败时提示不明确的问题。切换失败后仍保留原模型。\n- 修复部分模型生成图片时请求失败的问题。\n- 修复使用部分模型时无法自动生成 Git 提交说明的问题。\n- 修复讨论中连续 @ 多个成员时，部分成员未被正确提及的问题。\n- 修复部分 JPEG 图片无法发送，以及对话中的图片无法预览的问题。\n- 修复云端任务上传大文件时过早超时，以及生成的文件无法再次发送的问题。\n2026年12月11日'
+        },
         {
           'version': '0.6.9',
           'title': '日常优化',
@@ -221,22 +237,6 @@ window.CHANGELOG = {
           ],
           'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
           'body': '日常优化\n优化\n- 团队自定义模型 ：已添加的模型会自动更新名称和可选上下文长度，无需手动确认。\n- 添加模型 ：团队模型列表加载失败时，可在当前窗口重试。已有配置会保留，也可继续手动添加个人模型。\n修复\n- 修复首页输入框的 @ 菜单在后台刷新时闪烁或跳回「最近使用」的问题。\n- 修复添加自定义模型时，「云端连接」标签未按界面语言显示的问题。\n2026年12月10日'
-        },
-        {
-          'version': '0.6.8',
-          'title': 'PDF 编辑器',
-          'date': '2026-12-10',
-          'dateRaw': '2026年12月10日',
-          'tags': [
-            'PDF 编辑器',
-            '功能',
-            '提示词优化',
-            '项目与 Issue 引用',
-            '受管 SSH',
-            '优化'
-          ],
-          'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
-          'body': 'PDF 编辑器\n功能\n- PDF 编辑器 ：可在本机编辑 PDF 文字、添加批注、填写表单或签名，也可让智能体生成 PDF 草稿。\n- 提示词优化 ：在设置中开启后，可用当前模型润色草稿。发送前可继续编辑，也可撤销润色。\n- 项目与 Issue 引用 ：在对话中输入 @ ，可搜索并引用有权访问的项目或 Issue。点击引用即可打开。\n- 受管 SSH ：现支持运行 Alpine Linux 等 musl 发行版的 x64 和 ARM64 主机。\n优化\n- Qoder Bot ：可在一条追问中引用多段原文，发送前可逐段预览或移除。\n- SSH 安装与更新 ：自动复用已校验的组件，只传输缺少的文件。安装进度可见，新版本通过连接检查后才会启用。\n- 工作区搜索 ：可在全局搜索中按名称查找本机工作区，并直接在该工作区新建任务。\n- 知识库 ：可固定常用知识库，方便下次打开。固定列表按账号保存。\n修复\n- 修复本机已安装技能较多时，无法从市场安装新技能的问题。\n- 修复 Excel 文件连续保存后仍显示「未保存」的问题。\n- 修复在 Windows 上无法保存部分远端 PPT 草稿的问题。\n- 修复鸿蒙设备启动后才联网时，无法连接其他设备的问题。\n2026年12月8日'
         }
       ]
     },
@@ -248,7 +248,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entryCount': 200,
       'entries': [
         {
@@ -328,7 +328,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entryCount': 20,
       'entries': [
         {
@@ -365,7 +365,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entryCount': 101,
       'entries': [
         {

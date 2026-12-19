@@ -8,7 +8,7 @@
 // 同目录 changelog-monthly.js 由本模块派生:按月份汇总各工具的新增功能(单工具跨版本去重、同月跨工具合并)
 window.CHANGELOG = {
   'updated': '2026-12-19',
-  'refreshedAt': '2026-12-19 09:29',
+  'refreshedAt': '2026-12-19 16:16',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -20,7 +20,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entries': [
         {
           'version': '0.179.0',
@@ -1698,7 +1698,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entries': [
         {
           'version': '2.1.353',
@@ -4304,7 +4304,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entries': [
         {
           'version': '2.6.4',
@@ -9940,7 +9940,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entries': [
         {
           'version': '2.10.1',
@@ -11287,7 +11287,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entries': [
         {
           'version': '0.3.0-rc.4',
@@ -12079,8 +12079,24 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entries': [
+        {
+          'version': '0.6.11',
+          'title': '自定义指令与云端建站',
+          'date': '2026-12-18',
+          'dateRaw': '2026年12月18日',
+          'tags': [
+            '自定义指令与云端建站',
+            '功能',
+            '自定义指令',
+            '云端建站',
+            '设备引用',
+            '百炼一键授权'
+          ],
+          'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
+          'body': '自定义指令与云端建站\n功能\n- 自定义指令 ：可在「设置 → 管理 → 自定义指令」中设置本机通用指令，也可为各工作区单独设置指令。\n- 云端建站 ：新建云端任务时，输入 /sites 即可选择模板和风格。建站后可在预览中标注并继续修改。\n- 设备引用 ：在本机任务中输入 @ ，即可选择并引用已连接的设备。\n- 百炼一键授权 ：通过 BYOK 添加百炼 Token Plan 模型时，可直接在浏览器中授权，无需手动填写 API Key。\n- Qoder Bot ：指定企业的用户可申请企业可信云电脑，并通过企业内网连接云电脑桌面。\n- 企业代理认证 ：手动配置代理时可单独填写账号和密码。使用 PAC 时，可为不同代理分别设置凭据。\n优化\n- Qoder 使用助手 ：提供本机已有文件夹的完整路径，即可让助手将其添加为工作区。\n- 任务管理 ：可让智能体重命名任务，或向其他任务发送消息并指定插话或排队。\n- 追问建议 ：Qoder 会根据当前任务可用的技能和插件推荐下一步操作，按 Tab 即可采纳建议并填入输入框。\n- 侧边任务 ：可将侧边任务标签拖入输入框进行引用，也可将选中的文字添加到主对话草稿。\n- 手机远控 ：发送消息时可沿用电脑端的插话或排队设置。支持折叠多张自动化卡片，重新打开对话后可继续回答智能体的提问。\n修复\n- 修复切换自定义模型失败时提示不明确的问题。切换失败后仍保留原模型。\n- 修复部分模型生成图片时请求失败的问题。\n- 修复使用部分模型时无法自动生成 Git 提交说明的问题。\n- 修复讨论中连续 @ 多个成员时，部分成员未被正确提及的问题。\n- 修复部分 JPEG 图片无法发送，以及对话中的图片无法预览的问题。\n- 修复云端任务上传大文件时过早超时，以及生成的文件无法再次发送的问题。\n2026年12月11日'
+        },
         {
           'version': '0.6.9',
           'title': '日常优化',
@@ -12674,7 +12690,7 @@ window.CHANGELOG = {
             '核心能力'
           ],
           'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
-          'body': '你好，世界！\n全新 Qoder，今天正式发布。Qoder 是一个面向所有人、以编程智能体为核心引擎的智能体平台，从想法到实现，轻松搞定。 自 2025 年 8 月 Qoder IDE 首发以来，Qoder 全球用户已超 600 万，服务超 10 万家企业。过去一年，我们看到越来越清晰的趋势： Coding 正在成为数字世界的通用能力。用软件解决问题的人，不再只是开发者，已经扩展到每一个想把想法变成现实的人。与此同时，人与智能体协作的方式也在改变：工作的对象从代码工程变为智能体任务，工作的姿势从亲手生产变为委派与验收。 人们需要的，是一个常驻自己机器、以任务为中心，并且可观察、可干预的操作界面。全新 Qoder，就是我们给出的答案。 核心能力\n- SOTA 模型与多模型策略 ：内置全球顶尖模型，不绑定单一模型。你可以按任务自主选择，也可以交给 Auto 智能调度引擎，在效果、速度和成本之间自动匹配更合适的模型。\n- Harness，把“想得到”变成“做得到” ：Qoder 的 Harness 支持规划、执行、验证与纠错的持续循环。面对长任务和复杂任务，它能记住上下文、根据真实结果调整策略，必要时重试或回滚，并通过分级权限与工具白名单守住安全边界。\n- 在真实任务环境里，把事情做完 ：智能体的工作环境不局限于对话框和代码工程。通过 Browser Use 和 Computer Use 能力，Qoder 可以像你一样操作网页与桌面应用，让智能体在真实环境里把事情做完。\n- 生态扩展与连接器，把智能体的触角伸远 ：原生集成 30+ 插件、20,000+ 技能与 20+ 连接器，把工作台接进你真实的工作环境：代码托管、文档与数据源、协作沟通工具，以及数据库、内部 API、工单与监控这些真正跑着业务的系统，端到端把事情办成。\n- 主动式，从“你驱动它”到“它提醒你” ：没人处理的报错、缺少测试的改动、前后不一致的逻辑，Qoder 会主动带到你面前，由你决定做不做。你依然是做决定的人，但不必再是想起一切的人。\n这只是开始。 我们的方向很清楚：让人必须介入的次数越来越少，同时让结果越来越可信。当 Coding 成为数字世界的通用能力，拥有一个 Coding Agent，就等于拥有把想法变成现实的能力。 我们希望这个能力，属于每一个人。\nQoder CN 更新日志 home page\n简体中文\nQoder CN\n- 更新日志\nself.__next_f.push([1,\'6e:[\\\'$\\\',\\\'$L1c\\\',null,{\\\'id\\\':\\\'2026年08月27日-2\\\',\\\'label\\\':\\\'2026年08月27日\\\',\\\'description\\\':\\\'Qoder 0.1.0\\\',\\\'tags\\\':\\\'$undefined\\\',\\\'isVisible\\\':true,\\\'children\\\':[[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'hello-world\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h3\\\',null,{\\\'children\\\':\\\'你好，世界！\\\'}],[\\\'$\\\',\\\'span\\\',null,{\\\'data-as\\\':\\\'p\\\',\\\'children\\\':\\\'全新 Qoder，今天正式发布。Qoder 是一个面向所有人、以编程智能体为核心引擎的智能体平台，从想法到实现，轻松搞定。\\\'}],[\\\'$\\\',\\\'span\\\',null,{\\\'data-as\\\':\\\'p\\\',\\\'children\\\':\\\'自 2025 年 8 月 Qoder IDE 首发以来，Qoder 全球用户已超 600 万，服务超 10 万家企业。过去一年，我们看到越来越清晰的趋势：\\\'}],[\\\'$\\\',\\\'span\\\',null,{\\\'data-as\\\':\\\'p\\\',\\\'children\\\':\\\'Coding 正在成为数字世界的通用能力。用软件解决问题的人，不再只是开发者，已经扩展到每一个想把想法变成现实的人。与此同时，人与智能体协作的方式也在改变：工作的对象从代码工程变为智能体任务，工作的姿势从亲手生产变为委派与验收。\\\'}],[\\\'$\\\',\\\'span\\\',null,'
+          'body': '你好，世界！\n全新 Qoder，今天正式发布。Qoder 是一个面向所有人、以编程智能体为核心引擎的智能体平台，从想法到实现，轻松搞定。 自 2025 年 8 月 Qoder IDE 首发以来，Qoder 全球用户已超 600 万，服务超 10 万家企业。过去一年，我们看到越来越清晰的趋势： Coding 正在成为数字世界的通用能力。用软件解决问题的人，不再只是开发者，已经扩展到每一个想把想法变成现实的人。与此同时，人与智能体协作的方式也在改变：工作的对象从代码工程变为智能体任务，工作的姿势从亲手生产变为委派与验收。 人们需要的，是一个常驻自己机器、以任务为中心，并且可观察、可干预的操作界面。全新 Qoder，就是我们给出的答案。 核心能力\n- SOTA 模型与多模型策略 ：内置全球顶尖模型，不绑定单一模型。你可以按任务自主选择，也可以交给 Auto 智能调度引擎，在效果、速度和成本之间自动匹配更合适的模型。\n- Harness，把“想得到”变成“做得到” ：Qoder 的 Harness 支持规划、执行、验证与纠错的持续循环。面对长任务和复杂任务，它能记住上下文、根据真实结果调整策略，必要时重试或回滚，并通过分级权限与工具白名单守住安全边界。\n- 在真实任务环境里，把事情做完 ：智能体的工作环境不局限于对话框和代码工程。通过 Browser Use 和 Computer Use 能力，Qoder 可以像你一样操作网页与桌面应用，让智能体在真实环境里把事情做完。\n- 生态扩展与连接器，把智能体的触角伸远 ：原生集成 30+ 插件、20,000+ 技能与 20+ 连接器，把工作台接进你真实的工作环境：代码托管、文档与数据源、协作沟通工具，以及数据库、内部 API、工单与监控这些真正跑着业务的系统，端到端把事情办成。\n- 主动式，从“你驱动它”到“它提醒你” ：没人处理的报错、缺少测试的改动、前后不一致的逻辑，Qoder 会主动带到你面前，由你决定做不做。你依然是做决定的人，但不必再是想起一切的人。\n这只是开始。 我们的方向很清楚：让人必须介入的次数越来越少，同时让结果越来越可信。当 Coding 成为数字世界的通用能力，拥有一个 Coding Agent，就等于拥有把想法变成现实的能力。 我们希望这个能力，属于每一个人。\nQoder CN 更新日志 home page\n简体中文\nQoder CN\n- 更新日志\nself.__next_f.push([1,\'6f:[\\\'$\\\',\\\'$L1c\\\',null,{\\\'id\\\':\\\'2026年08月28日\\\',\\\'label\\\':\\\'2026年08月28日\\\',\\\'description\\\':\\\'Qoder 0.1.2\\\',\\\'tags\\\':\\\'$undefined\\\',\\\'isVisible\\\':true,\\\'children\\\':[[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'enterprise-controls-and-reliability-improvements\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h3\\\',null,{\\\'children\\\':\\\'企业管控与稳定性优化\\\'}],[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'features-7\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h4\\\',null,{\\\'children\\\':\\\'功能\\\'}],[\\\'$\\\',\\\'ul\\\',null,{\\\'children\\\':[\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'支持企业扩展与 MCP 策略管控。\\\'}],\\\'\\\\n\\\']}],[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'improvements-13\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h4\\\',null,{\\\'children\\\':\\\'优化\\\'}],[\\\'$\\\',\\\'ul\\\',null,{\\\'children\\\':[\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'提升新会话首次发送与应用启动速度。\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'优化首次启动数据导入，支持并行处理，单项异常不再阻断整批导入。\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'扩展安装失败时提供更明确的原因和处理建议。\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'优化知识中心登录态同步。\\\'}],\\\'\\\\n\\\']}],[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'fixes-9\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h4\\\',null,{\\\'children\\\':\\\'修复\\\'}],[\\\'$\\\',\\\'ul\\\',null,{\\\'children\\\':[\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'修复输入历史覆盖当前内容、浏览历史后草稿丢失的问题。\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'修复调整分栏后消息重叠、回复产物关联到错误会话的问题。\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'修复大量会话下侧栏排序和置顶失败的问题。\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',nul'
         }
       ]
     },
@@ -12686,7 +12702,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entries': [
         {
           'version': '3.4.21',
@@ -15094,7 +15110,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entries': [
         {
           'version': '4.2.1',
@@ -15345,7 +15361,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-19 09:29',
+      'lastOkAt': '2026-12-19 16:16',
       'entries': [
         {
           'version': '5.13.2',

@@ -128,6 +128,14 @@ window.DATALEARNER = {
       'license': '闭源'
     },
     {
+      'name': 'Muse Glimmer 1.5',
+      'score': 74.1,
+      'mode': '极高强度思考（工具）',
+      'date': '2026-12-18',
+      'params': '300亿',
+      'license': '免费商用'
+    },
+    {
       'name': 'Gemini 3.8 Flash',
       'score': 73.8,
       'mode': '思考模式 High（工具）',
@@ -654,6 +662,14 @@ window.DATALEARNER = {
       'date': '2026-07-24',
       'params': '未知',
       'license': '闭源'
+    },
+    {
+      'name': 'INTELLECT-4',
+      'score': 58,
+      'mode': '最高（工具）',
+      'date': '2026-12-18',
+      'params': '2840亿',
+      'license': '免费商用'
     },
     {
       'name': 'Qwen3.8-Max',

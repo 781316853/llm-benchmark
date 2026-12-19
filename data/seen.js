@@ -435,6 +435,11 @@ window.SEEN = {
     'deepswe|Fugu Max v2': '2026-12-17',
     'datalearner|Fugu Max v2': '2026-12-17',
     'tbench|DeepSeek V4.1 Flash 1214': '2026-12-17',
-    'tbench|Fugu Max v2': '2026-12-17'
+    'tbench|Fugu Max v2': '2026-12-17',
+    'deepswe|Muse Glimmer 1.5': '2026-12-19',
+    'deepswe|INTELLECT-4': '2026-12-19',
+    'datalearner|Muse Glimmer 1.5': '2026-12-19',
+    'datalearner|INTELLECT-4': '2026-12-19',
+    'llm|Mistral 5 Flash (max)': '2026-12-19'
   }
 };

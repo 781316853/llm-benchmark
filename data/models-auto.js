@@ -4,8 +4,8 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-19',
   'stats': {
-    'total': 382,
-    'knownVendor': 353,
+    'total': 384,
+    'knownVendor': 355,
     'otherVendor': 29,
     'skippedManual': 2600,
     'skippedNonModel': 5
@@ -1243,6 +1243,7 @@ window.MODEL_MAP_AUTO = {
       'color': '#6BA5F7',
       'aliases': [
         'Gemini Helium',
+        'Gemini Helium (xHigh)',
         'gemini-helium'
       ],
       'auto': true
@@ -1589,6 +1590,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Hydra 1 Flash'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'INTELLECT-4',
+      'vendor': 'Prime Intellect',
+      'color': '#9298A1',
+      'aliases': [
+        'INTELLECT-4'
       ],
       'auto': true
     },
@@ -2340,7 +2350,9 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'Mistral',
       'color': '#FF8A66',
       'aliases': [
-        'Mistral 5 Flash'
+        'Mistral 5 Flash',
+        'Mistral 5 Flash (max)',
+        'mistral-5-flash'
       ],
       'auto': true
     },
@@ -2350,6 +2362,7 @@ window.MODEL_MAP_AUTO = {
       'color': '#FF8A66',
       'aliases': [
         'Mistral 5 Nano',
+        'Mistral 5 Nano (max)',
         'mistral-5-nano'
       ],
       'auto': true
@@ -2528,6 +2541,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#6791F2',
       'aliases': [
         'Muse Ember 1.0 (Max)'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Muse Glimmer 1.5',
+      'vendor': 'Meta',
+      'color': '#6791F2',
+      'aliases': [
+        'Muse Glimmer 1.5'
       ],
       'auto': true
     },
