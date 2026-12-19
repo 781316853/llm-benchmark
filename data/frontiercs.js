@@ -1,4 +1,4 @@
-// 数据源:FrontierCS 2(frontier-cs.org,源站更新 December 18, 2026)
+// 数据源:FrontierCS 2(frontier-cs.org,源站更新 December 19, 2026)
 // 来源:https://frontier-cs.org/assets/js/fcs2-data.js
 // 口径:论文关键贡献从原仓库删除,agent 写回;提交版在隐藏 workload 上全指标超过人类参考才算 pass(单任务 5h)。
 // 字段:fci=FCI(Kimi K2.7=5 定标,每 10 分胜算 ×e);fciLow/fciHigh=90% 区间;passRate=通过率(%)
@@ -7,19 +7,19 @@ window.FRONTIERCS = {
   'source': 'FrontierCS 2',
   'url': 'https://frontier-cs.org/assets/js/fcs2-data.js',
   'officialUrl': 'https://frontier-cs.org/',
-  'updated': 'December 18, 2026',
-  'refreshedAt': '2026-12-19 22:26',
+  'updated': 'December 19, 2026',
+  'refreshedAt': '2026-12-20 02:40',
   'stats': {
-    'models': 29
+    'models': 30
   },
   'desc': 'FrontierCS 2(frontier-cs.org):把每篇论文的关键贡献从其官方代码库中删除,让 agent 重新实现;只有最终提交在隐藏 workload 上、每一项指标都不低于人类参考时才算通过(单任务墙钟预算 5 小时)。主指标 FCI 以 Kimi K2.7 定标为 5 分、每高 10 分胜算约 ×e,并给出 90% 区间;pass rate 为通过率。',
   'models': [
     {
       'key': 'astra63',
       'model': 'GPT-6.3 Astra',
-      'fci': 66.9,
-      'fciLow': 58.2,
-      'fciHigh': 77.4,
+      'fci': 67.8,
+      'fciLow': 58.8,
+      'fciHigh': 78.7,
       'tasks': 48,
       'passRate': 70.8,
       'passCount': 34,
@@ -32,9 +32,9 @@ window.FRONTIERCS = {
     {
       'key': 'astra62',
       'model': 'GPT-6.2 Astra',
-      'fci': 63.5,
-      'fciLow': 54,
-      'fciHigh': 75.6,
+      'fci': 64.2,
+      'fciLow': 54.2,
+      'fciHigh': 76.8,
       'tasks': 48,
       'passRate': 66.7,
       'passCount': 32,
@@ -45,11 +45,26 @@ window.FRONTIERCS = {
       'rank': 2
     },
     {
+      'key': 'fable52',
+      'model': 'Claude Fable 5.2',
+      'fci': 60.9,
+      'fciLow': 49.6,
+      'fciHigh': 74.1,
+      'tasks': 48,
+      'passRate': 66.7,
+      'passCount': 32,
+      'passTotal': 48,
+      'harness': 'Claude Code',
+      'lab': 'Anthropic',
+      'src': 'official',
+      'rank': 3
+    },
+    {
       'key': 'neon-agy',
       'model': 'Gemini 4 Neon',
-      'fci': 58.3,
-      'fciLow': 49.7,
-      'fciHigh': 69.3,
+      'fci': 59,
+      'fciLow': 50.2,
+      'fciHigh': 70.2,
       'tasks': 48,
       'passRate': 56.2,
       'passCount': 27,
@@ -57,14 +72,14 @@ window.FRONTIERCS = {
       'harness': 'Antigravity',
       'lab': 'Google',
       'src': 'official',
-      'rank': 3
+      'rank': 4
     },
     {
       'key': 'opus',
       'model': 'Claude Opus 5.5',
-      'fci': 55.1,
-      'fciLow': 45.5,
-      'fciHigh': 65.9,
+      'fci': 55.8,
+      'fciLow': 45.9,
+      'fciHigh': 66.9,
       'tasks': 48,
       'passRate': 58.3,
       'passCount': 28,
@@ -72,14 +87,14 @@ window.FRONTIERCS = {
       'harness': 'Claude Code',
       'lab': 'Anthropic',
       'src': 'official',
-      'rank': 4
+      'rank': 5
     },
     {
       'key': 'carbon',
       'model': 'Gemini 4 Carbon',
-      'fci': 55.1,
-      'fciLow': 43.6,
-      'fciHigh': 68.2,
+      'fci': 55.7,
+      'fciLow': 43.8,
+      'fciHigh': 69.2,
       'tasks': 48,
       'passRate': 54.2,
       'passCount': 26,
@@ -87,14 +102,14 @@ window.FRONTIERCS = {
       'harness': 'Antigravity',
       'lab': 'Google',
       'src': 'official',
-      'rank': 5
+      'rank': 6
     },
     {
       'key': 'sol62',
       'model': 'GPT-6.2 Sol',
-      'fci': 54.5,
-      'fciLow': 44.2,
-      'fciHigh': 67.4,
+      'fci': 55.2,
+      'fciLow': 44.5,
+      'fciHigh': 68.4,
       'tasks': 48,
       'passRate': 54.2,
       'passCount': 26,
@@ -102,14 +117,14 @@ window.FRONTIERCS = {
       'harness': 'Codex CLI',
       'lab': 'OpenAI',
       'src': 'official',
-      'rank': 6
+      'rank': 7
     },
     {
       'key': 'sonnet55',
       'model': 'Claude Sonnet 5.5',
-      'fci': 54.1,
-      'fciLow': 42.2,
-      'fciHigh': 69.1,
+      'fci': 54.6,
+      'fciLow': 42.5,
+      'fciHigh': 70.3,
       'tasks': 48,
       'passRate': 50,
       'passCount': 24,
@@ -117,14 +132,14 @@ window.FRONTIERCS = {
       'harness': 'Claude Code',
       'lab': 'Anthropic',
       'src': 'official',
-      'rank': 7
+      'rank': 8
     },
     {
       'key': 'astra',
       'model': 'GPT-6 Astra',
-      'fci': 52.1,
-      'fciLow': 43.3,
-      'fciHigh': 63.8,
+      'fci': 52.7,
+      'fciLow': 43.6,
+      'fciHigh': 64.8,
       'tasks': 48,
       'passRate': 45.8,
       'passCount': 22,
@@ -132,14 +147,14 @@ window.FRONTIERCS = {
       'harness': 'Codex CLI',
       'lab': 'OpenAI',
       'src': 'official',
-      'rank': 8
+      'rank': 9
     },
     {
       'key': 'gemini-agy',
       'model': 'Gemini 4 Argon',
-      'fci': 51.4,
+      'fci': 51.7,
       'fciLow': 42,
-      'fciHigh': 62.8,
+      'fciHigh': 63.4,
       'tasks': 48,
       'passRate': 54.2,
       'passCount': 26,
@@ -147,14 +162,14 @@ window.FRONTIERCS = {
       'harness': 'Antigravity',
       'lab': 'Google',
       'src': 'official',
-      'rank': 9
+      'rank': 10
     },
     {
       'key': 'ds1214',
       'model': 'DeepSeek V4.1 Flash 1214',
-      'fci': 48.3,
-      'fciLow': 38.9,
-      'fciHigh': 60,
+      'fci': 49,
+      'fciLow': 39.2,
+      'fciHigh': 61,
       'tasks': 48,
       'passRate': 45.8,
       'passCount': 22,
@@ -162,29 +177,14 @@ window.FRONTIERCS = {
       'harness': 'DeepSeek Harness',
       'lab': 'DeepSeek',
       'src': 'official',
-      'rank': 10
-    },
-    {
-      'key': 'hydrogen',
-      'model': 'Gemini 4 Hydrogen',
-      'fci': 47.9,
-      'fciLow': 38.9,
-      'fciHigh': 59.5,
-      'tasks': 48,
-      'passRate': 37.5,
-      'passCount': 18,
-      'passTotal': 48,
-      'harness': 'Antigravity',
-      'lab': 'Google',
-      'src': 'official',
       'rank': 11
     },
     {
       'key': 'happy-llama',
       'model': 'MiniMax M4',
-      'fci': 47.8,
-      'fciLow': 37.3,
-      'fciHigh': 61.1,
+      'fci': 48.5,
+      'fciLow': 37.9,
+      'fciHigh': 62.2,
       'tasks': 48,
       'passRate': 50,
       'passCount': 24,
@@ -195,11 +195,26 @@ window.FRONTIERCS = {
       'rank': 12
     },
     {
+      'key': 'hydrogen',
+      'model': 'Gemini 4 Hydrogen',
+      'fci': 48.4,
+      'fciLow': 39.2,
+      'fciHigh': 60.4,
+      'tasks': 48,
+      'passRate': 37.5,
+      'passCount': 18,
+      'passTotal': 48,
+      'harness': 'Antigravity',
+      'lab': 'Google',
+      'src': 'official',
+      'rank': 13
+    },
+    {
       'key': 'terra',
       'model': 'GPT-6.1 Terra',
-      'fci': 45.9,
-      'fciLow': 36.7,
-      'fciHigh': 58.4,
+      'fci': 46.5,
+      'fciLow': 37,
+      'fciHigh': 59.5,
       'tasks': 48,
       'passRate': 39.6,
       'passCount': 19,
@@ -207,14 +222,14 @@ window.FRONTIERCS = {
       'harness': 'Codex CLI',
       'lab': 'OpenAI',
       'src': 'official',
-      'rank': 13
+      'rank': 14
     },
     {
       'key': 'sol',
       'model': 'GPT-6.1 Sol',
-      'fci': 45,
-      'fciLow': 35.6,
-      'fciHigh': 55.5,
+      'fci': 45.5,
+      'fciLow': 35.9,
+      'fciHigh': 56.4,
       'tasks': 48,
       'passRate': 37.5,
       'passCount': 18,
@@ -222,14 +237,14 @@ window.FRONTIERCS = {
       'harness': 'Codex CLI',
       'lab': 'OpenAI',
       'src': 'official',
-      'rank': 14
+      'rank': 15
     },
     {
       'key': 'qwen4-max',
       'model': 'Qwen4-max',
-      'fci': 44.7,
-      'fciLow': 35,
-      'fciHigh': 56.1,
+      'fci': 45.3,
+      'fciLow': 35.5,
+      'fciHigh': 56.9,
       'tasks': 48,
       'passRate': 45.8,
       'passCount': 22,
@@ -237,14 +252,14 @@ window.FRONTIERCS = {
       'harness': 'Claude Code',
       'lab': 'Qwen',
       'src': 'official',
-      'rank': 15
+      'rank': 16
     },
     {
       'key': 'fable',
       'model': 'Claude Fable 5.1',
-      'fci': 41.1,
-      'fciLow': 30.1,
-      'fciHigh': 54.7,
+      'fci': 41.6,
+      'fciLow': 30.3,
+      'fciHigh': 55.3,
       'tasks': 48,
       'passRate': 35.4,
       'passCount': 17,
@@ -252,14 +267,14 @@ window.FRONTIERCS = {
       'harness': 'Claude Code',
       'lab': 'Anthropic',
       'src': 'official',
-      'rank': 16
+      'rank': 17
     },
     {
       'key': 'glm',
       'model': 'GLM 5.3',
-      'fci': 35.1,
+      'fci': 35.5,
       'fciLow': 25.9,
-      'fciHigh': 45,
+      'fciHigh': 45.6,
       'tasks': 48,
       'passRate': 22.9,
       'passCount': 11,
@@ -267,14 +282,14 @@ window.FRONTIERCS = {
       'harness': 'ZCode',
       'lab': 'Z.ai',
       'src': 'official',
-      'rank': 17
+      'rank': 18
     },
     {
       'key': 'wonder',
       'model': 'Muse Wonder 1.0',
-      'fci': 34.6,
-      'fciLow': 26.6,
-      'fciHigh': 45.6,
+      'fci': 35,
+      'fciLow': 26.8,
+      'fciHigh': 46.3,
       'tasks': 48,
       'passRate': 22.9,
       'passCount': 11,
@@ -282,14 +297,14 @@ window.FRONTIERCS = {
       'harness': 'Muse Code',
       'lab': 'Meta',
       'src': 'official',
-      'rank': 18
+      'rank': 19
     },
     {
       'key': 'step5',
       'model': 'Step 5',
-      'fci': 33.9,
-      'fciLow': 25,
-      'fciHigh': 46.3,
+      'fci': 34.3,
+      'fciLow': 25.3,
+      'fciHigh': 46.9,
       'tasks': 48,
       'passRate': 25,
       'passCount': 12,
@@ -297,14 +312,14 @@ window.FRONTIERCS = {
       'harness': 'Codex CLI',
       'lab': 'StepFun',
       'src': 'official',
-      'rank': 19
+      'rank': 20
     },
     {
       'key': 'k31',
       'model': 'Kimi K3.1 Pro',
-      'fci': 32.9,
-      'fciLow': 23.5,
-      'fciHigh': 44.2,
+      'fci': 33.4,
+      'fciLow': 23.9,
+      'fciHigh': 45.1,
       'tasks': 48,
       'passRate': 20.8,
       'passCount': 10,
@@ -312,14 +327,14 @@ window.FRONTIERCS = {
       'harness': 'Kimi Code',
       'lab': 'Kimi',
       'src': 'official',
-      'rank': 20
+      'rank': 21
     },
     {
       'key': 'ds',
       'model': 'DeepSeek V4.1 Flash',
-      'fci': 28.6,
-      'fciLow': 18.2,
-      'fciHigh': 40.8,
+      'fci': 29,
+      'fciLow': 18.6,
+      'fciHigh': 41.4,
       'tasks': 48,
       'passRate': 12.5,
       'passCount': 6,
@@ -327,14 +342,14 @@ window.FRONTIERCS = {
       'harness': 'DeepSeek Harness',
       'lab': 'DeepSeek',
       'src': 'official',
-      'rank': 21
+      'rank': 22
     },
     {
       'key': 'k3',
       'model': 'Kimi K3',
-      'fci': 27.9,
-      'fciLow': 18.4,
-      'fciHigh': 39.8,
+      'fci': 28.1,
+      'fciLow': 18.3,
+      'fciHigh': 40.4,
       'tasks': 48,
       'passRate': 20.8,
       'passCount': 10,
@@ -342,14 +357,14 @@ window.FRONTIERCS = {
       'harness': 'Kimi Code',
       'lab': 'Kimi',
       'src': 'official',
-      'rank': 22
+      'rank': 23
     },
     {
       'key': 'ds1017',
       'model': 'DeepSeek V4.1 Flash 1017',
-      'fci': 26.6,
-      'fciLow': 16.5,
-      'fciHigh': 37.7,
+      'fci': 27,
+      'fciLow': 16.7,
+      'fciHigh': 38.8,
       'tasks': 48,
       'passRate': 14.6,
       'passCount': 7,
@@ -357,14 +372,14 @@ window.FRONTIERCS = {
       'harness': 'DeepSeek Harness',
       'lab': 'DeepSeek',
       'src': 'official',
-      'rank': 23
+      'rank': 24
     },
     {
       'key': 'glmf',
       'model': 'GLM 5.3 Flash',
-      'fci': 26.1,
-      'fciLow': 17.8,
-      'fciHigh': 37.1,
+      'fci': 26.4,
+      'fciLow': 18,
+      'fciHigh': 37.7,
       'tasks': 48,
       'passRate': 12.5,
       'passCount': 6,
@@ -372,14 +387,14 @@ window.FRONTIERCS = {
       'harness': 'ZCode',
       'lab': 'Z.ai',
       'src': 'official',
-      'rank': 24
+      'rank': 25
     },
     {
       'key': 'qwen',
       'model': 'Qwen 3.8 Max',
       'fci': 24.5,
       'fciLow': 16.1,
-      'fciHigh': 33.7,
+      'fciHigh': 34.1,
       'tasks': 48,
       'passRate': 10.4,
       'passCount': 5,
@@ -387,14 +402,14 @@ window.FRONTIERCS = {
       'harness': 'Qwen Code',
       'lab': 'Qwen',
       'src': 'official',
-      'rank': 25
+      'rank': 26
     },
     {
       'key': 'muse',
       'model': 'Muse Spark 1.3',
-      'fci': 22.5,
-      'fciLow': 14.8,
-      'fciHigh': 33.2,
+      'fci': 23,
+      'fciLow': 14.9,
+      'fciHigh': 34,
       'tasks': 48,
       'passRate': 12.5,
       'passCount': 6,
@@ -402,14 +417,14 @@ window.FRONTIERCS = {
       'harness': 'Muse Code',
       'lab': 'Meta',
       'src': 'official',
-      'rank': 26
+      'rank': 27
     },
     {
       'key': 'inkling',
       'model': 'Inkling 2 Small',
-      'fci': 17.3,
-      'fciLow': 9.3,
-      'fciHigh': 25.8,
+      'fci': 17.6,
+      'fciLow': 9.2,
+      'fciHigh': 26.5,
       'tasks': 48,
       'passRate': 8.3,
       'passCount': 4,
@@ -417,14 +432,14 @@ window.FRONTIERCS = {
       'harness': 'Pi',
       'lab': 'Thinking Machines',
       'src': 'official',
-      'rank': 27
+      'rank': 28
     },
     {
       'key': 'step',
       'model': 'Step 5 Preview',
-      'fci': 12.5,
-      'fciLow': -0.1,
-      'fciHigh': 26,
+      'fci': 12.7,
+      'fciLow': -0.3,
+      'fciHigh': 26.8,
       'tasks': 48,
       'passRate': 10.4,
       'passCount': 5,
@@ -432,14 +447,14 @@ window.FRONTIERCS = {
       'harness': 'Step Code',
       'lab': 'StepFun',
       'src': 'official',
-      'rank': 28
+      'rank': 29
     },
     {
       'key': 'minimax',
       'model': 'MiniMax-M3.1-Flash',
-      'fci': 3.5,
-      'fciLow': -9,
-      'fciHigh': 16.5,
+      'fci': 3.6,
+      'fciLow': -9.3,
+      'fciHigh': 17,
       'tasks': 48,
       'passRate': 8.3,
       'passCount': 4,
@@ -447,7 +462,7 @@ window.FRONTIERCS = {
       'harness': 'Claude Code',
       'lab': 'MiniMax',
       'src': 'official',
-      'rank': 29
+      'rank': 30
     }
   ]
 };
