@@ -5,8 +5,8 @@
 // 用途:总览页「厂商新模型发布倒计时」;天数由前端按本机日期计算。
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
-  'updated': '2026-12-18',
-  'refreshedAt': '2026-12-19 04:41',
+  'updated': '2026-12-19',
+  'refreshedAt': '2026-12-19 09:29',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,7 +18,7 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 25,
-    'datedEntries': 478,
+    'datedEntries': 479,
     'latestDate': '2026-12-18'
   },
   'vendors': [
@@ -26,6 +26,12 @@ window.RELEASES = {
       'vendor': 'Google',
       'date': '2026-12-18',
       'model': 'Gemini Helium',
+      'src': 'ModelDial'
+    },
+    {
+      'vendor': 'Mistral',
+      'date': '2026-12-17',
+      'model': 'Mistral 5 Nano',
       'src': 'ModelDial'
     },
     {
@@ -135,12 +141,6 @@ window.RELEASES = {
       'date': '2026-10-15',
       'model': 'Nemotron 3.5 Super VL',
       'src': 'Terminal-Bench'
-    },
-    {
-      'vendor': 'Mistral',
-      'date': '2026-10-06',
-      'model': 'Mistral Large 4',
-      'src': 'datalearner'
     },
     {
       'vendor': 'Reflection AI',

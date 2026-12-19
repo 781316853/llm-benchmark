@@ -2,10 +2,10 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-18',
+  'updated': '2026-12-19',
   'stats': {
-    'total': 380,
-    'knownVendor': 351,
+    'total': 382,
+    'knownVendor': 353,
     'otherVendor': 29,
     'skippedManual': 2600,
     'skippedNonModel': 5
@@ -2332,6 +2332,25 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Ministral 3 8B (2512)',
         'ministral-8b-2512'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Mistral 5 Flash',
+      'vendor': 'Mistral',
+      'color': '#FF8A66',
+      'aliases': [
+        'Mistral 5 Flash'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Mistral 5 Nano',
+      'vendor': 'Mistral',
+      'color': '#FF8A66',
+      'aliases': [
+        'Mistral 5 Nano',
+        'mistral-5-nano'
       ],
       'auto': true
     },

@@ -2,7 +2,7 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-18',
+  'updated': '2026-12-19',
   'retentionDays': 2,
   'types': [
     '要闻',
@@ -89,30 +89,6 @@ window.NEWS = {
       'url': 'https://x.com/opencode/status/2133552919609778442',
       'source': '橘鸦AI早报',
       'type': '开发生态'
-    },
-    {
-      'date': '2026-12-17',
-      'title': 'Google 推出网络安全模型 Gemini Titanium',
-      'brief': 'Google 推出网络安全模型 Gemini Titanium ，支持漏洞发现、修复、渗透测试及恶意软件逆向分析等任务。 Google 称，早期测试的研究人员和团队在 48 小时 内借助模型发现并报告了 100 多个 零日漏洞。',
-      'url': 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-17',
-      'title': 'Google 发布 Gemini Live 1 和 Live Duplex 1',
-      'brief': 'Google 推出了实时音视频对话模型 Gemini Live 1 和 Gemini Live Duplex 1 ，后者主要针对英语优化。',
-      'url': 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-17',
-      'title': 'Google 更新 Windows 版 Gemini，支持连接本地文件夹',
-      'brief': 'Google 为 Windows 桌面端 Gemini 推出迷你聊天、窗口共享和连接本地文件夹功能。',
-      'url': 'https://x.com/GeminiApp/status/2133248076739661946',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
     }
   ]
 };

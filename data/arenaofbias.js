@@ -1,5 +1,5 @@
 // 数据源:亿模亿样 · 模型效果对比(gallery.arenaofbias.icu)前端作品社区盲评 Elo 竞技场
-// 接口:https://api.arenaofbias.icu/api/leaderboard?by=config  (源站更新于 2026-12-18)
+// 接口:https://api.arenaofbias.icu/api/leaderboard?by=config  (源站更新于 2026-12-19)
 // 字段说明:score=Elo(1000 为平均水平,越高越好);interval=±95% 不确定区间;effort=最优档推理强度;
 //          games/winRate=该档有效比较数与胜率;configs=该模型在源站的推理强度档位数;provisional=源站「暂定」(比较 <30 次)
 // 汇总口径:同一模型按推理强度分档多次测试,取最高分那一档入榜;源站「非官方」条目(社区自跑的量化/改版权重与第三方 harness)已剔除。
@@ -8,15 +8,15 @@ window.ARENAOFBIAS = {
   'source': '亿模亿样 · 模型效果对比',
   'url': 'https://api.arenaofbias.icu/api/leaderboard?by=config',
   'boardUrl': 'https://gallery.arenaofbias.icu/#/leaderboard',
-  'updated': '2026-12-18',
-  'refreshedAt': '2026-12-19 04:41',
+  'updated': '2026-12-19',
+  'refreshedAt': '2026-12-19 09:29',
   'metric': 'Elo',
   'desc': '前端作品社区盲评竞技场:同一道题匿名盲评两件作品,按 Bradley-Terry 估计偏好强度并折算到 Elo 刻度(1000 为平均水平)。同一模型按推理强度分档多次测试,取最高分那一档计入综合分(权重 12%,属「第三方实测」组)。',
   'stats': {
     'models': 107,
     'configs': 336,
-    'votes': 61370,
-    'voters': 2235,
+    'votes': 61401,
+    'voters': 2236,
     'tasks': 270
   },
   'models': [
@@ -25,9 +25,9 @@ window.ARENAOFBIAS = {
       'modelName': 'GPT-6.3 Astra',
       'vendor': 'OpenAI',
       'effort': 'Persistent',
-      'score': 1532,
+      'score': 1535,
       'interval': 61,
-      'games': 247,
+      'games': 253,
       'winRate': 0.824,
       'tasks': 58,
       'provisional': false,
@@ -81,7 +81,7 @@ window.ARENAOFBIAS = {
       'modelName': 'Claude Mythos 5.2',
       'vendor': 'Anthropic',
       'effort': 'XHigh',
-      'score': 1382,
+      'score': 1383,
       'interval': 121,
       'games': 45,
       'winRate': 0.811,
@@ -89,20 +89,6 @@ window.ARENAOFBIAS = {
       'provisional': false,
       'configs': 1,
       'rank': 5
-    },
-    {
-      'name': 'gpt-6.2-astra-official',
-      'modelName': 'GPT-6.2 Astra',
-      'vendor': 'OpenAI',
-      'effort': 'Ultra',
-      'score': 1358,
-      'interval': 51,
-      'games': 270,
-      'winRate': 0.737,
-      'tasks': 45,
-      'provisional': false,
-      'configs': 4,
-      'rank': 6
     },
     {
       'name': 'gpt-6.2-astra-gray',
@@ -116,6 +102,20 @@ window.ARENAOFBIAS = {
       'tasks': 15,
       'provisional': false,
       'configs': 3,
+      'rank': 6
+    },
+    {
+      'name': 'gpt-6.2-astra-official',
+      'modelName': 'GPT-6.2 Astra',
+      'vendor': 'OpenAI',
+      'effort': 'Ultra',
+      'score': 1357,
+      'interval': 51,
+      'games': 271,
+      'winRate': 0.734,
+      'tasks': 45,
+      'provisional': false,
+      'configs': 4,
       'rank': 7
     },
     {
@@ -133,20 +133,6 @@ window.ARENAOFBIAS = {
       'rank': 8
     },
     {
-      'name': 'deepseek-v4.1-flash-1214',
-      'modelName': 'DeepSeek V4.1 Flash 1214',
-      'vendor': 'DeepSeek',
-      'effort': 'Max',
-      'score': 1290,
-      'interval': 46,
-      'games': 305,
-      'winRate': 0.63,
-      'tasks': 83,
-      'provisional': false,
-      'configs': 2,
-      'rank': 9
-    },
-    {
       'name': 'claude-opus-5.5',
       'modelName': 'Claude Opus 5.5',
       'vendor': 'Anthropic',
@@ -158,21 +144,21 @@ window.ARENAOFBIAS = {
       'tasks': 46,
       'provisional': false,
       'configs': 7,
-      'rank': 10
+      'rank': 9
     },
     {
-      'name': 'minimax-m4',
-      'modelName': 'MiniMax M4',
-      'vendor': 'MiniMax',
-      'effort': 'Medium',
-      'score': 1284,
-      'interval': 110,
-      'games': 42,
-      'winRate': 0.595,
-      'tasks': 7,
+      'name': 'deepseek-v4.1-flash-1214',
+      'modelName': 'DeepSeek V4.1 Flash 1214',
+      'vendor': 'DeepSeek',
+      'effort': 'Max',
+      'score': 1288,
+      'interval': 45,
+      'games': 311,
+      'winRate': 0.625,
+      'tasks': 85,
       'provisional': false,
-      'configs': 5,
-      'rank': 11
+      'configs': 2,
+      'rank': 10
     },
     {
       'name': 'gpt-6.2-sol-official',
@@ -184,6 +170,20 @@ window.ARENAOFBIAS = {
       'games': 317,
       'winRate': 0.67,
       'tasks': 31,
+      'provisional': false,
+      'configs': 5,
+      'rank': 11
+    },
+    {
+      'name': 'minimax-m4',
+      'modelName': 'MiniMax M4',
+      'vendor': 'MiniMax',
+      'effort': 'Medium',
+      'score': 1280,
+      'interval': 109,
+      'games': 43,
+      'winRate': 0.593,
+      'tasks': 7,
       'provisional': false,
       'configs': 5,
       'rank': 12
@@ -207,10 +207,10 @@ window.ARENAOFBIAS = {
       'modelName': 'Gemini 4 Helium',
       'vendor': 'Google',
       'effort': 'Max',
-      'score': 1258,
-      'interval': 82,
-      'games': 82,
-      'winRate': 0.628,
+      'score': 1252,
+      'interval': 81,
+      'games': 83,
+      'winRate': 0.62,
       'tasks': 13,
       'provisional': false,
       'configs': 1,
@@ -235,10 +235,10 @@ window.ARENAOFBIAS = {
       'modelName': 'Gemini 4 Neon',
       'vendor': 'Google',
       'effort': 'XHigh',
-      'score': 1221,
+      'score': 1220,
       'interval': 29,
-      'games': 748,
-      'winRate': 0.588,
+      'games': 751,
+      'winRate': 0.586,
       'tasks': 92,
       'provisional': false,
       'configs': 4,
@@ -249,10 +249,10 @@ window.ARENAOFBIAS = {
       'modelName': 'Claude Sonnet 5.5',
       'vendor': 'Anthropic',
       'effort': 'Max',
-      'score': 1204,
+      'score': 1205,
       'interval': 34,
-      'games': 507,
-      'winRate': 0.61,
+      'games': 508,
+      'winRate': 0.611,
       'tasks': 21,
       'provisional': false,
       'configs': 5,
@@ -277,7 +277,7 @@ window.ARENAOFBIAS = {
       'modelName': 'Qwen Latest Series Invite 2609',
       'vendor': 'Alibaba',
       'effort': 'Max',
-      'score': 1169,
+      'score': 1170,
       'interval': 45,
       'games': 259,
       'winRate': 0.579,
@@ -349,8 +349,8 @@ window.ARENAOFBIAS = {
       'effort': 'XHigh',
       'score': 1126,
       'interval': 21,
-      'games': 1358,
-      'winRate': 0.554,
+      'games': 1359,
+      'winRate': 0.553,
       'tasks': 42,
       'provisional': false,
       'configs': 7,
@@ -503,7 +503,7 @@ window.ARENAOFBIAS = {
       'effort': 'Max',
       'score': 1089,
       'interval': 18,
-      'games': 2090,
+      'games': 2091,
       'winRate': 0.505,
       'tasks': 88,
       'provisional': false,
@@ -1001,6 +1001,20 @@ window.ARENAOFBIAS = {
       'rank': 70
     },
     {
+      'name': 'swe-2',
+      'modelName': 'SWE-2',
+      'vendor': 'Cognition',
+      'effort': 'Max',
+      'score': 978,
+      'interval': 34,
+      'games': 468,
+      'winRate': 0.462,
+      'tasks': 10,
+      'provisional': false,
+      'configs': 3,
+      'rank': 71
+    },
+    {
       'name': 'claude-haiku-5.5',
       'modelName': 'Claude Haiku 5.5',
       'vendor': 'Anthropic',
@@ -1012,20 +1026,6 @@ window.ARENAOFBIAS = {
       'tasks': 29,
       'provisional': false,
       'configs': 6,
-      'rank': 71
-    },
-    {
-      'name': 'swe-2',
-      'modelName': 'SWE-2',
-      'vendor': 'Cognition',
-      'effort': 'Max',
-      'score': 977,
-      'interval': 34,
-      'games': 468,
-      'winRate': 0.462,
-      'tasks': 10,
-      'provisional': false,
-      'configs': 3,
       'rank': 72
     },
     {
@@ -1285,7 +1285,7 @@ window.ARENAOFBIAS = {
       'modelName': 'LongCat 2.5 Preview',
       'vendor': 'Meituan',
       'effort': 'High',
-      'score': 836,
+      'score': 837,
       'interval': 36,
       'games': 434,
       'winRate': 0.385,
@@ -1293,6 +1293,20 @@ window.ARENAOFBIAS = {
       'provisional': false,
       'configs': 1,
       'rank': 91
+    },
+    {
+      'name': 'hy3',
+      'modelName': 'HY3',
+      'vendor': 'Tencent',
+      'effort': 'High',
+      'score': 830,
+      'interval': 27,
+      'games': 865,
+      'winRate': 0.341,
+      'tasks': 32,
+      'provisional': false,
+      'configs': 2,
+      'rank': 92
     },
     {
       'name': 'mistral-large-4',
@@ -1306,20 +1320,6 @@ window.ARENAOFBIAS = {
       'tasks': 1,
       'provisional': false,
       'configs': 1,
-      'rank': 92
-    },
-    {
-      'name': 'hy3',
-      'modelName': 'HY3',
-      'vendor': 'Tencent',
-      'effort': 'High',
-      'score': 829,
-      'interval': 27,
-      'games': 865,
-      'winRate': 0.341,
-      'tasks': 32,
-      'provisional': false,
-      'configs': 2,
       'rank': 93
     },
     {
