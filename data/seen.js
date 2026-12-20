@@ -444,6 +444,8 @@ window.SEEN = {
     'llm|GPT-6.3 Astra (high)': '2026-12-20',
     'llm|DeepSeek V4.1 Flash 1214 (max)': '2026-12-20',
     'llm|Mistral 5 Flash (max)': '2026-12-20',
-    'llm|Muse Ember 1.1 (max)': '2026-12-20'
+    'llm|Muse Ember 1.1 (max)': '2026-12-20',
+    'llm|Gemini Helium (xhigh)': '2026-12-20',
+    'llm|Seed-2.2-Turbo (max)': '2026-12-20'
   }
 };

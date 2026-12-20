@@ -14,7 +14,7 @@ window.LLM2014 = {
   source: "llm2014 Agentic",
   url: "https://llm2014.github.io/llm_benchmark/#category=code_v3&dataset=code_v3%7C2026-12%7C0",
   updated: "2026-12-20",
-  refreshedAt: "2026-12-20 20:43",
+  refreshedAt: "2026-12-21 07:45",
   desc: "个人私有滚动题库的长期跟踪评测,要求从零构建实际应用(MacOS/Flutter/Web/Game/Rust 等)并按通过情况评级。",
   // 官方说明文案(源站 i18n.js):grades=档位说明,projects=项目说明(字母代号 -> 项目构成)
   notes: {
@@ -2313,6 +2313,23 @@ window.LLM2014 = {
         'think': 1
       },
       {
+        'model': 'Gemini Helium (xhigh)',
+        'cells': [
+          '6/B+($1.14)',
+          '13/B($0.92)',
+          'Skip',
+          'Skip',
+          '11/B($1.39)',
+          'Skip',
+          '10/B+($1.42)',
+          '26/C+($1.55)',
+          'Perfect($2.42)'
+        ],
+        'unprompted': 0,
+        'ide': 'OpenCode CLI',
+        'think': 1
+      },
+      {
         'model': 'Gemini 4 Hydrogen (high)',
         'cells': [
           '6/B+($0.89)',
@@ -2577,6 +2594,23 @@ window.LLM2014 = {
           '22/C($0.10)',
           'Skip',
           '26/D($0.15)',
+          'Skip',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'Seed-2.2-Turbo (max)',
+        'cells': [
+          '12/B(3.66)',
+          '31/D(9.79)',
+          'Skip',
+          'Skip',
+          '27/D(5.03)',
+          'Skip',
+          '26/D(13.00)',
           'Skip',
           'Skip'
         ],

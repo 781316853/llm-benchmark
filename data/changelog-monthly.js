@@ -6,13 +6,13 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-20',
-  'refreshedAt': '2026-12-20 20:43',
+  'refreshedAt': '2026-12-21 07:45',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3604,
-    'afterMerge': 3576,
-    'needsZh': 2384,
-    'translated': 2381,
+    'afterToolDedupe': 3603,
+    'afterMerge': 3575,
+    'needsZh': 2383,
+    'translated': 2380,
     'untranslated': 3
   },
   'zh': {
@@ -41,7 +41,6 @@ window.CHANGELOG_MONTHLY = {
     '1213c9c5-47': '通过映射到 ignore 与 synthetic 支持 ACP audience',
     '121e0564-134': '为命令和HTTP钩子添加了onFailure: \'block\' ：无法启动、超时或使用意外代码退出的钩子会阻止操作，而不是让它通过',
     '1223a288-60': '在空提示中添加了提示，说明请求失败后该怎么做',
-    '128deb7c-41': '新增 stats 命令以显示使用统计',
     '129ba684-27': '为应用新增端到端冒烟测试',
     '129dd494-103': '为mods添加了$ .ui.notify ：通过您自己的通知设置引发本机通知，并说明是哪个频道发送的',
     '12aff4c0-45': '将 polaris-alpha 模型路由至 polaris 系统提示词',
@@ -2410,7 +2409,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -5804,7 +5803,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -8966,7 +8965,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -11315,7 +11314,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -13847,7 +13846,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -15315,7 +15314,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -16263,7 +16262,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -17760,7 +17759,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -18575,7 +18574,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -19852,7 +19851,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -26600,7 +26599,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2025-11',
       'label': '2025年11月',
-      'count': 217,
+      'count': 216,
       'toolCount': 2,
       'multi': [],
       'tools': [
@@ -27998,13 +27997,6 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.30'
             },
             {
-              'key': '128deb7c-41',
-              'text': 'Added stats command to display usage statistics',
-              'date': '2025-11-04',
-              'version': '1.0.19',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.19'
-            },
-            {
               'key': '144e93f9-41',
               'text': 'Added respect for disable_paste_summary setting',
               'date': '2025-11-04',
@@ -28054,7 +28046,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.21'
             }
           ],
-          'count': 206
+          'count': 205
         },
         {
           'id': 'traecode',

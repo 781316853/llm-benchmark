@@ -1,4 +1,4 @@
-// 数据源:Vals Index(Vals AI,源站更新 2026-12-17)
+// 数据源:Vals Index(Vals AI,源站更新 2026-12-20)
 // 来源:https://www.vals.ai/benchmarks/vals_index
 // 字段:models[]=模型级主榜(按 accuracy 降序);accuracy=准确率/指数分(%);costPerTest=每测试平均成本($);
 //      latencyS=每测试平均耗时(秒);harness=实测所用 harness(源站有则记)
@@ -8,10 +8,10 @@ window.VALSINDEX = {
   'url': 'https://www.vals.ai/benchmarks/vals_index',
   'officialUrl': 'https://www.vals.ai/benchmarks/vals_index',
   'version': '2.3',
-  'updated': '2026-12-17',
-  'refreshedAt': '2026-12-20 20:43',
+  'updated': '2026-12-20',
+  'refreshedAt': '2026-12-21 07:45',
   'stats': {
-    'models': 36
+    'models': 37
   },
   'desc': 'Vals Index v2.2(Vals AI):把金融、编码、法律、税务四类 Agent 任务的成绩按各行业占美国 GDP 的比重加权合成单一指数,衡量 AI 的潜在经济影响;分数越高越好。',
   'models': [
@@ -268,6 +268,18 @@ window.VALSINDEX = {
       'src': 'official'
     },
     {
+      'id': 'meta/muse-glimmer-1.5-30b',
+      'model': 'Muse Glimmer 1.5 30b',
+      'accuracy': 56.78,
+      'costPerTest': 0.712854,
+      'latencyS': 2697.954,
+      'harness': null,
+      'avgInputTokens': 13658952,
+      'avgOutputTokens': 79255.2,
+      'rank': 22,
+      'src': 'official'
+    },
+    {
       'id': 'amazon/ergo-1.0',
       'model': 'Ergo 1.0',
       'accuracy': 56.59,
@@ -276,7 +288,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 39168789.5,
       'avgOutputTokens': 183386.3,
-      'rank': 22,
+      'rank': 23,
       'src': 'official'
     },
     {
@@ -288,7 +300,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 23785364.4,
       'avgOutputTokens': 157683.2,
-      'rank': 23,
+      'rank': 24,
       'src': 'official'
     },
     {
@@ -300,7 +312,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 23296896.3,
       'avgOutputTokens': 122372.8,
-      'rank': 24,
+      'rank': 25,
       'src': 'official'
     },
     {
@@ -312,7 +324,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 108135962.2,
       'avgOutputTokens': 281324,
-      'rank': 25,
+      'rank': 26,
       'src': 'official'
     },
     {
@@ -324,7 +336,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 33485967.9,
       'avgOutputTokens': 160268.6,
-      'rank': 26,
+      'rank': 27,
       'src': 'official'
     },
     {
@@ -336,7 +348,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 31534915.3,
       'avgOutputTokens': 254366.1,
-      'rank': 27,
+      'rank': 28,
       'src': 'official'
     },
     {
@@ -348,7 +360,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 15214957.5,
       'avgOutputTokens': 107869.6,
-      'rank': 28,
+      'rank': 29,
       'src': 'official'
     },
     {
@@ -360,7 +372,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 62200285.6,
       'avgOutputTokens': 202726.8,
-      'rank': 29,
+      'rank': 30,
       'src': 'official'
     },
     {
@@ -372,7 +384,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 9937369.6,
       'avgOutputTokens': 65083.1,
-      'rank': 30,
+      'rank': 31,
       'src': 'official'
     },
     {
@@ -384,7 +396,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 107292647.8,
       'avgOutputTokens': 263048.9,
-      'rank': 31,
+      'rank': 32,
       'src': 'official'
     },
     {
@@ -396,7 +408,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 5908498.7,
       'avgOutputTokens': 41503.4,
-      'rank': 32,
+      'rank': 33,
       'src': 'official'
     },
     {
@@ -408,7 +420,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 20202234.1,
       'avgOutputTokens': 117393.2,
-      'rank': 33,
+      'rank': 34,
       'src': 'official'
     },
     {
@@ -420,7 +432,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 10872559.6,
       'avgOutputTokens': 96482.3,
-      'rank': 34,
+      'rank': 35,
       'src': 'official'
     },
     {
@@ -432,7 +444,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 7481440.5,
       'avgOutputTokens': 64642,
-      'rank': 35,
+      'rank': 36,
       'src': 'official'
     },
     {
@@ -444,7 +456,7 @@ window.VALSINDEX = {
       'harness': null,
       'avgInputTokens': 5328391.9,
       'avgOutputTokens': 55979.5,
-      'rank': 36,
+      'rank': 37,
       'src': 'official'
     }
   ]

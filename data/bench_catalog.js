@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-20',
   'updated': '2026-12-20',
-  'refreshedAt': '2026-12-20 20:43',
+  'refreshedAt': '2026-12-21 07:45',
   'total': 350,
   'benchmarks': [
     {
@@ -717,8 +717,8 @@ window.BENCH_CATALOG = {
       'name': 'IOI',
       'publisher': 'Vals AI',
       'status': 'Saturated',
-      'configs': 49,
-      'lastResult': '2026-12-09',
+      'configs': 50,
+      'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/vals_ioi',
       'inIndex': true,
       'weight': 0.5
@@ -728,8 +728,8 @@ window.BENCH_CATALOG = {
       'name': 'LegalBench',
       'publisher': 'Vals AI',
       'status': 'Near-saturated',
-      'configs': 152,
-      'lastResult': '2026-12-09',
+      'configs': 153,
+      'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/vals_legalbench',
       'inIndex': true,
       'weight': 0.5
@@ -816,8 +816,8 @@ window.BENCH_CATALOG = {
       'name': 'Vals Index',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 35,
-      'lastResult': '2026-12-17',
+      'configs': 36,
+      'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/vals_index'
     },
     {
@@ -1504,8 +1504,8 @@ window.BENCH_CATALOG = {
       'name': 'Code Migration v1.1',
       'publisher': 'Vals AI',
       'status': 'Near-saturated',
-      'configs': 33,
-      'lastResult': '2026-12-09',
+      'configs': 34,
+      'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/vals_code_migration_11'
     },
     {
@@ -1568,8 +1568,8 @@ window.BENCH_CATALOG = {
       'name': 'Excel Modeling Benchmark v1.1',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 56,
-      'lastResult': '2026-12-17',
+      'configs': 57,
+      'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/vals_emb_11'
     },
     {
@@ -1590,8 +1590,8 @@ window.BENCH_CATALOG = {
       'name': 'Finance Agent v2.1',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 54,
-      'lastResult': '2026-12-17',
+      'configs': 55,
+      'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/vals_finance_agent_21'
     },
     {
@@ -1599,8 +1599,8 @@ window.BENCH_CATALOG = {
       'name': 'Vals Finance Index',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 53,
-      'lastResult': '2026-12-17',
+      'configs': 54,
+      'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/vals_finance_index'
     },
     {
@@ -1608,8 +1608,8 @@ window.BENCH_CATALOG = {
       'name': 'Harvey\'s Legal Agent Benchmark v1.1',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 52,
-      'lastResult': '2026-12-17',
+      'configs': 53,
+      'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/vals_hlab',
       'aliases': [
         'harvey',
@@ -1642,8 +1642,8 @@ window.BENCH_CATALOG = {
       'name': 'Legal Research Bench v2',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 49,
-      'lastResult': '2026-12-17',
+      'configs': 50,
+      'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/vals_legal_research_v2',
       'aliases': [
         'legal research'
@@ -1828,8 +1828,8 @@ window.BENCH_CATALOG = {
       'name': 'Tax Agent Bench',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 99,
-      'lastResult': '2026-12-17',
+      'configs': 100,
+      'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/vals_tax_agent',
       'aliases': [
         'tax agent'
@@ -1866,8 +1866,8 @@ window.BENCH_CATALOG = {
       'name': 'Terminal-Bench 4.1 (Vals)',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 45,
-      'lastResult': '2026-12-17',
+      'configs': 46,
+      'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/vals_terminal_bench_41',
       'aliases': [
         'terminalbench',
@@ -1950,8 +1950,8 @@ window.BENCH_CATALOG = {
       'name': 'Vibe Code Bench v1.1.1',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 58,
-      'lastResult': '2026-12-17',
+      'configs': 59,
+      'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/vals_vibe_code_111'
     },
     {
@@ -2022,8 +2022,8 @@ window.BENCH_CATALOG = {
       'name': 'Vals Legal Index',
       'publisher': 'Vals AI',
       'status': 'Active',
-      'configs': 46,
-      'lastResult': '2026-12-17',
+      'configs': 47,
+      'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/vals_legal_index'
     },
     {
@@ -3321,7 +3321,7 @@ window.BENCH_CATALOG = {
       'name': 'Design Arena Code',
       'publisher': 'Design Arena',
       'status': 'Active',
-      'configs': 205,
+      'configs': 207,
       'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/designarena_code',
       'aliases': [

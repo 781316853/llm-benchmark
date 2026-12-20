@@ -4,10 +4,10 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-20',
   'stats': {
-    'total': 381,
-    'knownVendor': 352,
+    'total': 384,
+    'knownVendor': 355,
     'otherVendor': 29,
-    'skippedManual': 2636,
+    'skippedManual': 2638,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -2094,6 +2094,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Matilda Quokka 1',
+      'vendor': 'Maincode',
+      'color': '#9298A1',
+      'aliases': [
+        'Matilda Quokka 1'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Mellum2-12B-A2.5B-Instruct',
       'vendor': 'JetBrains',
       'color': '#9298A1',
@@ -2514,6 +2523,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#6791F2',
       'aliases': [
         'Muse Glimmer 1.5'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Muse Glimmer 1.5 30b',
+      'vendor': 'Meta',
+      'color': '#6791F2',
+      'aliases': [
+        'Muse Glimmer 1.5 30b'
       ],
       'auto': true
     },
@@ -3343,6 +3361,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Sarvam 30B'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Seed-2.2-Turbo (max)',
+      'vendor': 'ByteDance',
+      'color': '#C77DFF',
+      'aliases': [
+        'Seed-2.2-Turbo (max)'
       ],
       'auto': true
     },
