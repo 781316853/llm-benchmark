@@ -80,6 +80,28 @@ const OFFICIAL_PRICE_SEEDS = [
     outputPerM: 20,
     priceSource: "official:stepfun",
     note: "阶跃星辰开放平台标准 API 价 ¥7 / 缓存命中 ¥0.70 / 输出 ¥20 每百万 token(2026-12-01,与 step-5-preview 同价)"
+  },
+  {
+    // DeepSeek V4.1 Flash 1214(2026-12-14 发布,模型 ID 仍为 deepseek-flash);官方定价页空闲时段价,高峰翻倍。
+    id: "DeepSeek V4.1 Flash 1214",
+    slug: "deepseek-v4-1-flash-1214",
+    currency: "CNY",
+    inputPerM: 1,
+    cachePerM: 0.02,
+    outputPerM: 4,
+    priceSource: "official:deepseek",
+    note: "DeepSeek 官方定价页(2026-12-14)空闲时段价 ¥1 / 缓存命中 ¥0.02 / 输出 ¥4 每百万 token;高峰时段(工作日 9-12/14-18)翻倍 ¥2/¥0.04/¥8"
+  },
+  {
+    // Gemini 4 Helium(2026-12-18 发布):官方博客 API 价 $1.50 输入 / $7.50 输出;缓存输入按 Gemini 4 系列同价档 $0.075。
+    id: "Gemini 4 Helium",
+    slug: "gemini-4-helium",
+    currency: "USD",
+    inputPerM: 1.5,
+    cachePerM: 0.075,
+    outputPerM: 7.5,
+    priceSource: "official:google",
+    note: "Google 官方博客 $1.50 输入 / $7.50 输出每百万 token(2026-12-18,1M 上下文);缓存输入按 Gemini 4 系列站内同档 $0.075 计,按源站汇率折算人民币"
   }
 ];
 

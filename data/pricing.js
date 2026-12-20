@@ -1,4 +1,4 @@
-// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-19
+// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-20
 // 来源:https://www.codingplan.fyi/plans.json + config.json(汇率;https://models.dev/api.json 仅补缺;官方:https://www.codingplan.fyi/?view=usage)
 // 字段说明:models[]=模型级标准价(id=canonical 模型名/slug=源站或 models.dev 键/
 //   inputCnyPerM·cacheCnyPerM·outputCnyPerM=输入·缓存输入·输出单价(人民币/百万 token)/
@@ -18,8 +18,8 @@ window.PRICING = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
-  'updated': '2026-12-19',
-  'refreshedAt': '2026-12-20 07:15',
+  'updated': '2026-12-20',
+  'refreshedAt': '2026-12-20 12:06',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -31,8 +31,8 @@ window.PRICING = {
     'withPricing': 2247,
     'comparable': 1459,
     'models': 131,
-    'unresolved': 16,
-    'ranked': 42,
+    'unresolved': 15,
+    'ranked': 43,
     'supplemented': 1,
     'carriedOver': 1,
     'seeded': 0,
@@ -584,6 +584,15 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
+      'id': 'Gemini 4 Helium',
+      'slug': 'gemini-helium',
+      'inputCnyPerM': 10.2,
+      'cacheCnyPerM': 0.51,
+      'outputCnyPerM': 51,
+      'costPerM': 1.1985,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
       'id': 'Gemini 4 Hydrogen',
       'slug': 'gemini-4-hydrogen',
       'inputCnyPerM': 10.2,
@@ -980,17 +989,8 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'DeepSeek V4.1 Flash (1214)',
+      'id': 'DeepSeek V4.1 Flash 1214',
       'slug': 'deepseek-v4-1-flash-1214',
-      'inputCnyPerM': 2.04,
-      'cacheCnyPerM': 0.0408,
-      'outputCnyPerM': 8.16,
-      'costPerM': 0.17136,
-      'priceSource': 'codingplan.fyi'
-    },
-    {
-      'id': 'LongCat 2.0',
-      'slug': 'longcat-2-0',
       'inputCnyPerM': 2.04,
       'cacheCnyPerM': 0.0408,
       'outputCnyPerM': 8.16,
@@ -1000,6 +1000,15 @@ window.PRICING = {
     {
       'id': 'LongCat 2.5',
       'slug': 'longcat-2-5',
+      'inputCnyPerM': 2.04,
+      'cacheCnyPerM': 0.0408,
+      'outputCnyPerM': 8.16,
+      'costPerM': 0.17136,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'LongCat-2.0',
+      'slug': 'longcat-2-0',
       'inputCnyPerM': 2.04,
       'cacheCnyPerM': 0.0408,
       'outputCnyPerM': 8.16,
@@ -1088,7 +1097,7 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'nemotron-3-super',
+      'id': 'Nemotron 3 Super',
       'slug': 'nemotron-3-super',
       'inputCnyPerM': 0.102,
       'cacheCnyPerM': 0.102,

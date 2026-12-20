@@ -276,7 +276,17 @@ window.MODEL_MAP = {
     { id: "Tencent Hy4 Flash", vendor: "Tencent", color: "#36D3F0", aliases: ["Tencent Hy4 Flash", "Tencent HY4-flash", "HY4-flash", "hy4-flash", "hy4-flash-dev", "Hy4 Flash", "Hunyuan Hy4 Flash", "hunyuan-hy4-flash", "混元4 Flash", "混元4-flash", "混元 4 Flash", "混元4"] },
     { id: "ERNIE 5.5 Flash Preview", vendor: "Baidu", color: "#5B6CF0", aliases: ["ERNIE 5.5 Flash Preview", "ERNIE-5.5-Flash-Preview", "ERNIE-5.5-Flash-Preview (high)", "ernie-5.5-flash-preview", "ernie-5.5-flash-preview:free"] },
     { id: "ERNIE 5.5 Flash",  vendor: "Baidu",     color: "#5B6CF0", aliases: ["ERNIE 5.5 Flash", "ERNIE-5.5-Flash", "ernie-5.5-flash", "ERNIE-5.5-Flash (high)"] },
-    { id: "GPT-6.2 Astra",    vendor: "OpenAI",   color: "#0B8C67", aliases: ["GPT-6.2 Astra", "GPT-6.2-Astra", "gpt-6.2-astra", "gpt-6-2-astra"] }
+    { id: "GPT-6.2 Astra",    vendor: "OpenAI",   color: "#0B8C67", aliases: ["GPT-6.2 Astra", "GPT-6.2-Astra", "gpt-6.2-astra", "gpt-6-2-astra"] },
+    // ===== 2026-12-20 Gemini 4 Helium / DeepSeek V4.1 Flash 1214 适配 =====
+    // DeepSeek 官方 2026-12-14 更新页(api-docs.deepseek.com/zh-cn/news/news261214):
+    //   V4.1-Flash 新构建 1214,与 1017 同属 V4.1 Flash 但 Agent 能力重训,按站规与基名/1017 分列建档。
+    //   别名覆盖官方写法(DeepSeek-V4.1-Flash-1214、正文 V4.1-Flash-1214)、slug、ModelDial 的
+    //   「DeepSeek V4.1 Flash (1214)」括号写法与 Octathlon 的 deepseek-v4-1-flash-1214。
+    { id: "DeepSeek V4.1 Flash 1214", vendor: "DeepSeek", color: "#A0B9FE", aliases: ["DeepSeek V4.1 Flash 1214", "DeepSeek-V4.1-Flash-1214", "deepseek-v4.1-flash-1214", "V4.1-Flash-1214", "DeepSeek-V4.1-Flash-20261214", "deepseek-v4.1-flash-20261214", "deepseek-deepseek-v4-1-flash-1214", "deepseek-deepseek-v4.1-flash-1214", "DeepSeek V4.1 Flash (1214)", "deepseek-v4-1-flash-1214", "DeepSeek V4.1 Flash 12-14", "deepseek-v4.1-flash-12-14"] },
+    // Google DeepMind 2026-12-18 发布 Gemini 4 代号家族第三款 Helium(元素命名,与 Argon/Carbon/Hydrogen 同族)。
+    //   官方页把产品名写作「Gemini Helium」,ModelDial 的裸 slug 是 google/gemini-helium,
+    //   故 canonical 取「Gemini 4 Helium」并登记两种官方写法 + 裸 slug 两种连字符形式。
+    { id: "Gemini 4 Helium",  vendor: "Google",    color: "#93BFF9", aliases: ["Gemini 4 Helium", "gemini-4-helium", "Gemini-4-Helium", "gemini 4 helium", "Gemini Helium", "gemini-helium", "google/gemini-helium", "Gemini Helium (xhigh)", "Gemini 4 Helium (xhigh)"] }
   ],
   // 厂商默认色(用于未登记模型的兜底着色)
   // 该色现在是「模型色点 + 厂商列文字」里未登记厂商(「其他」)所用的色,故按文字色标准取到常态 ≥4.5:1

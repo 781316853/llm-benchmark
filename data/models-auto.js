@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-19',
+  'updated': '2026-12-20',
   'stats': {
-    'total': 384,
-    'knownVendor': 355,
+    'total': 386,
+    'knownVendor': 357,
     'otherVendor': 29,
-    'skippedManual': 2600,
+    'skippedManual': 2680,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -1189,10 +1189,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Gemini 3.0 Pro (Preview 11-2025)',
+      'id': 'Gemini 3.0 Pro',
       'vendor': 'Google DeepMind',
       'color': '#9298A1',
       'aliases': [
+        'Gemini 3.0 Pro',
         'Gemini 3.0 Pro (Preview 11-2025)'
       ],
       'auto': true
@@ -1238,17 +1239,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Gemini Helium',
-      'vendor': 'Google',
-      'color': '#6BA5F7',
-      'aliases': [
-        'Gemini Helium',
-        'Gemini Helium (xHigh)',
-        'gemini-helium'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Gemini Hydrogen',
       'vendor': 'Google',
       'color': '#6BA5F7',
@@ -1290,6 +1280,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Gemma 3 - 12B (IT)'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Gemma 4',
+      'vendor': 'Google',
+      'color': '#6BA5F7',
+      'aliases': [
+        'Gemma 4'
       ],
       'auto': true
     },
@@ -2018,11 +2017,10 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'LongCat 2.0',
+      'id': 'LongCat-2.0',
       'vendor': 'Meituan',
       'color': '#DFC24E',
       'aliases': [
-        'LongCat 2.0',
         'LongCat-2.0'
       ],
       'auto': true
@@ -2572,6 +2570,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Nemotron 3 Nano',
+      'vendor': 'NVIDIA',
+      'color': '#9FD12C',
+      'aliases': [
+        'Nemotron 3 Nano'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Nemotron 3 Nano 30B',
       'vendor': 'NVIDIA',
       'color': '#9FD12C',
@@ -2590,11 +2597,29 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Nemotron 3 Super',
+      'vendor': 'NVIDIA',
+      'color': '#9FD12C',
+      'aliases': [
+        'Nemotron 3 Super'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Nemotron 3.5 Bolt',
       'vendor': 'NVIDIA',
       'color': '#9FD12C',
       'aliases': [
         'Nemotron 3.5 Bolt'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Nemotron 3.5 Bolt 74B',
+      'vendor': 'NVIDIA',
+      'color': '#9FD12C',
+      'aliases': [
+        'Nemotron 3.5 Bolt 74B'
       ],
       'auto': true
     },
@@ -2641,6 +2666,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#9FD12C',
       'aliases': [
         'Nemotron 3.5 Super VL 120B A12B NVFP4'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Nemotron Labs Dory 1.0 4B',
+      'vendor': 'NVIDIA',
+      'color': '#9FD12C',
+      'aliases': [
+        'Nemotron Labs Dory 1.0 4B'
       ],
       'auto': true
     },

@@ -22,6 +22,19 @@ const CAVEAT = "Qwen 官方发布(Flash-Next 权重,与生产版 Flash 同源);t
 //   https://api-docs.deepseek.com/zh-cn/updates  (2026-10-17 条目:V4.1 Flash 升级至 V4.1-Flash-1017)
 const DS_UPDATES_URL = "https://api-docs.deepseek.com/zh-cn/updates";
 const DS_CAVEAT = "DeepSeek 官方发布自测成绩(V4.1-Flash-1017,2026-10-17);官方标注 Terminal-Bench 用 Claude Code 框架、DeepSWE 用 Mini-SWE-V2 框架,协议与基准官方实测榜不保证可比";
+
+// Google DeepMind 官方发布页(Gemini 4 Helium,2026-12-18):
+//   https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+// 官方表:AA Index v5.1 55 / SWE-sweep 9.1(mini-SWE)与 18.9(Antigravity CLI) / Terminal-Bench 4.1
+//   60.0(cheating-adjusted) / Agents' Last Exam v1.1 74.3(ALE Claw) / AutomationBench v1.5 52.0(Pass^5) /
+//   Terminal-Bench Science 0.1 61.0(native harness) / HLE-Diamond 64.7。
+// 站内 TB 4.1 已由 tbench.ai 官方榜收录(60.6)、HLE-Diamond 已由 datalearner 收录(64.7),不重复转录;
+// 只对 Agents' Last Exam / AutomationBench / TB-Science 三个尚无站内来源的榜补种子。
+// AutomationBench 站内主源为 Zapier 600 公开题严格全通过率,与官方 Pass^5 v1.5 同口径;
+// TB-Science 官方跑 native harness,与站内 Harbor Hub 主榜跨 harness 不可横比,标注后仅供参考。
+const GOOGLE_HELIUM_URL = "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/";
+const GOOGLE_HELIUM_CAVEAT = "Google DeepMind 官方发布页自测(Gemini 4 Helium,xhigh,2026-12-18);官方未标注温度,部分榜为厂商自有 harness,与基准官方实测榜不保证可比,仅补缺失模型,仅供参考";
+const GOOGLE_TBSCIENCE_CAVEAT = "Google 官方 Terminal-Bench Science 0.1 自测(Gemini 4 Helium,xhigh,native harness,2026-12-18);与站内 Harbor Hub 主榜跨 harness 不可横比,仅补缺失模型,仅供参考";
 // 官方同页还给了 HLE(w/o tools)42.6、ProgramBench 29.1,以及与站内无榜的 5 项
 // (Automation-Bench v1.0.6 60.5 / Apex Bench v1.1 72.1 / Chartography 83.0 / BabyVision 92.5 /
 //  ZeroBench-main Pass@5 51.0)。HLE 自 2026-10-19 起统一为无工具口径,该 42.6 已作为种子转录;
@@ -136,7 +149,9 @@ const SEEDS = {
     // 腾讯混元 Hy4 正式版官方自测 19.8(Claude Code 框架,同榜同版本 0.1)。
     { name: "Hy4", score: 19.8, agent: "Claude Code", date: "2026-11-04", src: "tencent-official", note: HY4_CAVEAT, sourceUrl: HY4_URL },
     // Anthropic 官方发布自测 74.6(highest-available effort;harness 未标注,与官方实测榜不保证可比)。
-    { name: "Claude Fable 5.2", score: 74.6, date: "2026-11-10", src: "anthropic-official", note: ANTHROPIC_CAVEAT, sourceUrl: ANTHROPIC_RELEASE_URL }
+    { name: "Claude Fable 5.2", score: 74.6, date: "2026-11-10", src: "anthropic-official", note: ANTHROPIC_CAVEAT, sourceUrl: ANTHROPIC_RELEASE_URL },
+    // Gemini 4 Helium 官方 61.0(native harness,与 Harbor Hub 主榜跨 harness 不可横比)。
+    { name: "Gemini 4 Helium", score: 61.0, effort: "xhigh", agent: "native harness", date: "2026-12-18", src: "google-official", note: GOOGLE_TBSCIENCE_CAVEAT, sourceUrl: GOOGLE_HELIUM_URL }
   ],
   // ProgramBench:主指标已统一为 Almost resolved(≥95%),这里只收录厂商官方明确标注 Almost 的发布值,
   // 只补官方榜/ datalearner 缺失的模型;未标注 Almost 的图表数字一律不转录(避免与主口径混排)。
@@ -160,12 +175,16 @@ const SEEDS = {
     { name: "Qwen3.8-Flash", score: 24.3, org: "Alibaba Cloud / Qwen Team", effort: "未标注", src: "qwen-official", note: CAVEAT, sourceUrl: SOURCE_URL, publishOrigin: PUBLISH_ORIGIN },
     { name: "DeepSeek-V4.1-Flash-1017", score: 35.4, org: "DeepSeek-AI", effort: "未标注", date: "2026-10-17", src: "deepseek-official", note: DS_CAVEAT, sourceUrl: DS_UPDATES_URL },
     // Qwen4-Max 官方 Agents' Last Exam v1.1 46.7。
-    { name: "Qwen4-Max", score: 46.7, org: "Alibaba Cloud / Qwen Team", effort: "未标注", date: "2026-11-16", src: "qwen-official", note: QWEN4MAX_CAVEAT, sourceUrl: QWEN4MAX_URL }
+    { name: "Qwen4-Max", score: 46.7, org: "Alibaba Cloud / Qwen Team", effort: "未标注", date: "2026-11-16", src: "qwen-official", note: QWEN4MAX_CAVEAT, sourceUrl: QWEN4MAX_URL },
+    // Gemini 4 Helium 官方 Agents' Last Exam v1.1 74.3(ALE Claw 官方 harness,平均分)。
+    { name: "Gemini 4 Helium", score: 74.3, org: "Google DeepMind", effort: "xhigh", agent: "ALE Claw", date: "2026-12-18", src: "google-official", note: GOOGLE_HELIUM_CAVEAT, sourceUrl: GOOGLE_HELIUM_URL }
   ],
   // AutomationBench:站内为 Zapier 600 公开题严格全通过率;官方 Hy4 flash 表同版本 52.2。
   automationbench: [
     { name: "Hy4 flash", score: 52.2, org: "Tencent Hunyuan", effort: "未标注", date: "2026-11-16", src: "tencent-official",
-      note: "腾讯混元 Hy4 flash 官方发布 AutomationBench v1.0.6 52.2(公开 600 题),2026-11-16", sourceUrl: HY4FLASH_URL }
+      note: "腾讯混元 Hy4 flash 官方发布 AutomationBench v1.0.6 52.2(公开 600 题),2026-11-16", sourceUrl: HY4FLASH_URL },
+    // Gemini 4 Helium 官方 AutomationBench v1.5 52.0(Pass^5,公开 600 题;与站内严格全通过率同口径)。
+    { name: "Gemini 4 Helium", score: 52.0, org: "Google DeepMind", effort: "xhigh", date: "2026-12-18", src: "google-official", note: GOOGLE_HELIUM_CAVEAT, sourceUrl: GOOGLE_HELIUM_URL }
   ],
   // HLE:官方更新页明确标注 w/o tools(42.6);HLE 源统一无工具口径后以 T2 入表,
   // 覆盖 AA 复测同模型的 39.2,避免官方分被第三方无工具分顶掉。

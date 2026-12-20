@@ -5,8 +5,8 @@
 // 用途:总览页「厂商新模型发布倒计时」;天数由前端按本机日期计算。
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
-  'updated': '2026-12-19',
-  'refreshedAt': '2026-12-20 07:15',
+  'updated': '2026-12-20',
+  'refreshedAt': '2026-12-20 11:47',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,14 +18,14 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 25,
-    'datedEntries': 482,
+    'datedEntries': 481,
     'latestDate': '2026-12-18'
   },
   'vendors': [
     {
       'vendor': 'Google',
       'date': '2026-12-18',
-      'model': 'Gemini Helium',
+      'model': 'Gemini 4 Helium',
       'src': 'ModelDial'
     },
     {
@@ -43,7 +43,7 @@ window.RELEASES = {
     {
       'vendor': 'DeepSeek',
       'date': '2026-12-14',
-      'model': 'DeepSeek V4.1 Flash (1214)',
+      'model': 'DeepSeek V4.1 Flash 1214',
       'src': 'ModelDial'
     },
     {

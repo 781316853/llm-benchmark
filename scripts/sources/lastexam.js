@@ -5,6 +5,8 @@
 //   /api/demo/leaderboard/v1.1;datalearner 的 v1.1 页为厂商官方发布成绩转录(57 条 model×档位)。
 // 合并策略:见 scripts/lib/mergeByTier.js —— 官方 T1 优先,厂商发布 T2 补缺并回填字段,
 //   llm-stats T3 仅补前两层没有的模型;同模型按 canonical 归并,每模型取最高分档。
+//   三渠道都缺、但厂商官方发布页已公布成绩的模型(如 Gemini 4 Helium 74.3),由
+//   scripts/lib/official-seeds.js 的 lastexam 种子层补缺(T2,src=厂商官方标签)。
 // 性质:模型级条目;仅「权威基准测试」页展示,不计入综合分与命中数。
 // 输出:data/lastexam.js(window.LASTEXAM) / data/lastexam_v10.js(window.LASTEXAM_V10)。
 "use strict";
@@ -17,6 +19,7 @@ const modelMap = require("../lib/model-map");
 const { parseDataLearnerBench } = require("./datalearner");
 const parseLlmStats = require("../lib/parseLlmStats");
 const { createTierMerger } = require("../lib/mergeByTier");
+const officialSeeds = require("../lib/official-seeds");
 const CONFIG = require("../lib/config");
 
 const V11_TASKS = 122;
@@ -159,6 +162,8 @@ class LastExamV11Source extends BaseSource {
       throw new Error("Agents' Last Exam v1.1 未解析到任何数据");
     }
     const models = mergedModels(official, vendor, ls);
+    // 厂商官方发布种子(T2,仅补缺):补齐三条渠道都没有、但厂商已公布的模型。
+    officialSeeds.appendMissingSeed(models, "lastexam", function (m) { return m.model; });
     models.forEach(function (m) { m.version = "v1.1"; });
     return {
       tasks: V11_TASKS,

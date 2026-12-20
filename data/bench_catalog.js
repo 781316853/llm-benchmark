@@ -1,5 +1,5 @@
-// 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2026-12-19)
-// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2026-12-19
+// 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2026-12-20)
+// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2026-12-20
 // 用途:权威基准页章节标题旁标注榜单状态(Active/Near-saturated/Saturated/Retired),
 //   按 id 对齐站内榜单;仅作提示,不参与综合分与命中数。
 // 边界:本文件不含分数。leader/leader_score 属各发布方,站内不从目录取分。
@@ -11,9 +11,9 @@ window.BENCH_CATALOG = {
   'source': 'BenchLeader 基准目录',
   'url': 'https://www.benchleader.com/zh/benchmarks',
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
-  'asOf': '2026-12-19',
-  'updated': '2026-12-19',
-  'refreshedAt': '2026-12-20 07:15',
+  'asOf': '2026-12-20',
+  'updated': '2026-12-20',
+  'refreshedAt': '2026-12-20 11:47',
   'total': 350,
   'benchmarks': [
     {
@@ -130,8 +130,8 @@ window.BENCH_CATALOG = {
       'name': 'Terminal-Bench',
       'publisher': 'Terminal-Bench',
       'status': 'Active',
-      'configs': 73,
-      'lastResult': '2026-12-14',
+      'configs': 74,
+      'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/terminal_bench',
       'aliases': [
         'terminalbench',
@@ -3201,7 +3201,7 @@ window.BENCH_CATALOG = {
       'name': 'GDPx',
       'publisher': 'GDPx by SemiAnalysis',
       'status': 'Active',
-      'configs': 29,
+      'configs': 30,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/gdpx'
     },
@@ -3210,7 +3210,7 @@ window.BENCH_CATALOG = {
       'name': 'GDPx Recursive Self-Improvement',
       'publisher': 'GDPx by SemiAnalysis',
       'status': 'Active',
-      'configs': 29,
+      'configs': 30,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/gdpx_rsi'
     },
@@ -3219,7 +3219,7 @@ window.BENCH_CATALOG = {
       'name': 'GDPx Chip Design',
       'publisher': 'GDPx by SemiAnalysis',
       'status': 'Active',
-      'configs': 29,
+      'configs': 30,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/gdpx_chip_design'
     },
@@ -3228,7 +3228,7 @@ window.BENCH_CATALOG = {
       'name': 'GDPx Cybersecurity',
       'publisher': 'GDPx by SemiAnalysis',
       'status': 'Active',
-      'configs': 29,
+      'configs': 30,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/gdpx_cybersecurity'
     },
@@ -3237,7 +3237,7 @@ window.BENCH_CATALOG = {
       'name': 'GDPx Biology',
       'publisher': 'GDPx by SemiAnalysis',
       'status': 'Active',
-      'configs': 29,
+      'configs': 30,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/gdpx_biology'
     },
@@ -3246,7 +3246,7 @@ window.BENCH_CATALOG = {
       'name': 'GDPx Quant Trading',
       'publisher': 'GDPx by SemiAnalysis',
       'status': 'Active',
-      'configs': 29,
+      'configs': 30,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/gdpx_quant_trading'
     },
@@ -3255,7 +3255,7 @@ window.BENCH_CATALOG = {
       'name': 'GDPx Hardware Design',
       'publisher': 'GDPx by SemiAnalysis',
       'status': 'Active',
-      'configs': 29,
+      'configs': 30,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/gdpx_hardware_design'
     },
@@ -3264,7 +3264,7 @@ window.BENCH_CATALOG = {
       'name': 'GDPx Materials Science',
       'publisher': 'GDPx by SemiAnalysis',
       'status': 'Active',
-      'configs': 29,
+      'configs': 30,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/gdpx_materials_science'
     },
@@ -3273,7 +3273,7 @@ window.BENCH_CATALOG = {
       'name': 'GDPx Alignment',
       'publisher': 'GDPx by SemiAnalysis',
       'status': 'Active',
-      'configs': 29,
+      'configs': 30,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/gdpx_alignment'
     },
@@ -3282,7 +3282,7 @@ window.BENCH_CATALOG = {
       'name': 'GDPx Software Engineering',
       'publisher': 'GDPx by SemiAnalysis',
       'status': 'Active',
-      'configs': 29,
+      'configs': 30,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/gdpx_software_engineering'
     },
@@ -3292,7 +3292,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 211,
-      'lastResult': '2026-12-19',
+      'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
         'design arena',
@@ -3307,7 +3307,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 111,
-      'lastResult': '2026-12-19',
+      'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/designarena_agentic',
       'aliases': [
         'design arena',
@@ -3322,7 +3322,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 205,
-      'lastResult': '2026-12-19',
+      'lastResult': '2026-12-20',
       'url': 'https://www.benchleader.com/benchmarks/designarena_code',
       'aliases': [
         'design arena',

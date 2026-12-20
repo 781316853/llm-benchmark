@@ -7,8 +7,8 @@ window.DEEPSWE_V10 = {
   source: "DeepSWE",
   url: "https://deepswe.datacurve.ai/",
   version: "v1.0",
-  captured: "2026-12-19",
-  stats: { models: 35 },
+  captured: "2026-12-20",
+  stats: { models: 37 },
   desc: "DeepSWE v1.0 历史榜单(测试了更多模型),作为 v1.1 的补充数据合入展示。",
   models: [
   {
@@ -69,7 +69,7 @@ window.DEEPSWE_V10 = {
     'cost': null,
     'outTok': null,
     'steps': null,
-    'src': 'llm-stats'
+    'src': 'aireleasetracker'
   },
   {
     'name': 'GPT-5.6 Luna',
@@ -80,6 +80,16 @@ window.DEEPSWE_V10 = {
     'outTok': null,
     'steps': null,
     'src': 'llm-stats'
+  },
+  {
+    'name': 'Claude Fable 5',
+    'effort': '-',
+    'pass1': 66.1,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'aireleasetracker'
   },
   {
     'name': 'Hy4 preview',
@@ -100,6 +110,16 @@ window.DEEPSWE_V10 = {
     'outTok': null,
     'steps': null,
     'src': 'llm-stats'
+  },
+  {
+    'name': 'Grok 4.5',
+    'effort': '-',
+    'pass1': 62,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'aireleasetracker'
   },
   {
     'name': 'DeepSeek-V4-Flash-Vision-Exp',
@@ -150,16 +170,6 @@ window.DEEPSWE_V10 = {
     'outTok': 103428,
     'steps': 203,
     'src': 'official'
-  },
-  {
-    'name': 'Grok 4.5',
-    'effort': '-',
-    'pass1': 53,
-    'ci': null,
-    'cost': null,
-    'outTok': null,
-    'steps': null,
-    'src': 'llm-stats'
   },
   {
     'name': 'glm-5-2',
@@ -290,6 +300,16 @@ window.DEEPSWE_V10 = {
     'outTok': 49157,
     'steps': 177,
     'src': 'official'
+  },
+  {
+    'name': 'Composer 2.5',
+    'effort': '-',
+    'pass1': 18,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'aireleasetracker'
   },
   {
     'name': 'grok-build-0-1',
