@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-20',
   'updated': '2026-12-20',
-  'refreshedAt': '2026-12-20 13:27',
+  'refreshedAt': '2026-12-20 20:43',
   'total': 350,
   'benchmarks': [
     {
@@ -542,7 +542,7 @@ window.BENCH_CATALOG = {
       'name': 'AA Progress Index v1',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 738,
+      'configs': 744,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/aa_progress_index',
       'aliases': [
@@ -3414,8 +3414,8 @@ window.BENCH_CATALOG = {
       'name': 'LLM Chess',
       'publisher': 'LLM Chess',
       'status': 'Active',
-      'configs': 157,
-      'lastResult': '2026-12-06',
+      'configs': 161,
+      'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/llmchess_elo',
       'aliases': [
         'llm chess',
@@ -3430,8 +3430,8 @@ window.BENCH_CATALOG = {
       'name': 'LLM Chess Game Duration',
       'publisher': 'LLM Chess',
       'status': 'Saturated',
-      'configs': 189,
-      'lastResult': '2026-12-06',
+      'configs': 193,
+      'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/llmchess_duration',
       'aliases': [
         'llm chess',

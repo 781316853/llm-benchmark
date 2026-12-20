@@ -4,10 +4,10 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-20',
   'stats': {
-    'total': 385,
-    'knownVendor': 356,
+    'total': 381,
+    'knownVendor': 352,
     'otherVendor': 29,
-    'skippedManual': 2684,
+    'skippedManual': 2636,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -960,6 +960,16 @@ window.MODEL_MAP_AUTO = {
       'color': '#35C7A4',
       'aliases': [
         'GPT-6.1 Terra None'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'GPT-6.3 Luna（灰度）',
+      'vendor': 'OpenAI',
+      'color': '#35C7A4',
+      'aliases': [
+        'GPT-6.3 Luna（灰度）',
+        'gpt-6.3-luna-gray'
       ],
       'auto': true
     },

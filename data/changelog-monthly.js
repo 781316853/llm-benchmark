@@ -6,14 +6,14 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-20',
-  'refreshedAt': '2026-12-20 13:27',
+  'refreshedAt': '2026-12-20 20:43',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3603,
-    'afterMerge': 3575,
-    'needsZh': 2383,
-    'translated': 2383,
-    'untranslated': 0
+    'afterToolDedupe': 3604,
+    'afterMerge': 3576,
+    'needsZh': 2384,
+    'translated': 2381,
+    'untranslated': 3
   },
   'zh': {
     '100a7310-42': '增加在外部应用中打开文件的按钮',
@@ -1879,7 +1879,6 @@ window.CHANGELOG_MONTHLY = {
     'c6f69980-113': '为模组的 $.model.complete 调用添加了架构和思考，用于 JSON 回复和扩展思考；结果现在会指明作出回复的模型',
     'c6faf00-101': '在状态行 JSON 输入中新增 workspace.git_worktree，当前目录位于链接的 git 工作树内时会设置',
     'c70353fc-110': 'Amazon Bedrock在兼容型号上支持多Agent V2和Ultra推理； Bedrock Mantle还接受AWS GovCloud区域',
-    'c7250e18-42': '会话菜单新增复制上一条助手消息',
     'c7380f40-151': '[Claude 标签] 修复了频道或工作区的“环境”设置将贵组织的默认值命名为其他值的问题（当工作区或 Slack 页面设置为其他值时）；现在它会显示继承自哪里。',
     'c73b34c0-115': '为模组面板添加了 overflowY=\'scroll\' ，解绑了 ui.key 中的和弦，为正在进行的进度添加了旋转图标，并在模组的 Markdown 中添加了可点击的文件路径',
     'c747e75c-28': '为应用添加模型变体支持',
@@ -2359,7 +2358,6 @@ window.CHANGELOG_MONTHLY = {
     'fbcba024-40': '在 TUI 中新增对工作区的初步支持',
     'fbcce5c0-156': '[网页版 Claude Code] 修复了一些新的云会话因您上次选择的分支已在 GitHub 上被删除而无法启动的问题；现在，这些会话将从仓库的默认分支启动。',
     'fbdf5bd0-50': '为桌面应用添加系统通知支持',
-    'fbef60a0-48': '快捷键解析器支持 Ctrl+_ 组合键',
     'fbffc3c4-62': '在/plugin中添加了“使用方”行，列出了调用名词的模组',
     'fc091a3c-81': '支持在选项选择提示中输入来自日文输入法的全角数字',
     'fc4b06ac-16': '增加波斯尼亚语区域设置',
@@ -2404,7 +2402,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 419,
+      'count': 422,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -4480,6 +4478,27 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
+              'key': '14ba7ca9-161',
+              'text': 'Refined sidebar headers and grouping: Collapsible Pinned and Projects headers, indented rows with a subtle guide rail, cleaner headers without inline chevrons, and Show on row shortened to Show',
+              'date': '2026-12-20',
+              'version': '2.6.6',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.6'
+            },
+            {
+              'key': '942699c0-149',
+              'text': 'Infinite scroll in the Media panel: Browse large sessions in one continuous list instead of clicking Newer and Older. Pages load as you scroll and stay cached when you scroll back up',
+              'date': '2026-12-20',
+              'version': '2.6.6',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.6'
+            },
+            {
+              'key': 'c84a7294-156',
+              'text': 'GUI plugins on Web and remote servers: Experimental GUI plugins now work in OpenCode Web and with remote servers in Desktop, isolated per server while your host server\'s plugins stay loaded',
+              'date': '2026-12-20',
+              'version': '2.6.6',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.6'
+            },
+            {
               'key': '397ebb11-139',
               'text': 'Configurable Prompt Shortcuts: In Settings › Shortcuts › Prompt, you can rebind all five send and newline actions, including using Mod+Enter to send and Enter for a newline',
               'date': '2026-12-19',
@@ -4809,7 +4828,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.4'
             }
           ],
-          'count': 47
+          'count': 50
         },
         {
           'id': 'kimi-code',
@@ -26581,7 +26600,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2025-11',
       'label': '2025年11月',
-      'count': 219,
+      'count': 217,
       'toolCount': 2,
       'multi': [],
       'tools': [
@@ -28033,23 +28052,9 @@ window.CHANGELOG_MONTHLY = {
               'date': '2025-11-04',
               'version': '1.0.21',
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.21'
-            },
-            {
-              'key': 'c7250e18-42',
-              'text': 'Added copy last assistant message to session menu',
-              'date': '2025-11-03',
-              'version': '1.0.18',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.18'
-            },
-            {
-              'key': 'fbef60a0-48',
-              'text': 'Added support for Ctrl+_ key combination in keybind parser',
-              'date': '2025-11-03',
-              'version': '1.0.18',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.18'
             }
           ],
-          'count': 208
+          'count': 206
         },
         {
           'id': 'traecode',

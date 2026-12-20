@@ -13,13 +13,13 @@ window.CODINGPLAN = {
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'supplementUrl': 'https://realapipricing.com/data/points.json',
   'updated': '2026-12-20',
-  'siteUpdated': '2026.12.19',
-  'refreshedAt': '2026-12-20 13:27',
+  'siteUpdated': '2026.12.20',
+  'refreshedAt': '2026-12-20 20:43',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
     'rows': 374,
-    'points': 2070,
+    'points': 2075,
     'aliasMatched': 17,
     'addedPlans': 58,
     'rowsFromRealapi': 137,
@@ -30,11 +30,11 @@ window.CODINGPLAN = {
     'plans': 164,
     'fromCodingplan': 106,
     'fromRealapi': 58,
-    'plansRows': 2274,
+    'plansRows': 2282,
     'realapi': {
-      'points': 413,
+      'points': 416,
       'plans': 75,
-      'rows': 332,
+      'rows': 335,
       'fixed': 105,
       'duplicates': 26,
       'skipped': 29
@@ -67,7 +67,7 @@ window.CODINGPLAN = {
       'url': 'https://realapipricing.com/',
       'repo': 'https://github.com/Fei2411/real-api-pricing',
       'license': 'MIT',
-      'generatedAt': '2026-12-08'
+      'generatedAt': '2026-12-20'
     }
   ],
   'groups': [
@@ -3992,7 +3992,7 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'DeepSeek-V4.1-Flash-1017',
+          'm': 'DeepSeek-V4.1-Flash-1214',
           't': '',
           'u': 0.15,
           'q': [
@@ -4216,7 +4216,7 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'DeepSeek-V4.1-Flash-1017',
+          'm': 'DeepSeek-V4.1-Flash-1214',
           't': '',
           'u': 0.15,
           'q': [
@@ -4239,21 +4239,6 @@ window.CODINGPLAN = {
             1000,
             1000,
             1000
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'DeepSeek',
-          'p': null
-        },
-        {
-          'm': 'DeepSeek-V4.1-Flash-1214',
-          't': '',
-          'u': 0.15,
-          'q': [
-            1333.3,
-            1333.3,
-            1333.3,
-            1333.3
           ],
           's': 'c',
           'w': null,
@@ -4455,7 +4440,7 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'DeepSeek-V4.1-Flash-1017',
+          'm': 'DeepSeek-V4.1-Flash-1214',
           't': '',
           'u': 0.15,
           'q': [
@@ -4478,21 +4463,6 @@ window.CODINGPLAN = {
             2500,
             2500,
             2500
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'DeepSeek',
-          'p': null
-        },
-        {
-          'm': 'DeepSeek-V4.1-Flash-1214',
-          't': '',
-          'u': 0.15,
-          'q': [
-            3333.3,
-            3333.3,
-            3333.3,
-            3333.3
           ],
           's': 'c',
           'w': null,
@@ -4694,7 +4664,7 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'DeepSeek-V4.1-Flash-1017',
+          'm': 'DeepSeek-V4.1-Flash-1214',
           't': '',
           'u': 0.15,
           'q': [
@@ -4717,21 +4687,6 @@ window.CODINGPLAN = {
             5000,
             5000,
             5000
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'DeepSeek',
-          'p': null
-        },
-        {
-          'm': 'DeepSeek-V4.1-Flash-1214',
-          't': '',
-          'u': 0.15,
-          'q': [
-            6666.7,
-            6666.7,
-            6666.7,
-            6666.7
           ],
           's': 'c',
           'w': null,
@@ -4918,7 +4873,7 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'DeepSeek-V4.1-Flash-1017',
+          'm': 'DeepSeek-V4.1-Flash-1214',
           't': '',
           'u': 0.13999999999999999,
           'q': [
@@ -5127,7 +5082,7 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'DeepSeek-V4.1-Flash-1017',
+          'm': 'DeepSeek-V4.1-Flash-1214',
           't': '',
           'u': 0.14,
           'q': [
@@ -25932,6 +25887,36 @@ window.CODINGPLAN = {
           'p': null
         },
         {
+          'm': 'DeepSeek-V4.1-Flash-1214',
+          't': '[峰]',
+          'u': 0.06406725,
+          'q': [
+            96,
+            172.4,
+            608.7,
+            785.5
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
+          'm': 'DeepSeek-V4.1-Flash-1214',
+          't': '[谷]',
+          'u': 0.032033625,
+          'q': [
+            191.9,
+            344.8,
+            1217.5,
+            1570.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
           'm': 'Qwen4-Max',
           't': '',
           'u': 0.2184243750000001,
@@ -26247,6 +26232,36 @@ window.CODINGPLAN = {
         },
         {
           'm': 'DeepSeek-V4.1-Flash-1017',
+          't': '[谷]',
+          'u': 0.028839388888888887,
+          'q': [
+            431.8,
+            775.7,
+            2739.3,
+            3534.6
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
+          'm': 'DeepSeek-V4.1-Flash-1214',
+          't': '[峰]',
+          'u': 0.05767877777777777,
+          'q': [
+            215.9,
+            387.9,
+            1369.7,
+            1767.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
+          'm': 'DeepSeek-V4.1-Flash-1214',
           't': '[谷]',
           'u': 0.028839388888888887,
           'q': [
@@ -26590,6 +26605,36 @@ window.CODINGPLAN = {
           'p': null
         },
         {
+          'm': 'DeepSeek-V4.1-Flash-1214',
+          't': '[峰]',
+          'u': 0.0570855625,
+          'q': [
+            383.8,
+            689.5,
+            2434.9,
+            3141.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
+          'm': 'DeepSeek-V4.1-Flash-1214',
+          't': '[谷]',
+          'u': 0.02854278125,
+          'q': [
+            767.7,
+            1379.1,
+            4869.9,
+            6283.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
           'm': 'Qwen4-Max',
           't': '',
           'u': 0.1946217187500001,
@@ -26905,6 +26950,36 @@ window.CODINGPLAN = {
         },
         {
           'm': 'DeepSeek-V4.1-Flash-1017',
+          't': '[谷]',
+          'u': 0.0256269,
+          'q': [
+            1919.2,
+            3447.7,
+            12174.7,
+            15709.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
+          'm': 'DeepSeek-V4.1-Flash-1214',
+          't': '[峰]',
+          'u': 0.0512538,
+          'q': [
+            959.6,
+            1723.9,
+            6087.4,
+            7854.6
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
+          'm': 'DeepSeek-V4.1-Flash-1214',
           't': '[谷]',
           'u': 0.0256269,
           'q': [
@@ -42808,6 +42883,26 @@ window.CODINGPLAN = {
             102
           ],
           'd': '2026-11-20~2026-12-03'
+        },
+        {
+          'm': 'Gemini 4 Helium',
+          't': '',
+          'u': 0.1142,
+          'q': [
+            137.1,
+            256.6,
+            1190,
+            1758.8
+          ],
+          's': 'r',
+          'w': 'geminiHelium',
+          'b': 'Gemini',
+          'p': [
+            10.2,
+            0.51,
+            51
+          ],
+          'd': '2026-11-20~2026-12-19'
         }
       ]
     },
@@ -42843,12 +42938,12 @@ window.CODINGPLAN = {
         {
           'm': 'Gemini 4 Neon',
           't': '',
-          'u': 0.1441,
+          'u': 0.1362,
           'q': [
-            543.6,
-            1017.4,
-            4718.8,
-            6974.3
+            575.2,
+            1076.5,
+            4992.9,
+            7379.4
           ],
           's': 'r',
           'w': 'gemini',
@@ -42858,7 +42953,27 @@ window.CODINGPLAN = {
             1.02,
             102
           ],
-          'd': '2026-11-23~2026-12-05'
+          'd': '2026-12-05~2026-12-19'
+        },
+        {
+          'm': 'Gemini 4 Helium',
+          't': '',
+          'u': 0.0885,
+          'q': [
+            885.1,
+            1656.6,
+            7683.8,
+            11356.5
+          ],
+          's': 'r',
+          'w': 'geminiHelium',
+          'b': 'Gemini',
+          'p': [
+            10.2,
+            0.51,
+            51
+          ],
+          'd': '2026-12-05~2026-12-20'
         }
       ]
     },
@@ -42894,12 +43009,12 @@ window.CODINGPLAN = {
         {
           'm': 'Gemini 4 Neon',
           't': '',
-          'u': 0.0882,
+          'u': 0.0676,
           'q': [
-            1776,
-            3323.9,
-            15417.1,
-            22786.3
+            2317.2,
+            4336.7,
+            20115,
+            29729.7
           ],
           's': 'r',
           'w': 'gemini',
@@ -42909,7 +43024,27 @@ window.CODINGPLAN = {
             1.02,
             102
           ],
-          'd': '2026-11-23~2026-11-25'
+          'd': '2026-12-05~2026-12-19'
+        },
+        {
+          'm': 'Gemini 4 Helium',
+          't': '',
+          'u': 0.0439,
+          'q': [
+            3565.8,
+            6673.7,
+            30954.6,
+            45750.5
+          ],
+          's': 'r',
+          'w': 'geminiHelium',
+          'b': 'Gemini',
+          'p': [
+            10.2,
+            0.51,
+            51
+          ],
+          'd': '2026-12-05~2026-12-20'
         }
       ]
     },
