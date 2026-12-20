@@ -154,8 +154,8 @@ window.MODEL_MAP = {
     // 滚动 API 名 "deepseek-flash" 自 2026-10-17 起由 1017 提供(官方更新页),归入本行。
     // ⚠ ModelDial feed 同时单列旧构建(...expires-on-0910),滚动条目即当前 1017;
     //    下一构建发布时须把该滚动名重新指到新行,否则会把新模型算到 1017 头上。
-    { id: "DeepSeek V4.1 Flash", vendor: "DeepSeek", color: "#5A74FE", aliases: ["DeepSeek V4.1 Flash", "DeepSeek V4.1 Flash (max)", "DeepSeek-V4.1-Flash", "deepseek-v4.1-flash", "deepseek-v4.1-flash-e0910", "deepseek-v4.1-flash-expires-on-0910", "DeepSeek-V4.1-Flash-20260910", "deepseek-v4.1-flash-20260910"] },
-    { id: "DeepSeek V4.1 Flash 1017", vendor: "DeepSeek", color: "#82A6FE", aliases: ["DeepSeek V4.1 Flash 1017", "DeepSeek-V4.1-Flash-1017", "deepseek-v4.1-flash-1017", "DeepSeek-V4.1-Flash-20261017", "deepseek-v4.1-flash-20261017", "deepseek-deepseek-v4-1-flash-1017", "deepseek-deepseek-v4.1-flash-1017", "deepseek-flash"] },
+    { id: "DeepSeek V4.1 Flash", vendor: "DeepSeek", color: "#5A74FE", aliases: ["DeepSeek V4.1 Flash", "DeepSeek V4.1 Flash (max)", "DeepSeek-V4.1-Flash", "deepseek-v4.1-flash", "deepseek-v4.1-flash-e0910", "deepseek-v4.1-flash-expires-on-0910", "DeepSeek-V4.1-Flash-20260910", "deepseek-v4.1-flash-20260910", "DeepSeek 0910", "DeepSeek-V4.1-Flash-0910", "V4.1-Flash-0910"] },
+    { id: "DeepSeek V4.1 Flash 1017", vendor: "DeepSeek", color: "#82A6FE", aliases: ["DeepSeek V4.1 Flash 1017", "DeepSeek-V4.1-Flash-1017", "deepseek-v4.1-flash-1017", "DeepSeek-V4.1-Flash-20261017", "deepseek-v4.1-flash-20261017", "deepseek-deepseek-v4-1-flash-1017", "deepseek-deepseek-v4.1-flash-1017", "deepseek-flash", "DeepSeek 1017", "V4.1-Flash-1017"] },
     { id: "DeepSeek V4 Flash Vision Exp", vendor: "DeepSeek", color: "#6286FE", aliases: ["DeepSeek-V4-Flash-Vision-Exp", "DeepSeek V4 Flash Vision Exp", "deepseek-v4-flash-vision-exp"] },
     { id: "Gemini 3.1 Flash Lite", vendor: "Google", color: "#7AB0F8", aliases: ["Gemini 3.1 Flash Lite", "gemini-3.1-flash-lite", "Gemini 3.1 Flash Lite Preview", "gemini-3.1-flash-lite-preview"] },
     { id: "GPT-5.1",          vendor: "OpenAI",    color: "#28BFA8", aliases: ["GPT 5.1", "gpt-5.1"] },
@@ -282,7 +282,7 @@ window.MODEL_MAP = {
     //   V4.1-Flash 新构建 1214,与 1017 同属 V4.1 Flash 但 Agent 能力重训,按站规与基名/1017 分列建档。
     //   别名覆盖官方写法(DeepSeek-V4.1-Flash-1214、正文 V4.1-Flash-1214)、slug、ModelDial 的
     //   「DeepSeek V4.1 Flash (1214)」括号写法与 Octathlon 的 deepseek-v4-1-flash-1214。
-    { id: "DeepSeek V4.1 Flash 1214", vendor: "DeepSeek", color: "#A0B9FE", aliases: ["DeepSeek V4.1 Flash 1214", "DeepSeek-V4.1-Flash-1214", "deepseek-v4.1-flash-1214", "V4.1-Flash-1214", "DeepSeek-V4.1-Flash-20261214", "deepseek-v4.1-flash-20261214", "deepseek-deepseek-v4-1-flash-1214", "deepseek-deepseek-v4.1-flash-1214", "deepseek-v4-1-flash-1214", "DeepSeek V4.1 Flash (1214)", "DeepSeek-V4.1-Flash-20261214 (Max)", "DeepSeek-V4.1-Flash-20261214 (max)", "deepseek-v4.1-flash-20261214 (max)", "DeepSeek V4.1 Flash 12-14", "deepseek-v4.1-flash-12-14"] },
+    { id: "DeepSeek V4.1 Flash 1214", vendor: "DeepSeek", color: "#A0B9FE", aliases: ["DeepSeek V4.1 Flash 1214", "DeepSeek-V4.1-Flash-1214", "deepseek-v4.1-flash-1214", "V4.1-Flash-1214", "DeepSeek-V4.1-Flash-20261214", "deepseek-v4.1-flash-20261214", "deepseek-deepseek-v4-1-flash-1214", "deepseek-deepseek-v4.1-flash-1214", "deepseek-v4-1-flash-1214", "DeepSeek V4.1 Flash (1214)", "DeepSeek-V4.1-Flash-20261214 (Max)", "DeepSeek-V4.1-Flash-20261214 (max)", "deepseek-v4.1-flash-20261214 (max)", "DeepSeek V4.1 Flash 12-14", "deepseek-v4.1-flash-12-14", "DeepSeek 1214"] },
     // Google DeepMind 2026-12-18 发布 Gemini 4 代号家族第三款 Helium(元素命名,与 Argon/Carbon/Hydrogen 同族)。
     //   官方页把产品名写作「Gemini Helium」,ModelDial 的裸 slug 是 google/gemini-helium,
     //   故 canonical 取「Gemini 4 Helium」并登记两种官方写法 + 裸 slug 两种连字符形式。

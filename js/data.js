@@ -70,14 +70,69 @@
   function normLight(s) {
     return norm(stripTailEffort(stripParen(s)));
   }
+  // ===== 通用归并规则(2026-12-20):日期/构建号快照 + 渠道前缀 =====
+  // 背景:同一模型常以「构建日期」或「宿主渠道」变体出现(DeepSeek-V4.1-Flash-20261214、
+  // DeepSeek 1017、Octathlon - deepseek-v4-1-flash-1214、hf-org/model …),旧实现只认
+  // 原样/去括号/去 effort 三种键,这些写法会被 profile 成独立「其他」行(总览里出现
+  // 单榜幽灵行)。此处把「剥日期」「剥渠道前缀」也纳入候选键,并让 canon 优先命中手工条目。
+  function usableBase(t) {
+    t = String(t || "").replace(/[\s\-_/.]+$/, "");
+    return t.length > 1 && /[a-z]/i.test(t) ? t : null;
+  }
+  // 是否为「日期/构建号」记号:0910、1017、1214(MM/DD 或 YY/MM)、20261017(YYYYMMDD)、2026-10-17
+  function dateToken(v) {
+    v = String(v || "").replace(/[\-_.\/\s]/g, "");
+    var mo, da;
+    if (/^\d{8}$/.test(v)) { mo = +v.slice(4, 6); da = +v.slice(6); return mo >= 1 && mo <= 12 && da >= 1 && da <= 31; }
+    if (/^\d{6}$/.test(v)) { mo = +v.slice(2, 4); da = +v.slice(4); return mo >= 1 && mo <= 12 && da >= 1 && da <= 31; }
+    if (/^\d{4}$/.test(v)) { mo = +v.slice(0, 2); da = +v.slice(2); return mo >= 1 && mo <= 12 && da >= 1 && da <= 31; }
+    return false;
+  }
+  // 剥离结尾的日期/构建号(可带括号或连字符分隔,最多两层,如 "-20261214 (max)" 先剥 effort 再剥日期)
+  function stripDateTail(s) {
+    var orig = String(s || "").trim(), str = orig, guard = 0, m;
+    while (guard++ < 3) {
+      // 结尾 "(20261017)" / "(0910)"(平衡括号内是日期)
+      m = str.match(/^(.*?)[\s\-_.\/]*\(([^)]+)\)\s*$/);
+      if (m && dateToken(m[2])) {
+        var r0 = usableBase(m[1]);
+        if (r0) { str = r0; continue; }
+        return orig;
+      }
+      // 结尾 "-20261017" / "-0910" / "-2026-10-17"(连字符/斜杠/点分隔的数值尾巴)
+      m = str.match(/^(.*?)[\s\-_.\/]+(\d{1,4}(?:[\-_.\/]\d{1,2}){0,2})$/);
+      if (m && dateToken(m[2])) {
+        var r1 = usableBase(m[1]);
+        if (r1) { str = r1; continue; }
+        return orig;
+      }
+      break;
+    }
+    return str;
+  }
+  // 剥离「宿主/评测渠道」前缀("Octathlon - " / "Claude Code - " / "hf-" / "replicate-" 等)。
+  // 只剥已知工具/平台名,避免把模型自身的 " - " 段误当渠道。
+  var CHANNEL_PREFIX = /^(?:hf|hugging[\s\-_.]?face|replicate|civitai|modelscope|ollama|openrouter|vllm|sglang|lm[\s\-_.]?studio|octathlon|modeldial|terminal[\s\-_.]?bench|swe[\s\-_.]?bench|arena[\s\-_.]?agent|arena|ai[\s\-_.]?coding[\s\-_.]?daily|deepseek[\s\-_.]?harness|claude[\s\-_.]?code|codex[\s\-_.]?cli|codex|cursor[\s\-_.]?cli|cursor|gemini[\s\-_.]?cli|openhands|qwen[\s\-_.]?code|copilot|aider|cline|kilo[\s\-_.]?code|roo[\s\-_.]?code|zed|antigravity|windsurf|cascade|devin|codebuddy|trae|qoder|continue|sourcegraph|cody|sweep|junie|opencode|kimi[\s\-_.]?cli|amp|goose)\s*[-–—_]\s*/i;
+  function stripChannelPrefix(s) {
+    return String(s || "").trim().replace(CHANNEL_PREFIX, "")
+      .replace(/^(?:[a-z0-9][\s\-_.]?){1,4}[\/\\]/i, ""); // hf-org/model 形式
+  }
   // 匹配候选键:同一原始名的多种写法策略取并集,任一命中别名索引即视为同一模型。
-  // 依次为:原样归一 / 仅去括号 / 去括号后再去尾部 effort。
+  // 依次为:原样归一 / 仅去括号 / 去 effort / 去日期 / 去渠道前缀 / 前缀+effort / 前缀+日期。
   // 去括号后的名字(如 "Qwen4-Max (xHigh)" → "qwen4-max")比剥掉尾部 Max 的宽松键("qwen4")
   // 更贴近模型身份,必须先于 effort 剥离匹配:否则带括号 effort 的 Qwen4-Max 行会被抢先归到
   // 单独建档的 Qwen4,webdev / Agent Arena / llm2014 三榜数据在总览被拆散。
   function keyCandidates(raw) {
     var base = stripParen(raw);
-    return [norm(raw), norm(base), norm(stripTailEffort(base))];
+    var noEffort = stripTailEffort(base);
+    var noDate = stripDateTail(noEffort);
+    var noPfx = stripChannelPrefix(base);
+    var cands = [norm(raw), norm(base), norm(noEffort), norm(noDate),
+                 norm(stripDateTail(base)), norm(noPfx), norm(stripTailEffort(noPfx)),
+                 norm(stripDateTail(stripTailEffort(noPfx)))];
+    var out = [], seen = {};
+    cands.forEach(function (k) { if (k && !seen[k]) { seen[k] = 1; out.push(k); } });
+    return out;
   }
 
   // 构建别名索引:先手工 models.js,再自动 models-auto.js;
@@ -115,6 +170,9 @@
   // 根据原始模型名解析 canonical;未命中别名索引则按归一键自动归并
   function canon(raw) {
     var cs = keyCandidates(raw), i, c;
+    // 第一轮只认手工条目:auto 档案(含日期后缀的自动建档)与手工条目同键时,手工优先
+    // 才不会把手工条目的变体写法抢去「其他」行(2026-12-20 起两轮解析)。
+    for (i = 0; i < cs.length; i++) { c = cs[i] && aliasIndex[cs[i]]; if (c && !c.auto) return c; }
     for (i = 0; i < cs.length; i++) { c = cs[i] && aliasIndex[cs[i]]; if (c) return c; }
     // 自动匹配:逐个候选键查已建档的未登记模型
     for (i = 0; i < cs.length; i++) { c = cs[i] && autoIndex[cs[i]]; if (c) return c; }
