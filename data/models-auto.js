@@ -4,10 +4,10 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-20',
   'stats': {
-    'total': 380,
-    'knownVendor': 351,
+    'total': 385,
+    'knownVendor': 356,
     'otherVendor': 29,
-    'skippedManual': 2635,
+    'skippedManual': 2684,
     'skippedNonModel': 5
   },
   'canonical': [

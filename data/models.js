@@ -282,7 +282,7 @@ window.MODEL_MAP = {
     //   V4.1-Flash 新构建 1214,与 1017 同属 V4.1 Flash 但 Agent 能力重训,按站规与基名/1017 分列建档。
     //   别名覆盖官方写法(DeepSeek-V4.1-Flash-1214、正文 V4.1-Flash-1214)、slug、ModelDial 的
     //   「DeepSeek V4.1 Flash (1214)」括号写法与 Octathlon 的 deepseek-v4-1-flash-1214。
-    { id: "DeepSeek V4.1 Flash 1214", vendor: "DeepSeek", color: "#A0B9FE", aliases: ["DeepSeek V4.1 Flash 1214", "DeepSeek-V4.1-Flash-1214", "deepseek-v4.1-flash-1214", "V4.1-Flash-1214", "DeepSeek-V4.1-Flash-20261214", "deepseek-v4.1-flash-20261214", "deepseek-deepseek-v4-1-flash-1214", "deepseek-deepseek-v4.1-flash-1214", "DeepSeek V4.1 Flash (1214)", "deepseek-v4-1-flash-1214", "DeepSeek V4.1 Flash 12-14", "deepseek-v4.1-flash-12-14"] },
+    { id: "DeepSeek V4.1 Flash 1214", vendor: "DeepSeek", color: "#A0B9FE", aliases: ["DeepSeek V4.1 Flash 1214", "DeepSeek-V4.1-Flash-1214", "deepseek-v4.1-flash-1214", "V4.1-Flash-1214", "DeepSeek-V4.1-Flash-20261214", "deepseek-v4.1-flash-20261214", "deepseek-deepseek-v4-1-flash-1214", "deepseek-deepseek-v4.1-flash-1214", "deepseek-v4-1-flash-1214", "DeepSeek V4.1 Flash (1214)", "DeepSeek-V4.1-Flash-20261214 (Max)", "DeepSeek-V4.1-Flash-20261214 (max)", "deepseek-v4.1-flash-20261214 (max)", "DeepSeek V4.1 Flash 12-14", "deepseek-v4.1-flash-12-14"] },
     // Google DeepMind 2026-12-18 发布 Gemini 4 代号家族第三款 Helium(元素命名,与 Argon/Carbon/Hydrogen 同族)。
     //   官方页把产品名写作「Gemini Helium」,ModelDial 的裸 slug 是 google/gemini-helium,
     //   故 canonical 取「Gemini 4 Helium」并登记两种官方写法 + 裸 slug 两种连字符形式。
