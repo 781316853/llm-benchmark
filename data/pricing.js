@@ -19,7 +19,7 @@ window.PRICING = {
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'updated': '2026-12-20',
-  'refreshedAt': '2026-12-20 12:06',
+  'refreshedAt': '2026-12-20 13:27',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -31,7 +31,7 @@ window.PRICING = {
     'withPricing': 2247,
     'comparable': 1459,
     'models': 131,
-    'unresolved': 15,
+    'unresolved': 16,
     'ranked': 43,
     'supplemented': 1,
     'carriedOver': 1,
@@ -602,15 +602,6 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'Gemini Helium',
-      'slug': 'gemini-helium',
-      'inputCnyPerM': 10.2,
-      'cacheCnyPerM': 0.51,
-      'outputCnyPerM': 51,
-      'costPerM': 1.1985,
-      'priceSource': 'codingplan.fyi'
-    },
-    {
       'id': 'Claude Haiku 4.5',
       'slug': 'claude-haiku-4-5',
       'inputCnyPerM': 6.8,
@@ -998,8 +989,8 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'LongCat 2.5',
-      'slug': 'longcat-2-5',
+      'id': 'LongCat 2.0',
+      'slug': 'longcat-2-0',
       'inputCnyPerM': 2.04,
       'cacheCnyPerM': 0.0408,
       'outputCnyPerM': 8.16,
@@ -1007,8 +998,8 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'LongCat-2.0',
-      'slug': 'longcat-2-0',
+      'id': 'LongCat 2.5',
+      'slug': 'longcat-2-5',
       'inputCnyPerM': 2.04,
       'cacheCnyPerM': 0.0408,
       'outputCnyPerM': 8.16,
@@ -1097,7 +1088,7 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'Nemotron 3 Super',
+      'id': 'nemotron-3-super',
       'slug': 'nemotron-3-super',
       'inputCnyPerM': 0.102,
       'cacheCnyPerM': 0.102,

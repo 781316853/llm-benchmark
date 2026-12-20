@@ -4,10 +4,10 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-20',
   'stats': {
-    'total': 386,
-    'knownVendor': 357,
+    'total': 380,
+    'knownVendor': 351,
     'otherVendor': 29,
-    'skippedManual': 2680,
+    'skippedManual': 2635,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -506,22 +506,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'DeepSeek V4.1 Flash (1214)',
-      'vendor': 'DeepSeek',
-      'color': '#6E8CFF',
-      'aliases': [
-        'DeepSeek V4.1 Flash (1214)',
-        'DeepSeek V4.1 Flash 1214',
-        'DeepSeek V4.1 Flash 1214 (max)',
-        'DeepSeek-V4.1-Flash (1214)',
-        'DeepSeek-V4.1-Flash-1214',
-        'Deepseek V4.1 Flash 1214',
-        'deepseek-v4-1-flash-1214',
-        'deepseek-v4.1-flash-1214'
-      ],
-      'auto': true
-    },
-    {
       'id': 'DeepSeek-R1-0528',
       'vendor': 'DeepSeek-AI',
       'color': '#9298A1',
@@ -565,15 +549,6 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'DeepSeeK-V3.2-671B-A37B',
         'DeepSeek-V3.2-671B-A37B'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'DeepSeek-V4.1-Flash-20261214 (Max)',
-      'vendor': 'DeepSeek',
-      'color': '#6E8CFF',
-      'aliases': [
-        'DeepSeek-V4.1-Flash-20261214 (Max)'
       ],
       'auto': true
     },
@@ -1189,22 +1164,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Gemini 3.0 Pro',
+      'id': 'Gemini 3.0 Pro (Preview 11-2025)',
       'vendor': 'Google DeepMind',
       'color': '#9298A1',
       'aliases': [
-        'Gemini 3.0 Pro',
         'Gemini 3.0 Pro (Preview 11-2025)'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Gemini 4 Helium',
-      'vendor': 'Google',
-      'color': '#6BA5F7',
-      'aliases': [
-        'Gemini 4 Helium',
-        'gemini-4-helium'
       ],
       'auto': true
     },
@@ -1280,15 +1244,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Gemma 3 - 12B (IT)'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Gemma 4',
-      'vendor': 'Google',
-      'color': '#6BA5F7',
-      'aliases': [
-        'Gemma 4'
       ],
       'auto': true
     },
@@ -2017,10 +1972,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'LongCat-2.0',
+      'id': 'LongCat 2.0',
       'vendor': 'Meituan',
       'color': '#DFC24E',
       'aliases': [
+        'LongCat 2.0',
         'LongCat-2.0'
       ],
       'auto': true
@@ -2570,15 +2526,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Nemotron 3 Nano',
-      'vendor': 'NVIDIA',
-      'color': '#9FD12C',
-      'aliases': [
-        'Nemotron 3 Nano'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Nemotron 3 Nano 30B',
       'vendor': 'NVIDIA',
       'color': '#9FD12C',
@@ -2597,29 +2544,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Nemotron 3 Super',
-      'vendor': 'NVIDIA',
-      'color': '#9FD12C',
-      'aliases': [
-        'Nemotron 3 Super'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Nemotron 3.5 Bolt',
       'vendor': 'NVIDIA',
       'color': '#9FD12C',
       'aliases': [
         'Nemotron 3.5 Bolt'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Nemotron 3.5 Bolt 74B',
-      'vendor': 'NVIDIA',
-      'color': '#9FD12C',
-      'aliases': [
-        'Nemotron 3.5 Bolt 74B'
       ],
       'auto': true
     },
@@ -2666,15 +2595,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#9FD12C',
       'aliases': [
         'Nemotron 3.5 Super VL 120B A12B NVFP4'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Nemotron Labs Dory 1.0 4B',
-      'vendor': 'NVIDIA',
-      'color': '#9FD12C',
-      'aliases': [
-        'Nemotron Labs Dory 1.0 4B'
       ],
       'auto': true
     },

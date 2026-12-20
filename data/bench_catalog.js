@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-20',
   'updated': '2026-12-20',
-  'refreshedAt': '2026-12-20 11:47',
+  'refreshedAt': '2026-12-20 13:27',
   'total': 350,
   'benchmarks': [
     {

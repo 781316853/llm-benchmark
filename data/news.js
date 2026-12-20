@@ -2,14 +2,90 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-19',
+  'updated': '2026-12-20',
   'retentionDays': 2,
   'types': [
     '要闻',
     '开发生态',
-    '模型发布'
+    '模型发布',
+    '技术与洞察',
+    '产品应用',
+    '行业动态',
+    '其他'
   ],
   'items': [
+    {
+      'date': '2026-12-20',
+      'title': 'Anthropic 宣布扩大 Claude 的 AI 研究保护措施',
+      'brief': 'Anthropic 宣布扩大 Claude 的 AI 研究保护措施，从下一代 Opus 起，阻止涉及 LLM 预训练数据、分词器、架构、优化器和规模扩展的工作，适用于所有模型规模。',
+      'url': 'https://www.anthropic.com/news/expanding-safeguards-ai-research',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-20',
+      'title': 'OpenAI 重置了用户使用额度',
+      'brief': 'OpenAI 员工 Tibo ，此前在 X 回应用户关于 每日重置 的帖子时宣布，重置将在太平洋时间 12 月 19 日下午 4 点 前、即北京时间 20 日早 8 点 前到来。随后在北京时间 20 日早 6 点 21 分 ， Tibo 再次引用原帖发文“Back to 100%”，确认额度重置已完成。',
+      'url': 'https://x.com/thsottiaux/status/2134413765903069224',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-20',
+      'title': 'Prime Intellect 发布并开源 INTELLECT-4 模型',
+      'brief': 'Prime Intellect 发布并开源 INTELLECT-4 ，这是一款面向长期编程和知识工作的 递归语言模型 。',
+      'url': 'https://huggingface.co/PrimeIntellect/INTELLECT-4',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-20',
+      'title': 'OpenAI 工程师：6.3 Astra 自动补全预测广泛开放',
+      'brief': 'OpenAI 工程师 Keyan Zhang 表示，使用 6.3 Astra 的 Composer 自动补全预测功能已广泛向 Codex 桌面版 Plus 用户和 ChatGPT Pro 用户开放，无需额外付费。该功能会在输入框中提供预测补全文本。',
+      'url': 'https://x.com/keyanzhang/status/2134053236848083290',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-20',
+      'title': 'Grok Build 为云端 agent 增加测试版 Mac 虚拟机和 Android 模拟器支持',
+      'brief': 'Grok Build 为云端 agent 增加测试版 macOS 虚拟机，并在 Linux 环境中支持 嵌套虚拟化 ，让 agent 能够运行 Android 模拟器 。',
+      'url': 'https://grok.com/news/grok-build-adds-mac-vms',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-20',
+      'title': 'Higgsfield AI 上线 Anime Studio',
+      'brief': 'Higgsfield AI 发布 Anime Studio ，这是一款用于构建动漫世界、设计角色、编排故事和安排场景的视频创作工具。',
+      'url': 'https://x.com/higgsfield/status/2134288526623588441',
+      'source': '橘鸦AI早报',
+      'type': '产品应用'
+    },
+    {
+      'date': '2026-12-20',
+      'title': 'OpenAI 研究：Codex 11 月研究设计决策数量是 4 月的 16 倍',
+      'brief': 'OpenAI 一项内部研究发现，随着 AI 智能体 在研究工作中的使用增加， Codex 在 11 月 作出的研究设计决策数量达到 4 月 的 16 倍 ；在研究人员的对话中， 20% 包含至少一项由智能体作出的研究设计决策。',
+      'url': 'https://openai.com/index/human-oversight-of-ai-research/',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-20',
+      'title': 'Elon Musk：Grok Bot 运营须盈亏平衡或用户同意用数据训练 Grok',
+      'brief': '多名用户反馈， Grok Bot 出现使用额度异常消耗的问题。',
+      'url': 'https://x.com/elonmusk/status/2134430783687499789',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-12-20',
+      'title': 'Google DeepMind 工程师介绍 Gemini 产品线分工',
+      'brief': 'Google DeepMind 工程师 Philipp Schmid 梳理了 Gemini 分工，称 Helium 已去掉数字 4 ，命名仍在调整：',
+      'url': 'https://x.com/_philschmid/status/2134105894296444929',
+      'source': '橘鸦AI早报',
+      'type': '其他'
+    },
     {
       'date': '2026-12-19',
       'title': 'Google 正式发布 Gemini Helium：输出更省，编码最快提速 2 倍',
@@ -89,46 +165,6 @@ window.NEWS = {
       'url': 'https://pass.omp.sh/',
       'source': '橘鸦AI早报',
       'type': '开发生态'
-    },
-    {
-      'date': '2026-12-19',
-      'title': 'Vercel 调整 Token Pass 订阅，新增每月 5 美元和 20 美元两档',
-      'brief': 'Vercel 的 Token Pass 现面向 Hobby 和 Pro 用户提供两档按团队订阅的方案。基础版每月 5 美元 ，提供最高 100 美元 的模型用量，每个 5 小时 窗口最多使用月度额度的 20% ；Plus 版每月 20 美元 ，提供最高 200 美元 的月度用量，不设 5 小时 上限。',
-      'url': 'https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-19',
-      'title': 'Anthropic 推出自托管 Claude Managed Agents，面向符合条件的机构私测',
-      'brief': 'Anthropic 推出自托管的 Claude Managed Agents ，支持机构在自己的云环境或本地数据中心运行自主 agent 。',
-      'url': 'https://x.com/ClaudeDevs/status/2134007389573517371',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-18',
-      'title': 'Anthropic 公开 Claude 参与提出的数百项生物学猜想，资助科学家验证',
-      'brief': 'Anthropic 上线了开放目录 Claude Conjectures ，首批公布 数百项 分子生物学猜想。研究团队先使用内部模型 Model 4 开展了 7 周 研究，随后换用 Model 7 。接下来的 4 周 里，团队发现了约 75% 最终入选的猜想。按相同的输出 token 数计算，获得最高两档评分的研究线索数量也增至此前约 10 倍 。',
-      'url': 'https://www.anthropic.com/conjectures',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-18',
-      'title': 'Claude 测试电脑端跨应用语音输入和手机端双向翻译',
-      'brief': 'Anthropic 在 Claude 桌面端推出 Quick Write 测试版。启用后，用户可以在其他应用里按住快捷键口述，文字会出现在光标处。用户也可以让 Claude 起草文本，或改写选中的文字。',
-      'url': 'https://claude.com/resources/articles/talk-instead-of-type',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-18',
-      'title': 'Mistral 联合 NVIDIA 推出 Mistral 5 Flash 与 Nano 预览版权重',
-      'brief': 'Mistral 推出 Mistral 5 系列预览版，首批包括 Flash 和 Nano 两款模型，并开放权重。',
-      'url': 'https://mistral.ai/news/mistral-5/',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
     }
   ]
 };

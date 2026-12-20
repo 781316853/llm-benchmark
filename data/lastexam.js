@@ -14,7 +14,7 @@ window.LASTEXAM = {
   'officialUrl': 'https://agents-last-exam.org/leaderboard',
   'version': 'v1.1',
   'updated': '2026-12-20',
-  'refreshedAt': '2026-12-20 12:05',
+  'refreshedAt': '2026-12-20 13:27',
   'stats': {
     'tasks': 122,
     'entries': 42,
