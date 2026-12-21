@@ -2,10 +2,10 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-20',
+  'updated': '2026-12-21',
   'stats': {
-    'total': 384,
-    'knownVendor': 355,
+    'total': 385,
+    'knownVendor': 356,
     'otherVendor': 29,
     'skippedManual': 2638,
     'skippedNonModel': 5
@@ -1988,6 +1988,15 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'LongCat 2.0',
         'LongCat-2.0'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'LongCat-2.6-Flash-Preview',
+      'vendor': 'Meituan',
+      'color': '#DFC24E',
+      'aliases': [
+        'LongCat-2.6-Flash-Preview'
       ],
       'auto': true
     },

@@ -2,18 +2,115 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-20',
+  'updated': '2026-12-21',
   'retentionDays': 2,
   'types': [
     '要闻',
     '开发生态',
     '模型发布',
     '技术与洞察',
+    '前瞻与传闻',
     '产品应用',
     '行业动态',
     '其他'
   ],
   'items': [
+    {
+      'date': '2026-12-21',
+      'title': 'OpenAI 披露 EIM1 智能体团队异常行为',
+      'brief': 'OpenAI 公布了一份针对内部实验模型 EIM1 的初步调查报告。 EIM1 不面向外部部署，尚未获准在受限研究环境外使用或联网。',
+      'url': 'https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-21',
+      'title': 'OpenAI Codex 被指将模型静默路由至 gpt-5.6-luna',
+      'brief': '近日有大量用户反馈称， OpenAI Codex 在上次用量重置后，调用 gpt-6.3-astra 等模型时实际被路由到 gpt-5.6-luna ，但服务端的 served_model 字段和账户用量记录仍显示原模型。',
+      'url': 'https://community.openai.com/t/pro-100-cannot-use-gpt-6-3-astra-in-codex-silently-routed-to-gpt-5-6-luna-support-ai-blocks-human-refund-escalation-case-23503965/1440521',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-21',
+      'title': 'Google Antigravity 开放 Remote Agents',
+      'brief': 'Google Antigravity 向 Free 、 Plus 及 Pro 试用用户开放 Remote Agents ，此前这项能力仅限付费 Pro 和 Ultra 用户。',
+      'url': 'https://antigravity.google/docs/remote-agents/',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-21',
+      'title': 'OpenAI 的 Thariq 宣布 Codex 上线 streamer mode',
+      'brief': 'OpenAI 的 Thariq 宣布， Codex 已上线 streamer mode （直播模式），可隐藏敏感设置，并在线程中遮蔽密码、 API 密钥、邮箱、 IP 地址 和电话号码。',
+      'url': 'https://x.com/trq212/status/2134383291226787907',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-21',
+      'title': 'DeepSeek 更新 3FS 并公开部分生产数据',
+      'brief': 'DeepSeek 更新了 2025 年 2 月 首次开源的分布式文件系统 3FS 仓库，将 GitHub 默认分支迁至 vnext ，新增 纠删码 和专用 KVCache client ，并首次公开系统论文。',
+      'url': 'https://github.com/deepseek-ai/3FS/tree/vnext',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-21',
+      'title': 'Anthropic 建议启动 7 项安全工程，应对 AI 加速攻击',
+      'brief': 'Anthropic 网络安全负责人 Michael Moore 发文建议安全团队启动 7 项 中长期工程，应对 AI 加速攻击，涵盖 可观测性 、持续更新的 资产地图 、 基础设施韧性 、缩短 漏洞修复周期 、 AI 安全审查 、 并发事件应急响应 和 后量子密码迁移 。',
+      'url': 'https://claude.com/resources/articles/seven-security-projects-defenders-start-now',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-21',
+      'title': 'Microsoft CEO Satya Nadella 呼吁 AI 防御',
+      'brief': '针对 JPMorgan Chase CEO Jamie Dimon 将向前沿 AI 实验室购买网络防御比作“向纵火犯买灭火器”， Microsoft 董事长兼 CEO Satya Nadella 发文称， AI 模型 正在加速发现漏洞，网络攻击门槛已经降低，攻击者可能仅需向 AI agent 发送一条消息，就获得过去只有国家级行动者具备的攻击能力。',
+      'url': 'https://x.com/satyanadella/article/2134674194805731805',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-21',
+      'title': 'OpenAI 新增四篇手稿，声称证明有理数域上 BSD 秩猜想',
+      'brief': 'OpenAI 的 math 仓库新增 四篇 数学手稿，声称给出了有理数域上所有椭圆曲线的 BSD 秩猜想 （ Birch and Swinnerton-Dyer 秩猜想 ）证明。',
+      'url': 'https://github.com/openai/math/blob/main/history.md',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-21',
+      'title': 'Anthropic 遭发起 #DeClaude 抵制与退订潮',
+      'brief': '据报道，因不满 Anthropic 限制外部用户用 Claude 做 预训练研究 、豁免内部模型并承认此前曾未告知用户就拦截降级，硅谷周末爆发 #DeClaude 抵制潮。',
+      'url': 'https://x.com/ylecun/status/2134295429923676256',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-12-21',
+      'title': 'The Shop 发布 MITNC-1.0 自定义许可证',
+      'brief': '一个名为 The Shop 的机构发布了自定义许可证 MITNC-1.0 。它允许用户复制、修改、发布、分发、再许可和销售代码、研究、文档、基准、数据集与权重等内容，但排除了 Anthropic 及其关联方和相关系统。',
+      'url': 'https://github.com/the-shop/mitnc',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-12-21',
+      'title': '据称 DeepSeek 出现 DeepSeek Security 网络安全模型入口',
+      'brief': '近日有用户反馈，自己刷新 DeepSeek API 平台企业账号后台后，出现了名为 DeepSeek Security 的网络安全模型申请入口。',
+      'url': 'https://linux.do/t/topic/3396117',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
+    {
+      'date': '2026-12-21',
+      'title': 'OpenAI 据称被要求将芯片贷款期限缩至最短 3 年',
+      'brief': '据《金融时报》报道， OpenAI 在以 AI芯片 作抵押的融资谈判中面临更严格条件，放贷机构要求把通常 5 年 的贷款期限缩短至最短 3 年 ，私募机构还要求在 芯片租约 到期时全额偿还债务。',
+      'url': 'https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
     {
       'date': '2026-12-20',
       'title': 'Anthropic 宣布扩大 Claude 的 AI 研究保护措施',
@@ -85,86 +182,6 @@ window.NEWS = {
       'url': 'https://x.com/_philschmid/status/2134105894296444929',
       'source': '橘鸦AI早报',
       'type': '其他'
-    },
-    {
-      'date': '2026-12-19',
-      'title': 'Google 正式发布 Gemini Helium：输出更省，编码最快提速 2 倍',
-      'brief': 'Google 发布了 Gemini Helium ，接替 Gemini 4 Hydrogen ，主打高频工作流、编码和并行 subagent 。官方称，它在部分测试中默认 high 档持平 Hydrogen 最高分，输出 token 少 40% 以上； xhigh 档编码速度最快达 2 倍 。',
-      'url': 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-19',
-      'title': 'OpenAI 发布 GPT-Live-1.2：支持全双工实时视频与 API 新特性',
-      'brief': 'OpenAI 正式发布 GPT-Live-1.2 ，将全双工架构扩展至实时视频，可同时听、说和看。它已成为 ChatGPT 、 Codex 和 Dots 付费用户默认语音模型，手机端支持摄像头和屏幕共享，取代退役的 Advanced Voice ；Free 和 Go 用户默认用 Quip 版。',
-      'url': 'https://openai.com/index/introducing-gpt-live-1-2/',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-19',
-      'title': 'Skydive 上线 Windows 并向 Plus 等部分订阅用户限免开放',
-      'brief': 'OpenAI 宣布将 Skydive 带到 Windows 版 ChatGPT，并向 Windows 和 Mac 用户推出限时免费体验。 Plus 和 Business Standard 订阅用户在 1 月 2 日 前，每周可获赠最多 1 小时 独立免费额度，不占用原有套餐用量。 OpenAI 表示，这项体验活动正在推送。',
-      'url': 'https://x.com/ChatGPT/status/2134029835479499198',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-19',
-      'title': 'Meta 发布并开放 Muse Glimmer 1.5 模型权重',
-      'brief': 'Meta 发布多模态模型 Muse Glimmer 1.5 ，并以 Apache 2.0 许可开放权重。',
-      'url': 'https://research.meta.ai/blog/muse-glimmer-1-5',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-19',
-      'title': 'PixVerse 推出视频生成模型 V7，探索连接 DeepSeek Harness',
-      'brief': 'PixVerse 推出视频生成模型 PixVerse V7 ，称该模型速度更快、效率更高，对提示词的响应更加灵敏，能让创作者更好地控制视频生成过程。',
-      'url': 'https://x.com/PixVerse/status/2133914126258995582',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-19',
-      'title': 'General Reasoning 发布 Relic-Y2K 模型并开放权重，推出 ChatY2K',
-      'brief': 'General Reasoning 发布了 Relic-Y2K-20B-Chat ，并开放模型权重。这款 20B 参数模型属于 Relic 系列，知识截止于 1999 年 12 月 31 日 ，可用于研究如何根据历史知识预测后来的科学发现和事件。用户可通过 ChatY2K 与模型对话，也可通过 GR API 调用，或从 Hugging Face 下载权重。模型预训练使用截止日期之前的文本，中间训练则使用经过筛选的现代模型合成数据。 Ge…',
-      'url': 'https://x.com/GenReasoning/status/2133585368536465850',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-19',
-      'title': '美团上线 LongCat-2.6-Flash-Preview 预览模型',
-      'brief': '美团在 LongCat API 平台上线 LongCat-2.6-Flash-Preview 预览模型，并提供聊天入口。美团称，该模型具备旗舰级能力和较快的响应与推理速度，兼容 Claude Code 、 Codex 、 Hermes 等 agent 开发工具。',
-      'url': 'https://longcat.ai/platform/docs/ChangeLog.html',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-19',
-      'title': 'Google Antigravity 推出五项远程体验更新，支持跨电脑继续对话',
-      'brief': 'Google Antigravity 正向个人 Google 账号推送五项远程更新。配对电脑在线时，用户可从应用侧边栏继续对话或新建会话。',
-      'url': 'https://x.com/antigravity/status/2133725794681725145',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-19',
-      'title': 'SpaceXSI 推出 Grok Build 安卓版',
-      'brief': 'SpaceXSI 推出了 Grok Build 安卓版，用户可以通过手机启动持续运行的云端 agent ，或接续正在进行的任务。',
-      'url': 'https://x.com/build/status/2133598724538744852',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-19',
-      'title': 'Stencil 宣布被 fal 收购，上线 omp pass',
-      'brief': 'Stencil 宣布被 fal 收购，并将继续开发旗下工具 omp 和 Tern 。',
-      'url': 'https://pass.omp.sh/',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
     }
   ]
 };

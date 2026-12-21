@@ -5,8 +5,8 @@
 // 用途:总览页「厂商新模型发布倒计时」;天数由前端按本机日期计算。
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
-  'updated': '2026-12-20',
-  'refreshedAt': '2026-12-21 07:45',
+  'updated': '2026-12-21',
+  'refreshedAt': '2026-12-21 14:00',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,10 +18,16 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 25,
-    'datedEntries': 485,
-    'latestDate': '2026-12-18'
+    'datedEntries': 486,
+    'latestDate': '2026-12-19'
   },
   'vendors': [
+    {
+      'vendor': 'Meituan',
+      'date': '2026-12-19',
+      'model': 'LongCat-2.6-Flash-Preview',
+      'src': 'ModelDial'
+    },
     {
       'vendor': 'Google',
       'date': '2026-12-18',
@@ -117,12 +123,6 @@ window.RELEASES = {
       'date': '2026-11-05',
       'model': 'Inkling 2 Small',
       'src': 'Terminal-Bench'
-    },
-    {
-      'vendor': 'Meituan',
-      'date': '2026-11-02',
-      'model': 'LongCat 2.5',
-      'src': 'ModelDial'
     },
     {
       'vendor': 'Moonshot',

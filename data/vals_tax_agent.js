@@ -9,7 +9,7 @@ window.VALSTAXAGENT = {
   'officialUrl': 'https://www.vals.ai/benchmarks/tax_agent_bench',
   'version': '1',
   'updated': '2026-12-20',
-  'refreshedAt': '2026-12-21 07:45',
+  'refreshedAt': '2026-12-21 14:00',
   'stats': {
     'models': 101
   },
