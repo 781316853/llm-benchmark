@@ -6,13 +6,13 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-21',
-  'refreshedAt': '2026-12-21 23:55',
+  'refreshedAt': '2026-12-22 07:10',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3603,
-    'afterMerge': 3575,
-    'needsZh': 2383,
-    'translated': 2383,
+    'afterToolDedupe': 3614,
+    'afterMerge': 3586,
+    'needsZh': 2394,
+    'translated': 2394,
     'untranslated': 0
   },
   'zh': {
@@ -77,6 +77,7 @@ window.CHANGELOG_MONTHLY = {
     '15997300-32': '为应用添加 Windows 端到端测试',
     '159b1890-130': '向Claude应用程序网关的成功推理响应添加了request-id标头，因此Claude Code遥测中的request_id与网关的审核日志匹配',
     '15b31798-32': '为桌面应用添加 readline 快捷键',
+    '15b952ac-99': '新增 Claude Sonnet 5.6 (claude-sonnet-5-6)，现已成为大多数套餐和服务提供商的默认 Sonnet 模型 — 100 万上下文，每百万 token 2 美元/10 美元',
     '15dd7ae0-73': '为 GitLab Duo Workflow 工具调用新增权限提示，而不是自动运行',
     '15df8e8c-52': '调整 stats 命令，显示每会话平均和中位数 token 数',
     '15f1681a-46': '为导航添加 TUI 会话选择 API 端点',
@@ -252,6 +253,7 @@ window.CHANGELOG_MONTHLY = {
     '263dd810-160': '在 /config 中新增「动态工作流规模」设置，用于控制 Claude 创建动态工作流的大致规模（少量/中等/大量智能体）——这是建议性指南，并非强制上限',
     '264ce47c-133': '使用admin: set添加了每个开发人员在Claude应用程序网关上的IdP组的每日记录，为admin.identity_retention_days保留，成本报告按其分组',
     '264e490c-20': '新增 TUI 插件支持',
+    '26a45d65-100': '在 iTerm2 3.7.9 及更高版本中，为全屏转录添加了缩略图，tmux 和第三方提供商除外',
     '26b32188-71': '添加了 /tui classic 作为非全屏渲染器的名称；/tui default 仍然有效',
     '26c260d4-68': '为 Docker 镜像补充缺失的系统库，使 agent 能正常启动',
     '2704f148-147': '[Claude Code网页版] 修复了“文件”窗格在正在运行的云会话未及时响应搜索时显示“无匹配文件”的问题；现在它会显示搜索失败，并提供“重试”选项。',
@@ -694,6 +696,7 @@ window.CHANGELOG_MONTHLY = {
     '4fe44a44-70': '新增 /plugin list 命令，列出已安装插件，支持 --enabled/--disabled 过滤',
     '4fe4b04a-23': '新增 ocamlformat 支持',
     '4fefc540-123': '新增 sandbox.network.deniedDomains 设置，即使更宽泛的 allowedDomains 通配符原本会允许，也能阻止特定域名',
+    '4fff8232-93': '新增 Claude Opus 5.6 (claude-opus-5-6)，现已成为大多数套餐和提供商的默认 Opus 模型 — 100 万上下文，每百万 token 4 美元/20 美元',
     '500e79be-90': '使用 codex exec --cloud 从脚本运行 Cloud 任务，恢复现有的 Cloud 线程，并将结果以 JSON 格式流式传输。( )',
     '501c0f98-104': '在mod的tool.run答案中添加了content和isEnd，以便为工具调用提供Claude文本和图像块，并在其后结束回合。',
     '50246d6c-102': '发现执行器提供的技能并安全读取其关联资源，包括显式选中的技能',
@@ -769,6 +772,7 @@ window.CHANGELOG_MONTHLY = {
     '56931f34-86': '为订阅用户添加了通知，告知快速模式会消耗使用额度：在启动时（如果已启用）以及在 /fast 中。',
     '56ea704c-25': '在 TUI 中显示当前 git 分支',
     '570c0569-92': '当通过 DISABLE_PROMPT_CACHING* 环境变量禁用提示缓存时，启动时会新增警告',
+    '57104674-85': '添加了 sandbox.filesystem.ask：沙盒命令无法打开的路径，除非您在提示中允许它们',
     '571c30d0-93': 'TUI现在在状态行中显示实时推理摘要，并在成功轮次后显示完成时间戳',
     '571fde5d-215': '新增 --restricted（或 CLAUDE_CODE_RESTRICTED=1）：移除运行命令或代码的内置工具和 WebFetch（除非在 --tools 中指定），将文件工具限制在工作目录内，拒绝 bypassPermissions，并忽略用户、项目和本地设置文件',
     '5768b8c0-145': '添加了CLAUDE_CODE_DISABLE_FEATURE_FLAGS环境变量，该变量在不关闭遥测的情况下停止特征标志获取；然后每个标志都使用其内置默认值',
@@ -1005,6 +1009,7 @@ window.CHANGELOG_MONTHLY = {
     '6e171414-27': '应用的布局改进',
     '6e18c118-35': '在会话导出中添加助手元数据',
     '6e1fb2d0-121': '新增对嵌入 Claude Code 的应用的支持，以便启用策略插件的 allowManagedModsOnly 选项；管理员的管理设置仍具有优先权',
+    '6e5d82d4-148': '为全屏模式下的宽表格和代码块添加了鼠标水平滚动功能，第三方提供商除外；可将 CLAUDE_CODE_HORIZONTAL_SCROLL 设置为 0 以改为换行显示',
     '6e702da0-94': '添加了 sandbox.network.allowLocalPorts，以便让 macOS 上的沙盒命令连接到特定的本地主机端口',
     '6ed1e4c-69': '添加了 $.ui.render，以便模组可以绘制其他模组封装、重新设置样式或替换的组件',
     '6ed4634-55': '添加错误提示，引导用户重新通过 Copilot 认证',
@@ -1392,6 +1397,7 @@ window.CHANGELOG_MONTHLY = {
     '9573bf02-31': '新会话使用代理的模型和变体',
     '958d4684-123': '新增 CLAUDE_CLIENT_PRESENCE_FILE 环境变量：指向一个标记文件即可在你在电脑前时屏蔽移动端推送通知',
     '95a10618-34': '新增 .ets 文件语法高亮',
+    '95b083f8-155': '新增了将本地文件发送到支持该功能（终端、VS Code、桌面应用；不包括 -p）的连接器的功能。Claude 会在向每个连接器发送第一个文件之前询问。在团队版和企业版中，所有者可以启用文件传输功能',
     '95d6b910-99': 'TUI 控件现在支持 F13-F24 键位绑定、在可搜索菜单中粘贴，以及仅显示推理状态的紧凑状态/标题项',
     '9626c254-94': '在 /plugin 市场浏览窗格中新增预计上下文开销（每轮和每次调用的 token 估算）',
     '962cd04a-106': '向HOOK_EXECUTION_COMPLETE OpenTelemetry事件添加了保存到文件的钩子输出大小和超大输出数量',
@@ -1737,6 +1743,7 @@ window.CHANGELOG_MONTHLY = {
     'b9bb0bf0-147': '在聊天旁边查看/比较差异，并打开文件引用，其中突出显示了整个被引用的行范围。受支持的终端还可以在回复中直接预览本地 Markdown 图像。（ 、 、 ）',
     'b9c99788-28': '升级了 OpenRouter SDK 包',
     'b9e1b814-26': '为 Web 与 App 添加 Gruvbox 主题',
+    'ba47570b-144': '添加了 Shift+向上/向下（Apple 终端：Ctrl+X，然后是 = 或 -）以设置力度（在云端，仅限最新型号）；不适用于 Claude 应用网关或关闭遥测的 Claude API（anthropics/claude-code',
     'ba4de0e8-53': '精简热门提供商列表，仅显示前 6 个提供商',
     'ba7206ec-139': '选定的执行器插件可按线程激活其 stdio MCP 服务器；插件发现还新增了「我创建的」市场和按认证区分的精选目录',
     'ba734360-37': 'TUI 底部栏新增权限指示器',
@@ -1764,6 +1771,7 @@ window.CHANGELOG_MONTHLY = {
     'bcf84214-27': '在应用中支持文本附件',
     'bd1cc136-57': '为 Google Vertex 提供商增加 OpenAI 兼容端点支持',
     'bd1f5e00-93': '添加/claude-api managed-agents-onboard以设置页面描述为蚂蚁应用文件的托管代理模式',
+    'bd2366d0-88': '当自动内存的 MEMORY.md 超过 200 行或 25KB 的加载限制时，添加了启动警告和 /status 行',
     'bd3a381c-40': '在会话标题栏和 /status 对话框中添加版本号',
     'bd493148-54': '在 Electron 应用的目录选择器中新增 createDirectory 选项',
     'bda68ec0-159': '使用 codex --cloud 开始云端聊天，或使用 codex resume --cloud 重新打开云端聊天。使用 --env 为新聊天选择环境。终端还会记住您为每个项目选择的环境。（ 、 ）',
@@ -2011,6 +2019,7 @@ window.CHANGELOG_MONTHLY = {
     'd683ea88-100': '代码模式的工具声明现在包含 MCP outputSchema 细节，使结构化工具结果的类型更精确',
     'd6a9170-84': 'Vim模式支持草稿中的/和?搜索，突出显示匹配项，并使用n和N重复导航',
     'd6abf080-39': '在工具选择提示中添加空格切换提示',
+    'd6c9f028-148': '添加了保存连接器提供的文件的功能，位于 ~/.claude/projects 下的 connector-downloads 中（终端、VS Code、桌面应用；不包括 -p）。在 Team 和 Enterprise 中，所有者可以启用文件传输功能',
     'd6d27ae4-55': '/workflows 智能体详情视图新增状态过滤（按 f）',
     'd6f52f00-93': '为 claude plugin validate --json 添加了模组注册的名称，并在可能注册其他名称的调用上添加了标记',
     'd73cd28c-113': '检查后台外壳：单击桌面活动丸中的正在运行的外壳以查看其实时输出，并在不离开菜单的情况下停止它',
@@ -2080,6 +2089,7 @@ window.CHANGELOG_MONTHLY = {
     'dde429b8-150': '在企业管理控制台组织中为Amazon Bedrock代理添加了身份提供商登录功能：在管理员注册了/gateway-sign-in/callback地址后，运行/login。',
     'ddf97d8c-60': '为 Claude 通过 Bedrock 自定义推理配置添加缓存支持',
     'de079dab-63': '禁用文件/agent 提及的虚拟 extmarks，以提升性能',
+    'de249ed0-132': '当您在终端中恢复对话时，如果该对话仍在桌面应用或其他终端中打开，则会显示一条通知，因为两者无法看到对方的操作',
     'de3d6d40-210': '在网关运行此版本或更高版本时，将美元金额添加到Claude应用程序网关的使用限制和状态行（例如“本月花费271.40美元/500.00美元” ） ；状态行的rate_limits.spend_limit也获得used_usd、limit_usd和period',
     'de4f0cbc-121': '为 OpenTelemetry 日志事件新增 message.uuid、client_request_id 和 tool_source 属性，用于消息级关联和工具来源追溯',
     'de535378-47': '应用中增加拖拽 @提及文件的支持',
@@ -2114,6 +2124,7 @@ window.CHANGELOG_MONTHLY = {
     'e148042c-85': '将 fmt、comm、cmp、numfmt、expr、test、printf、getconf、seq、tsort 和 pr 加入 bash 自动批准白名单',
     'e16a11ec-187': '默认后台子 Agent：子 Agent现在会立即返回，在后台继续运行，并在闲置时报告。在多个子 Agent同时运行时，您可以继续在父会话中工作。',
     'e1715d6d-63': '添加/claude-api api版本，将Claude API代码移至API版本2026-10-21',
+    'e1e241cc-99': '为 Google Cloud 的 Agent Platform (Vertex) 上的 Opus 5.6 和 Google Cloud 上的 Claude 模型（由 Anthropic 管理）添加了快速模式',
     'e1e74194-45': '支持通过 TaskUpdate 工具删除任务',
     'e1fbe746-115': '模型选择器遵循其他客户端：当其他客户端更改会话的模型或代理时，撰写器的模型和代理选择器也会更新',
     'e21dac74-104': '向OTel指标、事件和跨度添加了anthropic.plan、anthropic.seat_type、anthropic.provider和anthropic.custom_base_url',
@@ -2404,7 +2415,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 422,
+      'count': 433,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -2677,6 +2688,83 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
           'items': [
+            {
+              'key': '15b952ac-99',
+              'text': 'Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok',
+              'date': '2026-12-21',
+              'version': '2.1.354',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.354'
+            },
+            {
+              'key': '26a45d65-100',
+              'text': 'Added image thumbnails to the fullscreen transcript in iTerm2 3.7.9 and later, except in tmux and on third-party providers',
+              'date': '2026-12-21',
+              'version': '2.1.354',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.354'
+            },
+            {
+              'key': '4fff8232-93',
+              'text': 'Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok',
+              'date': '2026-12-21',
+              'version': '2.1.354',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.354'
+            },
+            {
+              'key': '57104674-85',
+              'text': 'Added sandbox.filesystem.ask: paths that sandboxed commands can\'t open until you allow them on a prompt',
+              'date': '2026-12-21',
+              'version': '2.1.354',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.354'
+            },
+            {
+              'key': '6e5d82d4-148',
+              'text': 'Added horizontal scrolling with the mouse for wide tables and code blocks in fullscreen, except on third-party providers; set CLAUDE_CODE_HORIZONTAL_SCROLL=0 to wrap them instead',
+              'date': '2026-12-21',
+              'version': '2.1.354',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.354'
+            },
+            {
+              'key': '95b083f8-155',
+              'text': 'Added sending local files to connectors that support it (terminal, VS Code, desktop app; not -p). Claude asks before the first file to each. On Team and Enterprise, an owner turns on File transfers',
+              'date': '2026-12-21',
+              'version': '2.1.354',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.354'
+            },
+            {
+              'key': 'ba47570b-144',
+              'text': 'Added Shift+Up/Down (Apple Terminal: Ctrl+X then = or -) to set effort (on clouds, newest models only); not on Claude apps gateway or Claude API with telemetry off (anthropics/claude-code',
+              'date': '2026-12-21',
+              'version': '2.1.354',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.354'
+            },
+            {
+              'key': 'bd2366d0-88',
+              'text': 'Added a start-up warning and a /status line when auto memory\'s MEMORY.md is over its 200-line or 25KB load limit',
+              'date': '2026-12-21',
+              'version': '2.1.354',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.354'
+            },
+            {
+              'key': 'd6c9f028-148',
+              'text': 'Added saving files that connectors offer, in connector-downloads under ~/.claude/projects (terminal, VS Code, desktop app; not -p). On Team and Enterprise, an owner turns on File transfers',
+              'date': '2026-12-21',
+              'version': '2.1.354',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.354'
+            },
+            {
+              'key': 'de249ed0-132',
+              'text': 'Added a notice when you resume a conversation in a terminal while it\'s still open in the desktop app or another terminal, because the two can\'t see each other\'s work',
+              'date': '2026-12-21',
+              'version': '2.1.354',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.354'
+            },
+            {
+              'key': 'e1e241cc-99',
+              'text': 'Added fast mode for Opus 5.6 on Google Cloud\'s Agent Platform (Vertex) and Claude Models on Google Cloud (Anthropic managed)',
+              'date': '2026-12-21',
+              'version': '2.1.354',
+              'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.354'
+            },
             {
               'key': '43a6cd09-150',
               'text': 'Added claude doctor warnings on macOS and Linux for Windows-style sandbox paths in your own settings, and for a managed sandbox.enabled: false that turns off your own sandbox setting',
@@ -4470,7 +4558,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.334'
             }
           ],
-          'count': 256
+          'count': 267
         },
         {
           'id': 'opencode',

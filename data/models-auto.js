@@ -4,8 +4,8 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-21',
   'stats': {
-    'total': 386,
-    'knownVendor': 357,
+    'total': 389,
+    'knownVendor': 360,
     'otherVendor': 29,
     'skippedManual': 2637,
     'skippedNonModel': 5
@@ -271,6 +271,16 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Claude Opus 5 6',
+      'vendor': 'Anthropic',
+      'color': '#E0855F',
+      'aliases': [
+        'Claude Opus 5 6',
+        'Claude Opus 5.6'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Claude Sonnet 3.7',
       'vendor': 'Anthropic',
       'color': '#E0855F',
@@ -299,10 +309,12 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Claude Sonnet 5.6（灰度）',
+      'id': 'Claude Sonnet 5 6',
       'vendor': 'Anthropic',
       'color': '#E0855F',
       'aliases': [
+        'Claude Sonnet 5 6',
+        'Claude Sonnet 5.6',
         'Claude Sonnet 5.6（灰度）',
         'claude-sonnet-5.6-gray'
       ],
@@ -2781,6 +2793,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Opus 5.6',
+      'vendor': 'Anthropic',
+      'color': '#E0855F',
+      'aliases': [
+        'Opus 5.6'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Opus4.8',
       'vendor': '其他',
       'color': '#9298A1',
@@ -3446,6 +3467,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#6FBFB0',
       'aliases': [
         'Solar Pro 3'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Sonnet 5.6',
+      'vendor': 'Anthropic',
+      'color': '#E0855F',
+      'aliases': [
+        'Sonnet 5.6'
       ],
       'auto': true
     },

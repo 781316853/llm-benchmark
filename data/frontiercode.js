@@ -11,13 +11,39 @@ window.FRONTIERCODE = {
   'officialUrl': 'https://cognition.com/frontiercode',
   'version': '2.0',
   'updated': '2026-12-21',
-  'refreshedAt': '2026-12-21 23:55',
+  'refreshedAt': '2026-12-22 07:10',
   'stats': {
     'tasks': 132,
-    'entries': 38
+    'entries': 40
   },
   'desc': 'FrontierCode 2.0(Cognition 官方):任务由 20+ 资深开发者制作(每个任务投入 40+ 小时),不只看代码能否跑通,而是按正确性/测试质量/改动范围/风格/贴合代码库规范评估端到端「可合并性」;本页取 main 子集(132 题)口径、各推理档位最优;分数越高越好。',
   'models': [
+    {
+      'model': 'Claude Opus 5.6',
+      'effort': 'xhigh',
+      'harness': 'Claude Code',
+      'score': 57.6,
+      'passRate': 62.3,
+      'costUsd': 3.12,
+      'tokens': 60472,
+      'steps': null,
+      'flaggedRate': 0.5,
+      'src': 'official',
+      'rank': 1
+    },
+    {
+      'model': 'Claude Sonnet 5.6',
+      'effort': 'xhigh',
+      'harness': 'Claude Code',
+      'score': 52.1,
+      'passRate': 56.5,
+      'costUsd': 1.61,
+      'tokens': 67032,
+      'steps': null,
+      'flaggedRate': 0,
+      'src': 'official',
+      'rank': 2
+    },
     {
       'model': 'Claude Fable 5.2',
       'effort': 'xhigh',
@@ -29,7 +55,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0.2,
       'src': 'official',
-      'rank': 1
+      'rank': 3
     },
     {
       'model': 'Claude Opus 5.5',
@@ -42,7 +68,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0.2,
       'src': 'official',
-      'rank': 2
+      'rank': 4
     },
     {
       'model': 'Gemini 4 Neon',
@@ -55,7 +81,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 3
+      'rank': 5
     },
     {
       'model': 'GPT-6.2 Astra',
@@ -68,7 +94,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 4
+      'rank': 6
     },
     {
       'model': 'GPT-6.3 Astra',
@@ -81,7 +107,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0.5,
       'src': 'official',
-      'rank': 5
+      'rank': 7
     },
     {
       'model': 'GPT-6 Astra',
@@ -94,7 +120,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 6
+      'rank': 8
     },
     {
       'model': 'GPT-6.2 Sol',
@@ -107,7 +133,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 7
+      'rank': 9
     },
     {
       'model': 'Gemini 4 Carbon',
@@ -120,7 +146,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0.3,
       'src': 'official',
-      'rank': 8
+      'rank': 10
     },
     {
       'model': 'Claude Sonnet 5.5',
@@ -133,7 +159,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 1.2,
       'src': 'official',
-      'rank': 9
+      'rank': 11
     },
     {
       'model': 'SWE-2.1',
@@ -146,7 +172,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 10
+      'rank': 12
     },
     {
       'model': 'GPT-6.1 Sol',
@@ -159,7 +185,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 11
+      'rank': 13
     },
     {
       'model': 'Gemini 4 Hydrogen',
@@ -172,7 +198,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 12
+      'rank': 14
     },
     {
       'model': 'Gemini Helium',
@@ -185,7 +211,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0.3,
       'src': 'official',
-      'rank': 13
+      'rank': 15
     },
     {
       'model': 'GPT-6 Sol',
@@ -198,7 +224,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 14
+      'rank': 16
     },
     {
       'model': 'Claude Fable 5.1',
@@ -211,7 +237,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 15
+      'rank': 17
     },
     {
       'model': 'GPT-5.6 Sol',
@@ -224,7 +250,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 16
+      'rank': 18
     },
     {
       'model': 'Grok 4.7',
@@ -237,7 +263,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0.9,
       'src': 'official',
-      'rank': 17
+      'rank': 19
     },
     {
       'model': 'Claude Haiku 5.5',
@@ -250,7 +276,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0.2,
       'src': 'official',
-      'rank': 18
+      'rank': 20
     },
     {
       'model': 'Claude Opus 5',
@@ -263,7 +289,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0.5,
       'src': 'official',
-      'rank': 19
+      'rank': 21
     },
     {
       'model': 'Gemini 4 Argon',
@@ -276,7 +302,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 20
+      'rank': 22
     },
     {
       'model': 'Muse Wonder 1.0',
@@ -289,7 +315,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 21
+      'rank': 23
     },
     {
       'model': 'SWE-2',
@@ -302,7 +328,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 1.5,
       'src': 'official',
-      'rank': 22
+      'rank': 24
     },
     {
       'model': 'SWE-2 Flash',
@@ -315,7 +341,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 23
+      'rank': 25
     },
     {
       'model': 'GPT-5.5',
@@ -328,7 +354,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 24
+      'rank': 26
     },
     {
       'model': 'GPT-6 Luna',
@@ -341,7 +367,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0.2,
       'src': 'official',
-      'rank': 25
+      'rank': 27
     },
     {
       'model': 'Inkling 2 Small',
@@ -354,7 +380,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0.3,
       'src': 'official',
-      'rank': 26
+      'rank': 28
     },
     {
       'model': 'DeepSeek V4.1 Flash 1017',
@@ -367,7 +393,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0.3,
       'src': 'official',
-      'rank': 27
+      'rank': 29
     },
     {
       'model': 'GLM 5.3',
@@ -380,7 +406,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0.8,
       'src': 'official',
-      'rank': 28
+      'rank': 30
     },
     {
       'model': 'Kimi K3.1 Pro',
@@ -393,7 +419,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 29
+      'rank': 31
     },
     {
       'model': 'Mistral Large 4',
@@ -406,7 +432,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 30
+      'rank': 32
     },
     {
       'model': 'Kimi K3',
@@ -419,7 +445,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0.5,
       'src': 'official',
-      'rank': 31
+      'rank': 33
     },
     {
       'model': 'SWE-1.7',
@@ -432,7 +458,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 2.3,
       'src': 'official',
-      'rank': 32
+      'rank': 34
     },
     {
       'model': 'Claude Opus 4.8',
@@ -445,7 +471,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 33
+      'rank': 35
     },
     {
       'model': 'GLM 5.3 Flash',
@@ -458,7 +484,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0.4,
       'src': 'official',
-      'rank': 34
+      'rank': 36
     },
     {
       'model': 'Muse Spark Open',
@@ -471,7 +497,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 35
+      'rank': 37
     },
     {
       'model': 'Inkling Small',
@@ -484,7 +510,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 4,
       'src': 'official',
-      'rank': 36
+      'rank': 38
     },
     {
       'model': 'Beam 1.0',
@@ -497,7 +523,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 3.5,
       'src': 'official',
-      'rank': 37
+      'rank': 39
     },
     {
       'model': 'SWE-1.6',
@@ -510,7 +536,7 @@ window.FRONTIERCODE = {
       'steps': null,
       'flaggedRate': 0,
       'src': 'official',
-      'rank': 38
+      'rank': 40
     }
   ]
 };
