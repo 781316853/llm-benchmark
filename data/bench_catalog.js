@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-21',
   'updated': '2026-12-21',
-  'refreshedAt': '2026-12-21 14:00',
+  'refreshedAt': '2026-12-21 23:55',
   'total': 350,
   'benchmarks': [
     {
@@ -21,7 +21,7 @@ window.BENCH_CATALOG = {
       'name': 'GPQA Diamond',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Saturated',
-      'configs': 339,
+      'configs': 338,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/gpqa_diamond',
       'aliases': [
@@ -35,7 +35,7 @@ window.BENCH_CATALOG = {
       'name': 'FrontierMath Tiers 1–3',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Saturated',
-      'configs': 141,
+      'configs': 140,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/frontiermath_t1_3',
       'aliases': [
@@ -50,7 +50,7 @@ window.BENCH_CATALOG = {
       'name': 'FrontierMath Tier 4',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Saturated',
-      'configs': 97,
+      'configs': 96,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/frontiermath_t4',
       'aliases': [
@@ -65,7 +65,7 @@ window.BENCH_CATALOG = {
       'name': 'OTIS Mock AIME',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Saturated',
-      'configs': 322,
+      'configs': 321,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/otis_mock_aime',
       'aliases': [
@@ -101,7 +101,7 @@ window.BENCH_CATALOG = {
       'name': 'SimpleQA Verified',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Near-saturated',
-      'configs': 119,
+      'configs': 118,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/simpleqa_verified',
       'aliases': [
@@ -2460,7 +2460,7 @@ window.BENCH_CATALOG = {
       'name': 'Chess Puzzles',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Active',
-      'configs': 179,
+      'configs': 180,
       'lastResult': '2026-12-18',
       'url': 'https://www.benchleader.com/benchmarks/chess_puzzles',
       'aliases': [
@@ -2497,7 +2497,7 @@ window.BENCH_CATALOG = {
       'name': 'MirrorCode',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Near-saturated',
-      'configs': 55,
+      'configs': 56,
       'lastResult': '2026-11-18',
       'url': 'https://www.benchleader.com/benchmarks/mirrorcode',
       'aliases': [
@@ -2899,8 +2899,8 @@ window.BENCH_CATALOG = {
       'name': 'Furniture Assembly',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Near-saturated',
-      'configs': 54,
-      'lastResult': '2026-12-18',
+      'configs': 53,
+      'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/furniture_assembly'
     },
     {
@@ -3291,7 +3291,7 @@ window.BENCH_CATALOG = {
       'name': 'Design Arena Website',
       'publisher': 'Design Arena',
       'status': 'Active',
-      'configs': 211,
+      'configs': 212,
       'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
@@ -3321,7 +3321,7 @@ window.BENCH_CATALOG = {
       'name': 'Design Arena Code',
       'publisher': 'Design Arena',
       'status': 'Active',
-      'configs': 207,
+      'configs': 208,
       'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/designarena_code',
       'aliases': [
@@ -3399,7 +3399,7 @@ window.BENCH_CATALOG = {
       'publisher': 'RoboDojo',
       'status': 'Active',
       'configs': 3,
-      'lastResult': '2026-12-17',
+      'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/robodojo_sim',
       'aliases': [
         'robodojo',

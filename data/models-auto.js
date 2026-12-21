@@ -4,10 +4,10 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-21',
   'stats': {
-    'total': 385,
-    'knownVendor': 356,
+    'total': 386,
+    'knownVendor': 357,
     'otherVendor': 29,
-    'skippedManual': 2638,
+    'skippedManual': 2637,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -2536,10 +2536,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Muse Glimmer 1.5 30b',
+      'id': 'Muse Glimmer 1.5 30B',
       'vendor': 'Meta',
       'color': '#6791F2',
       'aliases': [
+        'Muse Glimmer 1.5 30B',
         'Muse Glimmer 1.5 30b'
       ],
       'auto': true
@@ -3379,6 +3380,16 @@ window.MODEL_MAP_AUTO = {
       'color': '#C77DFF',
       'aliases': [
         'Seed-2.2-Turbo (max)'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'SenseNova 6.9 Flash',
+      'vendor': 'SenseTime',
+      'color': '#5CC7D6',
+      'aliases': [
+        'SenseNova 6.9 Flash',
+        'sensenova-6.9-flash'
       ],
       'auto': true
     },

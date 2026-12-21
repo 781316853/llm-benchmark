@@ -6,8 +6,8 @@
 // 口径:HLE 只收无工具行;GPQA 只认 GPQA(Diamond),SuperGPQA / MMLU 等不入。
 // 注:图表为图片、或表格结构非常规的发布页无法解析,其分数仍按 official-seeds.js 人工转录(T2)补充。
 window.OFFICIAL_RELEASES = {
-  'updated': '2026-12-16',
-  'refreshedAt': '2026-12-17 03:03',
+  'updated': '2026-12-21',
+  'refreshedAt': '2026-12-21 23:55',
   'sources': [
     'qwen-official',
     'tencent-official',
@@ -127,7 +127,9 @@ window.OFFICIAL_RELEASES = {
       'models': [],
       'benchmarks': [],
       'cover': null,
-      'images': [],
+      'images': [
+        'https://file.cdn.minimax.io/public/illus-06--red.svg'
+      ],
       'scores': null
     },
     {
@@ -160,7 +162,9 @@ window.OFFICIAL_RELEASES = {
       'models': [],
       'benchmarks': [],
       'cover': null,
-      'images': [],
+      'images': [
+        'https://file.cdn.minimax.io/public/illus-03--orange.svg'
+      ],
       'scores': null
     },
     {
@@ -172,7 +176,9 @@ window.OFFICIAL_RELEASES = {
       'models': [],
       'benchmarks': [],
       'cover': null,
-      'images': [],
+      'images': [
+        'https://file.cdn.minimax.io/public/illus-27--blue.svg'
+      ],
       'scores': null
     },
     {
@@ -184,7 +190,9 @@ window.OFFICIAL_RELEASES = {
       'models': [],
       'benchmarks': [],
       'cover': null,
-      'images': [],
+      'images': [
+        'https://file.cdn.minimax.io/public/illus-07--red.svg'
+      ],
       'scores': null
     },
     {
@@ -210,7 +218,9 @@ window.OFFICIAL_RELEASES = {
       'models': [],
       'benchmarks': [],
       'cover': null,
-      'images': [],
+      'images': [
+        'https://file.cdn.minimax.io/public/illus-05--purple.svg'
+      ],
       'scores': null
     },
     {
@@ -222,7 +232,9 @@ window.OFFICIAL_RELEASES = {
       'models': [],
       'benchmarks': [],
       'cover': null,
-      'images': [],
+      'images': [
+        'https://file.cdn.minimax.io/public/illus-14--red.svg'
+      ],
       'scores': null
     },
     {
@@ -295,7 +307,9 @@ window.OFFICIAL_RELEASES = {
       ],
       'benchmarks': [],
       'cover': null,
-      'images': [],
+      'images': [
+        'https://file.cdn.minimax.io/public/illus-08--purple.svg'
+      ],
       'scores': null
     },
     {
@@ -330,7 +344,9 @@ window.OFFICIAL_RELEASES = {
       'models': [],
       'benchmarks': [],
       'cover': null,
-      'images': [],
+      'images': [
+        'https://file.cdn.minimax.io/public/illus-01--blue.svg'
+      ],
       'scores': null
     },
     {
@@ -344,7 +360,9 @@ window.OFFICIAL_RELEASES = {
       ],
       'benchmarks': [],
       'cover': null,
-      'images': [],
+      'images': [
+        'https://file.cdn.minimax.io/public/illus-26--red.svg'
+      ],
       'scores': null
     },
     {

@@ -3,7 +3,7 @@
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
   'updated': '2026-12-21',
-  'refreshedAt': '2026-12-21 14:00',
+  'refreshedAt': '2026-12-21 23:55',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -48,7 +48,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-21 14:00',
+      'lastOkAt': '2026-12-21 23:55',
       'entryCount': 288,
       'entries': [
         {
@@ -81,7 +81,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-21 14:00',
+      'lastOkAt': '2026-12-21 23:55',
       'entryCount': 500,
       'entries': [
         {
@@ -106,7 +106,8 @@ window.CHANGELOG = {
           'dateRaw': '2026-12-20T15:57:13Z',
           'tags': [],
           'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.7',
-          'body': 'release: v2.6.7'
+          'body': '版本：v2.6.7',
+          'h': 'f70a8c80'
         }
       ]
     },
@@ -118,9 +119,20 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-21 14:00',
-      'entryCount': 106,
+      'lastOkAt': '2026-12-21 23:55',
+      'entryCount': 107,
       'entries': [
+        {
+          'version': '2.10.2',
+          'title': '2.10.2（2026-12-21）',
+          'date': '2026-12-21',
+          'dateRaw': '2026-12-21',
+          'tags': [
+            '修复'
+          ],
+          'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-10-2-2026-12-21',
+          'body': '修复\n- 修复接近上下文窗口上限时回复被截断或反复重试空回复的问题。\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
+        },
         {
           'version': '2.10.1',
           'title': '2.10.1（2026-12-15）',
@@ -132,18 +144,6 @@ window.CHANGELOG = {
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-10-1-2026-12-15',
           'body': '优化\n- 回复生成期间发送 /compact ，会在本轮结束后自动压缩上下文。\n- 新增或修改 MCP 服务器配置后自动生效。\n- @ 文件补全支持忽略大小写匹配，优先展示精确结果。\n- 读取与粘贴图片时保留原图清晰度。\n- 上下文压缩会完整保留首条用户消息。\n- 支持在 config.toml 中禁用指定技能。\n修复\n- 修复上下文压缩反复失败或意外触发的问题。\n- 修复后台命令输出过大被中断，或退出后后台进程异常崩溃的问题。\n- 修复部分 MCP 工具导致会话持续报错的问题。\n- 修复全屏模式下超宽行样式溢出到下一行的问题。\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
-        },
-        {
-          'version': '2.10.0',
-          'title': '2.10.0（2026-12-10）',
-          'date': '2026-12-10',
-          'dateRaw': '2026-12-10',
-          'tags': [
-            '优化',
-            '修复'
-          ],
-          'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-10-0-2026-12-10',
-          'body': '优化\n- 实验性 Tower 模式改用脚本批量调度子 Agent，减少 token 开销。\n- 优化了并行工具调用时的时序问题。\n- 修改 config.toml 中的 hooks 配置后自动生效，无需手动重新加载。\n- Agent 回复更直接，减少不必要的免责声明与冗余解释。\n- 移除全局全文搜索（ /api/v1/search 及其配置项不再可用）。\n修复\n- 修复退出 CLI 后 MCP 服务器或后台命令进程残留的问题。\n- 修复批准命令或发送消息后立即停止时，任务仍继续执行的问题。\n- 修复部分合法 config.toml 配置导致登录、登出或切换工作区报错，以及登出时误删其他服务配置的问题。\n- 修复长对话压缩偶发失败，以及包含图片或音视频的历史会话恢复异常的问题。\n- 修复 Windows 下登录、路径补全、 worktree 清理与状态栏命令等多项兼容性问题。\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
         }
       ]
     },
@@ -155,7 +155,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-21 14:00',
+      'lastOkAt': '2026-12-21 23:55',
       'entryCount': 53,
       'entries': [
         {
@@ -196,7 +196,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-21 14:00',
+      'lastOkAt': '2026-12-21 23:55',
       'entryCount': 42,
       'entries': [
         {
@@ -240,7 +240,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-21 14:00',
+      'lastOkAt': '2026-12-21 23:55',
       'entryCount': 200,
       'entries': [
         {
@@ -320,7 +320,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-21 14:00',
+      'lastOkAt': '2026-12-21 23:55',
       'entryCount': 20,
       'entries': [
         {
@@ -357,7 +357,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-21 14:00',
+      'lastOkAt': '2026-12-21 23:55',
       'entryCount': 101,
       'entries': [
         {

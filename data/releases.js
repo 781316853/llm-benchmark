@@ -6,7 +6,7 @@
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
   'updated': '2026-12-21',
-  'refreshedAt': '2026-12-21 14:00',
+  'refreshedAt': '2026-12-21 23:55',
   'sources': [
     'Official',
     'ModelDial',
@@ -17,8 +17,8 @@ window.RELEASES = {
     'Agents\' Last Exam'
   ],
   'stats': {
-    'vendors': 25,
-    'datedEntries': 486,
+    'vendors': 26,
+    'datedEntries': 485,
     'latestDate': '2026-12-19'
   },
   'vendors': [
@@ -50,6 +50,12 @@ window.RELEASES = {
       'vendor': 'DeepSeek',
       'date': '2026-12-14',
       'model': 'DeepSeek V4.1 Flash 1214',
+      'src': 'ModelDial'
+    },
+    {
+      'vendor': 'SenseTime',
+      'date': '2026-12-14',
+      'model': 'SenseNova 6.9 Flash',
       'src': 'ModelDial'
     },
     {
