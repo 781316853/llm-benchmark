@@ -5,8 +5,8 @@
 // 用途:总览页「厂商新模型发布倒计时」;天数由前端按本机日期计算。
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
-  'updated': '2026-12-21',
-  'refreshedAt': '2026-12-22 07:10',
+  'updated': '2026-12-22',
+  'refreshedAt': '2026-12-22 14:54',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,10 +18,22 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 26,
-    'datedEntries': 485,
-    'latestDate': '2026-12-19'
+    'datedEntries': 486,
+    'latestDate': '2026-12-22'
   },
   'vendors': [
+    {
+      'vendor': 'Moonshot',
+      'date': '2026-12-22',
+      'model': 'Kimi K3.2 Flash',
+      'src': 'ModelDial'
+    },
+    {
+      'vendor': 'Anthropic',
+      'date': '2026-12-21',
+      'model': 'Claude Opus 5 6',
+      'src': 'ModelDial'
+    },
     {
       'vendor': 'Meituan',
       'date': '2026-12-19',
@@ -113,12 +125,6 @@ window.RELEASES = {
       'src': 'ModelDial'
     },
     {
-      'vendor': 'Anthropic',
-      'date': '2026-11-10',
-      'model': 'Claude Fable 5.2',
-      'src': 'ModelDial'
-    },
-    {
       'vendor': 'inclusionAI',
       'date': '2026-11-06',
       'model': 'Ling-3.2-flash',
@@ -129,12 +135,6 @@ window.RELEASES = {
       'date': '2026-11-05',
       'model': 'Inkling 2 Small',
       'src': 'Terminal-Bench'
-    },
-    {
-      'vendor': 'Moonshot',
-      'date': '2026-10-24',
-      'model': 'Kimi K3.1 Pro',
-      'src': 'ModelDial'
     },
     {
       'vendor': 'Inception',

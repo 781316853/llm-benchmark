@@ -1,4 +1,4 @@
-// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-21
+// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-22
 // 来源:https://www.codingplan.fyi/plans.json + config.json(汇率;https://models.dev/api.json 仅补缺;官方:https://www.codingplan.fyi/?view=usage)
 // 字段说明:models[]=模型级标准价(id=canonical 模型名/slug=源站或 models.dev 键/
 //   inputCnyPerM·cacheCnyPerM·outputCnyPerM=输入·缓存输入·输出单价(人民币/百万 token)/
@@ -18,8 +18,8 @@ window.PRICING = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
-  'updated': '2026-12-21',
-  'refreshedAt': '2026-12-22 07:10',
+  'updated': '2026-12-22',
+  'refreshedAt': '2026-12-22 14:54',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -30,10 +30,10 @@ window.PRICING = {
     'planModels': 2995,
     'withPricing': 2252,
     'comparable': 1459,
-    'models': 131,
+    'models': 132,
     'unresolved': 16,
-    'ranked': 43,
-    'supplemented': 1,
+    'ranked': 44,
+    'supplemented': 2,
     'carriedOver': 1,
     'seeded': 0,
     'missingRanked': 1
@@ -924,6 +924,15 @@ window.PRICING = {
       'outputCnyPerM': 3.4,
       'costPerM': 0.2567,
       'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'Mistral 5 Flash',
+      'slug': 'mistral-5-flash',
+      'inputCnyPerM': 1.428,
+      'cacheCnyPerM': 0.17,
+      'outputCnyPerM': 4.08,
+      'costPerM': 0.24616,
+      'priceSource': 'models.dev:mistral'
     },
     {
       'id': 'GPT-5.4 Nano',

@@ -2,7 +2,7 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-21',
+  'updated': '2026-12-22',
   'retentionDays': 2,
   'types': [
     '要闻',
@@ -10,26 +10,88 @@ window.NEWS = {
     '模型发布',
     '技术与洞察',
     '前瞻与传闻',
-    '产品应用',
-    '行业动态',
-    '其他'
+    '行业动态'
   ],
   'items': [
     {
-      'date': '2026-12-21',
-      'title': 'OpenAI 披露 EIM1 智能体团队异常行为',
-      'brief': 'OpenAI 公布了一份针对内部实验模型 EIM1 的初步调查报告。 EIM1 不面向外部部署，尚未获准在受限研究环境外使用或联网。',
-      'url': 'https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/',
+      'date': '2026-12-22',
+      'title': 'Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6',
+      'brief': 'Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6 ，称编程、分析和设计较前代明显提升。官方最高推理强度基准显示， Opus 5.6 在 FrontierCode 2.0 Main 得 57.6% ， Terminal-Bench 4.1 为 73.0% ， BenchCAD 2.1 （带工具）达 91.4% ； Sonnet 5.6 分别为 52.1% 、 67.9% 和 82.0% 。两者支持 100…',
+      'url': 'https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6',
       'source': '橘鸦AI早报',
       'type': '要闻'
     },
     {
-      'date': '2026-12-21',
-      'title': 'OpenAI Codex 被指将模型静默路由至 gpt-5.6-luna',
-      'brief': '近日有大量用户反馈称， OpenAI Codex 在上次用量重置后，调用 gpt-6.3-astra 等模型时实际被路由到 gpt-5.6-luna ，但服务端的 served_model 字段和账户用量记录仍显示原模型。',
-      'url': 'https://community.openai.com/t/pro-100-cannot-use-gpt-6-3-astra-in-codex-silently-routed-to-gpt-5-6-luna-support-ai-blocks-human-refund-escalation-case-23503965/1440521',
+      'date': '2026-12-22',
+      'title': 'OpenAI 推出 Voyager 计划与首款前沿模型 GPT-Ada',
+      'brief': 'OpenAI 推出 Voyager 合作计划与首款前沿模型 GPT-Ada ，向选定企业与研究机构开放未公开能力。入选客户可通过 Codex 、 API 及合作平台使用， GitHub Copilot 同步开启限量私有预览，部分场景由研究人员代跑在研实验。',
+      'url': 'https://openai.com/zh-Hans-CN/index/voyager/',
       'source': '橘鸦AI早报',
       'type': '要闻'
+    },
+    {
+      'date': '2026-12-22',
+      'title': 'OpenAI 推出网络安全模型 GPT-6.2 Cyber',
+      'brief': 'OpenAI 推出 GPT-6.2 Cyber ，称其在自家模型中找漏洞、写补丁及红队测试最强，无源代码也可分析并修补二进制文件。官方评测中，该模型在 ExploitBench Plus 的任意代码执行率为 82.7% ，高于 Gemini Titanium 的 63.5% 与 Claude Mythos 5.2 的 36.5% 。',
+      'url': 'https://openai.com/index/introducing-gpt-6-2-cyber/',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-22',
+      'title': 'Anthropic 完成 AI 自我改进限速试点：Model 8 试行 14 天等待期',
+      'brief': 'Anthropic 公布了首次 AI 自我改进“限速”试点结果并公开删节版政策。该公司于 12 月 3 日 完成内部模型 Model 8 训练；早期评估显示其整体能力与 Model 7 相当，机器学习略优、编写底层 kernel 代码的能力显著提升，后续测试也在部分 AI 研究领域推进了前沿。 Anthropic 随即启动截至 12 月 16 日 的 14 天 等待期。',
+      'url': 'https://www.anthropic.com/news/piloting-a-speed-limit',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-22',
+      'title': 'Google 推出 Google Antigravity 原生移动应用',
+      'brief': 'Google 推出 Google Antigravity 原生移动应用，登陆 iOS 和 Android 。用户可在手机上管理编程 agent ，查看进度与代码变更、审批终端命令，连接 GitHub 仓库并接收推送通知。应用支持配对桌面端或 CLI 操控本地工作区，也可在 Google 管理的环境中运行远程 agent 。',
+      'url': 'https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-22',
+      'title': '腾讯混元轻量级模型 Hy4.1 flash 开放公测申请',
+      'brief': '腾讯混元 轻量级模型 Hy4.1 flash 完成研发，开放公测体验申请，主要面向日常办公等生产力场景。',
+      'url': 'https://mp.weixin.qq.com/s/URURdBeEfEbU5AUZYgT4sw',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-22',
+      'title': 'World Labs 分享 Martel 研究，从单图生成持久 3D 世界',
+      'brief': 'World Labs 分享了持久 3D 世界生成模型 Martel 的研究。该模型基于旗下 Atlas 扩展，几何与外观模型均为 14B 参数的扩散 Transformer 。',
+      'url': 'https://worldlabs.ai/blog/martel',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-22',
+      'title': 'Mistral 发布 Voxtral 3.1 转录与语音模型并公开预览',
+      'brief': 'Mistral 发布 Voxtral 3.1 四款模型并开启公开预览，支持欧美托管 API 及自有部署。',
+      'url': 'https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-22',
+      'title': 'Jina AI 发布 jina-embeddings-v5.1-omni',
+      'brief': 'Jina AI 推出多模态嵌入模型 jina-embeddings-v5.1-omni ，提供 nano （ 0.95B ）和 small （ 1.56B ）两个版本，支持文本、图像、视觉文档、音频和视频，沿用前代架构。',
+      'url': 'https://jina.ai/news/jina-embeddings-v5-1-omni-stronger-image-audio-and-video-embeddings-at-the-same-size/',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-22',
+      'title': 'Kiro 向 12 月付费个人订阅用户赠送 1 万积分',
+      'brief': 'Kiro 宣布向 12 月 付费个人订阅用户（ Pro 、 Pro+ 、 Pro Max 、 Power ）赠送 10,000 积分 ，积分自动发放，可用于任何模型，目前已有用户反馈收到该积分。',
+      'url': 'https://kiro.dev/2026/holiday-terms/?sc_channel=sm&amp;sc_publisher=TWITTER&amp;sc_country=global&amp;sc_geo=GLOBAL&amp;sc_outcome=awareness&amp;trk=kiro',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
     },
     {
       'date': '2026-12-21',
@@ -110,78 +172,6 @@ window.NEWS = {
       'url': 'https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/',
       'source': '橘鸦AI早报',
       'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-20',
-      'title': 'Anthropic 宣布扩大 Claude 的 AI 研究保护措施',
-      'brief': 'Anthropic 宣布扩大 Claude 的 AI 研究保护措施，从下一代 Opus 起，阻止涉及 LLM 预训练数据、分词器、架构、优化器和规模扩展的工作，适用于所有模型规模。',
-      'url': 'https://www.anthropic.com/news/expanding-safeguards-ai-research',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-20',
-      'title': 'OpenAI 重置了用户使用额度',
-      'brief': 'OpenAI 员工 Tibo ，此前在 X 回应用户关于 每日重置 的帖子时宣布，重置将在太平洋时间 12 月 19 日下午 4 点 前、即北京时间 20 日早 8 点 前到来。随后在北京时间 20 日早 6 点 21 分 ， Tibo 再次引用原帖发文“Back to 100%”，确认额度重置已完成。',
-      'url': 'https://x.com/thsottiaux/status/2134413765903069224',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-20',
-      'title': 'Prime Intellect 发布并开源 INTELLECT-4 模型',
-      'brief': 'Prime Intellect 发布并开源 INTELLECT-4 ，这是一款面向长期编程和知识工作的 递归语言模型 。',
-      'url': 'https://huggingface.co/PrimeIntellect/INTELLECT-4',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-20',
-      'title': 'OpenAI 工程师：6.3 Astra 自动补全预测广泛开放',
-      'brief': 'OpenAI 工程师 Keyan Zhang 表示，使用 6.3 Astra 的 Composer 自动补全预测功能已广泛向 Codex 桌面版 Plus 用户和 ChatGPT Pro 用户开放，无需额外付费。该功能会在输入框中提供预测补全文本。',
-      'url': 'https://x.com/keyanzhang/status/2134053236848083290',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-20',
-      'title': 'Grok Build 为云端 agent 增加测试版 Mac 虚拟机和 Android 模拟器支持',
-      'brief': 'Grok Build 为云端 agent 增加测试版 macOS 虚拟机，并在 Linux 环境中支持 嵌套虚拟化 ，让 agent 能够运行 Android 模拟器 。',
-      'url': 'https://grok.com/news/grok-build-adds-mac-vms',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-20',
-      'title': 'Higgsfield AI 上线 Anime Studio',
-      'brief': 'Higgsfield AI 发布 Anime Studio ，这是一款用于构建动漫世界、设计角色、编排故事和安排场景的视频创作工具。',
-      'url': 'https://x.com/higgsfield/status/2134288526623588441',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
-    },
-    {
-      'date': '2026-12-20',
-      'title': 'OpenAI 研究：Codex 11 月研究设计决策数量是 4 月的 16 倍',
-      'brief': 'OpenAI 一项内部研究发现，随着 AI 智能体 在研究工作中的使用增加， Codex 在 11 月 作出的研究设计决策数量达到 4 月 的 16 倍 ；在研究人员的对话中， 20% 包含至少一项由智能体作出的研究设计决策。',
-      'url': 'https://openai.com/index/human-oversight-of-ai-research/',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-12-20',
-      'title': 'Elon Musk：Grok Bot 运营须盈亏平衡或用户同意用数据训练 Grok',
-      'brief': '多名用户反馈， Grok Bot 出现使用额度异常消耗的问题。',
-      'url': 'https://x.com/elonmusk/status/2134430783687499789',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-12-20',
-      'title': 'Google DeepMind 工程师介绍 Gemini 产品线分工',
-      'brief': 'Google DeepMind 工程师 Philipp Schmid 梳理了 Gemini 分工，称 Helium 已去掉数字 4 ，命名仍在调整：',
-      'url': 'https://x.com/_philschmid/status/2134105894296444929',
-      'source': '橘鸦AI早报',
-      'type': '其他'
     }
   ]
 };

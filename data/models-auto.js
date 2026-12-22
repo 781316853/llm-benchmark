@@ -2,10 +2,10 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-21',
+  'updated': '2026-12-22',
   'stats': {
-    'total': 389,
-    'knownVendor': 360,
+    'total': 392,
+    'knownVendor': 363,
     'otherVendor': 29,
     'skippedManual': 2637,
     'skippedNonModel': 5
@@ -276,7 +276,8 @@ window.MODEL_MAP_AUTO = {
       'color': '#E0855F',
       'aliases': [
         'Claude Opus 5 6',
-        'Claude Opus 5.6'
+        'Claude Opus 5.6',
+        'claude-opus-5.6'
       ],
       'auto': true
     },
@@ -1655,11 +1656,10 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'K2 Horizon MoVA 36B A4B',
-      'vendor': 'Institute of Foundation Models',
+      'vendor': 'MBZUAI',
       'color': '#9298A1',
       'aliases': [
-        'K2 Horizon MoVA 36B A4B',
-        'K2 Horizon MoVA 36B-A4B'
+        'K2 Horizon MoVA 36B A4B'
       ],
       'auto': true
     },
@@ -1707,6 +1707,17 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Kimi K2 Turbo Preview',
         'kimi-k2-turbo-preview'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Kimi K3.2 Flash',
+      'vendor': 'Moonshot',
+      'color': '#B79CFF',
+      'aliases': [
+        'Kimi K3.2 Flash',
+        'Kimi K3.2 Flash (Max)',
+        'k3.2-flash'
       ],
       'auto': true
     },
@@ -2649,6 +2660,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Nemotron Labs Cascade-3 (30B A3B)',
+      'vendor': 'NVIDIA',
+      'color': '#9FD12C',
+      'aliases': [
+        'Nemotron Labs Cascade-3 (30B A3B)'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Nemotron Lightning 3p5 30b A3b',
       'vendor': 'NVIDIA',
       'color': '#9FD12C',
@@ -3401,6 +3421,16 @@ window.MODEL_MAP_AUTO = {
       'color': '#C77DFF',
       'aliases': [
         'Seed-2.2-Turbo (max)'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'SenseNova 6.8 Flash',
+      'vendor': 'SenseTime',
+      'color': '#5CC7D6',
+      'aliases': [
+        'SenseNova 6.8 Flash',
+        'sensenova-6.8-flash'
       ],
       'auto': true
     },
