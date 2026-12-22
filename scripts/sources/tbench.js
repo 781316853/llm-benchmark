@@ -168,25 +168,29 @@ class TBenchSource extends BaseSource {
     });
     // 厂商官方发布成绩种子层(T2):官方榜与 datalearner 都没有该模型时补入(如 DeepSeek 更新页自测分)。
     // 补充条目不占官方名次:rank 保持 null,绝不重排既有 rank。
-    // ver:种子层的成绩都是厂商按 TB 4.0 口径自测的(见 official-seeds.js 各 CAVEAT),固定标 4.0。
-    officialSeeds.forBenchmark("tbench_v40").forEach(function (s) {
-      const tag = officialSeeds.srcOf(s);
-      if (isKnown(s.name)) { console.log("  [" + tag + "] 已收录,跳过: " + s.name); return; }
-      officialNames.push(normName(s.name));
-      models.push({
-        rank: null,
-        model: s.name,
-        agent: s.agent || null,
-        effort: s.effort || null,
-        score: s.score,
-        ci: null,
-        date: s.date || null,
-        tokens: null,
-        cost: null,
-        src: tag,
-        ver: "4.0"
+    // 种子按「自测时所用榜单版本」分键存放(tbench_v40 / tbench_v41),各自带真实 ver 输出:
+    // 官方主榜升到 4.1 后,4.0 的旧种子仍归 4.0 补充口径,4.1 的自测分不得错标成 4.0。
+    const SEED_KEYS = [["tbench_v40", "4.0"], ["tbench_v41", "4.1"]];
+    SEED_KEYS.forEach(function (pair) {
+      officialSeeds.forBenchmark(pair[0]).forEach(function (s) {
+        const tag = officialSeeds.srcOf(s);
+        if (isKnown(s.name)) { console.log("  [" + tag + "] 已收录,跳过: " + s.name); return; }
+        officialNames.push(normName(s.name));
+        models.push({
+          rank: null,
+          model: s.name,
+          agent: s.agent || null,
+          effort: s.effort || null,
+          score: s.score,
+          ci: null,
+          date: s.date || null,
+          tokens: null,
+          cost: null,
+          src: tag,
+          ver: pair[1]
+        });
+        console.log("  [" + tag + "] 补充(" + pair[1] + "): " + s.name + " (" + s.score + "%)");
       });
-      console.log("  [" + tag + "] 补充: " + s.name + " (" + s.score + "%)");
     });
     // AI Release Tracker(T3)只补以上渠道都未收录的模型;agent/effort 源站未给出,置空
     // ver:该源按 tbench 4.0 榜单聚合(见 config.js 的 aireleasetracker 配置),固定标 4.0。
@@ -231,8 +235,8 @@ class TBenchSource extends BaseSource {
       "// " + CONFIG.channelPolicy + "\n" +
       "// 字段说明:model=模型名;effort=推理强度(max 等);agent=Agent 框架(Codex/Claude Code 等);\n" +
       "//          score=解决率(%);ci=95% 置信区间;date=模型发布日期;tokens=总 tokens;cost=总成本($);\n" +
-      "//          ver=该条目所属榜单版本(official 条目随官方榜自动更新;datalearner/种子/聚合补缺固定 4.0 口径);\n" +
-      "//          src=数据来源渠道(official=官方榜;datalearner=厂商官方发布补充条目;qwen-official/deepseek-official/tencent-official=厂商官方发布自测分种子,官方榜未收录,无 ci/cost;aireleasetracker=第三方聚合补缺)\n" +
+      "//          ver=该条目所属榜单版本(official 条目随官方榜自动更新;datalearner/聚合补缺固定 4.0 口径;种子按厂商自测时所用榜单版本标记,tbench_v40 种子标 4.0、tbench_v41 种子标 4.1);\n" +
+      "//          src=数据来源渠道(official=官方榜;datalearner=厂商官方发布补充条目;qwen-official/deepseek-official/tencent-official/moonshot-official 等=厂商官方发布自测分种子,官方榜未收录,无 ci/cost;aireleasetracker=第三方聚合补缺)\n" +
       "// 版本构成:" + verNote + "(顶栏 version 为官方榜版本;补充源沿用其自身口径版本)\n" +
       "// 用途:计入总览页综合分(「榜单基准」组,权重 11%)与命中数;「权威基准测试」页完整展示 agent×model 条目。\n",
       {

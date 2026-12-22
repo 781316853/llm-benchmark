@@ -43,6 +43,8 @@ window.MODEL_MAP = {
     { id: "Kimi K3",          vendor: "Moonshot",  color: "#6A4CFF", aliases: ["Kimi K3", "kimi-k3", "Kimi-K3", "Kimi-K3 (max)", "k3"] },
     // ModelDial 的 slug 写作 "k3.1-pro",补别名避免被自动建档成「其他」幽灵条目。
     { id: "Kimi K3.1 Pro",    vendor: "Moonshot",  color: "#5A3DF5", aliases: ["Kimi K3.1 Pro", "kimi-k3-1-pro", "Kimi-K3.1-Pro", "kimi-k3.1-pro", "kimi-3.1-pro", "Kimi-3.1-Pro", "kimi-3-1-pro", "Kimi K3.1", "kimi-k3.1", "k3.1-pro", "k3-1-pro", "k3.1 Pro", "K3.1 Pro", "k3.1"] },
+    // Kimi K3.2 Flash(2026-12-22 官方博客发布):独立建档,别名兼容连字符/点号写法,防止被自动建档成「其他」。
+    { id: "Kimi K3.2 Flash",  vendor: "Moonshot",  color: "#4B32E8", aliases: ["Kimi K3.2 Flash", "kimi-k3-2-flash", "Kimi-K3.2-Flash", "kimi-k3.2-flash", "kimi-3.2-flash", "Kimi-3.2-Flash", "Kimi K3.2", "kimi-k3.2", "k3.2-flash", "k3-2-flash", "K3.2 Flash", "k3.2"] },
     // Kimi K2 世代的历史变体:原先未建档,由 canon() 兜底自动建档(厂商被记为「其他」、颜色取默认灰),
     // 且 id 会随加载顺序漂移(如同一个「Kimi K2」可能被登记为 "Kimi K2" 或 "Kimi-k2")。
     // 四个变体按独立模型建档 —— 沿用 kimi-for-coding 的判断原则:未证实的同一性不合并。

@@ -4441,7 +4441,7 @@
     arena_webdev: { src: "data/arena_webdev.js?v=20261220a", global: "ARENA_WEBDEV" },
     arena_agent: { src: "data/arena_agent.js?v=20261220a", global: "ARENA_AGENT" },
     arenaofbias: { src: "data/arenaofbias.js?v=20261220a", global: "ARENAOFBIAS" },
-    tbench: { src: "data/tbench.js?v=20261220a", global: "TBENCH" },
+    tbench: { src: "data/tbench.js?v=20261222a", global: "TBENCH" },
     tbench_v3: { src: "data/tbench_v3.js?v=20261220a", global: "TBENCH_V3" },
     tbench_v2: { src: "data/tbench_v2.js?v=20261220a", global: "TBENCH_V21" },
     hle_diamond: { src: "data/hle_diamond.js?v=20261220a", global: "HLE_DIAMOND" },
@@ -4459,7 +4459,7 @@
     seen: { src: "data/seen.js?v=20261220a", global: "SEEN" },
     news: { src: "data/news.js?v=20260921a", global: "NEWS" },
     // ===== 仅展示榜(权威基准页 / 套餐对比页首屏,其余页面从不加载) =====
-    tbscience: { src: "data/tbscience.js?v=20261220a", global: "TBSCIENCE" },
+    tbscience: { src: "data/tbscience.js?v=20261222a", global: "TBSCIENCE" },
     osworld: { src: "data/osworld.js?v=20261220a", global: "OSWORLD" },
     lastexam: { src: "data/lastexam.js?v=20261220a", global: "LASTEXAM" },
     lastexamV10: { src: "data/lastexam_v10.js?v=20261220a", global: "LASTEXAM_V10" },

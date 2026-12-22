@@ -52,6 +52,24 @@ const MS_CAVEAT = "Kimi 官方博客自测(K3.1 Pro,2026-10-24);官方标注 rea
 // AutomationBench 均非同一榜单,口径不可比;Kimi Code Bench、Internal Finance、Hallu Bench、
 // xdev-bench-hard、OfficeQA Pro、Frontier Finance、SWE-Marathon、PostTrainBench 等站内无对应榜。
 
+// Kimi K3.2 Flash 官方发布(2026-12-22):https://www.kimi.com/en/blog/kimi-k3-2-flash
+// 正文只有一张成绩图(人工转录 T2),图注(Evaluation settings):
+//   ① 全部结果用 max reasoning effort;② K3.2 Flash 温度 1.0 / top-p 0.95;
+//   ③ All coding benchmarks for Kimi K3.2 Flash use the Claude Code harness。
+// 取舍:只收站内同名同版本且图注能交代口径的两榜 ——
+//   Terminal-Bench 4.1 60.6 / Terminal-Bench-Science 0.1 47.1(均在 Coding 段、Claude Code + max)。
+// 不转录(口径不同或站内无同名榜):
+//   FrontierSWE v2 46.2(站内官方榜固定 proximus harness,与 Claude Code 不可横比)、
+//   ProgramBench 54.5(未标注 Almost/≥95%,按站内纪律不录)、
+//   BenchCAD 2.1 42.3(未说明是否 Vision2Code 全量 17,900 程序、也未标工具/子集口径)、
+//   HLE-Diamond 39.0(未标无工具口径)、GPQA-Diamond 93.2(未标无工具口径)、
+//   Agents' Last Exam 42.1(先例已判非站内 v1.1 同口径)、AutomationBench-AA 76.0(Zapier 主榜不同榜)、
+//   OSWorld v2.1 82.1(站内为 2.0)、SWE-sweep / SWE-Marathon / APEX-Agents / APEX-Agents Pro /
+//   AA-Briefcase / BioMystery / GDPpdf / OfficeQA Pro v2 / OWE Bench / Chartography / ZeroBench_main /
+//   MMMU-Pro / PerceptionBench 等及 Kimi *-Index / Expert / Finance Bench 内部榜:站内无同名榜。
+const MS_K32_URL = "https://www.kimi.com/en/blog/kimi-k3-2-flash";
+const MS_K32_CAVEAT = "Kimi 官方博客自测(K3.2 Flash,2026-12-22);官方图注标注 reasoning effort=max、temperature=1.0、top-p=0.95,编码基准用 Claude Code harness,与基准官方实测榜不保证可比";
+
 // Anthropic 官方发布页(Claude Fable 5.2 / Mythos 5.2,2026-11-10):
 //   https://www.anthropic.com/claude-fable-and-mythos-5-2
 // 同页另有 FrontierCode 2.0 / FrontierSWE v2 / AutomationBench 等;前三项站内已由官方源或
@@ -141,8 +159,18 @@ const SEEDS = {
     { name: "Hy4 flash", score: 19.2, agent: "Claude Code", date: "2026-11-16", src: "tencent-official", note: HY4FLASH_CAVEAT, sourceUrl: HY4FLASH_URL }
   ],
   // Terminal-Bench-Science 0.1:站内主源为 Harbor Hub 官方榜(17 条),explainx 镜像仅作回退;补 Kimi 官方自测。
+  // Terminal-Bench 4.1:2026-12-22 实测 tbench.ai 官方榜(119 条)与 datalearner 补充均尚无 K3.2 Flash,
+  // 由 Kimi 官方博客自测补入。官方榜本就按 agent×model 计分(同模型可挂不同 agent),故带 agent 字段入表;
+  // 种子条目不占官方名次(rank 留 null),前端按 ver=4.1 与官方条目同列并标「厂商发布」。
+  tbench_v41: [
+    { name: "Kimi K3.2 Flash", score: 60.6, agent: "Claude Code", effort: "max", date: "2026-12-22", src: "moonshot-official", note: MS_K32_CAVEAT, sourceUrl: MS_K32_URL }
+  ],
+  // Terminal-Bench-Science 0.1:站内主源为 Harbor Hub 官方榜(17 条),explainx 镜像仅作回退;补 Kimi 官方自测。
   tbscience: [
     { name: "Kimi K3.1 Pro", score: 38.1, agent: "Claude Code", effort: "max", date: "2026-10-24", src: "moonshot-official", note: MS_CAVEAT, sourceUrl: MS_BLOG_URL },
+    // Kimi K3.2 Flash 官方图 47.1(Claude Code + max;图注:编码基准用 Claude Code harness)。
+    // 2026-12-22 实测 Harbor Hub 官方榜尚无该模型;AI Release Tracker(T3)已聚合同值 47.1,本 T2 种子优先。
+    { name: "Kimi K3.2 Flash", score: 47.1, agent: "Claude Code", effort: "max", date: "2026-12-22", src: "moonshot-official", note: MS_K32_CAVEAT, sourceUrl: MS_K32_URL },
     // MiniMax M4 官方合并图 42.9(图注「Terminal Bench Science:采用厂商或官方榜单成绩」)。
     // 2026-12-04 实测 Harbor Hub 官方榜尚无 M4,故按 T2 厂商自测入种子层补缺。
     { name: "MiniMax M4", score: 42.9, effort: "max", date: "2026-12-03", src: "minimax-official", note: MINIMAX_M4_CAVEAT, sourceUrl: MINIMAX_M4_URL },
