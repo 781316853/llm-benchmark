@@ -3,7 +3,7 @@
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
   'updated': '2026-12-22',
-  'refreshedAt': '2026-12-23 00:00',
+  'refreshedAt': '2026-12-23 05:37',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -14,7 +14,7 @@ window.CHANGELOG = {
       'kind': 'github',
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'stale',
-      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=3',
+      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=2',
       'lastOkAt': '2026-12-20 20:43',
       'entryCount': 141,
       'entries': [
@@ -48,9 +48,19 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 00:00',
-      'entryCount': 290,
+      'lastOkAt': '2026-12-23 05:37',
+      'entryCount': 291,
       'entries': [
+        {
+          'version': '2.1.356',
+          'title': 'v2.1.356',
+          'date': '2026-12-22',
+          'dateRaw': '2026-12-22T18:45:18Z',
+          'tags': [],
+          'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.356',
+          'body': '## 有哪些变化\n\n- 错误修复和可靠性改进',
+          'h': '9677c074'
+        },
         {
           'version': '2.1.355',
           'title': 'v2.1.355',
@@ -60,16 +70,6 @@ window.CHANGELOG = {
           'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.355',
           'body': '## 有哪些变化\n\n- 错误修复和可靠性改进',
           'h': '4b146b39'
-        },
-        {
-          'version': '2.1.354',
-          'title': 'v2.1.354',
-          'date': '2026-12-21',
-          'dateRaw': '2026-12-21T19:35:06Z',
-          'tags': [],
-          'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.354',
-          'body': '## 有哪些变化\n\n- 新增了Claude Opus 5.6（`claude-opus-5-6`），现在是大多数套餐和提供商的默认Opus模型——100万上下文，每百万token 4美元/20美元\n- 新增了 Claude Sonnet 5.6 (`claude-sonnet-5-6`)，现在是大多数套餐和提供商的默认 Sonnet 模型 — 100 万上下文，每百万 token 2 美元/10 美元\n- 已将保存到您账户中的 Opus 5.5 和 Sonnet 5.5 选择更改为 5.6（在 Enterprise 版中，需管理员允许）；设置中的模型 ID 保持不变。要返回，请使用`/model claude-opus-5-5`\n- 已将 Opus 5.6 和 Sonnet 5.6 的初始工作量更改为中等：您为 Opus 5.5 或 Sonnet 5.5 保存的级别或自动压缩窗口不会沿用。请使用 `/effort` 或 `/autocompact` 重新设置。\n- 在企业版套餐中，Opus 5.6 和 Sonnet 5.6 最初处于关闭状态，管理员可以将其开启。`opus`、`sonnet` 和已保存的 5.5 选择随后将使用它们；目前默认仍为 Opus 5.5。\n- Opus 5.6 和 Sonnet 5.6 尚未在 Amazon Bedrock 的 Mantle 端点（`bedrock-mantle`）上提供\n- 为 Google Cloud 的 Agent Platform（Vertex）上的 Opus 5.6 和 Google Cloud 上的 Claude 模型（由 Anthropic 管理）添加了快速模式\n- 已将终端和 VS Code 中启用快速模式的新会话更改为继续使用 Opus 5.5，因为 Opus 5.6 无法快速运行；请在模型菜单中选择 Opus 5.6 以切换\n- 将默认 Opus 更改为需要数据保留的模型，除非您的组织已确认使用该模型时数据保留为零；要继续使用 Opus 5.5，请设置 `ANTHROPIC_DEFAULT_OPUS_MODEL`\n- 将 Claude 应用网关更改为保留 5.5 模型：`auto_include_builtin_models` 不包括 Opus 5.6 和 Sonnet 5.6，在管理员将它们列入 `models` 之前，系统会拒绝使用这两个模型。\n- 将 Microsoft Foundry 上的默认模型更改为 Sonnet 5.6。部署`claude-sonnet-5-6`，或将`ANTHROPIC_DEFAULT_SONNET_MODEL`设置为您已部署的模型\n- 将 Amazon Bedrock 更改为在欧盟、日本和澳大利亚继续使用旧版 Opus 和 Sonnet，因为它们没有 5.6 版本；`ANTHROPIC_BEDROCK_REGION_PREFIX=global` 将所有模型移至全球版本。\n- 在 Google Cloud 的 Agent Platform 和大多数 Bedrock 区域中，将 Opus 和 Sonnet 更改为 5.6。如果没有配额，请求将失败或挂起：请设置 `ANTHROPIC_DEFAULT_OPUS_MODEL` 和 `ANTHROPIC_DEFAULT_SONNET_MODEL`\n- 在大多数 Bedrock 区域（原为 4.5）和 AWS 上的 Claude 平台（原为 4.6）中，将 `sonnet` 和 `opusplan` 更改为 Sonnet 5.6，这将关闭待办事项列表；`CLAUDE_CODE_ENABLE_TODO_TOOLS=1` 可保留该列表\n- 已将终端和 VS Code 会话更改为 Amazon Bedrock 上的 Sonnet 5.6，如果未设置模式，则以自动模式启动；将 `disableAutoMode` 设置为 `\'disable\'` 即可停止\n- 新增了将本地文件发送到支持该功能（终端、VS Code、桌面应用；不包括 `-p`）的连接器的功能。在向每个连接器发送第一个文件之前，Claude 会先征求您的同意。在团队版和企业版中，所有者可以启用文件传输功能\n- 新增了将连接器提供的文件保存在`~/.claude/projects`下的`connector-downloads`中（终端、VS Code、桌面应用；不包括`-p`）。在团队版和企业版中，所有者可以启用文件传输功能\n- 新增了 Shift+向上/向下（Apple 终端：Ctrl+X，然后 = 或 -）以设置工作量（仅适用于云端，且仅限最新模型）；不适用于 Claude 应用网关或已禁用遥测的 Claude API（anthropics/claude-code#61904）\n- 新增`sandbox.filesystem.ask`：沙盒命令无法打开的路径，除非您在提示中允许它们\n- 当您在终端中恢复对话时，如果该对话仍在桌面应用程序或其他终端中打开，则会显示一条通知，因为两者无法看到对方的操作。\n- 当自动记忆的`MEMORY.md`超过其 200 行或 25KB 的加载限制时，添加了启动警告和`/status`行。\n- 为全屏模式下的宽表和代码块添加了使用鼠标进行水平滚动的功能，第三方提供商除外；将`CLAUDE_CODE_HORIZONTAL_SCROLL`设置为0，即可改为换行显示\n- 在 iTerm2 3.7.9 及更高版本中，为全屏转录添加了图像缩略图，tmux 和第三方提供商除外\n- 修复了`claude -p --json-schema`和带有架构的工作流代理在内容筛选器阻止回复时报告成功的问题（2.1.353 中的回归）\n- 修复了当主文件夹的路径包含反斜杠时，通过 npm 进行更新在 Linux 和 macOS 上失败的问题（2.1.353 中的回归）\n- 修复了`/code-review --base<branch>`经常审查该分支而不是您自己的更改的问题（2.1.349 中的回归）\n- 修复了仅限于“读取”、“Grep”和“Glob”的子代理在自动模式下接收您最近消息的问题（2.1.347 中的回归）\n- 修复了删除后台会话时，会同时删除其工作树以及在其内部启动的另一个已停止会话的未提交更改的问题\n- 修复了具有自己工作区的后台子代理编辑您的主签出（如果它尚未进行任何更改，并且在达到使用限制或轮次限制后恢复）的问题\n- 修复了当多个代理同时结束时，已完成代理的工作树和分支有时会被遗留的问题\n- 修复了当服务器无法存储新内容时，通过 sshfs 保存会导致文件清空或损坏的问题；现在保存将失败，并保留旧文件\n- 修复了当`~/.claude/projects`中的断开链接或文件导致无法保存对话时，终端中出现延迟或缺失警告的问题：现在，该警告会在第一次保存失败时显示，并指明文件夹名称。\n- 修复了在排队输入斜杠命令（如`/clear`）后再输入消息时按向上键的问题：之前两者会被合并，导致消息无法发送\n- 修复了`claude -p`有时会在后台子代理报告之前退出的问题，这种情况发生在其Monitor或后台命令结束时，或者在其刚刚结束时收到消息时。\n- 修复了`claude -p`在10分钟后停止后台子代理和工作流的问题，而计划唤醒仍使运行保持打开状态\n- 修复了`claude -p`有时在后台工作完成后仍保持打开状态，然后因Claude设置的备用计时器而在第二个答案上结束的问题\n- 修复了`claude -p`在等待后台工作时被SIGTERM或Ctrl+C停止后有时不输出回复的问题\n- 修复了当使用限制更新在结果之后到达时，`claude -p`以“查询未返回消息”退出1的问题（anthropics/claude-code#103253）\n- 修复了当`--agent`指定一个带有`tools`列表的代理时，`claude -p --json-schema`不返回结构化输出的问题\n- 修复了`claude -p`和Agent SDK会话在重启后出现提示缓存未命中的问题，该问题由系统提示中一个时有时无的图表提示所致\n- 修复了在云会话中，如果子代理运行超过两分钟，则会丢失其自身子代理的结果的问题\n- 修复了 Claude 在云会话于回复过程中关闭后盲目重复工具调用的问题：现在会告知调用已开始，但其结果未知\n- 修复了当您请求的子代理数量超过一次性可运行的数量时，Claude 中途停止并询问该怎么做的问题：现在，它会在其他子代理完成后启动剩余的子代理。\n- 修复了Claude有时会在您使用Ctrl+X Ctrl+K停止所有代理后立即启动下一批子代理的问题\n- 修复了在桌面应用、VS Code 和云会话中发送跟进消息后，正在运行的子代理的网页搜索限制未重置的问题\n- 修复了`claude stop`、`attach`、`logs`、`respawn`和`rm`不接受`/status`显示的完整会话ID的问题\n- 修复了`claude agents`中的回复框在列表重新排序时关闭的问题，该问题导致回复的其余部分被发送到新的或不同的会话中\n- 修复了当会话在两个窗口中打开时，提醒和`/loop`运行两次的问题：现在它们只会在您最后输入的窗口中运行一次。\n- 修复了在`/goal`处于活动状态时，Claude 有时会自动重新启动的问题：在您按下 Esc 键后一分钟内，或者在您关闭自动继续功能后，使用限制重置后的检查时点。\n- 修复了在云端和远程控制会话中，当`/goal`与附件文件一起发送时，无法设置目标或丢失文件的问题\n- 修复了在未启用默认模型时，`claude --model default` 在 Amazon Bedrock、Google Cloud 的 Agent Platform 和 Microsoft Foundry 上失败的问题\n- 修复了在Foundry、Bedrock和Vertex上，当模型别名及其`--fallback-model`或`fallbackModel`列表均不可用时，回合失败的问题：现在由旧版本的模型来回答\n- 修复了使用 `model: opus` 或 `sonnet` 的技能和命令，当 `availableModels` 或您的组织仅允许使用旧版本时，这些技能和命令将使用会话的模型\n- 修复了在 Bedrock 和 Vertex 上提供较新模型的问题：如果回答“是”，则可以将已固定的模型移动到其他区域，例如从“eu.”移动到“global.”，如果项目设置固定了该模型，则会再次提供该模型\n- 修复了当您在使用第三方提供商时在其行上按 Enter 键时，`/model` 将已保存的别名（如 `sonnet` 或 `opus[1m]`）替换为固定模型 ID 的问题，因此它不再跟踪更新的模型\n- 修复了在 Microsoft Foundry 或 Bedrock Mantle 的 `/model` 中选择 Sonnet 时，如果最新版本的 Sonnet 不可用，则后续会话将失败的问题\n- 修复了以下情况下的请求失败问题：Claude 应用网关仅在提供商 ID 下列出模型（例如 `eu.anthropic.claude-opus-5-5`），以及仅列出 Haiku 5.5 时的 `haiku` 和后台请求。\n- 修复了默认模型上的对话有时会在登录中途过期并使用 `/login` 续期时切换模型的问题\n- 修复了会话在您将其移至后台或使用“--continue”或“--resume”后仍停留在技能或命令的“model”上的问题，该“model”仅用于一个回合。\n- 修复了快速模式在关闭后仍在该回合的剩余时间以及在子代理中保持开启的问题\n- 修复了 Microsoft Foundry 和 Google Vertex AI 上的长回复在 5 分钟后被截断的问题，而此时服务器仍在发送保活 ping 包\n- 修复了 Amazon Bedrock 上的长答案永远不会送达，或在 5 分钟后被放弃并再次请求的问题，这种情况发生在设置了 `CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS` 或流式传输失败之后\n- 修复了在图像到达不接受图像的模型后，每条消息和`/compact`都因“不支持图像输入”而失败的问题；现在，它会在不使用`--fallback-model`的情况下不带图像进行回复。\n- 修复了在读取或粘贴损坏的 PNG 时出现的 API 错误，以及当 Claude API 拒绝损坏的图像时，其旁边的正常图像也会从对话中被删除的问题\n- 修复了在命令打印 NUL 字节（如 `find -print0`）后，某些网关之后的所有后续消息均失败的问题\n- 修复了某些使用 Microsoft Entra ID 的 MCP 服务器登录失败的问题，原因是 Claude Code 在服务器地址中添加了斜杠\n- 修复了在没有终端的情况下（例如在 CI 中或通过不带 `-t` 的 `ssh`）运行时，`claude mcp login` 会将您从 MCP 服务器注销的问题\n- 修复了当 MCP 服务器以错误页面响应客户端注册时，`/mcp` 和 `claude mcp list`、`get` 和 `login` 显示原始 HTML 的问题；现在它们会提示要检查的内容，例如 API 密钥。\n- 修复了`mcp_tool`钩子在MCP服务器会话到期后有时会被跳过的问题，主要出现在`claude -p`和SDK中，并且在远程HTTPS服务器拒绝连接后仍保持禁用状态；将`\'onFailure\': \'block\'`设置为在钩子未给出答案时阻止操作\n- 修复了在配置文件夹为只读时跳过 SessionStart、Setup、CwdChanged 和 FileChanged 钩子的问题\n- 修复了提示钩子在尚未为默认模型提供服务的网关之后不给出判决的问题：现在，它们也会尝试对话回退到的旧模型\n- 修复了在服务器托管设置中新启用的插件在 VS Code 和桌面应用中保持禁用状态，而旧设置被缓存的问题\n- 修复了以下问题：对于路径为“C:/”且没有参数名称的 MCP 拒绝和询问规则，缺少警告；当 Claude 保存的规则（例如“Write(path)”拒绝规则）无法生效时，没有向其发出通知。\n- 修复了自动模式阻止位于网关后方、发送大写停止原因“END_TURN”的安全操作的问题\n- 修复了自动模式在以下情况下请求权限的问题：使用 `cp`，或使用 `$` 或模式的 `sed -n`，仅通过指向工作目录外部的符号链接读取文件\n- 修复了自动模式导致并行子代理在不同网站上工作时在 Chrome 操作中重复 Claude 的问题\n- 修复了在具有多个被跟踪分支的仓库中，自动模式下每次工具调用都会导致内存增加的问题\n- 修复了 Bedrock、Vertex、Foundry 和网关上不必要的 Bash 权限提示：对于 `cd`，仅在设置了“读取”拒绝规则时才允许读取；对于 `$$(`，仅为文本\n- 修复了`/permissions`有时在打开的会话中不显示项目的任何已保存规则的问题\n- 修复了在 Git 仓库之外启动的会话中，Claude 要求您批准进入工作树，然后报错“无法进入现有工作树”的问题\n- 修复了当`git`短暂响应缓慢时（例如在繁忙的Windows机器上），一些正常的工作树被拒绝，并建议删除其`.git`条目的问题。\n- 修复了 Bash 工具中的 `grep` 使用 `grep -vE \'(^#|^\\s*$)\'` 等过滤器隐藏行或保留空行的问题\n- 修复了在没有`~/.bashrc`或`~/.zshrc`的账户上，Bash命令中找不到`module`、`ml`和`spack`的问题\n- 修复了在 Mac 上将 fnm 设置在 `~/.zshrc` 中时，`fnm use` 在 Claude Desktop 的“代码”选项卡中不起作用的问题\n- 修复了以下问题：当命令的长输出无法保存时，Claude 未被告知该输出已被截断；或者当使用“立即发送”发送消息导致搜索停止时，Grep 和 Glob 的结果是不完整的。\n- 修复了沙盒命令在 Linux 上有时因多个会话同时运行时无法启动的问题，以及在 macOS 上 Claude Code 被终止或崩溃后仍继续运行的问题\n- 修复了意外注销的一个原因：处于休眠状态的笔记本电脑短暂唤醒时，空闲会话续订其登录状态\n- 修复了登录过期后每个提示均报错 401 的问题，该问题发生在残留的 `.oauth_refresh.lock` 文件夹中存在文件时\n- 修复了登录过程中因短暂的服务器或网络错误导致您的订阅套餐未保存的问题，该问题可能导致 Sonnet 成为默认模型\n- 修复了`/usage`统计信息显示的总令牌数高出两到三倍的问题：现在，每个回复仅计数一次，因此您的总数会下降；对于记录仍保存在磁盘上的日期，已保存的统计信息将得到更正。\n- 修复了`/usage`统计数据未包含工作流代理以及记录超过 100 MB 的会话开始部分的问题\n- 修复了在没有 API 密钥的情况下通过控制台登录时，`/feedback` 保存文件而非发送报告，以及会话调查未在 VS Code 中显示的问题。\n- 修复了 Mac 无法使用 `NODE_OPTIONS=--use-system-ca` 连接的问题：现在，在每个操作系统上，除非设置了 `CLAUDE_CODE_CERT_STORE=system`，否则都会保留内置证书（anthropics/claude-code#91426）\n- 修复了`/config`中的推送通知开关在不同设备之间相互覆盖对方的值，且在登录过期后不保存的问题；现在，保存失败时会显示警告\n- 修复了排队消息占用您在 IDE 中为下一条消息选定的行的问题\n- 修复了通过指向项目外文件的链接进行的 CLAUDE.md 导入在未询问的情况下被省略的问题（anthropics/claude-code#113267）\n- 修复了使用 `--no-session-persistence` 或 `CLAUDE_CODE_SKIP_PROMPT_HISTORY` 正常退出后，后台命令和监视输出仍保留在临时文件夹中的问题；后台会话保留其输出\n- 修复了全屏模式下长提示的末尾被截断在任务列表下方的问题\n- 修复了 Claude Desktop 的“代码”选项卡在 Claude 工作时请求读取您所附加文件的权限的问题\n- 修复了 Claude Desktop 的“代码”选项卡在 Bash 运行 `PostToolUse` 钩子时，对于 Shell 命令编辑过的文件不显示差异的问题，以及有时会忽略项目的 `alwaysThinkingEnabled` 设置的问题\n- 修复了在第三方提供商的令牌过期后，Claude Desktop 中模型切换失败以及自动模式阻止命令的问题\n- Linux：修复了在安装了 `wl-copy` 时，一些已复制的文本（例如证书和 Perl 代码）无法粘贴到 Wayland 上的其他应用程序中的问题。\n- 远程控制：修复了在删除返回会话的工作树和未推送的提交时启动失败的问题。来自 `WorktreeCreate` 钩子的文件夹也会保留；如果该钩子随后失败，请备份并删除该文件夹\n- 远程控制：修复了由“claude remote-control”提供的会话所发送的文件无法在Claude移动应用中打开的问题\n- 远程控制：修复了在发生API错误或达到使用限制后，会话在Claude应用中显示为闲置状态，或者在Claude Code无法加载您组织所需设置后仍显示为继续运行的问题\n- 远程控制：仅在 `ALL_PROXY` 下修复了故障：`NO_PROXY` 中的裸域名未涵盖其请求，在静默代理后退出缓慢，以及代理登录中的多余 `%` 导致启动停止\n- Windows：修复了长命令被拒绝或无法启动的问题：Bash 超过约 30,000 个字符（例如写入长文件的命令），PowerShell 超过约 32,000 个字符\n- Windows：修复了在包含数百个 Git 工作区的仓库中，自动模式下出现的“EMFILE：打开的文件过多”错误（2.1.348 中的回归）\n- Windows：修复了一些 Grep 和 Glob 搜索（主要在子代理中）在设置了相对“读取”拒绝规则时因“拒绝搜索”而失败的问题\n- Windows：修复了当后台任务或排队提示开始下一轮时，Claude 的回复短暂消失或延迟显示的问题\n- Windows：修复了`/desktop`和`claude --desktop`提示Claude Desktop未安装在公司政策阻止注册表工具的电脑上的问题\n- 恢复了让`SubagentStop`钩子阻止结构化输出或在`last_assistant_message`中读取结构化输出的功能（在2.1.353中添加）；对`StructuredOutput`使用`PreToolUse`钩子\n- 改进了`/goal`：字符数上限从4,000个增加到8,000个，Claude在目标达成后会更快停止，并且会在仅因“或在20轮后停止”等限制而结束目标时给出提示\n- 在您拒绝子代理的其中一次工具调用后，子代理得到了改进：它们不太可能另辟蹊径来完成任务\n- 改进了在您的套餐使用额度用尽后恢复的子代理：现在会告知子代理文件可能已发生变化，因此它们不太可能覆盖您在等待期间所做的编辑\n- 改进了全屏模式下的沙盒权限提示：您现在可以点击选项进行回答，也可以按相应键进行回答\n- 改进了`/doctor prompt-audit`，用于检查已保存的记忆并查找使Claude的写作变差的写作风格规则，例如“牺牲语法”\n- 更新了 Opus 5.6 和 Sonnet 5.6 的 `/claude-api` 技能，提供了迁移和提示指南，并在 Linux、WSL 和 macOS 上提供了一行式安装 `ant` CLI 的方式\n- 在 Amazon Bedrock 上，如果您的区域没有完整模型 ID（例如 `claude-opus-5-6`），则该 ID 可以转到 `global.` 配置文件；要留在您的区域，请将其映射到 `modelOverrides` 中的区域配置文件。\n- 更改了 AWS 上的 Claude 平台、Google Cloud 上的 Claude 模型（由 Anthropic 管理）和 Amazon Bedrock（Mantle），以便在您的账户没有新模型时切换到较旧的 Opus 或 Sonnet\n- 将`enforceAvailableModels`更改为在列表允许但新模型不可用的情况下保留先前的默认模型，而不是使用第一个条目\n- 更改了 Amazon Bedrock、Google Cloud 的 Agent Platform 和 Microsoft Foundry 上使用 `model: opus`、`sonnet` 或 `haiku` 的技能和命令，以使用该系列的会话版本\n- 将 Google Cloud Agent Platform 上的 5.6 模型更改为使用为 5.5 设置的区域（如果缺少这些区域，则保留 5.5），除非设置了 `VERTEX_REGION_CLAUDE_5_6_OPUS` 或 `VERTEX_REGION_CLAUDE_5_6_SONNET`\n- 在 Google Cloud 的 Agent 平台上，将终端中的 `/fast` 改为切换到 Opus 5.6，以便快速运行\n- 在 `--settings` 中将 `\'fastMode\': true` 改为 `\'fastMode\': false`，Opus 5.5 在 Google Cloud 的 Agent Platform 上忽略了该设置，以便在那里以双倍价格快速运行 Opus 5.6（`global`、`us` 和 `eu` 区域；`-p` 中无提示）\n- 已更改（重大变更）`sonnet`：如果`CLAUDE_CODE_EXTRA_BODY`将思考设置为`disabled`或`between_tools`，则Sonnet 5.6会报错；请删除该设置，或固定使用Sonnet 5.5，该版本接受`between_tools`\n- 更改了 Claude 启动的 MCP 登录流程，该流程将再次从您的浏览器完成，不再有 2.1.353 版本在 Claude Code 中添加的第二个问题\n- 将 `mcp_tool` 钩子更改为重试，因此它们可能会运行两次，而不是在服务器重启或连接持续中断时阻塞；将 `\'onFailure\': \'block\'` 设置为在重试失败时阻塞\n- 更改了托管的`PostToolUse`钩子：当它们重写工具调用的输出时，失败的工具调用现在仍保持为错误，因此它们无法将其变为成功\n- 更改了在禁用测试版或流式传输失败后的 Bedrock 请求，使其最多等待 15 分钟并减少重试次数，除非设置了 `CLAUDE_CODE_RETRY_WATCHDOG`；`CLAUDE_STREAM_IDLE_TIMEOUT_MS=300000` 可撤消此设置\n- 更改了从 npm 安装的插件，使其需要 npm 7 或更高版本；`npm` 的包装器必须传递 `NODE_OPTIONS` 并位于同一文件夹中\n- 更改了`forceLoginOrgUUID`：使用`forceRemoteSettingsRefresh`后，某些使用来自其他组织的登录信息的会话将不再启动；请运行`claude auth logout`，然后运行`claude auth login`\n- 更改了 `/rewind`，以便在您从恢复或 `/branch` 之前选择提示时保留当前权限模式；计划模式提示仍会启用计划模式 (anthropics/claude-code#104342)\n- 更改了 @ 提及，以省略一些指向项目外部的符号链接；要附加一个符号链接，请为其指向的文件添加“读取”允许规则\n- 更改了状态摘要和`--bg`名称，以便在`CLAUDE_CODE_EXTRA_BODY`中发送`inference_geo`集，如果小模型（`ANTHROPIC_DEFAULT_HAIKU_MODEL`）是Haiku 4.5，则使用会话的模型\n- 更改了详细的测试版跟踪，以便`OTEL_LOG_ASSISTANT_RESPONSES=0`也会将`response.model_output`从请求跨度中移除；取消设置或将其设置为`1`以保留该属性\n- 将大多数动画更改为在 Linux 上当 GNOME 设置为减少动态时保持静止。要恢复动画，请在`/config`中关闭“减少动态效果”。\n- 更改了云会话和远程控制会话，使其在连接器列表更新时（例如在启动时）跳过具有保留名称（如“workspace”）的连接器。重命名连接器以使用它\n- Windows：更改了链接到网络共享的项目代理、命令和“.mcp.json”文件，以便在文件夹被信任后加载\n- 删除了输入框上方的“沙盒已阻止”行：被阻止的站点显示在被阻止的命令下方，并且后台命令结束的通知会显示其编号\n- 自托管 Runner：修复了在拆分索引上没有工作区信任时 `git status`、`git diff` 和其他 Git 读取操作失败的问题，除非也使用了 `index.sparse`（2.1.353 中的回归）\n- 自托管 Runner：修复了启动时报告“found<none>”的问题，看起来像是缺少 Git，但实际上是 `git --version` 失败或挂起，例如在 Git 配置文件格式不正确时。\n- 自托管 Runner：更改了被拒绝的仓库设置的错误，以命名文件和条目。更新与旧文本匹配的警报：查找“`[runner:session] repo-committed`”\n- 自托管 Runner：更改了默认的 Opus 和 Sonnet；如果没有访问权限或配额，会话可能会失败、挂起或切换模型。同时设置`ANTHROPIC_DEFAULT_OPUS_MODEL`和`ANTHROPIC_DEFAULT_SONNET_MODEL`\n- 自托管 Runner：这两个变量不涵盖按名称发送的“claude-opus-5-6”会话。如果您的网关缺少该模型，请添加该模型，或在 Runner 的设置中将 `\'fallbackModel\': [\'claude-opus-5-5\']` 设置为\n- [VSCode] 在新外观中添加了可选的系统通知，用于在您位于其他窗口时提示您Claude需要您的操作（请启用`claudeCode.systemNotifications`）\n- [VSCode] 添加了一个可关闭的警告，用于在`DISABLE_PROMPT_CACHING`或`DISABLE_PROMPT_CACHING_OPUS`等针对特定模型的变量关闭提示缓存时显示\n- [VSCode] 修复了数字键无法响应消息框中的权限提示的问题：输入数字，然后按 Enter 键确认 (anthropics/claude-code#117825, anthropics/claude-code#118211)\n- [VSCode] 修复了保存终端差异以接受时，Claude 的编辑内容或您在文件中键入的未保存文本丢失的问题\n- [VSCode] 修复了当 VS Code 崩溃或关闭并重新打开时，侧边栏中未发送的提示有时会丢失的问题\n- [VSCode] 修复了 Claude 在您从中回溯的原始会话中完成回溯提示，或在后台任务结束后重做回溯编辑的问题\n- [VSCode] 修复了在窗口重新加载后，回溯功能会遗漏压缩前的提示（请参阅其列表中的“显示更早的消息”），以及在执行`/compact`后立即回溯或分叉时会丢失技能和`/goal`的问题\n- [VSCode] 修复了在会话的第一个提示处回溯或分叉时计划模式丢失，或者在重新加载包含未发送消息的新会话或将其移至另一个窗口时切换为自动模式的问题\n- [VSCode] 修复了在向上滚动后回答权限提示或问题时聊天跳转到末尾的问题，以及在新外观中，命令完成后滚动条滚动到您正在阅读的内容之外的问题\n- [VSCode] 修复了在新外观关闭时面板没有显示失败的请求正在等待重试的迹象的问题\n- [VSCode] 改进了被阻止命令下的沙盒问题：在问题获得焦点时输入的文本将进入消息框，并且在问题关闭时不会丢失\n- [VSCode] 更改了编辑器选项卡中的会话历史记录，以便在 Claude 工作时在新选项卡中打开所选会话，因此关闭该选项卡不再会停止工作\n- [VSCode] 更改了新外观中的聊天文本，使其使用您主题的文本颜色，而不是更醒目的颜色，加粗的颜色比主题颜色更醒目一级（anthropics/claude-code#118341）\n- 【远程控制】修复了在电脑休眠数小时后打开某些会话时，这些会话会永久结束的问题；现在，电脑唤醒后，这些会话可以继续进行。\n- [代码评审] 在代码评审管理员设置中添加了每个代码仓库的可选月度支出限额：为每个代码仓库设置默认值，或仅为一个代码仓库设置限额，这样繁忙的代码仓库就不会用完您的预算',
-          'h': '2d421618'
         }
       ]
     },
@@ -81,7 +81,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 00:00',
+      'lastOkAt': '2026-12-23 05:37',
       'entryCount': 500,
       'entries': [
         {
@@ -125,7 +125,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 00:00',
+      'lastOkAt': '2026-12-23 05:37',
       'entryCount': 107,
       'entries': [
         {
@@ -161,7 +161,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 00:00',
+      'lastOkAt': '2026-12-23 05:37',
       'entryCount': 53,
       'entries': [
         {
@@ -202,7 +202,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 00:00',
+      'lastOkAt': '2026-12-23 05:37',
       'entryCount': 42,
       'entries': [
         {
@@ -246,7 +246,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 00:00',
+      'lastOkAt': '2026-12-23 05:37',
       'entryCount': 200,
       'entries': [
         {
@@ -326,7 +326,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 00:00',
+      'lastOkAt': '2026-12-23 05:37',
       'entryCount': 20,
       'entries': [
         {
@@ -363,7 +363,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 00:00',
+      'lastOkAt': '2026-12-23 05:37',
       'entryCount': 101,
       'entries': [
         {

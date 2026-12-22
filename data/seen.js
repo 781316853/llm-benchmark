@@ -447,6 +447,8 @@ window.SEEN = {
     'llm|Muse Ember 1.1 (max)': '2026-12-20',
     'llm|Gemini Helium (xhigh)': '2026-12-20',
     'llm|Seed-2.2-Turbo (max)': '2026-12-20',
-    'tbench|Kimi K3.2 Flash': '2026-12-22'
+    'tbench|Kimi K3.2 Flash': '2026-12-22',
+    'tbench|Opus 5.6': '2026-12-22',
+    'tbench|Sonnet 5.6': '2026-12-22'
   }
 };

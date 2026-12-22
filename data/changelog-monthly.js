@@ -6,7 +6,7 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-22',
-  'refreshedAt': '2026-12-23 00:00',
+  'refreshedAt': '2026-12-23 05:37',
   'stats': {
     'months': 22,
     'afterToolDedupe': 3617,
