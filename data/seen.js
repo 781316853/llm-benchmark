@@ -446,6 +446,7 @@ window.SEEN = {
     'llm|Mistral 5 Flash (max)': '2026-12-20',
     'llm|Muse Ember 1.1 (max)': '2026-12-20',
     'llm|Gemini Helium (xhigh)': '2026-12-20',
-    'llm|Seed-2.2-Turbo (max)': '2026-12-20'
+    'llm|Seed-2.2-Turbo (max)': '2026-12-20',
+    'tbench|Kimi K3.2 Flash': '2026-12-22'
   }
 };

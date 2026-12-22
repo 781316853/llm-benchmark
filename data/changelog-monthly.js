@@ -6,13 +6,13 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-22',
-  'refreshedAt': '2026-12-22 14:54',
+  'refreshedAt': '2026-12-23 00:00',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3614,
-    'afterMerge': 3586,
-    'needsZh': 2394,
-    'translated': 2394,
+    'afterToolDedupe': 3617,
+    'afterMerge': 3589,
+    'needsZh': 2397,
+    'translated': 2397,
     'untranslated': 0
   },
   'zh': {
@@ -967,6 +967,7 @@ window.CHANGELOG_MONTHLY = {
     '69d252f0-34': '在 Codex 插件中为 GPT 5.2 Codex 添加 family',
     '69e80390-24': '新增 Kilo 作为原生提供方',
     '69e8d26c-27': '不再隐藏 write 工具的输出',
+    '69f223ec-144': '更多模型支持持久模式：持久变体现已在支持它的回复API模型上提供，使代理能够持续处理任务，直至获得已验证的结果。',
     '6a1ae2d6-147': '[VSCode] 修复了新外观中的显示问题：插件栏和图片在窄面板和宽选项卡中被截断，聊天窗口跳到插件行下方，长聊天窗口在打开时看起来是空的',
     '6a21e644-108': '当您的区域设置与您的模型不匹配，或者当您的模型设置中只有部分设置具有 [1m] 时，添加了有关 Bedrock 和 Vertex 的警告。',
     '6a2c13d4-97': '打包的 Codex 构建可在受支持的 macOS 和 Linux 目标上发现并使用内置的修补版 zsh 助手',
@@ -1019,6 +1020,7 @@ window.CHANGELOG_MONTHLY = {
     '6f3c04c0-143': '已添加到OpenTelemetry： canonical_model ，它在每个提供商上以相同的方式命名模型、每个请求的成本和上下文窗口大小，以及一个用于未加载插件的事件。',
     '6f5bb088-105': '[VSCode] 修复了“了解 Claude Code”清单中要求处于“自动”模式的用户自动切换到“编辑”模式的问题，并重命名了该步骤',
     '6f679006-49': 'TUI：修复时长计算中 user.time 的空值检查',
+    '6f72da35-112': '屏幕阅读器模式：在“设置”→“外观”→“屏幕阅读器”下选择“自动”、“开启”或“关闭”，以使用原生浏览模式以及思考或停止提示',
     '6fa8689c-92': 'WSL 和 Linux 启动：修复 WSL 侧车在 Windows 上挂起的问题，并在暂存失败时回退到捆绑的 Linux CLI',
     '6fce0ce-62': '为 zhipuai-coding-plan 启用思考，并修复韩语输入法截断问题',
     '7027c3cc-16': '新增 Vercel 主题',
@@ -1248,7 +1250,6 @@ window.CHANGELOG_MONTHLY = {
     '8890bee-26': '在 /status 命令中显示插件',
     '88a7e2d0-137': '为 MCP headersHelper 脚本新增 CLAUDE_CODE_MCP_SERVER_NAME 和 CLAUDE_CODE_MCP_SERVER_URL 环境变量，使一个 helper 可服务多个服务器',
     '88a8b566-50': '/copy 和 /export 的思考与工具调用可见性设置',
-    '88b24af8-38': '新增 OPENCODE 和 AGENT 环境变量',
     '88bea430-70': '/copy 现提供选择器，可选择完整回复、单个代码块和引用块',
     '88e239e4-99': '为插件下的模组添加了只读$.state值：“engine”：权限模式和规则、MCP服务器和终端焦点',
     '890d1efc-65': '在读取工具的文件内容前新增一个分隔空行，使输出更清晰',
@@ -1551,6 +1552,7 @@ window.CHANGELOG_MONTHLY = {
     'a4925a98-75': '在 /config 中添加了“自动压缩”窗口行，用于查看和更改 /autocompact 设置的大小',
     'a4953280-78': '当多个权限请求堆叠时，向权限提示添加了计数，例如“2 of 5”',
     'a4aec1b4-62': '为自定义问题 API 主机暴露可复用的 question 处理器工厂',
+    'a4be34ce-117': '将会话导出为 Markdown：通过桌面版和 OpenCode Web 上的“导出”菜单或命令面板，将完整转录内容导出为 Markdown 或 JSON。',
     'a4c2bc94-75': '默认情况下，为支持的模型启用了会话期间的推理工作量更改',
     'a4c8b874-97': '新增会话质量调查——企业管理员可通过 feedbackSurveyRate 设置配置抽样率',
     'a4cdea84-101': 'TUI 可以用 Ctrl+O 复制最新的代理回复，在 SSH 和跨平台环境下的剪贴板行为也更好',
@@ -1738,6 +1740,7 @@ window.CHANGELOG_MONTHLY = {
     'b975a61c-34': '为菜单项增加键盘加速键',
     'b97e641c-38': '为 attach 命令新增 --continue 和 --fork 标志',
     'b99a3de3-174': '远程与 app-server 工作流现在支持出站 websocket 传输、远程 --cd 转发、运行时远程控制启用、沙箱感知的文件系统 API，以及实验性的 codex exec-server 子命令',
+    'b99e5770-115': '内联 HTML 预览：在“文件”面板内直接预览本地 HTML 文件，无需离开面板，并在桌面版上显示实时 CSS、JS、资产和链接',
     'b9a292d0-150': '项目侧边栏操作：将鼠标悬停在项目组的标题上，即可在该项目中开始会话；右键单击标题，即可执行批量操作，例如将会话标记为已读、隐藏会话或关闭标签页',
     'b9a6c264-76': '新增取消并确认步骤：移除不可用的粘贴内容会改变命令文本时进行确认',
     'b9bb0bf0-147': '在聊天旁边查看/比较差异，并打开文件引用，其中突出显示了整个被引用的行范围。受支持的终端还可以在回复中直接预览本地 Markdown 图像。（ 、 、 ）',
@@ -2415,7 +2418,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 433,
+      'count': 437,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -4568,6 +4571,34 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
+              'key': '69f223ec-144',
+              'text': 'Persistent mode on more models: The Persistent variant is now available on Responses API models that support it, keeping the agent working through a task to a verified result',
+              'date': '2026-12-22',
+              'version': '2.6.7',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.7'
+            },
+            {
+              'key': '6f72da35-112',
+              'text': 'Screen-reader mode: Choose Auto, On, or Off under Settings → Appearance → Screen reader for native browse mode and thinking or stopping cues',
+              'date': '2026-12-22',
+              'version': '2.6.7',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.7'
+            },
+            {
+              'key': 'a4be34ce-117',
+              'text': 'Export sessions as Markdown: Export full transcripts as Markdown or JSON from the Export menu or command palette on Desktop and OpenCode Web',
+              'date': '2026-12-22',
+              'version': '2.6.7',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.7'
+            },
+            {
+              'key': 'b99e5770-115',
+              'text': 'Inline HTML previews: Preview local HTML files right inside Files instead of leaving the panel, with live CSS, JS, assets, and links on Desktop',
+              'date': '2026-12-22',
+              'version': '2.6.7',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.6.7'
+            },
+            {
               'key': '14ba7ca9-161',
               'text': 'Refined sidebar headers and grouping: Collapsible Pinned and Projects headers, indented rows with a subtle guide rail, cleaner headers without inline chevrons, and Show on row shortened to Show',
               'date': '2026-12-20',
@@ -4918,7 +4949,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.4'
             }
           ],
-          'count': 50
+          'count': 54
         },
         {
           'id': 'kimi-code',
@@ -26690,7 +26721,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2025-11',
       'label': '2025年11月',
-      'count': 216,
+      'count': 215,
       'toolCount': 2,
       'multi': [],
       'tools': [
@@ -28109,13 +28140,6 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.23'
             },
             {
-              'key': '88b24af8-38',
-              'text': 'Added OPENCODE & AGENT environment variables',
-              'date': '2025-11-04',
-              'version': '1.0.20',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.20'
-            },
-            {
               'key': '8d3f80b0-31',
               'text': 'Added support for scoped npm plugins',
               'date': '2025-11-04',
@@ -28137,7 +28161,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.21'
             }
           ],
-          'count': 205
+          'count': 204
         },
         {
           'id': 'traecode',

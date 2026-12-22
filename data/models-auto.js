@@ -7,7 +7,7 @@ window.MODEL_MAP_AUTO = {
     'total': 392,
     'knownVendor': 363,
     'otherVendor': 29,
-    'skippedManual': 2637,
+    'skippedManual': 2643,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -317,6 +317,7 @@ window.MODEL_MAP_AUTO = {
         'Claude Sonnet 5 6',
         'Claude Sonnet 5.6',
         'Claude Sonnet 5.6（灰度）',
+        'claude-sonnet-5.6',
         'claude-sonnet-5.6-gray'
       ],
       'auto': true
@@ -983,6 +984,15 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'GPT-6.3 Luna（灰度）',
         'gpt-6.3-luna-gray'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'GPT-Ada',
+      'vendor': 'OpenAI',
+      'color': '#35C7A4',
+      'aliases': [
+        'GPT-Ada'
       ],
       'auto': true
     },
@@ -1707,17 +1717,6 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Kimi K2 Turbo Preview',
         'kimi-k2-turbo-preview'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Kimi K3.2 Flash',
-      'vendor': 'Moonshot',
-      'color': '#B79CFF',
-      'aliases': [
-        'Kimi K3.2 Flash',
-        'Kimi K3.2 Flash (Max)',
-        'k3.2-flash'
       ],
       'auto': true
     },
@@ -2554,7 +2553,9 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'Meta',
       'color': '#6791F2',
       'aliases': [
-        'Muse Glimmer 1.5'
+        'Muse Glimmer 1.5',
+        'Muse Glimmer 1.5 (xhigh)',
+        'muse-glimmer-1.5'
       ],
       'auto': true
     },

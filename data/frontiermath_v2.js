@@ -13,12 +13,12 @@ window.FRONTIERMATH_V2 = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': 'v2 (Tiers 1-3)',
   'updated': '2026-12-22',
-  'refreshedAt': '2026-12-22 14:54',
-  'dataDate': 'December 21, 2026',
+  'refreshedAt': '2026-12-23 00:00',
+  'dataDate': 'December 22, 2026',
   'scoreLabel': null,
   'stats': {
     'tasks': 285,
-    'entries': 81
+    'entries': 82
   },
   'variantNote': null,
   'desc': 'FrontierMath v2(Epoch AI):285 道私有数学题,难度覆盖奥赛以上到早期研究级,题目由专业数学家编写且不公开,题目集防止污染;评测允许模型写 Python 反复迭代求解,主指标为私有集通过率(%)。站内只收 Tiers 1-3 主榜——同基准的 Tier 4(41 题极限难度)前六名已达 95-100 分、头部饱和,单列区分度不足故不收录。',
@@ -53,6 +53,20 @@ window.FRONTIERMATH_V2 = {
     },
     {
       'rank': 3,
+      'model': 'GPT-Ada',
+      'org': 'OpenAI',
+      'score': 94.386,
+      'effort': null,
+      'harness': null,
+      'context': 'Not published',
+      'license': 'Proprietary',
+      'src': 'benchlm',
+      'confidence': 1,
+      'protocol': '未标注',
+      'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
+    },
+    {
+      'rank': 4,
       'model': 'GPT-6 Astra',
       'org': 'OpenAI',
       'score': 93.684,
@@ -66,7 +80,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 4,
+      'rank': 5,
       'model': 'GPT-6.1 Sol',
       'org': 'OpenAI',
       'score': 93.684,
@@ -80,7 +94,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 5,
+      'rank': 6,
       'model': 'GPT-6.2 Astra',
       'org': 'OpenAI',
       'score': 92.632,
@@ -94,7 +108,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 6,
+      'rank': 7,
       'model': 'GPT-6.2 Sol',
       'org': 'OpenAI',
       'score': 92.632,
@@ -108,7 +122,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 7,
+      'rank': 8,
       'model': 'Claude Opus 5.5',
       'org': 'Anthropic',
       'score': 91.228,
@@ -122,7 +136,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 8,
+      'rank': 9,
       'model': 'Gemini 4 Neon',
       'org': 'Google',
       'score': 91.228,
@@ -136,7 +150,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 9,
+      'rank': 10,
       'model': 'GPT-6.1 Terra',
       'org': 'OpenAI',
       'score': 90.877,
@@ -150,7 +164,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 10,
+      'rank': 11,
       'model': 'Gemini 4 Carbon',
       'org': 'Google',
       'score': 90.526,
@@ -164,7 +178,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 11,
+      'rank': 12,
       'model': 'Claude Fable 5.1',
       'org': 'Anthropic',
       'score': 90.175,
@@ -178,7 +192,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 12,
+      'rank': 13,
       'model': 'GPT-6 Sol',
       'org': 'OpenAI',
       'score': 89.825,
@@ -192,7 +206,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 13,
+      'rank': 14,
       'model': 'GPT-5.6 Sol',
       'org': 'OpenAI',
       'score': 89,
@@ -206,7 +220,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 14,
+      'rank': 15,
       'model': 'Claude Sonnet 5.5',
       'org': 'Anthropic',
       'score': 88.772,
@@ -220,7 +234,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 15,
+      'rank': 16,
       'model': 'Gemini 4 Hydrogen',
       'org': 'Google',
       'score': 88.07,
@@ -234,7 +248,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 16,
+      'rank': 17,
       'model': 'GPT-5.5 Pro',
       'org': 'OpenAI',
       'score': 87.719,
@@ -248,7 +262,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 17,
+      'rank': 18,
       'model': 'Claude Fable 5',
       'org': 'Anthropic',
       'score': 87.018,
@@ -262,7 +276,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 18,
+      'rank': 19,
       'model': 'Gemini 4 Argon',
       'org': 'Google',
       'score': 85.965,
@@ -276,7 +290,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 19,
+      'rank': 20,
       'model': 'Claude Opus 5',
       'org': 'Anthropic',
       'score': 85.614,
@@ -290,7 +304,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 20,
+      'rank': 21,
       'model': 'GPT-5.5',
       'org': 'OpenAI',
       'score': 85.263,
@@ -304,7 +318,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 21,
+      'rank': 22,
       'model': 'GPT-5.6 Terra',
       'org': 'OpenAI',
       'score': 84.9,
@@ -318,7 +332,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 22,
+      'rank': 23,
       'model': 'GPT-5.4 Pro',
       'org': 'OpenAI',
       'score': 82.456,
@@ -332,7 +346,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 23,
+      'rank': 24,
       'model': 'Claude Opus 4.8',
       'org': 'Anthropic',
       'score': 80,
@@ -346,7 +360,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 24,
+      'rank': 25,
       'model': 'Muse Ember 1.1',
       'org': 'Meta',
       'score': 80,
@@ -360,7 +374,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 25,
+      'rank': 26,
       'model': 'GPT-6 Luna',
       'org': 'OpenAI',
       'score': 78.947,
@@ -374,7 +388,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 26,
+      'rank': 27,
       'model': 'GPT-5.6 Luna',
       'org': 'OpenAI',
       'score': 78.6,
@@ -388,7 +402,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 27,
+      'rank': 28,
       'model': 'GPT-5.4',
       'org': 'OpenAI',
       'score': 78.596,
@@ -402,7 +416,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 28,
+      'rank': 29,
       'model': 'Qwen4 Max',
       'org': 'Alibaba',
       'score': 78.596,
@@ -416,7 +430,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 29,
+      'rank': 30,
       'model': 'Claude Haiku 5.5',
       'org': 'Anthropic',
       'score': 75.088,
@@ -430,7 +444,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 30,
+      'rank': 31,
       'model': 'Qwen3.8 Max',
       'org': 'Alibaba',
       'score': 74.737,
@@ -444,7 +458,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 31,
+      'rank': 32,
       'model': 'Muse Glimmer 1.5 30B',
       'org': 'Meta',
       'score': 74.737,
@@ -458,7 +472,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 32,
+      'rank': 33,
       'model': 'Muse Spark 1.3',
       'org': 'Meta',
       'score': 74.035,
@@ -472,7 +486,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 33,
+      'rank': 34,
       'model': 'Gemini 3.7 Flash',
       'org': 'Google',
       'score': 71.579,
@@ -486,7 +500,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 34,
+      'rank': 35,
       'model': 'Claude Opus 4.7',
       'org': 'Anthropic',
       'score': 70.175,
@@ -500,7 +514,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 35,
+      'rank': 36,
       'model': 'GLM-5.3',
       'org': 'Z.AI',
       'score': 68.772,
@@ -514,7 +528,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 36,
+      'rank': 37,
       'model': 'Gemini 3.8 Flash',
       'org': 'Google',
       'score': 68.421,
@@ -528,7 +542,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 37,
+      'rank': 38,
       'model': 'GPT-5.2',
       'org': 'OpenAI',
       'score': 67.4,
@@ -542,7 +556,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 38,
+      'rank': 39,
       'model': 'DeepSeek V4.1 Flash 1017',
       'org': 'DeepSeek',
       'score': 67.368,
@@ -556,7 +570,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 39,
+      'rank': 40,
       'model': 'GLM-5.4',
       'org': 'Z.AI',
       'score': 67.368,
@@ -570,7 +584,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 40,
+      'rank': 41,
       'model': 'Claude Opus 4.6',
       'org': 'Anthropic',
       'score': 65.965,
@@ -584,7 +598,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 41,
+      'rank': 42,
       'model': 'Grok 4.6',
       'org': 'xAI',
       'score': 65.965,
@@ -598,7 +612,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 42,
+      'rank': 43,
       'model': 'Claude Sonnet 5',
       'org': 'Anthropic',
       'score': 65.614,
@@ -612,7 +626,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 43,
+      'rank': 44,
       'model': 'Qwen3.7 Max',
       'org': 'Alibaba',
       'score': 64.561,
@@ -626,7 +640,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 44,
+      'rank': 45,
       'model': 'DeepSeek V4 Pro',
       'org': 'DeepSeek',
       'score': 64.561,
@@ -640,7 +654,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 45,
+      'rank': 46,
       'model': 'Gemini 3.5 Flash',
       'org': 'Google',
       'score': 62.807,
@@ -654,7 +668,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 46,
+      'rank': 47,
       'model': 'Gemini 3.1 Pro',
       'org': 'Google',
       'score': 59.649,
@@ -668,7 +682,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 47,
+      'rank': 48,
       'model': 'GLM-5.2',
       'org': 'Z.AI',
       'score': 59.206,
@@ -682,7 +696,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 48,
+      'rank': 49,
       'model': 'Gemini 3.6 Flash',
       'org': 'Google',
       'score': 58.947,
@@ -696,7 +710,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 49,
+      'rank': 50,
       'model': 'Kimi K2.6',
       'org': 'Moonshot AI',
       'score': 57.193,
@@ -710,7 +724,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 50,
+      'rank': 51,
       'model': 'Grok 4.5',
       'org': 'xAI',
       'score': 57.193,
@@ -724,7 +738,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 51,
+      'rank': 52,
       'model': 'GLM-5.3-Flash',
       'org': 'Z.AI',
       'score': 55.789,
@@ -738,7 +752,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 52,
+      'rank': 53,
       'model': 'Kimi K2.7 Code',
       'org': 'Moonshot AI',
       'score': 54.035,
@@ -752,7 +766,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 53,
+      'rank': 54,
       'model': 'Grok 4.7',
       'org': 'xAI',
       'score': 52.982,
@@ -766,7 +780,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 54,
+      'rank': 55,
       'model': 'Gemini 3 Flash',
       'org': 'Google',
       'score': 51.228,
@@ -780,7 +794,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 55,
+      'rank': 56,
       'model': 'GPT-5.4 mini',
       'org': 'OpenAI',
       'score': 51.228,
@@ -794,7 +808,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 56,
+      'rank': 57,
       'model': 'Qwen4-35B-A3B',
       'org': 'Alibaba',
       'score': 49.474,
@@ -808,7 +822,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 57,
+      'rank': 58,
       'model': 'GPT-5 mini',
       'org': 'OpenAI',
       'score': 46.667,
@@ -822,7 +836,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 58,
+      'rank': 59,
       'model': 'Inkling-Small',
       'org': 'Thinking Machines Lab',
       'score': 46.316,
@@ -836,7 +850,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 59,
+      'rank': 60,
       'model': 'GPT-5.4 nano',
       'org': 'OpenAI',
       'score': 44.912,
@@ -850,7 +864,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 60,
+      'rank': 61,
       'model': 'Grok 4.3',
       'org': 'xAI',
       'score': 42.807,
@@ -864,7 +878,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 61,
+      'rank': 62,
       'model': 'Inkling 2 Mini',
       'org': 'Thinking Machines Lab',
       'score': 41.053,
@@ -878,7 +892,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 62,
+      'rank': 63,
       'model': 'Qwen3.6 Plus',
       'org': 'Alibaba',
       'score': 38.246,
@@ -892,7 +906,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 63,
+      'rank': 64,
       'model': 'GLM-5.1',
       'org': 'Z.AI',
       'score': 36.842,
@@ -906,7 +920,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 64,
+      'rank': 65,
       'model': 'o4-mini',
       'org': 'OpenAI',
       'score': 36.14,
@@ -920,7 +934,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 65,
+      'rank': 66,
       'model': 'Qwen3.6-27B',
       'org': 'Alibaba',
       'score': 35.088,
@@ -934,7 +948,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 66,
+      'rank': 67,
       'model': 'Qwen3.7 Plus',
       'org': 'Alibaba',
       'score': 34.386,
@@ -948,7 +962,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 67,
+      'rank': 68,
       'model': 'Claude Opus 4.5',
       'org': 'Anthropic',
       'score': 34.386,
@@ -962,7 +976,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 68,
+      'rank': 69,
       'model': 'o3',
       'org': 'OpenAI',
       'score': 33.333,
@@ -976,7 +990,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 69,
+      'rank': 70,
       'model': 'Inkling',
       'org': 'Thinking Machines Lab',
       'score': 33.333,
@@ -990,7 +1004,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 70,
+      'rank': 71,
       'model': 'Gemini 3.1 Flash-Lite',
       'org': 'Google',
       'score': 27.719,
@@ -1004,7 +1018,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 71,
+      'rank': 72,
       'model': 'Gemini 3.5 Flash-Lite',
       'org': 'Google',
       'score': 25.965,
@@ -1018,7 +1032,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 72,
+      'rank': 73,
       'model': 'Gemini 2.5 Pro',
       'org': 'Google',
       'score': 24.561,
@@ -1032,7 +1046,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 73,
+      'rank': 74,
       'model': 'Claude Sonnet 4.5',
       'org': 'Anthropic',
       'score': 23.86,
@@ -1046,7 +1060,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 74,
+      'rank': 75,
       'model': 'Qwen3.6-35B-A3B',
       'org': 'Alibaba',
       'score': 20.351,
@@ -1060,7 +1074,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 75,
+      'rank': 76,
       'model': 'GPT-5 nano',
       'org': 'OpenAI',
       'score': 20,
@@ -1074,7 +1088,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 76,
+      'rank': 77,
       'model': 'Qwen3.7 Flash',
       'org': 'Alibaba',
       'score': 19.298,
@@ -1088,7 +1102,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 77,
+      'rank': 78,
       'model': 'Qwen3.5 Flash',
       'org': 'Alibaba',
       'score': 18.246,
@@ -1102,7 +1116,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 78,
+      'rank': 79,
       'model': 'o1',
       'org': 'OpenAI',
       'score': 14.737,
@@ -1116,7 +1130,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 79,
+      'rank': 80,
       'model': 'GPT-4.1 mini',
       'org': 'OpenAI',
       'score': 6.667,
@@ -1130,7 +1144,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 80,
+      'rank': 81,
       'model': 'GPT-4.1',
       'org': 'OpenAI',
       'score': 5.965,
@@ -1144,7 +1158,7 @@ window.FRONTIERMATH_V2 = {
       'protocolNote': '源站未逐行标注 harness(基准允许 Python)'
     },
     {
-      'rank': 81,
+      'rank': 82,
       'model': 'GPT-4o',
       'org': 'OpenAI',
       'score': 0.351,

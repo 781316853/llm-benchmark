@@ -13,13 +13,13 @@ window.CODINGPLAN = {
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'supplementUrl': 'https://realapipricing.com/data/points.json',
   'updated': '2026-12-22',
-  'siteUpdated': '2026.12.20',
-  'refreshedAt': '2026-12-22 14:54',
+  'siteUpdated': '2026.12.22',
+  'refreshedAt': '2026-12-23 00:00',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
-    'rows': 374,
-    'points': 2075,
+    'rows': 373,
+    'points': 2088,
     'aliasMatched': 17,
     'addedPlans': 58,
     'rowsFromRealapi': 137,
@@ -30,7 +30,7 @@ window.CODINGPLAN = {
     'plans': 164,
     'fromCodingplan': 106,
     'fromRealapi': 58,
-    'plansRows': 2282,
+    'plansRows': 2295,
     'realapi': {
       'points': 416,
       'plans': 75,
@@ -618,16 +618,6 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
-          'platform': '共绩算力',
-          'model': 'DeepSeek-V4.1-Flash',
-          'plan': '按量 API',
-          'qualifier': '',
-          'price': '按量',
-          'unit': '¥7.0924 / 亿',
-          'usage': '—',
-          'featured': false
-        },
-        {
           'platform': '阿里·百炼 Token Plan',
           'model': 'DeepSeek-V4-Flash-0731',
           'plan': 'Pro',
@@ -1008,16 +998,6 @@ window.CODINGPLAN = {
           'featured': false
         },
         {
-          'platform': '共绩算力',
-          'model': 'DeepSeek-V4-Flash-0731',
-          'plan': '按量 API',
-          'qualifier': '',
-          'price': '按量',
-          'unit': '¥11.551 / 亿',
-          'usage': '—',
-          'featured': false
-        },
-        {
           'platform': 'GitHub',
           'model': 'GPT-6-Luna',
           'plan': 'Max',
@@ -1145,6 +1125,16 @@ window.CODINGPLAN = {
           'price': '¥130 / 月',
           'unit': '¥13.4208 / 亿',
           'usage': '9.69亿',
+          'featured': false
+        },
+        {
+          'platform': '共绩算力',
+          'model': 'DeepSeek-V4.1-Flash',
+          'plan': '按量 API',
+          'qualifier': '',
+          'price': '按量',
+          'unit': '¥14.1848 / 亿',
+          'usage': '—',
           'featured': false
         },
         {
@@ -22643,7 +22633,7 @@ window.CODINGPLAN = {
         {
           'm': 'DeepSeek-V4.1-Flash-1017',
           't': '',
-          'u': 0.07092400000000004,
+          'u': 0.14184800000000009,
           'q': [
             null,
             null,
@@ -22654,9 +22644,9 @@ window.CODINGPLAN = {
           'w': null,
           'b': 'DeepSeek',
           'p': [
-            0.8,
-            0.016,
-            3.2
+            1.6,
+            0.032,
+            6.4
           ]
         },
         {
@@ -22717,25 +22707,6 @@ window.CODINGPLAN = {
           ]
         },
         {
-          'm': 'GLM-5.1',
-          't': '',
-          'u': 1.9428,
-          'q': [
-            null,
-            null,
-            null,
-            null
-          ],
-          's': 'c',
-          'w': null,
-          'b': '智谱 GLM',
-          'p': [
-            6.4,
-            1.6,
-            22.4
-          ]
-        },
-        {
           'm': 'GLM-5.2',
           't': '',
           'u': 1.9428,
@@ -22755,66 +22726,9 @@ window.CODINGPLAN = {
           ]
         },
         {
-          'm': 'Kimi-K2.6',
-          't': '',
-          'u': 1.1985200000000003,
-          'q': [
-            null,
-            null,
-            null,
-            null
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'Kimi',
-          'p': [
-            5.2,
-            0.88,
-            21.6
-          ]
-        },
-        {
-          'm': 'Qwen-3.7-Max',
-          't': '',
-          'u': 1.5290400000000002,
-          'q': [
-            null,
-            null,
-            null,
-            null
-          ],
-          's': 'c',
-          'w': null,
-          'b': '通义千问',
-          'p': [
-            9.6,
-            0.96,
-            28.8
-          ]
-        },
-        {
-          'm': 'DeepSeek-V4-Flash-0731',
-          't': '',
-          'u': 0.11551000000000006,
-          'q': [
-            null,
-            null,
-            null,
-            null
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'DeepSeek',
-          'p': [
-            1.2,
-            0.04,
-            3.6
-          ]
-        },
-        {
           'm': 'DeepSeek-V4-Pro-0813',
           't': '',
-          'u': 0.3465300000000001,
+          'u': 0.6930600000000002,
           'q': [
             null,
             null,
@@ -22825,28 +22739,9 @@ window.CODINGPLAN = {
           'w': null,
           'b': 'DeepSeek',
           'p': [
-            3.6,
-            0.12,
-            10.8
-          ]
-        },
-        {
-          'm': 'DeepSeek-V4.1-Flash',
-          't': '',
-          'u': 0.07092400000000004,
-          'q': [
-            null,
-            null,
-            null,
-            null
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'DeepSeek',
-          'p': [
-            0.8,
-            0.016,
-            3.2
+            7.2,
+            0.24,
+            21.6
           ]
         },
         {
@@ -22866,6 +22761,120 @@ window.CODINGPLAN = {
             6.4,
             1.6,
             22.4
+          ]
+        },
+        {
+          'm': 'DeepSeek-V4.1-Flash-1214',
+          't': '',
+          'u': 0.14184800000000009,
+          'q': [
+            null,
+            null,
+            null,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': [
+            1.6,
+            0.032,
+            6.4
+          ]
+        },
+        {
+          'm': 'DeepSeek-V4.1-Flash',
+          't': '',
+          'u': 0.14184800000000009,
+          'q': [
+            null,
+            null,
+            null,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': [
+            1.6,
+            0.032,
+            6.4
+          ]
+        },
+        {
+          'm': 'Qwen4-Max',
+          't': '',
+          'u': 0.8961000000000003,
+          'q': [
+            null,
+            null,
+            null,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': '通义千问',
+          'p': [
+            8,
+            0.4,
+            24
+          ]
+        },
+        {
+          'm': 'Qwen-3.8-Max',
+          't': '',
+          'u': 1.7559000000000005,
+          'q': [
+            null,
+            null,
+            null,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': '通义千问',
+          'p': [
+            9.6,
+            1.2,
+            28.8
+          ]
+        },
+        {
+          'm': 'Qwen-3.8-Flash',
+          't': '',
+          'u': 0.11826000000000003,
+          'q': [
+            null,
+            null,
+            null,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': '通义千问',
+          'p': [
+            0.64,
+            0.08,
+            2.16
+          ]
+        },
+        {
+          'm': 'Hy4',
+          't': '',
+          'u': 0.5376600000000002,
+          'q': [
+            null,
+            null,
+            null,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': '腾讯混元',
+          'p': [
+            4.8,
+            0.24,
+            14.4
           ]
         }
       ]
@@ -30424,7 +30433,7 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'DeepSeek-V4.1-Flash-1017',
+          'm': 'DeepSeek-V4.1-Flash-1214',
           't': '',
           'u': 0.053203167183998146,
           'q': [
@@ -30678,7 +30687,7 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'DeepSeek-V4.1-Flash-1017',
+          'm': 'DeepSeek-V4.1-Flash-1214',
           't': '',
           'u': 0.0472917041635539,
           'q': [
@@ -30932,7 +30941,7 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'DeepSeek-V4.1-Flash-1017',
+          'm': 'DeepSeek-V4.1-Flash-1214',
           't': '',
           'u': 0.04256253374719851,
           'q': [
@@ -39471,6 +39480,51 @@ window.CODINGPLAN = {
           'w': null,
           'b': 'Kimi',
           'p': null
+        },
+        {
+          'm': 'DeepSeek-V4.1-Flash-1214',
+          't': '',
+          'u': 0.07584750000000004,
+          'q': [
+            32.7,
+            63.2,
+            395.5,
+            742.9
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 1.7691971250000003,
+          'q': [
+            5,
+            8,
+            17,
+            18.8
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.5418478750000001,
+          'q': [
+            6.7,
+            12.4,
+            55.4,
+            80
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
         }
       ]
     },
@@ -39769,6 +39823,51 @@ window.CODINGPLAN = {
           's': 'c',
           'w': null,
           'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'DeepSeek-V4.1-Flash-1214',
+          't': '',
+          'u': 0.08216812500000005,
+          'q': [
+            130.7,
+            252.7,
+            1582.1,
+            2971.6
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 1.9166302187500002,
+          'q': [
+            20.1,
+            31.9,
+            67.8,
+            75.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.5870018645833334,
+          'q': [
+            26.6,
+            49.6,
+            221.5,
+            320.2
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
           'p': null
         }
       ]
@@ -40069,6 +40168,51 @@ window.CODINGPLAN = {
           'w': null,
           'b': 'Kimi',
           'p': null
+        },
+        {
+          'm': 'DeepSeek-V4.1-Flash-1214',
+          't': '',
+          'u': 0.07837575000000004,
+          'q': [
+            326.7,
+            631.8,
+            3955.3,
+            7429.1
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 1.8281703625,
+          'q': [
+            50.2,
+            79.8,
+            169.6,
+            188.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.5599094708333334,
+          'q': [
+            66.5,
+            123.9,
+            553.7,
+            800.4
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
+          'p': null
         }
       ]
     },
@@ -40367,6 +40511,51 @@ window.CODINGPLAN = {
           's': 'c',
           'w': null,
           'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'DeepSeek-V4.1-Flash-1214',
+          't': '',
+          'u': 0.07576322500000005,
+          'q': [
+            980.2,
+            1895.4,
+            11865.9,
+            22287.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'DeepSeek',
+          'p': null
+        },
+        {
+          'm': 'GLM-5.4',
+          't': '',
+          'u': 1.7672313504166668,
+          'q': [
+            150.7,
+            239.4,
+            508.7,
+            565.2
+          ],
+          's': 'c',
+          'w': null,
+          'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'MiniMax-M4',
+          't': '',
+          'u': 0.5412458218055557,
+          'q': [
+            199.6,
+            371.7,
+            1661,
+            2401.2
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'MiniMax',
           'p': null
         }
       ]

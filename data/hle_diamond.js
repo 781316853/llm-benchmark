@@ -15,7 +15,7 @@ window.HLE_DIAMOND = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '1.0',
   'updated': '2026-12-22',
-  'refreshedAt': '2026-12-22 14:54',
+  'refreshedAt': '2026-12-23 00:00',
   'dataDate': 'October 5, 2026 source observation',
   'scoreLabel': 'Accuracy without tools at high reasoning effort',
   'stats': {
@@ -118,7 +118,7 @@ window.HLE_DIAMOND = {
       'context': '1M',
       'license': 'Proprietary',
       'src': 'benchlm',
-      'overallScore': 92.7,
+      'overallScore': 92.6,
       'confidence': 1,
       'srcLabel': 'Gemini 4 Neon',
       'srcUrl': 'https://lastexam.ai/blog/hle-diamond',
