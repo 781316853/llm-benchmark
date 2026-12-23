@@ -2,6 +2,8 @@
 
 聚合 **DeepSWE** · **llm2014 Agentic**(原 code_v3) · **Code Arena · WebDev** 三大编码评测、**Agent Arena**(LMArena 真实智能体会话净提升)、**亿模亿样**(前端作品社区盲评 Elo)、**Terminal-Bench(4.0/3.0/2.1)**、**ModelDial 雷达**、**HLE-Diamond(前沿知识 1000 题子集,无工具 high reasoning)** · **GPQA Diamond(研究生级科学问答)**,并设「权威基准测试」页收纳 **DeepSWE / Terminal-Bench-Science 0.1 / OSWorld 2.0 / Agents' Last Exam / ARC-AGI-3 / BenchCAD / APEX-1 / HLE-Diamond / GPQA Diamond / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench v1.1 / CursorBench / FrontierCode / FrontierSWE v2 / AA Coding Agent Index v2.0** 等权威基准,聚焦跨基准模型对比。榜单数据统一按**渠道优先级**合并:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像,低层级仅补缺失模型与字段、不覆盖高层级分数。
 
+> **适配新模型必读**：新模型 / 新版本 / 新数据源的模型名归一、价格与官方分种子、刷新验收步骤见 **[docs/model-name-adaptation.md](docs/model-name-adaptation.md)**（《模型名适配通用规则》）。
+
 ## 在线访问
 
 - 中文站:<https://781316853.github.io/llm-benchmark/>
