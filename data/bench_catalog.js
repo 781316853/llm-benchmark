@@ -13,8 +13,8 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-23',
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-23 19:43',
-  'total': 352,
+  'refreshedAt': '2026-12-24 03:12',
+  'total': 353,
   'benchmarks': [
     {
       'id': 'gpqa_diamond',
@@ -277,7 +277,7 @@ window.BENCH_CATALOG = {
       'name': 'Epoch Capabilities Index',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Active',
-      'configs': 285,
+      'configs': 288,
       'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/epoch_eci'
     },
@@ -2487,7 +2487,7 @@ window.BENCH_CATALOG = {
       'name': 'EBR-bench',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Saturated',
-      'configs': 42,
+      'configs': 44,
       'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/ebr_bench',
       'aliases': [
@@ -3320,7 +3320,7 @@ window.BENCH_CATALOG = {
       'name': 'Design Arena Website',
       'publisher': 'Design Arena',
       'status': 'Active',
-      'configs': 214,
+      'configs': 215,
       'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
@@ -3644,6 +3644,20 @@ window.BENCH_CATALOG = {
         'tinker',
         'fine-tuning',
         'fine tuning'
+      ]
+    },
+    {
+      'id': 'aa_inboxbench',
+      'name': 'AA-InboxBench',
+      'publisher': 'Artificial Analysis',
+      'status': 'Active',
+      'configs': 44,
+      'lastResult': '2026-12-21',
+      'url': 'https://www.benchleader.com/benchmarks/aa_inboxbench',
+      'aliases': [
+        'inbox bench',
+        'inbox',
+        'email assistant'
       ]
     },
     {

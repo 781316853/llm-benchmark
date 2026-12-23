@@ -1,4 +1,4 @@
-// 数据源:ModelDial 订阅额度(源站 2026-12-19;https://modeldial.com/subscriptions?period=week&view=catalog)
+// 数据源:ModelDial 订阅额度(源站 2026-12-23;https://modeldial.com/subscriptions?period=week&view=catalog)
 // 抓取方式:订阅页 HTML → Next.js chunk 内嵌数据(套餐记录 + 第三方平台目录);页面结构变更会 fail-soft 保留旧文件。
 // 字段:plans[]={slug/alias 可合并到的 codingplan slug/name/nameEn/platform/platformEn/fee/currency/feeCny/dm/legacy/models[]};
 //   models[]={m 模型名/mEn 英文名/t 档位/u ¥每亿/q 四档月额度(仅 95% 单值)/s=m/w 实测|estimate/d 数据日期/a API 等值(USD/月)}。
@@ -11,8 +11,8 @@ window.MODELDIAL_SUBS = {
   'host': 'modeldial.com',
   'license': '见源站;引用请标注 ModelDial',
   'updated': '2026-12-23',
-  'sourceUpdated': '2026-12-19',
-  'refreshedAt': '2026-12-23 19:43',
+  'sourceUpdated': '2026-12-23',
+  'refreshedAt': '2026-12-24 03:12',
   'usdToCnyRate': 6.8,
   'monthlyFactorWeek': 4.333,
   'cacheRatios': [
@@ -24,9 +24,9 @@ window.MODELDIAL_SUBS = {
   'stats': {
     'platforms': 21,
     'plans': 69,
-    'rows': 158,
+    'rows': 164,
     'measuredRows': 19,
-    'estimatedRows': 139,
+    'estimatedRows': 145,
     'firstPartyPlans': 35,
     'thirdPartyPlans': 34,
     'aliasedPlans': 49,
@@ -803,6 +803,40 @@ window.MODELDIAL_SUBS = {
       'dm': 0,
       'models': [
         {
+          'm': 'Opus 5.6',
+          'mEn': 'Opus 5.6',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-23',
+          'a': 838.24,
+          'q': [
+            null,
+            null,
+            2037.8,
+            null
+          ],
+          'u': 6.67,
+          'b': 'Claude'
+        },
+        {
+          'm': 'Sonnet 5.6',
+          'mEn': 'Sonnet 5.6',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-23',
+          'a': 630.39,
+          'q': [
+            null,
+            null,
+            3056.9,
+            null
+          ],
+          'u': 4.45,
+          'b': 'Claude'
+        },
+        {
           'm': 'Sonnet 5.5',
           'mEn': 'Sonnet 5.5',
           't': '',
@@ -854,6 +888,40 @@ window.MODELDIAL_SUBS = {
       'feeCny': 680,
       'dm': 0,
       'models': [
+        {
+          'm': 'Opus 5.6',
+          'mEn': 'Opus 5.6',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-23',
+          'a': 4191.21,
+          'q': [
+            null,
+            null,
+            10188.9,
+            null
+          ],
+          'u': 6.67,
+          'b': 'Claude'
+        },
+        {
+          'm': 'Sonnet 5.6',
+          'mEn': 'Sonnet 5.6',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-23',
+          'a': 3151.96,
+          'q': [
+            null,
+            null,
+            15284.6,
+            null
+          ],
+          'u': 4.45,
+          'b': 'Claude'
+        },
         {
           'm': 'Sonnet 5.5',
           'mEn': 'Sonnet 5.5',
@@ -940,6 +1008,40 @@ window.MODELDIAL_SUBS = {
       'feeCny': 1360,
       'dm': 0,
       'models': [
+        {
+          'm': 'Opus 5.6',
+          'mEn': 'Opus 5.6',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-23',
+          'a': 8382.41,
+          'q': [
+            null,
+            null,
+            20377.9,
+            null
+          ],
+          'u': 6.67,
+          'b': 'Claude'
+        },
+        {
+          'm': 'Sonnet 5.6',
+          'mEn': 'Sonnet 5.6',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-23',
+          'a': 6303.92,
+          'q': [
+            null,
+            null,
+            30569.2,
+            null
+          ],
+          'u': 4.45,
+          'b': 'Claude'
+        },
         {
           'm': 'Sonnet 5.5',
           'mEn': 'Sonnet 5.5',

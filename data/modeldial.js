@@ -1,6 +1,6 @@
 // 数据源:ModelDial 雷达(源站快照 2026-12-23;第三方独立实测的综合能力榜)
 // 站点:https://modeldial.com/radar(口径说明 https://modeldial.com/method)
-// 接口:https://modeldial.com/data/overview.json(snapshot overall-0860a1f5600799e745e52664,policy five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130)
+// 接口:https://modeldial.com/data/overview.json(snapshot overall-824c7d92cd42da42eb0e3428,policy five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130)
 // 授权:CC BY 4.0 · 用途:仅学习与对比展示
 // 综合分口径(v3 五轴):后端与测试 25% + 前端与交互 20% + 自主交付 25% + 视觉审美 15% + 可维护性 15%(五分项均 0-100);
 //   v3 起 knowledge(知识与推理)退出加权,第三轴改由 mainlineClosure(自主交付)承担;
@@ -19,14 +19,14 @@ window.MODELDIAL = {
   'methodUrl': 'https://modeldial.com/method',
   'apiUrl': 'https://modeldial.com/data/overview.json',
   'license': 'CC BY 4.0',
-  'batchId': 'overall-0860a1f5600799e745e52664',
+  'batchId': 'overall-824c7d92cd42da42eb0e3428',
   'batchRevision': 103,
-  'batchPublishedAt': '2026-12-23T09:51:39.351Z',
-  'publicationKey': 'sha256:ea68c84021237c9db68d0e5b46f33fb90e7d32f3ac3c06660507727caf5377a2',
-  'viewKey': '48ac9d76d0cdc772cde133c02ff29db225a33cc493a09c89b4d3fb99a3cf777a',
+  'batchPublishedAt': '2026-12-23T12:39:31.442Z',
+  'publicationKey': 'sha256:b0679f5dc91dafd211a14ac1572ca0b1c32099b8c6da6c32dc02064733f17850',
+  'viewKey': 'b006f1c61760416a21c345126d504ec0e5ea8a91e081cfcec6a21be3925fa5cf',
   'scorePolicy': 'five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130',
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-23 19:43',
+  'refreshedAt': '2026-12-24 03:12',
   'weights': {
     'backend': 0.25,
     'frontend': 0.2,
@@ -820,9 +820,9 @@ window.MODELDIAL = {
       'productName': null,
       'releaseDate': '2026-12-22',
       'isNew': true,
-      'elapsedMs': 3950317,
-      'costUsd': 2.116672,
-      'tokens': 69616,
+      'elapsedMs': 14278656,
+      'costUsd': 2.541601,
+      'tokens': 187590371,
       'costCoverage': 'complete',
       'configs': 1
     },
@@ -3472,9 +3472,9 @@ window.MODELDIAL = {
       'productName': null,
       'releaseDate': '2026-12-22',
       'isNew': true,
-      'elapsedMs': 3950317,
-      'costUsd': 2.116672,
-      'tokens': 69616,
+      'elapsedMs': 14278656,
+      'costUsd': 2.541601,
+      'tokens': 187590371,
       'costCoverage': 'complete'
     },
     {

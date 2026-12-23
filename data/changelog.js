@@ -8,7 +8,7 @@
 // 同目录 changelog-monthly.js 由本模块派生:按月份汇总各工具的新增功能(单工具跨版本去重、同月跨工具合并)
 window.CHANGELOG = {
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-23 19:43',
+  'refreshedAt': '2026-12-24 03:12',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -20,7 +20,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 19:43',
+      'lastOkAt': '2026-12-24 03:12',
       'entries': [
         {
           'version': '0.180.0',
@@ -1713,7 +1713,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 19:43',
+      'lastOkAt': '2026-12-24 03:12',
       'entries': [
         {
           'version': '2.1.357',
@@ -4355,7 +4355,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 19:43',
+      'lastOkAt': '2026-12-24 03:12',
       'entries': [
         {
           'version': '2.6.7',
@@ -10011,7 +10011,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 19:43',
+      'lastOkAt': '2026-12-24 03:12',
       'entries': [
         {
           'version': '2.11.0',
@@ -11381,8 +11381,25 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 19:43',
+      'lastOkAt': '2026-12-24 03:12',
       'entries': [
+        {
+          'version': '0.4.0-alpha.1',
+          'title': 'v0.4.0-alpha.1',
+          'date': '2026-12-23',
+          'dateRaw': '2026-12-23T13:50:08Z',
+          'tags': [
+            '新增功能',
+            'New Features',
+            '体验优化',
+            '问题修复',
+            '其他变更',
+            'Improvements'
+          ],
+          'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1',
+          'body': '新增功能\n\n- 新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。 @tianyicui\n- 工作区支持配置多个本地目录。 @LegGasai\n\n### 体验优化\n\n- 改进 CUA 键鼠操作，新增鼠标相对位移，并改善系统键鼠授权与目标应用激活机制。 @CreatixChu, @Tuyixiang\n- CUA 在审批、提问或方案评审等待时显示暂停状态，同时新增状态提示胶囊。 @Tuyixiang\n- 改进 MCP 服务器导入：新增 Kimi Code、ZCode 和 Antigravity 来源，并优化导入列表的展示与提示。 @grllll\n- 改善对话输入框的统计展示，生成速度在会话首个步骤结束后显示，轮数和步数按会话统计展示。 @tianyicui\n- 改善 Forge 变更视图中大型 diff 的悬停交互流畅度。 @yudshj\n- 改善侧栏 PDF 与 Office 文档预览：长文档滚动和缩放更流畅。 @yudshj\n- 插件管理采用双栏导航并固定搜索框，连接器与自定义 MCP 服务器在侧栏呈现，优化 Computer Use 详情。 @lsdsjy, @winewill, @Yifffan\n- 改善停止后的排队消息体验，可通过输入框主按钮恢复发送队列中的消息。 @liukx0205\n- 改善会话面板的后台任务列表：隐藏尚未转入后台的前台命令，并优先显示任务描述。 @Tuyixiang\n\n### 问题修复\n\n- 修复自定义模型发送长截图时请求被模型服务拒绝的问题。 @CreatixChu\n- 修复模型流式输出时模型选择菜单和上下文用量面板偏离触发按钮的问题。 @LegGasai\n- 修复登录后空白页面中问候语偶现的问题。 @ZiyaZhang\n- 修复 QQ 与飞书 IM 渠道的图片显示、文件上传、斜杠命令识别、键盘按钮交互，以及宿主重启后的流式续写和中断来源判断问题。 @std-microblock\n- 修复 macOS 系统窗口截屏选中 CUA 提示面板导致失败的问题。 @yudshj\n- 修复在右侧栏嵌入页面松开鼠标后浮窗继续跟随指针的问题。 @yudshj\n- 修复切换会话时右侧栏布局过渡导致正文重排和阅读位置偏移的问题。 @turtle2099, @07akioni, @Yifffan, @std4453\n- 修复 Windows 上并发创建 Session 时 Session 列表偶发读取失败的问题。 @tianyicui\n- 修复桌面端在插件保持长连接时更新重启超时的问题，确认弹窗会提示将被中断的会话和后台任务。 @winewill\n- 修复 Windows 上代码评审页读取 GitHub 数据的问题，并在需要时提示安装 gh 或 glab。 @LegGasai\n- LiveShare 支持分享 PTC 会话、支持在输入框中上传图片和文件。 @mektpoy\n- 修复工作区变更快照非预期触发仓库 Git 过滤器、钩子和文件监视器的问题。 @CreatixChu\n- 修复桌面端可能丢失更新渠道订阅的问题。 @winewill\n- 修复在路径文本中点击加号菜单立即关闭的问题。 @std4453\n- 修复修改系统提示词的身份、运行时上下文和工具顺序配置时触发服务重启的问题。 @LegGasai\n- 修复 macOS CUA 对常见按键别名报未知键名的问题。 @turtle2099\n\n### 其他变更\n\n- 调整 Cordis 关联服务键名分隔符由 . 改为 :，历史写法仍兼容，请按升级指南迁移。 @shigma\n- 调整 Cordis 事件监听选项，ctx.on() 和 ctx.once() 仅接受 EventOptions 对象，请按升级指南迁移。 @shigma\n- 升级 pi-ai 依赖至 1.11.0。 @LegGasai\n- 调整上下文压缩与输出上限：替换全部已应答历史并引用近期对话，摘要请求放不下时缩小和重试，输出超上限时尝试调低和重试。 @grllll\n- 调整模型设置默认值：新增 DeepSeek 模型默认启用文本和图片输入，Off 推理档位支持编辑 API 参数值。 @LegGasai\n- 重构 Session fork 接口，统一分支会话创建流程，并修复崩溃后的 Session 创建分支包含崩溃轮次的问题，开发者请按照指南适配。 @liukx0205\n- Agent 重构启动接口至 AgentFactory.start，开发者按升级指南迁移。 @Dudu-0223\n- Agent/SubAgent 重构接口，移除 agentCarrier、parentAgentOptionsForDelegation 导出，相关插件按升级指南迁移。 @Dudu-0223\n- Agent Loop 模型请求结束由 agent/request-finish 取代 agent/request-error 事件，请按升级指南迁移。 @grllll\n- 调整系统提示词，在标准、PTC 和创造模式中引导编码助手在多步工具任务中简短汇报进展。 @Dudu-0223\n- 支持自动启用创造模式生成的插件，不需要在插件管理页面手动启用。 @Dudu-0223\n- 移除 workflow 和 Ralph 工具，相关自定义配置需按升级指南适配。 @Dudu-0223\n- 移除子代理结构化输出协议，调用方改为读取最终回复，迁移方式见升级指南。 @Dudu-0223\n- run_code 获得沙箱提权后，程序内工具调用沿用该权限。 @kermanx\n- 调整 PTC 的 tools:sdk 提示词结构，按工具分节列出说明、入参和 tools. 函数签名。 @kermanx\n- 自定义预设和插件改为直接声明原生或 PTC 工具注册表，移除 @deepseek-ai/dsh-agent-tool-presentation，迁移方式见升级指南。 @tianyicui\n- SessionPersistence 新增 capabilities 和 reserveDeletion 接口。 @sjw1231\n- 拆分工作树相关逻辑独立于 Forge 代码评审，相关接口按升级指南迁移。 @LegGasai\n- 添加侧栏工作区操作和标记渲染插槽。 @turtle1999\n- IM 渠道新增 Thread-as-Chat 支持并统一聊天解析与消息发送流程。 @std-microblock\n- Web 端同步桌面端产品埋点行为机制。 @lsdsjy\n- Linux 桌面端支持从应用菜单安装、修复和移除 dsh 终端命令，优化应用入口和窗口适配。 @winewill\n- Windows 桌面端支持 ARM64 原生打包、签名与更新。 @yudshj\n- 桌面端凭据文件无效时支持查看原因并重置，迁移方式见升级指南。 @LegGasai\n- 侧边栏文件预览实现切换至 CodeMirror，支持长文件流畅滚动和文件内查找。 @yudshj\n\nNew Features\n\n- Added auxiliary model configuration, letting titles, translation, Timeline, and Auto review choose a model per task. See the upgrade guide for migration. by @tianyicui\n- Workspaces can now be configured with multiple local folders. by @LegGasai\n\n### Improvements\n\n- Improved CUA mouse and keyboard input with relative mouse movement and better system input authorization and target app activation. by @CreatixChu, @Tuyixiang\n- CUA now shows a paused state while waiting for approvals, questions, or plan reviews, along with a new status hint pill. by @Tuyixiang\n- Improved MCP server import with Kimi Code, ZCode, and Antigravity sources and refined handling of the import list. by @grllll\n- Improved composer statistics: generation speed now appears after the first Session step finishes, and turn and step counts come from Session stats. by @tianyicui\n- Improved hover interaction responsiveness for large diffs in the Forge changes view. by @yudshj\n- Improved sidebar PDF and Office previews with smoother scrolling and zooming for long documents. by @yudshj\n- The plugin manager now uses two-column navigation with a sticky search bar, places Connectors and custom MCP servers in the sidebar, and improves the Computer Use details view. by @lsdsjy, @winewill, @Yifffan\n- Improved queued messages after Stop, which can now be resumed from the composer\'s primary button. by @liukx0205\n- Improved the Session panel background job list: foreground commands are hidden until promoted, and task descriptions are shown first. by @Tuyixiang\n\n### Bug Fixes\n\n- Fixed requests with tall screenshots being rejected by the model service on custom models. by @CreatixChu\n- Fixed the model selection menu and context usage panel drifting away from their trigger buttons while model output streams. by @LegGasai\n- Fixed greetings occasionally appearing on the blank home after sign-in. by @ZiyaZhang\n- Fixed image display, file uploads, slash command recognition, keyboard button interaction, and post-restart streaming continuity and interruption source detection in QQ and Lark IM channels. by @std-microblock\n- Fixed macOS window captures selecting the CUA overlay and failing. by @yudshj\n- Fixed floating windows continuing to follow the pointer after releasing the mouse in right sidebar embedded pages. by @yudshj\n- Fixed right sidebar layout transitions causing text reflow and reading position shifts when switching Sessions. by @turtle2099, @07akioni, @Yifffan, @std4453\n- Fixed intermittent Session listing failures on Windows when multiple processes create Sessions at the same time. by @tianyicui\n- Fixed Desktop update restarts timing out while plugins keep long-lived connections open, and the confirmation dialog now lists the Sessions and background jobs that will be interrupted. by @winewill\n- Fixed the code review page failing to load GitHub data on Windows, and it now prompts to install gh or glab when needed. by @LegGasai\n- LiveShare now supports sharing PTC sessions and uploading images and files from the composer. by @mektpoy\n- Fixed workspace change snapshots unexpectedly triggering repository Git filters, hooks, and file monitors. by @CreatixChu\n- Fixed Desktop potentially losing its update channel subscription. by @winewill\n- Fixed the plus menu closing immediately when opened while typing a path. by @std4453\n- Fixed system prompt identity, runtime context, and tool order edits restarting services instead of applying live. by @LegGasai\n- Fixed macOS CUA reporting unknown key names for common key aliases. by @turtle2099\n\n### Chores\n\n- Adjusted the Cordis associated service key separator from . to :, with legacy keys still supported. See the upgrade guide for migration. by @shigma\n- Adjusted Cordis event listener options so ctx.on() and ctx.once() accept only an EventOptions object. See the upgrade guide for migration. by @shigma\n- Upgraded the pi-ai dependency to 1.11.0. by @LegGasai\n- Adjusted context compaction and output limits: answered history is replaced and recent conversation referenced, oversized summary requests shrink and retry, and output limits are lowered with retries when needed. by @grllll\n- Adjusted model setting defaults: new DeepSeek models now enable text and image input by default, and the Off reasoning level supports editing the API value. by @LegGasai\n- Refactored the Session fork APIs to unify branch Session creation and fixed forks of crashed Sessions including the crashed turn. Developers should follow the migration guide. by @liukx0205\n- Refactored Agent startup to use AgentFactory.start. Developers should follow the upgrade guide for migration. by @Dudu-0223\n- Refactored the Agent and SubAgent interfaces, removing the agentCarrier and parentAgentOptionsForDelegation exports. Plugins should follow the upgrade guide. by @Dudu-0223\n- The agent/request-finish event now replaces agent/request-error in the Agent Loop. See the upgrade guide for migration. by @grllll\n- Adjusted the system prompt so the coding assistant gives brief progress updates during multi-step tool tasks in Standard, PTC, and Creator modes. by @Dudu-0223\n- Plugins generated in Creator mode are now enabled automatically, with no manual enable step in the plugin manager. by @Dudu-0223\n- Removed the workflow and Ralph tools, and custom profiles and plugins should follow the upgrade guide. by @Dudu-0223\n- Removed the subagent structured-output protocol; callers now read the final reply, and migration steps are in the upgrade guide. by @Dudu-0223\n- Tool calls inside run_code now inherit the sandbox escalation approved for the program. by @kermanx\n- Adjusted the PTC tools:sdk prompt structure to list each tool\'s description, inputs, and tools. signature in its own section. by @kermanx\n- Custom presets and plugins now declare the native or PTC tool registry directly. The @deepseek-ai/dsh-agent-tool-presentation selector was removed; see the upgrade guide for migration. by @tianyicui\n- SessionPersistence now exposes capabilities and reserveDeletion interfaces. by @sjw1231\n- Split the worktree logic out of Forge code review. Migrate related APIs per the upgrade guide. by @LegGasai\n- Added rendering slots for sidebar workspace actions and marks. by @turtle1999\n- Added Thread-as-Chat support to IM channels and unified chat resolution and message delivery. by @std-microblock\n- Web now follows the same product analytics mechanism as Desktop. by @lsdsjy\n- Linux desktop now supports installing, repairing, and removing the dsh terminal command from the app menu, with improved app entry points and window behavior. by @winewill\n- Windows desktop now supports native ARM64 packaging, signing, and updates. by @yudshj\n- Invalid desktop credential files now show the reason and can be reset. See the upgrade guide for migration. by @LegGasai\n- Sidebar file previews now use CodeMirror, with smoother scrolling for long files and in-file search. by @yudshj\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/release/dsh-0.3.0...dsh-v0.4.0-alpha.1',
+          'h': 'a9bda4b5'
+        },
         {
           'version': '0.3.0-rc.5',
           'title': 'v0.3.0-rc.5',
@@ -12185,7 +12202,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 19:43',
+      'lastOkAt': '2026-12-24 03:12',
       'entries': [
         {
           'version': '0.6.11',
@@ -12796,7 +12813,7 @@ window.CHANGELOG = {
             '核心能力'
           ],
           'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
-          'body': '你好，世界！\n全新 Qoder，今天正式发布。Qoder 是一个面向所有人、以编程智能体为核心引擎的智能体平台，从想法到实现，轻松搞定。 自 2025 年 8 月 Qoder IDE 首发以来，Qoder 全球用户已超 600 万，服务超 10 万家企业。过去一年，我们看到越来越清晰的趋势： Coding 正在成为数字世界的通用能力。用软件解决问题的人，不再只是开发者，已经扩展到每一个想把想法变成现实的人。与此同时，人与智能体协作的方式也在改变：工作的对象从代码工程变为智能体任务，工作的姿势从亲手生产变为委派与验收。 人们需要的，是一个常驻自己机器、以任务为中心，并且可观察、可干预的操作界面。全新 Qoder，就是我们给出的答案。 核心能力\n- SOTA 模型与多模型策略 ：内置全球顶尖模型，不绑定单一模型。你可以按任务自主选择，也可以交给 Auto 智能调度引擎，在效果、速度和成本之间自动匹配更合适的模型。\n- Harness，把“想得到”变成“做得到” ：Qoder 的 Harness 支持规划、执行、验证与纠错的持续循环。面对长任务和复杂任务，它能记住上下文、根据真实结果调整策略，必要时重试或回滚，并通过分级权限与工具白名单守住安全边界。\n- 在真实任务环境里，把事情做完 ：智能体的工作环境不局限于对话框和代码工程。通过 Browser Use 和 Computer Use 能力，Qoder 可以像你一样操作网页与桌面应用，让智能体在真实环境里把事情做完。\n- 生态扩展与连接器，把智能体的触角伸远 ：原生集成 30+ 插件、20,000+ 技能与 20+ 连接器，把工作台接进你真实的工作环境：代码托管、文档与数据源、协作沟通工具，以及数据库、内部 API、工单与监控这些真正跑着业务的系统，端到端把事情办成。\n- 主动式，从“你驱动它”到“它提醒你” ：没人处理的报错、缺少测试的改动、前后不一致的逻辑，Qoder 会主动带到你面前，由你决定做不做。你依然是做决定的人，但不必再是想起一切的人。\n这只是开始。 我们的方向很清楚：让人必须介入的次数越来越少，同时让结果越来越可信。当 Coding 成为数字世界的通用能力，拥有一个 Coding Agent，就等于拥有把想法变成现实的能力。 我们希望这个能力，属于每一个人。\nQoder CN 更新日志 home page\n简体中文\nQoder CN\n- 更新日志\nself.__next_f.push([1,\'9:null\\ne:[[\\\'$\\\',\\\'title\\\',\\\'0\\\',{\\\'children\\\':\\\'更新日志 - Qoder CN 更新日志\\\'}],[\\\'$\\\',\\\'meta\\\',\\\'1\\\',{\\\'name\\\':\\\'description\\\',\\\'content\\\':\\\'Qoder CN 系列的版本更新、功能改进与问题修复。\\\'}],[\\\'$\\\',\\\'link\\\',\\\'2\\\',{\\\'rel\\\':\\\'canonical\\\',\\\'href\\\':\\\'https://changelog.qoder.cn/app\\\'}],[\\\'$\\\',\\\'link\\\',\\\'3\\\',{\\\'rel\\\':\\\'alternate\\\',\\\'hrefLang\\\':\\\'zh\\\',\\\'href\\\':\\\'https://changelog.qoder.cn/app\\\'}],[\\\'$\\\',\\\'link\\\',\\\'4\\\',{\\\'rel\\\':\\\'alternate\\\',\\\'hrefLang\\\':\\\'en\\\',\\\'href\\\':\\\'https://changelog.qoder.cn/en/app\\\'}],[\\\'$\\\',\\\'link\\\',\\\'5\\\',{\\\'rel\\\':\\\'alternate\\\',\\\'hrefLang\\\':\\\'x-default\\\',\\\'href\\\':\\\'https://changelog.qoder.cn/app\\\'}],[\\\'$\\\',\\\'meta\\\',\\\'6\\\',{\\\'property\\\':\\\'og:title\\\',\\\'content\\\':\\\'更新日志\\\'}],[\\\'$\\\',\\\'meta\\\',\\\'7\\\',{\\\'property\\\':\\\'og:description\\\',\\\'content\\\':\\\'Qoder CN 系列的版本更新、功能改进与问题修复。\\\'}],[\\\'$\\\',\\\'meta\\\',\\\'8\\\',{\\\'property\\\':\\\'og:url\\\',\\\'content\\\':\\\'https://changelog.qoder.cn/app\\\'}],[\\\'$\\\',\\\'meta\\\',\\\'9\\\',{\\\'property\\\':\\\'og:site_name\\\',\\\'content\\\':\\\'Qoder CN 更新日志\\\'}],[\\\'$\\\',\\\'meta\\\',\\\'10\\\',{\\\'property\\\':\\\'og:type\\\',\\\'content\\\':\\\''
+          'body': '你好，世界！\n全新 Qoder，今天正式发布。Qoder 是一个面向所有人、以编程智能体为核心引擎的智能体平台，从想法到实现，轻松搞定。 自 2025 年 8 月 Qoder IDE 首发以来，Qoder 全球用户已超 600 万，服务超 10 万家企业。过去一年，我们看到越来越清晰的趋势： Coding 正在成为数字世界的通用能力。用软件解决问题的人，不再只是开发者，已经扩展到每一个想把想法变成现实的人。与此同时，人与智能体协作的方式也在改变：工作的对象从代码工程变为智能体任务，工作的姿势从亲手生产变为委派与验收。 人们需要的，是一个常驻自己机器、以任务为中心，并且可观察、可干预的操作界面。全新 Qoder，就是我们给出的答案。 核心能力\n- SOTA 模型与多模型策略 ：内置全球顶尖模型，不绑定单一模型。你可以按任务自主选择，也可以交给 Auto 智能调度引擎，在效果、速度和成本之间自动匹配更合适的模型。\n- Harness，把“想得到”变成“做得到” ：Qoder 的 Harness 支持规划、执行、验证与纠错的持续循环。面对长任务和复杂任务，它能记住上下文、根据真实结果调整策略，必要时重试或回滚，并通过分级权限与工具白名单守住安全边界。\n- 在真实任务环境里，把事情做完 ：智能体的工作环境不局限于对话框和代码工程。通过 Browser Use 和 Computer Use 能力，Qoder 可以像你一样操作网页与桌面应用，让智能体在真实环境里把事情做完。\n- 生态扩展与连接器，把智能体的触角伸远 ：原生集成 30+ 插件、20,000+ 技能与 20+ 连接器，把工作台接进你真实的工作环境：代码托管、文档与数据源、协作沟通工具，以及数据库、内部 API、工单与监控这些真正跑着业务的系统，端到端把事情办成。\n- 主动式，从“你驱动它”到“它提醒你” ：没人处理的报错、缺少测试的改动、前后不一致的逻辑，Qoder 会主动带到你面前，由你决定做不做。你依然是做决定的人，但不必再是想起一切的人。\n这只是开始。 我们的方向很清楚：让人必须介入的次数越来越少，同时让结果越来越可信。当 Coding 成为数字世界的通用能力，拥有一个 Coding Agent，就等于拥有把想法变成现实的能力。 我们希望这个能力，属于每一个人。\nQoder CN 更新日志 home page\n简体中文\nQoder CN\n- 更新日志\nself.__next_f.push([1,\'73:[\\\'$\\\',\\\'$L1d\\\',null,{\\\'id\\\':\\\'2026年08月27日\\\',\\\'label\\\':\\\'2026年08月27日\\\',\\\'description\\\':\\\'Qoder 0.1.1\\\',\\\'tags\\\':\\\'$undefined\\\',\\\'isVisible\\\':true,\\\'children\\\':[[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'everyday-polish-8\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h3\\\',null,{\\\'children\\\':\\\'日常优化\\\'}],[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'improvements-14\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h4\\\',null,{\\\'children\\\':\\\'优化\\\'}],[\\\'$\\\',\\\'ul\\\',null,{\\\'children\\\':[\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':[[\\\'$\\\',\\\'strong\\\',null,{\\\'children\\\':\\\'语音输入\\\'}],\\\'：新增实时语音额度耗尽提示，及时了解可用额度。\\\']}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':[[\\\'$\\\',\\\'strong\\\',null,{\\\'children\\\':\\\'安装体验\\\'}],\\\'：安装器支持动态展示产品名称与下载链接；Linux 首装跳过引导流程。\\\']}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':[[\\\'$\\\',\\\'strong\\\',null,{\\\'children\\\':\\\'MCP 连接\\\'}],\\\'：优化 stdio 授权连接生命周期与重试机制，连接管理更可靠。\\\']}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':[[\\\'$\\\',\\\'strong\\\',null,{\\\'children\\\':\\\'启动反馈\\\'}],\\\'：启动失败页新增问题反馈入口，遇到问题可直接反馈。\\\']}],\\\'\\\\n\\\']}],[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'fixes-10\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h4\\\',null,{\\\'children\\\':\\\'修复\\\'}],[\\\'$\\\',\\\'ul\\\',null,{\\\'children\\\':[\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':'
         }
       ]
     },
@@ -12808,7 +12825,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 19:43',
+      'lastOkAt': '2026-12-24 03:12',
       'entries': [
         {
           'version': '3.4.21',
@@ -15216,7 +15233,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 19:43',
+      'lastOkAt': '2026-12-24 03:12',
       'entries': [
         {
           'version': '4.2.1',
@@ -15467,7 +15484,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 19:43',
+      'lastOkAt': '2026-12-24 03:12',
       'entries': [
         {
           'version': '5.14.0',

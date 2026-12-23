@@ -6,11 +6,11 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-23 19:43',
+  'refreshedAt': '2026-12-24 03:12',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3639,
-    'afterMerge': 3611,
+    'afterToolDedupe': 3641,
+    'afterMerge': 3613,
     'needsZh': 2403,
     'translated': 2403,
     'untranslated': 0
@@ -2424,7 +2424,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 459,
+      'count': 461,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -5066,6 +5066,20 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
           'items': [
             {
+              'key': '38711dd8-50',
+              'text': '新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。 @tianyicui',
+              'date': '2026-12-23',
+              'version': '0.4.0-alpha.1',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1'
+            },
+            {
+              'key': '613eaf5f-21',
+              'text': '工作区支持配置多个本地目录。 @LegGasai',
+              'date': '2026-12-23',
+              'version': '0.4.0-alpha.1',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1'
+            },
+            {
               'key': '5c40d724-47',
               'text': '默认启用自动电脑操作（CUA）插件，并优化智能体和用户引导提醒。 @Tuyixiang, @CreatixChu',
               'date': '2026-12-16',
@@ -5157,7 +5171,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4'
             }
           ],
-          'count': 13
+          'count': 15
         },
         {
           'id': 'qoder-cn',

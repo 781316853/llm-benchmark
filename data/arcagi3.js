@@ -10,10 +10,10 @@ window.ARCAGI3 = {
   'officialUrl': 'https://arcprize.org/leaderboard',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-23 19:43',
+  'refreshedAt': '2026-12-24 03:12',
   'stats': {
     'environments': 135,
-    'entries': 35
+    'entries': 36
   },
   'desc': 'ARC-AGI-3:ARC Prize 第三代抽象推理基准,把智能体放入无说明书的 64×64 交互式游戏环境(135 个环境,25 公开/55 半私/55 私),考察探索、世界建模、目标推断与规划;评分指标为 RHAE(相对人类行动效率,人类基线 100%)。',
   'models': [
@@ -264,6 +264,17 @@ window.ARCAGI3 = {
       'rank': 23
     },
     {
+      'rank': 24,
+      'model': 'DeepSeek-V4.1-Flash-1214',
+      'org': 'DeepSeek',
+      'score': 1.2,
+      'size': '763B',
+      'context': '1.0M',
+      'cost': '$ 0.30 / $ 1.20',
+      'license': null,
+      'src': 'llm-stats'
+    },
+    {
       'model': 'GPT-5.6 Terra',
       'org': 'OpenAI',
       'score': 0.65,
@@ -274,7 +285,7 @@ window.ARCAGI3 = {
       'size': '—',
       'context': '1.1M',
       'cost': '$ 2.00 / $ 12.00',
-      'rank': 24
+      'rank': 25
     },
     {
       'model': 'GPT-6 Luna',
@@ -284,7 +295,7 @@ window.ARCAGI3 = {
       'effort': '最高（无工具）',
       'date': '2026-09-22',
       'src': 'datalearner',
-      'rank': 25
+      'rank': 26
     },
     {
       'model': 'Claude Opus 4.6',
@@ -294,7 +305,7 @@ window.ARCAGI3 = {
       'effort': '最高（无工具）',
       'date': '2026-02-05',
       'src': 'datalearner',
-      'rank': 26
+      'rank': 27
     },
     {
       'model': 'GPT-5.5',
@@ -304,7 +315,7 @@ window.ARCAGI3 = {
       'effort': '思考模式 High（无工具）',
       'date': '2026-04-23',
       'src': 'datalearner',
-      'rank': 27
+      'rank': 28
     },
     {
       'model': 'Gemini 3.1 Pro Preview',
@@ -314,7 +325,7 @@ window.ARCAGI3 = {
       'effort': '思考模式 High（无工具）',
       'date': '2026-02-20',
       'src': 'datalearner',
-      'rank': 28
+      'rank': 29
     },
     {
       'model': 'Muse Spark Open',
@@ -324,7 +335,7 @@ window.ARCAGI3 = {
       'effort': '极高强度思考（无工具）',
       'date': '2026-10-15',
       'src': 'datalearner',
-      'rank': 29
+      'rank': 30
     },
     {
       'model': 'Grok 4.5',
@@ -334,7 +345,7 @@ window.ARCAGI3 = {
       'effort': '思考模式 Medium（无工具）',
       'date': '2026-07-08',
       'src': 'datalearner',
-      'rank': 30
+      'rank': 31
     },
     {
       'model': 'GPT-5.4',
@@ -344,7 +355,7 @@ window.ARCAGI3 = {
       'effort': '思考模式 High（无工具）',
       'date': '2026-03-05',
       'src': 'datalearner',
-      'rank': 31
+      'rank': 32
     },
     {
       'model': 'Opus 4.7',
@@ -354,7 +365,7 @@ window.ARCAGI3 = {
       'effort': '思考模式 High（无工具）',
       'date': '2026-04-16',
       'src': 'datalearner',
-      'rank': 32
+      'rank': 33
     },
     {
       'model': 'GPT-5.6 Luna',
@@ -367,7 +378,7 @@ window.ARCAGI3 = {
       'size': '—',
       'context': '1.1M',
       'cost': '$ 0.20 / $ 1.20',
-      'rank': 33
+      'rank': 34
     },
     {
       'model': 'Mercury 3',
@@ -377,7 +388,7 @@ window.ARCAGI3 = {
       'effort': '思考模式 High（无工具）',
       'date': '2026-10-19',
       'src': 'datalearner',
-      'rank': 34
+      'rank': 35
     },
     {
       'model': 'Grok 4.20',
@@ -387,7 +398,7 @@ window.ARCAGI3 = {
       'effort': '思考模式（无工具）',
       'date': '2026-03-09',
       'src': 'datalearner',
-      'rank': 35
+      'rank': 36
     }
   ]
 };

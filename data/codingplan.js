@@ -13,13 +13,13 @@ window.CODINGPLAN = {
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'supplementUrl': 'https://realapipricing.com/data/points.json',
   'updated': '2026-12-23',
-  'siteUpdated': '2026.12.22',
-  'refreshedAt': '2026-12-23 19:43',
+  'siteUpdated': '2026.12.23',
+  'refreshedAt': '2026-12-24 03:12',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
     'rows': 373,
-    'points': 2088,
+    'points': 2098,
     'aliasMatched': 17,
     'addedPlans': 58,
     'rowsFromRealapi': 137,
@@ -30,7 +30,7 @@ window.CODINGPLAN = {
     'plans': 164,
     'fromCodingplan': 106,
     'fromRealapi': 58,
-    'plansRows': 2295,
+    'plansRows': 2305,
     'realapi': {
       'points': 416,
       'plans': 75,
@@ -3879,12 +3879,12 @@ window.CODINGPLAN = {
         {
           'm': 'Doubao-Seed-Evolving',
           't': '',
-          'u': 0.5,
+          'u': 0.4,
           'q': [
-            80,
-            80,
-            80,
-            80
+            100,
+            100,
+            100,
+            100
           ],
           's': 'c',
           'w': null,
@@ -3997,14 +3997,14 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'DeepSeek-V4.1-Flash-1017',
+          'm': 'DeepSeek-V4.1-Flash-1214',
           't': '[Economy]',
-          'u': 0.2,
+          'u': 0.11999999999999998,
           'q': [
-            200,
-            200,
-            200,
-            200
+            333.3,
+            333.3,
+            333.3,
+            333.3
           ],
           's': 'c',
           'w': null,
@@ -4039,6 +4039,51 @@ window.CODINGPLAN = {
           's': 'c',
           'w': null,
           'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'Kimi-K3.2-Flash',
+          't': '',
+          'u': 0.15,
+          'q': [
+            266.7,
+            266.7,
+            266.7,
+            266.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'Doubao-Seed-2.2-Turbo',
+          't': '',
+          'u': 0.4,
+          'q': [
+            100,
+            100,
+            100,
+            100
+          ],
+          's': 'c',
+          'w': null,
+          'b': '豆包',
+          'p': null
+        },
+        {
+          'm': 'Coze-2.2-Turbo',
+          't': '',
+          'u': 0.4,
+          'q': [
+            100,
+            100,
+            100,
+            100
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Coze',
           'p': null
         }
       ]
@@ -4103,12 +4148,12 @@ window.CODINGPLAN = {
         {
           'm': 'Doubao-Seed-Evolving',
           't': '',
-          'u': 0.5,
+          'u': 0.4,
           'q': [
-            400,
-            400,
-            400,
-            400
+            500,
+            500,
+            500,
+            500
           ],
           's': 'c',
           'w': null,
@@ -4221,14 +4266,14 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'DeepSeek-V4.1-Flash-1017',
+          'm': 'DeepSeek-V4.1-Flash-1214',
           't': '[Economy]',
-          'u': 0.2,
+          'u': 0.12,
           'q': [
-            1000,
-            1000,
-            1000,
-            1000
+            1666.7,
+            1666.7,
+            1666.7,
+            1666.7
           ],
           's': 'c',
           'w': null,
@@ -4263,6 +4308,51 @@ window.CODINGPLAN = {
           's': 'c',
           'w': null,
           'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'Kimi-K3.2-Flash',
+          't': '',
+          'u': 0.15,
+          'q': [
+            1333.3,
+            1333.3,
+            1333.3,
+            1333.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'Doubao-Seed-2.2-Turbo',
+          't': '',
+          'u': 0.4,
+          'q': [
+            500,
+            500,
+            500,
+            500
+          ],
+          's': 'c',
+          'w': null,
+          'b': '豆包',
+          'p': null
+        },
+        {
+          'm': 'Coze-2.2-Turbo',
+          't': '',
+          'u': 0.4,
+          'q': [
+            500,
+            500,
+            500,
+            500
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Coze',
           'p': null
         }
       ]
@@ -4327,12 +4417,12 @@ window.CODINGPLAN = {
         {
           'm': 'Doubao-Seed-Evolving',
           't': '',
-          'u': 0.5,
+          'u': 0.4,
           'q': [
-            1000,
-            1000,
-            1000,
-            1000
+            1250,
+            1250,
+            1250,
+            1250
           ],
           's': 'c',
           'w': null,
@@ -4445,14 +4535,14 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'DeepSeek-V4.1-Flash-1017',
+          'm': 'DeepSeek-V4.1-Flash-1214',
           't': '[Economy]',
-          'u': 0.2,
+          'u': 0.12,
           'q': [
-            2500,
-            2500,
-            2500,
-            2500
+            4166.7,
+            4166.7,
+            4166.7,
+            4166.7
           ],
           's': 'c',
           'w': null,
@@ -4487,6 +4577,51 @@ window.CODINGPLAN = {
           's': 'c',
           'w': null,
           'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'Kimi-K3.2-Flash',
+          't': '',
+          'u': 0.15,
+          'q': [
+            3333.3,
+            3333.3,
+            3333.3,
+            3333.3
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'Doubao-Seed-2.2-Turbo',
+          't': '',
+          'u': 0.4,
+          'q': [
+            1250,
+            1250,
+            1250,
+            1250
+          ],
+          's': 'c',
+          'w': null,
+          'b': '豆包',
+          'p': null
+        },
+        {
+          'm': 'Coze-2.2-Turbo',
+          't': '',
+          'u': 0.4,
+          'q': [
+            1250,
+            1250,
+            1250,
+            1250
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Coze',
           'p': null
         }
       ]
@@ -4551,12 +4686,12 @@ window.CODINGPLAN = {
         {
           'm': 'Doubao-Seed-Evolving',
           't': '',
-          'u': 0.5,
+          'u': 0.4,
           'q': [
-            2000,
-            2000,
-            2000,
-            2000
+            2500,
+            2500,
+            2500,
+            2500
           ],
           's': 'c',
           'w': null,
@@ -4669,14 +4804,14 @@ window.CODINGPLAN = {
           'p': null
         },
         {
-          'm': 'DeepSeek-V4.1-Flash-1017',
+          'm': 'DeepSeek-V4.1-Flash-1214',
           't': '[Economy]',
-          'u': 0.2,
+          'u': 0.12,
           'q': [
-            5000,
-            5000,
-            5000,
-            5000
+            8333.3,
+            8333.3,
+            8333.3,
+            8333.3
           ],
           's': 'c',
           'w': null,
@@ -4711,6 +4846,51 @@ window.CODINGPLAN = {
           's': 'c',
           'w': null,
           'b': '智谱 GLM',
+          'p': null
+        },
+        {
+          'm': 'Kimi-K3.2-Flash',
+          't': '',
+          'u': 0.15,
+          'q': [
+            6666.7,
+            6666.7,
+            6666.7,
+            6666.7
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Kimi',
+          'p': null
+        },
+        {
+          'm': 'Doubao-Seed-2.2-Turbo',
+          't': '',
+          'u': 0.4,
+          'q': [
+            2500,
+            2500,
+            2500,
+            2500
+          ],
+          's': 'c',
+          'w': null,
+          'b': '豆包',
+          'p': null
+        },
+        {
+          'm': 'Coze-2.2-Turbo',
+          't': '',
+          'u': 0.4,
+          'q': [
+            2500,
+            2500,
+            2500,
+            2500
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Coze',
           'p': null
         }
       ]
@@ -4870,21 +5050,6 @@ window.CODINGPLAN = {
             null,
             null,
             285.7,
-            null
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'DeepSeek',
-          'p': null
-        },
-        {
-          'm': 'DeepSeek-V4.1-Flash-1017',
-          't': '[Economy]',
-          'u': 0.16,
-          'q': [
-            null,
-            null,
-            250,
             null
           ],
           's': 'c',
@@ -5079,21 +5244,6 @@ window.CODINGPLAN = {
             null,
             null,
             1428.6,
-            null
-          ],
-          's': 'c',
-          'w': null,
-          'b': 'DeepSeek',
-          'p': null
-        },
-        {
-          'm': 'DeepSeek-V4.1-Flash-1017',
-          't': '[Economy]',
-          'u': 0.16,
-          'q': [
-            null,
-            null,
-            1250,
             null
           ],
           's': 'c',
