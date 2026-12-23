@@ -18,7 +18,7 @@ window.BENCHCAD21 = {
   'repoUrl': 'https://github.com/BenchCAD-org/benchcad-2-main',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-23 11:00',
+  'refreshedAt': '2026-12-23 19:43',
   'stats': {
     'cases': 100,
     'tasks': 6,

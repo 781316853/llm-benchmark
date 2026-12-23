@@ -16,10 +16,10 @@ window.TBENCH_V21 = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '2.1',
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-23 10:41',
+  'refreshedAt': '2026-12-23 19:43',
   'stats': {
     'tasks': 89,
-    'entries': 87
+    'entries': 89
   },
   'desc': 'Terminal-Bench 2.1:在真实命令行环境中评测编码 Agent(89 个任务,修复 2.0 中 28 个任务问题)。本快照以 datalearner 厂商官方发布成绩为主源、llm-stats 模型级 0-1 归一化自报分(换算为百分比)为补充源,按渠道层级合并,越高越好。',
   'models': [
@@ -1193,6 +1193,32 @@ window.TBENCH_V21 = {
     },
     {
       'rank': 87,
+      'model': 'NVIDIA Nemotron-Labs-Dory2.0-4B',
+      'agent': null,
+      'effort': '循环 K=3（工具）',
+      'score': 30.8,
+      'ci': null,
+      'date': '2026-12-22',
+      'tokens': null,
+      'cost': null,
+      'org': 'NVIDIA',
+      'src': 'datalearner'
+    },
+    {
+      'rank': 88,
+      'model': 'NVIDIA Nemotron-Labs-Dory1.0-4B',
+      'agent': null,
+      'effort': '循环 K=4（工具）',
+      'score': 22.2,
+      'ci': null,
+      'date': '2026-10-16',
+      'tokens': null,
+      'cost': null,
+      'org': 'NVIDIA',
+      'src': 'datalearner'
+    },
+    {
+      'rank': 89,
       'model': 'MiniCPM5-2B',
       'agent': null,
       'effort': '官方报告最高值（具体推理档位未注明）',

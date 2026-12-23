@@ -6,7 +6,7 @@
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-23 11:19',
+  'refreshedAt': '2026-12-23 19:43',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,7 +18,7 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 26,
-    'datedEntries': 490,
+    'datedEntries': 493,
     'latestDate': '2026-12-22'
   },
   'vendors': [
@@ -27,6 +27,12 @@ window.RELEASES = {
       'date': '2026-12-22',
       'model': 'Kimi K3.2 Flash',
       'src': 'ModelDial'
+    },
+    {
+      'vendor': 'NVIDIA',
+      'date': '2026-12-22',
+      'model': 'NVIDIA Nemotron-Labs-Dory2.0-4B',
+      'src': 'Terminal-Bench'
     },
     {
       'vendor': 'Anthropic',
@@ -50,7 +56,7 @@ window.RELEASES = {
       'vendor': 'Meta',
       'date': '2026-12-18',
       'model': 'Muse Glimmer 1.5',
-      'src': 'Terminal-Bench'
+      'src': 'ModelDial'
     },
     {
       'vendor': 'Mistral',
@@ -140,12 +146,6 @@ window.RELEASES = {
       'vendor': 'Inception',
       'date': '2026-10-19',
       'model': 'Mercury 3',
-      'src': 'Terminal-Bench'
-    },
-    {
-      'vendor': 'NVIDIA',
-      'date': '2026-10-15',
-      'model': 'Nemotron 3.5 Super VL',
       'src': 'Terminal-Bench'
     },
     {

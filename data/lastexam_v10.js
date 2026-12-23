@@ -8,7 +8,7 @@ window.LASTEXAM_V10 = {
   'officialUrl': 'https://agents-last-exam.org/leaderboard',
   'version': 'v1.0',
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-23 10:41',
+  'refreshedAt': '2026-12-23 19:43',
   'stats': {
     'tasks': 152,
     'entries': 46
@@ -17,7 +17,7 @@ window.LASTEXAM_V10 = {
   'desc': 'Agents\' Last Exam v1.0 历史榜:152 个任务,厂商官方发布口径;与 v1.1(122 题)任务集不同,仅供版本切换对照。',
   'models': [
     {
-      'model': 'Muse Ember 1 1',
+      'model': 'Muse Ember 1.1',
       'org': 'Meta',
       'score': 66.4,
       'pass': null,

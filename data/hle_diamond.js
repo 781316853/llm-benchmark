@@ -15,18 +15,18 @@ window.HLE_DIAMOND = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '1.0',
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-23 10:41',
+  'refreshedAt': '2026-12-23 19:43',
   'dataDate': 'October 5, 2026 source observation',
   'scoreLabel': 'Accuracy without tools at high reasoning effort',
   'stats': {
     'tasks': 1000,
     'entries': 126,
     'mainEntries': 27,
-    'suppDatalearner': 20,
-    'suppAa': 79
+    'suppDatalearner': 21,
+    'suppAa': 78
   },
   'variantNote': 'This is a different question set from original HLE, HLE-Rolling, and HLE-Verified. Highest-effort no-tools and web-and-code runs have separate tables.',
-  'suppNote': '补充 99 个主源未收录的模型(datalearner 转录 20 · AA 复测 79),按只补缺规则入库,档位已在表内逐行标注',
+  'suppNote': '补充 99 个主源未收录的模型(datalearner 转录 21 · AA 复测 78),按只补缺规则入库,档位已在表内逐行标注',
   'desc': 'HLE-Diamond:Humanity\'s Last Exam 的 1,000 题精炼子集(500 道推理题 + 500 道知识题),用作原 2500 题全量集饱和后的更高区分度版本;主源统一为无工具、high reasoning 口径。⚠️ 它与原 HLE(2500 题)、HLE-Rolling、HLE-Verified 是不同题集,分数不可直接比较。主源 benchlm.ai 只收录 27 个模型,故另接两路只补缺渠道(datalearner 转录、AA 复测),补入条目档位可能为 max/xhigh/thinking,已在表内逐行标注,不与主源 high 口径混算。',
   'models': [
     {
@@ -555,7 +555,7 @@ window.HLE_DIAMOND = {
       'context': '1.05M',
       'license': 'Kimi K3.1 Pro License',
       'src': 'benchlm',
-      'overallScore': 70.3,
+      'overallScore': 70.2,
       'confidence': 2,
       'srcLabel': 'Kimi K3.1 Pro',
       'srcUrl': 'https://lastexam.ai/blog/hle-diamond',
@@ -596,13 +596,13 @@ window.HLE_DIAMOND = {
     {
       'rank': 37,
       'model': 'Muse Glimmer 1.5',
-      'org': 'Meta',
+      'org': 'Facebook AI研究实验室',
       'score': 24.7,
       'effort': 'xhigh',
       'harness': 'No tools',
       'context': null,
       'license': null,
-      'src': 'aa',
+      'src': 'datalearner',
       'date': '2026-12-18',
       'protocol': '无工具',
       'protocolNote': 'No tools · xhigh reasoning'

@@ -3,7 +3,7 @@
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-23 10:41',
+  'refreshedAt': '2026-12-23 19:43',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -15,7 +15,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 10:41',
+      'lastOkAt': '2026-12-23 19:43',
       'entryCount': 142,
       'entries': [
         {
@@ -25,7 +25,8 @@ window.CHANGELOG = {
           'dateRaw': '2026-12-23T01:49:09Z',
           'tags': [],
           'url': 'https://github.com/openai/codex/releases/tag/rust-v0.180.0',
-          'body': 'New Features\n- Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and --reasoning-summary . ( #68370 , #68374 , #68378 )\n- Control service tier, approval reviewer, web search, and memory reads directly from local codex exec commands. ( #68914 , #68935 , #68944 , #68947 )\n- Eligible workspace-write sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. ( #68884 )\n- Codex can follow long-running MCP tasks to completion and display live progress in the TUI and codex exec . ( #68372 , #68972 )\n- Start a new session, resume a thread by name or ID, or open settings while a turn is running. ( #68939 )\n- Open file links from either chat in split view, with local documents and media opening in their desktop apps and source locations staying in the sidebar. ( #68566 , #68986 , #68987 )\nBug Fixes\n- Fixed /export silently omitting messages when conversation history was only partially loaded. ( #68976 )\n- Reopening a disconnected Cloud thread now avoids resending confirmed messages and preserves interrupted input for review. ( #68767 )\n- Automatic context compaction now accounts for incoming prompt text before starting a turn, reducing context overflows. ( #68618 )\n- Fixed Enter and Backspace not working correctly in external editors on Windows. ( #68642 )\n- Corrected right-to-left rendering for Markdown tables and prose containing inline hex colors. ( #68760 , #68908 )\n- Fixed Linux sandbox permission enforcement across symlinks and bind mounts, and prevented concurrent sandbox runs from removing mount points still in use. ( #68890 , #68907 )\nDocumentation\n- Added configuration examples for applying shared OpenTelemetry resource attributes to logs, traces, and metrics. ( #68881 )\n- Documented how app-server clients receive progress updates for long-running MCP tasks. ( #68972 )\nChores\n- Reduced project configuration discovery overhead by reusing Git checkout lookups and checking configuration directories concurrently. ( #68969 , #68970 )\n- Enabled rotating TUI diagnostic logs by default and included recent session logs in diagnostic reports. ( #68619 , #68620 )\nChangelog\nFull Changelog: rust-v0.179.0...rust-v0.180.0\n- #68367 Extract JSON equivalence checking into codex-utils-json-equality @shaqayeq-openai\n- #68370 Add --effort to codex exec and codex review @bc-openai\n- #68372 Support MCP tool calls that return tasks @callie-openai\n- #68374 Add --verbosity to local codex exec and codex review @bc-openai\n- #68378 Add --reasoning-summary to local exec and review @bc-openai\n- #68384 Review HTTPS requests individually on intercepted CONNECT tunnels @viyatb-oai\n- #68387 Honor saved Daybreak preferences when model metadata is incomplete @sayan-oai\n- #68391 Split image detail budget and Top Chats tests into named cases @dylan-hurd-oai\n- #68392 Add opt-in support for mixed output from direct MCP tool calls @shaqayeq-openai\n- #68393 Use structured warnings for analytics delivery failures and queue drops @anorth-oai\n- #68396 Count image edit calls by reference source @verma-oai\n- #68399 Honor saved Daybreak choices for goal turns after an account switch @sayan-oai\n- #68404 Separate host permissions from feature release stages @celia-oai\n- #68422 Enforce host feature policy in managed settings and feature lists @celia-oai\n- #68425 Fix background terminal checks for /cd and managed worktree creation @etraut-openai\n- #68431 Enforce host feature policy before merging config layers @celia-oai\n- #68436 Respect feature policy in the CLI and in-process app server @celia-oai\n- #68439 Avoid sharing violations during Windows sandbox profile ACL updates @zm-oai\n- #68448 Gate Windows sandbox profile listing on read access @zm-oai\n- #68460 Let config/read clients opt out of origin metadata @btraut-openai\n- #68467 Add name filtering and compact responses to experimentalFeature/list @btraut-openai\n- #68499 Attribute local image and audio wrappers to the harness @jif-oai\n- #68501 Wake the root agent for hosted replies deferred during a final answer @jif-oai\n- #68505 Run TUI startup_idle_escape tests in isolation under nextest @jif-oai\n- #68507 Upgrade SQLx to 0.9.1 and drop the Git patches @zm-oai\n- #68510 Attribute local image and audio preparation errors to the harness @jif-oai\n- #68515 Generate Seatbelt rules and path bindings together @ioanbudea-OAI\n- #68521 Distinguish built-in review prompts from custom instructions @jif-oai\n- #68553 Use the turn context for resolved config analytics @jif-oai\n- #68557 Release initial turn input before model sampling @jif-oai\n- #68559 Borrow response items when building tool calls @jif-oai\n- #68566 Open file previews from either chat in the split TUI @fcoury-oai\n- #68567 Scrub terminal resume tokens in place on Linux @fcoury-oai\n- #68585 Avoid unnecessary conversation history reads in image generation @jif-oai\n- #68594 Track sampling steps and their direct dependencies for inference replay @jif-oai\n- #68595 Prepare Linux sandbox launches for credential file masking @viyatb-oai\n- #68597 Prevent premature process ID reuse in unified exec @jif-oai\n- #68616 Clarify that Codex Recap uses sessions saved on this device @etraut-openai\n- #68618 Account for pending user text in pre-turn auto-compaction @jif-oai\n- #68619 Write rotating diagnostic logs for each TUI launch by default @etraut-openai\n- #68620 Attach recent TUI session logs to diagnostic reports @etraut-openai\n- #68621 Add reusable SQLite storage for embedded app servers @etraut-openai\n- #68629 Let the embedded app server own SQLite startup and recovery @etraut-openai\n- #68630 Remove the redundant Sandboxable trait from tool runtimes @ioanbudea-OAI\n- #68635 Apply Daybreak program propagation to resumed threads @sayan-oai\n- #68636 Recheck host policy for each MITM request after CONNECT @viyatb-oai\n- #68637 Treat workload_grants as a single managed requirement @nicksteele-oai\n- #68641 Use bundled settings for models omitted from the OpenAI catalog @sayan-oai\n- #68642 Fix Enter and Backspace in external editors on Windows @etraut-openai\n- #68643 Scope resume picker directory filters to the owning backend @etraut-openai\n- #68646 Preserve the Daybreak choice for each queued message @eagle-oai\n- #68649 Preload Cloud tasks across the filtered Command Center list @bc-openai\n- #68650 Require JSON objects for workload identity token exchange responses @nicksteele-oai\n- #68651 Preserve TUI message text when terminals render • as two columns @etraut-openai\n- #68654 Use bundled defaults for unknown ChatGPT models @sayan-oai\n- #68655 Use “press” instead of “type” in the Esc Esc tooltip @bc-openai\n- #68656 Enable Statsig gates by default in builds with a bundled client key @iceweasel-oai\n- #68658 Bump mxc-sdk from 1.1.0 to 1.2.0 @iceweasel-oai\n- #68659 Show elapsed time in the TUI hook status after five seconds @zm-oai\n- #68662 Avoid redundant reasoning effort updates in forked agents @rhan-oai\n- #68663 Keep async question text literal when resolving mentions @imac-oai\n- #68664 Report Windows MXC launch failures with distinct exit codes @iceweasel-oai\n- #68665 Enable incremental_exec_tools by default @akira-oai\n- #68666 Add a one-shot broker exchange for workload identity grants @nicksteele-oai\n- #68671 Add env:// URIs for files in registered environments @zm-oai\n- #68674 Add a deduplicating SQLite store for rollout images @dkovalenko-oai\n- #68676 Fix Show in Finder for macOS TUI sidebar previews @fcoury-oai\n- #68677 Report where and why secure Codex credential saves fail @celia-oai\n- #68680 Honor credential file masking in Linux sandbox profiles @viyatb-oai\n- #68684 Include slow and failed hook timings in logs for the reported thread @zm-oai\n- #68685 Support storing paginated rollout images by content hash @dkovalenko-oai\n- #68687 Preserve native filenames when joining paths in PathUri @zm-oai\n- #68690 Prefer --effort in the TypeScript SDK when the CLI supports it @bc-openai\n- #68691 Add a mailbox interface for persistent Guardian shadow reviews @felixxia-oai\n- #68692 Share one Guardian v3 thread across persistent shadow reviews @felixxia-oai\n- #68693 Queue subscribed posts for persistent Guardian reviewers @felixxia-oai\n- #68695 Support persistent Guardian v3 shadow reviews @felixxia-oai\n- #68696 Add --forced-login-method to codex app-server @bc-openai\n- #68698 Keep the persistent goal timer aligned when paging in the TUI @etraut-openai\n- #68699 Support sharing model requests and responses with CLI bug reports @thorvald-oai\n- #68701 Align partial TUI transcripts above the composer @bc-openai\n- #68702 Hide redundant skills.read handles in the host skill catalog @adaley-openai\n- #68704 Add opt-in image blob storage for local rollouts @dkovalenko-oai\n- #68714 Use incremental_tools for regular GCP Responses @akira-oai\n- #68719 Distinguish delegations and automation prompts from tool results @charliemarsh-oai\n- #68727 Skip rendering top-level instructions for incremental tool windows @dkovalenko-oai\n- #68728 Cache top-level tool declarations and hashes within a turn @dkovalenko-oai\n- #68734 Format GPT model names consistently across the TUI @etraut-openai\n- #68748 Skip Bash highlighting for TUI commands with long tokens @etraut-openai\n- #68750 Remove the opt-in TUI session recorder @etraut-openai\n- #68751 Dismiss resolved subagent app sign-in prompts in the TUI @etraut-openai\n- #68753 Show numeric bounds in Code Mode tool input signatures @bz-openai\n- #68760 Render right-to-left prose with inline hex colors in the TUI @etraut-openai\n- #68763 Cache Cloud skills per connection in the TUI @bc-openai\n- #68767 Reconcile queued input when reopening a disconnected Cloud thread @bc-openai\n- #68771 Preserve text elements on blank legacy user messages @btraut-openai\n- #68802 Keep delegated executor bindings distinct across reselection @jif-oai\n- #68805 Extract parsing and validation helpers for injected response items @vivi\n- #68810 Share the Guardian shadow test\'s tracing registry with SQLite workers @jif-oai\n- #68815 Ignore user ripgrep settings during thread search @jif-oai\n- #68816 Move bounded rollout scans for turn metadata to the blocking worker @jif-oai\n- #68822 Filter memory search windows in linear time @jif-oai\n- #68825 Skip sandbox denial checks for successful exec-server processes @jif-oai\n- #68826 Scan message history metadata in a single blocking task @jif-oai\n- #68845 Capture the file environment for each agent message @charliemarsh-oai\n- #68854 Scope Guardian scoring to the model selection that issued each tool call @charliemarsh-oai\n- #68855 Use the issuing model’s settings for Node REPL reviews @charliemarsh-oai\n- #68856 Allow model switches when Guardian classifier instructions differ @charliemarsh-oai\n- #68858 Preserve the inherited executor when a child overrides its workspace @jif-oai\n- #68872 Show scheduled task instructions in thread previews and the TUI @charliemarsh-oai\n- #68880 Record granular approval settings in turn analytics @ioanbudea-OAI\n- #68881 Support custom OTLP resource attributes in Codex config @henzelmann-oai\n- #68884 Default to auto review for eligible workspace-write sessions @jif-oai\n- #68886 Fix the TUI interruption notice when the last steer is acknowledged @jif-oai\n- #68887 Prevent late agent messages from waking a session during shutdown @jif-oai\n- #68890 Keep shared Linux sandbox mount points alive across concurrent runs @viyatb-oai\n- #68905 Keep Codex Recap captions visible and loading responsive on slow terminals @etraut-openai\n- #68906 Preserve empty annotations when replaying Bedrock Mantle commentary @akira-oai\n- #68907 Preserve Linux sandbox denials across bind mounts and symlink aliases @viyatb-oai\n- #68908 Render right-to-left Markdown tables in the TUI @etraut-openai\n- #68914 Add --service-tier to codex exec for new local conversations @bc-openai\n- #68916 Show dismissible gateway organization announcements in the TUI @xli-oai\n- #68921 Build ApplyAnswer messages in the WebRTC session handle @jiahao-oai\n- #68923 Route MCP widget resource reads to the account that opened the widget @victor-openai\n- #68926 Check macOS biometrics before reporting a missing credential @chatgpt-codex-connector [bot]\n- #68927 Keep only the latest tool call label in TUI transcript groups @bc-openai\n- #68931 Let hosts block app actions that require user review per thread @rhan-oai\n- #68932 Keep Windows microphone capture working when the endpoint clock stalls @bc-openai\n- #68933 Add credential masking for interleaved process output @viyatb-oai\n- #68935 Add --approvals-reviewer to local codex exec commands @bc-openai\n- #68939 Allow session switches and settings menus during active TUI turns @bc-openai\n- #68943 Omit cloud and executor skill paths in read-by-name catalogs @adaley-openai\n- #68944 Add --web-search to local codex exec commands @bc-openai\n- #68947 Let codex exec control memory reads per invocation @bc-openai\n- #68950 Always show plan history for consumer accounts in /analytics @fcoury-oai\n- #68953 Refactor realtime call setup in the TUI and app server @jiahao-oai\n- #68959 Record explicit Windows MXC opt-outs in turn analytics @iceweasel-oai\n- #68960 Combine MDM and server provider allowlists for MDM-enrolled gateways @arnavpatidar-OAI\n- #68961 Share the tool-start history snapshot with MCP metadata contributors @pakrym-oai\n- #68967 Show remaining cost units in persistent turn reminders @jif-oai\n- #68969 Reuse Git checkout discovery for project trust @zm-oai\n- #68970 Check for .codex directories concurrently during project discovery @zm-oai\n- #68972 Show live progress for MCP tool calls backed by tasks @callie-openai\n- #68974 Disable Statsig gates in the packaged executor startup smoke test @charliemarsh-oai\n- #68975 Centralize Windows sandbox filesystem override resolution @ioanbudea-OAI\n- #68976 Prevent TUI transcript exports from silently omitting messages @bc-openai\n- #68979 Use the first request as the reasoning effort baseline for new threads @rhan-oai\n- #68980 Scope shared cost budgets to the root turn for native V2 workers @jif-oai\n- #68986 Extend TUI transcript file links beyond Rex @fcoury-oai\n- #68987 Route local TUI transcript file links by file type @fcoury-oai\n- #68988 Hide --worktree from help for commands that reject it @etraut-openai\n- #68989 Show a steady block cursor in Vim Normal mode in the TUI composer @bc-openai\n- #68992 Retire cloud client connections on invalid gRPC status @bc-openai\n- #68993 Unify turn input recording and centralize task execution in the worker @jif-oai\n- #68998 Allow the app server to save generated images in the workspace @aramesh117-oai\n- #68999 Retry cloud reads and initial Attach setup on malformed gRPC status @bc-openai\n- #69001 Deduplicate bundled and hosted review-agent skills @willwang-openai\n- #69005 Make /usage follow the active account and provider in the TUI @abhinav-oai\n- #69008 Stage remote plugin bundles and receipts together before activation @TAFOYA-OAI\n- #69012 Report when fs/createUniqueDirectory fails before claiming a name @charliemarsh-oai\n- #69017 Gate history notes on each step’s captured configuration @won-openai\n- #69018 Let models opt in to history and notes tools in Code Mode @won-openai\n- #69025 Log malformed Cloud gRPC statuses without exposing raw values @bc-openai\n- #69026 Refresh expired or rejected executor rendezvous URLs on reconnect @richardopenai\n- #69031 Add two-phase reconciliation for cached remote plugins @TAFOYA-OAI\n- #69032 Support harness_v1 for hosted history and notes @jif-oai'
+          'body': '新功能\n- 在 codex exec 和 codex review 中使用 --effort 设置推理工作量。本地运行还支持 --verbosity 和 --reasoning-summary。（ #68370 、#68374 、#68378 ）\n- 直接通过本地 codex exec 命令控制服务层、审批审核人、网页搜索和内存读取。( #68914 、 #68935 、 #68944 、 #68947 )\n- 符合条件的工作区写入会话现在默认为自动审批审核，同时尊重明确的审核者选择和托管策略。( #68884 )\n- Codex可以跟踪长时间运行的MCP任务直至完成，并在TUI和codex exec中显示实时进度。( #68372 、 #68972 )\n- 在回合运行时，可以开始新会话、按名称或 ID 恢复线程，或打开设置。( #68939 )\n- 从分屏视图中的任一聊天窗口打开文件链接，本地文档和媒体将在其桌面应用程序中打开，而源位置将保留在侧边栏中。( #68566 、 #68986 、 #68987 )\n错误修复\n- 修复了当对话历史记录仅部分加载时，/export 静默省略消息的问题。( #68976 )\n- 重新打开已断开连接的云端线程现在可以避免重新发送已确认的消息，并保留中断的输入以供审核。( #68767 )\n- 自动上下文压缩现在会在开始一轮对话之前考虑传入的提示文本，从而减少上下文溢出。( #68618 )\n- 修复了 Enter 和 Backspace 键在 Windows 上的外部编辑器中无法正常工作的问题。( #68642 )\n- 更正了包含内联十六进制颜色的Markdown表格和散文的从右到左渲染。( #68760 、 #68908 )\n- 修复了跨符号链接和绑定挂载的Linux沙盒权限强制执行问题，并防止并发沙盒运行删除仍在使用的挂载点。（ #68890 、#68907 ）\n文档\n- 添加了将共享的 OpenTelemetry 资源属性应用于日志、跟踪和指标的配置示例。( #68881 )\n- 记录了应用服务器客户端如何接收长时间运行的MCP任务的进度更新。（ #68972 ）\n杂项\n- 通过重用 Git 签出查找并同时检查配置目录，减少了项目配置发现的开销。( #68969 、 #68970 )\n- 默认情况下启用TUI诊断日志轮替，并在诊断报告中包含最近的会话日志。（ #68619 、#68620 ）\n变更日志\n完整变更日志：rust-v0.179.0...rust-v0.180.0\n- #68367 将 JSON 等效性检查提取到 codex-utils-json-equality @shaqayeq-openai\n- #68370 为 codex exec 和 codex review 添加 --effort @bc-openai\n- #68372 支持返回任务的 MCP 工具调用 @callie-openai\n- #68374 为本地 codex exec 和 codex review 添加 --verbosity @bc-openai\n- #68378 为本地执行和审核添加 --reasoning-summary @bc-openai\n- #68384 在被截获的 CONNECT 隧道上单独审核 HTTPS 请求 @viyatb-oai\n- #68387 模型元数据不完整时，遵循已保存的 Daybreak 首选项 @sayan-oai\n- #68391 将图像细节预算和热门聊天测试拆分为命名案例 @dylan-hurd-oai\n- #68392 为直接 MCP 工具调用的混合输出添加选择性支持 @shaqayeq-openai\n- #68393 对分析交付失败和队列丢弃使用结构化警告 @anorth-oai\n- #68396 按引用来源统计图像编辑调用 @verma-oai\n- #68399 在切换账户后，对目标回合沿用已保存的 Daybreak 选择 @sayan-oai\n- #68404 将主机权限与功能发布阶段分开 @celia-oai\n- #68422 在托管设置和功能列表中强制执行主机功能策略 @celia-oai\n- #68425 修复/cd的后台终端检查和托管工作树创建@etraut-openai\n- #68431 在合并配置层之前强制执行主机功能策略 @celia-oai\n- #68436 在 CLI 和进程内应用服务器中遵守功能策略 @celia-oai\n- #68439 避免在 Windows 沙盒配置文件 ACL 更新期间发生共享冲突 @zm-oai\n- #68448 对 Windows 沙盒配置文件列表进行读取访问控制 @zm-oai\n- #68460 让 config/read 客户端选择不使用源元数据 @btraut-openai\n- #68467 为 experimentalFeature/list 添加名称筛选和精简响应 @btraut-openai\n- #68499 将本地图像和音频包装器归属于Harness @jif-oai\n- #68501 唤醒根代理，以处理在最终回答期间被延迟的托管回复 @jif-oai\n- #68505 在 nextest 下隔离运行 TUI startup_idle_escape 测试 @jif-oai\n- #68507 将 SQLx 升级到 0.9.1 并删除 Git 补丁 @zm-oai\n- #68510 将本地图像和音频准备错误归因于测试框架 @jif-oai\n- #68515 一起生成 Seatbelt 规则和路径绑定 @ioanbudea-OAI\n- #68521 将内置审核提示与自定义指令区分开来 @jif-oai\n- #68553 将回合上下文用于已解析配置分析 @jif-oai\n- #68557 在模型采样之前释放初始轮次输入 @jif-oai\n- #68559 构建工具调用时借用响应项 @jif-oai\n- #68566 从拆分 TUI 中的任一聊天打开文件预览 @fcoury-oai\n- #68567 在 Linux 上就地清理终端恢复令牌 @fcoury-oai\n- #68585 避免在图像生成中不必要地读取对话历史记录 @jif-oai\n- #68594 跟踪采样步骤及其直接依赖项，用于推理重播 @jif-oai\n- #68595 为凭据文件掩码准备 Linux 沙盒启动 @viyatb-oai\n- #68597 防止在统一执行中过早重复使用进程 ID @jif-oai\n- #68616 澄清Codex Recap使用保存在此设备上的会话 @etraut-openai\n- #68618 考虑回合前自动压缩中的待处理用户文本 @jif-oai\n- #68619 默认情况下，为每次 TUI 启动写入轮替诊断日志 @etraut-openai\n- #68620 将最近的 TUI 会话日志附加到诊断报告 @etraut-openai\n- #68621 为嵌入式应用服务器添加可重用SQLite存储 @etraut-openai\n- #68629 让嵌入式应用服务器负责 SQLite 的启动和恢复 @etraut-openai\n- #68630 从工具运行时中移除多余的 Sandboxable 特征 @ioanbudea-OAI\n- #68635 将Daybreak程序传播应用于已恢复的线程 @sayan-oai\n- #68636 在 CONNECT 之后，对每个 MITM 请求重新检查主机策略 @viyatb-oai\n- #68637 将 workload_grants 视为单个托管要求 @nicksteele-oai\n- #68641 对 OpenAI 目录中未列出的模型使用捆绑设置 @sayan-oai\n- #68642 修复 Windows 上外部编辑器中的 Enter 和 Backspace 键 @etraut-openai\n- #68643 将恢复选择器目录筛选器的范围限定为所属后端 @etraut-openai\n- #68646 为每个排队消息保留 Daybreak 选择 @eagle-oai\n- #68649 在筛选后的“命令中心”列表中预加载云任务 @bc-openai\n- #68650 要求工作负载身份令牌交换响应使用 JSON 对象 @nicksteele-oai\n- #68651 当终端将 • 渲染为两列时，保留 TUI 消息文本 @etraut-openai\n- #68654 对未知的 ChatGPT 模型使用捆绑的默认值 @sayan-oai\n- #68655 在 Esc Esc 工具提示中将“type”（键入）改为“press”（按） @bc-openai\n- #68656 在带有捆绑客户端密钥的构建中默认启用 Statsig 门控 @iceweasel-oai\n- #68658 将 mxc-sdk 从 1.1.0 升级到 1.2.0 @iceweasel-oai\n- #68659 在五秒后在 TUI 钩子状态中显示已用时间 @zm-oai\n- #68662 避免在分叉代理中进行冗余的推理工作更新 @rhan-oai\n- #68663 解析提及时保留异步问题文本字面量 @imac-oai\n- #68664 使用不同的退出代码报告 Windows MXC 启动失败 @iceweasel-oai\n- #68665 默认启用 incremental_exec_tools @akira-oai\n- #68666 为工作负载身份授予添加一次性代理交换 @nicksteele-oai\n- #68671 为已注册环境中的文件添加 env:// URI @zm-oai\n- #68674 为发布镜像添加重复数据删除 SQLite 存储 @dkovalenko-oai\n- #68676 修复 macOS TUI 侧边栏预览的“在 Finder 中显示”功能 @fcoury-oai\n- #68677 报告安全 Codex 凭据保存失败的位置和原因 @celia-oai\n- #68680 在 Linux 沙盒配置文件中遵循凭据文件掩码 @viyatb-oai\n- #68684 在所报告线程的日志中包含慢速和失败的钩子时序 @zm-oai\n- #68685 支持按内容哈希存储分页的 rollout 镜像 @dkovalenko-oai\n- #68687 在 PathUri 中拼接路径时保留原生文件名 @zm-oai\n- #68690 当 CLI 支持时，在 TypeScript SDK 中优先使用 --effort @bc-openai\n- #68691 为持久性Guardian影子审核添加邮箱接口 @felixxia-oai\n- #68692 在持久性影子审核中共享一个 Guardian v3 线程 @felixxia-oai\n- #68693 将订阅的帖子排入队列，供持久性 Guardian 审核员审核 @felixxia-oai\n- #68695 支持持久性 Guardian v3 影子审核 @felixxia-oai\n- #68696 将 --forced-login-method 添加到 codex 应用服务器 @bc-openai\n- #68698 在 TUI 中分页时保持持久目标计时器同步 @etraut-openai\n- #68699 支持通过 CLI 缺陷报告共享模型请求和响应 @thorvald-oai\n- #68701 将部分 TUI 记录与撰写工具上方对齐 @bc-openai\n- #68702 在主机技能目录中隐藏冗余的 skills.read 处理程序 @adaley-openai\n- #68704 为本地 rollout 添加可选的图像 Blob 存储 @dkovalenko-oai\n- #68714 对常规 GCP 响应使用 incremental_tools @akira-oai\n- #68719 将委派和自动化提示与工具结果区分开来 @charliemarsh-oai\n- #68727 跳过渲染增量工具窗口的顶级指令 @dkovalenko-oai\n- #68728 在一次交互中缓存顶级工具声明和哈希值 @dkovalenko-oai\n- #68734 在整个 TUI 中统一 GPT 模型名称的格式 @etraut-openai\n- #68748 对具有长令牌的 TUI 命令跳过 Bash 高亮显示 @etraut-openai\n- #68750 移除选择加入的 TUI 会话记录器 @etraut-openai\n- #68751 在 TUI 中关闭已解决的子代理应用登录提示 @etraut-openai\n- #68753 在代码模式工具输入签名中显示数值边界 @bz-openai\n- #68760 在 TUI 中渲染带有内联十六进制颜色的从右到左文本 @etraut-openai\n- #68763 在TUI中按连接缓存Cloud技能 @bc-openai\n- #68767 重新打开已断开连接的云线程时，协调排队的输入 @bc-openai\n- #68771 保留空白旧版用户消息上的文本元素 @btraut-openai\n- #68802 在重新选择过程中保持委派执行器绑定互不相同 @jif-oai\n- #68805 提取注入的响应项的解析和验证助手 @vivi\n- #68810 将Guardian影子测试的跟踪注册表与SQLite工作线程共享 @jif-oai\n- #68815 在线程搜索期间忽略用户 ripgrep 设置 @jif-oai\n- #68816 将轮次元数据的有界推出扫描移至阻塞工作线程 @jif-oai\n- #68822 以线性时间筛选内存搜索窗口 @jif-oai\n- #68825 对成功的 exec-server 进程跳过沙盒拒绝检查 @jif-oai\n- #68826 在单个阻塞任务中扫描消息历史记录元数据 @jif-oai\n- #68845 捕获每条代理消息的文件环境 @charliemarsh-oai\n- #68854 将Guardian评分的范围限定为发出每个工具调用的模型选择 @charliemarsh-oai\n- #68855 对 Node REPL 审核使用发出模型的设置 @charliemarsh-oai\n- #68856 当 Guardian 分类器指令不同时，允许切换模型 @charliemarsh-oai\n- #68858 当子级覆盖其工作区时，保留继承的执行器 @jif-oai\n- #68872 在线程预览和 TUI 中显示计划任务说明 @charliemarsh-oai\n- #68880 在轮替分析中记录粒度审批设置 @ioanbudea-OAI\n- #68881 在Codex配置中支持自定义OTLP资源属性 @henzelmann-oai\n- #68884 默认对符合条件的工作区写入会话进行自动审核 @jif-oai\n- #68886 修复在确认最后一个指导时出现的 TUI 中断通知 @jif-oai\n- #68887 防止延迟的代理消息在关闭期间唤醒会话 @jif-oai\n- #68890 在并发运行中保持共享的 Linux 沙盒挂载点处于活动状态 @viyatb-oai\n- #68905 在慢速终端上保持 Codex Recap 字幕可见，并使加载响应灵敏 @etraut-openai\n- #68906 在重播 Bedrock Mantle 注释时保留空注释 @akira-oai\n- #68907 在绑定挂载和符号链接别名之间保留 Linux 沙盒拒绝 @viyatb-oai\n- #68908 在 TUI 中渲染从右到左的 Markdown 表格 @etraut-openai\n- #68904 为新的本地对话将 --service-tier 添加到 codex exec @bc-openai\n- #68916 在 TUI 中显示可关闭的网关组织公告 @xli-oai\n- #68921 在 WebRTC 会话句柄中构建 ApplyAnswer 消息 @jiahao-oai\n- #68923 将 MCP 小部件资源读取路由到打开小部件的账户 @victor-openai\n- #68926 在报告缺少凭据之前检查 macOS 生物识别信息 @chatgpt-codex-connector [bot]\n- #68927 在 TUI 记录组中仅保留最新的工具调用标签 @bc-openai\n- #68931 让主机能够按线程阻止需要用户审核的应用程序操作 @rhan-oai\n- #68932 在端点时钟停顿时，保持 Windows 麦克风捕获功能正常工作 @bc-openai\n- #68933 为交错进程输出添加凭据掩码 @viyatb-oai\n- #68935 将 --approvals-reviewer 添加到本地 codex exec 命令 @bc-openai\n- #68939 允许在活动的 TUI 回合期间切换会话和打开设置菜单 @bc-openai\n- #68943 在按名称读取的目录中省略云和执行器技能路径 @adaley-openai\n- #68944 将 --web-search 添加到本地 codex exec 命令 @bc-openai\n- #68947 让 codex exec 控制每次调用的内存读取 @bc-openai\n- #68950 在/analytics中始终显示消费者账户的套餐历史记录 @fcoury-oai\n- #68953 重构 TUI 和应用服务器中的实时通话设置 @jiahao-oai\n- #68959 在Turn分析中记录明确的Windows MXC退出 @iceweasel-oai\n- #68960 将 MDM 和服务器提供商的允许列表合并用于 MDM 注册的网关 @arnavpatidar-OAI\n- #68961 与 MCP 元数据贡献者共享工具启动历史记录快照 @pakrym-oai\n- #68967 在持续回合提醒中显示剩余成本单位 @jif-oai\n- #68969 为项目信任重用 Git 检出发现 @zm-oai\n- #68970 在项目发现过程中并行检查 .codex 目录 @zm-oai\n- #68972 显示由任务支持的MCP工具调用的实时进度 @callie-openai\n- #68974 在打包执行器的启动冒烟测试中禁用 Statsig 门控 @charliemarsh-oai\n- #68975 集中处理Windows沙盒文件系统覆盖问题@ioanbudea-OAI\n- #68976 防止 TUI 记录导出时悄然省略消息 @bc-openai\n- #68979 将第一个请求用作新线程的推理工作量基准 @rhan-oai\n- #68980 将共享成本预算的范围限定为原生 V2 工作者的根轮次 @jif-oai\n- #68986 将 TUI 转录文件链接扩展到 Rex 之外 @fcoury-oai\n- #68987 按文件类型路由本地 TUI 笔录文件链接 @fcoury-oai\n- #68988 在拒绝 --worktree 的命令的帮助中隐藏该选项 @etraut-openai\n- #68989 在 TUI 编辑器的 Vim 普通模式下显示稳定的块光标 @bc-openai\n- #68992 在 gRPC 状态无效时停用云客户端连接 @bc-openai\n- #68993 统一轮次输入记录，并在工作线程中集中执行任务 @jif-oai\n- #68998 允许应用服务器将生成的图像保存在工作区中 @aramesh117-oai\n- #68999 在gRPC状态格式不正确时重试云读取和初始Attach设置 @bc-openai\n- #69001 去除捆绑和托管的review-agent技能的重复项 @willwang-openai\n- #69005 使/usage遵循TUI中的活跃账户和提供商 @abhinav-oai\n- #69008 在激活前将远程插件捆绑包和收据一起暂存 @TAFOYA-OAI\n- #69012 在声明名称之前，如果 fs/createUniqueDirectory 失败，则报告 @charliemarsh-oai\n- #69017 对每个步骤捕获的配置进行历史记录注释的门控 @won-openai\n- #69018 让模型在代码模式下选择启用历史记录和备注工具 @won-openai\n- #69025 记录格式错误的 Cloud gRPC 状态，但不暴露原始值 @bc-openai\n- #69026 在重新连接时刷新已过期或被拒绝的执行器会合 URL @richardopenai\n- #69031 为缓存的远程插件添加两阶段协调 @TAFOYA-OAI\n- #69032 为托管历史记录和备注提供 harness_v1 支持 @jif-oai',
+          'h': 'f5a79f3c'
         },
         {
           'version': '0.179.0',
@@ -47,9 +48,19 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 10:41',
-      'entryCount': 291,
+      'lastOkAt': '2026-12-23 19:43',
+      'entryCount': 292,
       'entries': [
+        {
+          'version': '2.1.357',
+          'title': 'v2.1.357',
+          'date': '2026-12-23',
+          'dateRaw': '2026-12-23T03:05:04Z',
+          'tags': [],
+          'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.357',
+          'body': '## 有哪些变化\n\n- 错误修复和可靠性改进',
+          'h': '19668ef4'
+        },
         {
           'version': '2.1.356',
           'title': 'v2.1.356',
@@ -59,16 +70,6 @@ window.CHANGELOG = {
           'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.356',
           'body': '## 有哪些变化\n\n- 错误修复和可靠性改进',
           'h': '9677c074'
-        },
-        {
-          'version': '2.1.355',
-          'title': 'v2.1.355',
-          'date': '2026-12-22',
-          'dateRaw': '2026-12-22T05:55:45Z',
-          'tags': [],
-          'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.355',
-          'body': '## 有哪些变化\n\n- 错误修复和可靠性改进',
-          'h': '4b146b39'
         }
       ]
     },
@@ -80,7 +81,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 10:41',
+      'lastOkAt': '2026-12-23 19:43',
       'entryCount': 500,
       'entries': [
         {
@@ -124,9 +125,21 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 10:41',
-      'entryCount': 107,
+      'lastOkAt': '2026-12-23 19:43',
+      'entryCount': 108,
       'entries': [
+        {
+          'version': '2.11.0',
+          'title': '2.11.0（2026-12-23）',
+          'date': '2026-12-23',
+          'dateRaw': '2026-12-23',
+          'tags': [
+            '优化',
+            '修复'
+          ],
+          'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-11-0-2026-12-23',
+          'body': '优化\n- 优化子智能体模型配置规则和交互，可用 /secondary-model 命令配置\n- kimi -p 新增 --stdin 和 --file 参数，支持从标准输入或 UTF-8 文件读取提示词\n- /plugins install 支持从 Git 仓库地址或 GitHub、GitLab 仓库子目录安装插件\n- kimi acp 支持在回合运行期间接收并插入后续消息\n- 后台 Bash 任务取消默认 10 分钟超时\n- theme = auto 时终端界面跟随终端深浅色切换自动更换主题\n- /goal resume 支持在回合或前台 ! 命令运行期间执行，待其结束后继续目标\n- config.toml 支持通过 [model_overrides] stream = false 开启非流式模型请求\n- 减少长会话大量工具流式输出时的内存占用\n- 实验性：新增“工具审批复核”，在“必要时询问”和“完全自动”模式下由独立模型审核 Bash 和 MCP 工具调用\n- 实验性：在 /lab 开启 New fullscreen renderer（Beta），提供弹窗式模型与状态面板并改进鼠标交互与图片预览\n修复\n- 修复 MCP 工具分页加载不全，以及回复丢失或结果异常时工具被重复调用的问题\n- 修复工具调用中断后触发压缩的会话在重开或分叉时丢失最新指令的问题\n- 修复网关返回非 JSON 错误页时报错为空及请求过大未自动精简图片重发的问题\n- 修复 Windows 下回复刚结束退出 CLI 偶发崩溃与 Alt+V 粘贴图片像素错位的问题\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub'
+        },
         {
           'version': '2.10.2',
           'title': '2.10.2（2026-12-21）',
@@ -137,18 +150,6 @@ window.CHANGELOG = {
           ],
           'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-10-2-2026-12-21',
           'body': '修复\n- 修复接近上下文窗口上限时回复被截断或反复重试空回复的问题。\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
-        },
-        {
-          'version': '2.10.1',
-          'title': '2.10.1（2026-12-15）',
-          'date': '2026-12-15',
-          'dateRaw': '2026-12-15',
-          'tags': [
-            '优化',
-            '修复'
-          ],
-          'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-10-1-2026-12-15',
-          'body': '优化\n- 回复生成期间发送 /compact ，会在本轮结束后自动压缩上下文。\n- 新增或修改 MCP 服务器配置后自动生效。\n- @ 文件补全支持忽略大小写匹配，优先展示精确结果。\n- 读取与粘贴图片时保留原图清晰度。\n- 上下文压缩会完整保留首条用户消息。\n- 支持在 config.toml 中禁用指定技能。\n修复\n- 修复上下文压缩反复失败或意外触发的问题。\n- 修复后台命令输出过大被中断，或退出后后台进程异常崩溃的问题。\n- 修复部分 MCP 工具导致会话持续报错的问题。\n- 修复全屏模式下超宽行样式溢出到下一行的问题。\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
         }
       ]
     },
@@ -160,9 +161,21 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 10:41',
-      'entryCount': 53,
+      'lastOkAt': '2026-12-23 19:43',
+      'entryCount': 54,
       'entries': [
+        {
+          'version': '0.3.0-rc.5',
+          'title': 'v0.3.0-rc.5',
+          'date': '2026-12-23',
+          'dateRaw': '2026-12-23T08:32:45Z',
+          'tags': [
+            '体验优化',
+            'Improvements'
+          ],
+          'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5',
+          'body': '体验优化\n\n- 优化 pwsh 工具的参数兼容性，执行时支持省略 `description` 参数直接运行命令；同时优化前台命令超时转入后台时的状态显示 @mektpoy\n\nImprovements\n\n- Improve pwsh tool parameter compatibility so commands run directly when `description` is omitted, and improve status display for foreground commands that time out and move to the background by @mektpoy\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.3.0-rc.4...dsh-v0.3.0-rc.5'
+        },
         {
           'version': '0.3.0-rc.4',
           'title': 'v0.3.0-rc.4',
@@ -174,22 +187,6 @@ window.CHANGELOG = {
           ],
           'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4',
           'body': '体验优化\n\n- 优化 Bash 工具的参数兼容性，执行时支持省略 `description` 参数直接运行命令。 @koalazf99\n\nImprovements\n\n- Improve Bash tool parameter compatibility so commands run directly when `description` is omitted at execution time. by @koalazf99\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.3.0-rc.3...dsh-v0.3.0-rc.4'
-        },
-        {
-          'version': '0.3.0-rc.3',
-          'title': 'v0.3.0-rc.3',
-          'date': '2026-12-16',
-          'dateRaw': '2026-12-16T08:22:41Z',
-          'tags': [
-            '新增功能',
-            'New Features',
-            '体验优化',
-            '问题修复',
-            'Improvements',
-            'Bug Fixes'
-          ],
-          'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3',
-          'body': '新增功能\n\n- 默认启用自动电脑操作（CUA）插件，并优化智能体和用户引导提醒。 @Tuyixiang, @CreatixChu\n\n### 体验优化\n\n- 优化自动电脑操作（CUA）投屏预览，并在界面中显示虚拟指针，呈现智能体操作移动轨迹和点击位置 @CreatixChu, @yudshj\n\n### 问题修复\n\n- 修复聊天模式在启用插件时会额外带入非预期工具的问题 @LegGasai\n- 修复 macOS 上 CUA 窗口截图可能选中虚拟指针或流光提示面板的问题 @yudshj\n- 修复 Windows 上 CUA 在操作失败或取消时完整释放已按下按键和鼠标按钮的问题 @CreatixChu\n- 修复 Windows 上 CUA 将 UWP 临时窗口当作可操作窗口及缩放截图误报尺寸失败的问题 @huoyaoyuan\n\nNew Features\n\n- Enabled the Computer Use (CUA) plugin by default and improved guidance and reminders for agents and users by @Tuyixiang, @CreatixChu\n\n### Improvements\n\n- Improved the Computer Use (CUA) screen-cast preview with a virtual pointer that shows the agent\'s movement path and click locations by @CreatixChu, @yudshj\n\n### Bug Fixes\n\n- Fixed Chat mode bringing in unexpected extra tools when plugins are enabled by @LegGasai\n- Fixed macOS CUA window captures selecting the virtual pointer or glow hint panel by @yudshj\n- Fixed Windows CUA fully releasing pressed keys and mouse buttons after an operation fails or is cancelled by @CreatixChu\n- Fixed Windows CUA treating transient UWP windows as operable and falsely reporting scaled-capture size failures by @huoyaoyuan\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.3.0-rc.2...dsh-v0.3.0-rc.3'
         }
       ]
     },
@@ -201,7 +198,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 10:41',
+      'lastOkAt': '2026-12-23 19:43',
       'entryCount': 42,
       'entries': [
         {
@@ -245,7 +242,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 10:41',
+      'lastOkAt': '2026-12-23 19:43',
       'entryCount': 200,
       'entries': [
         {
@@ -325,7 +322,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 10:41',
+      'lastOkAt': '2026-12-23 19:43',
       'entryCount': 20,
       'entries': [
         {
@@ -362,9 +359,18 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-23 10:41',
-      'entryCount': 101,
+      'lastOkAt': '2026-12-23 19:43',
+      'entryCount': 102,
       'entries': [
+        {
+          'version': '5.14.0',
+          'title': '5.14.0 版本发布 🚀（2026-12-23）[灰度中]',
+          'date': '2026-12-23',
+          'dateRaw': '2026-12-23',
+          'tags': [],
+          'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中',
+          'body': '- 新增资料库思维导图与流程图支持，可直接新建、预览并编辑\n- 新增个人项目添加与管理专家能力，支持将已有专家迁移至个人项目\n- 新增付费专家等生态资产免费试用能力，购买前可先行体验\n- 新增连接器与插件的云端与移动端使用支持，完成授权配置后可在跨端任务中直接调用\n- 新增云服务资源点用量展示与额度提醒，并升级资源点权益体系\n- 新增安全中心数据安全管控策略，帮助企业与个人更安全地管理数据访问\n- 新增代码开发模式变更对比视图，提供变更摘要与多维度文件对比能力\n- 新增桌面陪伴形象与任务状态气泡，可在桌面直观感知任务执行进度\n- 新增多设备同时登录与远程设备管理能力，支持在手机端移除已绑定电脑并可选择同步退出登录\n- 新增历史项目一键迁移升级与新项目上手引导流程，帮助快速完成项目切换与协作配置\n- 新增单人项目记忆能力，并支持在对话流中直观展示记忆的引用与更新状态\n- 新增灵感社区模板类灵感与 Buddy 应用关联能力，可基于模板快速复用创作\n- 新增工作空间级智能终端常用命令支持\n- 新增画布元素编组管理功能，支持成组选中与整体操作\n- 新增从工作台携带提示词、技能或专家信息一键唤起客户端进入任务的能力\n- 新增免费模型额度消耗展示，便于随时掌握当前可用额度\n- 优化账号受限状态下的提示说明与申诉引导体验\n- 优化安装大量技能时的交互性能，消除会话页技能菜单打开延迟与搜索删除卡顿\n- 优化长文本粘贴体验，输入框粘贴大段内容时自动转为附件发送\n- 优化插件推荐卡片决策体验，确认倒计时延长至 40 秒以减少超时自动跳过\n- 优化专家、技能与插件的语义搜索排序，优先展示热门资产\n- 优化首页界面动效，提升整体视觉与交互流畅度\n- 优化灵感发现页展示效果，统一作品封面为 4:3 比例\n- 优化资料库产物上传限制，禁止选择非本人生成的网页文件进行上传\n- 优化资料库响应性能，缩短关联资料库文件搜索加载耗时，并大幅提升大体积网页页面编辑复制卡片的速度\n- 优化应用初始化流程，减少主窗口首次进入时的等待时间\n- 优化 PDF 文档解析能力，提升复杂排版与图片内容的识别准确度\n- 修复连接器与插件菜单异常：解决项目会话搜索连接器显示异常编号、开关偶现无法关闭或管理列表持续加载，以及授权插件后无法读取知识库的问题\n- 修复浏览器操作与电脑操作插件无法在会话内按需发现、安装和开启的问题\n- 修复任务与分组在置顶区或列表内手动拖拽排序后位置跳变的问题\n- 修复移动端置顶任务或分组后，桌面端置顶列表未同步显示的问题\n- 修复内置浏览器在页面未展示时截图返回空图并误报体积超限的问题\n- 修复 Windows 终端命令执行失败返回非零退出码时仍被误判为成功的问题\n- 修复音频转文字工具执行后长时间卡在执行中、无法返回结果的问题\n- 修复任务运行过程中用户插话后，插入的消息被折叠丢失的问题\n- 修复对话中输入的网址链接被误识别为斜杠命令导致显示拆断的问题\n- 修复查看专家团成员后点击产物列表时，预览区无法展示产物列表的问题\n- 修复特定高负载交互场景下界面长时间卡顿或白屏无响应的问题\n- 修复任务成果列表在加载更多过程中修改搜索词导致列表永久卡住的问题\n- 修复云端会话选中超大图片时未按预期压缩导致内存占用异常飙升的问题\n- 修复云端沙箱内 Markdown 编辑器不支持插入图片且输入内容即触发全局加载态的问题\n- 修复项目与消息列表异常：解决消息流未按最新消息排序、进入项目提示打开失败及创建项目频道偶现失败的问题\n- 修复云电脑任务完成后 Windows 端缺少完成态绿点提示的问题\n- 修复设置窗口隐藏后重新打开时，存储页面未重新统计缓存占用的问题\n- 修复编辑并重发历史消息后，提问内容闪烁并随回复跳动的问题\n- 修复 macOS 安全中心对自定义域名选择本次会话始终允许后，更换命令参数仍重复弹出审批卡片的问题\n- 修复本地任务创建失败后输入框异常崩溃的问题\n- 修复独立文件浏览器右侧 AI 面板顶部打开主页按钮点击热区过小的问题\n- 修复 Windows 端右侧变更详情查看文件对比时，内容整份显示为新增样式无法区分增删的问题\n- 修复专家团对话中侧边栏空白以及输入框团队头像显示错误的问题\n- 修复资料库网页发起 AI 编辑偶现未拉起新对话、项目资料库 Markdown 内流程图破图，以及分享文件名含百分号的本地网页时样式资源丢失的问题\n- 修复 PPT 全屏播放时画面先拉伸再闪烁的问题\n- 修复账号权益状态缓存异常导致付费资格误判的问题\n- 修复查看变更标签页缺少全部变更筛选与提交变更按钮的问题'
+        },
         {
           'version': '5.13.2',
           'title': '5.13.2 版本发布 🚀（2026-12-17）',
@@ -372,15 +378,6 @@ window.CHANGELOG = {
           'dateRaw': '2026-12-17',
           'tags': [],
           'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-2-版本发布-🚀-2026-12-17',
-          'body': '- 优化桌面端个人微信分享检测机制，改为展开分享菜单时按需检测，减少窗口切换与文件预览时的界面卡顿\n- 优化长会话历史消息恢复能力，默认可保留并回放的历史记录上限提升至 2000 条\n- 修复分享会话后点击「回 WorkBuddy 继续聊」未回到首页且输入框预填内容丢失的问题\n- 修复任务分组关联 Git 目录后创建分支失败的问题\n- 修复资料库页面使用「一键做同款」时因数据权限校验受阻导致无法正常复刻的问题\n- 修复资料库产物上传及分享时默认可见范围未遵循系统默认权限设置的问题\n- 修复长会话短暂停顿后继续对话时历史上下文被异常裁剪、导致积分消耗异常升高的问题\n- 修复专家团及子任务在会话间来回切换或查看成员详情时，已完成任务的积分消耗重复累计并异常上涨的问题\n- 修复本地会话使用资料库上传等内置工具时偶现提示「工具不存在」导致写入失败的问题\n- 修复已发布的存量网页应用因类型校验被限制而无法继续发布的问题，同时明确新建应用仅支持绑定单一类型\n- 修复多图预览与页面优化任务中 AI 反复看图、进度停滞并导致积分异常高消耗的问题'
-        },
-        {
-          'version': '5.13.2',
-          'title': '5.13.2 版本发布 🚀（2026-12-17）[灰度中]',
-          'date': '2026-12-17',
-          'dateRaw': '2026-12-17',
-          'tags': [],
-          'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-2-版本发布-🚀-2026-12-17-灰度中',
           'body': '- 优化桌面端个人微信分享检测机制，改为展开分享菜单时按需检测，减少窗口切换与文件预览时的界面卡顿\n- 优化长会话历史消息恢复能力，默认可保留并回放的历史记录上限提升至 2000 条\n- 修复分享会话后点击「回 WorkBuddy 继续聊」未回到首页且输入框预填内容丢失的问题\n- 修复任务分组关联 Git 目录后创建分支失败的问题\n- 修复资料库页面使用「一键做同款」时因数据权限校验受阻导致无法正常复刻的问题\n- 修复资料库产物上传及分享时默认可见范围未遵循系统默认权限设置的问题\n- 修复长会话短暂停顿后继续对话时历史上下文被异常裁剪、导致积分消耗异常升高的问题\n- 修复专家团及子任务在会话间来回切换或查看成员详情时，已完成任务的积分消耗重复累计并异常上涨的问题\n- 修复本地会话使用资料库上传等内置工具时偶现提示「工具不存在」导致写入失败的问题\n- 修复已发布的存量网页应用因类型校验被限制而无法继续发布的问题，同时明确新建应用仅支持绑定单一类型\n- 修复多图预览与页面优化任务中 AI 反复看图、进度停滞并导致积分异常高消耗的问题'
         }
       ]

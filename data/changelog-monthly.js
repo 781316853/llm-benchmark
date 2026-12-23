@@ -6,14 +6,14 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-23 10:41',
+  'refreshedAt': '2026-12-23 19:43',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3623,
-    'afterMerge': 3595,
+    'afterToolDedupe': 3639,
+    'afterMerge': 3611,
     'needsZh': 2403,
-    'translated': 2397,
-    'untranslated': 6
+    'translated': 2403,
+    'untranslated': 0
   },
   'zh': {
     '100a7310-42': '增加在外部应用中打开文件的按钮',
@@ -549,6 +549,7 @@ window.CHANGELOG_MONTHLY = {
     '406c2c66-96': 'MCP 工具现在默认使用工具搜索，ChatGPT 托管的 MCP 服务器可显式使用会话身份验证',
     '4078f530-94': 'github/git 插件市场来源新增 skipLfs 选项，可在克隆和更新时跳过 Git LFS 下载',
     '409bcd96-34': '新增可覆盖的 review 斜杠命令',
+    '40b1622c-91': '直接从本地 Codex 执行命令控制服务层、审批审核人、网页搜索和内存读取。（、、、、）',
     '40b70580-44': '增加重试逻辑以处理某些提供商问题',
     '40bfcdab-70': '新增可配置的宽限期，用于从可选 MCP 服务器发现工具',
     '40ce4b30-145': '[网页版 Claude Code] 修复了在自托管环境中显示为 API 或登录错误的某些崩溃和启动失败问题；卡片现在显示 Claude Code 已停止或无法启动',
@@ -1114,6 +1115,7 @@ window.CHANGELOG_MONTHLY = {
     '79ca695c-28': '新增 nixd 作为 Nix 语言的 LSP',
     '7a057e6c-49': '终端尺寸变化时底部栏不再收缩',
     '7a4a1e94-52': '升级 toast 通知系统，提供更好的用户反馈',
+    '7a946d04-121': '符合条件的工作区写入会话现在默认为自动审批审核，同时尊重明确的审核人选择和托管策略。（ ）',
     '7a97d4dc-81': '向Amazon Bedrock的Mantle端点的Claude应用程序网关添加了Mantle上游提供商',
     '7aa32558-136': '为 /model、/effort、/mcp、/advisor、/tui 和 /color 参数添加了选项卡补全功能；在这些菜单以及 /plugin 和 /config 菜单中，按 Enter 键将运行您键入的内容，除非您使用箭头键选择某一行',
     '7ab1a584-41': '为提示输入中的评论卡片增加激活状态',
@@ -1165,6 +1167,7 @@ window.CHANGELOG_MONTHLY = {
     '80745bc4-30': '为应用添加西班牙语翻译',
     '80ab100-161': '可从 /hooks 浏览和切换 hooks，可在压缩前后运行，并可添加 PreToolUse 上下文；Codex Apps 认证和符合条件的 MCP elicitations 现通过 TUI/Guardian 流程呈现',
     '80eeca40-59': '在远程控制会话中添加了“查看实时输出”以运行命令',
+    '80f3f6f0-126': '在分屏视图中的任一聊天中打开文件链接，本地文档和媒体将在其桌面应用中打开，源位置将保留在侧边栏中。（ 、 、 ）',
     '80fc5b07-129': '新增将前台子 Agent的工具调用和结果实时流式传输到 Remote Control 客户端（默认的后台子 Agent仍只显示状态）',
     '810b7c74-104': '新增实验性分页对话线程历史，支持高效恢复、搜索、名称持久化、子智能体支持和记忆',
     '81124cbc-70': '新增已发布产物的浏览器标签图标，由 Claude 选择以匹配各页面',
@@ -1881,6 +1884,7 @@ window.CHANGELOG_MONTHLY = {
     'c5d5490-107': '新增 hook args: string[] 字段（exec 形式），可绕过 shell 直接启动命令，因此路径占位符永远无需加引号',
     'c5ddc8e8-92': '新增 codex remote-control，作为启动无头、可远程控制 app-server 的更简入口',
     'c5e3109c-85': '新增 always 字段，包含用户选择 \'always\' 时未来请求将被批准的模式',
+    'c5e803d5-72': '在轮次进行期间，开始新会话、按名称或 ID 恢复线程，或打开设置。（ ）',
     'c600160-168': '通过 ID 和深度链接跳转到会话：在桌面版或 TUI 的命令面板中粘贴会话 ID，即可直接跳转到跨服务器的任何会话，或通过 opencode://session/ 深度链接直接打开会话',
     'c6440384-42': '新增 bun install 重试，提升可靠性',
     'c65c3853-26': '在语言区域匹配器中新增英语',
@@ -1981,6 +1985,7 @@ window.CHANGELOG_MONTHLY = {
     'd1017c9c-117': 'macOS：修复了当通过钥匙串或 NODE_EXTRA_CA_CERTS 信任企业 CA 时，沙盒命令中的 Git 证书检查失败的问题。',
     'd11ca823-155': '添加了sandbox.allowNestedUserNamespaces ，以便Linux上的沙盒命令可以创建用户命名空间（ Chromium、无根podman ） ；这使他们可以绕过沙盒的文件保护',
     'd124d228-52': '新增带 opencode 标识的 Cerebras 集成请求头',
+    'd155e6d0-101': '在 codex exec 和 codex review 中使用 --effort 设置推理工作量。本地运行还支持 --verbosity 和 --reasoning-summary。（、、）',
     'd1d3ba40-29': '添加 Codex 认证支持',
     'd1dd9ab0-141': '实时语音会话现在默认使用 v2 WebRTC 路径，支持可配置的传输、语音选择、原生 TUI 媒体支持，以及新流程的 app-server 覆盖',
     'd1ff8598-135': '[网页版 Claude Code] 修复了浏览器“后退”按钮在不询问的情况下丢弃“计划任务”对话框中未保存的更改的问题；对于 Claude Code 任务，现在会先询问用户',
@@ -2053,6 +2058,7 @@ window.CHANGELOG_MONTHLY = {
     'da5d0b54-163': '为 Amazon Bedrock、Google Cloud 的 Agent Platform、Microsoft Foundry 和 Claude 应用网关上的 Claude Opus 4.6 和 Sonnet 4.6 添加了自动模式；其中将启动无权限模式的交互式会话',
     'da6ae0b4-52': 'Tauri 服务器启动失败对话框中新增复制日志按钮',
     'da838d0d-109': '在自托管运行器中添加了--hold-idle-file和--max-hold-min ，以便在主机报告处理过程时保持空闲会话继续运行',
+    'daac36ec-87': 'Codex 可以跟踪长时间运行的 MCP 任务直至完成，并在 TUI 和 codex exec 中显示实时进度。（ 、 ）',
     'dacce534-171': '为颁发证书凭据而不是客户端密钥的身份提供程序添加了Claude应用程序网关与其身份提供程序之间的证书客户端身份验证（ private_key_jwt ）',
     'dad4876c-145': '为在 Anthropic 的企业管理控制台中管理的组织添加了 /status 行：他们选择的 AWS 配置文件，以及他们的登录方式与您自己的 ANTHROPIC_BASE_URL 的关系。',
     'dadd849c-20': '为应用添加设置页面',
@@ -2418,7 +2424,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 443,
+      'count': 459,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -5510,6 +5516,118 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
           'items': [
             {
+              'key': '1dbaeb44-34',
+              'text': '新增灵感社区模板类灵感与 Buddy 应用关联能力，可基于模板快速复用创作',
+              'date': '2026-12-23',
+              'version': '5.14.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中'
+            },
+            {
+              'key': '243c73b0-29',
+              'text': '新增桌面陪伴形象与任务状态气泡，可在桌面直观感知任务执行进度',
+              'date': '2026-12-23',
+              'version': '5.14.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中'
+            },
+            {
+              'key': '3bffe726-29',
+              'text': '新增个人项目添加与管理专家能力，支持将已有专家迁移至个人项目',
+              'date': '2026-12-23',
+              'version': '5.14.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中'
+            },
+            {
+              'key': '4d959648-30',
+              'text': '新增代码开发模式变更对比视图，提供变更摘要与多维度文件对比能力',
+              'date': '2026-12-23',
+              'version': '5.14.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中'
+            },
+            {
+              'key': '8c39c50-25',
+              'text': '新增付费专家等生态资产免费试用能力，购买前可先行体验',
+              'date': '2026-12-23',
+              'version': '5.14.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中'
+            },
+            {
+              'key': '8d8bd0a0-31',
+              'text': '新增安全中心数据安全管控策略，帮助企业与个人更安全地管理数据访问',
+              'date': '2026-12-23',
+              'version': '5.14.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中'
+            },
+            {
+              'key': '9913a064-25',
+              'text': '新增资料库思维导图与流程图支持，可直接新建、预览并编辑',
+              'date': '2026-12-23',
+              'version': '5.14.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中'
+            },
+            {
+              'key': 'a76ab44c-27',
+              'text': '新增云服务资源点用量展示与额度提醒，并升级资源点权益体系',
+              'date': '2026-12-23',
+              'version': '5.14.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中'
+            },
+            {
+              'key': 'a9fd8874-41',
+              'text': '新增多设备同时登录与远程设备管理能力，支持在手机端移除已绑定电脑并可选择同步退出登录',
+              'date': '2026-12-23',
+              'version': '5.14.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中'
+            },
+            {
+              'key': 'b3f9204a-37',
+              'text': '新增历史项目一键迁移升级与新项目上手引导流程，帮助快速完成项目切换与协作配置',
+              'date': '2026-12-23',
+              'version': '5.14.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中'
+            },
+            {
+              'key': 'c055ec18-32',
+              'text': '新增单人项目记忆能力，并支持在对话流中直观展示记忆的引用与更新状态',
+              'date': '2026-12-23',
+              'version': '5.14.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中'
+            },
+            {
+              'key': 'c8c6e618-37',
+              'text': '新增连接器与插件的云端与移动端使用支持，完成授权配置后可在跨端任务中直接调用',
+              'date': '2026-12-23',
+              'version': '5.14.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中'
+            },
+            {
+              'key': 'da5cd4ea-24',
+              'text': '新增免费模型额度消耗展示，便于随时掌握当前可用额度',
+              'date': '2026-12-23',
+              'version': '5.14.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中'
+            },
+            {
+              'key': 'de38cc88-32',
+              'text': '新增从工作台携带提示词、技能或专家信息一键唤起客户端进入任务的能力',
+              'date': '2026-12-23',
+              'version': '5.14.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中'
+            },
+            {
+              'key': 'e352f408-23',
+              'text': '新增画布元素编组管理功能，支持成组选中与整体操作',
+              'date': '2026-12-23',
+              'version': '5.14.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中'
+            },
+            {
+              'key': 'ea85a378-17',
+              'text': '新增工作空间级智能终端常用命令支持',
+              'date': '2026-12-23',
+              'version': '5.14.0',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中'
+            },
+            {
               'key': '16cda084-23',
               'text': '新增自定义智能体多模型配置，发布后可自行切换模型',
               'date': '2026-12-09',
@@ -5601,7 +5719,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-0-版本发布-🚀-2026-12-09-灰度中'
             }
           ],
-          'count': 13
+          'count': 29
         }
       ]
     },

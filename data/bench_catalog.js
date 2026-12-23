@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-23',
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-23 10:41',
+  'refreshedAt': '2026-12-23 19:43',
   'total': 352,
   'benchmarks': [
     {
@@ -360,8 +360,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 78,
-      'lastResult': '2026-12-21',
+      'configs': 79,
+      'lastResult': '2026-12-22',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent',
       'inIndex': true,
       'weight': 0.5
@@ -2091,8 +2091,8 @@ window.BENCH_CATALOG = {
       'name': 'DrugDiscoveryBench',
       'publisher': 'Scale AI SEAL',
       'status': 'Active',
-      'configs': 43,
-      'lastResult': '2026-12-03',
+      'configs': 44,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/scale_drugdiscovery',
       'aliases': [
         'drug discovery',
@@ -2271,8 +2271,8 @@ window.BENCH_CATALOG = {
       'name': 'HLE-Diamond (Scale)',
       'publisher': 'Scale AI SEAL',
       'status': 'Active',
-      'configs': 36,
-      'lastResult': '2026-11-30',
+      'configs': 37,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/scale_hle_diamond'
     },
     {
@@ -2295,8 +2295,8 @@ window.BENCH_CATALOG = {
       'name': 'Humanity\'s Sixth Sense',
       'publisher': 'Scale AI SEAL',
       'status': 'Active',
-      'configs': 38,
-      'lastResult': '2026-11-19',
+      'configs': 39,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/scale_hss'
     },
     {
@@ -2313,8 +2313,8 @@ window.BENCH_CATALOG = {
       'name': 'AI4Sci-Bench',
       'publisher': 'Scale AI SEAL',
       'status': 'Active',
-      'configs': 7,
-      'lastResult': '2026-12-06',
+      'configs': 8,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/scale_ai4sci'
     },
     {
@@ -2438,8 +2438,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Task Completion',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 82,
-      'lastResult': '2026-12-21',
+      'configs': 83,
+      'lastResult': '2026-12-22',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_task'
     },
     {
@@ -3149,7 +3149,7 @@ window.BENCH_CATALOG = {
       'name': 'MLCR',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 222,
+      'configs': 223,
       'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/aa_mlcr'
     },
@@ -3335,7 +3335,7 @@ window.BENCH_CATALOG = {
       'name': 'Design Arena Agentic',
       'publisher': 'Design Arena',
       'status': 'Active',
-      'configs': 110,
+      'configs': 84,
       'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/designarena_agentic',
       'aliases': [
@@ -3529,7 +3529,7 @@ window.BENCH_CATALOG = {
       'name': 'KernelBench CUDA',
       'publisher': 'KernelBench',
       'status': 'Near-saturated',
-      'configs': 34,
+      'configs': 35,
       'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/kernelbench_cuda',
       'aliases': [
@@ -4135,8 +4135,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Index',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 78,
-      'lastResult': '2026-12-21',
+      'configs': 79,
+      'lastResult': '2026-12-22',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_index',
       'aliases': [
         'arena',
@@ -4148,8 +4148,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Praise vs Complaint',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 82,
-      'lastResult': '2026-12-21',
+      'configs': 83,
+      'lastResult': '2026-12-22',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_praise'
     },
     {
@@ -4157,8 +4157,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Steerability',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 82,
-      'lastResult': '2026-12-21',
+      'configs': 83,
+      'lastResult': '2026-12-22',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_steerability'
     },
     {

@@ -4,10 +4,10 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-23',
   'stats': {
-    'total': 387,
-    'knownVendor': 358,
+    'total': 389,
+    'knownVendor': 360,
     'otherVendor': 29,
-    'skippedManual': 2788,
+    'skippedManual': 2769,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -2545,6 +2545,24 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'NVARC'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'NVIDIA Nemotron-Labs-Dory1.0-4B',
+      'vendor': 'NVIDIA',
+      'color': '#9FD12C',
+      'aliases': [
+        'NVIDIA Nemotron-Labs-Dory1.0-4B'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'NVIDIA Nemotron-Labs-Dory2.0-4B',
+      'vendor': 'NVIDIA',
+      'color': '#9FD12C',
+      'aliases': [
+        'NVIDIA Nemotron-Labs-Dory2.0-4B'
       ],
       'auto': true
     },
