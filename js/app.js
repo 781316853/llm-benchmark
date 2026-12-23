@@ -147,7 +147,7 @@
   // 旧数据缺字段时返回 undefined,调用方须兜底不显示
   function maxRefreshedAt() {
     return [D.src.deepswe, D.src.llm, D.src.tbench, D.src.tbscience, D.src.osworld,
-      D.src.lastexam, D.src.arcagi3, D.src.benchcad, D.src.hleDiamond, D.src.gpqa, D.src.nl2repo, D.src.programbench,
+      D.src.lastexam, D.src.arcagi3, D.src.benchcad, D.src.benchcad21, D.src.hleDiamond, D.src.gpqa, D.src.nl2repo, D.src.programbench,
       D.src.cursorbench, D.src.frontiercode, D.src.frontierswe, D.src.arena_agent, D.src.arenaofbias, D.src.octathlon, D.src.aa_coding_agents]
       .map(function (s) { return s && s.refreshedAt; })
       .filter(Boolean).sort().pop();
@@ -1956,7 +1956,7 @@
 
   // ===== 7) 权威基准测试(权威基准) =====
   // Terminal-Bench(4.0/3.0/2.1)合并为一个基准组计入总览/综合分/命中数;
-  // 其余源(TB-Science/OSWorld/ALE/AutomationBench/ARC-AGI-3/BenchCAD/APEX-1)仅本页展示;
+  // 其余源(TB-Science/OSWorld/ALE/AutomationBench/ARC-AGI-3/BenchCAD 1.0/BenchCAD 2.1/APEX-1)仅本页展示;
   // NL2Repo-Bench 自 2026-09-19 起由「计入综合分」改为仅本页展示
   // ----- 大纲预览相关状态 -----
   var authSecSeq = 0;        // 章节锚点序号:每次重渲染自 0 起,保证 id 稳定可复用
@@ -1975,7 +1975,7 @@
     { key: "terminal", title: "终端与计算机操作", desc: "终端命令行、科研终端工作流与桌面 GUI 长时程操作。",
       match: ["Terminal-Bench", "OSWorld 2.0"] },
     { key: "workflow", title: "工作流与专业产出", desc: "真实职业任务、跨应用业务流程、专业交付与参数化 CAD 生成。",
-      match: ["Agents' Last Exam", "AutomationBench", "APEX-1", "BenchCAD"] },
+      match: ["Agents' Last Exam", "AutomationBench", "APEX-1", "BenchCAD 1.0", "BenchCAD 2.1"] },
     // 2026-12-04:Vals 系 5 张金融/商业榜独立成组(章节见 11d)
     { key: "finance", title: "金融与商业",
       desc: "金融分析师任务、财务建模、企业税务与企业经营模拟等专业交付型 Agent 评测。",
@@ -1988,7 +1988,7 @@
     { key: "design", title: "设计与创作",
       desc: "以设计作品为交付物、靠真实用户盲投评分的能力评测。",
       match: ["DesignArena"] },
-    // 2026-12-07:3D 建模与 CAD 独立成组。与 BenchCAD(仍在「工作流与专业产出」组)不同:
+    // 2026-12-07:3D 建模与 CAD 独立成组。与 BenchCAD 1.0/2.1(仍在「工作流与专业产出」组)不同:
     // 它测的是「把 3D 对象/CAD 零件当产出物」的能力,与工作流自动化的评估对象不同。
     // 注:同轮调研的 3DCodeBench 与 P3D-Bench 因模型过旧未收录(详见 config.js 说明)。
     { key: "3dcad", title: "3D 建模与 CAD",
@@ -2699,13 +2699,48 @@
     var v2cRows = bcData.vision2code.rows.slice().sort(function (a, b) { return b.total - a.total; });
     var vqaRows = bcData.visionqa.rows.slice().sort(function (a, b) { return b.total - a.total; });
     var cqaRows = bcData.codeqa.rows.slice().sort(function (a, b) { return b.total - a.total; });
-    html += authSectionHtml("BenchCAD", "程序化 CAD 生成 · 仅展示", bc.boardUrl || bc.url,
+    html += authSectionHtml("BenchCAD 1.0", "程序化 CAD 生成 · 仅展示", bc.boardUrl || bc.url,
       '<div class="table-wrap"><h4 class="auth-sub">Vision2Code(图像→CadQuery 代码,主指标 total = 64³ 体素 IoU×exec%)</h4>' +
       '<table id="authBCV2CTable" class="data-table"></table></div>' +
       '<div class="table-wrap"><h4 class="auth-sub">Vision QA(渲染图数值几何推理)</h4><table id="authBCVQATable" class="data-table"></table></div>' +
       '<div class="table-wrap"><h4 class="auth-sub">Code QA(CadQuery 源码数值几何推理)</h4><table id="authBCCQATable" class="data-table"></table></div>',
       '来源:' + esc(bc.url || "") + '(榜单:' + esc(bc.boardUrl || "") + ') · 抓取于 ' + esc(bc.updated || "") +
       ' · 17,900 个执行验证的 CadQuery 程序 / 106 类工业零件 / 47 项工程标准(ISO/DIN/EN/ASME/IEC);total 为 0-1 综合分,越高越好。本榜仅展示,不计入综合分。');
+    // 7b) BenchCAD 2.1(2026-12-23 接入):Core 100 题 / 6 个 CAD·PCB 任务,官方榜两表:
+    //     data-lb21=harness 标准 2.1 harness、data-lb21=own 自定义 harness(Claude Code / Codex 等)
+    var bc21 = S.benchcad21 || {};
+    var bc21Data = D.benchcad21();
+    function bc21Score(m) { return (m.scoreApprox ? "≈" : "") + (m.score != null ? Number(m.score).toFixed(3) : "—"); }
+    function bc21Ci(m) { return m.ci != null ? Number(m.ci).toFixed(3) : "—"; }
+    function bc21Cost(m) {
+      if (m.costUsd == null) return "—";
+      return (m.costApprox ? "≈$" : "$") + m.costUsd + (m.costApprox ? " (est.)" : "");
+    }
+    function bc21Table(id, rows, withHarness) {
+      var body = rows.map(function (m) {
+        var vendor = (m.canon.vendor === "其他" && m.org) ? m.org : m.canon.vendor;
+        return '<tr><td class="rank">' + esc(m.rank) + '</td><td>' + vdot(vendor) + esc(m.model) + '</td>' +
+          '<td>' + (m.org ? vname(m.canon.vendor, m.org) : "—") + '</td>' +
+          (withHarness ? '<td>' + esc(m.harness || "—") + '</td>' : "") +
+          '<td class="num">' + esc(m.effort || "—") + '</td>' +
+          '<td class="num">' + bc21Score(m) + '</td><td class="num">' + bc21Ci(m) + '</td>' +
+          '<td class="num">' + esc(bc21Cost(m)) + '</td></tr>';
+      });
+      var headers = ["#", "模型", "厂商"].concat(withHarness ? ["Harness"] : []);
+      headers = headers.concat(["推理档位", "Score(0-1)", "±95%", "成本/题"]);
+      var hcls = ["", "", ""].concat(withHarness ? [""] : []);
+      hcls = hcls.concat(["num", "num", "num", "num"]);
+      authDeferTable(id, headers, body, hcls);
+    }
+    html += authSectionHtml("BenchCAD 2.1", "程序化 CAD Core · 仅展示", bc21.boardUrl || bc21.url,
+      '<div class="table-wrap"><h4 class="auth-sub">标准 2.1 harness（60 轮 / 每题 50 万输出 token / 推理跨轮保留；5 次通过均值，±95%）</h4>' +
+      '<table id="authBC21StdTable" class="data-table"></table></div>' +
+      '<div class="table-wrap"><h4 class="auth-sub">自定义 harness（Claude Code / Codex 等；不同 harness 分数不可横比，与标准榜分列）</h4>' +
+      '<table id="authBC21OwnTable" class="data-table"></table></div>',
+      '来源:' + esc(bc21.url || "") + '(官方榜;发布说明:' + esc(bc21.blogUrl || "") + ') · 2.1 发布 ' + esc(bc21.releaseDate || "") + ' · 抓取于 ' + esc(bc21.updated || "") +
+      ' · Core 100 道 held-out 题 / 6 个 CAD·PCB 任务,score 0-1 越高越好;2.1 与 2.0/1.0 分数不可比。' +
+      '标准榜费用为 API 标价;标 ≈ 的分数/成本为官方自系统卡图表读取的估计值,±95% 仅在官方给出时显示。' +
+      '自定义榜中 OpenAI internal model (unreleased) 未公开,由 Codex 运行且使用 2.0 scorer;Claude 行由 Claude Code 运行,OpenAI GPT 行由 Codex 运行;跨 harness 不可横比。本榜仅展示,不计入综合分。');
     // 8) APEX-1(AI Productivity Index,Mercor)
     var ap = S.apex || {};
     var apMs = D.apex();
@@ -3112,6 +3147,9 @@
     bcTable("authBCV2CTable", v2cRows, ["exec", "IoU-score", "total"], ["num", "num", "num"]);
     bcTable("authBCVQATable", vqaRows, ["l1", "l2", "l3", "l4", "total"], ["num", "num", "num", "num", "num"]);
     bcTable("authBCCQATable", cqaRows, ["l1", "l2", "l3", "l4", "total"], ["num", "num", "num", "num", "num"]);
+    // BenchCAD 2.1 两张表(DOM 插入后再注册懒填表,见 authDeferTable 注释)
+    bc21Table("authBC21StdTable", bc21Data.harness.rows || [], false);
+    bc21Table("authBC21OwnTable", bc21Data.own.rows || [], true);
     authDeferTable("authApexTable", ["#", "模型", "厂商", "Mean Score", "Pass@1", "强度", "样本数"], apRows, ["", "", "", "num bv bv-apex", "num", "num", "num"]);
     authDeferTable("authHleTable", ["#", "模型", "厂商", "HLE-Diamond", "榜内标准分", "上下文"], hlRows, ["", "", "", "num bv bv-hle", "num", "num"]);
     authDeferTable("authGpqaTable", ["#", "模型", "厂商", "GPQA Diamond", "榜内标准分", "上下文"], gqRows, ["", "", "", "num bv bv-gpqa", "num", "num"]);
@@ -3182,7 +3220,7 @@
     var authRefAt = maxRefreshedAt();
     document.getElementById("authDesc").innerHTML = paraHtml(
       "以下权威基准数据按渠道优先级合并:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像,低层级仅补缺不覆盖;AI Release Tracker 聚合页(T3)亦按此只补各基准缺失模型。其中 DeepSWE、Terminal-Bench(4.0/3.0/2.1,单章节内可切换版本查看,默认 4.0)、HLE-Diamond、GPQA Diamond 与 ModelDial 雷达计入总览综合分与命中数" +
-      "(TB 优先以最高版本为代表,其中 2.1 为厂商发布/归一化自报分口径;HLE-Diamond 为 1000 题子集、GPQA Diamond 为研究生级科学问答但自 2026-12-02 起不计入综合分、仅本页展示;ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt / CAD Arena 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD)为展示型参考数据;NL2Repo-Bench 自 2026-09-19 起由计入改为仅展示。" +
+      "(TB 优先以最高版本为代表,其中 2.1 为厂商发布/归一化自报分口径;HLE-Diamond 为 1000 题子集、GPQA Diamond 为研究生级科学问答但自 2026-12-02 起不计入综合分、仅本页展示;ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt / CAD Arena 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD 1.0/BenchCAD 2.1)为展示型参考数据;NL2Repo-Bench 自 2026-09-19 起由计入改为仅展示。" +
       "各基准由本站自动抓取合并(计划每 2 小时一次,GitHub 定时任务在高峰期可能延迟),当前快照刷新于 " +
       (authRefAt || "—") + "(北京时间)" +
       (function () { var h = refreshedAgeHours(); return h != null ? ",距今 " + ageLabel(h) : ""; })() +
@@ -4465,6 +4503,7 @@
     lastexamV10: { src: "data/lastexam_v10.js?v=20261223a", global: "LASTEXAM_V10" },
     arcagi3: { src: "data/arcagi3.js?v=20261223a", global: "ARCAGI3" },
     benchcad: { src: "data/benchcad.js?v=20261223a", global: "BENCHCAD" },
+    benchcad21: { src: "data/benchcad21.js?v=20261223a", global: "BENCHCAD21" },
     apex: { src: "data/apex.js?v=20261223a", global: "APEX" },
     nl2repo: { src: "data/nl2repo.js?v=20261223a", global: "NL2REPO" },
     programbench: { src: "data/programbench.js?v=20261223a", global: "PROGRAMBENCH" },
@@ -4492,7 +4531,7 @@
   };
   // 各标签页渲染前必须就绪的数据
   var TAB_DATA = {
-    authority: ["tbscience", "osworld", "lastexam", "lastexamV10", "automationbench", "arcagi3", "benchcad", "apex", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontiercodeV11", "frontierswe", "vals_codemigration", "vals_vibe_code", "vals_index", "vals_finance_agent", "vals_finance_index", "vals_emb", "vals_tax_agent", "posttrainbench", "frontiercs", "designarena", "frontierrsi", "aa_coding_agents", "arc_agi_2", "frontiermath_v2", "critpt", "bench_catalog", "cad_arena"],
+    authority: ["tbscience", "osworld", "lastexam", "lastexamV10", "automationbench", "arcagi3", "benchcad", "benchcad21", "apex", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontiercodeV11", "frontierswe", "vals_codemigration", "vals_vibe_code", "vals_index", "vals_finance_agent", "vals_finance_index", "vals_emb", "vals_tax_agent", "posttrainbench", "frontiercs", "designarena", "frontierrsi", "aa_coding_agents", "arc_agi_2", "frontiermath_v2", "critpt", "bench_catalog", "cad_arena"],
     plans: ["codingplan", "modeldialSubs"]
   };
 

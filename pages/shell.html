@@ -76,12 +76,12 @@
        不进首屏脚本清单:该文件保存各源全量历史(实测约 3.4MB),而标签页是低频入口,
        故由 js/app.js 的 renderChangelog() 在首次进入本页时按需注入(缓存戳见 CL_DATA_SRC)。 -->
   <!-- 业务脚本 -->
-  <script defer src="js/data.js?v=20261212i"></script>
+  <script defer src="js/data.js?v=20261223b"></script>
   <script defer src="js/charts.js?v=20261212b"></script>
   <script defer src="js/compare.js?v=20261212i"></script>
-  <script defer src="js/app.js?v=20261223a"></script>
+  <script defer src="js/app.js?v=20261223b"></script>
   <!-- 引用/导出:页面级「引用此榜单」+ 每表 CSV,表格重建后自动补按钮 -->
-  <script defer src="js/export.js?v=20261212h"></script>
+  <script defer src="js/export.js?v=20261223b"></script>
   <!-- llm2014 宽表:顶部横向滑动条 + 固定 #/模型列 -->
   <script defer src="js/table-xscroll.js?v=20261127a"></script>
   <!-- 分享榜单:总览页引用条「分享榜单」按钮 + canvas 分享图(榜单图 / 单模型成绩卡) -->
@@ -109,6 +109,7 @@
           <a href="https://agents-last-exam.org/" target="_blank" rel="noopener">Agents' Last Exam</a>
           <a href="https://osworld-v2.xlang.ai/" target="_blank" rel="noopener">OSWorld 2.0</a>
           <a href="https://benchcad.com/" target="_blank" rel="noopener">BenchCAD</a>
+          <a href="https://benchcad.com/leaderboard" target="_blank" rel="noopener">BenchCAD 2.1</a>
           <a href="https://www.mercor.com/apex/apex-v1-leaderboard/" target="_blank" rel="noopener">APEX-1</a>
           <a href="https://lastexam.ai/" target="_blank" rel="noopener">Humanity's Last Exam</a>
           <a href="https://github.com/multimodal-art-projection/NL2RepoBench" target="_blank" rel="noopener">NL2Repo-Bench</a>

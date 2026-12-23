@@ -250,6 +250,18 @@ module.exports = {
       boardUrl: "https://benchcad.com/",
       host: "raw.githubusercontent.com", src: "official"
     },
+    benchcad21: {
+      // BenchCAD 2.1 Core(2026-11-05 发布的 2.1 协议):100 道 held-out 题 / 6 个 CAD·PCB 任务,
+      // 分数 0-1;官方榜单页内嵌两张表:标准 2.1 harness(60 轮 / 50 万输出 token / 推理跨轮保留)
+      // 与自定义 harness(Claude Code / Codex 等,跨 harness 不可比)。
+      // ⚠ 官方明确 2.1 与 2.0/1.0 分数不可比,故独立源/独立章节,不改写旧 BenchCAD(1.0)数据。
+      // 渠道:benchcad.com 官方榜 = T1;GitHub 仅有参考结果与发布说明,不含完整 2.1 榜单。
+      url: "https://benchcad.com/leaderboard",
+      boardUrl: "https://benchcad.com/leaderboard",
+      blogUrl: "https://benchcad.com/blog/benchcad-2-1",
+      repoUrl: "https://github.com/BenchCAD-org/benchcad-2-main",
+      host: "benchcad.com", src: "official"
+    },
     apex: {
       // APEX-1(AI Productivity Index,Mercor):官方榜为 Next.js 页面,
       // 榜单数据在 __NEXT_DATA__.props.pageProps.leaderboardData(见 scripts/sources/apex.js)。
@@ -706,7 +718,7 @@ module.exports = {
       //   2026-12-07 新增 CAD Arena 同样排除:cad_arena 为 0-1 的几何+可编辑性综合分,
       //     量纲与百分制通过率不同,且属「3D/CAD 专项能力的另一类评测」,
       //     与编码类主基准混算会产生假告警(与 benchcad 排除理由同类)。
-      excludedSources: ["arena_webdev", "arenaofbias", "arena_agent", "tbench", "tbench_v3", "tbench_v21", "tbscience", "osworld", "lastexam", "arcagi3", "benchcad", "apex", "hle", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontierswe", "modeldial", "automationbench", "octathlon", "aa_coding_agents", "vals_vibe_code", "vals_codemigration", "arc_agi_2", "frontiermath_v2", "critpt", "cad_arena"]
+      excludedSources: ["arena_webdev", "arenaofbias", "arena_agent", "tbench", "tbench_v3", "tbench_v21", "tbscience", "osworld", "lastexam", "arcagi3", "benchcad", "benchcad21", "apex", "hle", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontierswe", "modeldial", "automationbench", "octathlon", "aa_coding_agents", "vals_vibe_code", "vals_codemigration", "arc_agi_2", "frontiermath_v2", "critpt", "cad_arena"]
     },
     completeness: {
       // 每条记录必填字段

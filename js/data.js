@@ -801,6 +801,20 @@
     });
     return out;
   }
+  // BenchCAD 2.1 Core:两张独立榜(标准 2.1 harness / 自定义 harness),score 0-1,原样展示;
+  // 仅「权威基准测试」页展示,不进 unified / 综合分 / 命中数。
+  function benchcad21() {
+    var src = window.BENCHCAD21 || { boards: {} };
+    var out = {};
+    ["harness", "own"].forEach(function (k) {
+      var b = (src.boards || {})[k] || {};
+      out[k] = {
+        label: b.label || k,
+        rows: (b.rows || []).map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); })
+      };
+    });
+    return out;
+  }
 
   // ===== 新引入权威基准:APEX-1 / NL2Repo-Bench / ProgramBench 仅展示;
   // HLE 自 2026-11-15 起计入综合分与命中数(总览矩阵「榜单基准」组),hle() 同时供权威页全表使用 =====
@@ -1434,7 +1448,7 @@
   var SRC_GLOBALS = {
     deepswe: "DEEPSWE", llm: "LLM2014", webdev: "ARENA_WEBDEV", arena_agent: "ARENA_AGENT", arenaofbias: "ARENAOFBIAS",
     tbench: "TBENCH", tbenchV3: "TBENCH_V3", tbenchV21: "TBENCH_V21", tbscience: "TBSCIENCE",
-    osworld: "OSWORLD", lastexam: "LASTEXAM", lastexamV10: "LASTEXAM_V10", arcagi3: "ARCAGI3", benchcad: "BENCHCAD",
+    osworld: "OSWORLD", lastexam: "LASTEXAM", lastexamV10: "LASTEXAM_V10", arcagi3: "ARCAGI3", benchcad: "BENCHCAD", benchcad21: "BENCHCAD21",
     apex: "APEX", hle: "HLE", hleDiamond: "HLE_DIAMOND", gpqa: "GPQA_DIAMOND",
     arcAgi2: "ARC_AGI_2", frontierMath: "FRONTIERMATH_V2", critpt: "CRITPT",
     nl2repo: "NL2REPO", programbench: "PROGRAMBENCH",
@@ -1488,6 +1502,7 @@
     lastExam: lastExam,
     arcagi3: arcagi3,
     benchcad: benchcad,
+    benchcad21: benchcad21,
     apex: apex,
     hleDiamond: hleDiamond,
     gpqaDiamond: gpqaDiamond,

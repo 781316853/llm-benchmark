@@ -17,7 +17,7 @@
     octathlon: { title: "AI 十项全能·定时挑战赛", src: ["OCTATHLON"] },
     authority: {
       title: "权威基准测试",
-      src: ["DEEPSWE", "TBENCH", "TBSCIENCE", "OSWORLD", "LASTEXAM", "ARCAGI3", "BENCHCAD", "APEX", "HLE_DIAMOND", "GPQA_DIAMOND",
+      src: ["DEEPSWE", "TBENCH", "TBSCIENCE", "OSWORLD", "LASTEXAM", "ARCAGI3", "BENCHCAD", "BENCHCAD21", "APEX", "HLE_DIAMOND", "GPQA_DIAMOND",
         "NL2REPO", "PROGRAMBENCH", "VALSCODEMIGRATION", "CURSORBENCH", "FRONTIERCODE", "FRONTIERSWE", "AACODING", "AUTOMATIONBENCH",
         "CADARENA"]
     },

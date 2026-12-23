@@ -296,6 +296,10 @@
       function (m, url, board, at, progs, parts, stds, names) {
         return "Source: " + url + " (board: " + board + ") · fetched " + at + " · " + progs + " execution-verified CadQuery programs / " + parts + " industrial part types / " + stds + " engineering standards (" + names + "); total is a 0–1 composite, higher is better. Shown for reference only, not counted in the composite.";
       }],
+    ["^来源:(https?://\\S+?)\\(官方榜;发布说明:(https?://\\S+?)\\) · 2\\.1 发布 ([\\d\\-]+) · 抓取于 ([\\d\\-]+) · Core 100 道 held-out 题 / 6 个 CAD·PCB 任务,score 0-1 越高越好;2\\.1 与 2\\.0/1\\.0 分数不可比。标准榜费用为 API 标价;标 ≈ 的分数/成本为官方自系统卡图表读取的估计值,±95% 仅在官方给出时显示。自定义榜中 OpenAI internal model \\(unreleased\\) 未公开,由 Codex 运行且使用 2\\.0 scorer;Claude 行由 Claude Code 运行,OpenAI GPT 行由 Codex 运行;跨 harness 不可横比。本榜仅展示,不计入综合分。$",
+      function (m, url, blog, rel, at) {
+        return "Source: " + url + " (official board; release notes: " + blog + ") · v2.1 released " + rel + " · fetched " + at + " · Core: 100 held-out cases across 6 CAD/PCB tasks; score 0–1, higher is better; v2.1 scores are not comparable with 2.0/1.0. Standard-board cost is API list price; scores/costs marked ≈ are estimates read off the vendors' system-card charts, and ±95% is shown only where the official board provides it. On the customized board, OpenAI internal model (unreleased) is unpublished, run in Codex with the 2.0 scorer; Claude rows run in Claude Code and OpenAI GPT rows run in Codex; scores across harnesses are not comparable. Shown for reference only, not counted in the composite.";
+      }],
     ["^来源:(https?://\\S+?)\\(官方:(https?://\\S+?)\\) · 更新 ([\\d\\-]+) · APEX-1\\(AI Productivity Index,Mercor\\):.*本榜仅展示,不计入综合分与命中数。$",
       function (m, url, official, upd) {
         return "Source: " + url + " (official: " + official + ") · updated " + upd + " · APEX-1 (AI Productivity Index, Mercor): four kinds of real professional work — investment banking / consulting / law / general practice — on a hidden held-out set of 400 tasks (100 each), 8 attempts per model per task, graded by expert rubrics plus an LM judge; Mean Score is the average share of passing criteria across tasks (the primary ordering metric) and Pass@1 is the share of tasks scoring full marks in a single attempt; higher is better. Shown for reference only, not counted in the composite or coverage.";
@@ -829,8 +833,8 @@
         "DeepSWE, Terminal-Bench (4.0/3.0/2.1, switchable within the section, 4.0 by default), HLE and ModelDial Radar count toward the overview composite and coverage (Terminal-Bench is represented by its highest version, and 2.1 uses vendor-published / normalised self-reported scores;",
       "HLE 统一无工具闭卷口径;":
         "HLE uses a unified closed-book, no-tools protocol;",
-      "ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt / CAD Arena 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD)为展示型参考数据;":
-        "see ModelDial's own tab); the rest (APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt / CAD Arena plus TB-Science / OSWorld / ALE / ARC-AGI-3 / BenchCAD) are reference data for display;",
+      "ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt / CAD Arena 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD 1.0/BenchCAD 2.1)为展示型参考数据;":
+        "see ModelDial's own tab); the rest (APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt / CAD Arena plus TB-Science / OSWorld / ALE / ARC-AGI-3 / BenchCAD 1.0 / BenchCAD 2.1) are reference data for display;",
       "NL2Repo-Bench 自 2026-09-19 起由计入改为仅展示。":
         "NL2Repo-Bench moved from counted to display-only on 2026-09-19.",
       "某基准源站未发布新数据时,数字保持不变。":
@@ -890,6 +894,8 @@
       "研究生级科学问答": "Graduate-level science Q&A",
       "超长周期软件工程": "Ultra-long-horizon software engineering",
       "程序化 CAD 生成 · 仅展示": "Procedural CAD generation · display only",
+      "程序化 CAD Core": "Procedural CAD Core",
+      "程序化 CAD Core · 仅展示": "Procedural CAD Core · display only",
       "金融·编码·法律·税务 GDP 加权 · 仅展示": "Finance · coding · legal · tax, GDP-weighted · display only",
       "金融分析师任务 · 仅展示": "Finance analyst tasks · display only",
       "金融各子行业 GDP 加权 · 仅展示": "Finance sub-sectors, GDP-weighted · display only",
@@ -919,6 +925,11 @@
         "Vision2Code (image → CadQuery code; primary metric total = 64³ voxel IoU × exec%)",
       "Vision QA(渲染图数值几何推理)": "Vision QA (numeric geometric reasoning on renders)",
       "Code QA(CadQuery 源码数值几何推理)": "Code QA (numeric geometric reasoning on CadQuery source)",
+      "标准 2.1 harness（60 轮 / 每题 50 万输出 token / 推理跨轮保留；5 次通过均值，±95%）":
+        "Standard 2.1 harness (60 rounds / 500k output tokens per case / reasoning carried across rounds; mean of 5 passes, ±95%)",
+      "自定义 harness（Claude Code / Codex 等；不同 harness 分数不可横比，与标准榜分列）":
+        "Customized harness (Claude Code / Codex etc.; scores across harnesses are not comparable and kept apart from the standard board)",
+      "成本/题": "Cost / case",
 
       // ===== 套餐对比页 =====
       "codingplan.fyi「额度/价格对比」快速对比快照:按固定精选模型分列的套餐比价(月价 / 综合单价 / 实测月用量)。":
