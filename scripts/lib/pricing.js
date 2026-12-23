@@ -391,13 +391,18 @@ async function updatePricing() {
   // 官方价种子:主源与 models.dev 都缺价时兜底补入;已有价一律不覆盖
   var seeded = 0;
   OFFICIAL_PRICE_SEEDS.forEach(function (s) {
-    if (byId[s.id]) return;
+    // 种子 id 以 canonical 的官方写法为准;若 alias 自动建档选出的 canonical 写法与官方名
+    // 只在点号/空格/品牌前缀上不同(如 auto id "Claude Opus 5 7" vs 种子 "Claude Opus 5.7"),
+    // 先用与前端相同的 canon 规则归到当前 canonical,保证种子挂到正在展示的那一行。
+    var cid = s.id;
+    try { var c = modelMap.canon(s.id); if (c && c.id) cid = c.id; } catch (e) {}
+    if (byId[cid] || byId[s.id]) return;
     var rate = s.currency === "USD" ? usdToCnyRate : 1;
     var input = round6(s.inputPerM * rate);
     var cache = round6(s.cachePerM * rate);
     var output = round6(s.outputPerM * rate);
-    byId[s.id] = {
-      id: s.id,
+    byId[cid] = {
+      id: cid,
       slug: s.slug,
       inputCnyPerM: input,
       cacheCnyPerM: cache,

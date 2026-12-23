@@ -117,12 +117,42 @@
     return String(s || "").trim().replace(CHANNEL_PREFIX, "")
       .replace(/^(?:[a-z0-9][\s\-_.]?){1,4}[\/\\]/i, ""); // hf-org/model 形式
   }
+  // 灰度/放量后缀:同一型号同一版本只是放量阶段写法不同,归并到常规名。
+  // 仅剥尾部的（灰度）/ (gray) / -gray / _gray;Preview、Thinking、版本/构建号不剥。
+  // (与 scripts/lib/model-map.js 的 stripGraySuffix 一致)
+  var GRAY_SUFFIX_RE = /(?:[\s\-_.]*[（(]\s*(?:灰度|gray)\s*[）)]|[\s\-_.]+(?:灰度|gray))\s*$/i;
+  function stripGraySuffix(s) {
+    var cur = String(s || ""), prev;
+    for (var i = 0; i < 2; i++) {
+      prev = cur;
+      cur = cur.replace(GRAY_SUFFIX_RE, "");
+      if (cur === prev) break;
+    }
+    return usableBase(cur) || String(s || "");
+  }
+  // 去掉 Claude / Anthropic 品牌前缀的裸名尾键:claude-opus-5-6 / anthropic-claude-opus-5-6 → opus-5-6。
+  // 只对 Claude 系列生效(各源确实存在 "Opus 5.6" / "Sonnet 5.6" 这类省略写法),避免其他厂商误并。
+  // (与 scripts/lib/model-map.js 的 tailKeys 一致)
+  var CLAUDE_BRAND_RE = /^(?:claude|anthropic)-(.+)$/;
+  function tailKeys(keys) {
+    var out = [], seen = {};
+    (keys || []).forEach(function (k) {
+      var t = k;
+      for (var guard = 0; guard < 2; guard++) {
+        var m = CLAUDE_BRAND_RE.exec(t);
+        if (!m) break;
+        t = m[1];
+        if (t && !seen[t]) { seen[t] = 1; out.push(t); }
+      }
+    });
+    return out;
+  }
   // 匹配候选键:同一原始名的多种写法策略取并集,任一命中别名索引即视为同一模型。
   // 依次为:原样归一 / 仅去括号 / 去 effort / 去日期 / 去渠道前缀 / 前缀+effort / 前缀+日期。
   // 去括号后的名字(如 "Qwen4-Max (xHigh)" → "qwen4-max")比剥掉尾部 Max 的宽松键("qwen4")
   // 更贴近模型身份,必须先于 effort 剥离匹配:否则带括号 effort 的 Qwen4-Max 行会被抢先归到
   // 单独建档的 Qwen4,webdev / Agent Arena / llm2014 三榜数据在总览被拆散。
-  function keyCandidates(raw) {
+  function baseKeyCandidates(raw) {
     var base = stripParen(raw);
     var noEffort = stripTailEffort(base);
     var noDate = stripDateTail(noEffort);
@@ -134,18 +164,38 @@
     cands.forEach(function (k) { if (k && !seen[k]) { seen[k] = 1; out.push(k); } });
     return out;
   }
+  // 通用候选键:全名键(原样/去括号/去 effort/去日期/去渠道前缀) + 灰度剥离版 + 尾部裸名键。
+  // 顺序保证「全名优先、裸名兜底」;灰度只剥后缀,Preview/Thinking/版本号不剥。
+  // (与 scripts/lib/model-map.js 的 keyCandidates 一致)
+  function keyCandidates(raw) {
+    var variants = [raw];
+    var noGray = stripGraySuffix(raw);
+    if (noGray !== String(raw || "")) variants.push(noGray);
+    var base = [], seen = {};
+    variants.forEach(function (v) {
+      baseKeyCandidates(v).forEach(function (k) { if (k && !seen[k]) { seen[k] = 1; base.push(k); } });
+    });
+    var out = base.slice();
+    tailKeys(base).forEach(function (k) { if (k && !seen[k]) { seen[k] = 1; out.push(k); } });
+    return out;
+  }
 
   // 构建别名索引:先手工 models.js,再自动 models-auto.js;
   // auto 条目只补空缺,绝不覆盖手工别名(id/alias 归一后同名时手工优先)。
   var aliasIndex = {};   // 归一键 -> canonical 对象
+  var aliasTailIndex = {}; // 去 Claude/Anthropic 前缀的裸名尾键 -> canonical 对象(优先级低于全名键)
   var manualList = (window.MODEL_MAP && window.MODEL_MAP.canonical) || [];
   var autoList = (window.MODEL_MAP_AUTO && window.MODEL_MAP_AUTO.canonical) || [];
   manualList.concat(autoList).forEach(function (c) {
-    var keys = [norm(c.id), normLight(c.id)];
-    (c.aliases || []).forEach(function (a) { keys.push(norm(a)); });
+    var rawKeys = [norm(c.id), normLight(c.id)];
+    (c.aliases || []).forEach(function (a) { rawKeys.push(norm(a)); });
+    var keys = [], seen = {};
+    rawKeys.forEach(function (k) { if (k && !seen[k]) { seen[k] = 1; keys.push(k); } });
     keys.forEach(function (k) {
-      if (!k) return;
       if (!aliasIndex[k] || !c.auto) aliasIndex[k] = c;
+    });
+    tailKeys(keys).forEach(function (k) {
+      if (!aliasTailIndex[k] || !c.auto) aliasTailIndex[k] = c;
     });
   });
 
@@ -170,10 +220,13 @@
   // 根据原始模型名解析 canonical;未命中别名索引则按归一键自动归并
   function canon(raw) {
     var cs = keyCandidates(raw), i, c;
-    // 第一轮只认手工条目:auto 档案(含日期后缀的自动建档)与手工条目同键时,手工优先
-    // 才不会把手工条目的变体写法抢去「其他」行(2026-12-20 起两轮解析)。
+    // 优先级:手工全名 > 手工裸名尾键 > auto 全名 > auto 裸名尾键 > 运行时兜底。
+    // 手工优先,避免 auto 档案抢走手工条目的变体写法;裸名尾键单独一层,避免「Opus 5.6」
+    // 这类省略写法命中 auto 已拆出的旧条目而忽略手工的「Claude Opus 5.6」。
     for (i = 0; i < cs.length; i++) { c = cs[i] && aliasIndex[cs[i]]; if (c && !c.auto) return c; }
+    for (i = 0; i < cs.length; i++) { c = cs[i] && aliasTailIndex[cs[i]]; if (c && !c.auto) return c; }
     for (i = 0; i < cs.length; i++) { c = cs[i] && aliasIndex[cs[i]]; if (c) return c; }
+    for (i = 0; i < cs.length; i++) { c = cs[i] && aliasTailIndex[cs[i]]; if (c) return c; }
     // 自动匹配:逐个候选键查已建档的未登记模型
     for (i = 0; i < cs.length; i++) { c = cs[i] && autoIndex[cs[i]]; if (c) return c; }
     // 首次出现:清洗后的原始名作为显示名,全候选键建档供后续任意写法命中

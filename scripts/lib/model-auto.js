@@ -163,16 +163,53 @@ function prettify(name) {
       if (BRAND_CASE[key]) return pre + BRAND_CASE[key];
       if (/[A-Z]/.test(word)) return pre + word;
       return pre + word.charAt(0).toUpperCase() + word.slice(1);
-    });
+  });
 }
 
+// 规范化「适合做 canonical 的显示写法」(只影响展示/建档,不改变匹配键):
+// 去掉灰度/放量后缀(兼容全角「（灰度）」)、去掉纯 effort 括注((max)/(high)/(thinking) 等)、
+// 保留 (Preview)/(Latest)/(05/28)/(NVFP4) 这类有含义的括号注解;压缩空白。
+var EFFORT_PAREN_RE = /\(([^)]*)\)/g;
+function isEffortNote(inner) {
+  var t = String(inner || "").trim().toLowerCase();
+  if (!t) return false;
+  return /^(?:xhigh|high|max|medium|low|thinking|think|reasoning|no[\s-]?thinking|non[\s-]?thinking)$/.test(t) ||
+    /^(?:xhigh|high|max|medium|low|thinking|think)(?:\s*[+/,-]\s*(?:xhigh|high|max|medium|low|thinking|think))+$/.test(t);
+}
+function displayForm(name) {
+  var s = modelMap.stripGraySuffix(String(name || ""));
+  s = s.replace(EFFORT_PAREN_RE, function (m, inner) {
+    return isEffortNote(inner) ? "" : m;
+  });
+  return s.replace(/\[新\]/g, "").replace(/\s+/g, " ").trim();
+}
+
+// 自动建档的 canonical 显示名评分(通用规则代码化):
+//   - 首字母大写优于小写、含空格/点号优于连字符;
+//   - 版本号用点号("5.6")优于被源站转成空格的 "5 6";
+//   - 完整品牌前缀("Claude Opus 5.6")优于裸名("Opus 5.6");
+//   - 灰度/放量写法降权,不作为 canonical 名(会先剥后缀后再比较)。
 function displayScore(s) {
+  var raw = String(s || "");
+  s = displayForm(raw);
   let score = 0;
   if (/^[A-Z]/.test(s)) score += 3;
   else if (/^[a-z]/.test(s)) score -= 2;
   if (/\s/.test(s)) score += 1;
+  if (/\d+\.\d+/.test(s)) score += 2;
+  if (/^(?:Claude|Anthropic)[\s-]/i.test(s)) score += 2;
+  else if (/^(?:Opus|Sonnet|Haiku|Fable|Mythos)[\s-]/i.test(s)) score -= 2;
   if (/-/.test(s)) score -= 1;
+  if (/[（(]\s*灰度|[-\s_]gray\b/i.test(raw)) score -= 5;
   return score;
+}
+
+// 由组内最佳原始名生成 canonical id;只有裸 Claude 子品牌名时自动补全官方 "Claude " 前缀
+// (例如数据源只出现 "Opus 5.7" 时,id 仍为 "Claude Opus 5.7",与官方名/种子/价格对齐)。
+function canonicalDisplay(best, vendor) {
+  var s = prettify(displayForm(best));
+  if (vendor === "Anthropic" && /^(?:Opus|Sonnet|Haiku|Fable|Mythos)\b/.test(s)) s = "Claude " + s;
+  return s;
 }
 
 function loadWindow(file) {
@@ -193,6 +230,29 @@ function manualKeys() {
   return keys;
 }
 
+// 从一个已加载的数据对象里取出模型级记录:
+//   models[] / months[*].rows / tasks[*].rows / boards[*].rows(2026-12-23 新增,如 BenchCAD 2.1)。
+function collectRecordsFrom(obj) {
+  const records = [];
+  if (!obj || typeof obj !== "object") return records;
+  if (Array.isArray(obj.models)) records.push.apply(records, obj.models);
+  if (obj.months) Object.keys(obj.months).forEach(function (mk) {
+    const rows = obj.months[mk] && obj.months[mk].rows;
+    if (Array.isArray(rows)) records.push.apply(records, rows);
+  });
+  if (obj.tasks) Object.keys(obj.tasks).forEach(function (tk) {
+    const rows = obj.tasks[tk] && obj.tasks[tk].rows;
+    if (Array.isArray(rows)) records.push.apply(records, rows);
+  });
+  if (obj.boards) {
+    const boards = Array.isArray(obj.boards) ? obj.boards : Object.keys(obj.boards).map(function (k) { return obj.boards[k]; });
+    boards.forEach(function (b) {
+      if (b && Array.isArray(b.rows)) records.push.apply(records, b.rows);
+    });
+  }
+  return records;
+}
+
 function collectGroups() {
   const manual = manualKeys();
   const keyToGroup = new Map();
@@ -207,16 +267,7 @@ function collectGroups() {
     const globalKey = Object.keys(win).filter(function (k) { return k !== "window"; })[0];
     const obj = win[globalKey];
     if (!obj || typeof obj !== "object") return;
-    const records = [];
-    if (Array.isArray(obj.models)) records.push.apply(records, obj.models);
-    if (obj.months) Object.keys(obj.months).forEach(function (mk) {
-      const rows = obj.months[mk] && obj.months[mk].rows;
-      if (Array.isArray(rows)) records.push.apply(records, rows);
-    });
-    if (obj.tasks) Object.keys(obj.tasks).forEach(function (tk) {
-      const rows = obj.tasks[tk] && obj.tasks[tk].rows;
-      if (Array.isArray(rows)) records.push.apply(records, rows);
-    });
+    const records = collectRecordsFrom(obj);
     records.forEach(function (r) {
       const names = pickNames(r);
       if (!names.length) { skipped.noName++; return; }
@@ -259,13 +310,13 @@ function buildAutoMap() {
     const best = names.slice().sort(function (a, b) {
       return displayScore(b) - displayScore(a) || (a < b ? -1 : 1);
     })[0];
-    const id = prettify(best);
     let vendor = "其他";
     if (g.vendors.size) {
       vendor = Array.from(g.vendors.entries()).sort(function (a, b) {
         return b[1] - a[1] || (a[0] < b[0] ? -1 : 1);
       })[0][0];
     }
+    const id = canonicalDisplay(best, vendor);
     if (vendor === "其他") other.push(id);
     canonical.push({
       id: id,
@@ -325,4 +376,11 @@ function updateAutoModels(opts) {
   return map;
 }
 
-module.exports = { buildAutoMap: buildAutoMap, updateAutoModels: updateAutoModels };
+module.exports = {
+  buildAutoMap: buildAutoMap,
+  updateAutoModels: updateAutoModels,
+  collectRecordsFrom: collectRecordsFrom,
+  displayForm: displayForm,
+  displayScore: displayScore,
+  canonicalDisplay: canonicalDisplay
+};

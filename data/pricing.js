@@ -19,7 +19,7 @@ window.PRICING = {
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-23 11:18',
+  'refreshedAt': '2026-12-23 11:28',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -764,7 +764,7 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'Amazon Ergo',
+      'id': 'Ergo 1.0',
       'slug': 'ergo-1-0',
       'inputCnyPerM': 6.8,
       'cacheCnyPerM': 0.204,
@@ -1241,7 +1241,7 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'Muse Ember 1 1',
+      'id': 'Muse Ember 1.1',
       'slug': 'muse-ember-1.1',
       'inputCnyPerM': 0.476,
       'cacheCnyPerM': 0.0136,

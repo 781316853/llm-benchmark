@@ -4,10 +4,10 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-23',
   'stats': {
-    'total': 388,
-    'knownVendor': 359,
+    'total': 387,
+    'knownVendor': 358,
     'otherVendor': 29,
-    'skippedManual': 2669,
+    'skippedManual': 2788,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -47,17 +47,6 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Agnes 3.0 Flash',
         'agnes-3.0-flash'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Amazon Ergo',
-      'vendor': 'Amazon',
-      'color': '#9298A1',
-      'aliases': [
-        'Amazon Ergo',
-        'Ergo 1.0',
-        'ergo-1.0'
       ],
       'auto': true
     },
@@ -265,6 +254,7 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Claude Opus 4.1',
         'Claude Opus 4.1 (Thinking)',
+        'Opus 4.1',
         'claude-opus-4-1-20250805',
         'claude-opus-4-1-20250805-thinking'
       ],
@@ -628,6 +618,17 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Ergo 1.0',
+      'vendor': 'Amazon',
+      'color': '#9298A1',
+      'aliases': [
+        'Amazon Ergo',
+        'Ergo 1.0',
+        'ergo-1.0'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Ergo 1.0 2026 12 11',
       'vendor': '其他',
       'color': '#9298A1',
@@ -954,10 +955,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'GPT-6.3 Luna（灰度）',
+      'id': 'GPT-6.3 Luna',
       'vendor': 'OpenAI',
       'color': '#35C7A4',
       'aliases': [
+        'GPT-6.3 Luna',
         'GPT-6.3 Luna（灰度）',
         'gpt-6.3-luna-gray'
       ],
@@ -1479,15 +1481,6 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Grok-3 Mini - Reasoning',
         'Grok-3 mini - Reasoning'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Haiku 4.5',
-      'vendor': 'Anthropic',
-      'color': '#E0855F',
-      'aliases': [
-        'Haiku 4.5'
       ],
       'auto': true
     },
@@ -2502,7 +2495,17 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Muse Ember 1 1',
+      'id': 'Muse Ember 1.0',
+      'vendor': 'Meta',
+      'color': '#6791F2',
+      'aliases': [
+        'Muse Ember 1.0',
+        'Muse Ember 1.0 (Max)'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Muse Ember 1.1',
       'vendor': 'Meta',
       'color': '#6791F2',
       'aliases': [
@@ -2512,15 +2515,6 @@ window.MODEL_MAP_AUTO = {
         'Muse Ember 1.1 (max)',
         'muse-ember-1.1',
         'muse-ember-1.1:free'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Muse Ember 1.0 (Max)',
-      'vendor': 'Meta',
-      'color': '#6791F2',
-      'aliases': [
-        'Muse Ember 1.0 (Max)'
       ],
       'auto': true
     },
@@ -2711,6 +2705,16 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'OpenAI Internal Model (unreleased)',
+      'vendor': 'OpenAI',
+      'color': '#35C7A4',
+      'aliases': [
+        'OpenAI Internal Model (unreleased)',
+        'OpenAI internal model (unreleased)'
+      ],
+      'auto': true
+    },
+    {
       'id': 'OpenAI o1',
       'vendor': 'OpenAI',
       'color': '#35C7A4',
@@ -2777,15 +2781,6 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'OpenPangu 2.1 Pro',
         'openpangu-2.1-pro'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Opus 4.1',
-      'vendor': 'Anthropic',
-      'color': '#E0855F',
-      'aliases': [
-        'Opus 4.1'
       ],
       'auto': true
     },
@@ -3384,10 +3379,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Seed-2.2-Turbo (max)',
+      'id': 'Seed-2.2-Turbo',
       'vendor': 'ByteDance',
       'color': '#C77DFF',
       'aliases': [
+        'Seed-2.2-Turbo',
         'Seed-2.2-Turbo (max)'
       ],
       'auto': true

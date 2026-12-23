@@ -1,6 +1,11 @@
 // 模型名归一化与 canonical 解析(抓取端端口)
-// 移植自 js/data.js 的 norm / normLight / cleanDisplay / canon 逻辑,读取 data/models.js 别名表。
-// 用途:让抓取端的标准化结果可按 canonical 聚合,供交叉验证引擎使用。
+// 与 js/data.js 的 norm / stripParen / stripTailEffort / keyCandidates / canon 保持同一口径。
+// 通用规则(见 docs/model-name-adaptation.md)已代码化:
+//   1. 分隔符/点号/大小写/尾部 effort 后缀统一(原有 norm / stripParen / stripTailEffort);
+//   2. 同型号「灰度 / gray」后缀剥离(Preview / Thinking / 版本号是真变体,不剥);
+//   3. Claude / Anthropic 品牌前缀可省略:裸名「Opus 5.6」与「Claude Opus 5.6」同键;
+//   4. 别名索引拆「全名键」与「尾部键(bareKey)」两层,手工 models.js 永远优先于 auto。
+// 用途:抓取端标准化、model-auto 自动建档、pricing 与官方种子匹配。
 "use strict";
 const fs = require("fs");
 const path = require("path");
@@ -37,12 +42,64 @@ function stripTailEffort(s) {
 function normLight(s) {
   return norm(stripTailEffort(stripParen(s)));
 }
-// 匹配候选键(与 js/data.js 的 keyCandidates 一致):同一原始名的多种写法策略取并集,
-// 任一命中别名索引即视为同一模型。
-// 依次为:原样归一 / 去括号+去尾部 effort / 仅去括号 / 去括号后再去尾部 effort
-function keyCandidates(raw) {
+
+// 灰度/放量后缀:同一型号同一版本,只是放量阶段写法不同,归并到常规名。
+// 仅剥「尾部」的（灰度）/ (gray) / -gray / _gray / 灰度;Preview、Thinking、版本/构建号不剥。
+var GRAY_SUFFIX_RE = /(?:[\s\-_.]*[（(]\s*(?:灰度|gray)\s*[）)]|[\s\-_.]+(?:灰度|gray))\s*$/i;
+function stripGraySuffix(s) {
+  var cur = String(s || ""), prev;
+  for (var i = 0; i < 2; i++) {
+    prev = cur;
+    cur = cur.replace(GRAY_SUFFIX_RE, "");
+    if (cur === prev) break;
+  }
+  cur = cur.replace(/[\s\-_.]+$/, "").trim();
+  return cur || String(s || "");
+}
+
+// 去掉 Claude / Anthropic 品牌前缀的「裸名」键:
+//   claude-opus-5-6 → opus-5-6;anthropic-claude-opus-5-6 → claude-opus-5-6 → opus-5-6。
+// 只对 Claude 系列生效(各源确实存在 "Opus 5.6" / "Sonnet 5.6" 这类省略写法),
+// 不泛化到其他厂商,避免 "GPT-6 Sol" 与不存在的 "6 Sol" 等误并。
+var CLAUDE_BRAND_RE = /^(?:claude|anthropic)-(.+)$/;
+function tailKeys(keys) {
+  var out = [], seen = {};
+  (keys || []).forEach(function (k) {
+    var t = k;
+    for (var guard = 0; guard < 2; guard++) {
+      var m = CLAUDE_BRAND_RE.exec(t);
+      if (!m) break;
+      t = m[1];
+      if (t && !seen[t]) { seen[t] = 1; out.push(t); }
+    }
+  });
+  return out;
+}
+
+// 单个原始名的全量候选键(不含尾部裸名键;与脚本原实现一致,不做日期/渠道剥离,
+// 以保持抓取端既有行为;日期/渠道规则在前端 js/data.js 与 model-auto 中已有各自处理)。
+function baseKeyCandidates(raw) {
   var base = stripParen(raw);
-  return [norm(raw), normLight(raw), norm(base), norm(stripTailEffort(base))];
+  var cands = [norm(raw), normLight(raw), norm(base), norm(stripTailEffort(base))];
+  var out = [], seen = {};
+  cands.forEach(function (k) { if (k && !seen[k]) { seen[k] = 1; out.push(k); } });
+  return out;
+}
+
+// 匹配候选键:同一原始名的多种写法策略取并集,任一命中别名索引即视为同一模型。
+// 先全名键(原样 / 去括号 / 去 effort / 去日期 / 去渠道前缀 / 组合),再追加灰度剥离版、
+// 最后追加 Claude/Anthropic 前缀省略后的尾部键。顺序保证「全名优先、裸名兜底」。
+function keyCandidates(raw) {
+  var variants = [raw];
+  var noGray = stripGraySuffix(raw);
+  if (noGray !== String(raw || "")) variants.push(noGray);
+  var base = [], seen = {};
+  variants.forEach(function (v) {
+    baseKeyCandidates(v).forEach(function (k) { if (k && !seen[k]) { seen[k] = 1; base.push(k); } });
+  });
+  var out = base.slice();
+  tailKeys(base).forEach(function (k) { if (k && !seen[k]) { seen[k] = 1; out.push(k); } });
+  return out;
 }
 
 // 沙箱读取 data/models.js 的 window.MODEL_MAP(迁移自 loadJsGlobal 思路)
@@ -84,25 +141,31 @@ function loadModelMap() {
 
 var MODEL_MAP = loadModelMap();
 
-// 别名索引:归一键 -> canonical 对象(与 js/data.js 构建方式一致)
+// 别名索引:全名键 -> canonical;尾部裸名键(去 Claude/Anthropic 前缀)单独一层,优先级更低。
 // 先登记手工条目;auto 条目只补空缺,绝不覆盖手工别名。
+var aliasIndex = {};
+var aliasTailIndex = {};
 function buildAliasIndex() {
-  var idx = {};
+  aliasIndex = {};
+  aliasTailIndex = {};
   (MODEL_MAP.canonical || []).forEach(function (c) {
-    var keys = [norm(c.id), normLight(c.id)];
-    (c.aliases || []).forEach(function (a) { keys.push(norm(a)); });
+    var rawKeys = [norm(c.id), normLight(c.id)];
+    (c.aliases || []).forEach(function (a) { rawKeys.push(norm(a)); });
+    var keys = [], seen = {};
+    rawKeys.forEach(function (k) { if (k && !seen[k]) { seen[k] = 1; keys.push(k); } });
     keys.forEach(function (k) {
-      if (!k) return;
-      if (!idx[k] || !c.auto) idx[k] = c;
+      if (!aliasIndex[k] || !c.auto) aliasIndex[k] = c;
+    });
+    tailKeys(keys).forEach(function (k) {
+      if (!aliasTailIndex[k] || !c.auto) aliasTailIndex[k] = c;
     });
   });
-  return idx;
 }
-var aliasIndex = buildAliasIndex();
+buildAliasIndex();
 
 // 未登记模型自动归并缓存:归一键 -> canonical 对象
-// 建档/命中同时使用 norm 精确键与 normLight 宽松键,使 "claude-opus-5" 与
-// "Claude Opus 5 (max)" 这类 effort 注解写法自动归并为同一模型(与 js/data.js 一致)。
+// 建档/命中使用 keyCandidates(含 effort 宽松键、灰度剥离与裸名尾键),
+// 使 "claude-opus-5" 与 "Claude Opus 5 (max)"、"Opus 5" 这类写法自动归并为同一模型。
 var autoIndex = {};
 
 // 未登记模型的显示名清洗:去括号注解 (max)/(high)/(with fallback) 等(日期/构建号如 (0731) 保留)、去 vibe 降级标记 [新]、压缩空白
@@ -116,11 +179,14 @@ function cleanDisplay(raw) {
     .trim();
 }
 
-// 根据原始模型名解析 canonical;未命中别名索引则按归一键自动归并
+// 根据原始模型名解析 canonical;未命中别名索引则按归一键自动归并。
+// 优先级:手工全名 > 手工裸名尾键 > auto 全名 > auto 裸名尾键 > 运行时兜底(同键归并)。
 function canon(raw) {
   var cs = keyCandidates(raw), i, c;
-  // 别名索引:逐个候选键探测(与 js/data.js 一致,前端探 4 个键)
+  for (i = 0; i < cs.length; i++) { c = cs[i] && aliasIndex[cs[i]]; if (c && !c.auto) return c; }
+  for (i = 0; i < cs.length; i++) { c = cs[i] && aliasTailIndex[cs[i]]; if (c && !c.auto) return c; }
   for (i = 0; i < cs.length; i++) { c = cs[i] && aliasIndex[cs[i]]; if (c) return c; }
+  for (i = 0; i < cs.length; i++) { c = cs[i] && aliasTailIndex[cs[i]]; if (c) return c; }
   // 自动匹配:逐个候选键查已建档的未登记模型
   for (i = 0; i < cs.length; i++) { c = cs[i] && autoIndex[cs[i]]; if (c) return c; }
   // 首次出现:清洗后的原始名作为显示名,全候选键建档供后续任意写法命中
@@ -138,13 +204,15 @@ module.exports = {
   normLight: normLight,
   stripParen: stripParen,
   stripTailEffort: stripTailEffort,
+  stripGraySuffix: stripGraySuffix,
+  tailKeys: tailKeys,
   keyCandidates: keyCandidates,
   cleanDisplay: cleanDisplay,
   canon: canon,
   // 重新加载(测试或 models.js / models-auto.js 变更后调用)
   reload: function () {
     MODEL_MAP = loadModelMap();
-    aliasIndex = buildAliasIndex();
+    buildAliasIndex();
     autoIndex = {};
   },
   MODEL_MAP: function () { return MODEL_MAP; }
