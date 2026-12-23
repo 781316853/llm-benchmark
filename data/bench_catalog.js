@@ -1,5 +1,5 @@
-// 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2026-12-22)
-// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2026-12-22
+// 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2026-12-23)
+// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2026-12-23
 // 用途:权威基准页章节标题旁标注榜单状态(Active/Near-saturated/Saturated/Retired),
 //   按 id 对齐站内榜单;仅作提示,不参与综合分与命中数。
 // 边界:本文件不含分数。leader/leader_score 属各发布方,站内不从目录取分。
@@ -11,9 +11,9 @@ window.BENCH_CATALOG = {
   'source': 'BenchLeader 基准目录',
   'url': 'https://www.benchleader.com/zh/benchmarks',
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
-  'asOf': '2026-12-22',
-  'updated': '2026-12-22',
-  'refreshedAt': '2026-12-23 05:37',
+  'asOf': '2026-12-23',
+  'updated': '2026-12-23',
+  'refreshedAt': '2026-12-23 10:41',
   'total': 352,
   'benchmarks': [
     {
@@ -145,8 +145,8 @@ window.BENCH_CATALOG = {
       'name': 'SimpleBench',
       'publisher': 'SimpleBench',
       'status': 'Saturated',
-      'configs': 125,
-      'lastResult': '2026-12-11',
+      'configs': 127,
+      'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/simplebench',
       'inIndex': true,
       'weight': 1
@@ -2761,8 +2761,8 @@ window.BENCH_CATALOG = {
       'name': 'CursorBench',
       'publisher': 'Cursor',
       'status': 'Active',
-      'configs': 58,
-      'lastResult': '2026-12-11',
+      'configs': 69,
+      'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/cursorbench',
       'aliases': [
         'cursor'
@@ -2786,8 +2786,8 @@ window.BENCH_CATALOG = {
       'name': 'ALE-Bench',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Active',
-      'configs': 148,
-      'lastResult': '2026-12-11',
+      'configs': 149,
+      'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/ale_bench',
       'aliases': [
         'atcoder',
@@ -3321,7 +3321,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 214,
-      'lastResult': '2026-12-22',
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
         'design arena',
@@ -3336,7 +3336,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 110,
-      'lastResult': '2026-12-22',
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/designarena_agentic',
       'aliases': [
         'design arena',
@@ -3351,7 +3351,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 209,
-      'lastResult': '2026-12-22',
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/designarena_code',
       'aliases': [
         'design arena',
@@ -3443,8 +3443,8 @@ window.BENCH_CATALOG = {
       'name': 'LLM Chess',
       'publisher': 'LLM Chess',
       'status': 'Active',
-      'configs': 163,
-      'lastResult': '2026-12-20',
+      'configs': 165,
+      'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/llmchess_elo',
       'aliases': [
         'llm chess',
@@ -3459,8 +3459,8 @@ window.BENCH_CATALOG = {
       'name': 'LLM Chess Game Duration',
       'publisher': 'LLM Chess',
       'status': 'Saturated',
-      'configs': 195,
-      'lastResult': '2026-12-20',
+      'configs': 197,
+      'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/llmchess_duration',
       'aliases': [
         'llm chess',
@@ -3511,7 +3511,7 @@ window.BENCH_CATALOG = {
       'name': 'KernelBench-Mega',
       'publisher': 'KernelBench',
       'status': 'Active',
-      'configs': 31,
+      'configs': 32,
       'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/kernelbench_mega',
       'aliases': [
@@ -3727,8 +3727,8 @@ window.BENCH_CATALOG = {
       'name': 'VIALS-AA',
       'publisher': 'Handshake AI',
       'status': 'Active',
-      'configs': 24,
-      'lastResult': '2026-12-14',
+      'configs': 27,
+      'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/aa_vials'
     },
     {

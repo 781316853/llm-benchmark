@@ -1,5 +1,5 @@
 // 数据源:亿模亿样 · 模型效果对比(gallery.arenaofbias.icu)前端作品社区盲评 Elo 竞技场
-// 接口:https://api.arenaofbias.icu/api/leaderboard?by=config  (源站更新于 2026-12-22)
+// 接口:https://api.arenaofbias.icu/api/leaderboard?by=config  (源站更新于 2026-12-23)
 // 字段说明:score=Elo(1000 为平均水平,越高越好);interval=±95% 不确定区间;effort=最优档推理强度;
 //          games/winRate=该档有效比较数与胜率;configs=该模型在源站的推理强度档位数;provisional=源站「暂定」(比较 <30 次)
 // 汇总口径:同一模型按推理强度分档多次测试,取最高分那一档入榜;源站「非官方」条目(社区自跑的量化/改版权重与第三方 harness)已剔除。
@@ -8,16 +8,16 @@ window.ARENAOFBIAS = {
   'source': '亿模亿样 · 模型效果对比',
   'url': 'https://api.arenaofbias.icu/api/leaderboard?by=config',
   'boardUrl': 'https://gallery.arenaofbias.icu/#/leaderboard',
-  'updated': '2026-12-22',
-  'refreshedAt': '2026-12-23 05:37',
+  'updated': '2026-12-23',
+  'refreshedAt': '2026-12-23 10:41',
   'metric': 'Elo',
   'desc': '前端作品社区盲评竞技场:同一道题匿名盲评两件作品,按 Bradley-Terry 估计偏好强度并折算到 Elo 刻度(1000 为平均水平)。同一模型按推理强度分档多次测试,取最高分那一档计入综合分(权重 12%,属「第三方实测」组)。',
   'stats': {
     'models': 111,
     'configs': 347,
-    'votes': 63945,
-    'voters': 2357,
-    'tasks': 296
+    'votes': 63956,
+    'voters': 2358,
+    'tasks': 297
   },
   'models': [
     {
@@ -67,7 +67,7 @@ window.ARENAOFBIAS = {
       'modelName': 'Claude Fable 5.2',
       'vendor': 'Anthropic',
       'effort': 'XHigh',
-      'score': 1433,
+      'score': 1434,
       'interval': 77,
       'games': 126,
       'winRate': 0.802,
@@ -81,10 +81,10 @@ window.ARENAOFBIAS = {
       'modelName': 'Claude Mythos 5.2',
       'vendor': 'Anthropic',
       'effort': 'XHigh',
-      'score': 1408,
-      'interval': 112,
-      'games': 54,
-      'winRate': 0.796,
+      'score': 1412,
+      'interval': 111,
+      'games': 55,
+      'winRate': 0.8,
       'tasks': 5,
       'provisional': false,
       'configs': 1,
@@ -125,7 +125,7 @@ window.ARENAOFBIAS = {
       'effort': 'Max',
       'score': 1301,
       'interval': 32,
-      'games': 678,
+      'games': 680,
       'winRate': 0.615,
       'tasks': 156,
       'provisional': false,
@@ -139,8 +139,8 @@ window.ARENAOFBIAS = {
       'effort': 'Max',
       'score': 1286,
       'interval': 23,
-      'games': 1423,
-      'winRate': 0.73,
+      'games': 1424,
+      'winRate': 0.731,
       'tasks': 48,
       'provisional': false,
       'configs': 7,
@@ -203,6 +203,20 @@ window.ARENAOFBIAS = {
       'rank': 13
     },
     {
+      'name': 'minimax-m4',
+      'modelName': 'MiniMax M4',
+      'vendor': 'MiniMax',
+      'effort': 'Medium',
+      'score': 1260,
+      'interval': 98,
+      'games': 54,
+      'winRate': 0.574,
+      'tasks': 8,
+      'provisional': false,
+      'configs': 6,
+      'rank': 14
+    },
+    {
       'name': 'gemini-helium',
       'modelName': 'Gemini Helium',
       'vendor': 'Google',
@@ -214,20 +228,6 @@ window.ARENAOFBIAS = {
       'tasks': 19,
       'provisional': false,
       'configs': 1,
-      'rank': 14
-    },
-    {
-      'name': 'minimax-m4',
-      'modelName': 'MiniMax M4',
-      'vendor': 'MiniMax',
-      'effort': 'Medium',
-      'score': 1258,
-      'interval': 99,
-      'games': 53,
-      'winRate': 0.566,
-      'tasks': 8,
-      'provisional': false,
-      'configs': 6,
       'rank': 15
     },
     {
@@ -279,8 +279,8 @@ window.ARENAOFBIAS = {
       'effort': 'High',
       'score': 1173,
       'interval': 29,
-      'games': 678,
-      'winRate': 0.574,
+      'games': 679,
+      'winRate': 0.573,
       'tasks': 55,
       'provisional': false,
       'configs': 4,
@@ -334,8 +334,8 @@ window.ARENAOFBIAS = {
       'vendor': 'OpenAI',
       'effort': 'Max',
       'score': 1141,
-      'interval': 91,
-      'games': 64,
+      'interval': 89,
+      'games': 66,
       'winRate': 0.5,
       'tasks': 16,
       'provisional': false,
@@ -781,7 +781,7 @@ window.ARENAOFBIAS = {
       'modelName': 'Gemini 2.5 Pro',
       'vendor': 'Google',
       'effort': 'Default',
-      'score': 1024,
+      'score': 1023,
       'interval': 74,
       'games': 85,
       'winRate': 0.541,
@@ -823,7 +823,7 @@ window.ARENAOFBIAS = {
       'modelName': 'SWE-2.1',
       'vendor': 'Cognition',
       'effort': 'Max',
-      'score': 1018,
+      'score': 1017,
       'interval': 54,
       'games': 169,
       'winRate': 0.467,
@@ -895,7 +895,7 @@ window.ARENAOFBIAS = {
       'effort': 'Default',
       'score': 997,
       'interval': 17,
-      'games': 2424,
+      'games': 2425,
       'winRate': 0.453,
       'tasks': 40,
       'provisional': false,

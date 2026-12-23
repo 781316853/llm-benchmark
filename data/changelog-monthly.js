@@ -5,15 +5,15 @@
 //   tools[].items[] 与 multi[] = key(译文缓存键)/text(源文本)/date/version/url;
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
-  'updated': '2026-12-22',
-  'refreshedAt': '2026-12-23 05:37',
+  'updated': '2026-12-23',
+  'refreshedAt': '2026-12-23 10:41',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3617,
-    'afterMerge': 3589,
-    'needsZh': 2397,
+    'afterToolDedupe': 3623,
+    'afterMerge': 3595,
+    'needsZh': 2403,
     'translated': 2397,
-    'untranslated': 0
+    'untranslated': 6
   },
   'zh': {
     '100a7310-42': '增加在外部应用中打开文件的按钮',
@@ -2418,7 +2418,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 437,
+      'count': 443,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -2426,9 +2426,51 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
+            {
+              'key': '40b1622c-91',
+              'text': 'Control service tier, approval reviewer, web search, and memory reads directly from local codex exec commands. ( , , , )',
+              'date': '2026-12-23',
+              'version': '0.180.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.180.0'
+            },
+            {
+              'key': '7a946d04-121',
+              'text': 'Eligible workspace-write sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. ( )',
+              'date': '2026-12-23',
+              'version': '0.180.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.180.0'
+            },
+            {
+              'key': '80f3f6f0-126',
+              'text': 'Open file links from either chat in split view, with local documents and media opening in their desktop apps and source locations staying in the sidebar. ( , , )',
+              'date': '2026-12-23',
+              'version': '0.180.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.180.0'
+            },
+            {
+              'key': 'c5e803d5-72',
+              'text': 'Start a new session, resume a thread by name or ID, or open settings while a turn is running. ( )',
+              'date': '2026-12-23',
+              'version': '0.180.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.180.0'
+            },
+            {
+              'key': 'd155e6d0-101',
+              'text': 'Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and --reasoning-summary . ( , , )',
+              'date': '2026-12-23',
+              'version': '0.180.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.180.0'
+            },
+            {
+              'key': 'daac36ec-87',
+              'text': 'Codex can follow long-running MCP tasks to completion and display live progress in the TUI and codex exec . ( , )',
+              'date': '2026-12-23',
+              'version': '0.180.0',
+              'url': 'https://github.com/openai/codex/releases/tag/rust-v0.180.0'
+            },
             {
               'key': '13a41adf-92',
               'text': 'Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. ( , )',
@@ -2682,7 +2724,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/openai/codex/releases/tag/rust-v0.173.0'
             }
           ],
-          'count': 36
+          'count': 42
         },
         {
           'id': 'claude-code',
@@ -5925,7 +5967,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -9087,7 +9129,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -11436,7 +11478,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -13968,7 +14010,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -15436,7 +15478,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -16384,7 +16426,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -17881,7 +17923,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -18696,7 +18738,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -19973,7 +20015,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
