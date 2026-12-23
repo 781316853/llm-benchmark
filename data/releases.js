@@ -5,8 +5,8 @@
 // 用途:总览页「厂商新模型发布倒计时」;天数由前端按本机日期计算。
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
-  'updated': '2026-12-22',
-  'refreshedAt': '2026-12-22 14:54',
+  'updated': '2026-12-23',
+  'refreshedAt': '2026-12-23 10:24',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,7 +18,7 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 26,
-    'datedEntries': 486,
+    'datedEntries': 490,
     'latestDate': '2026-12-22'
   },
   'vendors': [
@@ -31,7 +31,7 @@ window.RELEASES = {
     {
       'vendor': 'Anthropic',
       'date': '2026-12-21',
-      'model': 'Claude Opus 5 6',
+      'model': 'Claude Opus 5.6',
       'src': 'ModelDial'
     },
     {

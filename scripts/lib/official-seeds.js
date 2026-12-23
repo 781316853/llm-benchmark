@@ -78,6 +78,20 @@ const MS_K32_CAVEAT = "Kimi 官方博客自测(K3.2 Flash,2026-12-22);官方图�
 const ANTHROPIC_RELEASE_URL = "https://www.anthropic.com/claude-fable-and-mythos-5-2";
 const ANTHROPIC_CAVEAT = "Anthropic 官方发布自测(2026-11-10);表内标注 highest-available effort,未标注 harness/温度,与基准官方实测榜不保证可比";
 
+// Anthropic 官方发布页(Claude Opus 5.6 / Sonnet 5.6,2026-12-21):
+//   https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+// 官方表(除特别说明外取各模型最高可用 effort;FrontierCode 2.0 Main 标 Xhigh;未标注 harness/温度):
+//   FrontierCode 2.0 Main:Opus 57.6 / Sonnet 52.1(站内官方源已收录,不重复转录);
+//   Terminal-Bench 4.1:73.0 / 67.9(2026-12-23 实测 tbench.ai 官方榜已自行收录 Opus 5.6 70.3 /
+//     Sonnet 5.6 69.4,同为 Claude Code + max 档;同键种子会被跳过,仅保留作前向兜底,不覆盖 T1);
+//   Terminal-Bench-Science 0.1:79.3 / 74.9、AutomationBench 1.5:63.0 / 50.0 ——
+//     这两榜站内此前仅有 T3 聚合或无 5.6 条目,由种子补入。
+// 不转录:BenchCAD 2.1 (with tools) 91.4 / 82.0(与站内 Vision2Code 全量程序口径不一致,未说明子集)、
+//   AA Intelligence Index v5.1 65 / 59、Harvey LAB 2.0 Elo、HealthBench Professional、RoboDojo Sim、
+//   CVE Rediscovery、Computational materials science 等站内无同名榜,不臆造。
+const ANTHROPIC_56_URL = "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6";
+const ANTHROPIC_56_CAVEAT = "Anthropic 官方发布自测(2026-12-21);表内除特别说明外为各模型最高可用 effort(FrontierCode 2.0 Main 标 Xhigh),未逐项标注 harness/温度,与基准官方实测榜不保证可比";
+
 // 腾讯混元官方发布页(Hy4 正式版,2026-11-04):
 //   https://hy.tencent.com/research/hy4  (SPA,正文与自测表需浏览器/接口取,表格为图片)
 // 官方只给出与站内同口径的 DeepSWE v1.1 / TB 4.0 / TB-Science 0.1(及仅 Almost 的 ProgramBench);
@@ -163,7 +177,11 @@ const SEEDS = {
   // 由 Kimi 官方博客自测补入。官方榜本就按 agent×model 计分(同模型可挂不同 agent),故带 agent 字段入表;
   // 种子条目不占官方名次(rank 留 null),前端按 ver=4.1 与官方条目同列并标「厂商发布」。
   tbench_v41: [
-    { name: "Kimi K3.2 Flash", score: 60.6, agent: "Claude Code", effort: "max", date: "2026-12-22", src: "moonshot-official", note: MS_K32_CAVEAT, sourceUrl: MS_K32_URL }
+    { name: "Kimi K3.2 Flash", score: 60.6, agent: "Claude Code", effort: "max", date: "2026-12-22", src: "moonshot-official", note: MS_K32_CAVEAT, sourceUrl: MS_K32_URL },
+    // Anthropic 官方发布表 Terminal-Bench 4.1:Opus 5.6 73.0 / Sonnet 5.6 67.9(未标注 harness,最高可用 effort)。
+    // 官方榜(tbench.ai,Claude Code + max)已收录 Opus 5.6 70.3 / Sonnet 5.6 69.4 时,isKnown 同键跳过,以 T1 为准。
+    { name: "Claude Opus 5.6", score: 73.0, date: "2026-12-21", src: "anthropic-official", note: ANTHROPIC_56_CAVEAT, sourceUrl: ANTHROPIC_56_URL },
+    { name: "Claude Sonnet 5.6", score: 67.9, date: "2026-12-21", src: "anthropic-official", note: ANTHROPIC_56_CAVEAT, sourceUrl: ANTHROPIC_56_URL }
   ],
   // Terminal-Bench-Science 0.1:站内主源为 Harbor Hub 官方榜(17 条),explainx 镜像仅作回退;补 Kimi 官方自测。
   tbscience: [
@@ -178,6 +196,10 @@ const SEEDS = {
     { name: "Hy4", score: 19.8, agent: "Claude Code", date: "2026-11-04", src: "tencent-official", note: HY4_CAVEAT, sourceUrl: HY4_URL },
     // Anthropic 官方发布自测 74.6(highest-available effort;harness 未标注,与官方实测榜不保证可比)。
     { name: "Claude Fable 5.2", score: 74.6, date: "2026-11-10", src: "anthropic-official", note: ANTHROPIC_CAVEAT, sourceUrl: ANTHROPIC_RELEASE_URL },
+    // Anthropic 官方发布表 Terminal-Bench-Science 0.1:Opus 5.6 79.3 / Sonnet 5.6 74.9。
+    // 站内此前仅有 AI Release Tracker(T3)聚合值,官方种子(T2)优先,ART 自动跳过。
+    { name: "Claude Opus 5.6", score: 79.3, date: "2026-12-21", src: "anthropic-official", note: ANTHROPIC_56_CAVEAT, sourceUrl: ANTHROPIC_56_URL },
+    { name: "Claude Sonnet 5.6", score: 74.9, date: "2026-12-21", src: "anthropic-official", note: ANTHROPIC_56_CAVEAT, sourceUrl: ANTHROPIC_56_URL },
     // Gemini 4 Helium 官方 61.0(native harness,与 Harbor Hub 主榜跨 harness 不可横比)。
     { name: "Gemini 4 Helium", score: 61.0, effort: "xhigh", agent: "native harness", date: "2026-12-18", src: "google-official", note: GOOGLE_TBSCIENCE_CAVEAT, sourceUrl: GOOGLE_HELIUM_URL }
   ],
@@ -212,7 +234,10 @@ const SEEDS = {
     { name: "Hy4 flash", score: 52.2, org: "Tencent Hunyuan", effort: "未标注", date: "2026-11-16", src: "tencent-official",
       note: "腾讯混元 Hy4 flash 官方发布 AutomationBench v1.0.6 52.2(公开 600 题),2026-11-16", sourceUrl: HY4FLASH_URL },
     // Gemini 4 Helium 官方 AutomationBench v1.5 52.0(Pass^5,公开 600 题;与站内严格全通过率同口径)。
-    { name: "Gemini 4 Helium", score: 52.0, org: "Google DeepMind", effort: "xhigh", date: "2026-12-18", src: "google-official", note: GOOGLE_HELIUM_CAVEAT, sourceUrl: GOOGLE_HELIUM_URL }
+    { name: "Gemini 4 Helium", score: 52.0, org: "Google DeepMind", effort: "xhigh", date: "2026-12-18", src: "google-official", note: GOOGLE_HELIUM_CAVEAT, sourceUrl: GOOGLE_HELIUM_URL },
+    // Anthropic 官方发布表 AutomationBench 1.5:Opus 5.6 63.0 / Sonnet 5.6 50.0(最高可用 effort,未标注 harness)。
+    { name: "Claude Opus 5.6", score: 63.0, org: "Anthropic", effort: "未标注", date: "2026-12-21", src: "anthropic-official", note: ANTHROPIC_56_CAVEAT, sourceUrl: ANTHROPIC_56_URL },
+    { name: "Claude Sonnet 5.6", score: 50.0, org: "Anthropic", effort: "未标注", date: "2026-12-21", src: "anthropic-official", note: ANTHROPIC_56_CAVEAT, sourceUrl: ANTHROPIC_56_URL }
   ],
   // HLE:官方更新页明确标注 w/o tools(42.6);HLE 源统一无工具口径后以 T2 入表,
   // 覆盖 AA 复测同模型的 39.2,避免官方分被第三方无工具分顶掉。

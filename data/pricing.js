@@ -1,4 +1,4 @@
-// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-22
+// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-23
 // 来源:https://www.codingplan.fyi/plans.json + config.json(汇率;https://models.dev/api.json 仅补缺;官方:https://www.codingplan.fyi/?view=usage)
 // 字段说明:models[]=模型级标准价(id=canonical 模型名/slug=源站或 models.dev 键/
 //   inputCnyPerM·cacheCnyPerM·outputCnyPerM=输入·缓存输入·输出单价(人民币/百万 token)/
@@ -18,8 +18,8 @@ window.PRICING = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
-  'updated': '2026-12-22',
-  'refreshedAt': '2026-12-22 14:54',
+  'updated': '2026-12-23',
+  'refreshedAt': '2026-12-23 10:24',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -27,15 +27,15 @@ window.PRICING = {
   },
   'formula': '综合成本(¥/百万token) = cacheHitRate×缓存输入价 + (1−cacheHitRate−outputRatio)×输入价 + outputRatio×输出价',
   'stats': {
-    'planModels': 2995,
-    'withPricing': 2252,
-    'comparable': 1459,
-    'models': 132,
-    'unresolved': 16,
+    'planModels': 3028,
+    'withPricing': 2265,
+    'comparable': 1460,
+    'models': 134,
+    'unresolved': 15,
     'ranked': 44,
     'supplemented': 2,
     'carriedOver': 1,
-    'seeded': 0,
+    'seeded': 2,
     'missingRanked': 1
   },
   'missingRanked': [
@@ -249,6 +249,15 @@ window.PRICING = {
       'outputCnyPerM': 136,
       'costPerM': 3.196,
       'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'Claude Opus 5.6',
+      'slug': 'claude-opus-5-6',
+      'inputCnyPerM': 27.2,
+      'cacheCnyPerM': 1.36,
+      'outputCnyPerM': 136,
+      'costPerM': 3.196,
+      'priceSource': 'official:anthropic'
     },
     {
       'id': 'Gemini 4 Carbon',
@@ -483,6 +492,15 @@ window.PRICING = {
       'outputCnyPerM': 68,
       'costPerM': 1.598,
       'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'Claude Sonnet 5.6',
+      'slug': 'claude-sonnet-5-6',
+      'inputCnyPerM': 13.6,
+      'cacheCnyPerM': 0.68,
+      'outputCnyPerM': 68,
+      'costPerM': 1.598,
+      'priceSource': 'official:anthropic'
     },
     {
       'id': 'GPT-6.1 Sol',
@@ -1097,7 +1115,7 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'nemotron-3-super',
+      'id': 'Nemotron 3 Super',
       'slug': 'nemotron-3-super',
       'inputCnyPerM': 0.102,
       'cacheCnyPerM': 0.102,

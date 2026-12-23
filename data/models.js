@@ -184,6 +184,14 @@ window.MODEL_MAP = {
     { id: "Claude Opus 5.5",  vendor: "Anthropic", color: "#CE6D4A", aliases: ["Claude Opus 5.5", "Opus 5.5", "claude-opus-5-5", "claude-opus-5.5"] },
     // 亿模亿样榜与 ModelDial 榜同时收录(ModelDial 的 slug 写作 "anthropic/claude-sonnet-5.5",抓取端剥前缀)
     { id: "Claude Sonnet 5.5", vendor: "Anthropic", color: "#D2825A", aliases: ["Claude Sonnet 5.5", "Sonnet 5.5", "claude-sonnet-5-5", "claude-sonnet-5.5"] },
+    // ===== Claude Opus 5.6 / Sonnet 5.6(2026-12-21 发布) =====
+    // 官方公告:https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+    // API ID:claude-opus-5-6 / claude-sonnet-5-6;Vals 系列榜把点转成空格写作
+    // "Claude Opus 5 6" / "Claude Sonnet 5 6",CursorBench 写作裸名 "Opus 5.6" / "Sonnet 5.6",
+    // ModelDial 写作 claude-opus-5.6。亿模亿样灰度条目 "Claude Sonnet 5.6（灰度）"/
+    // "claude-sonnet-5.6-gray" 按同一模型归并(先例 GPT-6.2 Sol)。
+    { id: "Claude Opus 5.6", vendor: "Anthropic", color: "#D4693F", aliases: ["Claude Opus 5.6", "Claude Opus 5 6", "Opus 5.6", "Opus 5 6", "claude-opus-5.6", "claude-opus-5-6", "opus-5.6", "opus-5-6", "Claude Opus 5.6 (max)", "Opus 5.6 (max)"] },
+    { id: "Claude Sonnet 5.6", vendor: "Anthropic", color: "#DA8A63", aliases: ["Claude Sonnet 5.6", "Claude Sonnet 5 6", "Sonnet 5.6", "Sonnet 5 6", "claude-sonnet-5.6", "claude-sonnet-5-6", "sonnet-5.6", "sonnet-5-6", "Claude Sonnet 5.6（灰度）", "claude-sonnet-5.6-gray", "Claude Sonnet 5.6 (max)", "Sonnet 5.6 (max)"] },
     { id: "Grok 4.7",         vendor: "xAI",       color: "#878F9A", aliases: ["Grok 4.7", "grok-4.7", "grok-4.7-high", "grok-4.7-xhigh"] },
     { id: "GPT-6 Sol",        vendor: "OpenAI",    color: "#0A8F6A", aliases: ["GPT-6 Sol", "gpt-6-sol"] },
     { id: "GPT-6.1 Sol",      vendor: "OpenAI",    color: "#0C8560", aliases: ["GPT-6.1 Sol", "gpt-6.1-sol", "gpt-6-1-sol"] },

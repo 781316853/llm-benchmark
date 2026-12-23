@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-22',
+  'updated': '2026-12-23',
   'stats': {
-    'total': 392,
-    'knownVendor': 363,
+    'total': 393,
+    'knownVendor': 364,
     'otherVendor': 29,
-    'skippedManual': 2637,
+    'skippedManual': 2721,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -271,17 +271,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Claude Opus 5 6',
-      'vendor': 'Anthropic',
-      'color': '#E0855F',
-      'aliases': [
-        'Claude Opus 5 6',
-        'Claude Opus 5.6',
-        'claude-opus-5.6'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Claude Sonnet 3.7',
       'vendor': 'Anthropic',
       'color': '#E0855F',
@@ -306,18 +295,6 @@ window.MODEL_MAP_AUTO = {
         'Claude-Sonnet-4',
         'claude-sonnet-4',
         'claude-sonnet-4-thinking'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Claude Sonnet 5 6',
-      'vendor': 'Anthropic',
-      'color': '#E0855F',
-      'aliases': [
-        'Claude Sonnet 5 6',
-        'Claude Sonnet 5.6',
-        'Claude Sonnet 5.6（灰度）',
-        'claude-sonnet-5.6-gray'
       ],
       'auto': true
     },
@@ -987,6 +964,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'GPT-Ada',
+      'vendor': 'OpenAI',
+      'color': '#35C7A4',
+      'aliases': [
+        'GPT-Ada'
+      ],
+      'auto': true
+    },
+    {
       'id': 'GPT-OSS 20B',
       'vendor': 'OpenAI',
       'color': '#35C7A4',
@@ -1187,10 +1173,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Gemini 3.0 Pro (Preview 11-2025)',
+      'id': 'Gemini 3.0 Pro',
       'vendor': 'Google DeepMind',
       'color': '#9298A1',
       'aliases': [
+        'Gemini 3.0 Pro',
         'Gemini 3.0 Pro (Preview 11-2025)'
       ],
       'auto': true
@@ -1267,6 +1254,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Gemma 3 - 12B (IT)'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Gemma 4',
+      'vendor': 'Google',
+      'color': '#6BA5F7',
+      'aliases': [
+        'Gemma 4'
       ],
       'auto': true
     },
@@ -1707,17 +1703,6 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Kimi K2 Turbo Preview',
         'kimi-k2-turbo-preview'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Kimi K3.2 Flash',
-      'vendor': 'Moonshot',
-      'color': '#B79CFF',
-      'aliases': [
-        'Kimi K3.2 Flash',
-        'Kimi K3.2 Flash (Max)',
-        'k3.2-flash'
       ],
       'auto': true
     },
@@ -2554,7 +2539,9 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'Meta',
       'color': '#6791F2',
       'aliases': [
-        'Muse Glimmer 1.5'
+        'Muse Glimmer 1.5',
+        'Muse Glimmer 1.5 (xhigh)',
+        'muse-glimmer-1.5'
       ],
       'auto': true
     },
@@ -2587,6 +2574,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Nemotron 3 Nano',
+      'vendor': 'NVIDIA',
+      'color': '#9FD12C',
+      'aliases': [
+        'Nemotron 3 Nano'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Nemotron 3 Nano 30B',
       'vendor': 'NVIDIA',
       'color': '#9FD12C',
@@ -2605,11 +2601,29 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Nemotron 3 Super',
+      'vendor': 'NVIDIA',
+      'color': '#9FD12C',
+      'aliases': [
+        'Nemotron 3 Super'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Nemotron 3.5 Bolt',
       'vendor': 'NVIDIA',
       'color': '#9FD12C',
       'aliases': [
         'Nemotron 3.5 Bolt'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Nemotron 3.5 Bolt 74B',
+      'vendor': 'NVIDIA',
+      'color': '#9FD12C',
+      'aliases': [
+        'Nemotron 3.5 Bolt 74B'
       ],
       'auto': true
     },
@@ -2665,6 +2679,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#9FD12C',
       'aliases': [
         'Nemotron Labs Cascade-3 (30B A3B)'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Nemotron Labs Dory 1.0 4B',
+      'vendor': 'NVIDIA',
+      'color': '#9FD12C',
+      'aliases': [
+        'Nemotron Labs Dory 1.0 4B'
       ],
       'auto': true
     },
@@ -2809,15 +2832,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#E0855F',
       'aliases': [
         'Opus 4.1'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Opus 5.6',
-      'vendor': 'Anthropic',
-      'color': '#E0855F',
-      'aliases': [
-        'Opus 5.6'
       ],
       'auto': true
     },
@@ -3497,15 +3511,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#6FBFB0',
       'aliases': [
         'Solar Pro 3'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Sonnet 5.6',
-      'vendor': 'Anthropic',
-      'color': '#E0855F',
-      'aliases': [
-        'Sonnet 5.6'
       ],
       'auto': true
     },

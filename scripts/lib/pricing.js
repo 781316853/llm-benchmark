@@ -102,6 +102,30 @@ const OFFICIAL_PRICE_SEEDS = [
     outputPerM: 7.5,
     priceSource: "official:google",
     note: "Google 官方博客 $1.50 输入 / $7.50 输出每百万 token(2026-12-18,1M 上下文);缓存输入按 Gemini 4 系列站内同档 $0.075 计,按源站汇率折算人民币"
+  },
+  {
+    // Claude Opus 5.6(2026-12-21 发布):官方公告定价与 Opus 5.5 相同($4 输入 / $20 输出);
+    // 缓存输入取 models.dev Anthropic 官方 provider 同模型 cache_read $0.20。
+    id: "Claude Opus 5.6",
+    slug: "claude-opus-5-6",
+    currency: "USD",
+    inputPerM: 4,
+    cachePerM: 0.2,
+    outputPerM: 20,
+    priceSource: "official:anthropic",
+    note: "Anthropic 官方公告 $4 输入 / $20 输出每百万 token(2026-12-21,与 Opus 5.5 同价);缓存输入按 models.dev Anthropic 官方 provider 同模型 cache_read $0.20 计,按源站汇率折算人民币"
+  },
+  {
+    // Claude Sonnet 5.6(2026-12-21 发布):官方公告定价与 Sonnet 5.5 相同($2 输入 / $10 输出);
+    // 缓存输入取 models.dev Anthropic 官方 provider 同模型 cache_read $0.10。
+    id: "Claude Sonnet 5.6",
+    slug: "claude-sonnet-5-6",
+    currency: "USD",
+    inputPerM: 2,
+    cachePerM: 0.1,
+    outputPerM: 10,
+    priceSource: "official:anthropic",
+    note: "Anthropic 官方公告 $2 输入 / $10 输出每百万 token(2026-12-21,与 Sonnet 5.5 同价);缓存输入按 models.dev Anthropic 官方 provider 同模型 cache_read $0.10 计,按源站汇率折算人民币"
   }
 ];
 

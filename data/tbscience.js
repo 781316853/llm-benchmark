@@ -1,4 +1,4 @@
-// 数据源:Terminal-Bench-Science 0.1(斯坦福/Laude 科研工作流评测,更新于 2026-12-22)
+// 数据源:Terminal-Bench-Science 0.1(斯坦福/Laude 科研工作流评测,更新于 2026-12-23)
 // 来源:https://hub.harborframework.com/datasets/terminal-bench-science/terminal-bench-science/latest?tab=leaderboard&leaderboard=v0-1-eval(官方:https://www.terminal-bench-science.ai/announcement)
 // 回退:https://www.explainx.ai/blog/terminal-bench-science-ai-scientific-research-benchmark-august-2026(explainx 博客镜像 T3,仅官方榜不可用时使用)
 // 补充:https://aireleasetracker.com/benchmark/terminal-bench-science-0.1(第三方聚合 T3,只补缺失模型)
@@ -19,8 +19,8 @@ window.TBSCIENCE = {
   'version': '0.1',
   'leaderboard': 'mirror',
   'actionId': '40d4165d2db225603adb98bf66cbe6fee358edb2d4',
-  'updated': '2026-12-22',
-  'refreshedAt': '2026-12-22 18:10',
+  'updated': '2026-12-23',
+  'refreshedAt': '2026-12-23 10:24',
   'stats': {
     'tasks': 70,
     'trialsPerTask': 3,
@@ -135,6 +135,22 @@ window.TBSCIENCE = {
       'releaseDate': '2026-11-10'
     },
     {
+      'model': 'Claude Opus 5.6',
+      'agent': null,
+      'score': 79.3,
+      'src': 'anthropic-official',
+      'rank': null,
+      'releaseDate': '2026-12-21'
+    },
+    {
+      'model': 'Claude Sonnet 5.6',
+      'agent': null,
+      'score': 74.9,
+      'src': 'anthropic-official',
+      'rank': null,
+      'releaseDate': '2026-12-21'
+    },
+    {
       'model': 'Gemini 4 Helium',
       'agent': 'native harness',
       'score': 61,
@@ -142,13 +158,6 @@ window.TBSCIENCE = {
       'rank': null,
       'effort': 'xhigh',
       'releaseDate': '2026-12-18'
-    },
-    {
-      'model': 'Claude Opus 5.6',
-      'agent': null,
-      'score': 79.3,
-      'src': 'aireleasetracker',
-      'rank': null
     },
     {
       'model': 'GPT-6.3 Astra',
@@ -168,13 +177,6 @@ window.TBSCIENCE = {
       'model': 'Claude Mythos 5.2',
       'agent': null,
       'score': 75.3,
-      'src': 'aireleasetracker',
-      'rank': null
-    },
-    {
-      'model': 'Claude Sonnet 5.6',
-      'agent': null,
-      'score': 74.9,
       'src': 'aireleasetracker',
       'rank': null
     },

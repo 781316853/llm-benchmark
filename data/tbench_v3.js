@@ -1,4 +1,4 @@
-// 数据源:Terminal-Bench 3.0(斯坦福/Laude)终端命令行 Agent 评测(更新于 2026-12-22)
+// 数据源:Terminal-Bench 3.0(斯坦福/Laude)终端命令行 Agent 评测(更新于 2026-12-23)
 // 来源:https://snorkel.ai/leaderboard/terminal-bench-3-0/(线上 tbench.ai 3.0 路由已并入 4.0,以 snorkel.ai 权威镜像为主,每日自动抓取)
 // 补充:https://aireleasetracker.com/benchmark/terminal-bench-3.0(第三方聚合 T3,只补缺失模型)
 // 渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数(本榜无更高优先级渠道,snorkel.ai 为可用镜像)
@@ -10,11 +10,11 @@ window.TBENCH_V3 = {
   'url': 'https://www.tbench.ai/leaderboard/terminal-bench/3.0',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '3.0',
-  'updated': '2026-12-22',
-  'refreshedAt': '2026-12-22 14:54',
+  'updated': '2026-12-23',
+  'refreshedAt': '2026-12-23 10:24',
   'stats': {
     'tasks': 74,
-    'entries': 12
+    'entries': 17
   },
   'desc': 'Terminal-Bench 3.0:在真实命令行环境中评测编码 Agent(74 个任务,含更长周期、多容器/GPU 环境与更广泛领域),按 agent×model 组合计分,解决率越高越好。',
   'models': [
@@ -161,6 +161,66 @@ window.TBENCH_V3 = {
       'tokens': '3.3B',
       'cost': '$3.4k',
       'src': 'mirror'
+    },
+    {
+      'rank': null,
+      'model': 'DeepSeek-V4.1-Flash',
+      'agent': null,
+      'effort': null,
+      'score': 30,
+      'ci': null,
+      'date': null,
+      'tokens': null,
+      'cost': null,
+      'src': 'aireleasetracker'
+    },
+    {
+      'rank': null,
+      'model': 'Qwen3.8-Max-0902',
+      'agent': null,
+      'effort': null,
+      'score': 29,
+      'ci': null,
+      'date': null,
+      'tokens': null,
+      'cost': null,
+      'src': 'aireleasetracker'
+    },
+    {
+      'rank': null,
+      'model': 'Gemini 3.7 Flash',
+      'agent': null,
+      'effort': null,
+      'score': 14.9,
+      'ci': null,
+      'date': null,
+      'tokens': null,
+      'cost': null,
+      'src': 'aireleasetracker'
+    },
+    {
+      'rank': null,
+      'model': 'Qwen3.8-Max',
+      'agent': null,
+      'effort': null,
+      'score': 11.3,
+      'ci': null,
+      'date': null,
+      'tokens': null,
+      'cost': null,
+      'src': 'aireleasetracker'
+    },
+    {
+      'rank': null,
+      'model': 'Gemini 3.6 Flash',
+      'agent': null,
+      'effort': null,
+      'score': 5.4,
+      'ci': null,
+      'date': null,
+      'tokens': null,
+      'cost': null,
+      'src': 'aireleasetracker'
     }
   ]
 };
