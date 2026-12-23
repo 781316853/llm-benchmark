@@ -14,9 +14,9 @@ window.DEEPSWE = {
   url: "https://deepswe.datacurve.ai/",
   channelPolicy: "渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数",
   updated: "2026-12-23",
-  refreshedAt: "2026-12-23 10:24",
+  refreshedAt: "2026-12-23 10:41",
   version: "v1.1",
-  stats: { tasks: 113, repos: 91, languages: 5, models: 84 },
+  stats: { tasks: 113, repos: 91, languages: 5, models: 81 },
   desc: "在原创、长程软件工程任务上评测前沿编码 Agent(无污染、91 仓库、5 种语言)。",
   models: [
   {
@@ -810,26 +810,6 @@ window.DEEPSWE = {
     'src': 'official'
   },
   {
-    'name': 'Gemini 3.1 Pro',
-    'effort': '-',
-    'pass1': 12,
-    'ci': null,
-    'cost': null,
-    'outTok': null,
-    'steps': null,
-    'src': 'aireleasetracker'
-  },
-  {
-    'name': 'Muse Spark',
-    'effort': '-',
-    'pass1': 10,
-    'ci': null,
-    'cost': null,
-    'outTok': null,
-    'steps': null,
-    'src': 'aireleasetracker'
-  },
-  {
     'name': 'Muse Glimmer-30B',
     'effort': '思考模式（工具）',
     'pass1': 4.4,
@@ -838,16 +818,6 @@ window.DEEPSWE = {
     'outTok': null,
     'steps': null,
     'src': 'datalearner'
-  },
-  {
-    'name': 'Muse Glimmer',
-    'effort': '-',
-    'pass1': 4.4,
-    'ci': null,
-    'cost': null,
-    'outTok': null,
-    'steps': null,
-    'src': 'aireleasetracker'
   },
   {
     'name': 'Gemma 4 31B',

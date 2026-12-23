@@ -19,7 +19,7 @@ window.PRICING = {
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-23 10:24',
+  'refreshedAt': '2026-12-23 11:18',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -31,7 +31,7 @@ window.PRICING = {
     'withPricing': 2265,
     'comparable': 1460,
     'models': 134,
-    'unresolved': 15,
+    'unresolved': 16,
     'ranked': 44,
     'supplemented': 2,
     'carriedOver': 1,
@@ -1115,7 +1115,7 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'Nemotron 3 Super',
+      'id': 'nemotron-3-super',
       'slug': 'nemotron-3-super',
       'inputCnyPerM': 0.102,
       'cacheCnyPerM': 0.102,

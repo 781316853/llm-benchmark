@@ -4,10 +4,10 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-23',
   'stats': {
-    'total': 393,
-    'knownVendor': 364,
+    'total': 388,
+    'knownVendor': 359,
     'otherVendor': 29,
-    'skippedManual': 2721,
+    'skippedManual': 2669,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -1173,11 +1173,10 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Gemini 3.0 Pro',
+      'id': 'Gemini 3.0 Pro (Preview 11-2025)',
       'vendor': 'Google DeepMind',
       'color': '#9298A1',
       'aliases': [
-        'Gemini 3.0 Pro',
         'Gemini 3.0 Pro (Preview 11-2025)'
       ],
       'auto': true
@@ -1254,15 +1253,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Gemma 3 - 12B (IT)'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Gemma 4',
-      'vendor': 'Google',
-      'color': '#6BA5F7',
-      'aliases': [
-        'Gemma 4'
       ],
       'auto': true
     },
@@ -2574,15 +2564,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Nemotron 3 Nano',
-      'vendor': 'NVIDIA',
-      'color': '#9FD12C',
-      'aliases': [
-        'Nemotron 3 Nano'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Nemotron 3 Nano 30B',
       'vendor': 'NVIDIA',
       'color': '#9FD12C',
@@ -2601,29 +2582,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Nemotron 3 Super',
-      'vendor': 'NVIDIA',
-      'color': '#9FD12C',
-      'aliases': [
-        'Nemotron 3 Super'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Nemotron 3.5 Bolt',
       'vendor': 'NVIDIA',
       'color': '#9FD12C',
       'aliases': [
         'Nemotron 3.5 Bolt'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Nemotron 3.5 Bolt 74B',
-      'vendor': 'NVIDIA',
-      'color': '#9FD12C',
-      'aliases': [
-        'Nemotron 3.5 Bolt 74B'
       ],
       'auto': true
     },
@@ -2679,15 +2642,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#9FD12C',
       'aliases': [
         'Nemotron Labs Cascade-3 (30B A3B)'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Nemotron Labs Dory 1.0 4B',
-      'vendor': 'NVIDIA',
-      'color': '#9FD12C',
-      'aliases': [
-        'Nemotron Labs Dory 1.0 4B'
       ],
       'auto': true
     },

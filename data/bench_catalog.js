@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-23',
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-23 10:24',
+  'refreshedAt': '2026-12-23 10:41',
   'total': 352,
   'benchmarks': [
     {
@@ -3511,7 +3511,7 @@ window.BENCH_CATALOG = {
       'name': 'KernelBench-Mega',
       'publisher': 'KernelBench',
       'status': 'Active',
-      'configs': 31,
+      'configs': 32,
       'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/kernelbench_mega',
       'aliases': [
