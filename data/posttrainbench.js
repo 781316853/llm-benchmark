@@ -9,7 +9,7 @@ window.POSTTRAINBENCH = {
   'officialUrl': 'https://posttrainbench.com/',
   'version': 'v1.2',
   'updated': '2026-12-24',
-  'refreshedAt': '2026-12-24 17:06',
+  'refreshedAt': '2026-12-25 01:23',
   'benchmarks': [
     'aime2025',
     'arenahardwriting',
