@@ -2,7 +2,7 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-23',
+  'updated': '2026-12-24',
   'retentionDays': 2,
   'types': [
     '要闻',
@@ -106,46 +106,6 @@ window.NEWS = {
       'url': 'https://x.com/bot/status/2135437161763844393',
       'source': '橘鸦AI早报',
       'type': '产品应用'
-    },
-    {
-      'date': '2026-12-22',
-      'title': 'Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6',
-      'brief': 'Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6 ，称编程、分析和设计较前代明显提升。官方最高推理强度基准显示， Opus 5.6 在 FrontierCode 2.0 Main 得 57.6% ， Terminal-Bench 4.1 为 73.0% ， BenchCAD 2.1 （带工具）达 91.4% ； Sonnet 5.6 分别为 52.1% 、 67.9% 和 82.0% 。两者支持 100…',
-      'url': 'https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-22',
-      'title': '腾讯混元轻量级模型 Hy4.1 flash 开放公测申请',
-      'brief': '腾讯混元 轻量级模型 Hy4.1 flash 完成研发，开放公测体验申请，主要面向日常办公等生产力场景。',
-      'url': 'https://mp.weixin.qq.com/s/URURdBeEfEbU5AUZYgT4sw',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-22',
-      'title': 'World Labs 分享 Martel 研究，从单图生成持久 3D 世界',
-      'brief': 'World Labs 分享了持久 3D 世界生成模型 Martel 的研究。该模型基于旗下 Atlas 扩展，几何与外观模型均为 14B 参数的扩散 Transformer 。',
-      'url': 'https://worldlabs.ai/blog/martel',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-22',
-      'title': 'Mistral 发布 Voxtral 3.1 转录与语音模型并公开预览',
-      'brief': 'Mistral 发布 Voxtral 3.1 四款模型并开启公开预览，支持欧美托管 API 及自有部署。',
-      'url': 'https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-22',
-      'title': 'Kiro 向 12 月付费个人订阅用户赠送 1 万积分',
-      'brief': 'Kiro 宣布向 12 月 付费个人订阅用户（ Pro 、 Pro+ 、 Pro Max 、 Power ）赠送 10,000 积分 ，积分自动发放，可用于任何模型，目前已有用户反馈收到该积分。',
-      'url': 'https://kiro.dev/2026/holiday-terms/?sc_channel=sm&amp;sc_publisher=TWITTER&amp;sc_country=global&amp;sc_geo=GLOBAL&amp;sc_outcome=awareness&amp;trk=kiro',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
     }
   ]
 };

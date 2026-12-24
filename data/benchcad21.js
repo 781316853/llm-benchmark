@@ -1,4 +1,4 @@
-// 数据源:BenchCAD 2.1 Core(官方榜单 HTML,抓取于 2026-12-23)
+// 数据源:BenchCAD 2.1 Core(官方榜单 HTML,抓取于 2026-12-24)
 // 来源:https://benchcad.com/leaderboard(官方榜;发布说明:https://benchcad.com/blog/benchcad-2-1;代码:https://github.com/BenchCAD-org/benchcad-2-main)
 // 渠道优先级:官方榜单 = T1;2.1 与 2.0/1.0 分数不可比,独立章节/独立数据文件,不改写旧 BenchCAD(1.0)。
 // 口径:Core 100 道 held-out 题 / 6 个 CAD·PCB 任务,score 0-1;两张独立榜:
@@ -17,8 +17,8 @@ window.BENCHCAD21 = {
   'blogUrl': 'https://benchcad.com/blog/benchcad-2-1',
   'repoUrl': 'https://github.com/BenchCAD-org/benchcad-2-main',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
-  'updated': '2026-12-23',
-  'refreshedAt': '2026-12-24 03:12',
+  'updated': '2026-12-24',
+  'refreshedAt': '2026-12-24 08:37',
   'stats': {
     'cases': 100,
     'tasks': 6,
