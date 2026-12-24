@@ -196,5 +196,35 @@ check("当前真实数据的自动建档里不再拆出 Claude 5.6 或孤儿裸�
   });
   assert.deepStrictEqual(bad.map(function (c) { return c.id; }), []);
 });
+check("真实数据:Ergo 各源写法(Ergo / Amazon Ergo / Ergo 1.0 / 带快照日期)统一归到 Ergo 1.0", function () {
+  const ergoVariants = ["Ergo", "ergo", "Amazon Ergo", "amazon-ergo", "Ergo 1.0", "Amazon Ergo 1.0",
+    "Ergo 1.0 2026 12 11", "ergo-1.0-2026-12-11"];
+  ergoVariants.forEach(function (raw) {
+    assert.strictEqual(fe.D.canon(raw).id, "Ergo 1.0", "前端:" + raw);
+    assert.strictEqual(modelMap.canon(raw).id, "Ergo 1.0", "抓取端:" + raw);
+  });
+  const built = modelAuto.buildAutoMap();
+  const ghosts = built.map.canonical.filter(function (c) { return /^ergo\b|^ergo\s|amazon ergo/i.test(c.id); });
+  assert.deepStrictEqual(ghosts.map(function (c) { return c.id; }), []);
+});
+check("真实数据:DeepSeek 0423 旧镜像写法归到 0731 / 0813,不再生成幽灵条目", function () {
+  const cases = {
+    "DeepSeek V4 Flash 0423": "DeepSeek V4 Flash 0731",
+    "DeepSeek-V4-Flash-0423": "DeepSeek V4 Flash 0731",
+    "DeepSeek V4 Flash 0731": "DeepSeek V4 Flash 0731",
+    "DeepSeek-V4-Flash (High)": "DeepSeek V4 Flash 0731",
+    "DeepSeek V4 Pro 0423": "DeepSeek V4 Pro 0813",
+    "DeepSeek-V4-Pro-0423": "DeepSeek V4 Pro 0813",
+    "DeepSeek V4 Pro 0813": "DeepSeek V4 Pro 0813",
+    "DeepSeek-V4-Pro (High, 20260813)": "DeepSeek V4 Pro 0813"
+  };
+  Object.keys(cases).forEach(function (raw) {
+    assert.strictEqual(fe.D.canon(raw).id, cases[raw], "前端:" + raw);
+    assert.strictEqual(modelMap.canon(raw).id, cases[raw], "抓取端:" + raw);
+  });
+  const built = modelAuto.buildAutoMap();
+  const ghosts = built.map.canonical.filter(function (c) { return /0423/.test(c.id); });
+  assert.deepStrictEqual(ghosts.map(function (c) { return c.id; }), []);
+});
 
 if (!process.exitCode) console.log("全绿: " + passed + " 项模型名匹配测试通过");

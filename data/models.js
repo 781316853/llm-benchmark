@@ -52,8 +52,12 @@ window.MODEL_MAP = {
     { id: "Kimi K2-Thinking-0905", vendor: "Moonshot", color: "#BCB0FF", aliases: ["Kimi K2-Thinking-0905"] },
     { id: "Kimi-K2-Thinking-Turbo", vendor: "Moonshot", color: "#C5BAFF", aliases: ["kimi-k2-thinking-turbo", "Kimi-K2-Thinking-Turbo"] },
     { id: "Kimi-K2.5-Instant", vendor: "Moonshot", color: "#AFA0FF", aliases: ["kimi-k2.5-instant", "Kimi-K2.5-Instant"] },
-    { id: "DeepSeek V4 Pro 0813", vendor: "DeepSeek", color: "#5A74FE", aliases: ["DeepSeek V4 Pro", "DeepSeek V4 Pro (max)", "DeepSeek V4 Pro (high)", "DeepSeek-V4-Pro-Max", "deepseek-v4-pro", "deepseek-v4-pro-high-20260813", "DeepSeek V4 Pro preview", "DeepSeek V4 Pro preview(max)", "deepseek-v4-pro-high-preview", "DeepSeek V4 Pro 0813", "DeepSeek V4 Pro 0813 (max)", "DeepSeek-V4-Pro-0813", "DeepSeek-V4-Pro-0813-Max", "deepseek-v4-pro-0813"] },
-    { id: "DeepSeek V4 Flash 0731", vendor: "DeepSeek", color: "#6286FE", aliases: ["DeepSeek V4 Flash", "DeepSeek V4 Flash (max)", "DeepSeek-V4-Flash-Max", "deepseek-v4-flash", "deepseek-v4-flash-high", "DeepSeek V4 Flash preview", "DeepSeek-V4-Flash-Preview", "deepseek-v4-flash-high-preview", "DeepSeek V4 Flash 0731", "DeepSeek V4 Flash (0731)", "DeepSeek-V4-Flash-0731", "DSV4F0731"] },
+    // DeepSeek V4 Pro 0423 / V4 Flash 0423:llmbenchmark.ai 旧镜像给官方 deepseek-v4-pro / deepseek-v4-flash-high
+    //   行加的日期标签。官方数据集 full 历史(2026-12-24 核对)显示这两条 slug 分别始于 2026-07-02 / 2026-07-31
+    //   (Flash 与 0731 代吻合;Pro 的 0813 构建 slug 自 2026-08-14 起),从未出现 0423 命名。
+    //   这里显式登记为 0813 / 0731 的别名,避免抓取端把它们当成新模型另建档(幽灵条目)。
+    { id: "DeepSeek V4 Pro 0813", vendor: "DeepSeek", color: "#5A74FE", aliases: ["DeepSeek V4 Pro", "DeepSeek V4 Pro (max)", "DeepSeek V4 Pro (high)", "DeepSeek-V4-Pro-Max", "deepseek-v4-pro", "deepseek-v4-pro-high-20260813", "DeepSeek V4 Pro preview", "DeepSeek V4 Pro preview(max)", "deepseek-v4-pro-high-preview", "DeepSeek V4 Pro 0813", "DeepSeek V4 Pro 0813 (max)", "DeepSeek-V4-Pro-0813", "DeepSeek-V4-Pro-0813-Max", "deepseek-v4-pro-0813", "DeepSeek V4 Pro 0423", "DeepSeek-V4-Pro-0423", "deepseek-v4-pro-0423"] },
+    { id: "DeepSeek V4 Flash 0731", vendor: "DeepSeek", color: "#6286FE", aliases: ["DeepSeek V4 Flash", "DeepSeek V4 Flash (max)", "DeepSeek-V4-Flash-Max", "deepseek-v4-flash", "deepseek-v4-flash-high", "DeepSeek V4 Flash preview", "DeepSeek-V4-Flash-Preview", "deepseek-v4-flash-high-preview", "DeepSeek V4 Flash 0731", "DeepSeek V4 Flash (0731)", "DeepSeek-V4-Flash-0731", "DSV4F0731", "DeepSeek V4 Flash 0423", "DeepSeek-V4-Flash-0423", "deepseek-v4-flash-0423"] },
     { id: "DeepSeek V3.2",    vendor: "DeepSeek",  color: "#7A92FE", aliases: ["deepseek-v3p2"] },
     { id: "Qwen3.7-Max",      vendor: "Alibaba",   color: "#FF6A00", aliases: ["Qwen3.7-Max", "Qwen3.7 Max", "qwen3.7-max-20260517", "qwen-3-7-max"] },
     { id: "Qwen3.7-Plus",     vendor: "Alibaba",   color: "#FF7A14", aliases: ["Qwen3.7-Plus", "Qwen 3.7 Plus", "qwen-3.7-plus"] },
@@ -296,7 +300,12 @@ window.MODEL_MAP = {
     // Google DeepMind 2026-12-18 发布 Gemini 4 代号家族第三款 Helium(元素命名,与 Argon/Carbon/Hydrogen 同族)。
     //   官方页把产品名写作「Gemini Helium」,ModelDial 的裸 slug 是 google/gemini-helium,
     //   故 canonical 取「Gemini 4 Helium」并登记两种官方写法 + 裸 slug 两种连字符形式。
-    { id: "Gemini 4 Helium",  vendor: "Google",    color: "#93BFF9", aliases: ["Gemini 4 Helium", "gemini-4-helium", "Gemini-4-Helium", "gemini 4 helium", "Gemini Helium", "gemini-helium", "google/gemini-helium", "Gemini Helium (xhigh)", "Gemini 4 Helium (xhigh)"] }
+    { id: "Gemini 4 Helium",  vendor: "Google",    color: "#93BFF9", aliases: ["Gemini 4 Helium", "gemini-4-helium", "Gemini-4-Helium", "gemini 4 helium", "Gemini Helium", "gemini-helium", "google/gemini-helium", "Gemini Helium (xhigh)", "Gemini 4 Helium (xhigh)"] },
+    // Amazon Ergo(2026-12-24):官方 WebDev / Agent Arena 写作「Ergo」,ModelDial 写作「Amazon Ergo」,
+    //   HLE / Terminal-Bench / Vals 写作「Ergo 1.0」(Vals 另带快照日期「Ergo 1.0 2026 12 11」),ARC 写作「Amazon Ergo 1.0」。
+    //   原先无手工条目,被自动建档拆成「Ergo」「Ergo 1.0」「Amazon Ergo 1.0」「Ergo 1.0 2026 12 11」多行,
+    //   导致总览里 WebDev(挂在 Ergo 1.0)与 Agent Arena(挂在 Ergo)互相看不到对方的分数。统一归到本条。
+    { id: "Ergo 1.0",        vendor: "Amazon",    color: "#9298A1", aliases: ["Ergo", "ergo", "Ergo 1.0", "ergo-1.0", "Amazon Ergo", "amazon-ergo", "Amazon Ergo 1.0", "amazon-ergo-1.0", "Ergo 1.0 2026 12 11", "ergo-1.0-2026-12-11", "Ergo 1.0 (2026-12-11)"] }
   ],
   // 厂商默认色(用于未登记模型的兜底着色)
   // 该色现在是「模型色点 + 厂商列文字」里未登记厂商(「其他」)所用的色,故按文字色标准取到常态 ≥4.5:1

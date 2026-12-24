@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-23',
+  'updated': '2026-12-24',
   'stats': {
-    'total': 389,
-    'knownVendor': 360,
-    'otherVendor': 29,
-    'skippedManual': 2769,
+    'total': 383,
+    'knownVendor': 355,
+    'otherVendor': 28,
+    'skippedManual': 2796,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -47,15 +47,6 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Agnes 3.0 Flash',
         'agnes-3.0-flash'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Amazon Ergo 1.0',
-      'vendor': 'Amazon',
-      'color': '#9298A1',
-      'aliases': [
-        'Amazon Ergo 1.0'
       ],
       'auto': true
     },
@@ -468,24 +459,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'DeepSeek V4 Flash 0423',
-      'vendor': 'DeepSeek',
-      'color': '#6E8CFF',
-      'aliases': [
-        'DeepSeek V4 Flash 0423'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'DeepSeek V4 Pro 0423',
-      'vendor': 'DeepSeek',
-      'color': '#6E8CFF',
-      'aliases': [
-        'DeepSeek V4 Pro 0423'
-      ],
-      'auto': true
-    },
-    {
       'id': 'DeepSeek-R1-0528',
       'vendor': 'DeepSeek-AI',
       'color': '#9298A1',
@@ -605,35 +578,6 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'EXAONE 4.0 32B',
         'Exaone 4.0 32B'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Ergo',
-      'vendor': 'amazon',
-      'color': '#9298A1',
-      'aliases': [
-        'Ergo'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Ergo 1.0',
-      'vendor': 'Amazon',
-      'color': '#9298A1',
-      'aliases': [
-        'Amazon Ergo',
-        'Ergo 1.0',
-        'ergo-1.0'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Ergo 1.0 2026 12 11',
-      'vendor': '其他',
-      'color': '#9298A1',
-      'aliases': [
-        'Ergo 1.0 2026 12 11'
       ],
       'auto': true
     },
