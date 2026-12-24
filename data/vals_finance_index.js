@@ -9,7 +9,7 @@ window.VALSFINANCEINDEX = {
   'officialUrl': 'https://www.vals.ai/benchmarks/finance_index',
   'version': '1',
   'updated': '2026-12-22',
-  'refreshedAt': '2026-12-25 01:23',
+  'refreshedAt': '2026-12-25 07:09',
   'stats': {
     'models': 59
   },
