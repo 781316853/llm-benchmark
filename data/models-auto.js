@@ -4,10 +4,10 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-24',
   'stats': {
-    'total': 388,
-    'knownVendor': 360,
+    'total': 389,
+    'knownVendor': 361,
     'otherVendor': 28,
-    'skippedManual': 2833,
+    'skippedManual': 2839,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -1501,6 +1501,16 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Hunyuan-TurboS'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Hy4.1 Flash',
+      'vendor': 'Tencent',
+      'color': '#23C6E6',
+      'aliases': [
+        'Hy4.1 Flash',
+        'Hy4.1 flash (high)'
       ],
       'auto': true
     },

@@ -8,7 +8,7 @@ window.LASTEXAM_V10 = {
   'officialUrl': 'https://agents-last-exam.org/leaderboard',
   'version': 'v1.0',
   'updated': '2026-12-24',
-  'refreshedAt': '2026-12-24 08:37',
+  'refreshedAt': '2026-12-24 17:06',
   'stats': {
     'tasks': 152,
     'entries': 46

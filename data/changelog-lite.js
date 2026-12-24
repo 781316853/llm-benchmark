@@ -3,7 +3,7 @@
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
   'updated': '2026-12-24',
-  'refreshedAt': '2026-12-24 08:37',
+  'refreshedAt': '2026-12-24 17:06',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -48,9 +48,18 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
-      'entryCount': 292,
+      'lastOkAt': '2026-12-24 17:06',
+      'entryCount': 293,
       'entries': [
+        {
+          'version': '2.1.358',
+          'title': 'v2.1.358',
+          'date': '2026-12-24',
+          'dateRaw': '2026-12-24T03:55:01Z',
+          'tags': [],
+          'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.358',
+          'body': '## What\'s changed\n\n- Windows: Improved auto mode to check an `rm` in Git Bash whose target isn\'t written out, such as `cd out && rm -rf *`, instead of asking or refusing'
+        },
         {
           'version': '2.1.357',
           'title': 'v2.1.357',
@@ -60,16 +69,6 @@ window.CHANGELOG = {
           'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.357',
           'body': '## 有哪些变化\n\n- 错误修复和可靠性改进',
           'h': '19668ef4'
-        },
-        {
-          'version': '2.1.356',
-          'title': 'v2.1.356',
-          'date': '2026-12-22',
-          'dateRaw': '2026-12-22T18:45:18Z',
-          'tags': [],
-          'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.356',
-          'body': '## 有哪些变化\n\n- 错误修复和可靠性改进',
-          'h': '9677c074'
         }
       ]
     },
@@ -81,7 +80,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-24 17:06',
       'entryCount': 500,
       'entries': [
         {
@@ -125,7 +124,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-24 17:06',
       'entryCount': 108,
       'entries': [
         {
@@ -161,7 +160,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-24 17:06',
       'entryCount': 55,
       'entries': [
         {
@@ -203,9 +202,25 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
-      'entryCount': 42,
+      'lastOkAt': '2026-12-24 17:06',
+      'entryCount': 43,
       'entries': [
+        {
+          'version': '0.6.12',
+          'title': 'Qoder Bot 语音输入',
+          'date': '2026-12-23',
+          'dateRaw': '2026年12月23日',
+          'tags': [
+            '功能',
+            '优化',
+            '远程会话',
+            'ZIP 附件',
+            'Qoder Bot 对话',
+            '修复'
+          ],
+          'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
+          'body': 'Qoder Bot 语音输入\n功能\n- Qoder Bot 语音输入 ：在主对话中点击麦克风或长按输入框，即可将语音转为文字，编辑后发送。\n优化\n- 远程会话 ：受管 SSH 和 WSL 任务执行期间，也可向上翻阅历史消息。\n- ZIP 附件 ：本机任务中需要复制的单个 ZIP 附件大小上限提高至 500 MiB。\n- Qoder Bot 对话 ：支持宽屏布局，优化多图排列和消息发送动效。\n修复\n- 修复网络恢复后，Qoder Bot 仍显示连接已断开的问题。\n- 修复 Forge（Beta）未使用当前阶段所选模型的问题。\n- 修复关闭文件预览时，侧边任务也从界面消失的问题。\n- 修复部分大文件无法拖入对话的问题。\n2026年12月18日'
+        },
         {
           'version': '0.6.11',
           'title': '自定义指令与云端建站',
@@ -221,21 +236,6 @@ window.CHANGELOG = {
           ],
           'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
           'body': '自定义指令与云端建站\n功能\n- 自定义指令 ：可在「设置 → 管理 → 自定义指令」中设置本机通用指令，也可为各工作区单独设置指令。\n- 云端建站 ：新建云端任务时，输入 /sites 即可选择模板和风格。建站后可在预览中标注并继续修改。\n- 设备引用 ：在本机任务中输入 @ ，即可选择并引用已连接的设备。\n- 百炼一键授权 ：通过 BYOK 添加百炼 Token Plan 模型时，可直接在浏览器中授权，无需手动填写 API Key。\n- Qoder Bot ：指定企业的用户可申请企业可信云电脑，并通过企业内网连接云电脑桌面。\n- 企业代理认证 ：手动配置代理时可单独填写账号和密码。使用 PAC 时，可为不同代理分别设置凭据。\n优化\n- Qoder 使用助手 ：提供本机已有文件夹的完整路径，即可让助手将其添加为工作区。\n- 任务管理 ：可让智能体重命名任务，或向其他任务发送消息并指定插话或排队。\n- 追问建议 ：Qoder 会根据当前任务可用的技能和插件推荐下一步操作，按 Tab 即可采纳建议并填入输入框。\n- 侧边任务 ：可将侧边任务标签拖入输入框进行引用，也可将选中的文字添加到主对话草稿。\n- 手机远控 ：发送消息时可沿用电脑端的插话或排队设置。支持折叠多张自动化卡片，重新打开对话后可继续回答智能体的提问。\n修复\n- 修复切换自定义模型失败时提示不明确的问题。切换失败后仍保留原模型。\n- 修复部分模型生成图片时请求失败的问题。\n- 修复使用部分模型时无法自动生成 Git 提交说明的问题。\n- 修复讨论中连续 @ 多个成员时，部分成员未被正确提及的问题。\n- 修复部分 JPEG 图片无法发送，以及对话中的图片无法预览的问题。\n- 修复云端任务上传大文件时过早超时，以及生成的文件无法再次发送的问题。\n2026年12月11日'
-        },
-        {
-          'version': '0.6.9',
-          'title': '日常优化',
-          'date': '2026-12-11',
-          'dateRaw': '2026年12月11日',
-          'tags': [
-            '日常优化',
-            '优化',
-            '团队自定义模型',
-            '添加模型',
-            '修复'
-          ],
-          'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
-          'body': '日常优化\n优化\n- 团队自定义模型 ：已添加的模型会自动更新名称和可选上下文长度，无需手动确认。\n- 添加模型 ：团队模型列表加载失败时，可在当前窗口重试。已有配置会保留，也可继续手动添加个人模型。\n修复\n- 修复首页输入框的 @ 菜单在后台刷新时闪烁或跳回「最近使用」的问题。\n- 修复添加自定义模型时，「云端连接」标签未按界面语言显示的问题。\n2026年12月10日'
         }
       ]
     },
@@ -247,7 +247,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-24 17:06',
       'entryCount': 200,
       'entries': [
         {
@@ -327,7 +327,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-24 17:06',
       'entryCount': 20,
       'entries': [
         {
@@ -364,7 +364,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-24 17:06',
       'entryCount': 102,
       'entries': [
         {

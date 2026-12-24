@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-24',
   'updated': '2026-12-24',
-  'refreshedAt': '2026-12-24 08:37',
+  'refreshedAt': '2026-12-24 17:06',
   'total': 360,
   'benchmarks': [
     {
@@ -286,8 +286,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Text',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 417,
-      'lastResult': '2026-12-20',
+      'configs': 418,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_text',
       'aliases': [
         'arena',
@@ -302,8 +302,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Hard Prompts',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 417,
-      'lastResult': '2026-12-20',
+      'configs': 418,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_text_hard',
       'aliases': [
         'arena',
@@ -317,8 +317,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Coding',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 412,
-      'lastResult': '2026-12-20',
+      'configs': 413,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_text_coding',
       'aliases': [
         'arena'
@@ -331,8 +331,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena WebDev',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 174,
-      'lastResult': '2026-12-21',
+      'configs': 175,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_webdev',
       'aliases': [
         'arena',
@@ -346,8 +346,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Vision',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 172,
-      'lastResult': '2026-12-20',
+      'configs': 179,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_vision',
       'aliases': [
         'arena'
@@ -360,8 +360,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 79,
-      'lastResult': '2026-12-22',
+      'configs': 80,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent',
       'inIndex': true,
       'weight': 0.5
@@ -517,7 +517,7 @@ window.BENCH_CATALOG = {
       'name': 'AA Intelligence Index v5.1',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 110,
+      'configs': 111,
       'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/aa_intelligence_index_v5',
       'aliases': [
@@ -2377,7 +2377,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
       'configs': 401,
-      'lastResult': '2026-12-20',
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_text_math',
       'aliases': [
         'arena'
@@ -2390,8 +2390,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Creative Writing',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 415,
-      'lastResult': '2026-12-20',
+      'configs': 416,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_text_creative',
       'aliases': [
         'writing',
@@ -2404,8 +2404,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Instruction Following',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 417,
-      'lastResult': '2026-12-20',
+      'configs': 418,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_text_if',
       'aliases': [
         'instruction following',
@@ -2417,8 +2417,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Multi-turn',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 415,
-      'lastResult': '2026-12-20',
+      'configs': 416,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_text_multiturn',
       'aliases': [
         'multi turn',
@@ -2431,8 +2431,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Longer Queries',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 396,
-      'lastResult': '2026-12-20',
+      'configs': 397,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_text_longer',
       'aliases': [
         'long query',
@@ -2458,8 +2458,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Document',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 50,
-      'lastResult': '2026-12-20',
+      'configs': 54,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_document',
       'aliases': [
         'document arena',
@@ -2472,7 +2472,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
       'configs': 369,
-      'lastResult': '2026-12-20',
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_text_expert'
     },
     {
@@ -2480,8 +2480,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Task Completion',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 83,
-      'lastResult': '2026-12-22',
+      'configs': 82,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_task'
     },
     {
@@ -2489,8 +2489,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Text Factuality',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 193,
-      'lastResult': '2026-12-20',
+      'configs': 194,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_text_factuality',
       'aliases': [
         'factuality',
@@ -3378,7 +3378,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 215,
-      'lastResult': '2026-12-23',
+      'lastResult': '2026-12-24',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
         'design arena',
@@ -3393,7 +3393,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 84,
-      'lastResult': '2026-12-23',
+      'lastResult': '2026-12-24',
       'url': 'https://www.benchleader.com/benchmarks/designarena_agentic',
       'aliases': [
         'design arena',
@@ -3407,8 +3407,8 @@ window.BENCH_CATALOG = {
       'name': 'Design Arena Code',
       'publisher': 'Design Arena',
       'status': 'Active',
-      'configs': 209,
-      'lastResult': '2026-12-23',
+      'configs': 211,
+      'lastResult': '2026-12-24',
       'url': 'https://www.benchleader.com/benchmarks/designarena_code',
       'aliases': [
         'design arena',
@@ -3654,7 +3654,7 @@ window.BENCH_CATALOG = {
       'name': 'FrontierPhysics (AA)',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 119,
+      'configs': 120,
       'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/aa_frontierphysics',
       'inIndex': true,
@@ -3825,8 +3825,8 @@ window.BENCH_CATALOG = {
       'name': 'AA-3D',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 20,
-      'lastResult': '2026-12-11',
+      'configs': 22,
+      'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/aa_3d'
     },
     {
@@ -4250,8 +4250,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Index',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 79,
-      'lastResult': '2026-12-22',
+      'configs': 80,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_index',
       'aliases': [
         'arena',
@@ -4263,8 +4263,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Praise vs Complaint',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 83,
-      'lastResult': '2026-12-22',
+      'configs': 82,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_praise'
     },
     {
@@ -4272,8 +4272,8 @@ window.BENCH_CATALOG = {
       'name': 'Arena Agent Steerability',
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
-      'configs': 83,
-      'lastResult': '2026-12-22',
+      'configs': 82,
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_agent_steerability'
     },
     {

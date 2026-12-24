@@ -449,6 +449,7 @@ window.SEEN = {
     'llm|Seed-2.2-Turbo (max)': '2026-12-20',
     'tbench|Kimi K3.2 Flash': '2026-12-22',
     'tbench|Opus 5.6': '2026-12-22',
-    'tbench|Sonnet 5.6': '2026-12-22'
+    'tbench|Sonnet 5.6': '2026-12-22',
+    'llm|Hy4.1 flash (high)': '2026-12-24'
   }
 };

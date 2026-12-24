@@ -6,11 +6,11 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-24',
-  'refreshedAt': '2026-12-24 08:37',
+  'refreshedAt': '2026-12-24 17:06',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3641,
-    'afterMerge': 3613,
+    'afterToolDedupe': 3642,
+    'afterMerge': 3614,
     'needsZh': 2403,
     'translated': 2403,
     'untranslated': 0
@@ -2424,7 +2424,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 461,
+      'count': 462,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -5181,6 +5181,13 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
           'items': [
             {
+              'key': '444cb7d8-42',
+              'text': 'Qoder Bot 语音输入 ：在主对话中点击麦克风或长按输入框，即可将语音转为文字，编辑后发送',
+              'date': '2026-12-23',
+              'version': '0.6.12',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
+            {
               'key': '4e28264c-25',
               'text': '设备引用 ：在本机任务中输入 @ ，即可选择并引用已连接的设备',
               'date': '2026-12-18',
@@ -5321,7 +5328,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
             }
           ],
-          'count': 20
+          'count': 21
         },
         {
           'id': 'zcode',

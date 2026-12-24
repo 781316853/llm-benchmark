@@ -19,7 +19,7 @@ window.PRICING = {
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'updated': '2026-12-24',
-  'refreshedAt': '2026-12-24 08:37',
+  'refreshedAt': '2026-12-24 17:06',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -27,15 +27,15 @@ window.PRICING = {
   },
   'formula': '综合成本(¥/百万token) = cacheHitRate×缓存输入价 + (1−cacheHitRate−outputRatio)×输入价 + outputRatio×输出价',
   'stats': {
-    'planModels': 3046,
-    'withPricing': 2277,
-    'comparable': 1460,
+    'planModels': 3081,
+    'withPricing': 2306,
+    'comparable': 1489,
     'models': 134,
     'unresolved': 16,
-    'ranked': 44,
+    'ranked': 45,
     'supplemented': 2,
     'carriedOver': 1,
-    'seeded': 2,
+    'seeded': 0,
     'missingRanked': 1
   },
   'missingRanked': [
@@ -257,7 +257,7 @@ window.PRICING = {
       'cacheCnyPerM': 1.36,
       'outputCnyPerM': 136,
       'costPerM': 3.196,
-      'priceSource': 'official:anthropic'
+      'priceSource': 'codingplan.fyi'
     },
     {
       'id': 'Gemini 4 Carbon',
@@ -500,7 +500,7 @@ window.PRICING = {
       'cacheCnyPerM': 0.68,
       'outputCnyPerM': 68,
       'costPerM': 1.598,
-      'priceSource': 'official:anthropic'
+      'priceSource': 'codingplan.fyi'
     },
     {
       'id': 'GPT-6.1 Sol',
