@@ -148,13 +148,13 @@ function assemble(lines, sections, id) {
 // 静态挂载,其余由 js/app.js 的 DATA_SRC 在首屏渲染后空闲时注入。
 // cache-busting 版本号必须与 js/app.js 的 DATA_SRC 保持一致(两处同一份数据文件)。
 const DATA_VER = {
-  pricing: "20261223a", deepswe: "20261223a", deepswe_v10: "20261223a",
-  frontiercode: "20261223a", frontiercodeV11: "20261223a",
-  llm2014: "20261223a", arena_webdev: "20261223a", arena_agent: "20261223a",
-  arenaofbias: "20261223a", tbench: "20261223a", tbench_v3: "20261223a",
-  tbench_v2: "20261223a", hle_diamond: "20261223a", gpqa_diamond: "20261223a", modeldial: "20261223a", modeldial_subs: "20261223a",
-  releases: "20261223a", octathlon: "20261223a",
-  seen: "20261223a", news: "20261223a"
+  pricing: "20261224a", deepswe: "20261224a", deepswe_v10: "20261224a",
+  frontiercode: "20261224a", frontiercodeV11: "20261224a",
+  llm2014: "20261224a", arena_webdev: "20261224a", arena_agent: "20261224a",
+  arenaofbias: "20261224a", tbench: "20261224a", tbench_v3: "20261224a",
+  tbench_v2: "20261224a", hle_diamond: "20261224a", gpqa_diamond: "20261224a", modeldial: "20261224a", modeldial_subs: "20261224a",
+  releases: "20261224a", octathlon: "20261224a",
+  seen: "20261224a", news: "20261224a"
 };
 // 与 js/app.js 的 PAGE_EAGER 同源:总览要 17 个(benchSummary 读 10 个榜 + 新闻/发布时钟/套餐价),
 // 其它子页只要自己那一张表 + 新上榜标记所需的 seen。authority/plans/changelog 各自另有按需加载。

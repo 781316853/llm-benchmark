@@ -113,13 +113,23 @@ module.exports = {
     arena_webdev: {
       // Code Arena | WebDev(LMArena):前端 Web 开发权威竞技场,Elo 评分。
       // 官方站 https://arena.ai/leaderboard/code 有 Cloudflare 防护,直接抓取返 403。
-      // 主抓源(2026-11-26 起):llmbenchmark.ai 的 LMArena WebDev 每日快照表(114 个模型,
-      //   含 GPT-6.2 Astra/Sol、Gemini 4 Neon;页内 Dataset JSON-LD 的 dateModified 即数据日期)。
-      // 回退源:旧镜像 m.aitntnews.com/arena/code/(快照长期停在 2026-11-14,仅主源失败时兜底)。
-      url: "https://llmbenchmark.ai/benchmarks/lmarena-webdev",
+      // 主抓源(2026-12-24 起):LMArena 官方排行榜数据集 webdev 子集(latest parquet,category=overall),
+      //   ModelScope / Hugging Face / hf-mirror 三源并行,按 leaderboard_publish_date 选最新批次。
+      //   ⚠ 2026-11-26~12-24 用的 llmbenchmark.ai 只统计自家 catalog(自述「catalog 中 126 个模型有
+      //   LMArena WebDev 成绩」),官方 overall 子集实为 177 行 / 155 个 canonical(2026-12-23),
+      //   导致 Claude Opus 5.6、Kimi K3.2 Flash、Seed 2.1 Pro 等 11 个站内已有模型缺 WebDev 列。
+      // 回退源:llmbenchmark.ai HTML 每日快照(覆盖不全),再退旧镜像 m.aitntnews.com/arena/code/
+      //   (快照长期停在 2026-11-14);仅在官方数据集三镜像全部失败时兜底,不与官方数据混排。
+      // 字段:model_name/organization/rating/rating_lower/rating_upper/vote_count/rank/category/
+      //   leaderboard_publish_date;rating 为 Elo,rating_lower/upper 为 95% 区间两端。
+      url: "https://modelscope.cn/api/v1/datasets/lmarena-ai/leaderboard-dataset/resolve/master/webdev/latest-00000-of-00001.parquet",
+      fallbackUrl: "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/webdev/latest-00000-of-00001.parquet",
+      mirrorUrl: "https://hf-mirror.com/datasets/lmarena-ai/leaderboard-dataset/resolve/main/webdev/latest-00000-of-00001.parquet",
+      datasetUrl: "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+      htmlUrl: "https://llmbenchmark.ai/benchmarks/lmarena-webdev",
       legacyUrl: "https://m.aitntnews.com/arena/code/",
       officialUrl: "https://arena.ai/leaderboard/code",
-      host: "llmbenchmark.ai", src: "llmbenchmark"
+      host: "modelscope.cn", src: "selftest"
     },
     arenaofbias: {
       // 亿模亿样 · 模型效果对比(gallery.arenaofbias.icu):前端作品社区盲评 Elo 竞技场。

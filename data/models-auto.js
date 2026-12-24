@@ -4,10 +4,10 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-24',
   'stats': {
-    'total': 383,
-    'knownVendor': 355,
+    'total': 388,
+    'knownVendor': 360,
     'otherVendor': 28,
-    'skippedManual': 2796,
+    'skippedManual': 2833,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -244,6 +244,7 @@ window.MODEL_MAP_AUTO = {
       'color': '#E0855F',
       'aliases': [
         'Claude Opus 4.1',
+        'Claude Opus 4.1 (20250805)',
         'Claude Opus 4.1 (Thinking)',
         'Opus 4.1',
         'claude-opus-4-1-20250805',
@@ -429,23 +430,22 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'DeepSeek V3.2 Exp',
-      'vendor': 'DeepSeek',
-      'color': '#6E8CFF',
-      'aliases': [
-        'DeepSeek V3.2 Exp',
-        'DeepSeek V3.2-Exp',
-        'DeepSeek-V3.2-Exp',
-        'deepseek-v3p2-exp'
-      ],
-      'auto': true
-    },
-    {
       'id': 'DeepSeek V3.2 Speciale',
       'vendor': 'DeepSeek-AI',
       'color': '#9298A1',
       'aliases': [
         'DeepSeek V3.2 Speciale'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'DeepSeek V3.2-Exp',
+      'vendor': 'DeepSeek',
+      'color': '#6E8CFF',
+      'aliases': [
+        'DeepSeek V3.2-Exp',
+        'DeepSeek-V3.2-Exp',
+        'deepseek-v3p2-exp'
       ],
       'auto': true
     },
@@ -506,11 +506,21 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Devstral 2',
+      'vendor': 'Mistral',
+      'color': '#FF8A66',
+      'aliases': [
+        'Devstral 2'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Devstral Medium',
       'vendor': 'Mistral',
       'color': '#FF8A66',
       'aliases': [
         'Devstral Medium',
+        'Devstral Medium (2507)',
         'devstral-medium-2507'
       ],
       'auto': true
@@ -1258,6 +1268,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Granite 4.1 8B',
+      'vendor': 'IBM',
+      'color': '#9298A1',
+      'aliases': [
+        'Granite 4.1 8B'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Granite 4.2 30B',
       'vendor': 'IBM',
       'color': '#9298A1',
@@ -1376,6 +1395,7 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'Grok 4.20 Beta',
         'Grok 4.20 Beta (Reasoning)',
+        'Grok 4.20 Beta (Reasoning, 0309)',
         'grok-4-20-beta-non-reasoning',
         'grok-4-20-beta-reasoning'
       ],
@@ -1610,6 +1630,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#B79CFF',
       'aliases': [
         'K2.6 Thinking'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'KAT-Coder-Pro V1',
+      'vendor': 'KwaiKAT',
+      'color': '#9298A1',
+      'aliases': [
+        'KAT-Coder-Pro V1'
       ],
       'auto': true
     },
@@ -1981,6 +2010,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'MAI-Code-2.1',
+      'vendor': 'microsoft-ai',
+      'color': '#9298A1',
+      'aliases': [
+        'MAI-Code-2.1'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Magistral Medium',
       'vendor': 'Mistral',
       'color': '#FF8A66',
@@ -2099,6 +2137,8 @@ window.MODEL_MAP_AUTO = {
       'color': '#FFB84D',
       'aliases': [
         'MiMo-V2-Flash',
+        'MiMo-V2-Flash (Non-Thinking)',
+        'MiMo-V2-Flash (Thinking)',
         'mimo-v2-flash'
       ],
       'auto': true
@@ -2172,7 +2212,8 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'MiniMaxAI',
       'color': '#9298A1',
       'aliases': [
-        'MiniMax M2'
+        'MiniMax M2',
+        'MiniMax-M2'
       ],
       'auto': true
     },
@@ -3346,7 +3387,8 @@ window.MODEL_MAP_AUTO = {
       'color': '#C77DFF',
       'aliases': [
         'Seed-2.2-Turbo',
-        'Seed-2.2-Turbo (max)'
+        'Seed-2.2-Turbo (max)',
+        'Seed-2.2-turbo'
       ],
       'auto': true
     },
@@ -3546,6 +3588,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Trinity-Large-Preview'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'U2 Flash',
+      'vendor': 'unisound',
+      'color': '#9298A1',
+      'aliases': [
+        'U2 Flash'
       ],
       'auto': true
     },
