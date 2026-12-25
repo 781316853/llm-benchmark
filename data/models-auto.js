@@ -5,8 +5,8 @@ window.MODEL_MAP_AUTO = {
   'updated': '2026-12-25',
   'stats': {
     'total': 390,
-    'knownVendor': 361,
-    'otherVendor': 29,
+    'knownVendor': 362,
+    'otherVendor': 28,
     'skippedManual': 2841,
     'skippedNonModel': 5
   },
@@ -3554,7 +3554,7 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'SubQ Savant 1.5',
-      'vendor': '其他',
+      'vendor': 'Subquadratic',
       'color': '#9298A1',
       'aliases': [
         'SubQ Savant 1.5',
