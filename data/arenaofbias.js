@@ -9,15 +9,15 @@ window.ARENAOFBIAS = {
   'url': 'https://api.arenaofbias.icu/api/leaderboard?by=config',
   'boardUrl': 'https://gallery.arenaofbias.icu/#/leaderboard',
   'updated': '2026-12-25',
-  'refreshedAt': '2026-12-25 14:41',
+  'refreshedAt': '2026-12-25 23:54',
   'metric': 'Elo',
   'desc': '前端作品社区盲评竞技场:同一道题匿名盲评两件作品,按 Bradley-Terry 估计偏好强度并折算到 Elo 刻度(1000 为平均水平)。同一模型按推理强度分档多次测试,取最高分那一档计入综合分(权重 12%,属「第三方实测」组)。',
   'stats': {
-    'models': 113,
-    'configs': 359,
-    'votes': 65263,
-    'voters': 2411,
-    'tasks': 312
+    'models': 114,
+    'configs': 362,
+    'votes': 65575,
+    'voters': 2424,
+    'tasks': 313
   },
   'models': [
     {
@@ -25,11 +25,11 @@ window.ARENAOFBIAS = {
       'modelName': 'Claude Opus 5.6',
       'vendor': 'Anthropic',
       'effort': 'XHigh',
-      'score': 1562,
-      'interval': 155,
-      'games': 37,
-      'winRate': 0.959,
-      'tasks': 15,
+      'score': 1585,
+      'interval': 139,
+      'games': 48,
+      'winRate': 0.938,
+      'tasks': 18,
       'provisional': false,
       'configs': 2,
       'rank': 1
@@ -39,11 +39,11 @@ window.ARENAOFBIAS = {
       'modelName': 'GPT-6.3 Astra',
       'vendor': 'OpenAI',
       'effort': 'Persistent',
-      'score': 1515,
+      'score': 1519,
       'interval': 42,
-      'games': 495,
-      'winRate': 0.798,
-      'tasks': 83,
+      'games': 507,
+      'winRate': 0.8,
+      'tasks': 84,
       'provisional': false,
       'configs': 7,
       'rank': 2
@@ -53,10 +53,10 @@ window.ARENAOFBIAS = {
       'modelName': 'Claude Sonnet 5.6（灰度）',
       'vendor': 'Anthropic',
       'effort': 'Max',
-      'score': 1471,
+      'score': 1473,
       'interval': 56,
-      'games': 264,
-      'winRate': 0.814,
+      'games': 267,
+      'winRate': 0.815,
       'tasks': 34,
       'provisional': false,
       'configs': 1,
@@ -67,10 +67,10 @@ window.ARENAOFBIAS = {
       'modelName': 'GPT-6.3 Astra（灰度）',
       'vendor': 'OpenAI',
       'effort': 'XHigh',
-      'score': 1455,
+      'score': 1454,
       'interval': 72,
-      'games': 145,
-      'winRate': 0.797,
+      'games': 147,
+      'winRate': 0.793,
       'tasks': 22,
       'provisional': false,
       'configs': 1,
@@ -81,10 +81,10 @@ window.ARENAOFBIAS = {
       'modelName': 'Claude Fable 5.2',
       'vendor': 'Anthropic',
       'effort': 'XHigh',
-      'score': 1432,
-      'interval': 77,
-      'games': 127,
-      'winRate': 0.803,
+      'score': 1424,
+      'interval': 75,
+      'games': 129,
+      'winRate': 0.791,
       'tasks': 9,
       'provisional': false,
       'configs': 4,
@@ -95,10 +95,10 @@ window.ARENAOFBIAS = {
       'modelName': 'Claude Mythos 5.2',
       'vendor': 'Anthropic',
       'effort': 'XHigh',
-      'score': 1402,
-      'interval': 109,
-      'games': 57,
-      'winRate': 0.789,
+      'score': 1413,
+      'interval': 107,
+      'games': 59,
+      'winRate': 0.788,
       'tasks': 5,
       'provisional': false,
       'configs': 1,
@@ -109,10 +109,10 @@ window.ARENAOFBIAS = {
       'modelName': 'GPT-6.2 Astra',
       'vendor': 'OpenAI',
       'effort': 'Ultra',
-      'score': 1347,
-      'interval': 45,
-      'games': 341,
-      'winRate': 0.72,
+      'score': 1346,
+      'interval': 44,
+      'games': 349,
+      'winRate': 0.719,
       'tasks': 45,
       'provisional': false,
       'configs': 4,
@@ -123,10 +123,10 @@ window.ARENAOFBIAS = {
       'modelName': 'GPT-6.2 Astra（灰度）',
       'vendor': 'OpenAI',
       'effort': 'Max',
-      'score': 1342,
-      'interval': 57,
-      'games': 203,
-      'winRate': 0.717,
+      'score': 1337,
+      'interval': 56,
+      'games': 209,
+      'winRate': 0.708,
       'tasks': 15,
       'provisional': false,
       'configs': 3,
@@ -137,11 +137,11 @@ window.ARENAOFBIAS = {
       'modelName': 'DeepSeek V4.1 Flash 1214',
       'vendor': 'DeepSeek',
       'effort': 'Max',
-      'score': 1300,
+      'score': 1302,
       'interval': 28,
-      'games': 905,
-      'winRate': 0.598,
-      'tasks': 179,
+      'games': 945,
+      'winRate': 0.601,
+      'tasks': 181,
       'provisional': false,
       'configs': 3,
       'rank': 9
@@ -167,8 +167,8 @@ window.ARENAOFBIAS = {
       'effort': 'Max',
       'score': 1282,
       'interval': 23,
-      'games': 1439,
-      'winRate': 0.728,
+      'games': 1442,
+      'winRate': 0.726,
       'tasks': 48,
       'provisional': false,
       'configs': 7,
@@ -179,41 +179,41 @@ window.ARENAOFBIAS = {
       'modelName': 'GPT-6.2 Sol（灰度）',
       'vendor': 'OpenAI',
       'effort': 'Max',
-      'score': 1281,
+      'score': 1280,
       'interval': 33,
-      'games': 589,
-      'winRate': 0.661,
+      'games': 590,
+      'winRate': 0.66,
       'tasks': 40,
       'provisional': false,
       'configs': 4,
       'rank': 12
     },
     {
-      'name': 'kimi-k3.2-flash',
-      'modelName': 'Kimi K3.2 Flash',
-      'vendor': 'Moonshot AI',
-      'effort': 'Max',
-      'score': 1279,
-      'interval': 121,
-      'games': 41,
-      'winRate': 0.744,
-      'tasks': 19,
-      'provisional': false,
-      'configs': 1,
-      'rank': 13
-    },
-    {
       'name': 'minimax-m4',
       'modelName': 'MiniMax M4',
       'vendor': 'MiniMax',
       'effort': 'Medium',
-      'score': 1268,
+      'score': 1274,
       'interval': 92,
-      'games': 63,
-      'winRate': 0.587,
+      'games': 64,
+      'winRate': 0.594,
       'tasks': 8,
       'provisional': false,
       'configs': 7,
+      'rank': 13
+    },
+    {
+      'name': 'kimi-k3.2-flash',
+      'modelName': 'Kimi K3.2 Flash',
+      'vendor': 'Moonshot AI',
+      'effort': 'Max',
+      'score': 1271,
+      'interval': 102,
+      'games': 56,
+      'winRate': 0.688,
+      'tasks': 23,
+      'provisional': false,
+      'configs': 1,
       'rank': 14
     },
     {
@@ -222,9 +222,9 @@ window.ARENAOFBIAS = {
       'vendor': 'Google',
       'effort': 'Max',
       'score': 1266,
-      'interval': 74,
-      'games': 101,
-      'winRate': 0.634,
+      'interval': 73,
+      'games': 102,
+      'winRate': 0.632,
       'tasks': 13,
       'provisional': false,
       'configs': 2,
@@ -236,7 +236,7 @@ window.ARENAOFBIAS = {
       'vendor': 'Anthropic',
       'effort': 'XHigh',
       'score': 1265,
-      'interval': 123,
+      'interval': 122,
       'games': 32,
       'winRate': 0.672,
       'tasks': 1,
@@ -249,11 +249,11 @@ window.ARENAOFBIAS = {
       'modelName': 'Gemini Helium',
       'vendor': 'Google',
       'effort': 'XHigh',
-      'score': 1234,
-      'interval': 79,
-      'games': 91,
+      'score': 1235,
+      'interval': 76,
+      'games': 98,
       'winRate': 0.582,
-      'tasks': 26,
+      'tasks': 27,
       'provisional': false,
       'configs': 1,
       'rank': 17
@@ -263,7 +263,7 @@ window.ARENAOFBIAS = {
       'modelName': 'Gemini 4 Hydrogen',
       'vendor': 'Google',
       'effort': 'Extra',
-      'score': 1218,
+      'score': 1217,
       'interval': 78,
       'games': 90,
       'winRate': 0.639,
@@ -279,11 +279,11 @@ window.ARENAOFBIAS = {
       'effort': 'XHigh',
       'score': 1206,
       'interval': 26,
-      'games': 927,
+      'games': 938,
       'winRate': 0.554,
-      'tasks': 107,
+      'tasks': 109,
       'provisional': false,
-      'configs': 4,
+      'configs': 5,
       'rank': 19
     },
     {
@@ -291,10 +291,10 @@ window.ARENAOFBIAS = {
       'modelName': 'Claude Sonnet 5.5',
       'vendor': 'Anthropic',
       'effort': 'Max',
-      'score': 1201,
+      'score': 1200,
       'interval': 33,
-      'games': 522,
-      'winRate': 0.612,
+      'games': 524,
+      'winRate': 0.61,
       'tasks': 22,
       'provisional': false,
       'configs': 5,
@@ -319,10 +319,10 @@ window.ARENAOFBIAS = {
       'modelName': 'Gemini 4 Carbon',
       'vendor': 'Google',
       'effort': 'High',
-      'score': 1170,
+      'score': 1171,
       'interval': 29,
-      'games': 704,
-      'winRate': 0.568,
+      'games': 709,
+      'winRate': 0.569,
       'tasks': 55,
       'provisional': false,
       'configs': 4,
@@ -349,26 +349,12 @@ window.ARENAOFBIAS = {
       'effort': 'Max',
       'score': 1145,
       'interval': 13,
-      'games': 5497,
+      'games': 5504,
       'winRate': 0.596,
       'tasks': 93,
       'provisional': false,
       'configs': 7,
       'rank': 24
-    },
-    {
-      'name': 'gpt-6.3-luna-gray',
-      'modelName': 'GPT-6.3 Luna（灰度）',
-      'vendor': 'OpenAI',
-      'effort': 'Max',
-      'score': 1145,
-      'interval': 79,
-      'games': 86,
-      'winRate': 0.512,
-      'tasks': 20,
-      'provisional': false,
-      'configs': 1,
-      'rank': 25
     },
     {
       'name': 'gpt-6-astra-pro',
@@ -377,12 +363,12 @@ window.ARENAOFBIAS = {
       'effort': 'Default',
       'score': 1137,
       'interval': 23,
-      'games': 1079,
+      'games': 1083,
       'winRate': 0.566,
       'tasks': 18,
       'provisional': false,
       'configs': 1,
-      'rank': 26
+      'rank': 25
     },
     {
       'name': 'glm-5.4',
@@ -391,12 +377,40 @@ window.ARENAOFBIAS = {
       'effort': 'Max',
       'score': 1136,
       'interval': 53,
-      'games': 192,
-      'winRate': 0.531,
-      'tasks': 23,
+      'games': 197,
+      'winRate': 0.528,
+      'tasks': 24,
       'provisional': false,
       'configs': 2,
+      'rank': 26
+    },
+    {
+      'name': 'gpt-6.3-luna-gray',
+      'modelName': 'GPT-6.3 Luna（灰度）',
+      'vendor': 'OpenAI',
+      'effort': 'Max',
+      'score': 1136,
+      'interval': 78,
+      'games': 90,
+      'winRate': 0.5,
+      'tasks': 20,
+      'provisional': false,
+      'configs': 1,
       'rank': 27
+    },
+    {
+      'name': 'sensenova-6.9-flash',
+      'modelName': 'SenseNova 6.9 Flash',
+      'vendor': 'SenseTime',
+      'effort': 'Max',
+      'score': 1128,
+      'interval': 131,
+      'games': 26,
+      'winRate': 0.615,
+      'tasks': 8,
+      'provisional': true,
+      'configs': 1,
+      'rank': 28
     },
     {
       'name': 'qwen3.8-max',
@@ -410,20 +424,6 @@ window.ARENAOFBIAS = {
       'tasks': 1,
       'provisional': false,
       'configs': 4,
-      'rank': 28
-    },
-    {
-      'name': 'deepseek-v4.1-flash-1017',
-      'modelName': 'DeepSeek V4.1 Flash 1017',
-      'vendor': 'DeepSeek',
-      'effort': 'Low',
-      'score': 1117,
-      'interval': 43,
-      'games': 284,
-      'winRate': 0.56,
-      'tasks': 5,
-      'provisional': false,
-      'configs': 5,
       'rank': 29
     },
     {
@@ -433,8 +433,8 @@ window.ARENAOFBIAS = {
       'effort': 'XHigh',
       'score': 1117,
       'interval': 21,
-      'games': 1418,
-      'winRate': 0.545,
+      'games': 1426,
+      'winRate': 0.546,
       'tasks': 42,
       'provisional': false,
       'configs': 7,
@@ -455,6 +455,34 @@ window.ARENAOFBIAS = {
       'rank': 31
     },
     {
+      'name': 'deepseek-v4.1-flash-1017',
+      'modelName': 'DeepSeek V4.1 Flash 1017',
+      'vendor': 'DeepSeek',
+      'effort': 'Low',
+      'score': 1115,
+      'interval': 43,
+      'games': 286,
+      'winRate': 0.556,
+      'tasks': 5,
+      'provisional': false,
+      'configs': 5,
+      'rank': 32
+    },
+    {
+      'name': 'claude-opus-5',
+      'modelName': 'Claude Opus 5',
+      'vendor': 'Anthropic',
+      'effort': 'Max',
+      'score': 1108,
+      'interval': 77,
+      'games': 85,
+      'winRate': 0.606,
+      'tasks': 3,
+      'provisional': false,
+      'configs': 2,
+      'rank': 33
+    },
+    {
       'name': 'qwen3.8-flash-next',
       'modelName': 'Qwen3.8 Flash next',
       'vendor': 'Alibaba',
@@ -466,21 +494,21 @@ window.ARENAOFBIAS = {
       'tasks': 3,
       'provisional': false,
       'configs': 6,
-      'rank': 32
+      'rank': 34
     },
     {
       'name': 'claude-fable-5.1',
       'modelName': 'Claude Fable 5.1',
       'vendor': 'Anthropic',
       'effort': 'XHigh',
-      'score': 1107,
+      'score': 1106,
       'interval': 44,
-      'games': 272,
-      'winRate': 0.559,
+      'games': 273,
+      'winRate': 0.557,
       'tasks': 7,
       'provisional': false,
       'configs': 3,
-      'rank': 33
+      'rank': 35
     },
     {
       'name': 'qwen3.7-plus',
@@ -494,21 +522,7 @@ window.ARENAOFBIAS = {
       'tasks': 1,
       'provisional': false,
       'configs': 1,
-      'rank': 34
-    },
-    {
-      'name': 'claude-opus-5',
-      'modelName': 'Claude Opus 5',
-      'vendor': 'Anthropic',
-      'effort': 'Max',
-      'score': 1101,
-      'interval': 77,
-      'games': 84,
-      'winRate': 0.601,
-      'tasks': 3,
-      'provisional': false,
-      'configs': 2,
-      'rank': 35
+      'rank': 36
     },
     {
       'name': 'gemini-3.8-flash',
@@ -522,32 +536,18 @@ window.ARENAOFBIAS = {
       'tasks': 1,
       'provisional': true,
       'configs': 5,
-      'rank': 36
+      'rank': 37
     },
     {
       'name': 'gemini-4-argon',
       'modelName': 'Gemini 4 Argon',
       'vendor': 'Google',
       'effort': 'Max',
-      'score': 1096,
+      'score': 1097,
       'interval': 78,
       'games': 82,
       'winRate': 0.549,
       'tasks': 4,
-      'provisional': false,
-      'configs': 4,
-      'rank': 37
-    },
-    {
-      'name': 'qwen4.0-max',
-      'modelName': 'Qwen4 Max',
-      'vendor': 'Alibaba',
-      'effort': 'Max',
-      'score': 1096,
-      'interval': 54,
-      'games': 184,
-      'winRate': 0.519,
-      'tasks': 18,
       'provisional': false,
       'configs': 4,
       'rank': 38
@@ -558,13 +558,27 @@ window.ARENAOFBIAS = {
       'vendor': 'Alibaba',
       'effort': 'Max',
       'score': 1094,
-      'interval': 59,
-      'games': 155,
+      'interval': 58,
+      'games': 156,
       'winRate': 0.5,
       'tasks': 8,
       'provisional': false,
       'configs': 4,
       'rank': 39
+    },
+    {
+      'name': 'qwen4.0-max',
+      'modelName': 'Qwen4 Max',
+      'vendor': 'Alibaba',
+      'effort': 'Max',
+      'score': 1088,
+      'interval': 53,
+      'games': 189,
+      'winRate': 0.511,
+      'tasks': 18,
+      'provisional': false,
+      'configs': 4,
+      'rank': 40
     },
     {
       'name': 'qwen3.8-omni-flash',
@@ -578,35 +592,7 @@ window.ARENAOFBIAS = {
       'tasks': 1,
       'provisional': false,
       'configs': 1,
-      'rank': 40
-    },
-    {
-      'name': 'kimi-k3.1-pro',
-      'modelName': 'Kimi K3.1 Pro',
-      'vendor': 'Moonshot AI',
-      'effort': 'Max',
-      'score': 1082,
-      'interval': 17,
-      'games': 2199,
-      'winRate': 0.5,
-      'tasks': 89,
-      'provisional': false,
-      'configs': 3,
       'rank': 41
-    },
-    {
-      'name': 'muse-ember-1.1',
-      'modelName': 'Muse Ember 1.1',
-      'vendor': 'Meta',
-      'effort': 'Max',
-      'score': 1082,
-      'interval': 54,
-      'games': 186,
-      'winRate': 0.46,
-      'tasks': 26,
-      'provisional': false,
-      'configs': 1,
-      'rank': 42
     },
     {
       'name': 'gpt-5.5',
@@ -620,7 +606,35 @@ window.ARENAOFBIAS = {
       'tasks': 1,
       'provisional': true,
       'configs': 2,
+      'rank': 42
+    },
+    {
+      'name': 'kimi-k3.1-pro',
+      'modelName': 'Kimi K3.1 Pro',
+      'vendor': 'Moonshot AI',
+      'effort': 'Max',
+      'score': 1081,
+      'interval': 17,
+      'games': 2203,
+      'winRate': 0.499,
+      'tasks': 89,
+      'provisional': false,
+      'configs': 3,
       'rank': 43
+    },
+    {
+      'name': 'muse-ember-1.1',
+      'modelName': 'Muse Ember 1.1',
+      'vendor': 'Meta',
+      'effort': 'Max',
+      'score': 1077,
+      'interval': 54,
+      'games': 190,
+      'winRate': 0.453,
+      'tasks': 26,
+      'provisional': false,
+      'configs': 1,
+      'rank': 44
     },
     {
       'name': 'claude-opus-4.6',
@@ -634,7 +648,7 @@ window.ARENAOFBIAS = {
       'tasks': 2,
       'provisional': false,
       'configs': 3,
-      'rank': 44
+      'rank': 45
     },
     {
       'name': 'gpt-6-sol',
@@ -643,40 +657,40 @@ window.ARENAOFBIAS = {
       'effort': 'Max',
       'score': 1058,
       'interval': 19,
-      'games': 1621,
-      'winRate': 0.521,
+      'games': 1625,
+      'winRate': 0.519,
       'tasks': 25,
       'provisional': false,
       'configs': 6,
-      'rank': 45
+      'rank': 46
     },
     {
       'name': 'longcat-2.5',
       'modelName': 'LongCat 2.5',
       'vendor': 'Meituan',
       'effort': 'High',
-      'score': 1058,
-      'interval': 91,
-      'games': 61,
-      'winRate': 0.426,
+      'score': 1055,
+      'interval': 90,
+      'games': 62,
+      'winRate': 0.419,
       'tasks': 4,
       'provisional': false,
       'configs': 3,
-      'rank': 46
+      'rank': 47
     },
     {
       'name': 'grok-4.7',
       'modelName': 'Grok 4.7',
       'vendor': 'xAI',
       'effort': 'Default',
-      'score': 1053,
+      'score': 1052,
       'interval': 46,
       'games': 231,
       'winRate': 0.535,
       'tasks': 3,
       'provisional': false,
       'configs': 4,
-      'rank': 47
+      'rank': 48
     },
     {
       'name': 'deepseek-v4.1-flash',
@@ -690,21 +704,21 @@ window.ARENAOFBIAS = {
       'tasks': 6,
       'provisional': false,
       'configs': 5,
-      'rank': 48
+      'rank': 49
     },
     {
       'name': 'hungerg',
       'modelName': 'HungerG',
       'vendor': 'StepFun',
       'effort': 'XHigh',
-      'score': 1045,
+      'score': 1044,
       'interval': 104,
       'games': 42,
       'winRate': 0.5,
       'tasks': 1,
       'provisional': false,
       'configs': 2,
-      'rank': 49
+      'rank': 50
     },
     {
       'name': 'glm-5.3-flash-x',
@@ -718,7 +732,7 @@ window.ARENAOFBIAS = {
       'tasks': 3,
       'provisional': false,
       'configs': 2,
-      'rank': 50
+      'rank': 51
     },
     {
       'name': 'space-bunny',
@@ -727,12 +741,12 @@ window.ARENAOFBIAS = {
       'effort': 'High',
       'score': 1029,
       'interval': 45,
-      'games': 251,
+      'games': 253,
       'winRate': 0.504,
       'tasks': 3,
       'provisional': false,
       'configs': 3,
-      'rank': 51
+      'rank': 52
     },
     {
       'name': 'ernie-5.5-flash-preview',
@@ -746,7 +760,7 @@ window.ARENAOFBIAS = {
       'tasks': 2,
       'provisional': false,
       'configs': 3,
-      'rank': 52
+      'rank': 53
     },
     {
       'name': 'gpt-5.6-sol',
@@ -760,7 +774,7 @@ window.ARENAOFBIAS = {
       'tasks': 13,
       'provisional': false,
       'configs': 6,
-      'rank': 53
+      'rank': 54
     },
     {
       'name': 'hy4',
@@ -769,25 +783,11 @@ window.ARENAOFBIAS = {
       'effort': 'High',
       'score': 1025,
       'interval': 19,
-      'games': 1705,
-      'winRate': 0.453,
+      'games': 1712,
+      'winRate': 0.452,
       'tasks': 89,
       'provisional': false,
       'configs': 2,
-      'rank': 54
-    },
-    {
-      'name': 'mimo-v2.6-flash',
-      'modelName': 'MiMo V2.6 Flash',
-      'vendor': 'Xiaomi',
-      'effort': 'Max',
-      'score': 1025,
-      'interval': 74,
-      'games': 90,
-      'winRate': 0.506,
-      'tasks': 2,
-      'provisional': false,
-      'configs': 5,
       'rank': 55
     },
     {
@@ -795,28 +795,42 @@ window.ARENAOFBIAS = {
       'modelName': 'GPT-6.1 Terra',
       'vendor': 'OpenAI',
       'effort': 'Max',
-      'score': 1023,
+      'score': 1024,
       'interval': 34,
-      'games': 457,
-      'winRate': 0.488,
+      'games': 458,
+      'winRate': 0.489,
       'tasks': 20,
       'provisional': false,
       'configs': 3,
       'rank': 56
     },
     {
+      'name': 'mimo-v2.6-flash',
+      'modelName': 'MiMo V2.6 Flash',
+      'vendor': 'Xiaomi',
+      'effort': 'Max',
+      'score': 1024,
+      'interval': 74,
+      'games': 90,
+      'winRate': 0.506,
+      'tasks': 2,
+      'provisional': false,
+      'configs': 5,
+      'rank': 57
+    },
+    {
       'name': 'gemini-2.5-pro',
       'modelName': 'Gemini 2.5 Pro',
       'vendor': 'Google',
       'effort': 'Default',
-      'score': 1020,
+      'score': 1019,
       'interval': 74,
-      'games': 85,
-      'winRate': 0.541,
+      'games': 86,
+      'winRate': 0.535,
       'tasks': 6,
       'provisional': false,
       'configs': 1,
-      'rank': 57
+      'rank': 58
     },
     {
       'name': 'agnes-3.0-flash',
@@ -830,20 +844,6 @@ window.ARENAOFBIAS = {
       'tasks': 1,
       'provisional': true,
       'configs': 2,
-      'rank': 58
-    },
-    {
-      'name': 'swe-2.1',
-      'modelName': 'SWE-2.1',
-      'vendor': 'Cognition',
-      'effort': 'Max',
-      'score': 1017,
-      'interval': 54,
-      'games': 174,
-      'winRate': 0.471,
-      'tasks': 8,
-      'provisional': false,
-      'configs': 1,
       'rank': 59
     },
     {
@@ -851,7 +851,7 @@ window.ARENAOFBIAS = {
       'modelName': 'HY4 Preview',
       'vendor': 'Tencent',
       'effort': 'Max',
-      'score': 1014,
+      'score': 1013,
       'interval': 41,
       'games': 297,
       'winRate': 0.513,
@@ -859,6 +859,20 @@ window.ARENAOFBIAS = {
       'provisional': false,
       'configs': 3,
       'rank': 60
+    },
+    {
+      'name': 'swe-2.1',
+      'modelName': 'SWE-2.1',
+      'vendor': 'Cognition',
+      'effort': 'Max',
+      'score': 1012,
+      'interval': 53,
+      'games': 177,
+      'winRate': 0.463,
+      'tasks': 8,
+      'provisional': false,
+      'configs': 1,
+      'rank': 61
     },
     {
       'name': 'mimo-v2.6-pro',
@@ -872,7 +886,7 @@ window.ARENAOFBIAS = {
       'tasks': 13,
       'provisional': false,
       'configs': 3,
-      'rank': 61
+      'rank': 62
     },
     {
       'name': 'claude-sonnet-4.6',
@@ -886,34 +900,20 @@ window.ARENAOFBIAS = {
       'tasks': 1,
       'provisional': true,
       'configs': 1,
-      'rank': 62
+      'rank': 63
     },
     {
       'name': 'deepseek-r1',
       'modelName': 'DeepSeek R1',
       'vendor': 'DeepSeek',
       'effort': 'Default',
-      'score': 1007,
+      'score': 1008,
       'interval': 68,
       'games': 104,
       'winRate': 0.495,
       'tasks': 9,
       'provisional': false,
       'configs': 1,
-      'rank': 63
-    },
-    {
-      'name': 'glm-5.3',
-      'modelName': 'GLM 5.3',
-      'vendor': 'Z.ai',
-      'effort': 'Default',
-      'score': 998,
-      'interval': 114,
-      'games': 33,
-      'winRate': 0.485,
-      'tasks': 1,
-      'provisional': false,
-      'configs': 3,
       'rank': 64
     },
     {
@@ -923,7 +923,7 @@ window.ARENAOFBIAS = {
       'effort': 'Default',
       'score': 994,
       'interval': 17,
-      'games': 2429,
+      'games': 2430,
       'winRate': 0.453,
       'tasks': 40,
       'provisional': false,
@@ -949,10 +949,10 @@ window.ARENAOFBIAS = {
       'modelName': 'Seed 2.1 Pro',
       'vendor': 'ByteDance Seed',
       'effort': 'Default',
-      'score': 991,
+      'score': 990,
       'interval': 36,
-      'games': 401,
-      'winRate': 0.485,
+      'games': 402,
+      'winRate': 0.484,
       'tasks': 5,
       'provisional': false,
       'configs': 3,
@@ -977,7 +977,7 @@ window.ARENAOFBIAS = {
       'modelName': 'Gemini 3.6 Flash',
       'vendor': 'Google',
       'effort': 'Low',
-      'score': 986,
+      'score': 985,
       'interval': 133,
       'games': 24,
       'winRate': 0.5,
@@ -985,6 +985,20 @@ window.ARENAOFBIAS = {
       'provisional': true,
       'configs': 3,
       'rank': 69
+    },
+    {
+      'name': 'glm-5.3',
+      'modelName': 'GLM 5.3',
+      'vendor': 'Z.ai',
+      'effort': 'Max',
+      'score': 985,
+      'interval': 19,
+      'games': 1664,
+      'winRate': 0.478,
+      'tasks': 47,
+      'provisional': false,
+      'configs': 3,
+      'rank': 70
     },
     {
       'name': 'gpt-5.6-luna',
@@ -998,7 +1012,7 @@ window.ARENAOFBIAS = {
       'tasks': 13,
       'provisional': false,
       'configs': 5,
-      'rank': 70
+      'rank': 71
     },
     {
       'name': 'kimi-k2.8-preview',
@@ -1010,20 +1024,6 @@ window.ARENAOFBIAS = {
       'games': 418,
       'winRate': 0.493,
       'tasks': 9,
-      'provisional': false,
-      'configs': 2,
-      'rank': 71
-    },
-    {
-      'name': 'step-5',
-      'modelName': 'Step 5',
-      'vendor': 'StepFun',
-      'effort': 'High',
-      'score': 982,
-      'interval': 52,
-      'games': 194,
-      'winRate': 0.425,
-      'tasks': 11,
       'provisional': false,
       'configs': 2,
       'rank': 72
@@ -1061,14 +1061,28 @@ window.ARENAOFBIAS = {
       'modelName': 'SWE-2',
       'vendor': 'Cognition',
       'effort': 'Max',
-      'score': 972,
+      'score': 973,
       'interval': 33,
-      'games': 482,
-      'winRate': 0.461,
+      'games': 484,
+      'winRate': 0.463,
       'tasks': 10,
       'provisional': false,
       'configs': 3,
       'rank': 75
+    },
+    {
+      'name': 'step-5',
+      'modelName': 'Step 5',
+      'vendor': 'StepFun',
+      'effort': 'High',
+      'score': 972,
+      'interval': 50,
+      'games': 213,
+      'winRate': 0.397,
+      'tasks': 26,
+      'provisional': false,
+      'configs': 2,
+      'rank': 76
     },
     {
       'name': 'claude-haiku-5.5',
@@ -1077,25 +1091,11 @@ window.ARENAOFBIAS = {
       'effort': 'Max',
       'score': 971,
       'interval': 21,
-      'games': 1303,
+      'games': 1304,
       'winRate': 0.468,
       'tasks': 29,
       'provisional': false,
       'configs': 6,
-      'rank': 76
-    },
-    {
-      'name': 'step-5-preview',
-      'modelName': 'Step 5 Preview',
-      'vendor': 'StepFun',
-      'effort': 'Default',
-      'score': 971,
-      'interval': 87,
-      'games': 67,
-      'winRate': 0.44,
-      'tasks': 6,
-      'provisional': false,
-      'configs': 3,
       'rank': 77
     },
     {
@@ -1113,6 +1113,20 @@ window.ARENAOFBIAS = {
       'rank': 78
     },
     {
+      'name': 'step-5-preview',
+      'modelName': 'Step 5 Preview',
+      'vendor': 'StepFun',
+      'effort': 'Default',
+      'score': 970,
+      'interval': 87,
+      'games': 67,
+      'winRate': 0.44,
+      'tasks': 6,
+      'provisional': false,
+      'configs': 3,
+      'rank': 79
+    },
+    {
       'name': 'muse-wonder-full',
       'modelName': 'Muse Wonder Full',
       'vendor': 'Meta',
@@ -1124,7 +1138,7 @@ window.ARENAOFBIAS = {
       'tasks': 4,
       'provisional': false,
       'configs': 1,
-      'rank': 79
+      'rank': 80
     },
     {
       'name': 'gpt-6-luna',
@@ -1138,7 +1152,7 @@ window.ARENAOFBIAS = {
       'tasks': 13,
       'provisional': false,
       'configs': 5,
-      'rank': 80
+      'rank': 81
     },
     {
       'name': 'qwen4-35b-a3b',
@@ -1152,7 +1166,7 @@ window.ARENAOFBIAS = {
       'tasks': 31,
       'provisional': false,
       'configs': 4,
-      'rank': 81
+      'rank': 82
     },
     {
       'name': 'kimi-k3',
@@ -1166,7 +1180,7 @@ window.ARENAOFBIAS = {
       'tasks': 2,
       'provisional': false,
       'configs': 2,
-      'rank': 82
+      'rank': 83
     },
     {
       'name': 'muse-spark-1.3',
@@ -1180,7 +1194,7 @@ window.ARENAOFBIAS = {
       'tasks': 4,
       'provisional': false,
       'configs': 1,
-      'rank': 83
+      'rank': 84
     },
     {
       'name': 'grok-4.6',
@@ -1194,7 +1208,7 @@ window.ARENAOFBIAS = {
       'tasks': 2,
       'provisional': false,
       'configs': 2,
-      'rank': 84
+      'rank': 85
     },
     {
       'name': 'gemini-3.1-pro',
@@ -1208,7 +1222,7 @@ window.ARENAOFBIAS = {
       'tasks': 1,
       'provisional': false,
       'configs': 2,
-      'rank': 85
+      'rank': 86
     },
     {
       'name': 'deepseek-v4-pro',
@@ -1222,7 +1236,7 @@ window.ARENAOFBIAS = {
       'tasks': 10,
       'provisional': false,
       'configs': 3,
-      'rank': 86
+      'rank': 87
     },
     {
       'name': 'ling-3.2-flash',
@@ -1236,7 +1250,7 @@ window.ARENAOFBIAS = {
       'tasks': 4,
       'provisional': false,
       'configs': 2,
-      'rank': 87
+      'rank': 88
     },
     {
       'name': 'sensenova-6.8-flash-lite',
@@ -1250,20 +1264,6 @@ window.ARENAOFBIAS = {
       'tasks': 4,
       'provisional': false,
       'configs': 1,
-      'rank': 88
-    },
-    {
-      'name': 'doubao-seed-evolving',
-      'modelName': 'Doubao Seed Evolving',
-      'vendor': 'ByteDance Seed',
-      'effort': 'Max',
-      'score': 904,
-      'interval': 104,
-      'games': 45,
-      'winRate': 0.378,
-      'tasks': 3,
-      'provisional': false,
-      'configs': 2,
       'rank': 89
     },
     {
@@ -1281,74 +1281,88 @@ window.ARENAOFBIAS = {
       'rank': 90
     },
     {
+      'name': 'doubao-seed-evolving',
+      'modelName': 'Doubao Seed Evolving',
+      'vendor': 'ByteDance Seed',
+      'effort': 'Max',
+      'score': 903,
+      'interval': 104,
+      'games': 45,
+      'winRate': 0.378,
+      'tasks': 3,
+      'provisional': false,
+      'configs': 2,
+      'rank': 91
+    },
+    {
       'name': 'swe-2-flash',
       'modelName': 'SWE-2 Flash',
       'vendor': 'Cognition',
       'effort': 'Max',
       'score': 898,
-      'interval': 55,
-      'games': 176,
+      'interval': 54,
+      'games': 177,
       'winRate': 0.381,
       'tasks': 8,
       'provisional': false,
       'configs': 1,
-      'rank': 91
+      'rank': 92
     },
     {
       'name': 'hy4-flash',
       'modelName': 'HY4 Flash',
       'vendor': 'Tencent',
-      'effort': 'High',
-      'score': 874,
-      'interval': 44,
-      'games': 293,
-      'winRate': 0.343,
-      'tasks': 32,
+      'effort': 'Default',
+      'score': 879,
+      'interval': 64,
+      'games': 142,
+      'winRate': 0.327,
+      'tasks': 11,
       'provisional': false,
       'configs': 2,
-      'rank': 92
+      'rank': 93
     },
     {
       'name': 'openpangu-2.0-pro',
       'modelName': 'OpenPangu 2.0 Pro',
       'vendor': 'Huawei',
       'effort': 'Default',
-      'score': 874,
+      'score': 875,
       'interval': 44,
-      'games': 281,
-      'winRate': 0.386,
+      'games': 283,
+      'winRate': 0.387,
       'tasks': 24,
       'provisional': false,
       'configs': 1,
-      'rank': 93
+      'rank': 94
     },
     {
       'name': 'openpangu-2.0-flash',
       'modelName': 'OpenPangu 2.0 Flash',
       'vendor': 'Huawei',
       'effort': 'Default',
-      'score': 867,
+      'score': 866,
       'interval': 49,
-      'games': 220,
-      'winRate': 0.377,
+      'games': 221,
+      'winRate': 0.376,
       'tasks': 23,
       'provisional': false,
       'configs': 1,
-      'rank': 94
+      'rank': 95
     },
     {
       'name': 'seed-2.1-turbo',
       'modelName': 'Seed 2.1 Turbo',
       'vendor': 'ByteDance Seed',
       'effort': 'High',
-      'score': 848,
-      'interval': 77,
-      'games': 86,
-      'winRate': 0.366,
+      'score': 853,
+      'interval': 76,
+      'games': 87,
+      'winRate': 0.374,
       'tasks': 4,
       'provisional': false,
       'configs': 1,
-      'rank': 95
+      'rank': 96
     },
     {
       'name': 'grok-4.5',
@@ -1362,21 +1376,21 @@ window.ARENAOFBIAS = {
       'tasks': 1,
       'provisional': true,
       'configs': 1,
-      'rank': 96
+      'rank': 97
     },
     {
       'name': 'longcat-2.5-preview',
       'modelName': 'LongCat 2.5 Preview',
       'vendor': 'Meituan',
       'effort': 'High',
-      'score': 832,
+      'score': 833,
       'interval': 36,
-      'games': 438,
-      'winRate': 0.388,
+      'games': 439,
+      'winRate': 0.39,
       'tasks': 9,
       'provisional': false,
       'configs': 1,
-      'rank': 97
+      'rank': 98
     },
     {
       'name': 'hy3',
@@ -1390,7 +1404,7 @@ window.ARENAOFBIAS = {
       'tasks': 32,
       'provisional': false,
       'configs': 2,
-      'rank': 98
+      'rank': 99
     },
     {
       'name': 'mistral-large-4',
@@ -1404,7 +1418,7 @@ window.ARENAOFBIAS = {
       'tasks': 1,
       'provisional': false,
       'configs': 1,
-      'rank': 99
+      'rank': 100
     },
     {
       'name': 'composer-2.5',
@@ -1418,7 +1432,7 @@ window.ARENAOFBIAS = {
       'tasks': 1,
       'provisional': true,
       'configs': 2,
-      'rank': 100
+      'rank': 101
     },
     {
       'name': 'minimax-m3',
@@ -1432,7 +1446,7 @@ window.ARENAOFBIAS = {
       'tasks': 8,
       'provisional': false,
       'configs': 2,
-      'rank': 101
+      'rank': 102
     },
     {
       'name': 'seed-2.1-lite',
@@ -1441,12 +1455,12 @@ window.ARENAOFBIAS = {
       'effort': 'High',
       'score': 799,
       'interval': 62,
-      'games': 147,
-      'winRate': 0.306,
+      'games': 148,
+      'winRate': 0.307,
       'tasks': 6,
       'provisional': false,
       'configs': 1,
-      'rank': 102
+      'rank': 103
     },
     {
       'name': 'beam',
@@ -1460,21 +1474,21 @@ window.ARENAOFBIAS = {
       'tasks': 4,
       'provisional': false,
       'configs': 1,
-      'rank': 103
+      'rank': 104
     },
     {
       'name': 'kimi-k2.7-code',
       'modelName': 'Kimi K2.7 Code',
       'vendor': 'Moonshot AI',
       'effort': 'Default',
-      'score': 772,
+      'score': 771,
       'interval': 50,
       'games': 235,
       'winRate': 0.36,
       'tasks': 4,
       'provisional': false,
       'configs': 1,
-      'rank': 104
+      'rank': 105
     },
     {
       'name': 'deepseek-v3.2',
@@ -1488,7 +1502,7 @@ window.ARENAOFBIAS = {
       'tasks': 1,
       'provisional': true,
       'configs': 1,
-      'rank': 105
+      'rank': 106
     },
     {
       'name': 'openpangu-2.1-pro',
@@ -1502,21 +1516,21 @@ window.ARENAOFBIAS = {
       'tasks': 1,
       'provisional': false,
       'configs': 2,
-      'rank': 106
+      'rank': 107
     },
     {
       'name': 'xing4.1-preview',
       'modelName': 'Xing4.1-Preview',
       'vendor': 'China Telecom',
       'effort': 'Default',
-      'score': 725,
+      'score': 724,
       'interval': 122,
       'games': 39,
       'winRate': 0.231,
       'tasks': 7,
       'provisional': false,
       'configs': 1,
-      'rank': 107
+      'rank': 108
     },
     {
       'name': 'dots3-note',
@@ -1530,7 +1544,7 @@ window.ARENAOFBIAS = {
       'tasks': 9,
       'provisional': false,
       'configs': 1,
-      'rank': 108
+      'rank': 109
     },
     {
       'name': 'seed-2.1-pro-preview',
@@ -1544,7 +1558,7 @@ window.ARENAOFBIAS = {
       'tasks': 1,
       'provisional': true,
       'configs': 1,
-      'rank': 109
+      'rank': 110
     },
     {
       'name': 'inkling',
@@ -1558,21 +1572,21 @@ window.ARENAOFBIAS = {
       'tasks': 2,
       'provisional': false,
       'configs': 1,
-      'rank': 110
+      'rank': 111
     },
     {
       'name': 'xing4.0-29b-a4b',
       'modelName': 'Xing4.0-29B-A4B',
       'vendor': 'China Telecom',
       'effort': 'High',
-      'score': 643,
+      'score': 642,
       'interval': 138,
       'games': 31,
       'winRate': 0.258,
       'tasks': 3,
       'provisional': false,
       'configs': 1,
-      'rank': 111
+      'rank': 112
     },
     {
       'name': 'nemotron-3-ultra',
@@ -1586,7 +1600,7 @@ window.ARENAOFBIAS = {
       'tasks': 6,
       'provisional': false,
       'configs': 1,
-      'rank': 112
+      'rank': 113
     },
     {
       'name': 'solar-pro-4',
@@ -1600,7 +1614,7 @@ window.ARENAOFBIAS = {
       'tasks': 1,
       'provisional': true,
       'configs': 1,
-      'rank': 113
+      'rank': 114
     }
   ]
 };

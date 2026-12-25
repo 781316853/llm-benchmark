@@ -19,7 +19,7 @@ window.PRICING = {
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'updated': '2026-12-25',
-  'refreshedAt': '2026-12-25 14:41',
+  'refreshedAt': '2026-12-25 23:54',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -32,7 +32,7 @@ window.PRICING = {
     'comparable': 1497,
     'models': 136,
     'unresolved': 16,
-    'ranked': 46,
+    'ranked': 47,
     'supplemented': 2,
     'carriedOver': 1,
     'seeded': 0,

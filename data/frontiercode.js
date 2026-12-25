@@ -11,7 +11,7 @@ window.FRONTIERCODE = {
   'officialUrl': 'https://cognition.com/frontiercode',
   'version': '2.0',
   'updated': '2026-12-25',
-  'refreshedAt': '2026-12-25 14:41',
+  'refreshedAt': '2026-12-25 23:54',
   'stats': {
     'tasks': 132,
     'entries': 41

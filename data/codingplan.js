@@ -14,29 +14,29 @@ window.CODINGPLAN = {
   'supplementUrl': 'https://realapipricing.com/data/points.json',
   'updated': '2026-12-25',
   'siteUpdated': '2026.12.23',
-  'refreshedAt': '2026-12-25 14:41',
+  'refreshedAt': '2026-12-25 23:54',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
     'rows': 373,
     'points': 2117,
     'aliasMatched': 17,
-    'addedPlans': 58,
+    'addedPlans': 66,
     'rowsFromRealapi': 137,
     'priceMismatch': 0,
     'skippedTiered': 22,
     'duplicates': 0,
     'emptyPlans': 47,
-    'plans': 164,
+    'plans': 172,
     'fromCodingplan': 106,
-    'fromRealapi': 58,
-    'plansRows': 2325,
+    'fromRealapi': 66,
+    'plansRows': 2338,
     'realapi': {
-      'points': 416,
-      'plans': 75,
-      'rows': 335,
+      'points': 442,
+      'plans': 83,
+      'rows': 348,
       'fixed': 105,
-      'duplicates': 26,
+      'duplicates': 34,
       'skipped': 29
     }
   },
@@ -67,7 +67,7 @@ window.CODINGPLAN = {
       'url': 'https://realapipricing.com/',
       'repo': 'https://github.com/Fei2411/real-api-pricing',
       'license': 'MIT',
-      'generatedAt': '2026-12-20'
+      'generatedAt': '2026-12-25'
     }
   ],
   'groups': [
@@ -44925,6 +44925,26 @@ window.CODINGPLAN = {
             20
           ],
           'd': '2026-12-01~2026-12-02'
+        },
+        {
+          'm': 'DeepSeek V4.1 Flash',
+          't': '',
+          'u': 0.0522,
+          'q': [
+            157.5,
+            304.4,
+            1902.8,
+            3567.8
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': [
+            2.04,
+            0.0408,
+            8.16
+          ],
+          'd': '2026-12-23'
         }
       ]
     },
@@ -45013,6 +45033,26 @@ window.CODINGPLAN = {
             20
           ],
           'd': '2026-12-02'
+        },
+        {
+          'm': 'DeepSeek V4.1 Flash',
+          't': '',
+          'u': 0.021,
+          'q': [
+            787.4,
+            1522.2,
+            9514,
+            17838.7
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': [
+            2.04,
+            0.0408,
+            8.16
+          ],
+          'd': '2026-12-23'
         }
       ]
     },
@@ -45101,6 +45141,26 @@ window.CODINGPLAN = {
             20
           ],
           'd': '2026-12-02'
+        },
+        {
+          'm': 'DeepSeek V4.1 Flash',
+          't': '',
+          'u': 0.0168,
+          'q': [
+            1968.4,
+            3805.6,
+            23784.9,
+            44596.6
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': [
+            2.04,
+            0.0408,
+            8.16
+          ],
+          'd': '2026-12-23'
         }
       ]
     },
@@ -45189,6 +45249,26 @@ window.CODINGPLAN = {
             20
           ],
           'd': '2026-12-02'
+        },
+        {
+          'm': 'DeepSeek V4.1 Flash',
+          't': '',
+          'u': 0.1033,
+          'q': [
+            39.4,
+            76.1,
+            475.7,
+            891.9
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': [
+            2.04,
+            0.0408,
+            8.16
+          ],
+          'd': '2026-12-23'
         }
       ]
     },
@@ -45277,6 +45357,26 @@ window.CODINGPLAN = {
             20
           ],
           'd': '2026-12-02'
+        },
+        {
+          'm': 'DeepSeek V4.1 Flash',
+          't': '',
+          'u': 0.0147,
+          'q': [
+            3936.8,
+            7611.2,
+            47569.8,
+            89193.3
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': [
+            2.04,
+            0.0408,
+            8.16
+          ],
+          'd': '2026-12-23'
         }
       ]
     },
@@ -46298,6 +46398,278 @@ window.CODINGPLAN = {
           'p': null,
           'x': 1,
           'd': '2026-11-23'
+        }
+      ]
+    },
+    {
+      'slug': 'ra-minimax-minimax-m-plan-go-cn-闲时',
+      'name': 'MiniMax M Plan Go (CN) 闲时',
+      'platform': 'MiniMax',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 49.16,
+      'currency': '¥',
+      'feeCny': 49.16,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'DeepSeek V4.1 Flash',
+          't': '',
+          'u': 0.0529,
+          'q': [
+            76.9,
+            148.7,
+            929.6,
+            1743
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': [
+            2.04,
+            0.0408,
+            8.16
+          ],
+          'd': '2026-12-13'
+        }
+      ]
+    },
+    {
+      'slug': 'ra-minimax-minimax-m-plan-go-cn-annual-闲时',
+      'name': 'MiniMax M Plan Go (CN Annual) 闲时',
+      'platform': 'MiniMax',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 40.94,
+      'currency': '¥',
+      'feeCny': 40.94,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'DeepSeek V4.1 Flash',
+          't': '',
+          'u': 0.044,
+          'q': [
+            76.9,
+            148.7,
+            929.6,
+            1743
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': [
+            2.04,
+            0.0408,
+            8.16
+          ],
+          'd': '2026-12-13'
+        }
+      ]
+    },
+    {
+      'slug': 'ra-minimax-minimax-m-plan-explore-cn-闲时',
+      'name': 'MiniMax M Plan Explore (CN) 闲时',
+      'platform': 'MiniMax',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 119.34,
+      'currency': '¥',
+      'feeCny': 119.34,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'DeepSeek V4.1 Flash',
+          't': '',
+          'u': 0.0428,
+          'q': [
+            230.8,
+            446.2,
+            2788.8,
+            5229
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': [
+            2.04,
+            0.0408,
+            8.16
+          ],
+          'd': '2026-12-13'
+        }
+      ]
+    },
+    {
+      'slug': 'ra-minimax-minimax-m-plan-explore-cn-annual-闲时',
+      'name': 'MiniMax M Plan Explore (CN Annual) 闲时',
+      'platform': 'MiniMax',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 99.48,
+      'currency': '¥',
+      'feeCny': 99.48,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'DeepSeek V4.1 Flash',
+          't': '',
+          'u': 0.0357,
+          'q': [
+            230.8,
+            446.2,
+            2788.8,
+            5229
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': [
+            2.04,
+            0.0408,
+            8.16
+          ],
+          'd': '2026-12-13'
+        }
+      ]
+    },
+    {
+      'slug': 'ra-minimax-minimax-m-plan-build-cn-闲时',
+      'name': 'MiniMax M Plan Build (CN) 闲时',
+      'platform': 'MiniMax',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 470.49,
+      'currency': '¥',
+      'feeCny': 470.49,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'DeepSeek V4.1 Flash',
+          't': '',
+          'u': 0.0422,
+          'q': [
+            923.2,
+            1784.8,
+            11155.1,
+            20915.8
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': [
+            2.04,
+            0.0408,
+            8.16
+          ],
+          'd': '2026-12-13'
+        }
+      ]
+    },
+    {
+      'slug': 'ra-minimax-minimax-m-plan-build-cn-annual-闲时',
+      'name': 'MiniMax M Plan Build (CN Annual) 闲时',
+      'platform': 'MiniMax',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 392.09,
+      'currency': '¥',
+      'feeCny': 392.09,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'DeepSeek V4.1 Flash',
+          't': '',
+          'u': 0.0351,
+          'q': [
+            923.2,
+            1784.8,
+            11155.1,
+            20915.8
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': [
+            2.04,
+            0.0408,
+            8.16
+          ],
+          'd': '2026-12-13'
+        }
+      ]
+    },
+    {
+      'slug': 'ra-minimax-minimax-m-plan-scale-cn-闲时',
+      'name': 'MiniMax M Plan Scale (CN) 闲时',
+      'platform': 'MiniMax',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 1303.08,
+      'currency': '¥',
+      'feeCny': 1303.08,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'DeepSeek V4.1 Flash',
+          't': '',
+          'u': 0.0425,
+          'q': [
+            2538.7,
+            4908.2,
+            30676.5,
+            57518.5
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': [
+            2.04,
+            0.0408,
+            8.16
+          ],
+          'd': '2026-12-13'
+        }
+      ]
+    },
+    {
+      'slug': 'ra-minimax-minimax-m-plan-scale-cn-annual-闲时',
+      'name': 'MiniMax M Plan Scale (CN Annual) 闲时',
+      'platform': 'MiniMax',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'realapi',
+      'fee': 1085.89,
+      'currency': '¥',
+      'feeCny': 1085.89,
+      'dm': 1,
+      'models': [
+        {
+          'm': 'DeepSeek V4.1 Flash',
+          't': '',
+          'u': 0.0354,
+          'q': [
+            2538.7,
+            4908.2,
+            30676.5,
+            57518.5
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'DeepSeek',
+          'p': [
+            2.04,
+            0.0408,
+            8.16
+          ],
+          'd': '2026-12-13'
         }
       ]
     },
