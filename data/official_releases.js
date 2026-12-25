@@ -6,16 +6,16 @@
 // 口径:HLE 只收无工具行;GPQA 只认 GPQA(Diamond),SuperGPQA / MMLU 等不入。
 // 注:图表为图片、或表格结构非常规的发布页无法解析,其分数仍按 official-seeds.js 人工转录(T2)补充。
 window.OFFICIAL_RELEASES = {
-  'updated': '2026-12-22',
-  'refreshedAt': '2026-12-22 14:54',
+  'updated': '2026-12-25',
+  'refreshedAt': '2026-12-25 14:41',
   'sources': [
     'qwen-official',
     'tencent-official',
     'minimax-official'
   ],
   'stats': {
-    'releases': 22,
-    'models': 12,
+    'releases': 21,
+    'models': 11,
     'gpqa': 40,
     'hle': 33
   },
@@ -83,14 +83,6 @@ window.OFFICIAL_RELEASES = {
       'date': '2026-09-20',
       'title': 'Qwen-Image-2.1：小模强效，创改一体',
       'url': 'https://qwen.ai/blog?id=qwen-image-2.1'
-    },
-    {
-      'model': 'Qwen3.8-Flash-Next',
-      'vendor': 'Alibaba',
-      'src': 'qwen-official',
-      'date': '2026-08-26',
-      'title': 'Qwen3.8-Flash-Next：全新架构，迈向极致性价比',
-      'url': 'https://qwen.ai/blog?id=qwen3.8-flash-next'
     },
     {
       'model': 'Qwen3.8-LiveTranslate',
@@ -533,33 +525,6 @@ window.OFFICIAL_RELEASES = {
         'https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/9a5ea02f/2026082812375712_4bc904523b8bcc37e67fdae6c401eb16.mp4',
         'https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/a951c950/2026082809354790_6d512011649cd81abd12720eb8124af1.mp4',
         'https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/a951c950/2026082809325931_2e3539f1d78f75568838c2a647a7e9ff.mp4'
-      ],
-      'scores': null
-    },
-    {
-      'src': 'qwen-official',
-      'vendor': 'Alibaba',
-      'title': 'Qwen3.8-Flash-Next：全新架构，迈向极致性价比',
-      'date': '2026-08-26',
-      'url': 'https://qwen.ai/blog?id=qwen3.8-flash-next',
-      'models': [
-        'Qwen3.8-Flash-Next'
-      ],
-      'benchmarks': [
-        'DeepSWE',
-        'HLE',
-        'OSWorld',
-        'Agents\' Last Exam',
-        'JobBench',
-        'NL2Repo-Bench'
-      ],
-      'cover': 'https://img.alicdn.com/imgextra/i1/O1CN01ZxcR5nZsP9E3E9bs_!!6000000003536-2-tps-1590-954.png',
-      'images': [
-        'https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.8-Flash-Next/Qwen3.8-flash_banner_zh.jpg#center',
-        'https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.8-Flash-Next/architecture.png#center',
-        'https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.8-Flash-Next/qsa_arch.png#center',
-        'https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.8-Flash-Next/throughput.png#center',
-        'https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.8-Flash-Next/qwen-work-cn.png#center'
       ],
       'scores': null
     }

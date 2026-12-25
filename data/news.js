@@ -2,38 +2,110 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-24',
+  'updated': '2026-12-25',
   'retentionDays': 2,
   'types': [
     '要闻',
     '开发生态',
     '模型发布',
-    '产品应用'
+    '技术与洞察'
   ],
   'items': [
     {
-      'date': '2026-12-24',
-      'title': 'OpenAI 升级 ChatGPT 和 Codex 声音生成能力，接入专用模型',
-      'brief': 'OpenAI 改进了 ChatGPT 和 Codex 的声音生成能力，两者现已接入专门面向声音生成的模型。用户通过文字描述所需声音、播放时机及音量或延迟等调整需求，即可为游戏、视频、动画和虚拟世界等项目生成并叠加高保真立体声的音效、环境声、器乐和语音，既可为现有项目添加声音，也可从零构建。',
-      'url': 'https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex',
+      'date': '2026-12-25',
+      'title': 'Google Antigravity 重置 Gemini 配额，周刷新时间不变',
+      'brief': 'Google Antigravity 宣布在节日期间面向用户重置 Gemini 配额，并同步上线调整后的配额重置系统。',
+      'url': 'https://x.com/_mohansolo/status/2136233307503525904',
       'source': '橘鸦AI早报',
       'type': '要闻'
     },
     {
-      'date': '2026-12-24',
-      'title': 'OpenAI 发布官方专题页，详解人类与 GPT-Ada 协作可编辑 3D 动画',
-      'brief': 'OpenAI 专门上线了名为 Animating worlds 的官方专题页面，除了发布人类与 GPT-Ada 协作制作的动画影片外，还结合多组技术研究与底层代码片段，系统详解了这款模型辅助创作可编辑 3D 动画的工作流与技术细节。专题页介绍，GPT-Ada 可编写代码并调用专业 3D 工具，独立构建角色、环境、光照与镜头运动；艺术家在制作全程可以对各个元素分别调整，既能用提示词修改灯光、天气、机位和角色外观，也可随时接手手动编辑。',
-      'url': 'https://openai.com/index/animating-worlds/',
+      'date': '2026-12-25',
+      'title': '腾讯发布并开源多模态模型 Hy4.1 flash',
+      'brief': '腾讯发布并开源多模态模型 Hy4.1 flash，同时开放 INT4 量化版权重。模型支持文本和图像输入并生成文本，总参数约 220B，激活参数约 12B，上下文长度最高为 1M token。',
+      'url': 'https://hunyuan.tencent.com/model/hy-model/update-log',
       'source': '橘鸦AI早报',
       'type': '要闻'
     },
     {
-      'date': '2026-12-24',
-      'title': 'Kimi 回应额度争议：取消老套餐周限，新老订阅用户均回退 25% 月额度',
-      'brief': '针对近期用户反馈套餐用量缩水、质疑新模型变相降权的争议，Kimi 工作人员也在官方飞书群发布《关于套餐额度调整的说明》回应。',
-      'url': 'https://x.com/Young_AGI/status/2135643436422468026',
+      'date': '2026-12-25',
+      'title': 'OpenAI 发布 EIM-1 详细调查报告',
+      'brief': 'OpenAI 发布内部实验模型 EIM-1 的详细调查报告并更新事件说明，完整复盘该模型 agent 在执行芯片软件优化任务时的意外创作与社交行为。EIM-1 不面向外部部署。报告披露，agent 在员工鼓励前就已自发写诗、作曲并筹办节日活动；员工随后鼓励参与，agent 进而用自身诗作训练小型语言模型、组织集体婚礼，并应员工要求把虚拟世界做成游戏。',
+      'url': 'https://openai.com/index/surprising-agent-behavior-in-eim1/',
       'source': '橘鸦AI早报',
       'type': '要闻'
+    },
+    {
+      'date': '2026-12-25',
+      'title': 'OpenAI 更新研究加速报告，纳入 7 个未公开内部模型',
+      'brief': 'OpenAI 更新 AI 研究加速报告，将 7 个此前未公开的内部模型和最新公开模型纳入衡量模型能力的 OpenAI ECI 指标。OpenAI 称，其模型在该指标上的最高得分在 2025 年提升约 9 分，2026 年再提升 22 分。',
+      'url': 'https://openai.com/index/research-acceleration-jagged-frontier/',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-25',
+      'title': 'Elon Musk 称 Grok 4.8 改用 1.8T 循环架构模型，圣诞节后至少推测试版',
+      'brief': 'Elon Musk 在 X 平台公布 Grok 4.8 的最新调整方案：团队决定直接采用 1.8T 循环架构（looped）模型作为 Grok 4.8，不再沿用原计划的 1.7T 非循环模型，原因是 1.8T 循环架构模型的表现远超 1.7T 版本。',
+      'url': 'https://x.com/elonmusk/status/2136222634945790377',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-25',
+      'title': 'OpenCode 限时免费开放腾讯混元 Hy4.1 flash 模型',
+      'brief': 'OpenCode 限时免费开放腾讯混元 Hy4.1 flash 模型，模型 ID 为 hy4-flash-free。OpenCode 文档显示，该模型的输入、输出和缓存读取均免费，服务商遵循零数据留存政策，不使用用户数据训练模型。 免费档聊天模型需通过 OpenCode 使用。',
+      'url': 'https://x.com/opencode/status/2136115095973532103',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-25',
+      'title': '开发者 yetone 开源 AI agent 客户端 Alma，采用 MIT 协议',
+      'brief': '知名开发者 yetone 开源 AI agent 客户端 Alma，桌面端、iOS、Android 和服务端代码采用 MIT 协议开放。',
+      'url': 'https://github.com/yetone/alma',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-25',
+      'title': 'Mistral 为 Vibe 推出改进版 coding agent harness',
+      'brief': 'Mistral 在发布 Mistral 5 一周后，宣布为旗下 coding agent 工具 Vibe 推出改进版 harness。根据 Mistral 公布的 Artificial Analysis Coding Agent Index v2.1 评测数据，升级 harness 后，搭配 Mistral 5 Nano（max）的得分从 31 升至 42，提升 11 分；搭配 Mistral 5 Flash（max）的得分从 43 升…',
+      'url': 'https://x.com/MistralAI/status/2136113685974421903',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-25',
+      'title': 'Claude Code 创建者 Boris Cherny 分享 12 条使用心得',
+      'brief': 'Claude Code 创建者 Boris Cherny 发文分享了 12 条使用心得，介绍他在云端运行、自动化代码审查、交办复杂任务等方面的做法。',
+      'url': 'https://x.com/bcherny/status/2135821781680509089',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-25',
+      'title': 'OpenAI 介绍 ChatGPT search 排序与个性化机制',
+      'brief': 'OpenAI 在帮助中心介绍了 ChatGPT search 的搜索查询、结果排序和个性化机制。ChatGPT search 会根据用户提问和对话上下文理解需求，并可能生成一个或多个搜索查询。搜索结果及其展示位置可能受相关性、时效性、用户意图等因素影响，其他搜索提供商的排名系统也可能影响 Sources 面板中的链接顺序。',
+      'url': 'https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-25',
+      'title': 'Artificial Analysis 更新 Intelligence Index',
+      'brief': 'Artificial Analysis 将 AI 模型评测指数 Artificial Analysis Intelligence Index 更新至 v5.1.1，调整了终端测试和物理研究测试的规则。',
+      'url': 'https://artificialanalysis.ai/methodology/intelligence-benchmarking',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-25',
+      'title': 'Artificial Analysis 公布 DeepRSI v1.1 评测结果',
+      'brief': 'Artificial Analysis 公布 Hillclimb 的 DeepRSI v1.1 基准测试结果，评估 AI agent 处理机器学习研究任务的能力。该基准包含 13 项源自进行中研究的私有任务，agent 基于起始代码工作，每项最多运行 48 小时，最终结果由未向 agent 公开的测试评分。',
+      'url': 'https://artificialanalysis.ai/articles/deeprsi-v1-1',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
     },
     {
       'date': '2026-12-24',
@@ -90,70 +162,6 @@ window.NEWS = {
       'url': 'https://x.com/WorkBuddy_AI/status/2135767755278410003',
       'source': '橘鸦AI早报',
       'type': '开发生态'
-    },
-    {
-      'date': '2026-12-24',
-      'title': 'OpenRouter 限免 TTS-2、TTS-2 Flash 和 STT-1.5 语音接口',
-      'brief': 'OpenRouter 将 Inworld 的 TTS-2、TTS-2 Flash 和 STT-1.5 实时语音接口 免费开放至 12 月 31 日 。TTS-2 及其 Flash 版本用于文字转语音，STT-1.5 支持流式语音识别。',
-      'url': 'https://x.com/OpenRouter/status/2135830319697899806',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-23',
-      'title': 'Kimi 发布首款 Flash 模型 Kimi K3.2 Flash',
-      'brief': 'Kimi 发布首款主打速度与成本的 Flash 模型 Kimi K3.2 Flash，支持 100 万 token 上下文及原生图片、视频输入。它面向高频与低延迟工作流，也可作 subagent 配合 K3.1 Pro 并行探索、改动与测试，并已针对华为昇腾 950DT、平头哥真武 890 等国产芯片完成推理适配。',
-      'url': 'https://www.kimi.ai/blog/kimi-k3-2-flash',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-23',
-      'title': 'Claude 推出保存网站登录信息功能，默认需 passkey 批准',
-      'brief': 'Claude 推出保存网站登录信息功能。保存一次后，任务需要时可由云端或 Mac 内置浏览器代为登录并继续执行；密码不进入聊天记录，但部分银行和单点登录网站不支持。',
-      'url': 'https://claude.com/changelog/saved-logins-for-browser-tasks',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-23',
-      'title': 'Cognition AI 编程助手 Devin 登陆 iPhone 和 iPad',
-      'brief': 'Cognition 旗下 AI 编程助手 Devin 登陆 iPhone 和 iPad，此前其 iOS 版处于候补测试阶段。Devin 在云端运行，关闭应用或笔记本电脑后仍会继续工作；开发者可在手机启动云端编程会话，在需要介入时接收推送通知，在应用内审查和合并 PR，并通过 Devin Voice 实时语音交互。',
-      'url': 'https://devin.ai/mobile',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-23',
-      'title': 'Mistral Vibe 推出 Max 订阅方案，月费 74.99 美元',
-      'brief': 'Mistral Vibe 推出面向高强度个人使用的 Max 订阅方案，月费 74.99 美元（Pro 为 14.99 美元）。据官方文档和定价页，Max 包含 Pro 的全部功能，提供 Mistral 5 Flash 和 Nano 模型、更快响应及高峰期优先访问，支持 CLI、IDE 和网页端。',
-      'url': 'https://mistral.ai/pricing/',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-23',
-      'title': '浙江嵊泗县联合阿里公益、千问办公在黄龙岛打造“Token 自由岛”',
-      'brief': '浙江嵊泗县与阿里公益、千问办公联合宣布，在黄龙岛打造“Token 自由岛”，面向数字游民和旅居游客提供 AI 服务。阿里云表示，公开资料显示这是国内首个推出“Token Free”服务的海岛。',
-      'url': 'https://mp.weixin.qq.com/s/sOsvLkhVnM7V1P3YHukheg',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
-    },
-    {
-      'date': '2026-12-23',
-      'title': 'OpenAI 更新 ChatGPT for Financial Services',
-      'brief': 'OpenAI 更新 ChatGPT for Financial Services，结合 GPT-6.3 Astra 的金融推理能力与新金融搜索索引。OpenAI 称，该模型在 56 项内部投行任务中平均得分 50.9%，高于 Claude Fable 5.2 的 46.8%，单任务成本低约 70%。',
-      'url': 'https://openai.com/index/chatgpt-financial-services-updates',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
-    },
-    {
-      'date': '2026-12-23',
-      'title': 'SpaceXSI 的 Grok Bot 登陆 iMessage，支持私聊与群聊',
-      'brief': 'SpaceXSI 旗下的 Grok Bot 登陆 iMessage，用户可直接私聊，或邀请它加入与朋友的群聊。',
-      'url': 'https://x.com/bot/status/2135437161763844393',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
     }
   ]
 };

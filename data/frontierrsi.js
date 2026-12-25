@@ -1,4 +1,4 @@
-// 数据源:FrontierRSI v1.1(frontier-rsi.org,指纹更新 2026-12-24)
+// 数据源:FrontierRSI v1.1(frontier-rsi.org,指纹更新 2026-12-25)
 // 来源:https://frontier-rsi.org/data.js
 // 口径:27 个 RSI 任务(预训练/后训练/推理/内核),每任务 agent 实际改进后按 reward 0-1 打分;
 //      score=跨任务 avg 平均 ×100(%);categories=各领域均分
@@ -7,8 +7,8 @@ window.FRONTIERRSI = {
   'source': 'FrontierRSI v1.1',
   'url': 'https://frontier-rsi.org/data.js',
   'officialUrl': 'https://frontier-rsi.org/',
-  'updated': '2026-12-24',
-  'refreshedAt': '2026-12-25 07:09',
+  'updated': '2026-12-25',
+  'refreshedAt': '2026-12-25 14:41',
   'stats': {
     'models': 18,
     'tasks': 27
