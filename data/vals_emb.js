@@ -9,7 +9,7 @@ window.VALSEMB = {
   'officialUrl': 'https://www.vals.ai/benchmarks/emb-v1-1',
   'version': '1.1',
   'updated': '2026-12-22',
-  'refreshedAt': '2026-12-26 16:57',
+  'refreshedAt': '2026-12-27 00:33',
   'stats': {
     'models': 61
   },

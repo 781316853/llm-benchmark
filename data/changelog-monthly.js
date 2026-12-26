@@ -6,7 +6,7 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-26',
-  'refreshedAt': '2026-12-26 16:57',
+  'refreshedAt': '2026-12-27 00:33',
   'stats': {
     'months': 22,
     'afterToolDedupe': 3643,
@@ -5069,8 +5069,8 @@ window.CHANGELOG_MONTHLY = {
               'key': 'afaac140-45',
               'text': '新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 @Magolor',
               'date': '2026-12-26',
-              'version': '0.4.0-alpha.2',
-              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2'
+              'version': '0.4.0-rc.1',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1'
             },
             {
               'key': '38711dd8-50',

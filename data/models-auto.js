@@ -7,7 +7,7 @@ window.MODEL_MAP_AUTO = {
     'total': 391,
     'knownVendor': 363,
     'otherVendor': 28,
-    'skippedManual': 2841,
+    'skippedManual': 2842,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -1834,7 +1834,9 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'inclusionAI',
       'color': '#8FD97A',
       'aliases': [
-        'Ling 3.3 Flash'
+        'Ling 3.3 Flash',
+        'Ling-3.3-Flash',
+        'Ling-3.3-flash'
       ],
       'auto': true
     },
