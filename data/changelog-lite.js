@@ -2,8 +2,8 @@
 // 每个工具只保留最近 2 条(页面显示上限)+ entryCount(全量条数);
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
-  'updated': '2026-12-24',
-  'refreshedAt': '2026-12-24 08:37',
+  'updated': '2026-12-26',
+  'refreshedAt': '2026-12-26 16:57',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -14,7 +14,7 @@ window.CHANGELOG = {
       'kind': 'github',
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'stale',
-      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=3',
+      'error': 'aborted',
       'lastOkAt': '2026-12-24 03:12',
       'entryCount': 142,
       'entries': [
@@ -48,9 +48,19 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
-      'entryCount': 292,
+      'lastOkAt': '2026-12-26 16:57',
+      'entryCount': 293,
       'entries': [
+        {
+          'version': '2.1.358',
+          'title': 'v2.1.358',
+          'date': '2026-12-24',
+          'dateRaw': '2026-12-24T03:55:01Z',
+          'tags': [],
+          'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.358',
+          'body': '## 有哪些变化\n\n- Windows：改进了自动模式，以检查 Git Bash 中目标未写出的 `rm`，例如 `cd out && rm -rf *`，而不是询问或拒绝',
+          'h': 'a7dc1a1d'
+        },
         {
           'version': '2.1.357',
           'title': 'v2.1.357',
@@ -60,16 +70,6 @@ window.CHANGELOG = {
           'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.357',
           'body': '## 有哪些变化\n\n- 错误修复和可靠性改进',
           'h': '19668ef4'
-        },
-        {
-          'version': '2.1.356',
-          'title': 'v2.1.356',
-          'date': '2026-12-22',
-          'dateRaw': '2026-12-22T18:45:18Z',
-          'tags': [],
-          'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.356',
-          'body': '## 有哪些变化\n\n- 错误修复和可靠性改进',
-          'h': '9677c074'
         }
       ]
     },
@@ -81,7 +81,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-26 16:57',
       'entryCount': 500,
       'entries': [
         {
@@ -125,7 +125,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-26 16:57',
       'entryCount': 108,
       'entries': [
         {
@@ -161,9 +161,26 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
-      'entryCount': 55,
+      'lastOkAt': '2026-12-26 16:57',
+      'entryCount': 56,
       'entries': [
+        {
+          'version': '0.4.0-alpha.2',
+          'title': 'v0.4.0-alpha.2',
+          'date': '2026-12-26',
+          'dateRaw': '2026-12-26T07:14:45Z',
+          'tags': [
+            '新增功能',
+            'New Features',
+            '体验优化',
+            '问题修复',
+            '其他变更',
+            'Improvements'
+          ],
+          'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2',
+          'body': '新增功能\n\n- 新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 @Magolor\n\n### 体验优化\n\n- 改善长会话界面在滚动、输入、输出、切换时的流畅度。 @imccyu\n- 改善插件与连接器推荐卡布局、间距、图标和异常处理。 @Yifffan\n- 聊天文本引用优化引用检测机制，保留正文的 Markdown 格式。 @yudshj\n- 新会话沿用智能体团队协作开关状态。 @Dudu-0223\n\n### 问题修复\n\n- 修复 Fork 子代理未包含当次轮次上下文的问题。 @Dudu-0223\n- 修复 DeepSeek 模型低像素预算下图片缩小造成不必要的画质损失的问题。 @Kingwl\n- 修复 Windows CUA 在多显示器缩放比例不同时点击和拖拽位置偏移的问题。 @huoyaoyuan\n- 修复在自定义 MCP 服务器页面保存密钥后「测试连接」一直不可用、需切换页面才能恢复的问题。 @grllll\n- 修复 Windows 版 Python SDK 运行时从非系统盘启动时找不到内置原生模块的问题。 @LegGasai\n- 修复查看智能体工具摘要把根智能体计入子智能体数量的问题。 @yudshj\n\n### 其他变更\n\n- 调整上下文压缩机制：推迟压缩时机并在压缩时直接生成摘要并完整保留工具结果，自定义配置需按升级指南检查。 @grllll\n- 同步 Cordis 上游 Fiber 任务能力：`Fiber` 新增 `signal` 与 `task()`，用于在卸载时中止并等待异步任务完成。 @shigma\n- Computer Use 操作说明改为按需通过 `cua` 技能加载，减少系统提示词长度和上下文开销。 @kermanx\n- PTC 运行时统一使用 `scoped-repl` 执行模式，弃用其他模式配置选项，自定义配置需按升级指南迁移。 @kermanx\n- 使用 `agents.create` 代替 `AgentLoop.create` 创建 Agent，请按升级指南迁移。 @Dudu-0223\n- 拆分 Forge 服务为 `status`、`actions`、`code`、`review`、`discussion`、`viewer` 六个子服务，请按升级指南迁移。 @LegGasai\n- 支持删除指定 Workspace 所有会话接口，`workspace/session-stop` 参数调整，请按升级指南迁移。 @sjw1231\n- 默认 TypeScript 编译器调整为 7.1，TypeScript 6 作为旧版回退选项。 @imccyu\n\nNew Features\n\n- Add session full-text search: the sidebar now searches session titles, message text, thinking, and tool calls, and the model search tools use the same index. by @Magolor\n\n### Improvements\n\n- Improve responsiveness in long conversations while scrolling, typing, streaming, and switching. by @imccyu\n- Improve the layout, spacing, icons, and error handling of plugin and connector recommendation cards. by @Yifffan\n- Improve chat text quoting: refine quote detection and preserve Markdown formatting in quoted content. by @yudshj\n- New sessions inherit the agent team toggle state. by @Dudu-0223\n\n### Bug Fixes\n\n- Fix forked subagents missing context from the current turn. by @Dudu-0223\n- Fix unnecessary image quality loss from downscaling under the DeepSeek low pixel budget. by @Kingwl\n- Fix Windows CUA clicks and drags being offset when monitors use different display scaling. by @huoyaoyuan\n- Fix the Test connection button staying disabled after saving a secret on a custom MCP server page until you switch pages. by @grllll\n- Fix the Windows Python SDK runtime failing to find bundled native modules when launched from a non-system drive. by @LegGasai\n- Fix the view agents tool summary counting the root agent as a subagent. by @yudshj\n\n### Chores\n\n- Adjust context compaction: compaction now happens later and generates summaries directly while keeping tool results intact; check custom configs against the upgrade guide. by @grllll\n- Sync upstream Cordis fiber task support: `Fiber` now exposes `signal` and `task()` to abort and await async work during unload. by @shigma\n- Computer Use instructions now load on demand through the `cua` skill, reducing system prompt length and context overhead. by @kermanx\n- Standardize the PTC runtime on `scoped-repl`, deprecate other execution-mode options, and follow the upgrade guide to migrate custom configs. by @kermanx\n- Use `agents.create` instead of `AgentLoop.create` to create agents; see the upgrade guide for migration. by @Dudu-0223\n- Split the Forge service into six sub-services (`status`, `actions`, `code`, `review`, `discussion`, `viewer`); see the upgrade guide for migration. by @LegGasai\n- Add an API to delete all sessions in a specified Workspace, and update the `workspace/session-stop` parameters; see the upgrade guide for migration. by @sjw1231\n- TypeScript 7.1 is now the default compiler, with TypeScript 6 available as the legacy fallback. by @imccyu\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.4.0-alpha.1...dsh-v0.4.0-alpha.2',
+          'h': '81e6e4b0'
+        },
         {
           'version': '0.4.0-alpha.1',
           'title': 'v0.4.0-alpha.1',
@@ -180,18 +197,6 @@ window.CHANGELOG = {
           'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1',
           'body': '新增功能\n\n- 新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。 @tianyicui\n- 工作区支持配置多个本地目录。 @LegGasai\n\n### 体验优化\n\n- 改进 CUA 键鼠操作，新增鼠标相对位移，并改善系统键鼠授权与目标应用激活机制。 @CreatixChu, @Tuyixiang\n- CUA 在审批、提问或方案评审等待时显示暂停状态，同时新增状态提示胶囊。 @Tuyixiang\n- 改进 MCP 服务器导入：新增 Kimi Code、ZCode 和 Antigravity 来源，并优化导入列表的展示与提示。 @grllll\n- 改善对话输入框的统计展示，生成速度在会话首个步骤结束后显示，轮数和步数按会话统计展示。 @tianyicui\n- 改善 Forge 变更视图中大型 diff 的悬停交互流畅度。 @yudshj\n- 改善侧栏 PDF 与 Office 文档预览：长文档滚动和缩放更流畅。 @yudshj\n- 插件管理采用双栏导航并固定搜索框，连接器与自定义 MCP 服务器在侧栏呈现，优化 Computer Use 详情。 @lsdsjy, @winewill, @Yifffan\n- 改善停止后的排队消息体验，可通过输入框主按钮恢复发送队列中的消息。 @liukx0205\n- 改善会话面板的后台任务列表：隐藏尚未转入后台的前台命令，并优先显示任务描述。 @Tuyixiang\n\n### 问题修复\n\n- 修复自定义模型发送长截图时请求被模型服务拒绝的问题。 @CreatixChu\n- 修复模型流式输出时模型选择菜单和上下文用量面板偏离触发按钮的问题。 @LegGasai\n- 修复登录后空白页面中问候语偶现的问题。 @ZiyaZhang\n- 修复 QQ 与飞书 IM 渠道的图片显示、文件上传、斜杠命令识别、键盘按钮交互，以及宿主重启后的流式续写和中断来源判断问题。 @std-microblock\n- 修复 macOS 系统窗口截屏选中 CUA 提示面板导致失败的问题。 @yudshj\n- 修复在右侧栏嵌入页面松开鼠标后浮窗继续跟随指针的问题。 @yudshj\n- 修复切换会话时右侧栏布局过渡导致正文重排和阅读位置偏移的问题。 @turtle2099, @07akioni, @Yifffan, @std4453\n- 修复 Windows 上并发创建 Session 时 Session 列表偶发读取失败的问题。 @tianyicui\n- 修复桌面端在插件保持长连接时更新重启超时的问题，确认弹窗会提示将被中断的会话和后台任务。 @winewill\n- 修复 Windows 上代码评审页读取 GitHub 数据的问题，并在需要时提示安装 gh 或 glab。 @LegGasai\n- LiveShare 支持分享 PTC 会话、支持在输入框中上传图片和文件。 @mektpoy\n- 修复工作区变更快照非预期触发仓库 Git 过滤器、钩子和文件监视器的问题。 @CreatixChu\n- 修复桌面端可能丢失更新渠道订阅的问题。 @winewill\n- 修复在路径文本中点击加号菜单立即关闭的问题。 @std4453\n- 修复修改系统提示词的身份、运行时上下文和工具顺序配置时触发服务重启的问题。 @LegGasai\n- 修复 macOS CUA 对常见按键别名报未知键名的问题。 @turtle2099\n\n### 其他变更\n\n- 调整 Cordis 关联服务键名分隔符由 . 改为 :，历史写法仍兼容，请按升级指南迁移。 @shigma\n- 调整 Cordis 事件监听选项，ctx.on() 和 ctx.once() 仅接受 EventOptions 对象，请按升级指南迁移。 @shigma\n- 升级 pi-ai 依赖至 1.11.0。 @LegGasai\n- 调整上下文压缩与输出上限：替换全部已应答历史并引用近期对话，摘要请求放不下时缩小和重试，输出超上限时尝试调低和重试。 @grllll\n- 调整模型设置默认值：新增 DeepSeek 模型默认启用文本和图片输入，Off 推理档位支持编辑 API 参数值。 @LegGasai\n- 重构 Session fork 接口，统一分支会话创建流程，并修复崩溃后的 Session 创建分支包含崩溃轮次的问题，开发者请按照指南适配。 @liukx0205\n- Agent 重构启动接口至 AgentFactory.start，开发者按升级指南迁移。 @Dudu-0223\n- Agent/SubAgent 重构接口，移除 agentCarrier、parentAgentOptionsForDelegation 导出，相关插件按升级指南迁移。 @Dudu-0223\n- Agent Loop 模型请求结束由 agent/request-finish 取代 agent/request-error 事件，请按升级指南迁移。 @grllll\n- 调整系统提示词，在标准、PTC 和创造模式中引导编码助手在多步工具任务中简短汇报进展。 @Dudu-0223\n- 支持自动启用创造模式生成的插件，不需要在插件管理页面手动启用。 @Dudu-0223\n- 移除 workflow 和 Ralph 工具，相关自定义配置需按升级指南适配。 @Dudu-0223\n- 移除子代理结构化输出协议，调用方改为读取最终回复，迁移方式见升级指南。 @Dudu-0223\n- run_code 获得沙箱提权后，程序内工具调用沿用该权限。 @kermanx\n- 调整 PTC 的 tools:sdk 提示词结构，按工具分节列出说明、入参和 tools. 函数签名。 @kermanx\n- 自定义预设和插件改为直接声明原生或 PTC 工具注册表，移除 @deepseek-ai/dsh-agent-tool-presentation，迁移方式见升级指南。 @tianyicui\n- SessionPersistence 新增 capabilities 和 reserveDeletion 接口。 @sjw1231\n- 拆分工作树相关逻辑独立于 Forge 代码评审，相关接口按升级指南迁移。 @LegGasai\n- 添加侧栏工作区操作和标记渲染插槽。 @turtle1999\n- IM 渠道新增 Thread-as-Chat 支持并统一聊天解析与消息发送流程。 @std-microblock\n- Web 端同步桌面端产品埋点行为机制。 @lsdsjy\n- Linux 桌面端支持从应用菜单安装、修复和移除 dsh 终端命令，优化应用入口和窗口适配。 @winewill\n- Windows 桌面端支持 ARM64 原生打包、签名与更新。 @yudshj\n- 桌面端凭据文件无效时支持查看原因并重置，迁移方式见升级指南。 @LegGasai\n- 侧边栏文件预览实现切换至 CodeMirror，支持长文件流畅滚动和文件内查找。 @yudshj\n\nNew Features\n\n- Added auxiliary model configuration, letting titles, translation, Timeline, and Auto review choose a model per task. See the upgrade guide for migration. by @tianyicui\n- Workspaces can now be configured with multiple local folders. by @LegGasai\n\n### Improvements\n\n- Improved CUA mouse and keyboard input with relative mouse movement and better system input authorization and target app activation. by @CreatixChu, @Tuyixiang\n- CUA now shows a paused state while waiting for approvals, questions, or plan reviews, along with a new status hint pill. by @Tuyixiang\n- Improved MCP server import with Kimi Code, ZCode, and Antigravity sources and refined handling of the import list. by @grllll\n- Improved composer statistics: generation speed now appears after the first Session step finishes, and turn and step counts come from Session stats. by @tianyicui\n- Improved hover interaction responsiveness for large diffs in the Forge changes view. by @yudshj\n- Improved sidebar PDF and Office previews with smoother scrolling and zooming for long documents. by @yudshj\n- The plugin manager now uses two-column navigation with a sticky search bar, places Connectors and custom MCP servers in the sidebar, and improves the Computer Use details view. by @lsdsjy, @winewill, @Yifffan\n- Improved queued messages after Stop, which can now be resumed from the composer\'s primary button. by @liukx0205\n- Improved the Session panel background job list: foreground commands are hidden until promoted, and task descriptions are shown first. by @Tuyixiang\n\n### Bug Fixes\n\n- Fixed requests with tall screenshots being rejected by the model service on custom models. by @CreatixChu\n- Fixed the model selection menu and context usage panel drifting away from their trigger buttons while model output streams. by @LegGasai\n- Fixed greetings occasionally appearing on the blank home after sign-in. by @ZiyaZhang\n- Fixed image display, file uploads, slash command recognition, keyboard button interaction, and post-restart streaming continuity and interruption source detection in QQ and Lark IM channels. by @std-microblock\n- Fixed macOS window captures selecting the CUA overlay and failing. by @yudshj\n- Fixed floating windows continuing to follow the pointer after releasing the mouse in right sidebar embedded pages. by @yudshj\n- Fixed right sidebar layout transitions causing text reflow and reading position shifts when switching Sessions. by @turtle2099, @07akioni, @Yifffan, @std4453\n- Fixed intermittent Session listing failures on Windows when multiple processes create Sessions at the same time. by @tianyicui\n- Fixed Desktop update restarts timing out while plugins keep long-lived connections open, and the confirmation dialog now lists the Sessions and background jobs that will be interrupted. by @winewill\n- Fixed the code review page failing to load GitHub data on Windows, and it now prompts to install gh or glab when needed. by @LegGasai\n- LiveShare now supports sharing PTC sessions and uploading images and files from the composer. by @mektpoy\n- Fixed workspace change snapshots unexpectedly triggering repository Git filters, hooks, and file monitors. by @CreatixChu\n- Fixed Desktop potentially losing its update channel subscription. by @winewill\n- Fixed the plus menu closing immediately when opened while typing a path. by @std4453\n- Fixed system prompt identity, runtime context, and tool order edits restarting services instead of applying live. by @LegGasai\n- Fixed macOS CUA reporting unknown key names for common key aliases. by @turtle2099\n\n### Chores\n\n- Adjusted the Cordis associated service key separator from . to :, with legacy keys still supported. See the upgrade guide for migration. by @shigma\n- Adjusted Cordis event listener options so ctx.on() and ctx.once() accept only an EventOptions object. See the upgrade guide for migration. by @shigma\n- Upgraded the pi-ai dependency to 1.11.0. by @LegGasai\n- Adjusted context compaction and output limits: answered history is replaced and recent conversation referenced, oversized summary requests shrink and retry, and output limits are lowered with retries when needed. by @grllll\n- Adjusted model setting defaults: new DeepSeek models now enable text and image input by default, and the Off reasoning level supports editing the API value. by @LegGasai\n- Refactored the Session fork APIs to unify branch Session creation and fixed forks of crashed Sessions including the crashed turn. Developers should follow the migration guide. by @liukx0205\n- Refactored Agent startup to use AgentFactory.start. Developers should follow the upgrade guide for migration. by @Dudu-0223\n- Refactored the Agent and SubAgent interfaces, removing the agentCarrier and parentAgentOptionsForDelegation exports. Plugins should follow the upgrade guide. by @Dudu-0223\n- The agent/request-finish event now replaces agent/request-error in the Agent Loop. See the upgrade guide for migration. by @grllll\n- Adjusted the system prompt so the coding assistant gives brief progress updates during multi-step tool tasks in Standard, PTC, and Creator modes. by @Dudu-0223\n- Plugins generated in Creator mode are now enabled automatically, with no manual enable step in the plugin manager. by @Dudu-0223\n- Removed the workflow and Ralph tools, and custom profiles and plugins should follow the upgrade guide. by @Dudu-0223\n- Removed the subagent structured-output protocol; callers now read the final reply, and migration steps are in the upgrade guide. by @Dudu-0223\n- Tool calls inside run_code now inherit the sandbox escalation approved for the program. by @kermanx\n- Adjusted the PTC tools:sdk prompt structure to list each tool\'s description, inputs, and tools. signature in its own section. by @kermanx\n- Custom presets and plugins now declare the native or PTC tool registry directly. The @deepseek-ai/dsh-agent-tool-presentation selector was removed; see the upgrade guide for migration. by @tianyicui\n- SessionPersistence now exposes capabilities and reserveDeletion interfaces. by @sjw1231\n- Split the worktree logic out of Forge code review. Migrate related APIs per the upgrade guide. by @LegGasai\n- Added rendering slots for sidebar workspace actions and marks. by @turtle1999\n- Added Thread-as-Chat support to IM channels and unified chat resolution and message delivery. by @std-microblock\n- Web now follows the same product analytics mechanism as Desktop. by @lsdsjy\n- Linux desktop now supports installing, repairing, and removing the dsh terminal command from the app menu, with improved app entry points and window behavior. by @winewill\n- Windows desktop now supports native ARM64 packaging, signing, and updates. by @yudshj\n- Invalid desktop credential files now show the reason and can be reset. See the upgrade guide for migration. by @LegGasai\n- Sidebar file previews now use CodeMirror, with smoother scrolling for long files and in-file search. by @yudshj\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/release/dsh-0.3.0...dsh-v0.4.0-alpha.1',
           'h': 'a9bda4b5'
-        },
-        {
-          'version': '0.3.0-rc.5',
-          'title': 'v0.3.0-rc.5',
-          'date': '2026-12-23',
-          'dateRaw': '2026-12-23T08:32:45Z',
-          'tags': [
-            '体验优化',
-            'Improvements'
-          ],
-          'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5',
-          'body': '体验优化\n\n- 优化 pwsh 工具的参数兼容性，执行时支持省略 `description` 参数直接运行命令；同时优化前台命令超时转入后台时的状态显示 @mektpoy\n\nImprovements\n\n- Improve pwsh tool parameter compatibility so commands run directly when `description` is omitted, and improve status display for foreground commands that time out and move to the background by @mektpoy\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.3.0-rc.4...dsh-v0.3.0-rc.5'
         }
       ]
     },
@@ -203,9 +208,25 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
-      'entryCount': 42,
+      'lastOkAt': '2026-12-26 16:57',
+      'entryCount': 43,
       'entries': [
+        {
+          'version': '0.6.12',
+          'title': 'Qoder Bot 语音输入',
+          'date': '2026-12-23',
+          'dateRaw': '2026年12月23日',
+          'tags': [
+            '功能',
+            '优化',
+            '远程会话',
+            'ZIP 附件',
+            'Qoder Bot 对话',
+            '修复'
+          ],
+          'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
+          'body': 'Qoder Bot 语音输入\n功能\n- Qoder Bot 语音输入 ：在主对话中点击麦克风或长按输入框，即可将语音转为文字，编辑后发送。\n优化\n- 远程会话 ：受管 SSH 和 WSL 任务执行期间，也可向上翻阅历史消息。\n- ZIP 附件 ：本机任务中需要复制的单个 ZIP 附件大小上限提高至 500 MiB。\n- Qoder Bot 对话 ：支持宽屏布局，优化多图排列和消息发送动效。\n修复\n- 修复网络恢复后，Qoder Bot 仍显示连接已断开的问题。\n- 修复 Forge（Beta）未使用当前阶段所选模型的问题。\n- 修复关闭文件预览时，侧边任务也从界面消失的问题。\n- 修复部分大文件无法拖入对话的问题。\n2026年12月18日'
+        },
         {
           'version': '0.6.11',
           'title': '自定义指令与云端建站',
@@ -221,21 +242,6 @@ window.CHANGELOG = {
           ],
           'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
           'body': '自定义指令与云端建站\n功能\n- 自定义指令 ：可在「设置 → 管理 → 自定义指令」中设置本机通用指令，也可为各工作区单独设置指令。\n- 云端建站 ：新建云端任务时，输入 /sites 即可选择模板和风格。建站后可在预览中标注并继续修改。\n- 设备引用 ：在本机任务中输入 @ ，即可选择并引用已连接的设备。\n- 百炼一键授权 ：通过 BYOK 添加百炼 Token Plan 模型时，可直接在浏览器中授权，无需手动填写 API Key。\n- Qoder Bot ：指定企业的用户可申请企业可信云电脑，并通过企业内网连接云电脑桌面。\n- 企业代理认证 ：手动配置代理时可单独填写账号和密码。使用 PAC 时，可为不同代理分别设置凭据。\n优化\n- Qoder 使用助手 ：提供本机已有文件夹的完整路径，即可让助手将其添加为工作区。\n- 任务管理 ：可让智能体重命名任务，或向其他任务发送消息并指定插话或排队。\n- 追问建议 ：Qoder 会根据当前任务可用的技能和插件推荐下一步操作，按 Tab 即可采纳建议并填入输入框。\n- 侧边任务 ：可将侧边任务标签拖入输入框进行引用，也可将选中的文字添加到主对话草稿。\n- 手机远控 ：发送消息时可沿用电脑端的插话或排队设置。支持折叠多张自动化卡片，重新打开对话后可继续回答智能体的提问。\n修复\n- 修复切换自定义模型失败时提示不明确的问题。切换失败后仍保留原模型。\n- 修复部分模型生成图片时请求失败的问题。\n- 修复使用部分模型时无法自动生成 Git 提交说明的问题。\n- 修复讨论中连续 @ 多个成员时，部分成员未被正确提及的问题。\n- 修复部分 JPEG 图片无法发送，以及对话中的图片无法预览的问题。\n- 修复云端任务上传大文件时过早超时，以及生成的文件无法再次发送的问题。\n2026年12月11日'
-        },
-        {
-          'version': '0.6.9',
-          'title': '日常优化',
-          'date': '2026-12-11',
-          'dateRaw': '2026年12月11日',
-          'tags': [
-            '日常优化',
-            '优化',
-            '团队自定义模型',
-            '添加模型',
-            '修复'
-          ],
-          'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
-          'body': '日常优化\n优化\n- 团队自定义模型 ：已添加的模型会自动更新名称和可选上下文长度，无需手动确认。\n- 添加模型 ：团队模型列表加载失败时，可在当前窗口重试。已有配置会保留，也可继续手动添加个人模型。\n修复\n- 修复首页输入框的 @ 菜单在后台刷新时闪烁或跳回「最近使用」的问题。\n- 修复添加自定义模型时，「云端连接」标签未按界面语言显示的问题。\n2026年12月10日'
         }
       ]
     },
@@ -247,7 +253,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-26 16:57',
       'entryCount': 200,
       'entries': [
         {
@@ -327,7 +333,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-26 16:57',
       'entryCount': 20,
       'entries': [
         {
@@ -364,9 +370,18 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
-      'entryCount': 102,
+      'lastOkAt': '2026-12-26 16:57',
+      'entryCount': 103,
       'entries': [
+        {
+          'version': '5.14.1',
+          'title': '5.14.1 版本发布 🚀（2026-12-25）[灰度中]',
+          'date': '2026-12-25',
+          'dateRaw': '2026-12-25',
+          'tags': [],
+          'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-1-版本发布-🚀-2026-12-25-灰度中',
+          'body': '- 优化定时任务列表加载，减少卡顿等待\n- 优化项目与频道合并后的项目列表刷新，避免反复刷新导致的卡顿\n- 修复 macOS 菜单栏图标悬停提示遮挡其他应用浮条的问题\n- 修复首次连接连接器时卡在「正在连接」状态、需再次点击才能连接成功的问题\n- 修复文档打印失败时没有提示的问题\n- 修复 Linux 沙箱环境下回退/还原失败的问题\n- 修复安装升级时客户端安装包重复下载的问题\n- 修复 PC 端分享任务对话到微信时卡片标题带多余前缀、未直接显示任务标题的问题'
+        },
         {
           'version': '5.14.0',
           'title': '5.14.0 版本发布 🚀（2026-12-23）[灰度中]',
@@ -375,15 +390,6 @@ window.CHANGELOG = {
           'tags': [],
           'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-0-版本发布-🚀-2026-12-23-灰度中',
           'body': '- 新增资料库思维导图与流程图支持，可直接新建、预览并编辑\n- 新增个人项目添加与管理专家能力，支持将已有专家迁移至个人项目\n- 新增付费专家等生态资产免费试用能力，购买前可先行体验\n- 新增连接器与插件的云端与移动端使用支持，完成授权配置后可在跨端任务中直接调用\n- 新增云服务资源点用量展示与额度提醒，并升级资源点权益体系\n- 新增安全中心数据安全管控策略，帮助企业与个人更安全地管理数据访问\n- 新增代码开发模式变更对比视图，提供变更摘要与多维度文件对比能力\n- 新增桌面陪伴形象与任务状态气泡，可在桌面直观感知任务执行进度\n- 新增多设备同时登录与远程设备管理能力，支持在手机端移除已绑定电脑并可选择同步退出登录\n- 新增历史项目一键迁移升级与新项目上手引导流程，帮助快速完成项目切换与协作配置\n- 新增单人项目记忆能力，并支持在对话流中直观展示记忆的引用与更新状态\n- 新增灵感社区模板类灵感与 Buddy 应用关联能力，可基于模板快速复用创作\n- 新增工作空间级智能终端常用命令支持\n- 新增画布元素编组管理功能，支持成组选中与整体操作\n- 新增从工作台携带提示词、技能或专家信息一键唤起客户端进入任务的能力\n- 新增免费模型额度消耗展示，便于随时掌握当前可用额度\n- 优化账号受限状态下的提示说明与申诉引导体验\n- 优化安装大量技能时的交互性能，消除会话页技能菜单打开延迟与搜索删除卡顿\n- 优化长文本粘贴体验，输入框粘贴大段内容时自动转为附件发送\n- 优化插件推荐卡片决策体验，确认倒计时延长至 40 秒以减少超时自动跳过\n- 优化专家、技能与插件的语义搜索排序，优先展示热门资产\n- 优化首页界面动效，提升整体视觉与交互流畅度\n- 优化灵感发现页展示效果，统一作品封面为 4:3 比例\n- 优化资料库产物上传限制，禁止选择非本人生成的网页文件进行上传\n- 优化资料库响应性能，缩短关联资料库文件搜索加载耗时，并大幅提升大体积网页页面编辑复制卡片的速度\n- 优化应用初始化流程，减少主窗口首次进入时的等待时间\n- 优化 PDF 文档解析能力，提升复杂排版与图片内容的识别准确度\n- 修复连接器与插件菜单异常：解决项目会话搜索连接器显示异常编号、开关偶现无法关闭或管理列表持续加载，以及授权插件后无法读取知识库的问题\n- 修复浏览器操作与电脑操作插件无法在会话内按需发现、安装和开启的问题\n- 修复任务与分组在置顶区或列表内手动拖拽排序后位置跳变的问题\n- 修复移动端置顶任务或分组后，桌面端置顶列表未同步显示的问题\n- 修复内置浏览器在页面未展示时截图返回空图并误报体积超限的问题\n- 修复 Windows 终端命令执行失败返回非零退出码时仍被误判为成功的问题\n- 修复音频转文字工具执行后长时间卡在执行中、无法返回结果的问题\n- 修复任务运行过程中用户插话后，插入的消息被折叠丢失的问题\n- 修复对话中输入的网址链接被误识别为斜杠命令导致显示拆断的问题\n- 修复查看专家团成员后点击产物列表时，预览区无法展示产物列表的问题\n- 修复特定高负载交互场景下界面长时间卡顿或白屏无响应的问题\n- 修复任务成果列表在加载更多过程中修改搜索词导致列表永久卡住的问题\n- 修复云端会话选中超大图片时未按预期压缩导致内存占用异常飙升的问题\n- 修复云端沙箱内 Markdown 编辑器不支持插入图片且输入内容即触发全局加载态的问题\n- 修复项目与消息列表异常：解决消息流未按最新消息排序、进入项目提示打开失败及创建项目频道偶现失败的问题\n- 修复云电脑任务完成后 Windows 端缺少完成态绿点提示的问题\n- 修复设置窗口隐藏后重新打开时，存储页面未重新统计缓存占用的问题\n- 修复编辑并重发历史消息后，提问内容闪烁并随回复跳动的问题\n- 修复 macOS 安全中心对自定义域名选择本次会话始终允许后，更换命令参数仍重复弹出审批卡片的问题\n- 修复本地任务创建失败后输入框异常崩溃的问题\n- 修复独立文件浏览器右侧 AI 面板顶部打开主页按钮点击热区过小的问题\n- 修复 Windows 端右侧变更详情查看文件对比时，内容整份显示为新增样式无法区分增删的问题\n- 修复专家团对话中侧边栏空白以及输入框团队头像显示错误的问题\n- 修复资料库网页发起 AI 编辑偶现未拉起新对话、项目资料库 Markdown 内流程图破图，以及分享文件名含百分号的本地网页时样式资源丢失的问题\n- 修复 PPT 全屏播放时画面先拉伸再闪烁的问题\n- 修复账号权益状态缓存异常导致付费资格误判的问题\n- 修复查看变更标签页缺少全部变更筛选与提交变更按钮的问题'
-        },
-        {
-          'version': '5.13.2',
-          'title': '5.13.2 版本发布 🚀（2026-12-17）',
-          'date': '2026-12-17',
-          'dateRaw': '2026-12-17',
-          'tags': [],
-          'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-2-版本发布-🚀-2026-12-17',
-          'body': '- 优化桌面端个人微信分享检测机制，改为展开分享菜单时按需检测，减少窗口切换与文件预览时的界面卡顿\n- 优化长会话历史消息恢复能力，默认可保留并回放的历史记录上限提升至 2000 条\n- 修复分享会话后点击「回 WorkBuddy 继续聊」未回到首页且输入框预填内容丢失的问题\n- 修复任务分组关联 Git 目录后创建分支失败的问题\n- 修复资料库页面使用「一键做同款」时因数据权限校验受阻导致无法正常复刻的问题\n- 修复资料库产物上传及分享时默认可见范围未遵循系统默认权限设置的问题\n- 修复长会话短暂停顿后继续对话时历史上下文被异常裁剪、导致积分消耗异常升高的问题\n- 修复专家团及子任务在会话间来回切换或查看成员详情时，已完成任务的积分消耗重复累计并异常上涨的问题\n- 修复本地会话使用资料库上传等内置工具时偶现提示「工具不存在」导致写入失败的问题\n- 修复已发布的存量网页应用因类型校验被限制而无法继续发布的问题，同时明确新建应用仅支持绑定单一类型\n- 修复多图预览与页面优化任务中 AI 反复看图、进度停滞并导致积分异常高消耗的问题'
         }
       ]
     }

@@ -10,9 +10,9 @@ window.MODELDIAL_SUBS = {
   'url': 'https://modeldial.com/subscriptions?period=week&view=catalog',
   'host': 'modeldial.com',
   'license': '见源站;引用请标注 ModelDial',
-  'updated': '2026-12-24',
+  'updated': '2026-12-26',
   'sourceUpdated': '2026-12-23',
-  'refreshedAt': '2026-12-24 08:37',
+  'refreshedAt': '2026-12-26 16:57',
   'usdToCnyRate': 6.8,
   'monthlyFactorWeek': 4.333,
   'cacheRatios': [
@@ -24,9 +24,9 @@ window.MODELDIAL_SUBS = {
   'stats': {
     'platforms': 21,
     'plans': 69,
-    'rows': 164,
+    'rows': 168,
     'measuredRows': 19,
-    'estimatedRows': 145,
+    'estimatedRows': 149,
     'firstPartyPlans': 35,
     'thirdPartyPlans': 34,
     'aliasedPlans': 49,
@@ -1697,6 +1697,23 @@ window.MODELDIAL_SUBS = {
           ],
           'u': 21.54,
           'b': 'Kimi'
+        },
+        {
+          'm': 'K3.2 Flash',
+          'mEn': 'K3.2 Flash',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-23',
+          'a': 39.41,
+          'q': [
+            null,
+            null,
+            1355.3,
+            null
+          ],
+          'u': 7.3,
+          'b': 'Kimi'
         }
       ]
     },
@@ -1782,6 +1799,23 @@ window.MODELDIAL_SUBS = {
             null
           ],
           'u': 21.9,
+          'b': 'Kimi'
+        },
+        {
+          'm': 'K3.2 Flash',
+          'mEn': 'K3.2 Flash',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-23',
+          'a': 78.82,
+          'q': [
+            null,
+            null,
+            2710.6,
+            null
+          ],
+          'u': 7.34,
           'b': 'Kimi'
         }
       ]
@@ -1869,6 +1903,23 @@ window.MODELDIAL_SUBS = {
           ],
           'u': 21.73,
           'b': 'Kimi'
+        },
+        {
+          'm': 'K3.2 Flash',
+          'mEn': 'K3.2 Flash',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-23',
+          'a': 275.86,
+          'q': [
+            null,
+            null,
+            9487.2,
+            null
+          ],
+          'u': 7.37,
+          'b': 'Kimi'
         }
       ]
     },
@@ -1954,6 +2005,23 @@ window.MODELDIAL_SUBS = {
             null
           ],
           'u': 21.74,
+          'b': 'Kimi'
+        },
+        {
+          'm': 'K3.2 Flash',
+          'mEn': 'K3.2 Flash',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2026-12-23',
+          'a': 551.71,
+          'q': [
+            null,
+            null,
+            18974.5,
+            null
+          ],
+          'u': 7.37,
           'b': 'Kimi'
         }
       ]

@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-24',
+  'updated': '2026-12-26',
   'stats': {
-    'total': 388,
-    'knownVendor': 360,
+    'total': 391,
+    'knownVendor': 363,
     'otherVendor': 28,
-    'skippedManual': 2833,
+    'skippedManual': 2841,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -1505,6 +1505,18 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Hy4.1 Flash',
+      'vendor': 'Tencent',
+      'color': '#23C6E6',
+      'aliases': [
+        'HY4.1-flash',
+        'Hy4.1 Flash',
+        'Hy4.1 flash (high)',
+        'hy4flash-dev'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Hydra 1 Flash',
       'vendor': '其他',
       'color': '#9298A1',
@@ -1814,6 +1826,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#8FD97A',
       'aliases': [
         'Ling 3.0 Tiny'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Ling 3.3 Flash',
+      'vendor': 'inclusionAI',
+      'color': '#8FD97A',
+      'aliases': [
+        'Ling 3.3 Flash'
       ],
       'auto': true
     },
@@ -3539,6 +3560,16 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'SubQ Savant 1.4',
         'subq-savant-1.4-free'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'SubQ Savant 1.5',
+      'vendor': 'Subquadratic',
+      'color': '#9298A1',
+      'aliases': [
+        'SubQ Savant 1.5',
+        'subq-savant-1.5'
       ],
       'auto': true
     },

@@ -7,8 +7,8 @@
 //   h=英文原文哈希(仅已翻译条目携带):title/body 为中文译文,原文见 url 指向的源站页面
 // 同目录 changelog-monthly.js 由本模块派生:按月份汇总各工具的新增功能(单工具跨版本去重、同月跨工具合并)
 window.CHANGELOG = {
-  'updated': '2026-12-24',
-  'refreshedAt': '2026-12-24 08:37',
+  'updated': '2026-12-26',
+  'refreshedAt': '2026-12-26 16:57',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -19,7 +19,7 @@ window.CHANGELOG = {
       'kind': 'github',
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'stale',
-      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=3',
+      'error': 'aborted',
       'lastOkAt': '2026-12-24 03:12',
       'entries': [
         {
@@ -1713,8 +1713,18 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-26 16:57',
       'entries': [
+        {
+          'version': '2.1.358',
+          'title': 'v2.1.358',
+          'date': '2026-12-24',
+          'dateRaw': '2026-12-24T03:55:01Z',
+          'tags': [],
+          'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.358',
+          'body': '## 有哪些变化\n\n- Windows：改进了自动模式，以检查 Git Bash 中目标未写出的 `rm`，例如 `cd out && rm -rf *`，而不是询问或拒绝',
+          'h': 'a7dc1a1d'
+        },
         {
           'version': '2.1.357',
           'title': 'v2.1.357',
@@ -1732,8 +1742,7 @@ window.CHANGELOG = {
           'dateRaw': '2026-12-22T18:45:18Z',
           'tags': [],
           'url': 'https://github.com/anthropics/claude-code/releases/tag/v2.1.356',
-          'body': '## 有哪些变化\n\n- 错误修复和可靠性改进',
-          'h': '9677c074'
+          'body': '## What\'s changed\n\n- Bug fixes and reliability improvements'
         },
         {
           'version': '2.1.355',
@@ -4355,7 +4364,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-26 16:57',
       'entries': [
         {
           'version': '2.6.7',
@@ -10011,7 +10020,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-26 16:57',
       'entries': [
         {
           'version': '2.11.0',
@@ -11381,8 +11390,25 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-26 16:57',
       'entries': [
+        {
+          'version': '0.4.0-alpha.2',
+          'title': 'v0.4.0-alpha.2',
+          'date': '2026-12-26',
+          'dateRaw': '2026-12-26T07:14:45Z',
+          'tags': [
+            '新增功能',
+            'New Features',
+            '体验优化',
+            '问题修复',
+            '其他变更',
+            'Improvements'
+          ],
+          'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2',
+          'body': '新增功能\n\n- 新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 @Magolor\n\n### 体验优化\n\n- 改善长会话界面在滚动、输入、输出、切换时的流畅度。 @imccyu\n- 改善插件与连接器推荐卡布局、间距、图标和异常处理。 @Yifffan\n- 聊天文本引用优化引用检测机制，保留正文的 Markdown 格式。 @yudshj\n- 新会话沿用智能体团队协作开关状态。 @Dudu-0223\n\n### 问题修复\n\n- 修复 Fork 子代理未包含当次轮次上下文的问题。 @Dudu-0223\n- 修复 DeepSeek 模型低像素预算下图片缩小造成不必要的画质损失的问题。 @Kingwl\n- 修复 Windows CUA 在多显示器缩放比例不同时点击和拖拽位置偏移的问题。 @huoyaoyuan\n- 修复在自定义 MCP 服务器页面保存密钥后「测试连接」一直不可用、需切换页面才能恢复的问题。 @grllll\n- 修复 Windows 版 Python SDK 运行时从非系统盘启动时找不到内置原生模块的问题。 @LegGasai\n- 修复查看智能体工具摘要把根智能体计入子智能体数量的问题。 @yudshj\n\n### 其他变更\n\n- 调整上下文压缩机制：推迟压缩时机并在压缩时直接生成摘要并完整保留工具结果，自定义配置需按升级指南检查。 @grllll\n- 同步 Cordis 上游 Fiber 任务能力：`Fiber` 新增 `signal` 与 `task()`，用于在卸载时中止并等待异步任务完成。 @shigma\n- Computer Use 操作说明改为按需通过 `cua` 技能加载，减少系统提示词长度和上下文开销。 @kermanx\n- PTC 运行时统一使用 `scoped-repl` 执行模式，弃用其他模式配置选项，自定义配置需按升级指南迁移。 @kermanx\n- 使用 `agents.create` 代替 `AgentLoop.create` 创建 Agent，请按升级指南迁移。 @Dudu-0223\n- 拆分 Forge 服务为 `status`、`actions`、`code`、`review`、`discussion`、`viewer` 六个子服务，请按升级指南迁移。 @LegGasai\n- 支持删除指定 Workspace 所有会话接口，`workspace/session-stop` 参数调整，请按升级指南迁移。 @sjw1231\n- 默认 TypeScript 编译器调整为 7.1，TypeScript 6 作为旧版回退选项。 @imccyu\n\nNew Features\n\n- Add session full-text search: the sidebar now searches session titles, message text, thinking, and tool calls, and the model search tools use the same index. by @Magolor\n\n### Improvements\n\n- Improve responsiveness in long conversations while scrolling, typing, streaming, and switching. by @imccyu\n- Improve the layout, spacing, icons, and error handling of plugin and connector recommendation cards. by @Yifffan\n- Improve chat text quoting: refine quote detection and preserve Markdown formatting in quoted content. by @yudshj\n- New sessions inherit the agent team toggle state. by @Dudu-0223\n\n### Bug Fixes\n\n- Fix forked subagents missing context from the current turn. by @Dudu-0223\n- Fix unnecessary image quality loss from downscaling under the DeepSeek low pixel budget. by @Kingwl\n- Fix Windows CUA clicks and drags being offset when monitors use different display scaling. by @huoyaoyuan\n- Fix the Test connection button staying disabled after saving a secret on a custom MCP server page until you switch pages. by @grllll\n- Fix the Windows Python SDK runtime failing to find bundled native modules when launched from a non-system drive. by @LegGasai\n- Fix the view agents tool summary counting the root agent as a subagent. by @yudshj\n\n### Chores\n\n- Adjust context compaction: compaction now happens later and generates summaries directly while keeping tool results intact; check custom configs against the upgrade guide. by @grllll\n- Sync upstream Cordis fiber task support: `Fiber` now exposes `signal` and `task()` to abort and await async work during unload. by @shigma\n- Computer Use instructions now load on demand through the `cua` skill, reducing system prompt length and context overhead. by @kermanx\n- Standardize the PTC runtime on `scoped-repl`, deprecate other execution-mode options, and follow the upgrade guide to migrate custom configs. by @kermanx\n- Use `agents.create` instead of `AgentLoop.create` to create agents; see the upgrade guide for migration. by @Dudu-0223\n- Split the Forge service into six sub-services (`status`, `actions`, `code`, `review`, `discussion`, `viewer`); see the upgrade guide for migration. by @LegGasai\n- Add an API to delete all sessions in a specified Workspace, and update the `workspace/session-stop` parameters; see the upgrade guide for migration. by @sjw1231\n- TypeScript 7.1 is now the default compiler, with TypeScript 6 available as the legacy fallback. by @imccyu\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.4.0-alpha.1...dsh-v0.4.0-alpha.2',
+          'h': '81e6e4b0'
+        },
         {
           'version': '0.4.0-alpha.1',
           'title': 'v0.4.0-alpha.1',
@@ -12202,8 +12228,24 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-26 16:57',
       'entries': [
+        {
+          'version': '0.6.12',
+          'title': 'Qoder Bot 语音输入',
+          'date': '2026-12-23',
+          'dateRaw': '2026年12月23日',
+          'tags': [
+            '功能',
+            '优化',
+            '远程会话',
+            'ZIP 附件',
+            'Qoder Bot 对话',
+            '修复'
+          ],
+          'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
+          'body': 'Qoder Bot 语音输入\n功能\n- Qoder Bot 语音输入 ：在主对话中点击麦克风或长按输入框，即可将语音转为文字，编辑后发送。\n优化\n- 远程会话 ：受管 SSH 和 WSL 任务执行期间，也可向上翻阅历史消息。\n- ZIP 附件 ：本机任务中需要复制的单个 ZIP 附件大小上限提高至 500 MiB。\n- Qoder Bot 对话 ：支持宽屏布局，优化多图排列和消息发送动效。\n修复\n- 修复网络恢复后，Qoder Bot 仍显示连接已断开的问题。\n- 修复 Forge（Beta）未使用当前阶段所选模型的问题。\n- 修复关闭文件预览时，侧边任务也从界面消失的问题。\n- 修复部分大文件无法拖入对话的问题。\n2026年12月18日'
+        },
         {
           'version': '0.6.11',
           'title': '自定义指令与云端建站',
@@ -12813,7 +12855,7 @@ window.CHANGELOG = {
             '核心能力'
           ],
           'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
-          'body': '你好，世界！\n全新 Qoder，今天正式发布。Qoder 是一个面向所有人、以编程智能体为核心引擎的智能体平台，从想法到实现，轻松搞定。 自 2025 年 8 月 Qoder IDE 首发以来，Qoder 全球用户已超 600 万，服务超 10 万家企业。过去一年，我们看到越来越清晰的趋势： Coding 正在成为数字世界的通用能力。用软件解决问题的人，不再只是开发者，已经扩展到每一个想把想法变成现实的人。与此同时，人与智能体协作的方式也在改变：工作的对象从代码工程变为智能体任务，工作的姿势从亲手生产变为委派与验收。 人们需要的，是一个常驻自己机器、以任务为中心，并且可观察、可干预的操作界面。全新 Qoder，就是我们给出的答案。 核心能力\n- SOTA 模型与多模型策略 ：内置全球顶尖模型，不绑定单一模型。你可以按任务自主选择，也可以交给 Auto 智能调度引擎，在效果、速度和成本之间自动匹配更合适的模型。\n- Harness，把“想得到”变成“做得到” ：Qoder 的 Harness 支持规划、执行、验证与纠错的持续循环。面对长任务和复杂任务，它能记住上下文、根据真实结果调整策略，必要时重试或回滚，并通过分级权限与工具白名单守住安全边界。\n- 在真实任务环境里，把事情做完 ：智能体的工作环境不局限于对话框和代码工程。通过 Browser Use 和 Computer Use 能力，Qoder 可以像你一样操作网页与桌面应用，让智能体在真实环境里把事情做完。\n- 生态扩展与连接器，把智能体的触角伸远 ：原生集成 30+ 插件、20,000+ 技能与 20+ 连接器，把工作台接进你真实的工作环境：代码托管、文档与数据源、协作沟通工具，以及数据库、内部 API、工单与监控这些真正跑着业务的系统，端到端把事情办成。\n- 主动式，从“你驱动它”到“它提醒你” ：没人处理的报错、缺少测试的改动、前后不一致的逻辑，Qoder 会主动带到你面前，由你决定做不做。你依然是做决定的人，但不必再是想起一切的人。\n这只是开始。 我们的方向很清楚：让人必须介入的次数越来越少，同时让结果越来越可信。当 Coding 成为数字世界的通用能力，拥有一个 Coding Agent，就等于拥有把想法变成现实的能力。 我们希望这个能力，属于每一个人。\nQoder CN 更新日志 home page\n简体中文\nQoder CN\n- 更新日志\nself.__next_f.push([1,\'73:[\\\'$\\\',\\\'$L1d\\\',null,{\\\'id\\\':\\\'2026年08月27日\\\',\\\'label\\\':\\\'2026年08月27日\\\',\\\'description\\\':\\\'Qoder 0.1.1\\\',\\\'tags\\\':\\\'$undefined\\\',\\\'isVisible\\\':true,\\\'children\\\':[[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'everyday-polish-8\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h3\\\',null,{\\\'children\\\':\\\'日常优化\\\'}],[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'improvements-14\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h4\\\',null,{\\\'children\\\':\\\'优化\\\'}],[\\\'$\\\',\\\'ul\\\',null,{\\\'children\\\':[\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':[[\\\'$\\\',\\\'strong\\\',null,{\\\'children\\\':\\\'语音输入\\\'}],\\\'：新增实时语音额度耗尽提示，及时了解可用额度。\\\']}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':[[\\\'$\\\',\\\'strong\\\',null,{\\\'children\\\':\\\'安装体验\\\'}],\\\'：安装器支持动态展示产品名称与下载链接；Linux 首装跳过引导流程。\\\']}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':[[\\\'$\\\',\\\'strong\\\',null,{\\\'children\\\':\\\'MCP 连接\\\'}],\\\'：优化 stdio 授权连接生命周期与重试机制，连接管理更可靠。\\\']}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':[[\\\'$\\\',\\\'strong\\\',null,{\\\'children\\\':\\\'启动反馈\\\'}],\\\'：启动失败页新增问题反馈入口，遇到问题可直接反馈。\\\']}],\\\'\\\\n\\\']}],[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'fixes-10\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h4\\\',null,{\\\'children\\\':\\\'修复\\\'}],[\\\'$\\\',\\\'ul\\\',null,{\\\'children\\\':[\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':'
+          'body': '你好，世界！\n全新 Qoder，今天正式发布。Qoder 是一个面向所有人、以编程智能体为核心引擎的智能体平台，从想法到实现，轻松搞定。 自 2025 年 8 月 Qoder IDE 首发以来，Qoder 全球用户已超 600 万，服务超 10 万家企业。过去一年，我们看到越来越清晰的趋势： Coding 正在成为数字世界的通用能力。用软件解决问题的人，不再只是开发者，已经扩展到每一个想把想法变成现实的人。与此同时，人与智能体协作的方式也在改变：工作的对象从代码工程变为智能体任务，工作的姿势从亲手生产变为委派与验收。 人们需要的，是一个常驻自己机器、以任务为中心，并且可观察、可干预的操作界面。全新 Qoder，就是我们给出的答案。 核心能力\n- SOTA 模型与多模型策略 ：内置全球顶尖模型，不绑定单一模型。你可以按任务自主选择，也可以交给 Auto 智能调度引擎，在效果、速度和成本之间自动匹配更合适的模型。\n- Harness，把“想得到”变成“做得到” ：Qoder 的 Harness 支持规划、执行、验证与纠错的持续循环。面对长任务和复杂任务，它能记住上下文、根据真实结果调整策略，必要时重试或回滚，并通过分级权限与工具白名单守住安全边界。\n- 在真实任务环境里，把事情做完 ：智能体的工作环境不局限于对话框和代码工程。通过 Browser Use 和 Computer Use 能力，Qoder 可以像你一样操作网页与桌面应用，让智能体在真实环境里把事情做完。\n- 生态扩展与连接器，把智能体的触角伸远 ：原生集成 30+ 插件、20,000+ 技能与 20+ 连接器，把工作台接进你真实的工作环境：代码托管、文档与数据源、协作沟通工具，以及数据库、内部 API、工单与监控这些真正跑着业务的系统，端到端把事情办成。\n- 主动式，从“你驱动它”到“它提醒你” ：没人处理的报错、缺少测试的改动、前后不一致的逻辑，Qoder 会主动带到你面前，由你决定做不做。你依然是做决定的人，但不必再是想起一切的人。\n这只是开始。 我们的方向很清楚：让人必须介入的次数越来越少，同时让结果越来越可信。当 Coding 成为数字世界的通用能力，拥有一个 Coding Agent，就等于拥有把想法变成现实的能力。 我们希望这个能力，属于每一个人。\nQoder CN 更新日志 home page\n简体中文\nQoder CN\n- 更新日志\nself.__next_f.push([1,\'6f:[\\\'$\\\',\\\'$L1d\\\',null,{\\\'id\\\':\\\'2026年08月28日\\\',\\\'label\\\':\\\'2026年08月28日\\\',\\\'description\\\':\\\'Qoder 0.1.2\\\',\\\'tags\\\':\\\'$undefined\\\',\\\'isVisible\\\':true,\\\'children\\\':[[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'enterprise-controls-and-reliability-improvements\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h3\\\',null,{\\\'children\\\':\\\'企业管控与稳定性优化\\\'}],[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'features-7\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h4\\\',null,{\\\'children\\\':\\\'功能\\\'}],[\\\'$\\\',\\\'ul\\\',null,{\\\'children\\\':[\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'支持企业扩展与 MCP 策略管控。\\\'}],\\\'\\\\n\\\']}],[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'improvements-13\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h4\\\',null,{\\\'children\\\':\\\'优化\\\'}],[\\\'$\\\',\\\'ul\\\',null,{\\\'children\\\':[\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'提升新会话首次发送与应用启动速度。\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'优化首次启动数据导入，支持并行处理，单项异常不再阻断整批导入。\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'扩展安装失败时提供更明确的原因和处理建议。\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'优化知识中心登录态同步。\\\'}],\\\'\\\\n\\\']}],[\\\'$\\\',\\\'a\\\',null,{\\\'id\\\':\\\'fixes-9\\\',\\\'style\\\':{\\\'display\\\':\\\'block\\\',\\\'scrollMarginTop\\\':\\\'calc(max(var(--topbar-height, 112px), calc(var(--topbar-height-h5, 62px) + 40px)) + 8px)\\\'}}],[\\\'$\\\',\\\'h4\\\',null,{\\\'children\\\':\\\'修复\\\'}],[\\\'$\\\',\\\'ul\\\',null,{\\\'children\\\':[\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'修复输入历史覆盖当前内容、浏览历史后草稿丢失的问题。\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'修复调整分栏后消息重叠、回复产物关联到错误会话的问题。\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'修复大量会话下侧栏排序和置顶失败的问题。\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'修复中文 SSH Host 无法识别、切换工作模式后 Remote SSH 会话消失的问题。\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'修复不同工作模式窗口之间主题互相覆盖的问题。\\\'}],\\\'\\\\n\\\',[\\\'$\\\',\\\'li\\\',null,{\\\'children\\\':\\\'修复 Windows 托盘图标、首次登录窗口、语言切换及安装更新相关问题。'
         }
       ]
     },
@@ -12825,7 +12867,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-26 16:57',
       'entries': [
         {
           'version': '3.4.21',
@@ -14967,7 +15009,7 @@ window.CHANGELOG = {
           'dateRaw': '',
           'tags': [],
           'url': 'https://docs.trae.cn/ide_changelog#2551211f',
-          'body': 'Trae CN v0.1.0 正式发布。以下是有关此版本的详细信息：\n- 提供 Builder 模式，支持开发需求的自动分析、规划和执行，并提供实时预览功能。\n- 支持通过多轮对话生成项目级代码。\n- 支持快速应用代码变更、代码审查、Diff 查看和版本回退等功能。\n- 支持丰富的上下文类型（如代码片段、文件、文件夹、工作区和终端日志），从而提高问答准确性。\n文档对您有帮助吗?\n有帮助 无帮助\n上一篇\n快速开始：TRAE 移动端\n下一篇\n2 个 Skill，去除文档和网页中的 “AI 味“\n2026 年 11 月 17 日（功能发布）\n2026 年 11 月 12 日（功能发布）\n2026 年 11 月 10 日（功能发布）\n2026 年 11 月 09 日（功能优化）\n2026 年 11 月 08 日（功能发布）\n2026 年 11 月 03 日（功能发布）\n2026 年 11 月 02 日（功能优化）\n2026 年 10 月 31 日（功能优化）\n2026 年 10 月 30 日（功能发布）\n2026 年 10 月 28 日（功能优化）\n2026 年 10 月 27 日（功能发布）\n2026 年 10 月 26 日（功能发布）\n2026 年 10 月 23 日（Hotfix）\n2026 年 10 月 22 日（功能发布）\n2026 年 10 月 21 日（Hotfix）\n2026 年 10 月 20 日（功能发布）\n2026 年 10 月 15 日（功能发布）\n2026 年 10 月 08 日（功能发布）\n2026 年 09 月 17 日（Hotfix）\n2026 年 09 月 15 日（Hotfix）\n2026 年 09 月 11 日（Hotfix）\n2026 年 09 月 08 日（功能发布）\n2026 年 09 月 04 日（Hotfix）\n2026 年 09 月 03 日（功能发布）\n2026 年 09 月 01 日（功能发布）\n2026 年 08 月 20 日（功能发布）\n2026 年 08 月 19 日（Hotfix）\n2026 年 08 月 12 日（功能发布）\n2026 年 08 月 10 日（Hotfix）\n2026 年 08 月 07 日（功能发布）\n2026 年 07 月 30 日（功能发布）\n2026 年 07 月 23 日（功能发布）\n2026 年 07 月 17 日（Hotfix）\n2026 年 07 月 16 日（Hotfix）\n2026 年 07 月 13 日（Hotfix）\n2026 年 07 月 08 日（功能发布）\n2026 年 07 月 06 日（Hotfix）\n2026 年 07 月 02 日（Hotfix）\n2026 年 06 月 29 日（功能发布）\n2026 年 06 月 23 日（Hotfix）\n2026 年 06 月 18 日（Hotfix）\n2026 年 06 月 17 日（功能发布）\n2026 年 06 月 10 日（功能发布）\n2026 年 06 月 09 日（功能发布）\n2026 年 06 月 04 日（功能发布）\n2026 年 05 月 29 日（Hotfix）\n2026 年 05 月 21 日（功能优化）\n2026 年 05 月 15 日（功能发布）\n2026 年 05 月 11 日（Hotfix）\n2026 年 05 月 08 日（功能发布）\n2026 年 04 月 30 日（Hotfix）\n2026 年 04 月 28 日（功能发布）\n2026 年 04 月 20 日（Hotfix）\n2026 年 04 月 15 日（Hotfix）\n2026 年 04 月 14 日（功能发布）\n2026 年 04 月 14 日（Hotfix）\n2026 年 04 月 09 日（功能发布）\n2026 年 04 月 02 日（功能发布）\n2026 年 03 月 31 日（Hotfix）\n2026 年 03 月 28 日（Hotfix）\n2026 年 03 月 26 日（功能发布）\n2026 年 03 月 24 日（功能发布）\n2026 年 03 月 21 日（功能发布）\n2026 年 03 月 14 日（Hotfix）\n2026 年 03 月 11 日（功能发布）\n2026 年 03 月 09 日（Hotfix）\n2026 年 03 月 05 日（功能发布）\n2026 年 02 月 28 日（Hotfix）\n2026 年 02 月 26 日（功能发布）\n2026 年 02 月 14 日（Hotfix）\n2026 年 02 月 12 日（功能发布）\n2026 年 02 月 09 日（Hotfix）\n2026 年 02 月 06 日（功能发布）\n2026 年 02 月 04 日（Hotfix）\n2026 年 02 月 02 日（Hotfix）\n2026 年 01 月 30 日（功能优化）\n2026 年 01 月 23 日（功能发布）\n2026 年 01 月 19 日（Hotfix）\n2026 年 01 月 13 日（功能发布）\n2026 年 01 月 13 日（Hotfix）\n2026 年 01 月 13 日（Hotfix）\n2026 年 01 月 06 日（功能发布）\n2025 年 12 月 31 日（功能优化）\n2025 年 12 月 29 日（Hotfix）\n2025 年 12 月 26 日（功能优化）\n2025 年 12 月 26 日（功能发布）\n2025 年 12 月 25 日（Hotfix）\n2025 年 12 月 24 日（功能发布）\n2025 年 12 月 22 日（Hotfix）\n2025 年 12 月 20 日（Hotfix）\n2025 年 12 月 18 日（Hotfix）\n2025 年 12 月 18 日（Hotfix）\n2025 年 12 月 17 日（Hotfix）\n2025 年 12 月 17 日（Hotfix）\n2025 年 12 月 17 日（功能发布）\n2025 年 12 月 12 日（Hotfix）\n2025 年 12 月 11 日（Hotfix）\n2025 年 12 月 10 日（Hotfix）\n2025 年 12 月 10 日（功能优化）\n2025 年 12 月 04 日（Hotfix）\n2025 年 12 月 03 日（Hotfix）\n2025 年 12 月 03 日（功能发布）\n2025 年 11 月 26 日（Hotfix）\n2025 年 11 月 25 日（Hotfix）\n2025 年 11 月 25 日（功能发布）\n2025 年 11 月 19 日（Hotfix）\n2025 年 11 月 14 日（Hotfix）\n2025 年 11 月 12 日（Hotfix）\n2025 年 11 月 11 日（功能发布）\n2025 年 11 月 07 日（Hotfix）\n2025 年 11 月 05 日（功能发布）\n2025 年 11 月 04 日（Hotfix）\n2025 年 10 月 30 日（功能优化）\n2025 年 10 月 29 日（功能发布）\n2025 年 10 月 25 日（Hotfix）\n2025 年 10 月 24 日（Hotfix）\n2025 年 10 月 21 日（Hotfix）\n2025 年 10 月 21 日（Hotfix）\n2025 年 10 月 21 日（功能优化）\n2025 年 10 月 18 日（Hotfix）\n2025 年 10 月 17 日（Hotfix）\n2025 年 10 月 16 日（Hotfix）\n2025 年 10 月 14 日（Hotfix）\n2025 年 10 月 14 日（功能发布）\n2025 年 10 月 10 日（功能优化）\n2025 年 10 月 09 日（Hotfix）\n2025 年 09 月 30 日（功能优化）\n2025 年 09 月 29 日（功能发布）\n2025 年 09 月 28 日（功能优化）\n2025 年 09 月 26 日（Hotfix）\n2025 年 09 月 25 日（功能优化）\n2025 年 09 月 23 日（功能发布）\n2025 年 09 月 19 日（功能优化）\n2025 年 09 月 17 日（功能发布）\n2025 年 09 月 15 日（Hotfix）\n2025 年 09 月 12 日（功能优化）\n2025 年 09 月 10 日（Hotfix）\n2025 年 09 月 09 日（Hotfix）\n2025 年 09 月 09 日（功能发布）\n2025 年 09 月 02 日（功能发布）\n2025 年 09 月 01 日（Hotfix）\n2025 年 08 月 28 日（Hotfix）\n2025 年 08 月 27 日（Hotfix）\n2025 年 08 月 27 日（功能发布）\n2025 年 08 月 23 日\n2025 年 08 月 22 日\n2025 年 08 月 21 日\n2025 年 08 月 15 日\n2025 年 08 月 13 日\n2025 年 08 月 11 日\n2025 年 08 月 08 日\n2025 年 08 月 05 日\n2025 年 08 月 04 日\n2025 年 08 月 01 日\n2025 年 07 月 30 日\n2025 年 07 月 25 日\n2025 年 07 月 21 日\n2025 年 07 月 19 日\n2025 年 07 月 18 日\n2025 年 07 月 15 日\n2025 年 07 月 09 日\n2025 年 07 月 08 日\n2025 年 07 月 07 日\n2025 年 07 月 04 日\n2025 年 07 月 02 日\n2025 年 07 月 01 日\n2025 年 06 月 30 日\n2025 年 06 月 27 日\n2025 年 06 月 24 日\n2025 年 06 月 17 日\n2025 年 06 月 13 日\n2025 年 06 月 11 日\n2025 年 06 月 05 日\n2025 年 05 月 27 日\n2025 年 05 月 21 日\n2025 年 05 月 16 日\n2025 年 05 月 13 日\n2025 年 05 月 09 日\n2025 年 04 月 28 日\n2025 年 04 月 27 日\n2025 年 04 月 25 日\n2025 年 04 月 23 日\n2025 年 04 月 22 日\n2025 年 04 月 16 日\n2025 年 04 月 15 日\n2025 年 04 月 11 日\n2025 年 04 月 03 日\n2025 年 04 月 02 日\n2025 年 04 月 01 日\n2025 年 03 月 28 日\n2025 年 03 月 27 日\n2025 年 03 月 26 日\n2025 年 03 月 19 日\n2025 年 03 月 17 日\n2025 年 03 月 13 日\n2025 年 03 月 12 日\n2025 年 03 月 11 日\n2025 年 03 月 05 日\n2025 年 03 月 04 日\n2025 年 03 月 03 日\nwindow.collectEvent(\'init\',{app_id:945902,disable_auto_pv:!0,channel:\'cn\'}),window.collectEvent(\'config\',{platform_env:\'renderer\',platform_host:\'u\'>typ'
+          'body': 'Trae CN v0.1.0 正式发布。以下是有关此版本的详细信息：\n- 提供 Builder 模式，支持开发需求的自动分析、规划和执行，并提供实时预览功能。\n- 支持通过多轮对话生成项目级代码。\n- 支持快速应用代码变更、代码审查、Diff 查看和版本回退等功能。\n- 支持丰富的上下文类型（如代码片段、文件、文件夹、工作区和终端日志），从而提高问答准确性。\n文档对您有帮助吗?\n有帮助 无帮助\n上一篇\n快速开始：TRAE 移动端\n下一篇\n2 个 Skill，去除文档和网页中的 “AI 味“\n2026 年 11 月 17 日（功能发布）\n2026 年 11 月 12 日（功能发布）\n2026 年 11 月 10 日（功能发布）\n2026 年 11 月 09 日（功能优化）\n2026 年 11 月 08 日（功能发布）\n2026 年 11 月 03 日（功能发布）\n2026 年 11 月 02 日（功能优化）\n2026 年 10 月 31 日（功能优化）\n2026 年 10 月 30 日（功能发布）\n2026 年 10 月 28 日（功能优化）\n2026 年 10 月 27 日（功能发布）\n2026 年 10 月 26 日（功能发布）\n2026 年 10 月 23 日（Hotfix）\n2026 年 10 月 22 日（功能发布）\n2026 年 10 月 21 日（Hotfix）\n2026 年 10 月 20 日（功能发布）\n2026 年 10 月 15 日（功能发布）\n2026 年 10 月 08 日（功能发布）\n2026 年 09 月 17 日（Hotfix）\n2026 年 09 月 15 日（Hotfix）\n2026 年 09 月 11 日（Hotfix）\n2026 年 09 月 08 日（功能发布）\n2026 年 09 月 04 日（Hotfix）\n2026 年 09 月 03 日（功能发布）\n2026 年 09 月 01 日（功能发布）\n2026 年 08 月 20 日（功能发布）\n2026 年 08 月 19 日（Hotfix）\n2026 年 08 月 12 日（功能发布）\n2026 年 08 月 10 日（Hotfix）\n2026 年 08 月 07 日（功能发布）\n2026 年 07 月 30 日（功能发布）\n2026 年 07 月 23 日（功能发布）\n2026 年 07 月 17 日（Hotfix）\n2026 年 07 月 16 日（Hotfix）\n2026 年 07 月 13 日（Hotfix）\n2026 年 07 月 08 日（功能发布）\n2026 年 07 月 06 日（Hotfix）\n2026 年 07 月 02 日（Hotfix）\n2026 年 06 月 29 日（功能发布）\n2026 年 06 月 23 日（Hotfix）\n2026 年 06 月 18 日（Hotfix）\n2026 年 06 月 17 日（功能发布）\n2026 年 06 月 10 日（功能发布）\n2026 年 06 月 09 日（功能发布）\n2026 年 06 月 04 日（功能发布）\n2026 年 05 月 29 日（Hotfix）\n2026 年 05 月 21 日（功能优化）\n2026 年 05 月 15 日（功能发布）\n2026 年 05 月 11 日（Hotfix）\n2026 年 05 月 08 日（功能发布）\n2026 年 04 月 30 日（Hotfix）\n2026 年 04 月 28 日（功能发布）\n2026 年 04 月 20 日（Hotfix）\n2026 年 04 月 15 日（Hotfix）\n2026 年 04 月 14 日（功能发布）\n2026 年 04 月 14 日（Hotfix）\n2026 年 04 月 09 日（功能发布）\n2026 年 04 月 02 日（功能发布）\n2026 年 03 月 31 日（Hotfix）\n2026 年 03 月 28 日（Hotfix）\n2026 年 03 月 26 日（功能发布）\n2026 年 03 月 24 日（功能发布）\n2026 年 03 月 21 日（功能发布）\n2026 年 03 月 14 日（Hotfix）\n2026 年 03 月 11 日（功能发布）\n2026 年 03 月 09 日（Hotfix）\n2026 年 03 月 05 日（功能发布）\n2026 年 02 月 28 日（Hotfix）\n2026 年 02 月 26 日（功能发布）\n2026 年 02 月 14 日（Hotfix）\n2026 年 02 月 12 日（功能发布）\n2026 年 02 月 09 日（Hotfix）\n2026 年 02 月 06 日（功能发布）\n2026 年 02 月 04 日（Hotfix）\n2026 年 02 月 02 日（Hotfix）\n2026 年 01 月 30 日（功能优化）\n2026 年 01 月 23 日（功能发布）\n2026 年 01 月 19 日（Hotfix）\n2026 年 01 月 13 日（功能发布）\n2026 年 01 月 13 日（Hotfix）\n2026 年 01 月 13 日（Hotfix）\n2026 年 01 月 06 日（功能发布）\n2025 年 12 月 31 日（功能优化）\n2025 年 12 月 29 日（Hotfix）\n2025 年 12 月 26 日（功能优化）\n2025 年 12 月 26 日（功能发布）\n2025 年 12 月 25 日（Hotfix）\n2025 年 12 月 24 日（功能发布）\n2025 年 12 月 22 日（Hotfix）\n2025 年 12 月 20 日（Hotfix）\n2025 年 12 月 18 日（Hotfix）\n2025 年 12 月 18 日（Hotfix）\n2025 年 12 月 17 日（Hotfix）\n2025 年 12 月 17 日（Hotfix）\n2025 年 12 月 17 日（功能发布）\n2025 年 12 月 12 日（Hotfix）\n2025 年 12 月 11 日（Hotfix）\n2025 年 12 月 10 日（Hotfix）\n2025 年 12 月 10 日（功能优化）\n2025 年 12 月 04 日（Hotfix）\n2025 年 12 月 03 日（Hotfix）\n2025 年 12 月 03 日（功能发布）\n2025 年 11 月 26 日（Hotfix）\n2025 年 11 月 25 日（Hotfix）\n2025 年 11 月 25 日（功能发布）\n2025 年 11 月 19 日（Hotfix）\n2025 年 11 月 14 日（Hotfix）\n2025 年 11 月 12 日（Hotfix）\n2025 年 11 月 11 日（功能发布）\n2025 年 11 月 07 日（Hotfix）\n2025 年 11 月 05 日（功能发布）\n2025 年 11 月 04 日（Hotfix）\n2025 年 10 月 30 日（功能优化）\n2025 年 10 月 29 日（功能发布）\n2025 年 10 月 25 日（Hotfix）\n2025 年 10 月 24 日（Hotfix）\n2025 年 10 月 21 日（Hotfix）\n2025 年 10 月 21 日（Hotfix）\n2025 年 10 月 21 日（功能优化）\n2025 年 10 月 18 日（Hotfix）\n2025 年 10 月 17 日（Hotfix）\n2025 年 10 月 16 日（Hotfix）\n2025 年 10 月 14 日（Hotfix）\n2025 年 10 月 14 日（功能发布）\n2025 年 10 月 10 日（功能优化）\n2025 年 10 月 09 日（Hotfix）\n2025 年 09 月 30 日（功能优化）\n2025 年 09 月 29 日（功能发布）\n2025 年 09 月 28 日（功能优化）\n2025 年 09 月 26 日（Hotfix）\n2025 年 09 月 25 日（功能优化）\n2025 年 09 月 23 日（功能发布）\n2025 年 09 月 19 日（功能优化）\n2025 年 09 月 17 日（功能发布）\n2025 年 09 月 15 日（Hotfix）\n2025 年 09 月 12 日（功能优化）\n2025 年 09 月 10 日（Hotfix）\n2025 年 09 月 09 日（Hotfix）\n2025 年 09 月 09 日（功能发布）\n2025 年 09 月 02 日（功能发布）\n2025 年 09 月 01 日（Hotfix）\n2025 年 08 月 28 日（Hotfix）\n2025 年 08 月 27 日（Hotfix）\n2025 年 08 月 27 日（功能发布）\n2025 年 08 月 23 日\n2025 年 08 月 22 日\n2025 年 08 月 21 日\n2025 年 08 月 15 日\n2025 年 08 月 13 日\n2025 年 08 月 11 日\n2025 年 08 月 08 日\n2025 年 08 月 05 日\n2025 年 08 月 04 日\n2025 年 08 月 01 日\n2025 年 07 月 30 日\n2025 年 07 月 25 日\n2025 年 07 月 21 日\n2025 年 07 月 19 日\n2025 年 07 月 18 日\n2025 年 07 月 15 日\n2025 年 07 月 09 日\n2025 年 07 月 08 日\n2025 年 07 月 07 日\n2025 年 07 月 04 日\n2025 年 07 月 02 日\n2025 年 07 月 01 日\n2025 年 06 月 30 日\n2025 年 06 月 27 日\n2025 年 06 月 24 日\n2025 年 06 月 17 日\n2025 年 06 月 13 日\n2025 年 06 月 11 日\n2025 年 06 月 05 日\n2025 年 05 月 27 日\n2025 年 05 月 21 日\n2025 年 05 月 16 日\n2025 年 05 月 13 日\n2025 年 05 月 09 日\n2025 年 04 月 28 日\n2025 年 04 月 27 日\n2025 年 04 月 25 日\n2025 年 04 月 23 日\n2025 年 04 月 22 日\n2025 年 04 月 16 日\n2025 年 04 月 15 日\n2025 年 04 月 11 日\n2025 年 04 月 03 日\n2025 年 04 月 02 日\n2025 年 04 月 01 日\n2025 年 03 月 28 日\n2025 年 03 月 27 日\n2025 年 03 月 26 日\n2025 年 03 月 19 日\n2025 年 03 月 17 日\n2025 年 03 月 13 日\n2025 年 03 月 12 日\n2025 年 03 月 11 日\n2025 年 03 月 05 日\n2025 年 03 月 04 日\n2025 年 03 月 03 日\nwindow.collectEvent(\'init\',{app_id:945902,disable_auto_pv:!0,channel:\'cn\'}),window.collectEvent(\'config\',{platform_env:\'renderer\',platform_host:\'undefi'
         }
       ]
     },
@@ -15233,7 +15275,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-26 16:57',
       'entries': [
         {
           'version': '4.2.1',
@@ -15484,8 +15526,17 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-24 08:37',
+      'lastOkAt': '2026-12-26 16:57',
       'entries': [
+        {
+          'version': '5.14.1',
+          'title': '5.14.1 版本发布 🚀（2026-12-25）[灰度中]',
+          'date': '2026-12-25',
+          'dateRaw': '2026-12-25',
+          'tags': [],
+          'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-1-版本发布-🚀-2026-12-25-灰度中',
+          'body': '- 优化定时任务列表加载，减少卡顿等待\n- 优化项目与频道合并后的项目列表刷新，避免反复刷新导致的卡顿\n- 修复 macOS 菜单栏图标悬停提示遮挡其他应用浮条的问题\n- 修复首次连接连接器时卡在「正在连接」状态、需再次点击才能连接成功的问题\n- 修复文档打印失败时没有提示的问题\n- 修复 Linux 沙箱环境下回退/还原失败的问题\n- 修复安装升级时客户端安装包重复下载的问题\n- 修复 PC 端分享任务对话到微信时卡片标题带多余前缀、未直接显示任务标题的问题'
+        },
         {
           'version': '5.14.0',
           'title': '5.14.0 版本发布 🚀（2026-12-23）[灰度中]',

@@ -5,12 +5,12 @@
 //   tools[].items[] 与 multi[] = key(译文缓存键)/text(源文本)/date/version/url;
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
-  'updated': '2026-12-24',
-  'refreshedAt': '2026-12-24 08:37',
+  'updated': '2026-12-26',
+  'refreshedAt': '2026-12-26 16:57',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3641,
-    'afterMerge': 3613,
+    'afterToolDedupe': 3643,
+    'afterMerge': 3615,
     'needsZh': 2403,
     'translated': 2403,
     'untranslated': 0
@@ -2424,7 +2424,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 461,
+      'count': 463,
       'toolCount': 8,
       'multi': [],
       'tools': [
@@ -5066,6 +5066,13 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
           'items': [
             {
+              'key': 'afaac140-45',
+              'text': '新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 @Magolor',
+              'date': '2026-12-26',
+              'version': '0.4.0-alpha.2',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2'
+            },
+            {
               'key': '38711dd8-50',
               'text': '新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型，迁移方式见升级指南。 @tianyicui',
               'date': '2026-12-23',
@@ -5171,7 +5178,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4'
             }
           ],
-          'count': 15
+          'count': 16
         },
         {
           'id': 'qoder-cn',
@@ -5180,6 +5187,13 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
           'items': [
+            {
+              'key': '444cb7d8-42',
+              'text': 'Qoder Bot 语音输入 ：在主对话中点击麦克风或长按输入框，即可将语音转为文字，编辑后发送',
+              'date': '2026-12-23',
+              'version': '0.6.12',
+              'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
+            },
             {
               'key': '4e28264c-25',
               'text': '设备引用 ：在本机任务中输入 @ ，即可选择并引用已连接的设备',
@@ -5321,7 +5335,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://docs.qoder.cn/product-overview/qoder-update-log'
             }
           ],
-          'count': 20
+          'count': 21
         },
         {
           'id': 'zcode',

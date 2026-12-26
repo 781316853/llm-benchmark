@@ -1,4 +1,4 @@
-// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-24
+// 数据源:模型 API 标价主源 codingplan.fyi plans.json(内嵌 planModels);排名模型缺价由 models.dev/api.json 补齐,更新于 2026-12-26
 // 来源:https://www.codingplan.fyi/plans.json + config.json(汇率;https://models.dev/api.json 仅补缺;官方:https://www.codingplan.fyi/?view=usage)
 // 字段说明:models[]=模型级标准价(id=canonical 模型名/slug=源站或 models.dev 键/
 //   inputCnyPerM·cacheCnyPerM·outputCnyPerM=输入·缓存输入·输出单价(人民币/百万 token)/
@@ -18,8 +18,8 @@ window.PRICING = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
-  'updated': '2026-12-24',
-  'refreshedAt': '2026-12-24 08:37',
+  'updated': '2026-12-26',
+  'refreshedAt': '2026-12-26 16:57',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -27,15 +27,15 @@ window.PRICING = {
   },
   'formula': '综合成本(¥/百万token) = cacheHitRate×缓存输入价 + (1−cacheHitRate−outputRatio)×输入价 + outputRatio×输出价',
   'stats': {
-    'planModels': 3046,
-    'withPricing': 2277,
-    'comparable': 1460,
-    'models': 134,
+    'planModels': 3104,
+    'withPricing': 2314,
+    'comparable': 1497,
+    'models': 136,
     'unresolved': 16,
-    'ranked': 44,
+    'ranked': 47,
     'supplemented': 2,
     'carriedOver': 1,
-    'seeded': 2,
+    'seeded': 0,
     'missingRanked': 1
   },
   'missingRanked': [
@@ -257,7 +257,7 @@ window.PRICING = {
       'cacheCnyPerM': 1.36,
       'outputCnyPerM': 136,
       'costPerM': 3.196,
-      'priceSource': 'official:anthropic'
+      'priceSource': 'codingplan.fyi'
     },
     {
       'id': 'Gemini 4 Carbon',
@@ -500,7 +500,7 @@ window.PRICING = {
       'cacheCnyPerM': 0.68,
       'outputCnyPerM': 68,
       'costPerM': 1.598,
-      'priceSource': 'official:anthropic'
+      'priceSource': 'codingplan.fyi'
     },
     {
       'id': 'GPT-6.1 Sol',
@@ -1016,6 +1016,15 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
+      'id': 'Kimi K3.2 Flash',
+      'slug': 'kimi-k3-2-flash',
+      'inputCnyPerM': 2.04,
+      'cacheCnyPerM': 0.0408,
+      'outputCnyPerM': 8.16,
+      'costPerM': 0.17136,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
       'id': 'LongCat 2.0',
       'slug': 'longcat-2-0',
       'inputCnyPerM': 2.04,
@@ -1220,6 +1229,15 @@ window.PRICING = {
       'cacheCnyPerM': 0.0408,
       'outputCnyPerM': 0.884,
       'costPerM': 0.05236,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'Hy4.1 Flash',
+      'slug': 'hy4-1-flash',
+      'inputCnyPerM': 0.476,
+      'cacheCnyPerM': 0.0204,
+      'outputCnyPerM': 1.9108,
+      'costPerM': 0.050354,
       'priceSource': 'codingplan.fyi'
     },
     {

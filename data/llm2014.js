@@ -13,8 +13,8 @@
 window.LLM2014 = {
   source: "llm2014 Agentic",
   url: "https://llm2014.github.io/llm_benchmark/#category=code_v3&dataset=code_v3%7C2026-12%7C0",
-  updated: "2026-12-24",
-  refreshedAt: "2026-12-24 08:37",
+  updated: "2026-12-26",
+  refreshedAt: "2026-12-26 10:29",
   desc: "个人私有滚动题库的长期跟踪评测,要求从零构建实际应用(MacOS/Flutter/Web/Game/Rust 等)并按通过情况评级。",
   // 官方说明文案(源站 i18n.js):grades=档位说明,projects=项目说明(字母代号 -> 项目构成)
   notes: {
@@ -2381,6 +2381,23 @@ window.LLM2014 = {
         'think': 1
       },
       {
+        'model': 'Kimi-K3.2-Flash (max)',
+        'cells': [
+          '5/B+(1.13)',
+          '15/B(12.87)',
+          '13/B(5.73)',
+          'Skip',
+          '15/B(7.10)',
+          'Skip',
+          '30/D(10.38)',
+          '34/D(6.71)',
+          'C+(7.11)'
+        ],
+        'unprompted': 0,
+        'ide': 'Kimi Code',
+        'think': 1
+      },
+      {
         'model': 'DeepSeek V4.1 Flash 1017 (max)',
         'cells': [
           '10/B+(5.88)',
@@ -2480,6 +2497,23 @@ window.LLM2014 = {
         ],
         'unprompted': 0,
         'ide': 'Grok Build',
+        'think': 1
+      },
+      {
+        'model': 'Hy4.1 flash (high)',
+        'cells': [
+          '6/B+(0.38)',
+          '20/C(0.74)',
+          'Skip',
+          'Skip',
+          '18/C+(1.06)',
+          'Skip',
+          '26/D(1.27)',
+          'Skip',
+          'C(2.16)'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
         'think': 1
       },
       {
