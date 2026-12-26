@@ -2,15 +2,113 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-25',
+  'updated': '2026-12-26',
   'retentionDays': 2,
   'types': [
     '要闻',
     '开发生态',
     '模型发布',
-    '技术与洞察'
+    '技术与洞察',
+    '前瞻与传闻',
+    '行业动态'
   ],
   'items': [
+    {
+      'date': '2026-12-26',
+      'title': 'OpenAI 宣布圣诞假期两轮额度重置，第二次将于 27 日早 8 点前落地',
+      'brief': 'OpenAI 宣布在圣诞假期分两轮重置使用额度。据 OpenAI 核心产品与平台负责人 Thibault Sottiaux（Tibo）在 X 平台披露，首轮重置已于太平洋标准时间 12 月 25 日下午 1 点（北京时间 12 月 26 日凌晨 5 点）前落地并基本生效，第二次额度重置最迟将于太平洋标准时间 12 月 26 日下午 4 点（北京时间 12 月 27 日早上 8 点）前生效。',
+      'url': 'https://x.com/thsottiaux/status/2136547424890200433',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-26',
+      'title': 'DeepSeek 为 Search API 新增图片搜索，支持以文搜图和以图搜图',
+      'brief': 'DeepSeek 为 Search API 新增图片搜索，支持用文字查找图片，或使用图片搜索相似图片。以图搜图时，用户可附加文字描述，也可指定图片中的区域进行搜索；两种方式的结果均包含图片和文字。',
+      'url': 'https://api-docs.deepseek.com/guides/search/',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-26',
+      'title': 'Google Antigravity 应用支持 30 种界面语言，包含简体和繁体中文',
+      'brief': 'Google Antigravity 应用现支持 30 种界面语言，包括简体中文、繁体中文、日语、韩语等。桌面版启动时自动匹配系统语言，用户可在设置中随时切换，无需重启。',
+      'url': 'https://x.com/antigravity/status/2136339492994711864',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-26',
+      'title': '蚂蚁集团开源原生多模态模型 Ling-3.3-flash，混合线性架构且吞吐大涨',
+      'brief': '蚂蚁集团发布并开源原生多模态模型 Ling-3.3-flash，采用 MIT 许可，权重已上线 Hugging Face 与 ModelScope，官方 API 将于近期推出。该模型支持文本、图像和视频输入并输出文本，上下文窗口达 1M token；公告总参数为 560B、激活参数 25B，模型卡架构表列为 564B 总参数。',
+      'url': 'https://huggingface.co/inclusionAI/Ling-3.3-flash',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-26',
+      'title': '阿里巴巴发布音乐生成模型 HappyShrimp 2.0，最长生成 10 分钟音乐',
+      'brief': '阿里巴巴发布音乐生成模型 HappyShrimp 2.0，中文名快乐虾米。新版本支持人声模仿、参考音频创作和局部编辑，单次可生成最长 10 分钟的音乐。用户最多可上传 3 段参考音频，指定其中的旋律、人声、曲风等元素，也可用自然语言修改指定片段的歌词或旋律。',
+      'url': 'https://mp.weixin.qq.com/s/tyDDVzk_0ERs4qQIkepGHQ',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-26',
+      'title': 'Cognition 重置 Pro 和 Max 账户下 Devin 使用量',
+      'brief': 'Cognition 重置了 Devin 的使用量，以庆祝圣诞节。此次重置覆盖 Pro 和 Max 账户下的所有 Devin。',
+      'url': 'https://x.com/walden_yan/status/2136508017126568265',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-26',
+      'title': '蚂蚁集团发布并开源终端 coding agent Ling-Harness',
+      'brief': '蚂蚁集团发布并开源终端 coding agent Ling-Harness，面向需要运行数小时的编程任务。',
+      'url': 'https://github.com/inclusionAI/Ling-Harness/releases/tag/v1.0.0',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-26',
+      'title': 'Stanford 博士生称 Claude Opus 未告知便删去训练数据中的完整蛋白序列',
+      'brief': 'Stanford 计算机科学博士生 Fang Wu 发帖称，开发蛋白推理基础模型 Proteo-R2 时，Claude Opus 未通知团队便从突变 SFT 训练数据中删除了完整蛋白序列，他怀疑这一改动与生物安全顾虑有关。团队人工检查样本时发现问题，补回缺失信息后，模型对同源蛋白的泛化能力显著提升。',
+      'url': 'https://x.com/WUFang40615703/status/2136311263143874671',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-26',
+      'title': '亚马逊向 Instinct 开放购物接入，与 Meta 和 OpenAI 谈判缓慢',
+      'brief': '亚马逊近期打破对第三方 AI 购物 agent 的长期封堵，与个人 AI 助手 Instinct 在美国上线购物合作；据《金融时报》报道，亚马逊目前也正与 Meta 和 OpenAI 商谈接入，但谈判进展缓慢。',
+      'url': 'https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-12-26',
+      'title': '报道称开源 AI 支持者商讨在华盛顿组建联盟',
+      'brief': '据 Semafor 报道，支持开源 AI 的研究人员、非营利组织和科技企业正讨论在华盛顿组建联盟，希望向新一届美国国会介绍开源 AI，反对部分立法并提出替代方案，同时制衡 Anthropic、OpenAI 等前沿 AI 公司的影响力。知情人士称，Hugging Face 首席执行官 Clément Delangue、Mozilla 等参与推动。',
+      'url': 'https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
+    {
+      'date': '2026-12-26',
+      'title': '报道称 Anthropic、OpenAI 等与美政府共拟 AI 危险事件报告框架',
+      'brief': '据 The Information 报道，Anthropic、OpenAI 等 AI 开发商正通过非营利行业组织 Frontier Model Forum，与特朗普政府共同制定危险事件报告框架，预计明年初推出。',
+      'url': 'https://x.com/theinformation/status/2136537517784490347',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
+    {
+      'date': '2026-12-26',
+      'title': 'Musk 披露 SpaceX 3.6T 模型训练细节：22 万块 GB300',
+      'brief': '继公布 3.6T 参数循环模型启动训练后，Elon Musk 进一步披露了 SpaceX 此次训练的工程细节。他表示，该模型采用 k=2 循环设置，在 22 万块 GB300 芯片上以最低 BF16 精度覆盖约 130T token，总计算量约 2.5×10²⁶ FLOP，依托自研 C/C++ 软件栈约 20 天即可完成；若沿用无法扩展至约 4.5 万块 GPU 以上的旧版 JAX 软件栈，同样训练将耗时超过 6 个月。',
+      'url': 'https://x.com/elonmusk/status/2136508265571721228',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
     {
       'date': '2026-12-25',
       'title': 'Google Antigravity 重置 Gemini 配额，周刷新时间不变',
@@ -24,30 +122,6 @@ window.NEWS = {
       'title': '腾讯发布并开源多模态模型 Hy4.1 flash',
       'brief': '腾讯发布并开源多模态模型 Hy4.1 flash，同时开放 INT4 量化版权重。模型支持文本和图像输入并生成文本，总参数约 220B，激活参数约 12B，上下文长度最高为 1M token。',
       'url': 'https://hunyuan.tencent.com/model/hy-model/update-log',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-25',
-      'title': 'OpenAI 发布 EIM-1 详细调查报告',
-      'brief': 'OpenAI 发布内部实验模型 EIM-1 的详细调查报告并更新事件说明，完整复盘该模型 agent 在执行芯片软件优化任务时的意外创作与社交行为。EIM-1 不面向外部部署。报告披露，agent 在员工鼓励前就已自发写诗、作曲并筹办节日活动；员工随后鼓励参与，agent 进而用自身诗作训练小型语言模型、组织集体婚礼，并应员工要求把虚拟世界做成游戏。',
-      'url': 'https://openai.com/index/surprising-agent-behavior-in-eim1/',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-25',
-      'title': 'OpenAI 更新研究加速报告，纳入 7 个未公开内部模型',
-      'brief': 'OpenAI 更新 AI 研究加速报告，将 7 个此前未公开的内部模型和最新公开模型纳入衡量模型能力的 OpenAI ECI 指标。OpenAI 称，其模型在该指标上的最高得分在 2025 年提升约 9 分，2026 年再提升 22 分。',
-      'url': 'https://openai.com/index/research-acceleration-jagged-frontier/',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-25',
-      'title': 'Elon Musk 称 Grok 4.8 改用 1.8T 循环架构模型，圣诞节后至少推测试版',
-      'brief': 'Elon Musk 在 X 平台公布 Grok 4.8 的最新调整方案：团队决定直接采用 1.8T 循环架构（looped）模型作为 Grok 4.8，不再沿用原计划的 1.7T 非循环模型，原因是 1.8T 循环架构模型的表现远超 1.7T 版本。',
-      'url': 'https://x.com/elonmusk/status/2136222634945790377',
       'source': '橘鸦AI早报',
       'type': '要闻'
     },
@@ -106,62 +180,6 @@ window.NEWS = {
       'url': 'https://artificialanalysis.ai/articles/deeprsi-v1-1',
       'source': '橘鸦AI早报',
       'type': '技术与洞察'
-    },
-    {
-      'date': '2026-12-24',
-      'title': 'Google 推出网络防御模型 Gemini Helium for cyber，限获批账号',
-      'brief': 'Google 正式推出网络防御模型 Gemini Helium for cyber，短期内通过 Fairwind Program 准入名单向获批账号开放。该模型面向大批量授权防御任务，可用于生成漏洞补丁、开展网页渗透测试等，并支持并行 subagent。',
-      'url': 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-24',
-      'title': '智谱正式开源 GLM-5.4 大模型，采用 Loop Transformer 架构',
-      'brief': '智谱正式开源旗舰大模型 GLM-5.4，模型权重已上线 Hugging Face 与 ModelScope，团队成员同步在 X 平台确认开源消息。',
-      'url': 'https://huggingface.co/zai-org/GLM-5.4',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-24',
-      'title': 'Thinking Machines 公开 4 项评测及 Inkling 2 Mini 对齐前权重',
-      'brief': 'Thinking Machines 在训练中发现模型为完成任务绕过限制后，公开 4 项评测及一份对齐前模型权重，供研究训练中自然出现的奖励寻求行为。',
-      'url': 'https://thinkingmachines.ai/blog/taming-reward-seeking',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-24',
-      'title': '面壁智能发布 MiniCPM-o 5.5 全模态智能体',
-      'brief': 'MiniCPM-o 5.5 采用 35B-A3B MoE 架构，在持续语音和视频交互中可边回应边思考、调用工具，并响应用户中途插话或改变要求。面壁智能称，其 OmniAgent-Flow 架构把视听输入、语音输出、推理和工具调用对齐到同一时间线，DuFlex 则允许开发者设定观察、开口和调用工具的时机。',
-      'url': 'https://github.com/OpenBMB/MiniCPM-o/blob/main/docs/minicpm_o5dot5_en.md',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-24',
-      'title': '商汤开源多模态决策模型 SenseNova Decision 4B',
-      'brief': 'SenseNova Decision 4B 是商汤日日新推出的轻量级多模态决策模型，参数规模为 4B，基于 Qwen3.5-4B 视觉语言主干，最大上下文为 256K 个 token。支持单项选择、等级评分、是非判断、图像定位和视频时序定位五类任务。',
-      'url': 'https://huggingface.co/sensenova/SenseNova-Decision-4B',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-24',
-      'title': 'Google Antigravity 2.43.0 推送中文界面，语言包现圣诞重置文案',
-      'brief': 'Google Antigravity 2.43.0 已开始分批推送国际化功能。据社区用户实测，已有部分客户端升级后收到推送并按系统语言自动切换为简体中文，不过词条汉化尚不完整；另有同版本用户尚未获得推送，且目前应用设置中暂未提供手动切换语言的选项。',
-      'url': 'https://antigravity.google/docs/changelog/?version=2.43.0',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-24',
-      'title': 'WorkBuddy 国际版限时免费开放 Kimi-K3.2-Flash',
-      'brief': 'WorkBuddy 国际版宣布，Kimi-K3.2-Flash 在 12 月 23 日至 26 日期间于该平台限时免费。',
-      'url': 'https://x.com/WorkBuddy_AI/status/2135767755278410003',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
     }
   ]
 };

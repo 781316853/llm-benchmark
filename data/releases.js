@@ -5,8 +5,8 @@
 // 用途:总览页「厂商新模型发布倒计时」;天数由前端按本机日期计算。
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
-  'updated': '2026-12-25',
-  'refreshedAt': '2026-12-26 05:25',
+  'updated': '2026-12-26',
+  'refreshedAt': '2026-12-26 10:29',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,10 +18,16 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 26,
-    'datedEntries': 494,
-    'latestDate': '2026-12-22'
+    'datedEntries': 495,
+    'latestDate': '2026-12-25'
   },
   'vendors': [
+    {
+      'vendor': 'Tencent',
+      'date': '2026-12-25',
+      'model': 'Hy4.1 Flash',
+      'src': 'ModelDial'
+    },
     {
       'vendor': 'Moonshot',
       'date': '2026-12-22',
@@ -117,12 +123,6 @@ window.RELEASES = {
       'date': '2026-11-17',
       'model': 'MAI Code 2',
       'src': 'Terminal-Bench'
-    },
-    {
-      'vendor': 'Tencent',
-      'date': '2026-11-16',
-      'model': 'Tencent Hy4 Flash',
-      'src': 'Official'
     },
     {
       'vendor': 'Baidu',

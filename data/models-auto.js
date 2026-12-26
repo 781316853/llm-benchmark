@@ -2,7 +2,7 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-25',
+  'updated': '2026-12-26',
   'stats': {
     'total': 390,
     'knownVendor': 362,
@@ -1509,8 +1509,10 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'Tencent',
       'color': '#23C6E6',
       'aliases': [
+        'HY4.1-flash',
         'Hy4.1 Flash',
-        'Hy4.1 flash (high)'
+        'Hy4.1 flash (high)',
+        'hy4flash-dev'
       ],
       'auto': true
     },
