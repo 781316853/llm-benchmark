@@ -4,7 +4,7 @@
 // 注:前端暂不展示,仅供抓取端记录与 CI 日志溯源。
 window.QUALITY = {
   'generatedAt': '2026-12-26',
-  'overallScore': 0.973,
+  'overallScore': 0.996,
   'sources': [
     {
       'id': 'aa_coding_agents',
@@ -45,7 +45,7 @@ window.QUALITY = {
       'id': 'datalearner',
       'name': 'datalearner DeepSWE 榜',
       'status': 'ok',
-      'modelCount': 131,
+      'modelCount': 132,
       'updated': '2026-12-26',
       'ageDays': 0,
       'completeness': 1,
@@ -177,7 +177,7 @@ window.QUALITY = {
       'id': 'deepswe_v11',
       'name': 'DeepSWE v1.1',
       'status': 'ok',
-      'modelCount': 81,
+      'modelCount': 82,
       'updated': '2026-12-26',
       'ageDays': 0,
       'completeness': 1,
@@ -332,13 +332,15 @@ window.QUALITY = {
     {
       'id': 'llm2014',
       'name': 'llm2014',
-      'status': 'ok',
-      'modelCount': 165,
+      'status': 'error',
+      'modelCount': 7,
       'updated': '2026-12-26',
       'ageDays': 0,
-      'completeness': 0,
+      'completeness': null,
       'fetchAttempts': 1,
-      'errors': []
+      'errors': [
+        'Cannot read properties of undefined (reading \'split\')'
+      ]
     },
     {
       'id': 'modeldial',
@@ -1266,32 +1268,6 @@ window.QUALITY = {
       'flag': 'alert'
     },
     {
-      'canonId': 'Claude Opus 5.6',
-      'name': 'Claude Opus 5.6 (max)',
-      'vendor': 'Anthropic',
-      'sources': [
-        'designarena',
-        'hle_diamond',
-        'vals_index',
-        'vals_finance_agent',
-        'vals_finance_index',
-        'vals_emb',
-        'vals_tax_agent'
-      ],
-      'scores': {
-        'designarena': 1532,
-        'hle_diamond': 74.1,
-        'vals_index': 70.03,
-        'vals_finance_agent': 67.9,
-        'vals_finance_index': 64.12,
-        'vals_emb': 76.48,
-        'vals_tax_agent': 38.29
-      },
-      'mean': 274.7,
-      'stddev': 513.42,
-      'flag': 'alert'
-    },
-    {
       'canonId': 'Gemini 3.6 Flash',
       'name': 'Gemini 3.6 Flash',
       'vendor': 'Google',
@@ -1311,6 +1287,32 @@ window.QUALITY = {
       },
       'mean': 307.8,
       'stddev': 512.68,
+      'flag': 'alert'
+    },
+    {
+      'canonId': 'Claude Opus 5.6',
+      'name': 'Claude Opus 5.6 (max)',
+      'vendor': 'Anthropic',
+      'sources': [
+        'designarena',
+        'hle_diamond',
+        'vals_index',
+        'vals_finance_agent',
+        'vals_finance_index',
+        'vals_emb',
+        'vals_tax_agent'
+      ],
+      'scores': {
+        'designarena': 1529,
+        'hle_diamond': 74.1,
+        'vals_index': 70.03,
+        'vals_finance_agent': 67.9,
+        'vals_finance_index': 64.12,
+        'vals_emb': 76.48,
+        'vals_tax_agent': 38.29
+      },
+      'mean': 274.3,
+      'stddev': 512.37,
       'flag': 'alert'
     },
     {
@@ -1424,11 +1426,11 @@ window.QUALITY = {
       'scores': {
         'datalearner': 24.7,
         'deepswe_v11': 24.7,
-        'designarena': 1187,
+        'designarena': 1186,
         'hle_diamond': 8.8
       },
-      'mean': 311.3,
-      'stddev': 505.63,
+      'mean': 311.1,
+      'stddev': 505.19,
       'flag': 'alert'
     },
     {
@@ -1527,12 +1529,12 @@ window.QUALITY = {
       'scores': {
         'datalearner': 61.8,
         'deepswe_v11': 61.8,
-        'designarena': 1302,
+        'designarena': 1301,
         'gpqa_diamond': 86.9,
         'hle_diamond': 11.1
       },
-      'mean': 304.7,
-      'stddev': 499.25,
+      'mean': 304.5,
+      'stddev': 498.85,
       'flag': 'alert'
     },
     {
@@ -2154,7 +2156,7 @@ window.QUALITY = {
         'vals_tax_agent'
       ],
       'scores': {
-        'designarena': 1428,
+        'designarena': 1429,
         'frontiercs': 55.3,
         'hle_diamond': 64.7,
         'vals_index': 63.55,
@@ -2163,8 +2165,8 @@ window.QUALITY = {
         'vals_emb': 73.87,
         'vals_tax_agent': 44.47
       },
-      'mean': 232.3,
-      'stddev': 451.99,
+      'mean': 232.5,
+      'stddev': 452.32,
       'flag': 'alert'
     },
     {
@@ -2416,15 +2418,15 @@ window.QUALITY = {
       'scores': {
         'datalearner': 61.7,
         'deepswe_v11': 61.7,
-        'designarena': 1325.5,
+        'designarena': 1325,
         'hle_diamond': 12.3,
         'vals_finance_agent': 61.38,
         'vals_finance_index': 56.9,
         'vals_emb': 68.97,
         'vals_tax_agent': 30.39
       },
-      'mean': 209.9,
-      'stddev': 422.06,
+      'mean': 209.8,
+      'stddev': 421.9,
       'flag': 'alert'
     },
     {
@@ -2956,15 +2958,15 @@ window.QUALITY = {
       'scores': {
         'datalearner': 64.6,
         'deepswe_v11': 64.6,
-        'designarena': 1268.5,
+        'designarena': 1269,
         'hle_diamond': 17.9,
         'vals_finance_agent': 60.81,
         'vals_finance_index': 52.69,
         'vals_emb': 62.97,
         'vals_tax_agent': 23.25
       },
-      'mean': 201.9,
-      'stddev': 403.51,
+      'mean': 202,
+      'stddev': 403.68,
       'flag': 'alert'
     },
     {
@@ -4570,6 +4572,22 @@ window.QUALITY = {
       'flag': 'ok'
     },
     {
+      'canonId': 'Ling 3.3 Flash',
+      'name': 'Ling 3.3 Flash',
+      'vendor': '其他',
+      'sources': [
+        'datalearner',
+        'deepswe_v11'
+      ],
+      'scores': {
+        'datalearner': 74.3,
+        'deepswe_v11': 74.3
+      },
+      'mean': 74.3,
+      'stddev': 0,
+      'flag': 'ok'
+    },
+    {
       'canonId': 'MAI Code 2',
       'name': 'MAI Code 2',
       'vendor': '微软',
@@ -4701,9 +4719,9 @@ window.QUALITY = {
     },
     'datalearner': {
       'rate': 1,
-      'total': 131,
-      'complete': 131,
-      'modelCount': 131,
+      'total': 132,
+      'complete': 132,
+      'modelCount': 132,
       'missingFields': {},
       'flag': 'ok'
     },
@@ -4791,9 +4809,9 @@ window.QUALITY = {
     },
     'deepswe_v11': {
       'rate': 1,
-      'total': 81,
-      'complete': 81,
-      'modelCount': 81,
+      'total': 82,
+      'complete': 82,
+      'modelCount': 82,
       'missingFields': {},
       'flag': 'ok'
     },
@@ -4892,16 +4910,6 @@ window.QUALITY = {
       'modelCount': 46,
       'missingFields': {},
       'flag': 'ok'
-    },
-    'llm2014': {
-      'rate': 0,
-      'total': 165,
-      'complete': 0,
-      'modelCount': 165,
-      'missingFields': {
-        'score': 165
-      },
-      'flag': 'warn'
     },
     'modeldial': {
       'rate': 1,
@@ -5385,12 +5393,6 @@ window.QUALITY = {
       'message': '数据已 26 天未更新(>7 天)'
     },
     {
-      'level': 'warn',
-      'dimension': 'completeness',
-      'sourceId': 'llm2014',
-      'message': '必填字段完整率 0.0%(低于 80%)'
-    },
-    {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'deepswe_v10,designarena,vals_tax_agent',
@@ -5651,14 +5653,14 @@ window.QUALITY = {
     {
       'level': 'error',
       'dimension': 'consistency',
-      'sourceId': 'designarena,hle_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Claude Opus 5.6 (max) 跨源分数标准差 513.42(>10)'
+      'sourceId': 'datalearner,deepswe_v11,designarena,gpqa_diamond,vals_tax_agent',
+      'message': 'Gemini 3.6 Flash 跨源分数标准差 512.68(>10)'
     },
     {
       'level': 'error',
       'dimension': 'consistency',
-      'sourceId': 'datalearner,deepswe_v11,designarena,gpqa_diamond,vals_tax_agent',
-      'message': 'Gemini 3.6 Flash 跨源分数标准差 512.68(>10)'
+      'sourceId': 'designarena,hle_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
+      'message': 'Claude Opus 5.6 (max) 跨源分数标准差 512.37(>10)'
     },
     {
       'level': 'error',
@@ -5694,7 +5696,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'datalearner,deepswe_v11,designarena,hle_diamond',
-      'message': 'Nemotron 3.5 Super VL 跨源分数标准差 505.63(>10)'
+      'message': 'Nemotron 3.5 Super VL 跨源分数标准差 505.19(>10)'
     },
     {
       'level': 'error',
@@ -5724,7 +5726,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'datalearner,deepswe_v11,designarena,gpqa_diamond,hle_diamond',
-      'message': 'Qwen4-35B-A3B 跨源分数标准差 499.25(>10)'
+      'message': 'Qwen4-35B-A3B 跨源分数标准差 498.85(>10)'
     },
     {
       'level': 'error',
@@ -5898,7 +5900,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'designarena,frontiercs,hle_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Gemini Helium 跨源分数标准差 451.99(>10)'
+      'message': 'Gemini Helium 跨源分数标准差 452.32(>10)'
     },
     {
       'level': 'error',
@@ -5958,7 +5960,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'datalearner,deepswe_v11,designarena,hle_diamond,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Mistral Large 4 跨源分数标准差 422.06(>10)'
+      'message': 'Mistral Large 4 跨源分数标准差 421.9(>10)'
     },
     {
       'level': 'error',
@@ -6072,7 +6074,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'datalearner,deepswe_v11,designarena,hle_diamond,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Hy4 Flash 跨源分数标准差 403.51(>10)'
+      'message': 'Hy4 Flash 跨源分数标准差 403.68(>10)'
     },
     {
       'level': 'error',

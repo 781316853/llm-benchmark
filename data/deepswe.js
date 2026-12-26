@@ -14,9 +14,9 @@ window.DEEPSWE = {
   url: "https://deepswe.datacurve.ai/",
   channelPolicy: "渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数",
   updated: "2026-12-26",
-  refreshedAt: "2026-12-26 10:29",
+  refreshedAt: "2026-12-26 16:57",
   version: "v1.1",
-  stats: { tasks: 113, repos: 91, languages: 5, models: 81 },
+  stats: { tasks: 113, repos: 91, languages: 5, models: 82 },
   desc: "在原创、长程软件工程任务上评测前沿编码 Agent(无污染、91 仓库、5 种语言)。",
   models: [
   {
@@ -122,6 +122,16 @@ window.DEEPSWE = {
   {
     'name': 'Claude Fable 5.2',
     'effort': '最高（工具）',
+    'pass1': 74.3,
+    'ci': null,
+    'cost': null,
+    'outTok': null,
+    'steps': null,
+    'src': 'datalearner'
+  },
+  {
+    'name': 'Ling 3.3 Flash',
+    'effort': '思考模式（工具）',
     'pass1': 74.3,
     'ci': null,
     'cost': null,

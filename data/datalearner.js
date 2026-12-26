@@ -104,6 +104,14 @@ window.DATALEARNER = {
       'license': '闭源'
     },
     {
+      'name': 'Ling 3.3 Flash',
+      'score': 74.3,
+      'mode': '思考模式（工具）',
+      'date': '2026-12-25',
+      'params': '5600亿',
+      'license': '免费商用'
+    },
+    {
       'name': 'DeepSeek-V4.1-Flash',
       'score': 74.2,
       'mode': '最高（工具）',

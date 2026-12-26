@@ -8,7 +8,7 @@ window.FRONTIERRSI = {
   'url': 'https://frontier-rsi.org/data.js',
   'officialUrl': 'https://frontier-rsi.org/',
   'updated': '2026-12-26',
-  'refreshedAt': '2026-12-26 10:29',
+  'refreshedAt': '2026-12-26 16:57',
   'stats': {
     'models': 18,
     'tasks': 27

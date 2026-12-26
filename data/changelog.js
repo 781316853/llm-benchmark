@@ -8,7 +8,7 @@
 // 同目录 changelog-monthly.js 由本模块派生:按月份汇总各工具的新增功能(单工具跨版本去重、同月跨工具合并)
 window.CHANGELOG = {
   'updated': '2026-12-26',
-  'refreshedAt': '2026-12-26 10:29',
+  'refreshedAt': '2026-12-26 16:57',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -19,7 +19,7 @@ window.CHANGELOG = {
       'kind': 'github',
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'stale',
-      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=3',
+      'error': 'aborted',
       'lastOkAt': '2026-12-24 03:12',
       'entries': [
         {
@@ -1713,7 +1713,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-26 10:29',
+      'lastOkAt': '2026-12-26 16:57',
       'entries': [
         {
           'version': '2.1.358',
@@ -4364,7 +4364,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-26 10:29',
+      'lastOkAt': '2026-12-26 16:57',
       'entries': [
         {
           'version': '2.6.7',
@@ -10020,7 +10020,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-26 10:29',
+      'lastOkAt': '2026-12-26 16:57',
       'entries': [
         {
           'version': '2.11.0',
@@ -11390,8 +11390,25 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-26 10:29',
+      'lastOkAt': '2026-12-26 16:57',
       'entries': [
+        {
+          'version': '0.4.0-alpha.2',
+          'title': 'v0.4.0-alpha.2',
+          'date': '2026-12-26',
+          'dateRaw': '2026-12-26T07:14:45Z',
+          'tags': [
+            '新增功能',
+            'New Features',
+            '体验优化',
+            '问题修复',
+            '其他变更',
+            'Improvements'
+          ],
+          'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.2',
+          'body': '新增功能\n\n- 新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 @Magolor\n\n### 体验优化\n\n- 改善长会话界面在滚动、输入、输出、切换时的流畅度。 @imccyu\n- 改善插件与连接器推荐卡布局、间距、图标和异常处理。 @Yifffan\n- 聊天文本引用优化引用检测机制，保留正文的 Markdown 格式。 @yudshj\n- 新会话沿用智能体团队协作开关状态。 @Dudu-0223\n\n### 问题修复\n\n- 修复 Fork 子代理未包含当次轮次上下文的问题。 @Dudu-0223\n- 修复 DeepSeek 模型低像素预算下图片缩小造成不必要的画质损失的问题。 @Kingwl\n- 修复 Windows CUA 在多显示器缩放比例不同时点击和拖拽位置偏移的问题。 @huoyaoyuan\n- 修复在自定义 MCP 服务器页面保存密钥后「测试连接」一直不可用、需切换页面才能恢复的问题。 @grllll\n- 修复 Windows 版 Python SDK 运行时从非系统盘启动时找不到内置原生模块的问题。 @LegGasai\n- 修复查看智能体工具摘要把根智能体计入子智能体数量的问题。 @yudshj\n\n### 其他变更\n\n- 调整上下文压缩机制：推迟压缩时机并在压缩时直接生成摘要并完整保留工具结果，自定义配置需按升级指南检查。 @grllll\n- 同步 Cordis 上游 Fiber 任务能力：`Fiber` 新增 `signal` 与 `task()`，用于在卸载时中止并等待异步任务完成。 @shigma\n- Computer Use 操作说明改为按需通过 `cua` 技能加载，减少系统提示词长度和上下文开销。 @kermanx\n- PTC 运行时统一使用 `scoped-repl` 执行模式，弃用其他模式配置选项，自定义配置需按升级指南迁移。 @kermanx\n- 使用 `agents.create` 代替 `AgentLoop.create` 创建 Agent，请按升级指南迁移。 @Dudu-0223\n- 拆分 Forge 服务为 `status`、`actions`、`code`、`review`、`discussion`、`viewer` 六个子服务，请按升级指南迁移。 @LegGasai\n- 支持删除指定 Workspace 所有会话接口，`workspace/session-stop` 参数调整，请按升级指南迁移。 @sjw1231\n- 默认 TypeScript 编译器调整为 7.1，TypeScript 6 作为旧版回退选项。 @imccyu\n\nNew Features\n\n- Add session full-text search: the sidebar now searches session titles, message text, thinking, and tool calls, and the model search tools use the same index. by @Magolor\n\n### Improvements\n\n- Improve responsiveness in long conversations while scrolling, typing, streaming, and switching. by @imccyu\n- Improve the layout, spacing, icons, and error handling of plugin and connector recommendation cards. by @Yifffan\n- Improve chat text quoting: refine quote detection and preserve Markdown formatting in quoted content. by @yudshj\n- New sessions inherit the agent team toggle state. by @Dudu-0223\n\n### Bug Fixes\n\n- Fix forked subagents missing context from the current turn. by @Dudu-0223\n- Fix unnecessary image quality loss from downscaling under the DeepSeek low pixel budget. by @Kingwl\n- Fix Windows CUA clicks and drags being offset when monitors use different display scaling. by @huoyaoyuan\n- Fix the Test connection button staying disabled after saving a secret on a custom MCP server page until you switch pages. by @grllll\n- Fix the Windows Python SDK runtime failing to find bundled native modules when launched from a non-system drive. by @LegGasai\n- Fix the view agents tool summary counting the root agent as a subagent. by @yudshj\n\n### Chores\n\n- Adjust context compaction: compaction now happens later and generates summaries directly while keeping tool results intact; check custom configs against the upgrade guide. by @grllll\n- Sync upstream Cordis fiber task support: `Fiber` now exposes `signal` and `task()` to abort and await async work during unload. by @shigma\n- Computer Use instructions now load on demand through the `cua` skill, reducing system prompt length and context overhead. by @kermanx\n- Standardize the PTC runtime on `scoped-repl`, deprecate other execution-mode options, and follow the upgrade guide to migrate custom configs. by @kermanx\n- Use `agents.create` instead of `AgentLoop.create` to create agents; see the upgrade guide for migration. by @Dudu-0223\n- Split the Forge service into six sub-services (`status`, `actions`, `code`, `review`, `discussion`, `viewer`); see the upgrade guide for migration. by @LegGasai\n- Add an API to delete all sessions in a specified Workspace, and update the `workspace/session-stop` parameters; see the upgrade guide for migration. by @sjw1231\n- TypeScript 7.1 is now the default compiler, with TypeScript 6 available as the legacy fallback. by @imccyu\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.4.0-alpha.1...dsh-v0.4.0-alpha.2',
+          'h': '81e6e4b0'
+        },
         {
           'version': '0.4.0-alpha.1',
           'title': 'v0.4.0-alpha.1',
@@ -12211,7 +12228,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-26 10:29',
+      'lastOkAt': '2026-12-26 16:57',
       'entries': [
         {
           'version': '0.6.12',
@@ -12850,7 +12867,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-26 10:29',
+      'lastOkAt': '2026-12-26 16:57',
       'entries': [
         {
           'version': '3.4.21',
@@ -15258,7 +15275,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-26 10:29',
+      'lastOkAt': '2026-12-26 16:57',
       'entries': [
         {
           'version': '4.2.1',
@@ -15509,7 +15526,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-26 10:29',
+      'lastOkAt': '2026-12-26 16:57',
       'entries': [
         {
           'version': '5.14.1',

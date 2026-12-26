@@ -6,7 +6,7 @@
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
   'updated': '2026-12-26',
-  'refreshedAt': '2026-12-26 10:29',
+  'refreshedAt': '2026-12-26 16:57',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,10 +18,16 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 26,
-    'datedEntries': 495,
+    'datedEntries': 496,
     'latestDate': '2026-12-25'
   },
   'vendors': [
+    {
+      'vendor': 'inclusionAI',
+      'date': '2026-12-25',
+      'model': 'Ling 3.3 Flash',
+      'src': 'datalearner'
+    },
     {
       'vendor': 'Tencent',
       'date': '2026-12-25',
@@ -128,12 +134,6 @@ window.RELEASES = {
       'vendor': 'Baidu',
       'date': '2026-11-11',
       'model': 'ERNIE 5.5 Flash Preview',
-      'src': 'ModelDial'
-    },
-    {
-      'vendor': 'inclusionAI',
-      'date': '2026-11-06',
-      'model': 'Ling-3.2-flash',
       'src': 'ModelDial'
     },
     {

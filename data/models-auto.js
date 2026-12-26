@@ -4,8 +4,8 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-26',
   'stats': {
-    'total': 390,
-    'knownVendor': 362,
+    'total': 391,
+    'knownVendor': 363,
     'otherVendor': 28,
     'skippedManual': 2841,
     'skippedNonModel': 5
@@ -1826,6 +1826,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#8FD97A',
       'aliases': [
         'Ling 3.0 Tiny'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Ling 3.3 Flash',
+      'vendor': 'inclusionAI',
+      'color': '#8FD97A',
+      'aliases': [
+        'Ling 3.3 Flash'
       ],
       'auto': true
     },
