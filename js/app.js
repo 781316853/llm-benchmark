@@ -315,6 +315,8 @@
     var c2 = costOf(r);
     return c2 && c2.used ? CMP.composite(r) / c2.used : null;
   }
+  // 「最佳性价比」只在综合排名前 30 的排名模型(命中≥4榜、不含参考/单榜)中评选。
+  var BEST_VALUE_TOP_N = 30;
   // 每百万 token 成本(¥)按量级保留小数:避免「¥0.05」与「¥11.22」在同一列里宽度跳动
   function fmtCostPerM(v) {
     if (v == null || !isFinite(v)) return "—";
@@ -717,10 +719,10 @@
     } else if (refWrap) {
       refWrap.hidden = true;
     }
-    // 前20名「最佳性价比」标记:只在排名行(命中≥4榜,不含参考/单榜)里取性价比指数最高者。
+    // 前30名「最佳性价比」标记:只在排名行(命中≥4榜,不含参考/单榜)里取性价比指数最高者。
     // 以 matrixRows 的排名序而非当前可见序为准 —— 点其它列排序或勾选「显示全部」时,标记对象保持不变。
     // 并列时保留排名更靠前者(严格大于,首个最大值即排名最高者)
-    var topRanked = matrixRows.filter(function (r) { return hitOf(r) >= rankedFloor(); }).slice(0, 20);
+    var topRanked = matrixRows.filter(function (r) { return hitOf(r) >= rankedFloor(); }).slice(0, BEST_VALUE_TOP_N);
     var bestValueRow = null, bestValueIdx = -Infinity;
     topRanked.forEach(function (r) {
       var idx = valueIndexOf(r);
@@ -933,10 +935,10 @@
       var refBadge = isRefRow ? ' <span class="badge-ref">' + T("参考线") + '</span>' : "";
       var insertedBadge = (inserted && !isRefRow) ? ' <span class="badge-two" title="命中 2-3 榜:按在场各榜的榜内稳健标准分加权(与排名行综合分同口径)与排名模型比对落入相应名次区间,不计算综合分、不计排名;序号计「—」;默认视图仅前30区间内显示,勾选「显示全部模型」可见全部">参考</span>' : "";
       var singleBadge = single ? ' <span class="badge-one" title="仅命中一榜:不计算综合分、不计排名,仅在搜索时展示;「显示全部模型」不展开单榜模型">仅单榜</span>' : "";
-      // 前20名「最佳性价比」标记:只在排名行上出现
+      // 前30名「最佳性价比」标记:只在排名行上出现
       var bestBadges = "";
       if (bestValueRow === r) {
-        bestBadges += '<span class="badge-best badge-best-value" title="综合排名前 20 中性价比指数最高:综合分 ' +
+        bestBadges += '<span class="badge-best badge-best-value" title="综合排名前 ' + BEST_VALUE_TOP_N + ' 中性价比指数最高:综合分 ' +
           CMP.composite(r).toFixed(1) + ' ÷ ' + fmtCostPerM(costOf(r).used) + '/M = ' + bestValueIdx.toFixed(1) + '">最佳性价比</span>';
       }
       var rowBadges = refBadge + bestBadges + (nw ? newBadge() : "") + domBadge + insertedBadge + singleBadge;

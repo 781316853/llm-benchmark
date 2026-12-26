@@ -68,8 +68,8 @@
     // ===== 总览矩阵提示 =====
     ["^综合分 ([\\d.]+)\\(榜内相对分:50 = 全池中位,每 15 分 = 1 个榜内稳健标准差;不可跨日直接比较\\)$",
       "Composite $1 (board-relative: 50 = median of the pool, 15 points = 1 robust SD within the board; not comparable across days)"],
-    ["^综合排名前 20 中性价比指数最高:综合分 ([\\d.]+) ÷ ¥([\\d.]+)/M = ([\\d.]+)$",
-      "Best value in the top 20: composite $1 ÷ ¥$2/M = $3"],
+    ["^综合排名前 30 中性价比指数最高:综合分 ([\\d.]+) ÷ ¥([\\d.]+)/M = ([\\d.]+)$",
+      "Best value in the top 30: composite $1 ÷ ¥$2/M = $3"],
     ["^源站快照止于 (\\d{4}-\\d{2}-\\d{2})，该模型尚未上榜$",
       "Source snapshot ends $1; this model is not listed yet"],
 
@@ -491,8 +491,8 @@
         "In the “Third-party tests” group, the #N before each value is the model's actual position on that board (taken from the source leaderboard; WebDev ranks by Elo, with tied scores sharing a rank). Hover the rank to see the board's total entry count.",
       "综合分 ÷ 每百万 token 综合成本(95% 缓存输入 + 4.5% 输入 + 0.5% 输出,价格优先取自 codingplan.fyi,排名模型缺价由 models.dev 补齐);仅对命中 ≥4 榜的排名模型计算。":
         "Composite ÷ blended cost per million tokens (95% cached input + 4.5% input + 0.5% output; prices taken from codingplan.fyi first, with missing prices for ranked models filled from models.dev). Computed only for ranked models covering at least 4 boards.",
-      "绿底为排名模型;灰蓝 +「参考」为命中 2-3 榜,混排展示但不排名;淡灰 +「仅单榜」为命中 1 榜,仅在搜索时出现;NEW 为近 7 天首次上榜;「最佳性价比」只标在排名前 20 的排名行(不含参考/仅单榜)中性价比指数最高者。":
-        "Green background = ranked model; blue-grey with “Ref” = covers 2–3 boards, shown inline but not ranked; pale grey with “Single” = covers 1 board, shown only in search; NEW = first appeared within the last 7 days; “Best value” marks the highest value index among the top-20 ranked rows only (reference and single-board rows excluded).",
+      "绿底为排名模型;灰蓝 +「参考」为命中 2-3 榜,混排展示但不排名;淡灰 +「仅单榜」为命中 1 榜,仅在搜索时出现;NEW 为近 7 天首次上榜;「最佳性价比」只标在排名前 30 的排名行(不含参考/仅单榜)中性价比指数最高者。":
+        "Green background = ranked model; blue-grey with “Ref” = covers 2–3 boards, shown inline but not ranked; pale grey with “Single” = covers 1 board, shown only in search; NEW = first appeared within the last 7 days; “Best value” marks the highest value index among the top-30 ranked rows only (reference and single-board rows excluded).",
       "8 个计分基准组中进入榜单的数量:FrontierCode / llm2014 / Code Arena·WebDev / Agent Arena / Terminal-Bench(4.0·3.0·2.1) / HLE-Diamond / ModelDial / AI 十项全能。亿模亿样仅独立展示,不计命中。":
         "How many of the 8 scored benchmark groups the model appears on: FrontierCode / llm2014 / Code Arena·WebDev / Agent Arena / Terminal-Bench (4.0·3.0·2.1) / HLE-Diamond / ModelDial / AI Decathlon. Arena of Bias is standalone and does not count toward coverage.",
       "八个计分组等权:FrontierCode / Code Arena·WebDev / Terminal-Bench 4.0·3.0·2.1 / ModelDial / llm2014 / AI 十项全能 / Agent Arena / HLE-Diamond 各 12.5%(在场 N 组各 1/N,按在场榜归一;缺测权重回流)。亿模亿样不计分。":
@@ -568,8 +568,8 @@
       "收起其他厂商": "Collapse other vendors",
       "发布日期取自 ModelDial、Terminal-Bench、APEX、datalearner、AutomationBench、Agents' Last Exam 与厂商官方发布监听;仅统计已收录发布日期的主流厂商,天数为本机日期与发布日期的自然日差。":
         "Release dates come from ModelDial, Terminal-Bench, APEX, datalearner, AutomationBench, Agents' Last Exam and vendor release feeds; only major vendors with a recorded release date are counted. Day counts are calendar-day differences between the local date and the release date.",
-      "同一模型在多项基准中的成绩;默认按综合分降序展示前 30 个排名模型,仅命中 ≥4 个基准组的模型参与排名并编号。点击表头可按该列排序,右侧搜索框可直接检索模型或厂商,开关控制显示范围、国产高亮与综合分显示。排名前 20 中性价比指数最高者标注「最佳性价比」。":
-        "Each model's results across multiple benchmarks. The top 30 ranked models are shown by default in descending composite order; only models covering at least 4 benchmark groups are ranked and numbered. Click a header to sort by that column, use the search box to filter by model or vendor, and use the switches to widen the list, highlight Chinese vendors or show exact scores. Among the top 20 ranked models, the best value index is marked “Best value”.",
+      "同一模型在多项基准中的成绩;默认按综合分降序展示前 30 个排名模型,仅命中 ≥4 个基准组的模型参与排名并编号。点击表头可按该列排序,右侧搜索框可直接检索模型或厂商,开关控制显示范围、国产高亮与综合分显示。排名前 30 中性价比指数最高者标注「最佳性价比」。":
+        "Each model's results across multiple benchmarks. The top 30 ranked models are shown by default in descending composite order; only models covering at least 4 benchmark groups are ranked and numbered. Click a header to sort by that column, use the search box to filter by model or vendor, and use the switches to widen the list, highlight Chinese vendors or show exact scores. Among the top 30 ranked models, the best value index is marked “Best value”.",
       "搜索模型或厂商…": "Search models or vendors…",
       "搜索交叉模型矩阵中的模型或厂商": "Search models or vendors in the cross-benchmark matrix",
       "清空搜索": "Clear search",
