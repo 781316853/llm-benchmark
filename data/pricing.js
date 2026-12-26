@@ -19,7 +19,7 @@ window.PRICING = {
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'updated': '2026-12-26',
-  'refreshedAt': '2026-12-27 00:33',
+  'refreshedAt': '2026-12-27 06:13',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -1025,8 +1025,8 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'LongCat 2.0',
-      'slug': 'longcat-2-0',
+      'id': 'LongCat 2.5',
+      'slug': 'longcat-2-5',
       'inputCnyPerM': 2.04,
       'cacheCnyPerM': 0.0408,
       'outputCnyPerM': 8.16,
@@ -1034,8 +1034,8 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
-      'id': 'LongCat 2.5',
-      'slug': 'longcat-2-5',
+      'id': 'LongCat-2.0',
+      'slug': 'longcat-2-0',
       'inputCnyPerM': 2.04,
       'cacheCnyPerM': 0.0408,
       'outputCnyPerM': 8.16,

@@ -16,10 +16,10 @@ window.TBENCH_V21 = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '2.1',
   'updated': '2026-12-26',
-  'refreshedAt': '2026-12-27 00:33',
+  'refreshedAt': '2026-12-27 06:13',
   'stats': {
     'tasks': 89,
-    'entries': 89
+    'entries': 91
   },
   'desc': 'Terminal-Bench 2.1:在真实命令行环境中评测编码 Agent(89 个任务,修复 2.0 中 28 个任务问题)。本快照以 datalearner 厂商官方发布成绩为主源、llm-stats 模型级 0-1 归一化自报分(换算为百分比)为补充源,按渠道层级合并,越高越好。',
   'models': [
@@ -161,6 +161,19 @@ window.TBENCH_V21 = {
     },
     {
       'rank': 11,
+      'model': 'Agent-Venus-125BA6B',
+      'agent': null,
+      'effort': '思考模式（工具+联网）',
+      'score': 88.8,
+      'ci': null,
+      'date': '2026-12-23',
+      'tokens': null,
+      'cost': null,
+      'org': '蚂蚁集团',
+      'src': 'datalearner'
+    },
+    {
+      'rank': 12,
       'model': 'Qwen3.8-Max-0902',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -173,7 +186,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 12,
+      'rank': 13,
       'model': 'LongCat-2.5',
       'agent': null,
       'effort': null,
@@ -187,7 +200,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 13,
+      'rank': 14,
       'model': 'Grok 4.6',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -200,7 +213,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 14,
+      'rank': 15,
       'model': 'GLM-5.3',
       'agent': null,
       'effort': null,
@@ -214,7 +227,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 15,
+      'rank': 16,
       'model': 'Claude Fable 5',
       'agent': null,
       'effort': '深度思考模式（工具）',
@@ -228,7 +241,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 16,
+      'rank': 17,
       'model': 'DeepSeek V4 Pro 0813',
       'agent': null,
       'effort': '最高（工具）',
@@ -242,7 +255,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 17,
+      'rank': 18,
       'model': 'Claude Opus 5.5',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -255,7 +268,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 18,
+      'rank': 19,
       'model': 'MiMo-V2.6-Flash',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -269,7 +282,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 19,
+      'rank': 20,
       'model': 'GPT-6 Astra',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -282,7 +295,20 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 20,
+      'rank': 21,
+      'model': 'Agent-Venus-35BA3B',
+      'agent': null,
+      'effort': '思考模式（工具+联网）',
+      'score': 86.7,
+      'ci': null,
+      'date': '2026-12-23',
+      'tokens': null,
+      'cost': null,
+      'org': '蚂蚁集团',
+      'src': 'datalearner'
+    },
+    {
+      'rank': 22,
       'model': 'Qwen3.8-Max',
       'agent': null,
       'effort': '极高强度思考（工具）',
@@ -296,7 +322,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 21,
+      'rank': 23,
       'model': 'Qwen3.8-Flash-Next',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -309,7 +335,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 22,
+      'rank': 24,
       'model': 'Gemini 3.7 Flash',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -323,7 +349,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 23,
+      'rank': 25,
       'model': 'Hy4 preview',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -337,7 +363,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 24,
+      'rank': 26,
       'model': 'Muse Spark 1.3',
       'agent': null,
       'effort': '极高强度思考（工具）',
@@ -351,7 +377,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 25,
+      'rank': 27,
       'model': 'Nemotron Labs Cascade-3 (30B A3B)',
       'agent': null,
       'effort': null,
@@ -365,7 +391,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 26,
+      'rank': 28,
       'model': 'Inkling 2 Small',
       'agent': null,
       'effort': '极高强度思考（工具）',
@@ -378,7 +404,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 27,
+      'rank': 29,
       'model': 'Kimi K3',
       'agent': null,
       'effort': '最高（工具）',
@@ -392,7 +418,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 28,
+      'rank': 30,
       'model': 'Step 5 Preview',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -405,7 +431,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 29,
+      'rank': 31,
       'model': 'GPT-6.1 Sol',
       'agent': null,
       'effort': '最高（工具）',
@@ -418,7 +444,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 30,
+      'rank': 32,
       'model': 'MAI Code 2',
       'agent': null,
       'effort': '最高（工具）',
@@ -432,7 +458,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 31,
+      'rank': 33,
       'model': 'GLM-5.3-Flash',
       'agent': null,
       'effort': '最高（工具）',
@@ -446,7 +472,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 32,
+      'rank': 34,
       'model': 'DeepSeek-V4-Flash-Vision-Exp',
       'agent': null,
       'effort': '最高（工具）',
@@ -460,7 +486,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 33,
+      'rank': 35,
       'model': 'GPT-6 Sol',
       'agent': null,
       'effort': '最高（工具）',
@@ -473,7 +499,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 34,
+      'rank': 36,
       'model': 'GPT-5.5',
       'agent': null,
       'effort': '极高强度思考（工具）',
@@ -486,7 +512,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 35,
+      'rank': 37,
       'model': 'Muse Spark 1.2',
       'agent': null,
       'effort': null,
@@ -500,7 +526,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 36,
+      'rank': 38,
       'model': 'DeepSeek V4 Flash 0731',
       'agent': null,
       'effort': '最高（工具）',
@@ -514,7 +540,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 37,
+      'rank': 39,
       'model': 'Solar Mini 4.5',
       'agent': null,
       'effort': null,
@@ -528,7 +554,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 38,
+      'rank': 40,
       'model': 'GPT-6 Luna',
       'agent': null,
       'effort': '思考档位未公开（工具）',
@@ -541,7 +567,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 39,
+      'rank': 41,
       'model': 'Ember-1',
       'agent': null,
       'effort': null,
@@ -555,7 +581,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 40,
+      'rank': 42,
       'model': 'GLM-5.2',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -569,7 +595,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 41,
+      'rank': 43,
       'model': 'INTELLECT-4',
       'agent': null,
       'effort': '最高（工具）',
@@ -583,7 +609,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 42,
+      'rank': 44,
       'model': 'Claude Sonnet 5',
       'agent': null,
       'effort': '极高强度思考（工具）',
@@ -596,7 +622,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 43,
+      'rank': 45,
       'model': 'Beam',
       'agent': null,
       'effort': '思考档位未公开（工具）',
@@ -609,7 +635,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 44,
+      'rank': 46,
       'model': 'Beam 1.0',
       'agent': null,
       'effort': null,
@@ -623,7 +649,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 45,
+      'rank': 47,
       'model': 'Muse Spark 1.1',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -637,7 +663,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 46,
+      'rank': 48,
       'model': 'Grok 4.5',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -651,7 +677,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 47,
+      'rank': 49,
       'model': 'Claude Opus 4.8',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -664,7 +690,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 48,
+      'rank': 50,
       'model': 'GPT-5.6 Terra',
       'agent': null,
       'effort': '最高（工具）',
@@ -678,7 +704,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 49,
+      'rank': 51,
       'model': 'MAI Code 2 Flash',
       'agent': null,
       'effort': '最高（工具）',
@@ -692,7 +718,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 50,
+      'rank': 52,
       'model': 'Gemini 3.6 Flash',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -706,7 +732,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 51,
+      'rank': 53,
       'model': 'Muse Spark Open',
       'agent': null,
       'effort': '极高强度思考（工具）',
@@ -720,7 +746,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 52,
+      'rank': 54,
       'model': 'GPT-5.6 Luna',
       'agent': null,
       'effort': '最高（工具）',
@@ -734,7 +760,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 53,
+      'rank': 55,
       'model': 'DaisyRose-27B',
       'agent': null,
       'effort': null,
@@ -748,7 +774,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 54,
+      'rank': 56,
       'model': 'Gemini 3.0 Pro (Preview 11-2025)',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -761,7 +787,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 55,
+      'rank': 57,
       'model': 'Qwen3.8-27B',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -775,7 +801,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 56,
+      'rank': 58,
       'model': 'Hy3',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -789,7 +815,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 57,
+      'rank': 59,
       'model': 'Inkling 2 Mini',
       'agent': null,
       'effort': null,
@@ -803,7 +829,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 58,
+      'rank': 60,
       'model': 'Matilda Quokka 1',
       'agent': null,
       'effort': '极高强度思考（工具）',
@@ -816,7 +842,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 59,
+      'rank': 61,
       'model': 'Seed 2.1 Pro',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -830,7 +856,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 60,
+      'rank': 62,
       'model': 'Muse Glimmer 1.5',
       'agent': null,
       'effort': '极高强度思考（工具）',
@@ -843,7 +869,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 61,
+      'rank': 63,
       'model': 'Laguna S 2.1',
       'agent': null,
       'effort': null,
@@ -857,7 +883,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 62,
+      'rank': 64,
       'model': 'K2 Horizon 375B-A23B',
       'agent': null,
       'effort': null,
@@ -871,7 +897,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 63,
+      'rank': 65,
       'model': 'Opus 4.7',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -884,7 +910,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 64,
+      'rank': 66,
       'model': 'Seed 2.1 Turbo',
       'agent': null,
       'effort': null,
@@ -898,7 +924,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 65,
+      'rank': 67,
       'model': 'Kimi K2.7 Code',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -911,7 +937,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 66,
+      'rank': 68,
       'model': 'Nemotron 3.5 Super VL (120B A12B)',
       'agent': null,
       'effort': null,
@@ -925,7 +951,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 67,
+      'rank': 69,
       'model': 'MiniMax M3',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -939,7 +965,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 68,
+      'rank': 70,
       'model': 'Gemini 3.1 Pro Preview',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -952,7 +978,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 69,
+      'rank': 71,
       'model': 'Inkling-Small',
       'agent': null,
       'effort': '思考档位未公开（工具）',
@@ -966,7 +992,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 70,
+      'rank': 72,
       'model': 'Flint 1.1',
       'agent': null,
       'effort': null,
@@ -980,7 +1006,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 71,
+      'rank': 73,
       'model': 'Intern-S2-397B',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -993,7 +1019,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 72,
+      'rank': 74,
       'model': 'Inkling',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -1007,7 +1033,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 73,
+      'rank': 75,
       'model': 'MAI-Code-1.1-Flash',
       'agent': null,
       'effort': '官方报告最高值（具体推理档位未注明）',
@@ -1021,7 +1047,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 74,
+      'rank': 76,
       'model': 'K2 Horizon 32B',
       'agent': null,
       'effort': null,
@@ -1035,7 +1061,7 @@ window.TBENCH_V21 = {
       'src': 'llm-stats'
     },
     {
-      'rank': 75,
+      'rank': 77,
       'model': 'Nemotron 3.5 Super VL',
       'agent': null,
       'effort': '思考档位未公开（工具）',
@@ -1048,7 +1074,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 76,
+      'rank': 78,
       'model': 'Step 3.7 Flash',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -1062,7 +1088,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 77,
+      'rank': 79,
       'model': 'GLM 5.1',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -1075,7 +1101,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 78,
+      'rank': 80,
       'model': 'Gemini 3.0 Flash',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -1088,7 +1114,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 79,
+      'rank': 81,
       'model': 'Nemotron 3 Ultra',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -1101,7 +1127,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 80,
+      'rank': 82,
       'model': 'Gemini 3.5 Flash-Lite',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -1114,7 +1140,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 81,
+      'rank': 83,
       'model': 'Nemotron 3.5 Bolt 74B-A9B',
       'agent': null,
       'effort': '思考档位未公开（工具）',
@@ -1127,7 +1153,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 82,
+      'rank': 84,
       'model': 'Kimi K2.6',
       'agent': null,
       'effort': '思考模式（无工具）',
@@ -1140,7 +1166,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 83,
+      'rank': 85,
       'model': 'Muse Glimmer-30B',
       'agent': null,
       'effort': '思考模式 High（工具）',
@@ -1153,7 +1179,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 84,
+      'rank': 86,
       'model': 'MiniCPM5-15B-A2.5B',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -1166,7 +1192,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 85,
+      'rank': 87,
       'model': 'Qwen3.5-27B',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -1179,7 +1205,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 86,
+      'rank': 88,
       'model': 'Qwen3.5-35B-A3B',
       'agent': null,
       'effort': '思考模式（工具）',
@@ -1192,7 +1218,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 87,
+      'rank': 89,
       'model': 'NVIDIA Nemotron-Labs-Dory2.0-4B',
       'agent': null,
       'effort': '循环 K=3（工具）',
@@ -1205,7 +1231,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 88,
+      'rank': 90,
       'model': 'NVIDIA Nemotron-Labs-Dory1.0-4B',
       'agent': null,
       'effort': '循环 K=4（工具）',
@@ -1218,7 +1244,7 @@ window.TBENCH_V21 = {
       'src': 'datalearner'
     },
     {
-      'rank': 89,
+      'rank': 91,
       'model': 'MiniCPM5-2B',
       'agent': null,
       'effort': '官方报告最高值（具体推理档位未注明）',

@@ -4,8 +4,8 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-26',
   'stats': {
-    'total': 391,
-    'knownVendor': 363,
+    'total': 393,
+    'knownVendor': 365,
     'otherVendor': 28,
     'skippedManual': 2842,
     'skippedNonModel': 5
@@ -37,6 +37,24 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'AesCoder-4B',
         'aescoder-4b'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Agent-Venus-125BA6B',
+      'vendor': '蚂蚁集团',
+      'color': '#9298A1',
+      'aliases': [
+        'Agent-Venus-125BA6B'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Agent-Venus-35BA3B',
+      'vendor': '蚂蚁集团',
+      'color': '#9298A1',
+      'aliases': [
+        'Agent-Venus-35BA3B'
       ],
       'auto': true
     },
@@ -1969,11 +1987,10 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'LongCat 2.0',
+      'id': 'LongCat-2.0',
       'vendor': 'Meituan',
       'color': '#DFC24E',
       'aliases': [
-        'LongCat 2.0',
         'LongCat-2.0'
       ],
       'auto': true
@@ -3604,11 +3621,10 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Trinity Large',
+      'id': 'Trinity Large Thinking',
       'vendor': 'Arcee AI',
       'color': '#9298A1',
       'aliases': [
-        'Trinity Large',
         'Trinity Large Thinking',
         'Trinity-Large-Thinking',
         'trinity-large-thinking'

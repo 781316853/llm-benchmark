@@ -15,7 +15,7 @@ window.HLE_DIAMOND = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '1.0',
   'updated': '2026-12-26',
-  'refreshedAt': '2026-12-27 00:33',
+  'refreshedAt': '2026-12-27 06:13',
   'dataDate': 'October 5, 2026 source observation',
   'scoreLabel': 'Accuracy without tools at high reasoning effort',
   'stats': {
@@ -381,7 +381,7 @@ window.HLE_DIAMOND = {
     },
     {
       'rank': 23,
-      'model': 'GLM 5.4',
+      'model': 'GLM-5.4',
       'org': 'Zhipu AI',
       'score': 36.9,
       'effort': 'max',
@@ -980,7 +980,7 @@ window.HLE_DIAMOND = {
     },
     {
       'rank': 63,
-      'model': 'GLM 5.2',
+      'model': 'GLM-5.2',
       'org': 'Zhipu AI',
       'score': 17.7,
       'effort': 'max',
@@ -1249,7 +1249,7 @@ window.HLE_DIAMOND = {
     },
     {
       'rank': 82,
-      'model': 'LongCat 2.0',
+      'model': 'LongCat-2.0',
       'org': 'Meituan',
       'score': 11.5,
       'effort': 'default',
@@ -1305,7 +1305,7 @@ window.HLE_DIAMOND = {
     },
     {
       'rank': 86,
-      'model': 'Gemini 3.5 Flash Lite',
+      'model': 'Gemini 3.5 Flash-Lite',
       'org': 'Google',
       'score': 9.9,
       'effort': 'high',
@@ -1347,7 +1347,7 @@ window.HLE_DIAMOND = {
     },
     {
       'rank': 89,
-      'model': 'Gemini 3.1 Flash Lite',
+      'model': 'Gemini 3.1 Flash-Lite',
       'org': 'Google',
       'score': 9,
       'effort': 'high',
@@ -1389,7 +1389,7 @@ window.HLE_DIAMOND = {
     },
     {
       'rank': 92,
-      'model': 'A.X-K2',
+      'model': 'A.X K2',
       'org': 'SK Telecom',
       'score': 8.7,
       'effort': 'default',
@@ -1543,7 +1543,7 @@ window.HLE_DIAMOND = {
     },
     {
       'rank': 103,
-      'model': 'Trinity Large',
+      'model': 'Trinity Large Thinking',
       'org': 'Arcee AI',
       'score': 6,
       'effort': 'thinking',
