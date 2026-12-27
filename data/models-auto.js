@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-26',
+  'updated': '2026-12-27',
   'stats': {
     'total': 393,
     'knownVendor': 365,
     'otherVendor': 28,
-    'skippedManual': 2842,
+    'skippedManual': 2841,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -1530,6 +1530,7 @@ window.MODEL_MAP_AUTO = {
         'HY4.1-flash',
         'Hy4.1 Flash',
         'Hy4.1 flash (high)',
+        'hy4.1-flash',
         'hy4flash-dev'
       ],
       'auto': true

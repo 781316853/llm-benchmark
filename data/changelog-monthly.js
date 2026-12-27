@@ -6,7 +6,7 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-27',
-  'refreshedAt': '2026-12-28 01:03',
+  'refreshedAt': '2026-12-28 06:33',
   'stats': {
     'months': 22,
     'afterToolDedupe': 3643,
@@ -2432,7 +2432,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -5341,7 +5341,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'zcode',
           'name': 'ZCode',
           'vendor': '智谱',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
             {
@@ -6113,7 +6113,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -8314,7 +8314,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'zcode',
           'name': 'ZCode',
           'vendor': '智谱',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
             {
@@ -9275,7 +9275,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -11217,7 +11217,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'zcode',
           'name': 'ZCode',
           'vendor': '智谱',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
             {
@@ -11624,7 +11624,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -13609,7 +13609,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'zcode',
           'name': 'ZCode',
           'vendor': '智谱',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
             {
@@ -14156,7 +14156,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -15259,7 +15259,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'zcode',
           'name': 'ZCode',
           'vendor': '智谱',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
             {
@@ -15624,7 +15624,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -16572,7 +16572,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -18069,7 +18069,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -18884,7 +18884,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -20161,7 +20161,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
