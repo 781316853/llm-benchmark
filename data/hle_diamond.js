@@ -15,7 +15,7 @@ window.HLE_DIAMOND = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '1.0',
   'updated': '2026-12-27',
-  'refreshedAt': '2026-12-27 17:08',
+  'refreshedAt': '2026-12-28 01:03',
   'dataDate': 'October 5, 2026 source observation',
   'scoreLabel': 'Accuracy without tools at high reasoning effort',
   'stats': {
@@ -288,7 +288,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-10-12',
       'protocol': '无工具',
       'protocolNote': 'No tools · max reasoning'
     },
@@ -302,7 +301,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-11-16',
       'protocol': '无工具',
       'protocolNote': 'No tools · xhigh reasoning'
     },
@@ -316,7 +314,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-12-03',
       'protocol': '无工具',
       'protocolNote': 'No tools · max reasoning'
     },
@@ -330,7 +327,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-11-30',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -375,7 +371,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-12-25',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -389,7 +384,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-12-02',
       'protocol': '无工具',
       'protocolNote': 'No tools · max reasoning'
     },
@@ -499,7 +493,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-12-17',
       'protocol': '无工具',
       'protocolNote': 'No tools · max reasoning'
     },
@@ -513,7 +506,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-11-03',
       'protocol': '无工具',
       'protocolNote': 'No tools · high reasoning'
     },
@@ -527,7 +519,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-02-19',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -541,7 +532,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-12-21',
       'protocol': '无工具',
       'protocolNote': 'No tools · max reasoning'
     },
@@ -572,7 +562,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-12-08',
       'protocol': '无工具',
       'protocolNote': 'No tools · xhigh reasoning'
     },
@@ -603,7 +592,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-07-09',
       'protocol': '无工具',
       'protocolNote': 'No tools · max reasoning'
     },
@@ -665,7 +653,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-12-17',
       'protocol': '无工具',
       'protocolNote': 'No tools · max reasoning'
     },
@@ -679,7 +666,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-09-18',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -710,7 +696,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-09-02',
       'protocol': '无工具',
       'protocolNote': 'No tools · xhigh reasoning'
     },
@@ -769,7 +754,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-11-23',
       'protocol': '无工具',
       'protocolNote': 'No tools · high reasoning'
     },
@@ -800,7 +784,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-09-22',
       'protocol': '无工具',
       'protocolNote': 'No tools · max reasoning'
     },
@@ -845,7 +828,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-08-12',
       'protocol': '无工具',
       'protocolNote': 'No tools · xhigh reasoning'
     },
@@ -873,7 +855,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-08-21',
       'protocol': '无工具',
       'protocolNote': 'No tools · max reasoning'
     },
@@ -887,7 +868,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-07-09',
       'protocol': '无工具',
       'protocolNote': 'No tools · max reasoning'
     },
@@ -932,7 +912,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-12-01',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -960,7 +939,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-12-05',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -974,7 +952,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-11-16',
       'protocol': '无工具',
       'protocolNote': 'No tools · high reasoning'
     },
@@ -988,7 +965,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-06-16',
       'protocol': '无工具',
       'protocolNote': 'No tools · max reasoning'
     },
@@ -1016,7 +992,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-12-08',
       'protocol': '无工具',
       'protocolNote': 'No tools · max reasoning'
     },
@@ -1030,7 +1005,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-08-26',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1044,7 +1018,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-06-01',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1086,7 +1059,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-09-21',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1100,7 +1072,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-06-12',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1114,7 +1085,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-06-01',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1128,7 +1098,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-09-21',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1159,7 +1128,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-08-10',
       'protocol': '无工具',
       'protocolNote': 'No tools · max reasoning'
     },
@@ -1173,7 +1141,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-10-16',
       'protocol': '无工具',
       'protocolNote': 'No tools · max reasoning'
     },
@@ -1187,7 +1154,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-02-16',
       'protocol': '无工具',
       'protocolNote': 'No tools · thinking reasoning'
     },
@@ -1215,7 +1181,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-07-30',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1229,7 +1194,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-07-06',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1243,7 +1207,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-08-30',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1257,7 +1220,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-06-29',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1285,7 +1247,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-12-04',
       'protocol': '无工具',
       'protocolNote': 'No tools · xhigh reasoning'
     },
@@ -1299,7 +1260,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-09-03',
       'protocol': '无工具',
       'protocolNote': 'No tools · high reasoning'
     },
@@ -1313,7 +1273,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-07-21',
       'protocol': '无工具',
       'protocolNote': 'No tools · high reasoning'
     },
@@ -1341,7 +1300,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-08-10',
       'protocol': '无工具',
       'protocolNote': 'No tools · high reasoning'
     },
@@ -1355,7 +1313,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-03-03',
       'protocol': '无工具',
       'protocolNote': 'No tools · high reasoning'
     },
@@ -1383,7 +1340,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-10-15',
       'protocol': '无工具',
       'protocolNote': 'No tools · high reasoning'
     },
@@ -1397,7 +1353,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-08-12',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1411,7 +1366,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-06-04',
       'protocol': '无工具',
       'protocolNote': 'No tools · thinking reasoning'
     },
@@ -1425,7 +1379,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-09-03',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1439,7 +1392,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-12-03',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1453,7 +1405,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-09-03',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1467,7 +1418,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-09-10',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1481,7 +1431,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-02-24',
       'protocol': '无工具',
       'protocolNote': 'No tools · thinking reasoning'
     },
@@ -1509,7 +1458,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-08-04',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1523,7 +1471,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-04-16',
       'protocol': '无工具',
       'protocolNote': 'No tools · thinking reasoning'
     },
@@ -1537,7 +1484,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-04-02',
       'protocol': '无工具',
       'protocolNote': 'No tools · thinking reasoning'
     },
@@ -1551,7 +1497,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-04-01',
       'protocol': '无工具',
       'protocolNote': 'No tools · thinking reasoning'
     },
@@ -1565,7 +1510,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-08-12',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1579,7 +1523,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-07-24',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1593,7 +1536,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-09-11',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1607,7 +1549,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-06-03',
       'protocol': '无工具',
       'protocolNote': 'No tools · thinking reasoning'
     },
@@ -1621,7 +1562,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-05-20',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1635,7 +1575,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2025-12-02',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1649,7 +1588,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-09-08',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1663,7 +1601,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-03-02',
       'protocol': '无工具',
       'protocolNote': 'No tools · thinking reasoning'
     },
@@ -1677,7 +1614,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2025-08-05',
       'protocol': '无工具',
       'protocolNote': 'No tools · high reasoning'
     },
@@ -1691,7 +1627,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-08-06',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1705,7 +1640,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-04-29',
       'protocol': '无工具',
       'protocolNote': 'No tools · high reasoning'
     },
@@ -1719,7 +1653,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2025-10-15',
       'protocol': '无工具',
       'protocolNote': 'No tools · thinking reasoning'
     },
@@ -1733,7 +1666,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2025-12-02',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1747,7 +1679,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-08-11',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1761,7 +1692,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-03-16',
       'protocol': '无工具',
       'protocolNote': 'No tools · thinking reasoning'
     },
@@ -1775,7 +1705,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2025-12-02',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1789,7 +1718,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2025-12-02',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1803,7 +1731,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-08-25',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1817,7 +1744,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-06-09',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1831,7 +1757,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-08-25',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1845,7 +1770,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2025-08-05',
       'protocol': '无工具',
       'protocolNote': 'No tools · high reasoning'
     },
@@ -1859,7 +1783,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-10-27',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1873,7 +1796,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-09-07',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     },
@@ -1887,7 +1809,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-04-03',
       'protocol': '无工具',
       'protocolNote': 'No tools · thinking reasoning'
     },
@@ -1901,7 +1822,6 @@ window.HLE_DIAMOND = {
       'context': null,
       'license': null,
       'src': 'aa',
-      'date': '2026-08-25',
       'protocol': '无工具',
       'protocolNote': 'No tools · default reasoning'
     }

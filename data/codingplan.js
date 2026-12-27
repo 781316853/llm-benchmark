@@ -14,12 +14,12 @@ window.CODINGPLAN = {
   'supplementUrl': 'https://realapipricing.com/data/points.json',
   'updated': '2026-12-27',
   'siteUpdated': '2026.12.23',
-  'refreshedAt': '2026-12-27 17:08',
+  'refreshedAt': '2026-12-28 01:03',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
     'rows': 373,
-    'points': 2117,
+    'points': 2123,
     'aliasMatched': 17,
     'addedPlans': 66,
     'rowsFromRealapi': 137,
@@ -30,7 +30,7 @@ window.CODINGPLAN = {
     'plans': 172,
     'fromCodingplan': 106,
     'fromRealapi': 66,
-    'plansRows': 2338,
+    'plansRows': 2344,
     'realapi': {
       'points': 442,
       'plans': 83,
@@ -10542,6 +10542,21 @@ window.CODINGPLAN = {
       'dm': 0,
       'models': [
         {
+          'm': 'Claude Opus 5.6',
+          't': '',
+          'u': 0.06528782300884958,
+          'q': [
+            null,
+            null,
+            2083.1,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Claude',
+          'p': null
+        },
+        {
           'm': 'Claude Opus 5.5',
           't': '',
           'u': 0.0533,
@@ -10560,6 +10575,21 @@ window.CODINGPLAN = {
             136
           ],
           'd': '2026-09-22~2026-11-07'
+        },
+        {
+          'm': 'Claude Sonnet 5.6',
+          't': '',
+          'u': 0.04451442477876108,
+          'q': [
+            null,
+            null,
+            3055.2,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Claude',
+          'p': null
         },
         {
           'm': 'Claude Sonnet 5.5',
@@ -10691,6 +10721,21 @@ window.CODINGPLAN = {
       'dm': 0,
       'models': [
         {
+          'm': 'Claude Opus 5.6',
+          't': '',
+          'u': 0.0652878230088496,
+          'q': [
+            null,
+            null,
+            10415.4,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Claude',
+          'p': null
+        },
+        {
           'm': 'Claude Opus 5.5',
           't': '',
           'u': 0.0442,
@@ -10709,6 +10754,21 @@ window.CODINGPLAN = {
             136
           ],
           'd': '2026-09-29~2026-10-03'
+        },
+        {
+          'm': 'Claude Sonnet 5.6',
+          't': '',
+          'u': 0.04451442477876108,
+          'q': [
+            null,
+            null,
+            15275.9,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Claude',
+          'p': null
         },
         {
           'm': 'Claude Sonnet 5.5',
@@ -10872,6 +10932,21 @@ window.CODINGPLAN = {
       'dm': 0,
       'models': [
         {
+          'm': 'Claude Opus 5.6',
+          't': '',
+          'u': 0.0652878230088496,
+          'q': [
+            null,
+            null,
+            20830.8,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Claude',
+          'p': null
+        },
+        {
           'm': 'Claude Opus 5.5',
           't': '',
           'u': 0.0514,
@@ -10890,6 +10965,21 @@ window.CODINGPLAN = {
             136
           ],
           'd': '2026-09-22~2026-09-27'
+        },
+        {
+          'm': 'Claude Sonnet 5.6',
+          't': '',
+          'u': 0.04451442477876108,
+          'q': [
+            null,
+            null,
+            30551.9,
+            null
+          ],
+          's': 'c',
+          'w': null,
+          'b': 'Claude',
+          'p': null
         },
         {
           'm': 'Claude Sonnet 5.5',
