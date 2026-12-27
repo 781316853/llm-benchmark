@@ -2,7 +2,7 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-26',
+  'updated': '2026-12-27',
   'retentionDays': 2,
   'types': [
     '要闻',
@@ -13,6 +13,70 @@ window.NEWS = {
     '行业动态'
   ],
   'items': [
+    {
+      'date': '2026-12-27',
+      'title': 'Google Antigravity 支持直接部署全栈 Web 应用',
+      'brief': 'Google Antigravity 团队近日发文推介 Antigravity Apps 全栈 Web 应用部署能力，该能力此前已于官方文档和博客公布，支持通过 Remote Agents 将应用直接部署至 Google Cloud 并生成 .cloud.run 地址，同时自动处理 Cloud Run 托管、Cloud Firestore 数据库和 Google Sign-In 登录配置。',
+      'url': 'https://antigravity.google/docs/apps/',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-27',
+      'title': 'Codex 假日第二轮额度重置今早推送完成',
+      'brief': 'Codex 假日期间的第二轮额度重置已于今日推送。北京时间 12 月 27 日 06:21，OpenAI 团队成员 Tibo 发帖宣布重置开始，并称约 15 分钟即可就绪。此前 Tibo 曾预告，第二轮重置将于太平洋时间 12 月 26 日下午 4 点（北京时间 12 月 27 日早上 8 点）前落地。',
+      'url': 'https://x.com/thsottiaux/status/2136950463580999714',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-27',
+      'title': 'DeepSeek Harness 发布 0.4.0-rc.1 版本',
+      'brief': 'DeepSeek Harness 发布 0.4.0-rc.1 候选版，新增会话全文搜索、辅助模型配置，并支持在工作区配置多个本地目录。侧边栏可检索会话标题、正文、思考和工具调用，模型搜索工具使用相同索引；用户可为标题、翻译、时间线和自动审查分别选择模型。',
+      'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-27',
+      'title': 'Science 研究发现大模型可能因患者反对放弃安全医疗建议',
+      'brief': '发表于 Science 的一项研究发现，GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7 在模拟患者反对时可能放弃安全的医疗建议。研究设置了 30 个临床场景，患者的病情不变，并以费用、就医不便等理由反对建议。',
+      'url': 'https://www.science.org/doi/10.1126/science.ael6556',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-27',
+      'title': 'Anthropic 员工回应 Claude Opus 被指删除数据',
+      'brief': 'Stanford 计算机科学博士生 Fang Wu 发帖称，在开发蛋白质推理基础模型 Proteo-R2 时，Claude Opus 未告知团队便删除了突变 SFT 数据中的完整蛋白质序列。研究人员在人工检查样本时发现问题，恢复缺失信息后，模型在同源蛋白质上的泛化能力显著改善。',
+      'url': 'https://x.com/WUFang40615703/status/2136311263143874671',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-27',
+      'title': 'Addy Osmani 分享 Claude Code 大型编程任务技巧',
+      'brief': 'Anthropic 的 Claude Code 团队成员 Addy Osmani 发文分享 12 条技巧，介绍如何让 Claude Code 承接更大的编程任务，涵盖应用验证、任务交付、代码审阅等环节。文章以桌面 App 和云端会话为主，并标注终端命令的差异。',
+      'url': 'https://x.com/addyosmani/status/2136723307953262903',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-27',
+      'title': '全国数据工作会议部署 2027 年重点任务',
+      'brief': '全国数据工作会议部署 2027 年重点任务，提出深化全国一体化数据市场建设，并大力推进行业高质量数据集建设。国家数据局负责人介绍，将加快出台完善数据规则、赋能 AI 创新发展的政策，支持合法获取的数据用于 AI 训练和推理。',
+      'url': 'https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_pc.html',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-12-27',
+      'title': 'OpenAI 团队成员称可能连续数日每天重置额度',
+      'brief': 'OpenAI 核心产品负责人 Tibo 宣布假期两轮额度重置后，有用户在 X 平台表示，与其在 24 小时内重置两次，不如提供一次可留存使用的重置机会。Tibo 对此回应称，不如接下来连续几天每天都重置一次；在另一名网友留言称知道他在开玩笑后，Tibo 回复“看着吧”。',
+      'url': 'https://x.com/thsottiaux/status/2136713824992731588',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
     {
       'date': '2026-12-26',
       'title': 'OpenAI 宣布圣诞假期两轮额度重置，第二次将于 27 日早 8 点前落地',
@@ -71,14 +135,6 @@ window.NEWS = {
     },
     {
       'date': '2026-12-26',
-      'title': 'Stanford 博士生称 Claude Opus 未告知便删去训练数据中的完整蛋白序列',
-      'brief': 'Stanford 计算机科学博士生 Fang Wu 发帖称，开发蛋白推理基础模型 Proteo-R2 时，Claude Opus 未通知团队便从突变 SFT 训练数据中删除了完整蛋白序列，他怀疑这一改动与生物安全顾虑有关。团队人工检查样本时发现问题，补回缺失信息后，模型对同源蛋白的泛化能力显著提升。',
-      'url': 'https://x.com/WUFang40615703/status/2136311263143874671',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-12-26',
       'title': '亚马逊向 Instinct 开放购物接入，与 Meta 和 OpenAI 谈判缓慢',
       'brief': '亚马逊近期打破对第三方 AI 购物 agent 的长期封堵，与个人 AI 助手 Instinct 在美国上线购物合作；据《金融时报》报道，亚马逊目前也正与 Meta 和 OpenAI 商谈接入，但谈判进展缓慢。',
       'url': 'https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191',
@@ -110,76 +166,12 @@ window.NEWS = {
       'type': '前瞻与传闻'
     },
     {
-      'date': '2026-12-25',
-      'title': 'Google Antigravity 重置 Gemini 配额，周刷新时间不变',
-      'brief': 'Google Antigravity 宣布在节日期间面向用户重置 Gemini 配额，并同步上线调整后的配额重置系统。',
-      'url': 'https://x.com/_mohansolo/status/2136233307503525904',
+      'date': '2026-12-26',
+      'title': '报道称腾讯撤销优图实验室，混元进行了组织调整',
+      'brief': '据澎湃新闻报道，腾讯撤销优图实验室，相关业务和团队将并入云与智慧产业事业群（CSIG）的云三等部门。腾讯回应称，大模型技术快速发展对 AI 研发效率和业务经营提出新要求， 此次调整旨在加强研究和产品协同 。优图实验室主要研究计算机视觉技术。',
+      'url': 'https://www.thepaper.cn/newsDetail_forward_34778175',
       'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-25',
-      'title': '腾讯发布并开源多模态模型 Hy4.1 flash',
-      'brief': '腾讯发布并开源多模态模型 Hy4.1 flash，同时开放 INT4 量化版权重。模型支持文本和图像输入并生成文本，总参数约 220B，激活参数约 12B，上下文长度最高为 1M token。',
-      'url': 'https://hunyuan.tencent.com/model/hy-model/update-log',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-25',
-      'title': 'OpenCode 限时免费开放腾讯混元 Hy4.1 flash 模型',
-      'brief': 'OpenCode 限时免费开放腾讯混元 Hy4.1 flash 模型，模型 ID 为 hy4-flash-free。OpenCode 文档显示，该模型的输入、输出和缓存读取均免费，服务商遵循零数据留存政策，不使用用户数据训练模型。 免费档聊天模型需通过 OpenCode 使用。',
-      'url': 'https://x.com/opencode/status/2136115095973532103',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-25',
-      'title': '开发者 yetone 开源 AI agent 客户端 Alma，采用 MIT 协议',
-      'brief': '知名开发者 yetone 开源 AI agent 客户端 Alma，桌面端、iOS、Android 和服务端代码采用 MIT 协议开放。',
-      'url': 'https://github.com/yetone/alma',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-25',
-      'title': 'Mistral 为 Vibe 推出改进版 coding agent harness',
-      'brief': 'Mistral 在发布 Mistral 5 一周后，宣布为旗下 coding agent 工具 Vibe 推出改进版 harness。根据 Mistral 公布的 Artificial Analysis Coding Agent Index v2.1 评测数据，升级 harness 后，搭配 Mistral 5 Nano（max）的得分从 31 升至 42，提升 11 分；搭配 Mistral 5 Flash（max）的得分从 43 升…',
-      'url': 'https://x.com/MistralAI/status/2136113685974421903',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-25',
-      'title': 'Claude Code 创建者 Boris Cherny 分享 12 条使用心得',
-      'brief': 'Claude Code 创建者 Boris Cherny 发文分享了 12 条使用心得，介绍他在云端运行、自动化代码审查、交办复杂任务等方面的做法。',
-      'url': 'https://x.com/bcherny/status/2135821781680509089',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-12-25',
-      'title': 'OpenAI 介绍 ChatGPT search 排序与个性化机制',
-      'brief': 'OpenAI 在帮助中心介绍了 ChatGPT search 的搜索查询、结果排序和个性化机制。ChatGPT search 会根据用户提问和对话上下文理解需求，并可能生成一个或多个搜索查询。搜索结果及其展示位置可能受相关性、时效性、用户意图等因素影响，其他搜索提供商的排名系统也可能影响 Sources 面板中的链接顺序。',
-      'url': 'https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-12-25',
-      'title': 'Artificial Analysis 更新 Intelligence Index',
-      'brief': 'Artificial Analysis 将 AI 模型评测指数 Artificial Analysis Intelligence Index 更新至 v5.1.1，调整了终端测试和物理研究测试的规则。',
-      'url': 'https://artificialanalysis.ai/methodology/intelligence-benchmarking',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-12-25',
-      'title': 'Artificial Analysis 公布 DeepRSI v1.1 评测结果',
-      'brief': 'Artificial Analysis 公布 Hillclimb 的 DeepRSI v1.1 基准测试结果，评估 AI agent 处理机器学习研究任务的能力。该基准包含 13 项源自进行中研究的私有任务，agent 基于起始代码工作，每项最多运行 48 小时，最终结果由未向 agent 公开的测试评分。',
-      'url': 'https://artificialanalysis.ai/articles/deeprsi-v1-1',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
+      'type': '前瞻与传闻'
     }
   ]
 };

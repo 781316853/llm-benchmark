@@ -7,8 +7,8 @@
 //   h=英文原文哈希(仅已翻译条目携带):title/body 为中文译文,原文见 url 指向的源站页面
 // 同目录 changelog-monthly.js 由本模块派生:按月份汇总各工具的新增功能(单工具跨版本去重、同月跨工具合并)
 window.CHANGELOG = {
-  'updated': '2026-12-26',
-  'refreshedAt': '2026-12-27 06:13',
+  'updated': '2026-12-27',
+  'refreshedAt': '2026-12-27 09:45',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -19,7 +19,7 @@ window.CHANGELOG = {
       'kind': 'github',
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'stale',
-      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=2',
+      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=3',
       'lastOkAt': '2026-12-24 03:12',
       'entries': [
         {
@@ -1713,7 +1713,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-27 06:13',
+      'lastOkAt': '2026-12-27 09:45',
       'entries': [
         {
           'version': '2.1.358',
@@ -4364,7 +4364,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-27 06:13',
+      'lastOkAt': '2026-12-27 09:45',
       'entries': [
         {
           'version': '2.6.7',
@@ -10020,7 +10020,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-27 06:13',
+      'lastOkAt': '2026-12-27 09:45',
       'entries': [
         {
           'version': '2.11.0',
@@ -11390,7 +11390,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-27 06:13',
+      'lastOkAt': '2026-12-27 09:45',
       'entries': [
         {
           'version': '0.4.0-rc.1',
@@ -11422,7 +11422,8 @@ window.CHANGELOG = {
             'Chores'
           ],
           'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.3',
-          'body': '体验优化\n\n- 改善长会话界面在输入、加载、切换侧栏时的流畅度。 @imccyu\n\n### 问题修复\n\n- 修复上下文压缩摘要请求未沿用当前会话推理档位导致提示缓存失效的问题。 @grllll\n\n### 其他变更\n\n- 调整自定义消息来源 MessageSourceMap 合并声明来源为 `@deepseek-ai/dsh-llm/types`，请按升级指南迁移。 @imccyu\n\nImprovements\n\n- Improve responsiveness in long conversations when typing, loading, or switching the sidebar. by @imccyu\n\n### Bug Fixes\n\n- Fix compaction summary requests not using the current session\'s reasoning effort, which broke prompt caching. by @grllll\n\n### Chores\n\n- Update custom MessageSourceMap augmentation to target `@deepseek-ai/dsh-llm/types`; see the upgrade guide for migration. by @imccyu\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.4.0-alpha.2...dsh-v0.4.0-alpha.3'
+          'body': '体验优化\n\n- 改善长会话界面在输入、加载、切换侧栏时的流畅度。 @imccyu\n\n### 问题修复\n\n- 修复上下文压缩摘要请求未沿用当前会话推理档位导致提示缓存失效的问题。 @grllll\n\n### 其他变更\n\n- 调整自定义消息来源 MessageSourceMap 合并声明来源为 `@deepseek-ai/dsh-llm/types`，请按升级指南迁移。 @imccyu\n\nImprovements\n\n- Improve responsiveness in long conversations when typing, loading, or switching the sidebar. by @imccyu\n\n### Bug Fixes\n\n- Fix compaction summary requests not using the current session\'s reasoning effort, which broke prompt caching. by @grllll\n\n### Chores\n\n- Update custom MessageSourceMap augmentation to target `@deepseek-ai/dsh-llm/types`; see the upgrade guide for migration. by @imccyu\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.4.0-alpha.2...dsh-v0.4.0-alpha.3',
+          'h': 'a7dedbc'
         },
         {
           'version': '0.4.0-alpha.2',
@@ -12258,7 +12259,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-27 06:13',
+      'lastOkAt': '2026-12-27 09:45',
       'entries': [
         {
           'version': '0.6.12',
@@ -12897,7 +12898,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-27 06:13',
+      'lastOkAt': '2026-12-27 09:45',
       'entries': [
         {
           'version': '3.4.21',
@@ -15305,7 +15306,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-27 06:13',
+      'lastOkAt': '2026-12-27 09:45',
       'entries': [
         {
           'version': '4.2.1',
@@ -15556,7 +15557,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-27 06:13',
+      'lastOkAt': '2026-12-27 09:45',
       'entries': [
         {
           'version': '5.14.1',

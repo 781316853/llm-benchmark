@@ -6,16 +6,16 @@
 // 口径:HLE 只收无工具行;GPQA 只认 GPQA(Diamond),SuperGPQA / MMLU 等不入。
 // 注:图表为图片、或表格结构非常规的发布页无法解析,其分数仍按 official-seeds.js 人工转录(T2)补充。
 window.OFFICIAL_RELEASES = {
-  'updated': '2026-12-25',
-  'refreshedAt': '2026-12-25 14:41',
+  'updated': '2026-12-27',
+  'refreshedAt': '2026-12-27 09:45',
   'sources': [
     'qwen-official',
     'tencent-official',
     'minimax-official'
   ],
   'stats': {
-    'releases': 21,
-    'models': 11,
+    'releases': 20,
+    'models': 10,
     'gpqa': 40,
     'hle': 33
   },
@@ -35,14 +35,6 @@ window.OFFICIAL_RELEASES = {
       'date': '2026-11-16',
       'title': 'Introducing Hy4 flash: Ultimate cost-efficiency for everyday productivity',
       'url': 'https://hy.tencent.com/research/hy4-flash'
-    },
-    {
-      'model': 'Hy4 preview',
-      'vendor': 'Tencent',
-      'src': 'tencent-official',
-      'date': '2026-08-28',
-      'title': 'Introducing Hy4 preview',
-      'url': 'https://hy.tencent.com/research/hy4-preview'
     },
     {
       'model': 'MiniMax H3-Image',
@@ -502,29 +494,6 @@ window.OFFICIAL_RELEASES = {
         'https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/Qwen-Drive/blog_banner.png',
         'https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/Qwen-Drive/qwendrive_overview.png',
         'https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/Qwen-Drive/intro.png'
-      ],
-      'scores': null
-    },
-    {
-      'src': 'tencent-official',
-      'vendor': 'Tencent',
-      'title': 'Introducing Hy4 preview',
-      'date': '2026-08-28',
-      'url': 'https://hy.tencent.com/research/hy4-preview',
-      'models': [
-        'Hy4 preview'
-      ],
-      'benchmarks': [],
-      'cover': 'https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/9a5ea02f/2026082716220649_1437ddb3b346a01a5e603f2a607d250c.png',
-      'images': [
-        'https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/9a5ea02f/2026082716220649_1437ddb3b346a01a5e603f2a607d250c.png',
-        'https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/a951c950/2026082809243397_4ed20a20575db183c706008f94266b28.mp4',
-        'https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/a951c950/2026082809241621_2953ca509f52e49c51cbc85540a82a95.mp4',
-        'https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/a951c950/2026082809244419_ead3e2e5418d31da5ee183f0eeb78acd.mp4',
-        'https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/9a5ea02f/2026082812461923_efb742fb48c26d7eaf5c5ad865fd3188.mp4',
-        'https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/9a5ea02f/2026082812375712_4bc904523b8bcc37e67fdae6c401eb16.mp4',
-        'https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/a951c950/2026082809354790_6d512011649cd81abd12720eb8124af1.mp4',
-        'https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/a951c950/2026082809325931_2e3539f1d78f75568838c2a647a7e9ff.mp4'
       ],
       'scores': null
     }
