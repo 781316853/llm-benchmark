@@ -17,7 +17,7 @@ window.OCTATHLON = {
   'modelsUrl': 'https://octathlon.wendystars.com/decathlon/data/models.json',
   'tasksUrl': 'https://octathlon.wendystars.com/decathlon/data/tasks.json',
   'updated': '2026-12-23',
-  'refreshedAt': '2026-12-28 15:09',
+  'refreshedAt': '2026-12-29 03:18',
   'maxPoints': 100,
   'costSource': {
     'name': 'ModelDial 订阅额度',

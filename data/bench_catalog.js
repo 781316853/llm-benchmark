@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-28',
   'updated': '2026-12-28',
-  'refreshedAt': '2026-12-28 15:09',
+  'refreshedAt': '2026-12-29 03:18',
   'total': 371,
   'benchmarks': [
     {
@@ -944,7 +944,7 @@ window.BENCH_CATALOG = {
       'name': 'LeanLean (Oct 2026)',
       'publisher': 'MathArena',
       'status': 'Active',
-      'configs': 10,
+      'configs': 11,
       'lastResult': null,
       'url': 'https://www.benchleader.com/benchmarks/matharena_leanlean_oct_2026',
       'aliases': [
@@ -2853,7 +2853,7 @@ window.BENCH_CATALOG = {
       'name': 'ForecastBench',
       'publisher': 'Forecasting Research Institute',
       'status': 'Active',
-      'configs': 99,
+      'configs': 102,
       'lastResult': null,
       'url': 'https://www.benchleader.com/benchmarks/forecastbench',
       'aliases': [
@@ -3066,7 +3066,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Active',
       'configs': 20,
-      'lastResult': '2026-12-21',
+      'lastResult': '2026-12-23',
       'url': 'https://www.benchleader.com/benchmarks/spireclimb',
       'aliases': [
         'slay the spire',
@@ -3355,7 +3355,7 @@ window.BENCH_CATALOG = {
       'publisher': 'DuelLab GameBench 2',
       'status': 'Active',
       'configs': 83,
-      'lastResult': '2026-12-22',
+      'lastResult': '2026-12-27',
       'url': 'https://www.benchleader.com/benchmarks/duellab_gb2_overall'
     },
     {
@@ -3364,7 +3364,7 @@ window.BENCH_CATALOG = {
       'publisher': 'DuelLab GameBench 2',
       'status': 'Active',
       'configs': 113,
-      'lastResult': '2026-12-22',
+      'lastResult': '2026-12-27',
       'url': 'https://www.benchleader.com/benchmarks/duellab_gb2_setting'
     },
     {
@@ -3462,7 +3462,7 @@ window.BENCH_CATALOG = {
       'name': 'Design Arena Website',
       'publisher': 'Design Arena',
       'status': 'Active',
-      'configs': 194,
+      'configs': 195,
       'lastResult': '2026-12-28',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
@@ -3778,8 +3778,8 @@ window.BENCH_CATALOG = {
       'name': 'TinkerBench-AA',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 14,
-      'lastResult': '2026-12-14',
+      'configs': 15,
+      'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/aa_tinkerbench',
       'aliases': [
         'tinker bench',

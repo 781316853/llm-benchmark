@@ -2,12 +2,12 @@
 // 仅补 data/models.js 未覆盖的模型名;手工条目始终优先。
 // 厂商优先取源记录 vendor/org/creator,缺失时按模型名家族推断;颜色取 models.js 的 vendorColors。
 window.MODEL_MAP_AUTO = {
-  'updated': '2026-12-27',
+  'updated': '2026-12-28',
   'stats': {
-    'total': 393,
+    'total': 394,
     'knownVendor': 365,
-    'otherVendor': 28,
-    'skippedManual': 2841,
+    'otherVendor': 29,
+    'skippedManual': 2844,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -333,6 +333,16 @@ window.MODEL_MAP_AUTO = {
       'color': '#35C7A4',
       'aliases': [
         'Codex Mini (Latest)'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Coze-2.2-Turbo',
+      'vendor': '其他',
+      'color': '#9298A1',
+      'aliases': [
+        'Coze-2.2-Turbo',
+        'Coze-2.2-turbo (max)'
       ],
       'auto': true
     },

@@ -14,13 +14,13 @@ window.LASTEXAM = {
   'officialUrl': 'https://agents-last-exam.org/leaderboard',
   'version': 'v1.1',
   'updated': '2026-12-28',
-  'refreshedAt': '2026-12-28 15:09',
+  'refreshedAt': '2026-12-29 03:18',
   'stats': {
     'tasks': 122,
     'entries': 43,
     'channels': {
       'official': 20,
-      'datalearner': 22,
+      'datalearner': 24,
       'llmStats': 36
     }
   },
@@ -36,8 +36,9 @@ window.LASTEXAM = {
       'effort': 'max',
       'tasks': 122,
       'costUsd': 10.15,
-      'date': null,
+      'date': '2026-12-11',
       'src': 'official',
+      'license': '不开源',
       'rank': 1,
       'version': 'v1.1'
     },
@@ -184,8 +185,9 @@ window.LASTEXAM = {
       'effort': 'max',
       'tasks': 113,
       'costUsd': 60.05,
-      'date': null,
+      'date': '2026-11-09',
       'src': 'official',
+      'license': '不开源',
       'rank': 10,
       'version': 'v1.1'
     },

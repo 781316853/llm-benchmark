@@ -10,7 +10,7 @@ window.ARCAGI3 = {
   'officialUrl': 'https://arcprize.org/leaderboard',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'updated': '2026-12-28',
-  'refreshedAt': '2026-12-28 15:09',
+  'refreshedAt': '2026-12-29 03:18',
   'stats': {
     'environments': 135,
     'entries': 36
@@ -127,6 +127,19 @@ window.ARCAGI3 = {
       'rank': 10
     },
     {
+      'model': 'Claude Sonnet 5.6',
+      'org': 'Anthropic',
+      'score': 92.76,
+      'license': '不开源',
+      'effort': '极高强度思考（无工具）',
+      'date': '2026-12-21',
+      'src': 'datalearner',
+      'size': '—',
+      'context': '1.0M',
+      'cost': '$ 2.00 / $ 10.00',
+      'rank': 11
+    },
+    {
       'model': 'Claude Sonnet 5.5',
       'org': 'Anthropic',
       'score': 72.44,
@@ -134,18 +147,7 @@ window.ARCAGI3 = {
       'effort': '极高强度思考（无工具）',
       'date': '2026-09-28',
       'src': 'datalearner',
-      'rank': 11
-    },
-    {
-      'rank': 12,
-      'model': 'Claude Sonnet 5.6',
-      'org': 'Anthropic',
-      'score': 63.7,
-      'size': '—',
-      'context': '1.0M',
-      'cost': '$ 2.00 / $ 10.00',
-      'license': null,
-      'src': 'llm-stats'
+      'rank': 12
     },
     {
       'model': 'Gemini 3.8 Flash',
@@ -181,6 +183,19 @@ window.ARCAGI3 = {
       'rank': 15
     },
     {
+      'model': 'DeepSeek-V4.1-Flash-1214',
+      'org': 'DeepSeek-AI',
+      'score': 16.12,
+      'license': '免费商用授权',
+      'effort': '最高（无工具）',
+      'date': '2026-12-14',
+      'src': 'datalearner',
+      'size': '763B',
+      'context': '1.0M',
+      'cost': '$ 0.30 / $ 1.20',
+      'rank': 16
+    },
+    {
       'model': 'Grok 4.7',
       'org': 'xAI',
       'score': 10.05,
@@ -188,7 +203,7 @@ window.ARCAGI3 = {
       'effort': '思考模式 High（无工具）',
       'date': '2026-09-21',
       'src': 'datalearner',
-      'rank': 16
+      'rank': 17
     },
     {
       'model': 'GPT-5.6 Sol',
@@ -201,7 +216,7 @@ window.ARCAGI3 = {
       'size': '—',
       'context': '1.1M',
       'cost': '$ 5.00 / $ 30.00',
-      'rank': 17
+      'rank': 18
     },
     {
       'model': 'DeepSeek-V4.1-Flash-1017',
@@ -211,7 +226,7 @@ window.ARCAGI3 = {
       'effort': '最高（无工具）',
       'date': '2026-10-17',
       'src': 'datalearner',
-      'rank': 18
+      'rank': 19
     },
     {
       'model': 'DeepSeek-V4.1-Flash',
@@ -221,7 +236,7 @@ window.ARCAGI3 = {
       'effort': '思考模式 Low（无工具）',
       'date': '2026-09-10',
       'src': 'datalearner',
-      'rank': 19
+      'rank': 20
     },
     {
       'model': 'Claude Haiku 5.5',
@@ -231,7 +246,7 @@ window.ARCAGI3 = {
       'effort': '最高（无工具）',
       'date': '2026-10-07',
       'src': 'datalearner',
-      'rank': 20
+      'rank': 21
     },
     {
       'model': 'Inkling 2 Small',
@@ -241,7 +256,7 @@ window.ARCAGI3 = {
       'effort': '极高强度思考（无工具）',
       'date': '2026-11-05',
       'src': 'datalearner',
-      'rank': 21
+      'rank': 22
     },
     {
       'model': 'Grok 4.6',
@@ -251,7 +266,7 @@ window.ARCAGI3 = {
       'effort': '极高强度思考（无工具）',
       'date': '2026-08-12',
       'src': 'datalearner',
-      'rank': 22
+      'rank': 23
     },
     {
       'model': 'Claude Opus 4.8',
@@ -261,18 +276,7 @@ window.ARCAGI3 = {
       'effort': '思考模式 High（无工具）',
       'date': '2026-05-28',
       'src': 'datalearner',
-      'rank': 23
-    },
-    {
-      'rank': 24,
-      'model': 'DeepSeek-V4.1-Flash-1214',
-      'org': 'DeepSeek',
-      'score': 1.2,
-      'size': '763B',
-      'context': '1.0M',
-      'cost': '$ 0.30 / $ 1.20',
-      'license': null,
-      'src': 'llm-stats'
+      'rank': 24
     },
     {
       'model': 'GPT-5.6 Terra',
