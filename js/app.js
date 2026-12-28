@@ -182,7 +182,7 @@
 
   // 基准概览行文案与权重;按 benchSummary 的 key 索引
   var BENCH_DESC = {
-    frontiercode: "生产级代码质量 · 2.0 主榜 / 1.1 兜底",
+    frontiercode: "AA 复测 · 2.0 · 模型级最优档位",
     llm2014: "私有题库全历史保序校正,含单任务测试成本",
     webdev: "LMArena 前端竞技场 · 匿名盲测 Elo",
     agentarena: "LMArena 真实智能体会话 · 净提升",
@@ -346,8 +346,8 @@
     { key: "value", label: "性价比", type: "num", bench: false, nullLast: true,
       tip: "性价比指数 = 综合分 ÷ 每百万 token 成本(¥/M)。成本双口径取低者:① API 按量 = 95% 缓存输入 + 4.5% 未缓存输入 + 0.5% 输出 折算(codingplan.fyi 为主、models.dev 补缺,美元按 6.8 折人民币);② 订阅摊销 = 月费 ≥ ¥50 的套餐月费 ÷ 95% 缓存档月额度,合并套餐对比页的 codingplan 与 ModelDial 数据。Google 优先 Google/Antigravity,Claude 优先官方订阅,千问优先 Qoder/阿里云,腾讯优先 WorkBuddy/腾讯云,zAI 优先智谱/GLM,xAI 优先 Grok/X Subscription;DeepSeek 优先官方价折扣前三平台,Meta 优先高额度平台。仅命中≥4榜的排名模型计算,悬浮可见两口径明细",
       val: valueIndexOf },
-    { key: "frontiercode", label: "FrontierCode (2.0/1.1)", type: "num", bench: true, grp: "榜单基准", tone: "frontiercode",
-      tip: "FrontierCode(Cognition 生产级代码质量榜):真实仓库任务端到端交付并通过隐藏测试的比例;2.0 主榜优先,未收录的模型回退 1.1(两版任务集不同、分数不可直接比较,故综合分按版本内归一定标);计入综合分(九组等权)与命中数",
+    { key: "frontiercode", label: "FrontierCode-AA", type: "num", bench: true, grp: "榜单基准", tone: "frontiercode",
+      tip: "FrontierCode-AA 2.0(Artificial Analysis 复测 Cognition FrontierCode 2.0):132 道真实开源仓库任务,按维护者是否愿意合并改动评分;模型级主榜取每模型最优档位,榜内 min-max 归一到 0-100 后计入综合分与命中数",
       val: function (r) { return r.frontiercode ? r.frontiercode.score : null; } },
     // Terminal-Bench 多版本(4.0/3.0/2.1)单值列:得分%,版本内取最高、跨版本取优先级最高版本(4.0>3.0>2.1);计入综合分与命中数;完整条目见「权威基准测试」页
     { key: "tbench", label: "Terminal-Bench (解决率)", type: "num", bench: true, grp: "榜单基准", tone: "tbench",
@@ -821,7 +821,7 @@
     // 区分「源站快照还没收录这个型号」与「页面没抓到数据」—— 前者是事实,后者是故障。
     var wdSnapshot = (window.ARENA_WEBDEV && window.ARENA_WEBDEV.updated) || "";
     var wdMissTitle = wdSnapshot ? "源站快照止于 " + wdSnapshot + "，该模型尚未上榜" : "";
-    // 第三方口径:榜单基准 3 列(FrontierCode / Terminal-Bench / HLE-Diamond)不参与打分,直接隐藏,避免"看得见不算分"
+      // 第三方口径:榜单基准 3 列(FrontierCode-AA / Terminal-Bench / HLE-Diamond)不参与打分,直接隐藏,避免"看得见不算分"
     var visibleCols = state.thirdPartyOnly
       ? MATRIX_COLS.filter(function (c) { return !c.bench || c.grp !== "榜单基准"; })
       : MATRIX_COLS;
@@ -839,13 +839,15 @@
       var knowledgeAvgHtml = (hleScore != null && isFinite(hleScore))
         ? scoreSpan("hlediamond", hleScore, "hle", fmtHle(hleScore), hleMeta.join(" · "), null, r.id)
         : "—";
-      // FrontierCode 单元格:原始分 + 版本徽标(2.0 主榜 / 1.1 兜底) + harness 灰字;
-      // 分数包一层 .cell-val 固定宽度轨道:分数位数不同(44.2% / 3.8%)时,版本徽标仍落在整列同一 x 上
+      // FrontierCode-AA 2.0 单元格:原始分 + 取得该分的推理档位灰字;
+      // 分数包一层 .cell-val 固定宽度轨道:分数位数不同时档位仍落在整列同一 x 上
       var fc = r.frontiercode;
+      var fcTip = "FrontierCode-AA 2.0(Artificial Analysis 复测)" +
+        (fc && fc.effort ? " · 最优档位 " + fc.effort : "") +
+        (fc && fc.configs ? " · 该模型共 " + fc.configs + " 个档位配置" : "");
       var fcHtml = fc
-        ? scoreSpan("frontiercode", fc.score, "frontiercode", fc.score + "%", "", "cell-val", r.id) +
-          fcVerBadge(fc.version) +
-          (fc.harness ? ' <span class="cell-cost cell-harness" title="' + esc(fc.harness) + '">' + esc(fc.harness) + '</span>' : "")
+        ? scoreSpan("frontiercode", fc.score, "frontiercode", fc.score + "%", fcTip, "cell-val", r.id) +
+          (fc.effort ? ' <span class="cell-cost cell-harness" title="' + esc(fcTip) + '">' + esc(fc.effort) + '</span>' : "")
         : "—";
       var lm = (r.llm && r.llm.norm != null) ? r.llm.norm.toFixed(2) : "-";
       // Code Arena · WebDev 单值显示:原始 Elo + 可选 ±ci
@@ -923,7 +925,7 @@
       if (r.octathlon && r.octathlon.score != null) {
         agentDailyHtml = scoreSpan("octathlon", r.octathlon.score, "octathlon", r.octathlon.score + "/100", ocParts.join(" · "), null, r.id);
       }
-      // NEW 判定:基于 FrontierCode / llm2014 / Terminal-Bench 三基准
+      // NEW 判定:基于 llm2014 / Terminal-Bench 两基准
       var nw = D.isNewAny(null, r.llm && r.llm.name, r.tbench && r.tbench.name);
       // 国产高亮:开关开启且该模型厂商属于国产清单时,加行高亮类与「国产」徽标
       var dom = state.highlightDomestic && DOMESTIC[r.vendor];
@@ -1019,7 +1021,7 @@
     // 默认综合排序(sortKey=null)时,综合分列视为激活(降序),让默认排序依据可见
     // GROUP_TITLES 的键即 MATRIX_COLS 的 grp 值(grp 直接用作分组表头显示名)
     var GROUP_TITLES = {
-      "榜单基准": "榜单基准:基准官方实测榜(FrontierCode / Terminal-Bench 4.0/3.0/2.1 / HLE-Diamond)计入综合分与命中数;各榜先按榜内稳健标准分(中位数与 1.4826×MAD 定标、截断 ±3σ)定标,再与其他计分组等权平均(2026-11-26 起:在场 N 组各 1/N,九组时每组 11.1%),按渠道层级合并数据(基准官方实测榜 > 厂商官方发布 > 第三方聚合与镜像)",
+      "榜单基准": "榜单基准:基准实测榜(FrontierCode-AA 2.0 / Terminal-Bench 4.0/3.0/2.1 / HLE-Diamond)计入综合分与命中数;各榜先按榜内稳健标准分(中位数与 1.4826×MAD 定标、截断 ±3σ)定标,再与其他计分组等权平均(在场 N 组各 1/N),按渠道层级合并数据(基准官方实测榜 > 厂商官方发布 > 第三方聚合与镜像)",
       "第三方实测": "第三方实测:第三方独立实测(ModelDial 雷达,v3 五轴 25/20/25/15/15 合成分,后端/前端/自主交付/审美/可维护;AI 十项全能,13 题 10 类限时 Agent 实测,总分 0-100)、社区盲评与真实使用(Code Arena · WebDev / Agent Arena 净提升)与站主实测口径(llm2014 私有题库全历史保序校正);亿模亿样已退出计分,仅保留独立榜单页;综合分与命中数按当前 8 个计分组计算;各列数值前的 #N 为该模型在对应榜单中的实际名次,悬浮可见榜内条目总数"
     };
     function thAttr(c, extra) {
@@ -4612,13 +4614,13 @@
     "arenaofbias", "tbench", "tbench_v3", "tbench_v2", "hle_diamond", "gpqa_diamond", "modeldial", "modeldialSubs",
     "releases", "octathlon", "seen", "news"
   ];
-  // 总览已把矩阵的 DeepSWE 列换成 FrontierCode;DeepSWE 两版与 GPQA Diamond 在总览不展示,
-  // 只在权威页使用,故既不进第二批注入也不额外加载
-  var PAGE_SKIP = { overview: ["deepswe", "deepswe_v10", "gpqa_diamond"] };
+  // 总览已把矩阵的 DeepSWE 列换成 FrontierCode-AA;DeepSWE 两版、Cognition 官方 FrontierCode
+  // 两版与 GPQA Diamond 在总览不展示,只在权威页使用,故既不进第二批注入也不额外加载
+  var PAGE_SKIP = { overview: ["deepswe", "deepswe_v10", "gpqa_diamond", "frontiercode", "frontiercodeV11"] };
   var PAGE_EAGER = {
     // 总览:新闻 + 基准速览(benchSummary 读 10 个榜)+ 矩阵。矩阵要 pricing/hle/deepswe_v10 三列,
     // 但那三列只在矩阵里用,矩阵本身在首屏之下且是懒渲染,故一并留到第二批。
-    overview: ["frontiercode", "frontiercodeV11", "llm2014", "arena_webdev", "arena_agent", "arenaofbias", "tbench", "benchleader_supp",
+    overview: ["frontiercode_aa", "llm2014", "arena_webdev", "arena_agent", "arenaofbias", "tbench", "benchleader_supp",
       "tbench_v3", "tbench_v2", "hle_diamond", "modeldial", "releases", "octathlon", "seen", "news"],
     llm2014: ["llm2014", "seen"],
     modeldial: ["modeldial", "seen"],
@@ -5178,7 +5180,7 @@
       // 刷新时间节点:取各源 refreshedAt 最新值;旧数据缺字段时不显示
       var refreshedAt = maxRefreshedAt();
       var ageH = refreshedAgeHours();
-      document.getElementById("topMeta").textContent = "快照数据 · FrontierCode " + (D.src.frontiercode ? D.src.frontiercode.updated : "") + " / llm2014 " + (D.src.llm ? D.src.llm.updated : state.llmMonth)
+      document.getElementById("topMeta").textContent = "快照数据 · FrontierCode-AA " + (D.src.frontiercode_aa ? D.src.frontiercode_aa.updated : "") + " / llm2014 " + (D.src.llm ? D.src.llm.updated : state.llmMonth)
         + (refreshedAt ? " · 刷新于 " + refreshedAt + "(北京时间)" : "")
         + (ageH != null ? " · 距今 " + ageLabel(ageH) : "");
       // 首屏仪表框第三格显示真实数据年龄;超过 24 小时标色提示(快照可能滞后,不是实时数据)

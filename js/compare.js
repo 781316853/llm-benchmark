@@ -438,7 +438,7 @@
 
   // 雷达:三轴归一化 0-100
   var INDICATORS = [
-    { name: "FrontierCode", max: 100 },
+    { name: "FrontierCode-AA", max: 100 },
     { name: "WebDev", max: 100 },
     { name: "llm2014", max: 100 }
   ];
@@ -469,7 +469,7 @@
       var e = map[id] || { id: id };
       return {
         id: id, color: e.color, vendor: e.vendor,
-        frontiercode: e.frontiercode ? (e.frontiercode.score + "% · " + e.frontiercode.version + (e.frontiercode.harness ? " · " + e.frontiercode.harness : "")) : "—",
+        frontiercode: e.frontiercode ? (e.frontiercode.score + "% · " + e.frontiercode.version + (e.frontiercode.effort ? " · " + e.frontiercode.effort : "")) : "—",
         webdev: (e.webdev && e.webdev.score != null) ? (e.webdev.score + " Elo · " + e.webdev.votes + " 票") : "—",
         llm: e.llm && e.llm.norm != null ? e.llm.norm.toFixed(2) : "-"
       };

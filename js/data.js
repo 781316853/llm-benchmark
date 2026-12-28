@@ -961,36 +961,22 @@
     return (src.models || []).slice().sort(function (a, b) { return b.score - a.score; })
       .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
   }
-  // 总览计分口径:2.0 主榜优先,1.1 只补 2.0 未收录的模型(需求明确「有 2.0 就展示 2.0」)。
-  // 两版任务集不同(2.0 main 132 题 / 1.1 main 100 题,官方注明分数不可直接比较),
-  // 因此先按版本各自 min-max 归一到 0-100(norm)再进综合分;矩阵展示仍保留原始分并挂版本徽标。
+  // 总览计分口径(2026-12-28 起):FrontierCode-AA 2.0(Artificial Analysis 复测版)取代
+  // Cognition 官方 FrontierCode 2.0/1.1。模型级主榜每模型取最优档位,榜内 min-max 归一到
+  // 0-100(norm)后进综合分;矩阵展示原始分与取得该分的档位。
+  // Cognition 官方 FrontierCode 2.0/1.1 仍保留在权威页独立章节展示。
   function frontiercodeBoard() {
-    var v2 = (window.FRONTIERCODE || { models: [] }).models || [];
-    var v11 = (window.FRONTIERCODE_V11 || { models: [] }).models || [];
-    var best = {};   // canon id -> { …, version }
-    function absorb(list, version) {
-      list.forEach(function (m) {
-        if (m.score == null) return;
-        var c = canon(m.model);
-        var cur = best[c.id];
-        if (!cur) { best[c.id] = Object.assign({}, m, { canon: c, version: version }); return; }
-        // 2.0 永远优先;同版本取最高分
-        if (version === "2.0" && cur.version === "1.1") best[c.id] = Object.assign({}, m, { canon: c, version: version });
-        else if (version === cur.version && m.score > cur.score) best[c.id] = Object.assign({}, m, { canon: c, version: version });
+    var src = window.FRONTIERCODE_AA || { models: [] };
+    var list = (src.models || []).filter(function (m) { return m.score != null; })
+      .map(function (m) {
+        return Object.assign({}, m, { canon: canon(m.model), version: "AA 2.0", harness: null });
       });
-    }
-    absorb(v11, "1.1");
-    absorb(v2, "2.0");
-    var list = Object.keys(best).map(function (k) { return best[k]; });
-    // 版本内 min-max 归一(两版任务集不同,不能混着直接归一)
-    ["2.0", "1.1"].forEach(function (ver) {
-      var pool = list.filter(function (m) { return m.version === ver; });
-      if (!pool.length) return;
+    if (list.length) {
       var min = Infinity, max = -Infinity;
-      pool.forEach(function (m) { if (m.score < min) min = m.score; if (m.score > max) max = m.score; });
+      list.forEach(function (m) { if (m.score < min) min = m.score; if (m.score > max) max = m.score; });
       var span = (max - min) || 1;
-      pool.forEach(function (m) { m.norm = Math.round((m.score - min) / span * 1000) / 10; });
-    });
+      list.forEach(function (m) { m.norm = Math.round((m.score - min) / span * 1000) / 10; });
+    }
     return list.sort(function (a, b) { return b.score - a.score; });
   }
   // FrontierSWE v2(Epoch AI 官方 · 超长周期软件工程):模型级主榜,按 mean@5 降序
@@ -1168,14 +1154,14 @@
       if (!map[c.id]) map[c.id] = { id: c.id, vendor: c.vendor, color: c.color, benchCount: 0, frontiercode: null, llm: null, webdev: null, agentarena: null, tbench: null, arenaofbias: null, modeldial: null, octathlon: null, hlediamond: null, gpqa: null };
       return map[c.id];
     }
-    // FrontierCode:2.0 主榜优先、1.1 只补 2.0 未收录的模型;norm 为版本内 min-max 0-100,
-    // 与 tbench 等 0-100 基准同量纲(综合分用它);矩阵列展示仍用原始分并挂版本徽标。
+    // FrontierCode-AA 2.0:模型级最优档位;norm 为榜内 min-max 0-100,与 tbench 等 0-100
+    // 基准同量纲(综合分用它);矩阵列展示仍用原始分并挂取得该分的档位。
     frontiercodeBoard().forEach(function (m) {
       var e = ensure(m.canon);
       var cur = e.frontiercode;
-      if (!cur || (m.version === "2.0" && cur.version === "1.1") || (m.version === cur.version && m.score > cur.score)) {
-        e.frontiercode = { score: m.score, version: m.version, norm: m.norm, harness: m.harness, effort: m.effort,
-          passRate: m.passRate, costUsd: m.costUsd, name: m.model };
+      if (!cur || m.score > cur.score) {
+        e.frontiercode = { score: m.score, version: m.version, norm: m.norm, effort: m.effort,
+          developer: m.developer, configs: m.configs, name: m.model };
       }
     });
     // llm2014:全历史保序校正分(难度校正 + 月度保序),不再用单月均值。
@@ -1278,7 +1264,7 @@
 
   // ===== 汇总卡片信息(FrontierCode / llm2014 / WebDev / Agent Arena / 亿模亿样 / Terminal-Bench / ModelDial / AI 十项全能 / HLE-Diamond 共 10 张) =====
   function benchSummary() {
-    var fc = window.FRONTIERCODE || {}, lm = window.LLM2014 || {}, wd = window.ARENA_WEBDEV || {}, aa = window.ARENA_AGENT || {}, ab = window.ARENAOFBIAS || {}, tb = window.TBENCH || {}, md = window.MODELDIAL || {}, oct = window.OCTATHLON || {}, hl = window.HLE_DIAMOND || {};
+    var fc = window.FRONTIERCODE_AA || {}, lm = window.LLM2014 || {}, wd = window.ARENA_WEBDEV || {}, aa = window.ARENA_AGENT || {}, ab = window.ARENAOFBIAS || {}, tb = window.TBENCH || {}, md = window.MODELDIAL || {}, oct = window.OCTATHLON || {}, hl = window.HLE_DIAMOND || {};
     var fcList = frontiercodeBoard();
     var fcTop = fcList[0] || { canon: {} };
     var wdTop = wd.models ? webdev()[0] || {} : {};
@@ -1298,9 +1284,9 @@
     // HLE:无工具闭卷分头名(与总览矩阵 HLE 列同源 data/hle.js)
     var hlTop = hleDiamond()[0] || {};
     return [
-      { key: "frontiercode", name: "FrontierCode", tag: "生产级代码质量 · 2.0/1.1", url: fc.boardUrl || fc.officialUrl || fc.url, updated: fc.updated,
-        stats: [{ l: "模型", v: fcList.length }, { l: "版本", v: "2.0/1.1" }],
-        top: (fcTop.canon.id || fcTop.model || "—") + " · " + (fcTop.score != null ? fcTop.score + "% (" + fcTop.version + ")" : "—") },
+      { key: "frontiercode", name: "FrontierCode-AA", tag: "AA 复测 · 2.0", url: fc.officialUrl || fc.url, updated: fc.updated,
+        stats: [{ l: "模型", v: fcList.length }, { l: "数据截至", v: fc.dataDate || "—" }],
+        top: (fcTop.canon.id || fcTop.model || "—") + " · " + (fcTop.score != null ? fcTop.score + "%" + (fcTop.effort ? " (" + fcTop.effort + ")" : "") : "—") },
       { key: "llm2014", name: "llm2014 Agentic", tag: "个人私有题库", url: lm.url, updated: lm.updated || latest,
         stats: [{ l: "月份", v: "06~11" }, { l: "模型", v: lmRanked.length }],
         top: lmTop.model + " · " + (lmTopScore != null ? lmTopScore.toFixed(1) + " 全历史" : "—") },

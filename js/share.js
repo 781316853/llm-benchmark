@@ -31,7 +31,7 @@
     },
     scoreLabel: "Composite (relative scale, 50 = pool median)",
     bench: {
-      frontiercode: "FrontierCode", llm: "llm2014 all-history", webdev: "WebDev Elo",
+      frontiercode: "FrontierCode-AA", llm: "llm2014 all-history", webdev: "WebDev Elo",
       agentarena: "Agent Arena", tbench: "Terminal-Bench", modeldial: "ModelDial",
       octathlon: "AI Decathlon", hlediamond: "HLE-Diamond"
     },
@@ -72,7 +72,7 @@
     },
     scoreLabel: "综合分(相对分,50 = 全池中位)",
     bench: {
-      frontiercode: "FrontierCode", llm: "llm2014 全历史", webdev: "WebDev Elo",
+      frontiercode: "FrontierCode-AA", llm: "llm2014 全历史", webdev: "WebDev Elo",
       agentarena: "Agent Arena", tbench: "Terminal-Bench", modeldial: "ModelDial",
       octathlon: "AI 十项全能", hlediamond: "HLE-Diamond"
     },
@@ -376,7 +376,7 @@
       ctx.fillText(S.legend, 64, legendY);
       setFont(ctx, 19);
       ctx.fillStyle = T.dim;
-      var line1 = "FrontierCode 12.5% · llm2014 12.5% · WebDev 12.5% · Agent Arena 12.5% · Terminal-Bench 12.5%";
+      var line1 = "FrontierCode-AA 12.5% · llm2014 12.5% · WebDev 12.5% · Agent Arena 12.5% · Terminal-Bench 12.5%";
       var line2 = "ModelDial 12.5% · " + S.bench.octathlon + " 12.5% · HLE-Diamond 12.5%";
       ctx.fillText(line1, 64, legendY + 38);
       ctx.fillText(line2, 64, legendY + 70);
@@ -631,7 +631,7 @@
         octathlon: r.octathlon ? r.octathlon.score : null
       };
     });
-    var keys = ["FRONTIERCODE", "FRONTIERCODE_V11", "LLM2014", "ARENA_WEBDEV", "ARENA_AGENT", "TBENCH",
+    var keys = ["FRONTIERCODE_AA", "LLM2014", "ARENA_WEBDEV", "ARENA_AGENT", "TBENCH",
       "MODELDIAL", "OCTATHLON", "HLE_DIAMOND", "GPQA_DIAMOND"];
     var snap = null;
     keys.forEach(function (k) {
