@@ -1,7 +1,7 @@
-// 数据源:llm2014 code_v3 基准(GitHub 仓库,逐月 CSV)
+// 数据源:llm2014 code_v3 基准(GitHub 仓库,逐月 JSON;旧版逐月 CSV 兼容)
 // 源站已将该类别显示为 "Agentic"(docs/assets/i18n.js: category.code_v3 -> Agentic)。
 // 迁移自原 fetch_all.js 的 fetchLlm + parseCsv。
-// 流程:读 datasets.json -> 过滤 code_v3 总榜 -> 逐月抓取 CSV -> 解析为 {projects, rows}
+// 流程:读 datasets.json -> 过滤 code_v3 总榜 -> 逐月抓取 JSON(或旧 CSV) -> 解析为 {projects, rows}
 //       -> 抓 i18n.js 提取官方"档位说明/项目说明"文案(fail-soft,失败用内嵌兜底)
 // CDN(jsDelivr)优先,失败回退 raw.githubusercontent.com;单月失败跳过不影响其他月份。
 "use strict";
@@ -40,13 +40,15 @@ const NOTES_FALLBACK = {
     { k: "M", t: "科学细节的教学可视化展示" },
     { k: "N", t: "Rust 桌面 App" },
     { k: "O", t: "无提示修复破损工程" },
-    { k: "P", t: "平面排版，世界知识，美学，常识" }
+    { k: "P", t: "平面排版，世界知识，美学，常识" },
+    { k: "Q", t: "物理仿真算法加速" },
+    { k: "R", t: "基于照片的空间关系推演" }
   ]
 };
 const I18N_PATH = "assets/i18n.js";
 const I18N_GRADE_KEYS = [["Perfect", "perfect"], ["A", "gradeA"], ["B", "gradeB"], ["C", "gradeC"], ["D", "gradeD"],
   ["Failed", "failed"], ["Pass", "pass"], ["Skip", "skip"], ["Pending", "pending"]];
-const I18N_PROJECT_KEYS = ["C", "E", "F", "H", "I", "J", "K", "L", "M", "N", "O", "P"];
+const I18N_PROJECT_KEYS = ["C", "E", "F", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R"];
 
 // 从 i18n.js 源文本提取指定 key 的 zh-CN 文案;key 形如 "codev3Note.gradeA" / "meta.codev3CellFormat"
 function pickI18n(text, key) {
@@ -58,7 +60,8 @@ function pickI18n(text, key) {
 
 // 提取全部官方说明文案;任一关键字缺失返回 null(由调用方回退兜底文案)
 function parseI18nNotes(text) {
-  const cellFormat = pickI18n(text, "meta.codev3CellFormat");
+  // 源站 i18n 已移除 meta.codev3CellFormat,缺失时用内嵌兜底文案,不整体回退
+  const cellFormat = pickI18n(text, "meta.codev3CellFormat") || NOTES_FALLBACK.cellFormat;
   const halfGrade = pickI18n(text, "codev3Note.halfGrade");
   if (!cellFormat || !halfGrade) return null;
   const grades = [];
@@ -106,6 +109,129 @@ function parseCsv(text) {
   return rows;
 }
 
+// ===== 源站 2026-12 起改为逐月 JSON(schemaVersion 2) =====
+// columns 为 {键: 表头} 映射,rows[].cells 以列为键;成绩单元格为
+// {minus?, grade, cost?, duration?} 对象,Pass/Skip/Pending 等仍为字符串。
+// 这里转成与旧 CSV 相同的 "扣分/档位(成本)" 字符串,供 js/data.js 统一解析。
+const LLM_GRADE_NUM = {
+  "Perfect": 4.5, "A+": 4.0, "A": 3.5, "B+": 3.0, "B": 2.5,
+  "C+": 2.0, "C": 1.5, "D+": 1.0, "D": 0.5, "Pass": 4.0, "Failed": 0
+};
+const LLM_META_KEY = /^(model|unprompted|scaffold|ide|think)$/i;
+
+function llmCellToRaw(v) {
+  if (v == null) return "";
+  if (typeof v === "string") return v.trim();
+  if (typeof v === "object") {
+    var grade = String(v.grade == null ? "" : v.grade).trim();
+    var out = (v.minus != null && v.minus !== "") ? String(v.minus) + "/" : "";
+    out += grade;
+    if (v.cost != null && v.cost !== "") out += "(" + String(v.cost) + ")";
+    return out;
+  }
+  return String(v).trim();
+}
+
+// 单元格成绩分(与 js/data.js 的 parseCell 同口径):仅用于同模型多条记录时选最优
+function llmCellScore(raw) {
+  var s = String(raw == null ? "" : raw).trim();
+  if (!s) return null;
+  if (/^pass/i.test(s)) return LLM_GRADE_NUM.Pass;
+  if (/^perfect/i.test(s)) return LLM_GRADE_NUM.Perfect;
+  if (/^fail/i.test(s)) return 0;
+  var m = s.match(/^(?:\d+\s*\/\s*)?([A-D]\+?)(?:\(|$)/i);
+  if (!m) return null;
+  var g = m[1].toUpperCase();
+  return LLM_GRADE_NUM[g] != null ? LLM_GRADE_NUM[g] : null;
+}
+
+function llmRowQuality(row) {
+  var sum = 0, n = 0, minus = 0;
+  (row.cells || []).forEach(function (raw) {
+    var sc = llmCellScore(raw);
+    if (sc != null) { sum += sc; n++; }
+    var mm = String(raw == null ? "" : raw).match(/^(\d+)\s*\//);
+    if (mm) minus += Number(mm[1]);
+  });
+  return { mean: n ? sum / n : -1, n: n, minus: minus };
+}
+
+// 源站同一模型可能有多条记录(如不同 scaffold/推理档):按成绩取最高一条,
+// 成绩相同取已测项更多、扣分更少的一条,仍相同保留源站靠前的一条。
+function dedupeLlmRows(rows) {
+  var best = {};
+  (rows || []).forEach(function (r, i) {
+    var q = llmRowQuality(r);
+    var cur = best[r.model];
+    if (!cur || q.mean > cur.q.mean ||
+      (q.mean === cur.q.mean && (q.n > cur.q.n ||
+      (q.n === cur.q.n && q.minus < cur.q.minus)))) {
+      best[r.model] = { q: q, idx: i };
+    }
+  });
+  return (rows || []).filter(function (r, i) { return best[r.model].idx === i; });
+}
+
+// 逐月 JSON -> {projects, rows};列与元数据均按 columns 键名识别,不写死列数
+function parseJsonMonth(text) {
+  var data = JSON.parse(String(text).replace(/^\uFEFF/, ""));
+  var cols = data.columns || {};
+  var projKeys = [], projects = [];
+  Object.keys(cols).forEach(function (k) {
+    if (LLM_META_KEY.test(k)) return;
+    projKeys.push(k);
+    projects.push(String(cols[k] == null ? k : cols[k]).trim());
+  });
+  var dataRows = [];
+  (data.rows || []).forEach(function (r) {
+    var c = (r && r.cells) || {};
+    var model = String(c.model == null ? "" : c.model).trim();
+    if (!model || model === "Model") return;
+    dataRows.push({
+      model: model,
+      cells: projKeys.map(function (k) { return llmCellToRaw(c[k]); }),
+      unprompted: parseInt(c.unprompted, 10) || 0,
+      ide: c.scaffold != null ? String(c.scaffold).trim() : (c.ide != null ? String(c.ide).trim() : ""),
+      think: parseInt(c.think, 10) || 0
+    });
+  });
+  return { projects: projects, rows: dedupeLlmRows(dataRows) };
+}
+
+// 旧版逐月 CSV -> {projects, rows};保留以兼容源站回退 CSV 或历史文件
+function parseCsvMonth(text) {
+  const rows = parseCsv(text);
+  if (rows.length < 2) throw new Error("CSV 解析行数不足");
+  const header = rows[0];
+  // 尾部元数据列(Unprompted / Scaffold(旧称 IDE) / Think) 必须按**列名**识别,不能写死列数:
+  // 源站会增删项目和元数据列 —— 2026-11 就删了 Unprompted、加上 Layout(P),净列数仍 11,
+  // 若仍用 header.length - 4 则项目数算出 7(应为 8),P 列被当成 Unprompted,整张表错位一列。
+  const META_RE = /^(unprompted|scaffold|ide|think)$/i;
+  const norm = function (h) { return String(h == null ? "" : h).replace(/^"|"$/g, "").trim(); };
+  let metaStart = header.length;
+  while (metaStart > 1 && META_RE.test(norm(header[metaStart - 1]))) metaStart--;
+  const metaNames = header.slice(metaStart).map(function (h) { return norm(h).toLowerCase(); });
+  const metaAt = function (name) { const k = metaNames.indexOf(name); return k >= 0 ? metaStart + k : -1; };
+  const iUnp = metaAt("unprompted");
+  const iIde = metaAt("scaffold") >= 0 ? metaAt("scaffold") : metaAt("ide");
+  const iThink = metaAt("think");
+  // 项目名保留源站表头原样(含字母代号,如 "MacOS App(C)"),用于对应"项目说明"
+  const projects = header.slice(1, metaStart).map(norm);
+  const dataRows = [];
+  for (let r = 1; r < rows.length; r++) {
+    const cells = rows[r];
+    if (!cells[0] || norm(cells[0]) === "Model") continue;
+    dataRows.push({
+      model: norm(cells[0]),
+      cells: cells.slice(1, metaStart),
+      unprompted: iUnp >= 0 ? (parseInt(cells[iUnp], 10) || 0) : 0,
+      ide: iIde >= 0 ? norm(cells[iIde]) : "",
+      think: iThink >= 0 ? (parseInt(cells[iThink], 10) || 0) : 0
+    });
+  }
+  return { projects: projects, rows: dedupeLlmRows(dataRows) };
+}
+
 class Llm2014Source extends BaseSource {
   constructor() {
     super({
@@ -141,50 +267,27 @@ class Llm2014Source extends BaseSource {
     if (!codeV3.length) throw new Error("datasets.json 未找到 code_v3 条目");
     const months = {};
     for (const d of codeV3) {
-      const csvName = d.csv.split("/").pop().replace(/\.csv$/, "");
-      if (csvName === "2026-01") { console.log("  [llm2014] 跳过旧评分制: " + csvName); continue; }
-      console.log("  [llm2014] 抓取 " + csvName + ".csv → 月份 " + d.reportDate);
-      let rows;
+      const rel = d.file || d.csv;
+      if (!rel) { console.log("  [llm2014] " + d.reportDate + " 缺少数据文件路径,跳过"); continue; }
+      const fileName = rel.split("/").pop();
+      const baseName = fileName.replace(/\.(csv|json)$/i, "");
+      if (baseName === "2026-01") { console.log("  [llm2014] 跳过旧评分制: " + baseName); continue; }
+      console.log("  [llm2014] 抓取 " + fileName + " → 月份 " + d.reportDate);
+      let monthData;
       try {
-        const csvText = await this._fetchGh(d.csv);
-        rows = parseCsv(csvText);
-        if (rows.length < 2) throw new Error(csvName + " 解析行数不足");
+        const text = await this._fetchGh(rel);
+        monthData = /\.json$/i.test(fileName) ? parseJsonMonth(text) : parseCsvMonth(text);
+        if (!monthData.projects.length || !monthData.rows.length) {
+          throw new Error(baseName + " 解析结果为空");
+        }
       } catch (e) {
-        console.log("  [llm2014] " + csvName + " 抓取失败,跳过: " + e.message);
+        console.log("  [llm2014] " + baseName + " 抓取失败,跳过: " + e.message);
         continue;
       }
-      const header = rows[0];
-      // 尾部元数据列(Unprompted / Scaffold(旧称 IDE) / Think) 必须按**列名**识别,不能写死列数:
-      // 源站会增删项目和元数据列 —— 2026-11 就删了 Unprompted、加上 Layout(P),净列数仍 11,
-      // 若仍用 header.length - 4 则项目数算出 7(应为 8),P 列被当成 Unprompted,整张表错位一列。
-      const META_RE = /^(unprompted|scaffold|ide|think)$/i;
-      const norm = function (h) { return String(h == null ? "" : h).replace(/^"|"$/g, "").trim(); };
-      let metaStart = header.length;
-      while (metaStart > 1 && META_RE.test(norm(header[metaStart - 1]))) metaStart--;
-      const projCount = metaStart - 1;
-      const metaNames = header.slice(metaStart).map(function (h) { return norm(h).toLowerCase(); });
-      const metaAt = function (name) { const k = metaNames.indexOf(name); return k >= 0 ? metaStart + k : -1; };
-      const iUnp = metaAt("unprompted");
-      const iIde = metaAt("scaffold") >= 0 ? metaAt("scaffold") : metaAt("ide");
-      const iThink = metaAt("think");
-      // 项目名保留源站表头原样(含字母代号,如 "MacOS App(C)"),用于对应"项目说明"
-      const projects = header.slice(1, metaStart).map(norm);
-      const dataRows = [];
-      for (let r = 1; r < rows.length; r++) {
-        const cells = rows[r];
-        if (!cells[0] || norm(cells[0]) === "Model") continue;
-        dataRows.push({
-          model: norm(cells[0]),
-          cells: cells.slice(1, metaStart),
-          unprompted: iUnp >= 0 ? (parseInt(cells[iUnp], 10) || 0) : 0,
-          ide: iIde >= 0 ? norm(cells[iIde]) : "",
-          think: iThink >= 0 ? (parseInt(cells[iThink], 10) || 0) : 0
-        });
-      }
-      // 月份键用报告月(reportDate),与新版站点数据集键一致(csv 文件名可能与报告月不一致,
-      // 如 reportDate=2026-06 对应 data/code_v3/2026-05.csv),保证"原站↗"链接指向真实网页。
-      months[d.reportDate] = { projects: projects, rows: dataRows };
-      console.log("  [llm2014] " + d.reportDate + ": " + dataRows.length + " 模型, " + projects.length + " 任务");
+      // 月份键用报告月(reportDate),与新版站点数据集键一致(文件名可能与报告月不一致,
+      // 如 reportDate=2026-06 对应 data/code_v3/2026-05.json),保证"原站↗"链接指向真实网页。
+      months[d.reportDate] = monthData;
+      console.log("  [llm2014] " + d.reportDate + ": " + monthData.rows.length + " 模型, " + monthData.projects.length + " 任务");
     }
     if (!Object.keys(months).length) throw new Error("未解析到任何有效月份");
     // 抓取官方"档位说明/项目说明"文案(fail-soft:失败保留内嵌兜底,不影响月度数据)
@@ -225,6 +328,8 @@ class Llm2014Source extends BaseSource {
     return `// 数据源3:llm2014 Agentic(原 code_v3)基准快照(中文个人私有题库,按月归档)
 // 来源:https://llm2014.github.io/llm_benchmark/  (raw: github.com/llm2014/llm_benchmark)
 // 源站已把该类别显示为 "Agentic";档位/项目说明文案来自源站 docs/assets/i18n.js(每日刷新时同步)。
+// 2026-12 起源站数据改为逐月 JSON(schemaVersion 2),抓取器兼容 JSON 与旧 CSV;
+// 同一模型同一月份多条记录(如不同 scaffold)按成绩取最高一条,不重复展示。
 // 单元格原始值形如 "7/A"(扣分数 / 字母等级,数字越小越好),或 Pass / Failed(n/m) / Skip / Pending;
 // 2026-08 起等级单元格可带单任务测试成本括号,如 "7/A+(90.52)"(成本 ¥)。
 // 项目列表名保留源站字母代号(如 "MacOS App(C)"),对应 notes.projects 的项目说明;

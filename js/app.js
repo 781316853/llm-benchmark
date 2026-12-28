@@ -4477,7 +4477,7 @@
     pricing: { src: "data/pricing.js?v=20261224a", global: "PRICING" },
     deepswe: { src: "data/deepswe.js?v=20261224a", global: "DEEPSWE" },
     deepswe_v10: { src: "data/deepswe_v10.js?v=20261224a", global: "DEEPSWE_V10" },
-    llm2014: { src: "data/llm2014.js?v=20261224a", global: "LLM2014" },
+    llm2014: { src: "data/llm2014.js?v=20261228a", global: "LLM2014" },
     arena_webdev: { src: "data/arena_webdev.js?v=20261224a", global: "ARENA_WEBDEV" },
     arena_agent: { src: "data/arena_agent.js?v=20261224a", global: "ARENA_AGENT" },
     arenaofbias: { src: "data/arenaofbias.js?v=20261224a", global: "ARENAOFBIAS" },

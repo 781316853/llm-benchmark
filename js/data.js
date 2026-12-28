@@ -338,6 +338,25 @@
     return list;
   }
 
+  // 源站同一月份同一原始模型名可能有多条记录(如不同 scaffold):取成绩最高的一条,
+  // 与 scripts/sources/llm2014.js 的抓取口径一致;总览与 llm2014 页共用。
+  function llmBestRows(rows) {
+    var best = {};
+    (rows || []).forEach(function (r, i) {
+      var cells = (r.cells || []).map(parseCell);
+      var nums = cells.map(function (c) { return c.num; }).filter(function (n) { return n != null; });
+      var mean = nums.length ? nums.reduce(function (a, b) { return a + b; }, 0) / nums.length : -1;
+      var minus = 0;
+      cells.forEach(function (c) { if (c.deduction != null) minus += c.deduction; });
+      var cur = best[r.model];
+      if (!cur || mean > cur.mean || (mean === cur.mean && (nums.length > cur.n ||
+        (nums.length === cur.n && minus < cur.minus)))) {
+        best[r.model] = { mean: mean, n: nums.length, minus: minus, idx: i };
+      }
+    });
+    return (rows || []).filter(function (r, i) { return best[r.model].idx === i; });
+  }
+
   // ===== llm2014:解析指定月份 -> {projects, rows:[{model, canon, cells:[parseCell...], ide, think, norm, rank}]} =====
   // 综合分(norm,0-100)= 等级均值基础分 + 按源站行序的保序收敛:
   // 1) 基础分 = 各已测项目等级均值(A+=4.0..D=0.5,Pass=4.0,Failed=0),不做档位归并;
@@ -354,7 +373,7 @@
     var src = window.LLM2014 || { months: {} };
     var mo = src.months[month];
     if (!mo) return null;
-    var rows = mo.rows.map(function (r, idx) {
+    var rows = llmBestRows(mo.rows).map(function (r, idx) {
       var cells = r.cells.map(parseCell);
       // 精确等级均值(仅计已测等级项),不归并档位
       var nums = cells.map(function (c) { return c.num; }).filter(function (n) { return n != null; });
@@ -456,7 +475,7 @@
         taskSet[letters[i]] = 1;
         taskLabel[letters[i]] = p; // 后出现的月份覆盖:列名保持源站表头原样
       });
-      (mo.rows || []).forEach(function (r) {
+      llmBestRows(mo.rows || []).forEach(function (r) {
         var it = info[r.model] || (info[r.model] = { canon: canon(r.model), months: {} });
         it.months[mk] = 1;
         it.month = mk;

@@ -150,7 +150,7 @@ function assemble(lines, sections, id) {
 const DATA_VER = {
   pricing: "20261224a", deepswe: "20261224a", deepswe_v10: "20261224a",
   frontiercode: "20261224a", frontiercodeV11: "20261224a",
-  llm2014: "20261224a", arena_webdev: "20261224a", arena_agent: "20261224a",
+  llm2014: "20261228a", arena_webdev: "20261224a", arena_agent: "20261224a",
   arenaofbias: "20261224a", tbench: "20261224a", tbench_v3: "20261224a",
   tbench_v2: "20261224a", hle_diamond: "20261224a", gpqa_diamond: "20261224a", modeldial: "20261224a", modeldial_subs: "20261224a",
   releases: "20261224a", octathlon: "20261224a",

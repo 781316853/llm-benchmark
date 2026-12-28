@@ -1,6 +1,8 @@
 // 数据源3:llm2014 Agentic(原 code_v3)基准快照(中文个人私有题库,按月归档)
 // 来源:https://llm2014.github.io/llm_benchmark/  (raw: github.com/llm2014/llm_benchmark)
 // 源站已把该类别显示为 "Agentic";档位/项目说明文案来自源站 docs/assets/i18n.js(每日刷新时同步)。
+// 2026-12 起源站数据改为逐月 JSON(schemaVersion 2),抓取器兼容 JSON 与旧 CSV;
+// 同一模型同一月份多条记录(如不同 scaffold)按成绩取最高一条,不重复展示。
 // 单元格原始值形如 "7/A"(扣分数 / 字母等级,数字越小越好),或 Pass / Failed(n/m) / Skip / Pending;
 // 2026-08 起等级单元格可带单任务测试成本括号,如 "7/A+(90.52)"(成本 ¥)。
 // 项目列表名保留源站字母代号(如 "MacOS App(C)"),对应 notes.projects 的项目说明;
@@ -13,8 +15,8 @@
 window.LLM2014 = {
   source: "llm2014 Agentic",
   url: "https://llm2014.github.io/llm_benchmark/#category=code_v3&dataset=code_v3%7C2026-12%7C0",
-  updated: "2026-12-26",
-  refreshedAt: "2026-12-26 10:29",
+  updated: "2026-12-28",
+  refreshedAt: "2026-12-28 21:18",
   desc: "个人私有滚动题库的长期跟踪评测,要求从零构建实际应用(MacOS/Flutter/Web/Game/Rust 等)并按通过情况评级。",
   // 官方说明文案(源站 i18n.js):grades=档位说明,projects=项目说明(字母代号 -> 项目构成)
   notes: {
@@ -22,23 +24,23 @@ window.LLM2014 = {
   'grades': [
     {
       'k': 'Perfect',
-      't': '：完整实现所有要求。'
+      't': '完整实现所有要求。'
     },
     {
       'k': 'A',
-      't': '档：几乎不犯错，只犯微小的 UI、交互类错误。'
+      't': '几乎不犯错，只犯微小的 UI、交互类错误。'
     },
     {
       'k': 'B',
-      't': '档：大概率会错，但只要描述错误现象，都可以1轮修复。'
+      't': '大概率会错，但只要描述错误现象，都可以1轮修复。'
     },
     {
       'k': 'C',
-      't': '档：大概率错，但需要交互更多轮，模型能自主推进修复，无需人工提供辅助。'
+      't': '大概率错，但需要交互更多轮，模型能自主推进修复，无需人工提供辅助。'
     },
     {
       'k': 'D',
-      't': '档：必须有人工提供大量 log、视觉描述，协助操作等才能修复问题。'
+      't': '必须有人工提供大量 log、视觉描述，协助操作等才能修复问题。'
     },
     {
       'k': 'Failed',
@@ -69,7 +71,7 @@ window.LLM2014 = {
     },
     {
       'k': 'F',
-      't': 'Godot + Physics'
+      't': 'Godot + 物理算法'
     },
     {
       'k': 'G',
@@ -77,7 +79,7 @@ window.LLM2014 = {
     },
     {
       'k': 'H',
-      't': 'Web + 3D Modeling'
+      't': 'Web + 3D 建模'
     },
     {
       'k': 'I',
@@ -85,11 +87,11 @@ window.LLM2014 = {
     },
     {
       'k': 'J',
-      't': 'Web + 2D Animation'
+      't': 'Web + 2D 动画'
     },
     {
       'k': 'K',
-      't': 'Harmony OS App + C++ Native'
+      't': '鸿蒙 App + C++ 本地插件'
     },
     {
       'k': 'L',
@@ -110,6 +112,14 @@ window.LLM2014 = {
     {
       'k': 'P',
       't': '平面排版，世界知识，美学，常识'
+    },
+    {
+      'k': 'Q',
+      't': '物理仿真算法加速'
+    },
+    {
+      'k': 'R',
+      't': '基于照片的空间关系推演'
     }
   ]
 },
@@ -261,7 +271,7 @@ window.LLM2014 = {
           '14/B',
           '15/B',
           '60/D',
-          'Failed(2/9)'
+          'Failed'
         ],
         'unprompted': 3,
         'ide': 'Claude Code',
@@ -274,7 +284,7 @@ window.LLM2014 = {
           '8/B',
           '21/C',
           '36/C',
-          'Failed(0/9)'
+          'Failed'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
@@ -283,7 +293,7 @@ window.LLM2014 = {
       {
         'model': 'Qwen3.7-Max',
         'cells': [
-          'Failed(2/12)',
+          'Failed',
           '14/B',
           '17/C+',
           '46/D',
@@ -325,8 +335,8 @@ window.LLM2014 = {
           '49/D',
           '17/C',
           '33/C',
-          'Failed(8/9)',
-          'Failed(6/9)'
+          'Failed',
+          'Failed'
         ],
         'unprompted': 0,
         'ide': 'Kimi Code',
@@ -335,7 +345,7 @@ window.LLM2014 = {
       {
         'model': 'DeepSeek V4 Flash (max)',
         'cells': [
-          'Failed(5/12)',
+          'Failed',
           '19/C',
           '32/C',
           '48/D',
@@ -352,7 +362,7 @@ window.LLM2014 = {
           '27/C',
           '34/C',
           'Skip',
-          'Failed(0/9)'
+          'Failed'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
@@ -374,11 +384,11 @@ window.LLM2014 = {
       {
         'model': 'Qwen3.6-Plus (Think)',
         'cells': [
-          'Failed(5/12)',
+          'Failed',
           '16/C',
           '43/D+',
-          'Failed(3/9)',
-          'Failed(0/9)'
+          'Failed',
+          'Failed'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
@@ -387,10 +397,10 @@ window.LLM2014 = {
       {
         'model': 'Seed-2.0-Code (high)',
         'cells': [
-          'Failed(7/12)',
+          'Failed',
           '40/C',
           '39/C',
-          'Failed(3/9)',
+          'Failed',
           'Skip'
         ],
         'unprompted': 1,
@@ -401,7 +411,7 @@ window.LLM2014 = {
         'model': 'MiMo-V2.5-Pro',
         'cells': [
           'Skip',
-          'Failed(6/9)',
+          'Failed',
           '42/C',
           'Skip',
           'Skip'
@@ -413,10 +423,10 @@ window.LLM2014 = {
       {
         'model': 'MiniMax-M2.5',
         'cells': [
-          'Failed(7/12)',
+          'Failed',
           '29/D+',
           '57/D',
-          'Failed(2/9)',
+          'Failed',
           'Skip'
         ],
         'unprompted': 0,
@@ -593,7 +603,7 @@ window.LLM2014 = {
           '12/B',
           '12/B',
           '13/B',
-          'Failed(5/9)',
+          'Failed',
           '10/B',
           '20/C+'
         ],
@@ -623,7 +633,7 @@ window.LLM2014 = {
           '8/B',
           '21/C',
           '36/C',
-          'Failed(0/9)',
+          'Failed',
           '31/C',
           '28/C'
         ],
@@ -634,7 +644,7 @@ window.LLM2014 = {
       {
         'model': 'Qwen3.7-Max',
         'cells': [
-          'Failed(2/12)',
+          'Failed',
           '14/B',
           '17/C+',
           '46/D',
@@ -664,7 +674,7 @@ window.LLM2014 = {
       {
         'model': 'DeepSeek V4 Flash (max)',
         'cells': [
-          'Failed(5/12)',
+          'Failed',
           '19/C',
           '32/C',
           '48/D',
@@ -694,11 +704,11 @@ window.LLM2014 = {
       {
         'model': 'Qwen3.6-Plus (Think)',
         'cells': [
-          'Failed(5/12)',
+          'Failed',
           '16/C',
           '43/D+',
-          'Failed(3/9)',
-          'Failed(0/9)',
+          'Failed',
+          'Failed',
           'Skip',
           'Skip'
         ],
@@ -709,10 +719,10 @@ window.LLM2014 = {
       {
         'model': 'Seed-2.0-Code (high)',
         'cells': [
-          'Failed(7/12)',
+          'Failed',
           '40/C',
           '39/C',
-          'Failed(3/9)',
+          'Failed',
           'Skip',
           'Skip',
           'Skip'
@@ -725,7 +735,7 @@ window.LLM2014 = {
         'model': 'MiMo-V2.5-Pro',
         'cells': [
           'Skip',
-          'Failed(6/9)',
+          'Failed',
           '42/C',
           'Skip',
           'Skip',
@@ -1012,7 +1022,7 @@ window.LLM2014 = {
           '11/B(8.06)',
           '12/B(8.68)',
           '13/B(11.04)',
-          'Failed(5/9)',
+          'Failed',
           '10/B(2.01)',
           '20/C+(13.29)',
           'Failed',
@@ -2207,7 +2217,8 @@ window.LLM2014 = {
       'Rust App(N)',
       'Debug(O)',
       'Layout(P)',
-      'Optimization(Q)'
+      'Optimization(Q)',
+      'Rebuild(R)'
     ],
     'rows': [
       {
@@ -2221,6 +2232,7 @@ window.LLM2014 = {
           'Skip',
           '6/A($29.23)',
           '18/B($142.89)',
+          'Pending',
           'Pending'
         ],
         'unprompted': 0,
@@ -2238,7 +2250,8 @@ window.LLM2014 = {
           '2/A+($5.83)',
           '8/B+($7.24)',
           '12/B($4.35)',
-          'B($4.70)'
+          'B($4.70)',
+          '9/A($3.44)'
         ],
         'unprompted': 0,
         'ide': 'Codex CLI',
@@ -2255,7 +2268,8 @@ window.LLM2014 = {
           'Skip',
           '8/B+($5.74)',
           '30/C+($5.77)',
-          'B+($14.64)'
+          'B+($14.64)',
+          'Skip'
         ],
         'unprompted': 0,
         'ide': 'Codex CLI',
@@ -2272,7 +2286,8 @@ window.LLM2014 = {
           'Pending',
           '10/B+($3.32)',
           '32/C+($3.30)',
-          'Perfect($11.69)'
+          'Perfect($11.69)',
+          'Pending'
         ],
         'unprompted': 0,
         'ide': 'OpenCode CLI',
@@ -2286,6 +2301,7 @@ window.LLM2014 = {
           '5/A($8.89)',
           '8/B+($16.61)',
           '10/A($13.22)',
+          'Skip',
           'Skip',
           'Skip',
           'Skip',
@@ -2306,6 +2322,7 @@ window.LLM2014 = {
           '16/B($10.25)',
           '12/B($2.31)',
           'Skip',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2323,10 +2340,29 @@ window.LLM2014 = {
           'Skip',
           '10/B+($1.42)',
           '26/C+($1.55)',
-          'Perfect($2.42)'
+          'Perfect($2.42)',
+          '20/B($1.98)'
         ],
         'unprompted': 0,
         'ide': 'OpenCode CLI',
+        'think': 1
+      },
+      {
+        'model': 'Kimi-K3.2-Flash (max)',
+        'cells': [
+          '4/A(5.37)',
+          '6/A+(18.25)',
+          '8/B+(8.41)',
+          'Skip',
+          '9/A(15.31)',
+          'Skip',
+          '10/B+(5.93)',
+          '28/C(24.69)',
+          'A(7.60)',
+          '34/C(11.96)'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
         'think': 1
       },
       {
@@ -2340,7 +2376,8 @@ window.LLM2014 = {
           '13/B($2.38)',
           '13/B($3.44)',
           '36/C($1.13)',
-          'B($2.09)'
+          'B($2.09)',
+          'Skip'
         ],
         'unprompted': 0,
         'ide': 'OpenCode CLI',
@@ -2357,7 +2394,8 @@ window.LLM2014 = {
           '10/B(11.66)',
           '12/C(1.49)',
           '34/C(9.9)',
-          'C(1.20)'
+          'C(1.20)',
+          '32/D(4.57)'
         ],
         'unprompted': 0,
         'ide': 'DSH',
@@ -2374,27 +2412,11 @@ window.LLM2014 = {
           '18/B(53.43)',
           '22/C(16.79)',
           '24/C+(49.44)',
-          'C(17.97)'
+          'C(17.97)',
+          '34/C(296.49)'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
-        'think': 1
-      },
-      {
-        'model': 'Kimi-K3.2-Flash (max)',
-        'cells': [
-          '5/B+(1.13)',
-          '15/B(12.87)',
-          '13/B(5.73)',
-          'Skip',
-          '15/B(7.10)',
-          'Skip',
-          '30/D(10.38)',
-          '34/D(6.71)',
-          'C+(7.11)'
-        ],
-        'unprompted': 0,
-        'ide': 'Kimi Code',
         'think': 1
       },
       {
@@ -2408,7 +2430,8 @@ window.LLM2014 = {
           '12/B(12.32)',
           '19/D+(6.07)',
           'Skip',
-          'C(2.53)'
+          'C(2.53)',
+          'Skip'
         ],
         'unprompted': 0,
         'ide': 'DSH',
@@ -2425,7 +2448,8 @@ window.LLM2014 = {
           '15/C+(88.78)',
           '18/C(31.23)',
           '58/D(25.48)',
-          'C+(25.06)'
+          'C+(25.06)',
+          '44/D(6.55)'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
@@ -2442,7 +2466,8 @@ window.LLM2014 = {
           'Skip',
           '22/D(168.09)',
           '30/C+(144.04)',
-          'C(69.62)'
+          'C(69.62)',
+          'Skip'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
@@ -2459,7 +2484,8 @@ window.LLM2014 = {
           '23/C(221.21)',
           '26/D(213.92)',
           'Skip',
-          'D(54.30)'
+          'D(54.30)',
+          'Skip'
         ],
         'unprompted': 0,
         'ide': 'Kimi Code',
@@ -2476,7 +2502,8 @@ window.LLM2014 = {
           'Skip',
           '20/C(23.96)',
           '46/C(5.91)',
-          'D(11.07)'
+          'D(11.07)',
+          'Skip'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
@@ -2488,6 +2515,7 @@ window.LLM2014 = {
           '8/B($7.81)',
           '14/C+($4.77)',
           '12/C+($20.21)',
+          'Skip',
           'Skip',
           'Skip',
           'Skip',
@@ -2510,7 +2538,8 @@ window.LLM2014 = {
           'Skip',
           '26/D(1.27)',
           'Skip',
-          'C(2.16)'
+          'C(2.16)',
+          'Skip'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
@@ -2527,6 +2556,7 @@ window.LLM2014 = {
           '34/C(252.10)',
           'Skip',
           'Skip',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2541,6 +2571,7 @@ window.LLM2014 = {
           '13/D(211.18)',
           'Skip',
           '26/D(347.42)',
+          'Skip',
           'Skip',
           'Skip',
           'Skip',
@@ -2561,6 +2592,7 @@ window.LLM2014 = {
           'Skip',
           'Skip',
           'Skip',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2578,7 +2610,8 @@ window.LLM2014 = {
           'Skip',
           'Failed',
           'Skip',
-          'D(30.59)'
+          'D(30.59)',
+          'Skip'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
@@ -2595,7 +2628,26 @@ window.LLM2014 = {
           'Skip',
           '22/D($3.56)',
           'Skip',
-          'D($1.62)'
+          'D($1.62)',
+          'Skip'
+        ],
+        'unprompted': 0,
+        'ide': 'Claude Code',
+        'think': 1
+      },
+      {
+        'model': 'Coze-2.2-turbo (max)',
+        'cells': [
+          '10/B(6.58)',
+          '26/C(10.21)',
+          'Skip',
+          'Skip',
+          '19/C(64.64)',
+          'Skip',
+          '26/D(22.25)',
+          'Skip',
+          'Skip',
+          'Skip'
         ],
         'unprompted': 0,
         'ide': 'Claude Code',
@@ -2611,6 +2663,7 @@ window.LLM2014 = {
           '21/C(2.18)',
           'Skip',
           'Failed',
+          'Skip',
           'Skip',
           'Skip'
         ],
@@ -2629,6 +2682,7 @@ window.LLM2014 = {
           'Skip',
           '26/D($0.15)',
           'Skip',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2646,6 +2700,7 @@ window.LLM2014 = {
           'Skip',
           '26/D(13.00)',
           'Skip',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2658,6 +2713,7 @@ window.LLM2014 = {
           '14/B($1.22)',
           'Failed',
           '28/D+($2.78)',
+          'Skip',
           'Skip',
           'Skip',
           'Skip',
@@ -2680,6 +2736,7 @@ window.LLM2014 = {
           'Skip',
           'Skip',
           'Skip',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2691,6 +2748,7 @@ window.LLM2014 = {
         'cells': [
           '8/B(6.91)',
           'Failed',
+          'Skip',
           'Skip',
           'Skip',
           'Skip',
@@ -2714,6 +2772,7 @@ window.LLM2014 = {
           'Skip',
           'Skip',
           'Skip',
+          'Skip',
           'Skip'
         ],
         'unprompted': 0,
@@ -2729,6 +2788,7 @@ window.LLM2014 = {
           'Skip',
           'Skip',
           'Failed',
+          'Skip',
           'Skip',
           'Skip',
           'Skip'
