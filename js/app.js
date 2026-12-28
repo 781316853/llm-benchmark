@@ -148,7 +148,7 @@
   function maxRefreshedAt() {
     return [D.src.deepswe, D.src.llm, D.src.tbench, D.src.tbscience, D.src.osworld,
       D.src.lastexam, D.src.arcagi3, D.src.benchcad, D.src.benchcad21, D.src.hleDiamond, D.src.gpqa, D.src.nl2repo, D.src.programbench,
-      D.src.cursorbench, D.src.frontiercode, D.src.frontierswe, D.src.arena_agent, D.src.arenaofbias, D.src.octathlon, D.src.aa_coding_agents]
+      D.src.cursorbench, D.src.frontiercode, D.src.frontiercode_aa, D.src.frontierswe, D.src.arena_agent, D.src.arenaofbias, D.src.octathlon, D.src.aa_coding_agents]
       .map(function (s) { return s && s.refreshedAt; })
       .filter(Boolean).sort().pop();
   }
@@ -2084,6 +2084,7 @@
     ["Code Migration", "vals_code_migration"],
     ["Vibe Code Bench", "vals_vibe_code"],
     ["CursorBench", "cursorbench"],
+    ["FrontierCode-AA 2.0", "aa_frontiercode_20"],
     ["FrontierCode", "frontiercode"],
     ["FrontierSWE", "frontierswe"]
   ];
@@ -3019,6 +3020,25 @@
       fcSwitchHtml() +
       '<div class="table-wrap"><table id="authFrontiercodeTable" class="data-table"></table></div>',
       fcNoteHtml(fcMeta(authFcVer)));
+    // 13b) FrontierCode-AA 2.0(Artificial Analysis 复测 · 模型级主榜 + 全部档位明细;2026-12-28 新增)
+    var fcaa = S.frontiercode_aa || {};
+    var fcaaMs = D.frontierCodeAA();
+    var fcaaRows = fcaaMs.map(function (m, i) {
+      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) + '</td>' +
+        '<td>' + (m.effort ? esc(m.effort) : "—") + '</td>' +
+        '<td class="num">' + bvSpan("frontiercode", m.score + '%') + '</td>' +
+        '<td class="num">' + (m.configs != null ? m.configs : "—") + '</td></tr>';
+    });
+    var fcaaStats = fcaa.stats || {};
+    html += authSectionHtml("FrontierCode-AA 2.0", "生产级代码质量 · AA 复测 · 仅展示", fcaa.officialUrl || fcaa.url,
+      '<div class="table-wrap"><table id="authFrontiercodeAATable" class="data-table"></table></div>' +
+      '<details class="md-details" id="authFcAADetails"><summary>全部档位明细 <span class="hint" id="fcAACfgCount"></span></summary>' +
+      '<div class="table-wrap"><table id="authFrontiercodeAACfgTable" class="data-table"></table></div></details>',
+      '来源:' + esc(fcaa.url || "") + '(官方:' + esc(fcaa.officialUrl || "") + ') · 数据截至 ' + esc(fcaa.dataDate || "—") +
+      ' · 抓取 ' + esc(fcaa.updated || "") + ' · 共 ' + fcaaMs.length + ' 个模型 / ' + (fcaaStats.entries != null ? fcaaStats.entries : "—") + ' 条 model×档位配置' +
+      ' · Artificial Analysis 按自有协议复测 Cognition FrontierCode 2.0(' + (fcaaStats.tasks || 132) + ' 题,按维护者是否愿意合并改动评分),用于 AA Intelligence Index v5;' +
+      '分数为百分比,越高越好。与 Cognition 官方 FrontierCode 2.0 的 harness / 尝试次数 / 聚合口径不同,分数不可直接比较。' +
+      '本表模型级主榜取每模型最优档位,展开可看全部档位明细;本榜仅展示,不计入综合分与命中数。');
     // 14) FrontierSWE v2(Epoch AI 官方 · 超长周期软件工程)
     var fswe = S.frontierswe || {};
     var fsweMs = D.frontierSWE();
@@ -3192,6 +3212,24 @@
     // 11h) FrontierRSI:主榜懒填(总分 + 任务数 + Harness)
     authDeferTable("authFrontierRSITable", ["#", "模型", "总分", "任务数", "Harness"], frsiRows, ["", "", "num", "num", ""]);
     authDeferTable("authCursorbenchTable", ["#", "模型", "档位", "CursorBench " + (cb.version || ""), "成本/任务", "Tokens/任务", "步数/任务"], cbRows, ["", "", "", "num bv bv-cursorbench", "num", "num", "num"]);
+    // FrontierCode-AA 2.0:模型级主榜 + 折叠区全部档位明细
+    authDeferTable("authFrontiercodeAATable", ["#", "模型", "档位", "FrontierCode-AA 2.0", "配置数"], fcaaRows, ["", "", "", "num bv bv-frontiercode", "num"]);
+    var fcaaCfgMs = D.frontierCodeAAConfigs();
+    var fcaaCfgRows = fcaaCfgMs.map(function (c) {
+      return '<tr><td class="rank">' + c.rank + '</td><td>' + vdot(c.canon.vendor) + esc(c.canon.id || c.model) + '</td>' +
+        '<td>' + (c.effort ? esc(c.effort) : "—") + '</td><td class="num">' + c.score + '%</td></tr>';
+    });
+    var fcaaCfgCnt = document.getElementById("fcAACfgCount");
+    if (fcaaCfgCnt) fcaaCfgCnt.textContent = "共 " + fcaaCfgMs.length + " 条";
+    var fcaaDetails = document.getElementById("authFcAADetails");
+    if (fcaaDetails) {
+      var fcaaCfgFilled = false;
+      fcaaDetails.addEventListener("toggle", function () {
+        if (!fcaaDetails.open || fcaaCfgFilled) return;
+        fcaaCfgFilled = true;
+        fillTable("authFrontiercodeAACfgTable", ["#", "模型", "档位", "FrontierCode-AA 2.0"], fcaaCfgRows, ["", "", "", "num"]);
+      });
+    }
     // CursorBench 档位明细(52 条 model×档位):折叠区内展示,同样懒填表
     var cbCfgMs = D.cursorbenchConfigs();
     var cbCfgRows = cbCfgMs.map(function (c) {
@@ -3222,7 +3260,7 @@
     var authRefAt = maxRefreshedAt();
     document.getElementById("authDesc").innerHTML = paraHtml(
       "以下权威基准数据按渠道优先级合并:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像,低层级仅补缺不覆盖;AI Release Tracker 聚合页(T3)亦按此只补各基准缺失模型。其中 DeepSWE、Terminal-Bench(4.0/3.0/2.1,单章节内可切换版本查看,默认 4.0)、HLE-Diamond、GPQA Diamond 与 ModelDial 雷达计入总览综合分与命中数" +
-      "(TB 优先以最高版本为代表,其中 2.1 为厂商发布/归一化自报分口径;HLE-Diamond 为 1000 题子集、GPQA Diamond 为研究生级科学问答但自 2026-12-02 起不计入综合分、仅本页展示;ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt / CAD Arena 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD 1.0/BenchCAD 2.1)为展示型参考数据;NL2Repo-Bench 自 2026-09-19 起由计入改为仅展示。" +
+      "(TB 优先以最高版本为代表,其中 2.1 为厂商发布/归一化自报分口径;HLE-Diamond 为 1000 题子集、GPQA Diamond 为研究生级科学问答但自 2026-12-02 起不计入综合分、仅本页展示;ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierCode-AA 2.0 / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt / CAD Arena 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD 1.0/BenchCAD 2.1)为展示型参考数据;NL2Repo-Bench 自 2026-09-19 起由计入改为仅展示。" +
       "各基准由本站自动抓取合并(计划每 2 小时一次,GitHub 定时任务在高峰期可能延迟),当前快照刷新于 " +
       (authRefAt || "—") + "(北京时间)" +
       (function () { var h = refreshedAgeHours(); return h != null ? ",距今 " + ageLabel(h) : ""; })() +
@@ -4511,6 +4549,7 @@
     programbench: { src: "data/programbench.js?v=20261224a", global: "PROGRAMBENCH" },
     cursorbench: { src: "data/cursorbench.js?v=20261224a", global: "CURSORBENCH" },
     frontiercode: { src: "data/frontiercode.js?v=20261224a", global: "FRONTIERCODE" },
+    frontiercode_aa: { src: "data/frontiercode_aa.js?v=20261228b", global: "FRONTIERCODE_AA" },
     frontiercodeV11: { src: "data/frontiercode_v11.js?v=20261224a", global: "FRONTIERCODE_V11" },
     frontierswe: { src: "data/frontierswe.js?v=20261224a", global: "FRONTIERSWE" },
     automationbench: { src: "data/automationbench.js?v=20261224a", global: "AUTOMATIONBENCH" },
@@ -4533,7 +4572,7 @@
   };
   // 各标签页渲染前必须就绪的数据
   var TAB_DATA = {
-    authority: ["tbscience", "osworld", "lastexam", "lastexamV10", "automationbench", "arcagi3", "benchcad", "benchcad21", "apex", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontiercodeV11", "frontierswe", "vals_codemigration", "vals_vibe_code", "vals_index", "vals_finance_agent", "vals_finance_index", "vals_emb", "vals_tax_agent", "posttrainbench", "frontiercs", "designarena", "frontierrsi", "aa_coding_agents", "arc_agi_2", "frontiermath_v2", "critpt", "bench_catalog", "cad_arena"],
+    authority: ["tbscience", "osworld", "lastexam", "lastexamV10", "automationbench", "arcagi3", "benchcad", "benchcad21", "apex", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontiercodeV11", "frontiercode_aa", "frontierswe", "vals_codemigration", "vals_vibe_code", "vals_index", "vals_finance_agent", "vals_finance_index", "vals_emb", "vals_tax_agent", "posttrainbench", "frontiercs", "designarena", "frontierrsi", "aa_coding_agents", "arc_agi_2", "frontiermath_v2", "critpt", "bench_catalog", "cad_arena"],
     plans: ["codingplan", "modeldialSubs"]
   };
 

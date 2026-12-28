@@ -537,6 +537,24 @@ module.exports = {
       officialUrl: "https://cognition.com/frontiercode",
       boardUrl: "https://cognition.com/frontiercode"
     },
+    frontiercode_aa: {
+      // FrontierCode-AA 2.0(Artificial Analysis 按自有协议复测 Cognition FrontierCode 2.0):
+      // 132 道真实开源仓库任务,按维护者是否愿意合并改动评分,用于 AA Intelligence Index v5。
+      // 与 Cognition 官方 FrontierCode 2.0 的 harness / 尝试次数 / 口径不同,分数不可直接比较,
+      // 故独立源、独立章节展示。
+      // 官方页 artificialanalysis.ai 在当前网络不可达(同 critpt 的情况),主源为 BenchLeader 镜像页
+      // (benchleader.com/zh/benchmarks/aa_frontiercode_20,每小时重读 AA 公布结果);
+      // 页面为 Next.js App Router,RSC 流中 RankedBoard 的 props.rows[] 含全部 model×effort 配置。
+      // 渠道:AA 为独立第三方评测机构,但数据经 BenchLeader(T3)转录,按聚合镜像入库。
+      // 用途:仅「权威基准测试」页展示,不计入综合分与命中数。
+      url: "https://www.benchleader.com/zh/benchmarks/aa_frontiercode_20",
+      host: "www.benchleader.com",
+      version: "2.0",
+      tasks: 132,
+      src: "aggregate",
+      officialUrl: "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
+      boardUrl: "https://www.benchleader.com/zh/benchmarks/aa_frontiercode_20"
+    },
     frontierswe: {
       // FrontierSWE v2(Epoch AI / The Proximal Team):34 个真实技术领域的超长周期软件工程任务
       // (实现 / 性能优化 / 科学计算 / 视觉推理 / AI 研究),每任务 5 次试验、单次最长 20 小时,
@@ -728,7 +746,7 @@ module.exports = {
       //   2026-12-07 新增 CAD Arena 同样排除:cad_arena 为 0-1 的几何+可编辑性综合分,
       //     量纲与百分制通过率不同,且属「3D/CAD 专项能力的另一类评测」,
       //     与编码类主基准混算会产生假告警(与 benchcad 排除理由同类)。
-      excludedSources: ["arena_webdev", "arenaofbias", "arena_agent", "tbench", "tbench_v3", "tbench_v21", "tbscience", "osworld", "lastexam", "arcagi3", "benchcad", "benchcad21", "apex", "hle", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontierswe", "modeldial", "automationbench", "octathlon", "aa_coding_agents", "vals_vibe_code", "vals_codemigration", "arc_agi_2", "frontiermath_v2", "critpt", "cad_arena"]
+      excludedSources: ["arena_webdev", "arenaofbias", "arena_agent", "tbench", "tbench_v3", "tbench_v21", "tbscience", "osworld", "lastexam", "arcagi3", "benchcad", "benchcad21", "apex", "hle", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontiercode_aa", "frontierswe", "modeldial", "automationbench", "octathlon", "aa_coding_agents", "vals_vibe_code", "vals_codemigration", "arc_agi_2", "frontiermath_v2", "critpt", "cad_arena"]
     },
     completeness: {
       // 每条记录必填字段

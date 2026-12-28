@@ -999,6 +999,18 @@
     return (src.models || []).slice().sort(function (a, b) { return b.score - a.score; })
       .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
   }
+  // ===== FrontierCode-AA 2.0(Artificial Analysis 复测 · 权威页展示;仅展示,不计入综合分与命中数)=====
+  // 模型级主榜:每模型取最优档位;configs 为源站全部 model×档位配置(供折叠明细)
+  function frontierCodeAA() {
+    var src = window.FRONTIERCODE_AA || { models: [] };
+    return (src.models || []).slice().sort(function (a, b) { return b.score - a.score; })
+      .map(function (m) { return Object.assign({}, m, { canon: canon(m.model) }); });
+  }
+  function frontierCodeAAConfigs() {
+    var src = window.FRONTIERCODE_AA || { configs: [] };
+    return (src.configs || []).slice().sort(function (a, b) { return (a.rank || 0) - (b.rank || 0); })
+      .map(function (c) { return Object.assign({}, c, { canon: canon(c.model) }); });
+  }
   // AutomationBench(Zapier 跨应用业务工作流智能体基准):模型级严格全通过率(task_completed_correctly,%),
   // 主源 datalearner(T2 厂商官方发布成绩转录)+ llm-stats / benchlm.ai(T3 补充)按渠道层级合并;仅展示。
   function automationbench() {
@@ -1524,7 +1536,7 @@
     apex: "APEX", hle: "HLE", hleDiamond: "HLE_DIAMOND", gpqa: "GPQA_DIAMOND",
     arcAgi2: "ARC_AGI_2", frontierMath: "FRONTIERMATH_V2", critpt: "CRITPT",
     nl2repo: "NL2REPO", programbench: "PROGRAMBENCH",
-    cursorbench: "CURSORBENCH", frontiercode: "FRONTIERCODE", frontiercodeV11: "FRONTIERCODE_V11", frontierswe: "FRONTIERSWE", automationbench: "AUTOMATIONBENCH", modeldial: "MODELDIAL",
+    cursorbench: "CURSORBENCH", frontiercode: "FRONTIERCODE", frontiercodeV11: "FRONTIERCODE_V11", frontiercode_aa: "FRONTIERCODE_AA", frontierswe: "FRONTIERSWE", automationbench: "AUTOMATIONBENCH", modeldial: "MODELDIAL",
     octathlon: "OCTATHLON",
     aa_coding_agents: "AACODING",
     vals_codemigration: "VALSCODEMIGRATION",
@@ -1586,6 +1598,7 @@
     cursorbench: cursorbench,
     cursorbenchConfigs: cursorbenchConfigs,
     frontiercode: frontiercode, frontiercodeBoard: frontiercodeBoard,
+    frontierCodeAA: frontierCodeAA, frontierCodeAAConfigs: frontierCodeAAConfigs,
     frontierSWE: frontierSWE,
     automationbench: automationbench,
     modeldial: modeldial,

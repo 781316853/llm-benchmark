@@ -353,6 +353,11 @@
       function (m, url, page, ver, upd, models, tasks) {
         return "Source: " + url + " (board page: " + page + ", Cognition official) · version FrontierCode " + ver + " · updated " + upd + " · " + models + " models (main " + tasks + "-task basis) · tasks authored by 20+ senior developers (40+ hours each), scored on correctness / test quality / change scope / style / adherence to codebase conventions to assess end-to-end “mergeability” rather than whether it merely runs; “Standard score” is the best effort level on the main subset, Pass Rate is raw correctness, and the harness is each vendor's own CLI. Shown for reference only, not counted in the composite or coverage (the harness basis is not comparable).";
       }],
+    // FrontierCode-AA 2.0(2026-12-28 接入;AA 复测、BenchLeader 镜像)
+    ["^来源:(https?://\\S+?)\\(官方:(https?://\\S+?)\\) · 数据截至 ([\\d\\-]+) · 抓取 ([\\d\\-]+) · 共 (\\d+) 个模型 / (\\d+) 条 model×档位配置 · Artificial Analysis 按自有协议复测 Cognition FrontierCode 2\\.0\\((\\d+) 题,按维护者是否愿意合并改动评分\\),用于 AA Intelligence Index v5;分数为百分比,越高越好。与 Cognition 官方 FrontierCode 2\\.0 的 harness / 尝试次数 / 聚合口径不同,分数不可直接比较。本表模型级主榜取每模型最优档位,展开可看全部档位明细;本榜仅展示,不计入综合分与命中数。$",
+      function (m, url, official, dataDate, fetched, models, configs, tasks) {
+        return "Source: " + url + " (official: " + official + ") · data as of " + dataDate + " · fetched " + fetched + " · " + models + " models / " + configs + " model×effort configs · Artificial Analysis reran Cognition's FrontierCode 2.0 under its own protocol (" + tasks + " tasks, scored by whether maintainers would merge the change), used in AA Intelligence Index v5; scores are percentages, higher is better. Not directly comparable with Cognition's official FrontierCode 2.0 (different harness / attempts / aggregation). The model-level main table takes each model's best effort; expand for every effort config. Shown for reference only, not counted in the composite or coverage.";
+      }],
     ["^来源:(https?://\\S+?)\\(Epoch AI 官方榜;方法学:(https?://\\S+?)\\) · 版本 FrontierSWE (v[\\d.]+) · 更新 ([\\d\\-]+) · 共 (\\d+) 个模型 · (\\d+) 个超长周期任务\\(([^)]+)\\),每任务 (\\d+) 次试验、单次最长 (\\d+) 小时;.*本榜仅展示,不计入综合分与命中数。$",
       function (m, url, blog, ver, upd, models, tasks, domains, trials, hours) {
         var dom = domains.replace("实现", "implementation").replace("性能优化", "performance optimisation")
@@ -833,8 +838,8 @@
         "DeepSWE, Terminal-Bench (4.0/3.0/2.1, switchable within the section, 4.0 by default), HLE and ModelDial Radar count toward the overview composite and coverage (Terminal-Bench is represented by its highest version, and 2.1 uses vendor-published / normalised self-reported scores;",
       "HLE 统一无工具闭卷口径;":
         "HLE uses a unified closed-book, no-tools protocol;",
-      "ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt / CAD Arena 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD 1.0/BenchCAD 2.1)为展示型参考数据;":
-        "see ModelDial's own tab); the rest (APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt / CAD Arena plus TB-Science / OSWorld / ALE / ARC-AGI-3 / BenchCAD 1.0 / BenchCAD 2.1) are reference data for display;",
+      "ModelDial 见独立标签页),其余(APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierCode-AA 2.0 / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt / CAD Arena 及 TB-Science/OSWorld/ALE/ARC-AGI-3/BenchCAD 1.0/BenchCAD 2.1)为展示型参考数据;":
+        "see ModelDial's own tab); the rest (APEX-1 / NL2Repo-Bench / ProgramBench / Code Migration / Vibe Code Bench / CursorBench / FrontierCode / FrontierCode-AA 2.0 / FrontierSWE / AA Coding Agent Index / AutomationBench / ARC-AGI-2 / FrontierMath v2 / CritPt / CAD Arena plus TB-Science / OSWorld / ALE / ARC-AGI-3 / BenchCAD 1.0 / BenchCAD 2.1) are reference data for display;",
       "NL2Repo-Bench 自 2026-09-19 起由计入改为仅展示。":
         "NL2Repo-Bench moved from counted to display-only on 2026-09-19.",
       "某基准源站未发布新数据时,数字保持不变。":
@@ -866,6 +871,7 @@
       "跨语言程序重写": "Cross-language program rewriting",
       "编码 Agent 实测": "Coding agent testing",
       "生产级代码质量": "Production-grade code quality",
+      "生产级代码质量 · AA 复测 · 仅展示": "Production-grade code quality · AA rerun · display only",
       "编码 Agent 综合指数": "Coding agent composite index",
       "计": "Scored",
       "Pass@1 排行": "Pass@1 ranking",
