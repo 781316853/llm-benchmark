@@ -5,12 +5,12 @@
 //   tools[].items[] 与 multi[] = key(译文缓存键)/text(源文本)/date/version/url;
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
-  'updated': '2026-12-27',
-  'refreshedAt': '2026-12-28 06:33',
+  'updated': '2026-12-28',
+  'refreshedAt': '2026-12-28 15:09',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3643,
-    'afterMerge': 3615,
+    'afterToolDedupe': 3661,
+    'afterMerge': 3627,
     'needsZh': 2403,
     'translated': 2403,
     'untranslated': 0
@@ -2424,15 +2424,15 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 463,
-      'toolCount': 8,
+      'count': 470,
+      'toolCount': 9,
       'multi': [],
       'tools': [
         {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -5338,10 +5338,69 @@ window.CHANGELOG_MONTHLY = {
           'count': 21
         },
         {
+          'id': 'traecode',
+          'name': 'TraeCode',
+          'vendor': '字节跳动',
+          'status': 'ok',
+          'changelogUrl': 'https://docs.trae.cn/ide_changelog',
+          'items': [
+            {
+              'key': 'e837d580-37',
+              'text': '支持在 MCP App 中通过任务编辑器创建、编辑和补充任务，并在侧边面板中继续交互',
+              'date': '2026-12-13',
+              'version': '3.4.34-3.4.35',
+              'url': 'https://docs.trae.cn/ide_changelog#hX9l4IWvx'
+            },
+            {
+              'key': 'fc80adf8-31',
+              'text': '支持自定义桌面浮窗通知的停留时长，也可设置为保持显示直至手动关闭',
+              'date': '2026-12-13',
+              'version': '3.4.34-3.4.35',
+              'url': 'https://docs.trae.cn/ide_changelog#hX9l4IWvx'
+            },
+            {
+              'key': 'c9e9c996-33',
+              'text': '【灰度中】支持将 Agent 删除的文件移入回收站，并在设置中浏览、恢复或清空',
+              'date': '2026-12-09',
+              'version': '3.4.32',
+              'url': 'https://docs.trae.cn/ide_changelog#hMDRGeT91'
+            },
+            {
+              'key': 'e4b836b4-36',
+              'text': '【灰度中】支持在 macOS Dock 图标显示未读任务通知数量，并在查看后自动清除',
+              'date': '2026-12-09',
+              'version': '3.4.32',
+              'url': 'https://docs.trae.cn/ide_changelog#hMDRGeT91'
+            },
+            {
+              'key': 'ab31f400-22',
+              'text': '【灰度中】支持原地编辑历史消息，便于修改后重新提交',
+              'date': '2026-12-06',
+              'version': '3.4.30',
+              'url': 'https://docs.trae.cn/ide_changelog#hNppWv02c'
+            },
+            {
+              'key': '2462bff4-36',
+              'text': '支持将侧边对话转为主会话或重命名，右键点击标题即可操作；同时新增语音输入功能',
+              'date': '2026-12-03',
+              'version': '3.4.29',
+              'url': 'https://docs.trae.cn/ide_changelog#hSrRJXq9u'
+            },
+            {
+              'key': 'd6fc4d12-27',
+              'text': '支持从产物列表和 localhost 网页预览直接发起部署',
+              'date': '2026-12-03',
+              'version': '3.4.29',
+              'url': 'https://docs.trae.cn/ide_changelog#hSrRJXq9u'
+            }
+          ],
+          'count': 7
+        },
+        {
           'id': 'zcode',
           'name': 'ZCode',
           'vendor': '智谱',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
             {
@@ -5754,7 +5813,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-11',
       'label': '2026年11月',
-      'count': 400,
+      'count': 405,
       'toolCount': 10,
       'multi': [
         {
@@ -5908,6 +5967,56 @@ window.CHANGELOG_MONTHLY = {
           ]
         },
         {
+          'key': '6a634242-21',
+          'text': '支持在独立预览弹窗中查看 Mermaid 图表',
+          'date': '2026-11-19',
+          'version': '3.4.23-3.4.24',
+          'url': 'https://docs.trae.cn/ide_changelog#hi9k4f0Q9',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-19',
+              'version': '3.4.23-3.4.24',
+              'url': 'https://docs.trae.cn/ide_changelog#hi9k4f0Q9'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-19',
+              'version': '3.4.24',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
+        },
+        {
+          'key': '83f86f76-37',
+          'text': '支持将长时间运行的命令转入后台，不阻塞新任务，并在命令完成后自动续接 Agent',
+          'date': '2026-11-19',
+          'version': '3.4.23-3.4.24',
+          'url': 'https://docs.trae.cn/ide_changelog#hi9k4f0Q9',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-19',
+              'version': '3.4.23-3.4.24',
+              'url': 'https://docs.trae.cn/ide_changelog#hi9k4f0Q9'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-19',
+              'version': '3.4.24',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
+        },
+        {
           'key': '87c06c78-51',
           'text': '支持在 Agent 窗口中检测本地项目所需的 Python、Node.js、Java 和 Go 运行时，并引导完成环境配置',
           'date': '2026-11-17',
@@ -6008,6 +6117,56 @@ window.CHANGELOG_MONTHLY = {
           ]
         },
         {
+          'key': 'ad543ac4-28',
+          'text': '支持在部署结果卡片中切换访问范围，并与站点详情保持状态同步',
+          'date': '2026-11-19',
+          'version': '3.4.23-3.4.24',
+          'url': 'https://docs.trae.cn/ide_changelog#hi9k4f0Q9',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-19',
+              'version': '3.4.23-3.4.24',
+              'url': 'https://docs.trae.cn/ide_changelog#hi9k4f0Q9'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-19',
+              'version': '3.4.24',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
+        },
+        {
+          'key': 'bcfbab18-31',
+          'text': '支持在 Agent 执行工具和生成文件时实时显示文件名与字符数进度',
+          'date': '2026-11-19',
+          'version': '3.4.23-3.4.24',
+          'url': 'https://docs.trae.cn/ide_changelog#hi9k4f0Q9',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-19',
+              'version': '3.4.23-3.4.24',
+              'url': 'https://docs.trae.cn/ide_changelog#hi9k4f0Q9'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-19',
+              'version': '3.4.24',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
+        },
+        {
           'key': 'c4acfc1e-47',
           'text': '支持在 Agent Window 中持续保存会话输入草稿和处理中图片，切换会话或重启后可继续编辑与处理',
           'date': '2026-11-12',
@@ -6053,6 +6212,31 @@ window.CHANGELOG_MONTHLY = {
               'vendor': '字节跳动',
               'date': '2026-11-17',
               'version': '3.4.21',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
+        },
+        {
+          'key': 'd7e4aa3-30',
+          'text': '支持在全屏模式使用浮动对话输入框，并通过标签切换和恢复多个对话',
+          'date': '2026-11-19',
+          'version': '3.4.23-3.4.24',
+          'url': 'https://docs.trae.cn/ide_changelog#hi9k4f0Q9',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-19',
+              'version': '3.4.23-3.4.24',
+              'url': 'https://docs.trae.cn/ide_changelog#hi9k4f0Q9'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-19',
+              'version': '3.4.24',
               'url': 'https://www.trae.cn/changelog'
             }
           ]
@@ -6106,6 +6290,31 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://www.trae.cn/changelog'
             }
           ]
+        },
+        {
+          'key': 'fc0fa486-39',
+          'text': '支持在 Agent 窗口打开文件、终端和工具标签，并在多工作区创建终端时选择目标工作区',
+          'date': '2026-11-19',
+          'version': '3.4.23-3.4.24',
+          'url': 'https://docs.trae.cn/ide_changelog#hi9k4f0Q9',
+          'sources': [
+            {
+              'id': 'traecode',
+              'name': 'TraeCode',
+              'vendor': '字节跳动',
+              'date': '2026-11-19',
+              'version': '3.4.23-3.4.24',
+              'url': 'https://docs.trae.cn/ide_changelog#hi9k4f0Q9'
+            },
+            {
+              'id': 'trae',
+              'name': 'TRAE',
+              'vendor': '字节跳动',
+              'date': '2026-11-19',
+              'version': '3.4.24',
+              'url': 'https://www.trae.cn/changelog'
+            }
+          ]
         }
       ],
       'tools': [
@@ -6113,7 +6322,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -8130,6 +8339,41 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://docs.trae.cn/ide_changelog',
           'items': [
             {
+              'key': '88960500-39',
+              'text': '支持个人自动化工作台，可集中创建、筛选和管理自动化任务，并查看执行历史与任务文件预览',
+              'date': '2026-11-27',
+              'version': '3.4.26',
+              'url': 'https://docs.trae.cn/ide_changelog#ho8egnnIk'
+            },
+            {
+              'key': 'afe35590-38',
+              'text': '支持云端个人助理与项目助理，可跨设备连续查看历史、发送消息、上传文件并处理交互确认',
+              'date': '2026-11-27',
+              'version': '3.4.26',
+              'url': 'https://docs.trae.cn/ide_changelog#ho8egnnIk'
+            },
+            {
+              'key': 'd1814b0e-36',
+              'text': '支持在技能市场详情中使用本地化推荐问题，一键完成所需安装或启用后填入输入框',
+              'date': '2026-11-27',
+              'version': '3.4.26',
+              'url': 'https://docs.trae.cn/ide_changelog#ho8egnnIk'
+            },
+            {
+              'key': 'ecf06b04-50',
+              'text': '【灰度中】支持在归档任务设置中按环境、项目和关键词筛选任务，并按项目批量删除归档任务；删除失败的任务可保留重试',
+              'date': '2026-11-24',
+              'version': '3.4.25',
+              'url': 'https://docs.trae.cn/ide_changelog#hBuweRLeL'
+            },
+            {
+              'key': '27438596-29',
+              'text': '【灰度中】支持在 Windows 电脑操作任务中启用画中画实时预览',
+              'date': '2026-11-19',
+              'version': '3.4.23-3.4.24',
+              'url': 'https://docs.trae.cn/ide_changelog#hi9k4f0Q9'
+            },
+            {
               'key': 'd56aba8c-46',
               'text': '【个人版】支持在本地项目选择器和项目编辑器中拖入单个或多个文件夹，并保留工作区信任与多根工作区流程',
               'date': '2026-11-17',
@@ -8151,7 +8395,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://docs.trae.cn/ide_changelog#hMhasMaZE'
             }
           ],
-          'count': 3
+          'count': 8
         },
         {
           'id': 'trae',
@@ -8170,48 +8414,6 @@ window.CHANGELOG_MONTHLY = {
             {
               'key': '2ab35839-29',
               'text': '支持在 Windows 电脑操作任务中启用画中画实时预览。【灰度中】',
-              'date': '2026-11-19',
-              'version': '3.4.24',
-              'url': 'https://www.trae.cn/changelog'
-            },
-            {
-              'key': '6a634242-21',
-              'text': '支持在独立预览弹窗中查看 Mermaid 图表',
-              'date': '2026-11-19',
-              'version': '3.4.24',
-              'url': 'https://www.trae.cn/changelog'
-            },
-            {
-              'key': '83f86f76-37',
-              'text': '支持将长时间运行的命令转入后台，不阻塞新任务，并在命令完成后自动续接 Agent',
-              'date': '2026-11-19',
-              'version': '3.4.24',
-              'url': 'https://www.trae.cn/changelog'
-            },
-            {
-              'key': 'ad543ac4-28',
-              'text': '支持在部署结果卡片中切换访问范围，并与站点详情保持状态同步',
-              'date': '2026-11-19',
-              'version': '3.4.24',
-              'url': 'https://www.trae.cn/changelog'
-            },
-            {
-              'key': 'bcfbab18-31',
-              'text': '支持在 Agent 执行工具和生成文件时实时显示文件名与字符数进度',
-              'date': '2026-11-19',
-              'version': '3.4.24',
-              'url': 'https://www.trae.cn/changelog'
-            },
-            {
-              'key': 'd7e4aa3-30',
-              'text': '支持在全屏模式使用浮动对话输入框，并通过标签切换和恢复多个对话',
-              'date': '2026-11-19',
-              'version': '3.4.24',
-              'url': 'https://www.trae.cn/changelog'
-            },
-            {
-              'key': 'fc0fa486-39',
-              'text': '支持在 Agent 窗口打开文件、终端和工具标签，并在多工作区创建终端时选择目标工作区',
               'date': '2026-11-19',
               'version': '3.4.24',
               'url': 'https://www.trae.cn/changelog'
@@ -8308,13 +8510,13 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://www.trae.cn/changelog'
             }
           ],
-          'count': 21
+          'count': 15
         },
         {
           'id': 'zcode',
           'name': 'ZCode',
           'vendor': '智谱',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
             {
@@ -9275,7 +9477,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -11217,7 +11419,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'zcode',
           'name': 'ZCode',
           'vendor': '智谱',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
             {
@@ -11624,7 +11826,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -13609,7 +13811,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'zcode',
           'name': 'ZCode',
           'vendor': '智谱',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
             {
@@ -14156,7 +14358,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -15259,7 +15461,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'zcode',
           'name': 'ZCode',
           'vendor': '智谱',
-          'status': 'stale',
+          'status': 'ok',
           'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
             {
@@ -15624,7 +15826,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -16572,7 +16774,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -18069,7 +18271,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -18884,7 +19086,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {
@@ -20161,7 +20363,7 @@ window.CHANGELOG_MONTHLY = {
           'id': 'codex',
           'name': 'Codex',
           'vendor': 'OpenAI',
-          'status': 'ok',
+          'status': 'stale',
           'changelogUrl': 'https://github.com/openai/codex/releases',
           'items': [
             {

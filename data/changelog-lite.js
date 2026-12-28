@@ -2,8 +2,8 @@
 // 每个工具只保留最近 2 条(页面显示上限)+ entryCount(全量条数);
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
-  'updated': '2026-12-27',
-  'refreshedAt': '2026-12-28 06:33',
+  'updated': '2026-12-28',
+  'refreshedAt': '2026-12-28 15:09',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -13,8 +13,8 @@ window.CHANGELOG = {
       'vendor': 'OpenAI',
       'kind': 'github',
       'changelogUrl': 'https://github.com/openai/codex/releases',
-      'status': 'ok',
-      'error': '',
+      'status': 'stale',
+      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=3',
       'lastOkAt': '2026-12-28 06:33',
       'entryCount': 142,
       'entries': [
@@ -56,7 +56,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-28 06:33',
+      'lastOkAt': '2026-12-28 15:09',
       'entryCount': 293,
       'entries': [
         {
@@ -89,7 +89,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-28 06:33',
+      'lastOkAt': '2026-12-28 15:09',
       'entryCount': 500,
       'entries': [
         {
@@ -133,7 +133,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-28 06:33',
+      'lastOkAt': '2026-12-28 15:09',
       'entryCount': 108,
       'entries': [
         {
@@ -169,7 +169,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-28 06:33',
+      'lastOkAt': '2026-12-28 15:09',
       'entryCount': 58,
       'entries': [
         {
@@ -215,7 +215,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-28 06:33',
+      'lastOkAt': '2026-12-28 15:09',
       'entryCount': 43,
       'entries': [
         {
@@ -260,36 +260,33 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-28 06:33',
-      'entryCount': 200,
+      'lastOkAt': '2026-12-28 15:09',
+      'entryCount': 212,
       'entries': [
         {
-          'version': '3.4.21',
-          'title': '2026 年 11 月 17 日（功能发布）',
-          'date': '2026-11-17',
+          'version': '3.4.37',
+          'title': '2026 年 12 月 15 日（功能优化）',
+          'date': '2026-12-15',
           'dateRaw': '',
           'tags': [
-            '功能发布',
-            '新增功能',
+            '功能优化',
             '体验优化',
             '问题修复'
           ],
-          'url': 'https://docs.trae.cn/ide_changelog#hhBwN7toE',
-          'body': 'TRAE v3.4.21 版本正式发布。以下是变更细节：\n- 新增功能\n- 【个人版】支持在本地项目选择器和项目编辑器中拖入单个或多个文件夹，并保留工作区信任与多根工作区流程。\n- 支持在宿主弹窗中浏览完整插件详情，并可进入 Skill 详情后返回原页面和滚动位置。\n- 支持从 HTML 产物分享入口直接部署站点，并查看部署进度、恢复部署状态、重新部署及进入站点详情。\n- 支持在 Agent 窗口中检测本地项目所需的 Python、Node.js、Java 和 Go 运行时，并引导完成环境配置。\n- 支持在浏览器预览中模拟 iPhone 17、iPhone 17 Pro、iPhone 17 Pro Max、iPhone 18 Pro 和 iPhone 18 Pro Max。\n- 体验优化\n- 优化浏览器预览在 Windows 和 macOS 上的窗口尺寸、缩放、焦点、全屏及视口记忆体验。\n- 优化中国版积分余额展示，统一展示 TRAE 与豆包积分的合计余额，并在适用场景区分积分来源。\n- 优化 Agent 任务在网络中断或进程异常后的恢复，减少会话历史、工具结果和执行进度丢失。\n- 问题修复\n- 修复输入优化可能丢失 /plan 命令或 @ 引用的问题；校验失败时自动重试一次，仍失败则保留原输入并提示。\n- 修复预览最小化后工具面板被占用时无法恢复的问题。\n- 修复对话中的文件链接缺少复制路径操作的问题。\n- 修复 SSH 会话发送首条消息失败时错误进入会话删除流程的问题。'
+          'url': 'https://docs.trae.cn/ide_changelog#hxQurrbGd',
+          'body': 'TRAE v3.4.37 版本正式发布。以下是变更细节：\n- 体验优化\n- 优化按 Escape 停止运行任务的交互，停止前会先请求确认，避免误触中断任务。\n- 优化自定义模型配置，可区分基础地址与完整请求地址，并提供地址校验、端点提示和更准确的凭据填写规则。\n- 优化 Remote SSH 服务端安装与重连可靠性，在连接成功前保留旧安装，并在更新包信息不完整时继续使用完整安装方案。\n- 优化历史会话卡片的后台加载提示，非关键读取失败不再弹出全局错误通知。\n- 问题修复\n- 修复大型文件引用超过上下文预算时可能被误判为空文件的问题，保留文件引用和用户备注以便后续正常读取。\n- 修复浏览器工具抓取深层或多分支网页时可能因展开次数较多而提前失败的问题。\n- 修复 Agent 会话恢复时过期或错配的工具结果可能导致后续请求卡住或失败的问题。'
         },
         {
-          'version': '3.4.19-3.4.20',
-          'title': '2026 年 11 月 12 日（功能发布）',
-          'date': '2026-11-12',
+          'version': '3.4.36',
+          'title': '2026 年 12 月 14 日（Hotfix）',
+          'date': '2026-12-14',
           'dateRaw': '',
           'tags': [
-            '功能发布',
-            '新增功能',
-            '体验优化',
+            'Hotfix',
             '问题修复'
           ],
-          'url': 'https://docs.trae.cn/ide_changelog#hMhasMaZE',
-          'body': 'TRAE v3.4.19 ～ 3.4.20 版本正式发布。以下是变更细节：\n- 新增功能\n- 【灰度中】支持在侧边栏归档和恢复项目与任务，并按本地、远程环境筛选已归档内容。\n- 【灰度中】支持置顶本地与远程项目，便于在侧边栏快速访问常用项目。\n- 支持在 Agent Window 中持续保存会话输入草稿和处理中图片，切换会话或重启后可继续编辑与处理。\n- 体验优化\n- 优化 Agent Window 侧栏收起后的打开方式，鼠标移至窗口左边缘即可呼出侧栏。\n- 优化侧边对话的创建、切换与删除流程，加快响应速度\n- 优化模型列表与优惠信息加载性能，减少候选缓存误失效和重复配置解析。\n- 优化受限命令的失败提示与恢复流程，为进程启动或运行时受限场景提供一致的授权指引。\n- 问题修复\n- 修复在 AI 输入框使用侧栏快捷键时意外切换文字粗体格式的问题。\n- 修复顿号出现在输入内容中间时误触发斜杠命令面板的问题。\n- 修复切换会话时图片草稿可能反复恢复，以及发送成功后已提交输入未及时清空的问题。\n- 修复 Agent Window 切回会话后附件缩略图丢失或持续显示默认图标的问题。\n- 修复终端命令未完整继承扩展 PATH 与本机 Node 启动环境，导致部分工具无法找到的问题。\n- 修复远程 SSH 服务版本与客户端不兼容时重复下载安装的问题，并提供升级提示。'
+          'url': 'https://docs.trae.cn/ide_changelog#hXpYr5hJN',
+          'body': 'TRAE v3.4.36 版本正式发布。以下是变更细节：\n- 问题修复\n- 修复无团队创建引导关闭后可能连续重复弹出的问题。\n- 修复 macOS 和 Windows 桌面端智能体浏览器操作能力缺失的问题。'
         }
       ]
     },
@@ -338,9 +335,9 @@ window.CHANGELOG = {
       'vendor': '智谱',
       'kind': 'zcode',
       'changelogUrl': 'https://zcode.z.ai/changelog',
-      'status': 'stale',
-      'error': 'ZCode 超时 45000ms',
-      'lastOkAt': '2026-12-28 01:03',
+      'status': 'ok',
+      'error': '',
+      'lastOkAt': '2026-12-28 15:09',
       'entryCount': 20,
       'entries': [
         {
@@ -377,7 +374,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-28 06:33',
+      'lastOkAt': '2026-12-28 15:09',
       'entryCount': 103,
       'entries': [
         {

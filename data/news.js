@@ -2,17 +2,88 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-27',
+  'updated': '2026-12-28',
   'retentionDays': 2,
   'types': [
-    '要闻',
     '开发生态',
-    '模型发布',
     '技术与洞察',
     '前瞻与传闻',
-    '行业动态'
+    '行业动态',
+    '其他'
   ],
   'items': [
+    {
+      'date': '2026-12-28',
+      'title': 'OpenAI Codex 发放新一轮节日额度重置',
+      'brief': '继此前完成两轮节日使用量重置后，OpenAI 团队成员 Tibo 在 X 发文表示，已于太平洋标准时间 12 月 27 日下午 4 点（北京时间 12 月 28 日早 8 点）启动新一轮 Codex 节日额度重置。此前，Codex 的 Plus 订阅用户重置一度卡住，Tibo 于 27 日确认已完成并预告次日追加一轮重置。',
+      'url': 'https://x.com/thsottiaux/status/2137338978378641753',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-28',
+      'title': 'OpenAI 声称证明数域上阿贝尔簇的完整 BSD 猜想',
+      'brief': 'OpenAI 在数学研究仓库 openai/math 中新增第 387 组（Family 387）共 8 篇手稿，声称证明了数域上阿贝尔簇的完整 BSD 猜想，包括 L 函数在 s=1 处的消失阶数与相应有理点群的秩相等，以及首项系数满足猜想所预言的精确公式。',
+      'url': 'https://github.com/openai/math/blob/main/history.md#december-25-2026',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-28',
+      'title': 'Hanwen Jiang 质疑 KV cache 问题被完全解决的说法',
+      'brief': '威斯康星大学麦迪逊分校博士生 Zefan Cai 在 X 发帖声称已“完全解决”AI 模型的 KV cache 问题，称在 128K 上下文下将 KV 内存从 36 GiB 降至 3.75 GiB，性能也有所提升，并计划开源代码。',
+      'url': 'https://x.com/hanwenjiang1/status/2136764247548055990',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-28',
+      'title': 'Google DeepMind 为 Gemini 逐步推出密码分析护栏',
+      'brief': 'Google DeepMind 正为 Gemini 的 Carbon 和 Neon 两款模型逐步推出密码分析护栏，限制利用模型破解广泛使用的加密方案或削弱加密安全基础。Google DeepMind 计划更新 Generative AI Prohibited Use Policy，进一步明确禁止使用其模型降低广泛使用的加密技术的安全性。',
+      'url': 'https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-12-28',
+      'title': '报道称黑客借 AI 入侵多家支付机构银企直联账户',
+      'brief': '据财新报道，多位支付行业人士称，50 多家第三方支付机构的银企直联端口及相关结算账户遭黑客借助 AI 工具入侵，个别企业账户被盗划数百万元。银企直联可让企业财务系统直接向银行发起付款。',
+      'url': 'https://finance.caixin.com/2026-12-26/102519369.html',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-12-28',
+      'title': '马斯克晒出 Grok 4.8 候选模型内部 AA 跑分',
+      'brief': 'Epic Games 创始人 Tim Sweeney 在 X 转发一张据称“泄露”的 Gemini 4 Neon 2 跑分表，并表示看好下一代 Grok 随后跟进。Elon Musk 先在回复中称，Grok 4.8 在多项基准测试中领先 Neon，但如果 Neon 2 的数据准确，可能需要 3.6T 模型才能追平；不过，该表格底注已明确标注 Neon 2 成绩为预测值，发帖者也承认图表是用 ChatGPT 重制的。',
+      'url': 'https://testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
+    {
+      'date': '2026-12-28',
+      'title': 'Google AI Studio 预告通过自选 coding agent 免费部署应用',
+      'brief': 'Google AI Studio 团队成员 Logan Kilpatrick 表示，用户将能通过自选 coding agent 免费部署应用，相关功能目前处于早期访问测试阶段。他提到 Google Antigravity、Codex、Claude Code、OpenCode 等工具。用户届时可以获取应用的在线链接，并分享给同事或朋友。',
+      'url': 'https://x.com/OfficialLoganK/status/2137237622418530322',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
+    {
+      'date': '2026-12-28',
+      'title': 'Anthropic 成员称 Claude Desktop 设备检查测试已关闭',
+      'brief': '近日有用户发帖称，Claude Desktop 内置了名为 Umber Finch 的设备检查模块，在 Windows 版离线测试中执行了 153 次系统查询，生成的报告包含 136 个字段，涵盖设备标识、网络配置、安全状态与键鼠操作次数等。',
+      'url': 'https://x.com/addyosmani/status/2137276318526148657',
+      'source': '橘鸦AI早报',
+      'type': '其他'
+    },
+    {
+      'date': '2026-12-28',
+      'title': 'Artificial Analysis 员工回应上榜收费指控',
+      'brief': '近日，有用户发帖批评付费参与的基准测试，并称只看 OpenRouter 的榜单；随后用户 Jake Stevens 引用该帖发帖称，在 AI 评测平台 Artificial Analysis 上榜每月需支付 2.5 万美元，最低承诺金额为 7.5 万美元，平台还会帮助客户针对基准测试优化表现。',
+      'url': 'https://x.com/akshayd__/status/2137053579831808288',
+      'source': '橘鸦AI早报',
+      'type': '其他'
+    },
     {
       'date': '2026-12-27',
       'title': 'Google Antigravity 支持直接部署全栈 Web 应用',
@@ -74,102 +145,6 @@ window.NEWS = {
       'title': 'OpenAI 团队成员称可能连续数日每天重置额度',
       'brief': 'OpenAI 核心产品负责人 Tibo 宣布假期两轮额度重置后，有用户在 X 平台表示，与其在 24 小时内重置两次，不如提供一次可留存使用的重置机会。Tibo 对此回应称，不如接下来连续几天每天都重置一次；在另一名网友留言称知道他在开玩笑后，Tibo 回复“看着吧”。',
       'url': 'https://x.com/thsottiaux/status/2136713824992731588',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-26',
-      'title': 'OpenAI 宣布圣诞假期两轮额度重置，第二次将于 27 日早 8 点前落地',
-      'brief': 'OpenAI 宣布在圣诞假期分两轮重置使用额度。据 OpenAI 核心产品与平台负责人 Thibault Sottiaux（Tibo）在 X 平台披露，首轮重置已于太平洋标准时间 12 月 25 日下午 1 点（北京时间 12 月 26 日凌晨 5 点）前落地并基本生效，第二次额度重置最迟将于太平洋标准时间 12 月 26 日下午 4 点（北京时间 12 月 27 日早上 8 点）前生效。',
-      'url': 'https://x.com/thsottiaux/status/2136547424890200433',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-26',
-      'title': 'DeepSeek 为 Search API 新增图片搜索，支持以文搜图和以图搜图',
-      'brief': 'DeepSeek 为 Search API 新增图片搜索，支持用文字查找图片，或使用图片搜索相似图片。以图搜图时，用户可附加文字描述，也可指定图片中的区域进行搜索；两种方式的结果均包含图片和文字。',
-      'url': 'https://api-docs.deepseek.com/guides/search/',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-26',
-      'title': 'Google Antigravity 应用支持 30 种界面语言，包含简体和繁体中文',
-      'brief': 'Google Antigravity 应用现支持 30 种界面语言，包括简体中文、繁体中文、日语、韩语等。桌面版启动时自动匹配系统语言，用户可在设置中随时切换，无需重启。',
-      'url': 'https://x.com/antigravity/status/2136339492994711864',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-26',
-      'title': '蚂蚁集团开源原生多模态模型 Ling-3.3-flash，混合线性架构且吞吐大涨',
-      'brief': '蚂蚁集团发布并开源原生多模态模型 Ling-3.3-flash，采用 MIT 许可，权重已上线 Hugging Face 与 ModelScope，官方 API 将于近期推出。该模型支持文本、图像和视频输入并输出文本，上下文窗口达 1M token；公告总参数为 560B、激活参数 25B，模型卡架构表列为 564B 总参数。',
-      'url': 'https://huggingface.co/inclusionAI/Ling-3.3-flash',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-26',
-      'title': '阿里巴巴发布音乐生成模型 HappyShrimp 2.0，最长生成 10 分钟音乐',
-      'brief': '阿里巴巴发布音乐生成模型 HappyShrimp 2.0，中文名快乐虾米。新版本支持人声模仿、参考音频创作和局部编辑，单次可生成最长 10 分钟的音乐。用户最多可上传 3 段参考音频，指定其中的旋律、人声、曲风等元素，也可用自然语言修改指定片段的歌词或旋律。',
-      'url': 'https://mp.weixin.qq.com/s/tyDDVzk_0ERs4qQIkepGHQ',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-26',
-      'title': 'Cognition 重置 Pro 和 Max 账户下 Devin 使用量',
-      'brief': 'Cognition 重置了 Devin 的使用量，以庆祝圣诞节。此次重置覆盖 Pro 和 Max 账户下的所有 Devin。',
-      'url': 'https://x.com/walden_yan/status/2136508017126568265',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-26',
-      'title': '蚂蚁集团发布并开源终端 coding agent Ling-Harness',
-      'brief': '蚂蚁集团发布并开源终端 coding agent Ling-Harness，面向需要运行数小时的编程任务。',
-      'url': 'https://github.com/inclusionAI/Ling-Harness/releases/tag/v1.0.0',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-26',
-      'title': '亚马逊向 Instinct 开放购物接入，与 Meta 和 OpenAI 谈判缓慢',
-      'brief': '亚马逊近期打破对第三方 AI 购物 agent 的长期封堵，与个人 AI 助手 Instinct 在美国上线购物合作；据《金融时报》报道，亚马逊目前也正与 Meta 和 OpenAI 商谈接入，但谈判进展缓慢。',
-      'url': 'https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-12-26',
-      'title': '报道称开源 AI 支持者商讨在华盛顿组建联盟',
-      'brief': '据 Semafor 报道，支持开源 AI 的研究人员、非营利组织和科技企业正讨论在华盛顿组建联盟，希望向新一届美国国会介绍开源 AI，反对部分立法并提出替代方案，同时制衡 Anthropic、OpenAI 等前沿 AI 公司的影响力。知情人士称，Hugging Face 首席执行官 Clément Delangue、Mozilla 等参与推动。',
-      'url': 'https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-26',
-      'title': '报道称 Anthropic、OpenAI 等与美政府共拟 AI 危险事件报告框架',
-      'brief': '据 The Information 报道，Anthropic、OpenAI 等 AI 开发商正通过非营利行业组织 Frontier Model Forum，与特朗普政府共同制定危险事件报告框架，预计明年初推出。',
-      'url': 'https://x.com/theinformation/status/2136537517784490347',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-26',
-      'title': 'Musk 披露 SpaceX 3.6T 模型训练细节：22 万块 GB300',
-      'brief': '继公布 3.6T 参数循环模型启动训练后，Elon Musk 进一步披露了 SpaceX 此次训练的工程细节。他表示，该模型采用 k=2 循环设置，在 22 万块 GB300 芯片上以最低 BF16 精度覆盖约 130T token，总计算量约 2.5×10²⁶ FLOP，依托自研 C/C++ 软件栈约 20 天即可完成；若沿用无法扩展至约 4.5 万块 GPU 以上的旧版 JAX 软件栈，同样训练将耗时超过 6 个月。',
-      'url': 'https://x.com/elonmusk/status/2136508265571721228',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-26',
-      'title': '报道称腾讯撤销优图实验室，混元进行了组织调整',
-      'brief': '据澎湃新闻报道，腾讯撤销优图实验室，相关业务和团队将并入云与智慧产业事业群（CSIG）的云三等部门。腾讯回应称，大模型技术快速发展对 AI 研发效率和业务经营提出新要求， 此次调整旨在加强研究和产品协同 。优图实验室主要研究计算机视觉技术。',
-      'url': 'https://www.thepaper.cn/newsDetail_forward_34778175',
       'source': '橘鸦AI早报',
       'type': '前瞻与传闻'
     }

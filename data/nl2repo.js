@@ -1,4 +1,4 @@
-// 数据源:NL2Repo-Bench(长程仓库生成·编码 Agent,更新于 2026-12-27)
+// 数据源:NL2Repo-Bench(长程仓库生成·编码 Agent,更新于 2026-12-28)
 // 来源:https://llm-stats.com/benchmarks/nl2repo(官方:https://github.com/multimodal-art-projection/NL2RepoBench)
 // 主渠道:官方论文评测表 https://arxiv.org/html/2512.12730v2(Table 2) · https://www.datalearner.com/benchmarks/nl2repo-bench(厂商官方发布)
 // 补充:llm-stats 聚合表 · https://www.benchlm.ai/benchmarks/nl2repo(benchlm 镜像)
@@ -11,11 +11,11 @@ window.NL2REPO = {
   'url': 'https://llm-stats.com/benchmarks/nl2repo',
   'officialUrl': 'https://github.com/multimodal-art-projection/NL2RepoBench',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
-  'updated': '2026-12-27',
-  'refreshedAt': '2026-12-28 06:33',
+  'updated': '2026-12-28',
+  'refreshedAt': '2026-12-28 15:09',
   'stats': {
     'tasks': 103,
-    'entries': 69
+    'entries': 70
   },
   'desc': 'NL2Repo-Bench:自然语言到完整代码仓库的长程生成基准(字节 Seed / M-A-P 等),给定单一 NL 需求文档与空工作区,智能体需自主设计架构、管理依赖、实现多模块并产出可安装的 Python 库,以测试通过率衡量;得越高越好。',
   'models': [
@@ -185,6 +185,17 @@ window.NL2REPO = {
       'rank': 17
     },
     {
+      'rank': 18,
+      'model': 'Ling 3.3 Flash',
+      'org': 'InclusionAI',
+      'score': 56.2,
+      'size': '560B',
+      'context': '—',
+      'cost': '—',
+      'license': null,
+      'src': 'llm-stats'
+    },
+    {
       'model': 'Qwen3.8-Max',
       'org': '阿里巴巴',
       'score': 55.9,
@@ -193,10 +204,10 @@ window.NL2REPO = {
       'size': '2.4T',
       'context': '1.0M',
       'cost': '$ 1.65 / $ 4.95',
-      'rank': 18
+      'rank': 19
     },
     {
-      'rank': 19,
+      'rank': 20,
       'model': 'Nemotron Labs Cascade-3 (30B A3B)',
       'org': 'NVIDIA',
       'score': 55.6,
@@ -215,10 +226,10 @@ window.NL2REPO = {
       'size': '304B',
       'context': '1.0M',
       'cost': '$ 0.06 / $ 0.18',
-      'rank': 20
+      'rank': 21
     },
     {
-      'rank': 21,
+      'rank': 22,
       'model': 'Solar Mini 4.5',
       'org': 'Upstage',
       'score': 51.9,
@@ -237,7 +248,7 @@ window.NL2REPO = {
       'size': '35B',
       'context': '983K',
       'cost': '$ 0.06 / $ 0.36',
-      'rank': 22
+      'rank': 23
     },
     {
       'model': 'GPT-5.5',
@@ -245,14 +256,14 @@ window.NL2REPO = {
       'score': 50.7,
       'license': '不开源',
       'src': 'datalearner',
-      'rank': 23
+      'rank': 24
     },
     {
       'model': 'dots3-note Preview',
       'org': 'Dots Studio',
       'score': 49.8,
       'src': 'benchlm',
-      'rank': 24
+      'rank': 25
     },
     {
       'model': 'GLM-5.2',
@@ -263,7 +274,7 @@ window.NL2REPO = {
       'size': '753B',
       'context': '1.0M',
       'cost': '$ 0.75 / $ 2.40',
-      'rank': 25
+      'rank': 26
     },
     {
       'model': 'Qwen3.8-Omni-Flash',
@@ -271,14 +282,14 @@ window.NL2REPO = {
       'score': 48.9,
       'license': '不开源',
       'src': 'datalearner',
-      'rank': 26
+      'rank': 27
     },
     {
       'model': 'Ornith-1.0-397B',
       'org': 'DeepReinforce AI',
       'score': 48.2,
       'src': 'benchlm',
-      'rank': 27
+      'rank': 28
     },
     {
       'model': 'Qwen3.8-Flash-Next',
@@ -289,10 +300,10 @@ window.NL2REPO = {
       'size': '125B',
       'context': '—',
       'cost': '—',
-      'rank': 28
+      'rank': 29
     },
     {
-      'rank': 29,
+      'rank': 30,
       'model': 'Qwen3.8 Flash',
       'org': 'Alibaba Cloud / Qwen Team',
       'score': 48.1,
@@ -308,7 +319,7 @@ window.NL2REPO = {
       'score': 47.6,
       'license': '不开源',
       'src': 'datalearner',
-      'rank': 30
+      'rank': 31
     },
     {
       'model': 'Qwen3.7 Max',
@@ -319,7 +330,7 @@ window.NL2REPO = {
       'size': '—',
       'context': '1.0M',
       'cost': '$ 1.25 / $ 3.75',
-      'rank': 31
+      'rank': 32
     },
     {
       'model': 'Seed 2.1 Pro',
@@ -330,14 +341,14 @@ window.NL2REPO = {
       'size': '—',
       'context': '—',
       'cost': '—',
-      'rank': 32
+      'rank': 33
     },
     {
       'model': 'Ornith-1.5-35B-A3B',
       'org': 'Ornith AI',
       'score': 46.2,
       'src': 'benchlm',
-      'rank': 33
+      'rank': 34
     },
     {
       'model': 'Hy3',
@@ -348,10 +359,10 @@ window.NL2REPO = {
       'size': '295B',
       'context': '262K',
       'cost': '$ 0.14 / $ 0.58',
-      'rank': 34
+      'rank': 35
     },
     {
-      'rank': 35,
+      'rank': 36,
       'model': 'Seed 2.1 Turbo',
       'org': 'ByteDance',
       'score': 43.7,
@@ -366,14 +377,14 @@ window.NL2REPO = {
       'org': 'Anthropic',
       'score': 43.2,
       'src': 'benchlm',
-      'rank': 36
+      'rank': 37
     },
     {
       'model': 'Qwen 3.6 Max (preview)',
       'org': 'Alibaba',
       'score': 42.9,
       'src': 'benchlm',
-      'rank': 37
+      'rank': 38
     },
     {
       'model': 'Kimi K2.6',
@@ -381,7 +392,7 @@ window.NL2REPO = {
       'score': 42.8,
       'license': '免费商用授权',
       'src': 'datalearner',
-      'rank': 38
+      'rank': 39
     },
     {
       'model': 'GLM 5.1',
@@ -392,7 +403,7 @@ window.NL2REPO = {
       'size': '754B',
       'context': '203K',
       'cost': '$ 1.05 / $ 3.50',
-      'rank': 39
+      'rank': 40
     },
     {
       'model': 'Qwen3.8-27B',
@@ -403,7 +414,7 @@ window.NL2REPO = {
       'size': '28B',
       'context': '262K',
       'cost': '$ 0.40 / $ 3.00',
-      'rank': 40
+      'rank': 41
     },
     {
       'model': 'MiniMax M3',
@@ -414,7 +425,7 @@ window.NL2REPO = {
       'size': '428B',
       'context': '1.0M',
       'cost': '$ 0.28 / $ 1.10',
-      'rank': 41
+      'rank': 42
     },
     {
       'model': 'Inkling 2 Mini',
@@ -422,7 +433,7 @@ window.NL2REPO = {
       'score': 41.8,
       'license': '免费商用授权',
       'src': 'datalearner',
-      'rank': 42
+      'rank': 43
     },
     {
       'model': 'Qwen3.7-Plus',
@@ -433,7 +444,7 @@ window.NL2REPO = {
       'size': '—',
       'context': '—',
       'cost': '—',
-      'rank': 43
+      'rank': 44
     },
     {
       'model': 'LongCat-2.0',
@@ -441,21 +452,21 @@ window.NL2REPO = {
       'score': 40.9,
       'license': '免费商用授权',
       'src': 'datalearner',
-      'rank': 44
+      'rank': 45
     },
     {
       'model': 'Claude-Sonnet-4.5 (Claude Code)',
       'org': null,
       'score': 40.2,
       'src': 'paper',
-      'rank': 45
+      'rank': 46
     },
     {
       'model': 'Claude-Sonnet-4.5',
       'org': null,
       'score': 39.9,
       'src': 'paper',
-      'rank': 46
+      'rank': 47
     },
     {
       'model': 'MiniMax-M2.7',
@@ -466,14 +477,14 @@ window.NL2REPO = {
       'size': '—',
       'context': '205K',
       'cost': '$ 0.30 / $ 1.20',
-      'rank': 47
+      'rank': 48
     },
     {
       'model': 'Claude-Sonnet-4.5 (Cursor)',
       'org': null,
       'score': 39.2,
       'src': 'paper',
-      'rank': 48
+      'rank': 49
     },
     {
       'model': 'DeepSeek-V4 Pro Preview',
@@ -481,7 +492,7 @@ window.NL2REPO = {
       'score': 38.5,
       'license': '免费商用授权',
       'src': 'datalearner',
-      'rank': 49
+      'rank': 50
     },
     {
       'model': 'Qwen3.6-Plus',
@@ -492,14 +503,14 @@ window.NL2REPO = {
       'size': '—',
       'context': '1.0M',
       'cost': '$ 0.50 / $ 3.00',
-      'rank': 50
+      'rank': 51
     },
     {
       'model': 'Claude-Sonnet-4',
       'org': null,
       'score': 37,
       'src': 'paper',
-      'rank': 51
+      'rank': 52
     },
     {
       'model': 'Qwen3.6-27B',
@@ -510,49 +521,49 @@ window.NL2REPO = {
       'size': '28B',
       'context': '262K',
       'cost': '$ 0.32 / $ 3.20',
-      'rank': 52
+      'rank': 53
     },
     {
       'model': 'GLM-5',
       'org': 'Z.AI',
       'score': 35.9,
       'src': 'benchlm',
-      'rank': 53
+      'rank': 54
     },
     {
       'model': 'Ornith-1.0-35B',
       'org': 'DeepReinforce AI',
       'score': 34.6,
       'src': 'benchlm',
-      'rank': 54
+      'rank': 55
     },
     {
       'model': 'Gemini-3-pro (Cursor)',
       'org': null,
       'score': 34.2,
       'src': 'paper',
-      'rank': 55
+      'rank': 56
     },
     {
       'model': 'Ornith-1.5-9B',
       'org': 'Ornith AI',
       'score': 32.4,
       'src': 'benchlm',
-      'rank': 56
+      'rank': 57
     },
     {
       'model': 'Qwen3.5 397B',
       'org': 'Alibaba',
       'score': 32.2,
       'src': 'benchlm',
-      'rank': 57
+      'rank': 58
     },
     {
       'model': 'Kimi K2.5',
       'org': 'Moonshot AI',
       'score': 32,
       'src': 'benchlm',
-      'rank': 58
+      'rank': 59
     },
     {
       'model': 'Qwen3.6-35B-A3B',
@@ -563,7 +574,7 @@ window.NL2REPO = {
       'size': '35B',
       'context': '262K',
       'cost': '$ 0.10 / $ 0.95',
-      'rank': 59
+      'rank': 60
     },
     {
       'model': 'Doubao Seed 2.0 Pro',
@@ -571,7 +582,7 @@ window.NL2REPO = {
       'score': 27.9,
       'license': '不开源',
       'src': 'datalearner',
-      'rank': 60
+      'rank': 61
     },
     {
       'model': 'DeepSeek-V3.2',
@@ -579,14 +590,14 @@ window.NL2REPO = {
       'score': 27.6,
       'src': 'paper',
       'license': '免费商用授权',
-      'rank': 61
+      'rank': 62
     },
     {
       'model': 'Ornith-1.0-9B',
       'org': 'DeepReinforce AI',
       'score': 27.2,
       'src': 'benchlm',
-      'rank': 62
+      'rank': 63
     },
     {
       'model': 'MiniMax M2.5',
@@ -594,14 +605,14 @@ window.NL2REPO = {
       'score': 26.6,
       'license': '免费商用授权',
       'src': 'datalearner',
-      'rank': 63
+      'rank': 64
     },
     {
       'model': 'Kimi-k2',
       'org': null,
       'score': 22.7,
       'src': 'paper',
-      'rank': 64
+      'rank': 65
     },
     {
       'model': 'DeepSeek-V3.1',
@@ -609,7 +620,7 @@ window.NL2REPO = {
       'score': 22.2,
       'src': 'paper',
       'license': '免费商用授权',
-      'rank': 65
+      'rank': 66
     },
     {
       'model': 'GPT-5',
@@ -617,28 +628,28 @@ window.NL2REPO = {
       'score': 21.7,
       'src': 'paper',
       'license': '不开源',
-      'rank': 66
+      'rank': 67
     },
     {
       'model': 'Qwen3-Instruct',
       'org': null,
       'score': 17.9,
       'src': 'paper',
-      'rank': 67
+      'rank': 68
     },
     {
       'model': 'GLM-4.6',
       'org': null,
       'score': 17.5,
       'src': 'paper',
-      'rank': 68
+      'rank': 69
     },
     {
       'model': 'Qwen3-thinking',
       'org': null,
       'score': 13.8,
       'src': 'paper',
-      'rank': 69
+      'rank': 70
     }
   ]
 };

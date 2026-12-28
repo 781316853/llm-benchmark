@@ -1,4 +1,4 @@
-// 数据源:套餐与月价 codingplan.fyi(开源 MIT);额度补充 realapipricing.com(开源 MIT,https://github.com/Fei2411/real-api-pricing),更新于 2026-12-27
+// 数据源:套餐与月价 codingplan.fyi(开源 MIT);额度补充 realapipricing.com(开源 MIT,https://github.com/Fei2411/real-api-pricing),更新于 2026-12-28
 // 来源:https://www.codingplan.fyi/plans.json(内嵌 planModels)、config.json、models.json、platforms.json;补充:https://realapipricing.com/data/points.json
 // 字段说明:groups[]=精选模型分组比价行(旧视图);plans[]=全部在售/受限套餐目录
 //   (slug/name/platform/status/billing/origin/fee/currency/feeCny/models[]);
@@ -12,9 +12,9 @@ window.CODINGPLAN = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'supplementUrl': 'https://realapipricing.com/data/points.json',
-  'updated': '2026-12-27',
+  'updated': '2026-12-28',
   'siteUpdated': '2026.12.23',
-  'refreshedAt': '2026-12-28 06:33',
+  'refreshedAt': '2026-12-28 15:09',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
@@ -30,14 +30,14 @@ window.CODINGPLAN = {
     'plans': 172,
     'fromCodingplan': 106,
     'fromRealapi': 66,
-    'plansRows': 2344,
+    'plansRows': 2347,
     'realapi': {
-      'points': 442,
+      'points': 450,
       'plans': 83,
-      'rows': 348,
+      'rows': 351,
       'fixed': 105,
       'duplicates': 34,
-      'skipped': 29
+      'skipped': 34
     }
   },
   'presetTitle': '精选模型价格与用量',
@@ -67,7 +67,7 @@ window.CODINGPLAN = {
       'url': 'https://realapipricing.com/',
       'repo': 'https://github.com/Fei2411/real-api-pricing',
       'license': 'MIT',
-      'generatedAt': '2026-12-25'
+      'generatedAt': '2026-12-28'
     }
   ],
   'groups': [
@@ -42513,6 +42513,26 @@ window.CODINGPLAN = {
           'd': '2026-11-09'
         },
         {
+          'm': 'GPT-6.3 Astra',
+          't': '',
+          'u': 0.2571,
+          'q': [
+            60.9,
+            114,
+            529,
+            781.8
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'ChatGPT',
+          'p': [
+            54.4,
+            2.72,
+            272
+          ],
+          'd': '2026-12-27'
+        },
+        {
           'm': 'GPT 5.6 Terra',
           't': '',
           'u': 0.1277,
@@ -42605,6 +42625,26 @@ window.CODINGPLAN = {
             8.16
           ],
           'd': '2026-09-08~2026-10-30'
+        },
+        {
+          'm': 'GPT-6.3 Astra',
+          't': '',
+          'u': 0.1285,
+          'q': [
+            609.6,
+            1141,
+            5292.2,
+            7821.8
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'ChatGPT',
+          'p': [
+            54.4,
+            2.72,
+            272
+          ],
+          'd': '2026-12-27'
         },
         {
           'm': 'GPT 5.6 Terra',
@@ -42733,6 +42773,26 @@ window.CODINGPLAN = {
           'p': null,
           'x': 1,
           'd': '2026-09-07~2026-09-21'
+        },
+        {
+          'm': 'GPT-6.3 Astra',
+          't': '',
+          'u': 0.1285,
+          'q': [
+            1219.4,
+            2282.1,
+            10585.2,
+            15644.8
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'ChatGPT',
+          'p': [
+            54.4,
+            2.72,
+            272
+          ],
+          'd': '2026-12-27'
         },
         {
           'm': 'GPT 5.6 Terra',
