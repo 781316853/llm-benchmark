@@ -154,12 +154,12 @@ const DATA_VER = {
   arenaofbias: "20261224a", tbench: "20261224a", tbench_v3: "20261224a",
   tbench_v2: "20261224a", hle_diamond: "20261224a", gpqa_diamond: "20261224a", modeldial: "20261224a", modeldial_subs: "20261224a",
   releases: "20261224a", octathlon: "20261224a",
-  seen: "20261224a", news: "20261224a"
+  seen: "20261224a", news: "20261224a", benchleader_supp: "20261228c"
 };
 // 与 js/app.js 的 PAGE_EAGER 同源:总览要 17 个(benchSummary 读 10 个榜 + 新闻/发布时钟/套餐价),
 // 其它子页只要自己那一张表 + 新上榜标记所需的 seen。authority/plans/changelog 各自另有按需加载。
 const PAGE_EAGER = {
-  overview: ["frontiercode", "frontiercodeV11", "llm2014", "arena_webdev", "arena_agent", "arenaofbias", "tbench",
+  overview: ["frontiercode", "frontiercodeV11", "llm2014", "arena_webdev", "arena_agent", "arenaofbias", "tbench", "benchleader_supp",
     "tbench_v3", "tbench_v2", "hle_diamond", "modeldial", "modeldial_subs", "releases", "octathlon", "seen", "news"],
   llm2014: ["llm2014", "seen"],
   modeldial: ["modeldial", "seen"],

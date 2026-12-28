@@ -1550,7 +1550,8 @@
     frontiercs: "FRONTIERCS",
     designarena: "DESIGNARENA",
     frontierrsi: "FRONTIERRSI",
-    cad_arena: "CADARENA"
+    cad_arena: "CADARENA",
+    benchleader_supp: "BENCHLEADER_SUPP"
   };
   var srcView = {};
   Object.keys(SRC_GLOBALS).forEach(function (k) {
@@ -1559,6 +1560,119 @@
       get: function () { return window[SRC_GLOBALS[k]]; }
     });
   });
+
+  // ===== BenchLeader 全站补充(T3,只补主渠道缺失模型,不覆盖已有分数) =====
+  // 数据由 scripts/sources/benchleader_supp.js 生成(window.BENCHLEADER_SUPP.boards[]);
+  // 渲染前按 canonical 把主渠道没有的模型补进对应 window.* 数据对象,已有模型一律不动。
+  function blCost(v) {
+    if (v == null) return null;
+    var s = String(v).replace(/[^0-9.]/g, "");
+    if (!s || !/\d/.test(s)) return null;
+    var n = Number(s);
+    return isFinite(n) ? n : null;
+  }
+  function blDate(r) {
+    var e = r.extras || {};
+    return e.Published || e["Model released"] || null;
+  }
+  function blNameWithEffort(r) {
+    return r.model + (r.effort ? " (" + r.effort + ")" : "");
+  }
+  var BL_TARGETS = {
+    deepswe: { global: "DEEPSWE", nameField: "name", scoreField: "pass1",
+      build: function (r) { return { name: r.model, effort: r.effort, pass1: r.score, ci: null, cost: null, outTok: null, steps: null }; } },
+    frontiercode: { global: "FRONTIERCODE", nameField: "model", scoreField: "score",
+      build: function (r) { return { model: r.model, effort: r.effort, harness: (r.extras && r.extras.Scaffold) || null, score: r.score, passRate: null, costUsd: null, tokens: null, steps: null, flaggedRate: null }; } },
+    frontiercode_v11: { global: "FRONTIERCODE_V11", nameField: "model", scoreField: "score",
+      build: function (r) { return { model: r.model, effort: r.effort, harness: (r.extras && r.extras.Scaffold) || null, score: r.score, passRate: null, costUsd: null, tokens: null, steps: null, flaggedRate: null }; } },
+    cursorbench: { global: "CURSORBENCH", nameField: "model", scoreField: "score",
+      build: function (r) { return { model: r.model, effort: r.effort, score: r.score, costUsd: null, tokens: null, steps: null, configs: r.configs || 1 }; } },
+    frontierswe: { global: "FRONTIERSWE", nameField: "model", scoreField: "score",
+      build: function (r) { return { model: r.model, harness: null, vendor: r.developer || "", score: r.score, best: null, worst: null, costUsd: null, durationS: null, costCaveat: null }; } },
+    frontiercs: { global: "FRONTIERCS", nameField: "model", scoreField: "fci",
+      build: function (r) { return { key: r.modelId || r.model, model: r.model, fci: r.score, fciLow: null, fciHigh: null, tasks: null, passRate: null, passCount: null, passTotal: null, harness: null, lab: r.developer || null }; } },
+    designarena: { global: "DESIGNARENA", nameField: "model", scoreField: "elo",
+      build: function (r) { return { modelId: r.modelId || "", model: blNameWithEffort(r), elo: r.score, winRate: null, battles: null, wins: null, losses: null, btStdErr: null, avgGenerationTimeMs: null }; } },
+    vals_codemigration: { global: "VALSCODEMIGRATION", nameField: "model", scoreField: "accuracy",
+      build: function (r) { return { id: r.modelId || r.model, model: r.model, accuracy: r.score, costPerTest: blCost(r.extras && r.extras["Cost per task"]), latencyS: null, harness: (r.extras && r.extras.Scaffold) || null, avgInputTokens: null, avgOutputTokens: null }; } },
+    vals_vibe_code: { global: "VALSVIBECODE", nameField: "model", scoreField: "accuracy",
+      build: function (r) { return { id: r.modelId || r.model, model: r.model, accuracy: r.score, costPerTest: blCost(r.extras && r.extras["Cost per task"]), latencyS: null, harness: (r.extras && r.extras.Scaffold) || null, avgInputTokens: null, avgOutputTokens: null }; } },
+    vals_index: { global: "VALSINDEX", nameField: "model", scoreField: "accuracy",
+      build: function (r) { return { id: r.modelId || r.model, model: r.model, accuracy: r.score, costPerTest: blCost(r.extras && r.extras["Cost per task"]), latencyS: null, harness: (r.extras && r.extras.Scaffold) || null, avgInputTokens: null, avgOutputTokens: null }; } },
+    vals_finance_agent: { global: "VALSFINANCEAGENT", nameField: "model", scoreField: "accuracy",
+      build: function (r) { return { id: r.modelId || r.model, model: r.model, accuracy: r.score, costPerTest: blCost(r.extras && r.extras["Cost per task"]), latencyS: null, harness: (r.extras && r.extras.Scaffold) || null, avgInputTokens: null, avgOutputTokens: null }; } },
+    vals_finance_index: { global: "VALSFINANCEINDEX", nameField: "model", scoreField: "accuracy",
+      build: function (r) { return { id: r.modelId || r.model, model: r.model, accuracy: r.score, costPerTest: blCost(r.extras && r.extras["Cost per task"]), latencyS: null, harness: (r.extras && r.extras.Scaffold) || null, avgInputTokens: null, avgOutputTokens: null }; } },
+    vals_emb: { global: "VALSEMB", nameField: "model", scoreField: "accuracy",
+      build: function (r) { return { id: r.modelId || r.model, model: r.model, accuracy: r.score, costPerTest: blCost(r.extras && r.extras["Cost per task"]), latencyS: null, harness: (r.extras && r.extras.Scaffold) || null, avgInputTokens: null, avgOutputTokens: null }; } },
+    vals_tax_agent: { global: "VALSTAXAGENT", nameField: "model", scoreField: "accuracy",
+      build: function (r) { return { id: r.modelId || r.model, model: r.model, accuracy: r.score, costPerTest: blCost(r.extras && r.extras["Cost per task"]), latencyS: null, harness: (r.extras && r.extras.Scaffold) || null, avgInputTokens: null, avgOutputTokens: null }; } },
+    posttrainbench: { global: "POSTTRAINBENCH", nameField: "model", scoreField: "score",
+      build: function (r) { return { key: r.modelId || r.model, model: r.model, score: r.score, perBase: null, baseline: false }; } },
+    programbench: { global: "PROGRAMBENCH", nameField: "model", scoreField: "score",
+      build: function (r) { return { model: r.model, effort: r.effort, agent: (r.extras && r.extras.Scaffold) || null, score: r.score }; } },
+    hle_diamond: { global: "HLE_DIAMOND", nameField: "model", scoreField: "score",
+      build: function (r) { return { model: r.model, org: r.developer || null, score: r.score, effort: r.effort, harness: null, context: null, license: null, overallScore: null, confidence: null, srcLabel: r.model, srcUrl: null, protocol: null, protocolNote: null }; } },
+    gpqa_diamond: { global: "GPQA_DIAMOND", nameField: "model", scoreField: "score",
+      build: function (r) { return { model: r.model, org: r.developer || null, score: r.score, license: null, protocol: null, overallScore: null, context: null }; } },
+    arc_agi_2: { global: "ARC_AGI_2", nameField: "model", scoreField: "score",
+      build: function (r) { return { model: r.model, org: r.developer || null, score: r.score, effort: r.effort, harness: null, context: null, license: null, confidence: null, srcLabel: r.model, srcUrl: null }; } },
+    frontiermath_v2: { global: "FRONTIERMATH_V2", nameField: "model", scoreField: "score",
+      build: function (r) { return { model: r.model, org: r.developer || null, score: r.score, effort: r.effort, harness: null, context: null, license: null, confidence: null, protocol: null, protocolNote: null }; } },
+    critpt: { global: "CRITPT", nameField: "model", scoreField: "score",
+      build: function (r) { return { model: r.model, org: r.developer || null, score: r.score, effort: r.effort, harness: null, context: null, license: null, confidence: null, protocol: null, protocolNote: null }; } },
+    arcagi3: { global: "ARCAGI3", nameField: "model", scoreField: "score",
+      build: function (r) { return { model: r.model, org: r.developer || null, score: r.score, license: null, effort: r.effort, date: blDate(r) }; } },
+    lastexam: { global: "LASTEXAM", nameField: "model", scoreField: "score",
+      build: function (r) { return { model: r.model, org: r.developer || null, score: r.score, pass: null, harness: (r.extras && r.extras.Scaffold) || null, effort: r.effort, tasks: null, costUsd: null, date: blDate(r), version: "v1.1" }; } },
+    automationbench: { global: "AUTOMATIONBENCH", nameField: "model", scoreField: "score",
+      build: function (r) { return { model: r.model, org: r.developer || null, score: r.score, license: null, effort: r.effort, date: blDate(r) }; } },
+    tbench: { global: "TBENCH", nameField: "model", scoreField: "score",
+      build: function (r) { return { model: r.model, agent: (r.extras && r.extras.Scaffold) || null, effort: r.effort, score: r.score, ci: null, date: blDate(r), tokens: null, cost: null, ver: (window.TBENCH && window.TBENCH.version) || "4.1" }; } },
+    tbscience: { global: "TBSCIENCE", nameField: "model", scoreField: "score",
+      build: function (r) { return { model: r.model, agent: (r.extras && r.extras.Scaffold) || null, score: r.score }; } },
+    arena_webdev: { global: "ARENA_WEBDEV", nameField: "name", scoreField: "score",
+      build: function (r) { return { name: blNameWithEffort(r), org: r.developer || "", score: r.score, ci: null, votes: null }; } },
+    arena_agent: { global: "ARENA_AGENT", nameField: "name", scoreField: "score",
+      build: function (r) { return { name: blNameWithEffort(r), org: r.developer || "", license: null, score: r.score, ci: null, observations: null, sessions: null, srcRank: null, category: "overall", date: blDate(r) }; } }
+  };
+  var BL_SUPP_APPLIED = false;
+  function applyBenchLeaderSupp() {
+    if (BL_SUPP_APPLIED) return;
+    BL_SUPP_APPLIED = true;
+    var supp = window.BENCHLEADER_SUPP;
+    if (!supp || !supp.boards) return;
+    supp.boards.forEach(function (board) {
+      var spec = BL_TARGETS[board.target];
+      if (!spec) return;
+      var obj = window[spec.global];
+      if (!obj) return;
+      if (!obj.models) obj.models = [];
+      var seen = {};
+      obj.models.forEach(function (m) {
+        var nm = m && m[spec.nameField];
+        if (nm) seen[canon(nm).id] = 1;
+      });
+      var added = 0;
+      (board.rows || []).forEach(function (r) {
+        var c = canon(r.model);
+        if (seen[c.id]) return;
+        var rec = spec.build(r, c);
+        rec.src = "benchleader";
+        rec.rank = obj.models.length + 1;
+        obj.models.push(rec);
+        seen[c.id] = 1;
+        added += 1;
+      });
+      if (added) {
+        obj.models.sort(function (a, b) {
+          return (Number(b[spec.scoreField]) || 0) - (Number(a[spec.scoreField]) || 0);
+        });
+        obj.models.forEach(function (m, i) { m.rank = i + 1; });
+        obj.benchleaderSupp = (obj.benchleaderSupp || 0) + added;
+      }
+    });
+  }
 
   // 暴露
   window.D = {
@@ -1617,6 +1731,7 @@
     designArena: designArena,
     frontierRSI: frontierRSI,
     cadArena: cadArena,
+    applyBenchLeaderSupp: applyBenchLeaderSupp,
     // codingplan.fyi 推荐分组快照(「套餐对比」页;文件缺失/加载失败时返回 null)
     codingplan: function () { return window.CODINGPLAN || null; },
     // ModelDial 订阅额度目录(平台 + 实测额度;按需注入,缺失时返回 null)

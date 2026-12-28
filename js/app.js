@@ -130,6 +130,7 @@
     aa: ["AA 复测", "Artificial Analysis 复测口径(T3,第三方自家 harness,分数口径偏严,仅供参考)"],
     mirror: ["第三方", "第三方镜像(T3)"],
     vals: ["vals 镜像", "vals.ai 官方镜像榜(T3)"],
+    benchleader: ["BenchLeader", "BenchLeader 第三方聚合/镜像(T3)·仅补主渠道缺失模型,不覆盖已有分数"],
     aggregate: ["第三方", "第三方评测机构(T3)"]
   };
   var srcBadge = function (src) {
@@ -148,7 +149,7 @@
   function maxRefreshedAt() {
     return [D.src.deepswe, D.src.llm, D.src.tbench, D.src.tbscience, D.src.osworld,
       D.src.lastexam, D.src.arcagi3, D.src.benchcad, D.src.benchcad21, D.src.hleDiamond, D.src.gpqa, D.src.nl2repo, D.src.programbench,
-      D.src.cursorbench, D.src.frontiercode, D.src.frontiercode_aa, D.src.frontierswe, D.src.arena_agent, D.src.arenaofbias, D.src.octathlon, D.src.aa_coding_agents]
+      D.src.cursorbench, D.src.frontiercode, D.src.frontiercode_aa, D.src.frontierswe, D.src.arena_agent, D.src.arenaofbias, D.src.octathlon, D.src.aa_coding_agents, D.src.benchleader_supp]
       .map(function (s) { return s && s.refreshedAt; })
       .filter(Boolean).sort().pop();
   }
@@ -2540,8 +2541,10 @@
       '「标准分」为 main 子集下各推理档位最优,Pass Rate 为原始正确率,harness 为各厂商自家 CLI。本榜仅展示,不计入综合分与命中数(harness 口径不可比)。';
   }
   function buildFcRows(ms) {
+    var mixed = mixedSrc(ms);
     return ms.map(function (m, i) {
-      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) + '</td>' +
+      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) +
+        (mixed ? srcBadge(m.src) : "") + '</td>' +
         '<td>' + esc(m.harness || "—") + '</td>' +
         (m.effort ? '<td>' + esc(m.effort) + '</td>' : '<td>—</td>') +
         '<td class="num">' + bvSpan("frontiercode", m.score + '%') + '</td>' +
@@ -2802,9 +2805,11 @@
     // FrontierMath / CritPt 上取值完全相同),不是本榜榜内标准分,且大量为 0,列出来只会误导。
     var ag2 = S.arcAgi2 || {};
     var ag2Ms = D.arcAgi2();
+    var ag2Mixed = mixedSrc(ag2Ms);
     var ag2Rows = ag2Ms.map(function (m, i) {
       return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.model) +
-          (m.effort ? ' <span class="cell-cost">' + esc(m.effort) + '</span>' : "") + '</td>' +
+          (m.effort ? ' <span class="cell-cost">' + esc(m.effort) + '</span>' : "") +
+          (ag2Mixed ? srcBadge(m.src) : "") + '</td>' +
         '<td>' + (m.org ? vname(m.canon.vendor, m.org) : "—") + '</td>' +
         '<td class="num">' + bvSpan("arcagi2", fmtHle(m.score)) + '</td>' +
         '<td class="num">' + esc(m.context || "—") + '</td></tr>';
@@ -2819,8 +2824,11 @@
     // 9.7) FrontierMath v2(Epoch AI 私有高难数学,Tiers 1-3;2026-11-27 新增)
     var fmv2 = S.frontierMath || {};
     var fmv2Ms = D.frontierMath();
+    var fmv2Mixed = mixedSrc(fmv2Ms);
     var fmv2Rows = fmv2Ms.map(function (m, i) {
-      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.model) + '</td>' +
+      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.model) +
+        (m.effort ? ' <span class="cell-cost">' + esc(m.effort) + '</span>' : "") +
+        (fmv2Mixed ? srcBadge(m.src) : "") + '</td>' +
         '<td>' + (m.org ? vname(m.canon.vendor, m.org) : "—") + '</td>' +
         '<td class="num">' + bvSpan("frontiermath", fmtHle(m.score)) + '</td>' +
         '<td class="num">' + esc(m.context || "—") + '</td></tr>';
@@ -2834,8 +2842,11 @@
     // 9.8) CritPt(研究级物理推理,Artificial Analysis 自测;2026-11-27 新增)
     var cp = S.critpt || {};
     var cpMs = D.critpt();
+    var cpMixed = mixedSrc(cpMs);
     var cpRows = cpMs.map(function (m, i) {
-      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.model) + '</td>' +
+      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.model) +
+        (m.effort ? ' <span class="cell-cost">' + esc(m.effort) + '</span>' : "") +
+        (cpMixed ? srcBadge(m.src) : "") + '</td>' +
         '<td>' + (m.org ? vname(m.canon.vendor, m.org) : "—") + '</td>' +
         '<td class="num">' + bvSpan("critpt", fmtHle(m.score)) + '</td>' +
         '<td class="num">' + esc(m.context || "—") + '</td></tr>';
@@ -2930,10 +2941,12 @@
     var ptMs = D.posttrainBench();
     var ptRankMs = ptMs.filter(function (m) { return !m.baseline; });
     var ptBaseMs = ptMs.filter(function (m) { return m.baseline; });
+    var ptMixed = mixedSrc(ptMs);
     var ptRows = ptRankMs.map(function (m, i) {
       var pb = (m.perBase || []).slice(0, 4);
       while (pb.length < 4) pb.push(null);
-      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) + '</td>' +
+      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) +
+        (ptMixed ? srcBadge(m.src) : "") + '</td>' +
         '<td class="num"><b>' + m.score.toFixed(2) + '</b></td>' +
         pb.map(function (v) { return '<td class="num">' + (v != null ? v.toFixed(1) : "—") + '</td>'; }).join("") +
         '</tr>';
@@ -2956,8 +2969,10 @@
     // 11f) FrontierCS 2(frontier-cs.org · CS 研究型任务 · 仅展示)
     var fcs = S.frontiercs || {};
     var fcsMs = D.frontierCS();
+    var fcsMixed = mixedSrc(fcsMs);
     var fcsRows = fcsMs.map(function (m, i) {
-      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) + '</td>' +
+      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) +
+        (fcsMixed ? srcBadge(m.src) : "") + '</td>' +
         '<td class="num"><b>' + (m.fci != null ? m.fci.toFixed(1) : "—") + '</b></td>' +
         '<td class="num">' + (m.fciLow != null && m.fciHigh != null ? m.fciLow.toFixed(1) + " – " + m.fciHigh.toFixed(1) : "—") + '</td>' +
         '<td class="num">' + (m.passRate != null ? m.passRate.toFixed(1) + "%" : "—") + '</td>' +
@@ -2971,8 +2986,10 @@
     // 11g) DesignArena(designarena.ai · 设计作品人工投票 · 仅展示)
     var da = S.designarena || {};
     var daMs = D.designArena();
+    var daMixed = mixedSrc(daMs);
     var daRows = daMs.map(function (m, i) {
-      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) + '</td>' +
+      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) +
+        (daMixed ? srcBadge(m.src) : "") + '</td>' +
         '<td class="num"><b>' + (m.elo != null ? m.elo : "—") + '</b></td>' +
         '<td class="num">' + (m.winRate != null ? m.winRate.toFixed(1) + "%" : "—") + '</td>' +
         '<td class="num">' + (m.battles != null ? m.battles.toLocaleString() : "—") + '</td></tr>';
@@ -2999,8 +3016,10 @@
     // 12) CursorBench(Cursor 官方 · 编码 Agent 实测)
     var cb = S.cursorbench || {};
     var cbMs = D.cursorbench();
+    var cbMixed = mixedSrc(cbMs);
     var cbRows = cbMs.map(function (m, i) {
-      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) + '</td>' +
+      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) +
+        (cbMixed ? srcBadge(m.src) : "") + '</td>' +
         '<td>' + (m.effort ? esc(m.effort) : "—") + '</td><td class="num">' + bvSpan("cursorbench", m.score + '%') + '</td>' +
         '<td class="num">' + fmtUsd(m.costUsd) + '</td>' +
         '<td class="num">' + (m.tokens != null ? fmtK(m.tokens) : "—") + '</td>' +
@@ -3042,8 +3061,10 @@
     // 14) FrontierSWE v2(Epoch AI 官方 · 超长周期软件工程)
     var fswe = S.frontierswe || {};
     var fsweMs = D.frontierSWE();
+    var fsweMixed = mixedSrc(fsweMs);
     var fsweRows = fsweMs.map(function (m, i) {
-      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.model) + '</td>' +
+      return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.model) +
+        (fsweMixed ? srcBadge(m.src) : "") + '</td>' +
         '<td>' + vname(m.canon.vendor) + '</td>' +
         '<td class="num">' + (m.score != null ? bvSpan("frontierswe", m.score.toFixed(1) + '%') : "—") + '</td>' +
         '<td class="num">' + (m.best != null ? m.best.toFixed(1) + '%' : "—") + '</td>' +
@@ -3184,8 +3205,11 @@
     authDeferTable("authValsVibeCodeTable", ["#", "模型", "准确率", "成本/测试", "耗时/测试", "Harness"], vvcRows, ["", "", "num bv bv-valsvibecode", "num", "num", ""]);
     // 11d) Vals 系 5 张榜:统一填充(分数 + 每测试成本 + 每测试耗时)
     valsBoards.forEach(function (b) {
-      var bRows = b.get().map(function (m, i) {
-        return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) + '</td>' +
+      var bMs = b.get();
+      var bMixed = mixedSrc(bMs);
+      var bRows = bMs.map(function (m, i) {
+        return '<tr><td class="rank">' + (i + 1) + '</td><td>' + vdot(m.canon.vendor) + esc(m.canon.id || m.model) +
+          (bMixed ? srcBadge(m.src) : "") + '</td>' +
           '<td class="num">' + (m.accuracy != null ? m.accuracy + '%' : "—") + '</td>' +
           '<td class="num">' + fmtUsd(m.costPerTest) + '</td>' +
           '<td class="num">' + (m.latencyS != null ? fmtDur(m.latencyS * 1000) : "—") + '</td></tr>';
@@ -4550,6 +4574,7 @@
     cursorbench: { src: "data/cursorbench.js?v=20261224a", global: "CURSORBENCH" },
     frontiercode: { src: "data/frontiercode.js?v=20261224a", global: "FRONTIERCODE" },
     frontiercode_aa: { src: "data/frontiercode_aa.js?v=20261228b", global: "FRONTIERCODE_AA" },
+    benchleader_supp: { src: "data/benchleader_supp.js?v=20261228c", global: "BENCHLEADER_SUPP" },
     frontiercodeV11: { src: "data/frontiercode_v11.js?v=20261224a", global: "FRONTIERCODE_V11" },
     frontierswe: { src: "data/frontierswe.js?v=20261224a", global: "FRONTIERSWE" },
     automationbench: { src: "data/automationbench.js?v=20261224a", global: "AUTOMATIONBENCH" },
@@ -4572,7 +4597,7 @@
   };
   // 各标签页渲染前必须就绪的数据
   var TAB_DATA = {
-    authority: ["tbscience", "osworld", "lastexam", "lastexamV10", "automationbench", "arcagi3", "benchcad", "benchcad21", "apex", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontiercodeV11", "frontiercode_aa", "frontierswe", "vals_codemigration", "vals_vibe_code", "vals_index", "vals_finance_agent", "vals_finance_index", "vals_emb", "vals_tax_agent", "posttrainbench", "frontiercs", "designarena", "frontierrsi", "aa_coding_agents", "arc_agi_2", "frontiermath_v2", "critpt", "bench_catalog", "cad_arena"],
+    authority: ["tbscience", "osworld", "lastexam", "lastexamV10", "automationbench", "arcagi3", "benchcad", "benchcad21", "apex", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontiercodeV11", "frontiercode_aa", "frontierswe", "vals_codemigration", "vals_vibe_code", "vals_index", "vals_finance_agent", "vals_finance_index", "vals_emb", "vals_tax_agent", "posttrainbench", "frontiercs", "designarena", "frontierrsi", "aa_coding_agents", "arc_agi_2", "frontiermath_v2", "critpt", "bench_catalog", "cad_arena", "benchleader_supp"],
     plans: ["codingplan", "modeldialSubs"]
   };
 
@@ -4593,7 +4618,7 @@
   var PAGE_EAGER = {
     // 总览:新闻 + 基准速览(benchSummary 读 10 个榜)+ 矩阵。矩阵要 pricing/hle/deepswe_v10 三列,
     // 但那三列只在矩阵里用,矩阵本身在首屏之下且是懒渲染,故一并留到第二批。
-    overview: ["frontiercode", "frontiercodeV11", "llm2014", "arena_webdev", "arena_agent", "arenaofbias", "tbench",
+    overview: ["frontiercode", "frontiercodeV11", "llm2014", "arena_webdev", "arena_agent", "arenaofbias", "tbench", "benchleader_supp",
       "tbench_v3", "tbench_v2", "hle_diamond", "modeldial", "releases", "octathlon", "seen", "news"],
     llm2014: ["llm2014", "seen"],
     modeldial: ["modeldial", "seen"],
@@ -5148,6 +5173,8 @@
     ensureData(eagerKeys, function () {
       state.llmMonth = D.llmMonths().slice(-1)[0] || state.llmMonth; // 默认最新月份
       fillLlmMonthSelect();
+      // BenchLeader 补充源:主渠道数据就绪后、渲染前把缺失模型补进对应榜单
+      if (D.applyBenchLeaderSupp) D.applyBenchLeaderSupp();
       // 刷新时间节点:取各源 refreshedAt 最新值;旧数据缺字段时不显示
       var refreshedAt = maxRefreshedAt();
       var ageH = refreshedAgeHours();

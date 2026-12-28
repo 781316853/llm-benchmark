@@ -685,6 +685,19 @@ module.exports = {
       boardUrl: "https://www.benchleader.com/zh/benchmarks",
       host: "www.benchleader.com", src: "aggregate"
     },
+    // ===== BenchLeader 全站补充源(T3,只补缺失模型,不覆盖主渠道)=====
+    // 抓取站内已收录基准在 BenchLeader 的对应榜单页(RSC 全量 rows),按「模型级最优档位」落盘到
+    // data/benchleader_supp.js;前端在渲染前按 canonical 只补主渠道没有的模型,已有模型分数一律不动。
+    // 覆盖:DeepSWE / FrontierCode 1.1+2.0 / CursorBench / FrontierSWE / FrontierCS / DesignArena /
+    //   Vals 系 7 榜 / Posttrain Bench / ProgramBench / HLE-Diamond(Scale) / GPQA Diamond /
+    //   ARC-AGI-2 / FrontierMath v2 / CritPt / ARC-AGI-3 / Agents' Last Exam / AutomationBench /
+    //   Terminal-Bench 4.1 / Terminal-Bench-Science / Arena WebDev / Arena Agent。
+    // 口径:BenchLeader 是第三方聚合/镜像(T3),补充条目逐行标 src=benchleader;与主渠道不同
+    //   harness/版本的条目只用于补缺,不参与主渠道排名口径的改写。
+    benchleader_supp: {
+      url: "https://www.benchleader.com/zh/benchmarks",
+      host: "www.benchleader.com", src: "aggregate"
+    },
     // ===== 3D 建模与 CAD(2026-12-07 新增)=====
     // 与 BenchCAD 同属「3D 建模与 CAD」分组,仅「权威基准测试」页展示,
     // 不计入综合分与命中数:0-1 的几何+可编辑性综合分,混进编码类主基准会污染综合分。
@@ -746,7 +759,7 @@ module.exports = {
       //   2026-12-07 新增 CAD Arena 同样排除:cad_arena 为 0-1 的几何+可编辑性综合分,
       //     量纲与百分制通过率不同,且属「3D/CAD 专项能力的另一类评测」,
       //     与编码类主基准混算会产生假告警(与 benchcad 排除理由同类)。
-      excludedSources: ["arena_webdev", "arenaofbias", "arena_agent", "tbench", "tbench_v3", "tbench_v21", "tbscience", "osworld", "lastexam", "arcagi3", "benchcad", "benchcad21", "apex", "hle", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontiercode_aa", "frontierswe", "modeldial", "automationbench", "octathlon", "aa_coding_agents", "vals_vibe_code", "vals_codemigration", "arc_agi_2", "frontiermath_v2", "critpt", "cad_arena"]
+      excludedSources: ["arena_webdev", "arenaofbias", "arena_agent", "tbench", "tbench_v3", "tbench_v21", "tbscience", "osworld", "lastexam", "arcagi3", "benchcad", "benchcad21", "apex", "hle", "nl2repo", "programbench", "cursorbench", "frontiercode", "frontiercode_aa", "frontierswe", "modeldial", "automationbench", "octathlon", "aa_coding_agents", "vals_vibe_code", "vals_codemigration", "arc_agi_2", "frontiermath_v2", "critpt", "cad_arena", "benchleader_supp"]
     },
     completeness: {
       // 每条记录必填字段
