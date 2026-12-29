@@ -8,7 +8,7 @@
 // 同目录 changelog-monthly.js 由本模块派生:按月份汇总各工具的新增功能(单工具跨版本去重、同月跨工具合并)
 window.CHANGELOG = {
   'updated': '2026-12-29',
-  'refreshedAt': '2026-12-29 20:54',
+  'refreshedAt': '2026-12-30 05:25',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -1721,7 +1721,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-29 20:54',
+      'lastOkAt': '2026-12-30 05:25',
       'entries': [
         {
           'version': '2.1.358',
@@ -4372,7 +4372,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-29 20:54',
+      'lastOkAt': '2026-12-30 05:25',
       'entries': [
         {
           'version': '2.7.0',
@@ -10035,7 +10035,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-29 20:54',
+      'lastOkAt': '2026-12-30 05:25',
       'entries': [
         {
           'version': '2.11.0',
@@ -11405,8 +11405,25 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-29 20:54',
+      'lastOkAt': '2026-12-30 05:25',
       'entries': [
+        {
+          'version': '0.4.1-alpha.1',
+          'title': 'v0.4.1-alpha.1',
+          'date': '2026-12-29',
+          'dateRaw': '2026-12-29T13:06:03Z',
+          'tags': [
+            '新增功能',
+            'New Features',
+            '体验优化',
+            '问题修复',
+            '其他变更',
+            'Improvements'
+          ],
+          'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1',
+          'body': '新增功能\n\n- 自动权限审查模式升级，提升判断准确性并降低对用户的打扰。 @Tuyixiang\n- 五种会话模式简化为智能体模式，可在高级设置中单独开关聊天模式与传统模式。 @tianyicui\n\n### 体验优化\n\n- 对话 Markdown 排版提升短回复可读性，收紧标题、链接与段落间距，改进嵌套列表缩进。 @xlubai\n- 改进对话失败提示，错误码显示本地化原因，原始错误收进可展开的详情。 @LegGasai\n- 子智能体支持按提供方选择模型、单独授权父模型并锁定默认项。 @yudshj\n- 自动电脑操作 Computer Use 支持在 Agent 预设维度开关，极简模式默认不提供。 @CreatixChu\n- 侧栏预览针对普通文本改用代码查看器打开并支持文件内查找、复制和行号定位，迁移见升级指南。 @yudshj\n\n### 问题修复\n\n- 修复空闲且已有保留队列时发送新消息错显为对话气泡、无法编辑或删除的问题。 @liukx0205\n- 修复低版本会话可能无法迁移继续对话的问题，迁移时保留原有权限预设、沙箱模式与审批策略。 @tianyicui\n- 修复窄标题栏隐藏会话预设标签的问题，保留预设图标并支持点击或悬停查看名称与描述。 @turtle2099, @LegGasai, @Tuyixiang, @mektpoy\n- 修复选中聊天文本时「引用文本」悬浮胶囊被一起选中的问题。 @yudshj\n- 修复 Computer Use 使用时 Windows 部分窗口静止时误报 WINDOW_CHANGED，导致无法按截图坐标点击的问题。 @CreatixChu\n- 修复桌面端向后台网页发送输入时抢占主窗口焦点的问题，后台输入不再影响主窗口编辑。 @07akioni\n- Windows 客户端添加的工作区或文件夹若在进程安装目录内会进行二次确认。 @LegGasai\n- 修复 Linux AppImage 在 `workspace-write` 沙箱中无法启动工具子进程的问题，只读挂载 AppImage 运行目录。 @turtle2099, @07akioni, @oraluben, @winewill\n- 修复 Linux Python SDK 运行时无法启用 Landlock 沙箱的问题。 @koalazf99\n\n### 其他变更\n\n- Cordis 包名称解析机制对 cordis 和 @deepseek-ai/cordis 支持重定向加载到相同模块实例。 @shigma\n- 同步 Cordis 上游多项调整：`ctx.use()` 代替 `ctx.plugin()`，生命周期迁移至 `id` / `isLive` / `isReady` / `isDisposed` API，`FiberError` 代替 `CordisError`，`ctx.serial()` / `ctx.bail()` 调整终止判断，`fiber.signal` 调整终止时机，请按升级指南迁移。 @shigma\n- 调整 deepseekAccount 模块，分拆通知与聊天记录导出接口，请按升级指南迁移。 @LegGasai\n- 调整 `ctx.agentPresets.recompose()` 改用 `ctx.agentPresets.select(agent, id)`，请按升级指南迁移。 @CreatixChu\n- Bash 与 PowerShell 共用 `@deepseek-ai/dsh-shell-local` 单次命令生命周期，并修正取消与超时判定，请按升级指南迁移。 @tianyicui\n- 更新 `writeText` 与 `writeBytes` API 要求显式创建模式 `FsWriteOptions`，SSH 协议升级至 4，请按升级指南迁移。 @tianyicui\n- 升级 pi-ai 适配器与 OAR 运行时至 1.12.0，配置迁移见升级指南。 @LegGasai\n- 工具调用界面扩展接口新增 `tool.call.annotation` 附属位。 @Tuyixiang\n- 插件管理（实验性）分组添加会话搜索插件。 @tianyicui\n\nNew Features\n\n- Upgraded Auto Review mode for more accurate decisions and fewer interruptions to users. by @Tuyixiang\n- Five session modes are simplified to Agent Mode; Chat Mode and Traditional Mode can be toggled independently in Advanced settings. by @tianyicui\n\n### Improvements\n\n- Tuned Markdown typography to improve short-reply readability with tighter heading, link, and paragraph spacing and clearer nested list indentation. by @xlubai\n- Improved failed-turn messages to show localized causes by error code, with raw errors moved into expandable details. by @LegGasai\n- Subagents can now select models by provider, allow the parent model separately, and lock the default selection. by @yudshj\n- Computer Use can now be enabled or disabled per agent preset; Minimal mode does not include it by default. by @CreatixChu\n- Sidebar preview now opens plain text in the code viewer with in-file find, copy, and line navigation; see the upgrade guide to migrate. by @yudshj\n\n### Bug Fixes\n\n- Fixed an issue where sending a new message while idle with a preserved queue showed it as a chat bubble that could not be edited or deleted. by @liukx0205\n- Fixed an issue where older Sessions could fail to migrate and continue; migration now preserves the original permission preset, sandbox mode, and approval policy. by @tianyicui\n- Fixed the session preset label disappearing on narrow title rows; the preset icon now stays visible with its name and description shown on tap or hover. by @turtle2099, @LegGasai, @Tuyixiang, @mektpoy\n- Fixed the “Quote text” floating pill being included when selecting chat text. by @yudshj\n- Fixed Computer Use on Windows false WINDOW_CHANGED reports for some static windows, which prevented clicking by screenshot coordinates. by @CreatixChu\n- Fixed background web page input stealing focus from the main window in Desktop, so background input no longer interrupts editing in the main window. by @07akioni\n- Windows now asks for confirmation before a workspace or folder is added inside the app installation directory. by @LegGasai\n- Fixed tool subprocesses failing to start under the workspace-write sandbox in Linux AppImages by mounting the AppImage runtime directory read-only. by @turtle2099, @07akioni, @oraluben, @winewill\n- Fixed the Linux Python SDK runtime being unable to enable the Landlock sandbox. by @koalazf99\n\n### Chores\n\n- Cordis package name resolution now supports redirecting cordis and @deepseek-ai/cordis to the same module instance. by @shigma\n- Synced several Cordis upstream changes: `ctx.use()` replaces `ctx.plugin()`, the lifecycle moves to the `id` / `isLive` / `isReady` / `isDisposed` APIs, `FiberError` replaces `CordisError`, `ctx.serial()` / `ctx.bail()` change termination rules, and `fiber.signal` changes abort timing; follow the upgrade guide to migrate. by @shigma\n- Adjusted the deepseekAccount module by splitting out the notification and chat history export interfaces; follow the upgrade guide to migrate. by @LegGasai\n- Use `ctx.agentPresets.select(agent, id)` instead of `ctx.agentPresets.recompose()`; follow the upgrade guide to migrate. by @CreatixChu\n- Bash and PowerShell now share the `@deepseek-ai/dsh-shell-local` one-shot command lifecycle, and cancellation and timeout handling is fixed; follow the upgrade guide to migrate. by @tianyicui\n- The `writeText` and `writeBytes` APIs now require an explicit creation mode via `FsWriteOptions`, and SSH moves to protocol 4; follow the upgrade guide to migrate. by @tianyicui\n- Upgraded the pi-ai adapter and OAR runtime to 1.12.0; see the upgrade guide for configuration migration. by @LegGasai\n- Added a `tool.call.annotation` accessory slot to the tool-call UI extension APIs. by @Tuyixiang\n- Added the Session search plugin to the Experimental section in Plugins. by @tianyicui\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/release/dsh-0.4.0...dsh-v0.4.1-alpha.1',
+          'h': 'a5771718'
+        },
         {
           'version': '0.4.0-rc.2',
           'title': 'v0.4.0-rc.2',
@@ -12285,7 +12302,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-29 20:54',
+      'lastOkAt': '2026-12-30 05:25',
       'entries': [
         {
           'version': '0.6.12',
@@ -12924,7 +12941,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-29 20:54',
+      'lastOkAt': '2026-12-30 05:25',
       'entries': [
         {
           'version': '3.4.37',
@@ -15493,7 +15510,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-29 20:54',
+      'lastOkAt': '2026-12-30 05:25',
       'entries': [
         {
           'version': '4.2.3',
@@ -15756,7 +15773,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-29 20:54',
+      'lastOkAt': '2026-12-30 05:25',
       'entries': [
         {
           'version': '5.14.2',

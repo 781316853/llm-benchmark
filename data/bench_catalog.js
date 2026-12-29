@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-29',
   'updated': '2026-12-29',
-  'refreshedAt': '2026-12-29 20:54',
+  'refreshedAt': '2026-12-30 05:25',
   'total': 371,
   'benchmarks': [
     {
@@ -21,8 +21,8 @@ window.BENCH_CATALOG = {
       'name': 'GPQA Diamond',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Saturated',
-      'configs': 248,
-      'lastResult': '2026-12-21',
+      'configs': 249,
+      'lastResult': '2026-12-29',
       'url': 'https://www.benchleader.com/benchmarks/gpqa_diamond',
       'aliases': [
         'gpqa'
@@ -101,8 +101,8 @@ window.BENCH_CATALOG = {
       'name': 'SimpleQA Verified',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Near-saturated',
-      'configs': 114,
-      'lastResult': '2026-12-21',
+      'configs': 115,
+      'lastResult': '2026-12-29',
       'url': 'https://www.benchleader.com/benchmarks/simpleqa_verified',
       'aliases': [
         'simpleqa'
@@ -290,7 +290,7 @@ window.BENCH_CATALOG = {
       'name': 'Epoch Capabilities Index',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Active',
-      'configs': 288,
+      'configs': 289,
       'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/epoch_eci'
     },
@@ -2549,8 +2549,8 @@ window.BENCH_CATALOG = {
       'name': 'Chess Puzzles',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Near-saturated',
-      'configs': 114,
-      'lastResult': '2026-12-21',
+      'configs': 115,
+      'lastResult': '2026-12-29',
       'url': 'https://www.benchleader.com/benchmarks/chess_puzzles',
       'aliases': [
         'chess'
@@ -3065,8 +3065,8 @@ window.BENCH_CATALOG = {
       'name': 'SpireClimb',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Active',
-      'configs': 20,
-      'lastResult': '2026-12-23',
+      'configs': 21,
+      'lastResult': '2026-12-28',
       'url': 'https://www.benchleader.com/benchmarks/spireclimb',
       'aliases': [
         'slay the spire',
@@ -3462,7 +3462,7 @@ window.BENCH_CATALOG = {
       'name': 'Design Arena Website',
       'publisher': 'Design Arena',
       'status': 'Active',
-      'configs': 195,
+      'configs': 196,
       'lastResult': '2026-12-29',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [

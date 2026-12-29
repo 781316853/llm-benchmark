@@ -1,6 +1,6 @@
-// 数据源:ModelDial 雷达(源站快照 2026-12-28;第三方独立实测的综合能力榜)
+// 数据源:ModelDial 雷达(源站快照 2026-12-29;第三方独立实测的综合能力榜)
 // 站点:https://modeldial.com/radar(口径说明 https://modeldial.com/method)
-// 接口:https://modeldial.com/data/overview.json(snapshot overall-4cd60ca2d96787d09a0b85a8,policy five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130)
+// 接口:https://modeldial.com/data/overview.json(snapshot overall-1f378b0aeeb4ef1282fc1f77,policy five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130)
 // 授权:CC BY 4.0 · 用途:仅学习与对比展示
 // 综合分口径(v3 五轴):后端与测试 25% + 前端与交互 20% + 自主交付 25% + 视觉审美 15% + 可维护性 15%(五分项均 0-100);
 //   v3 起 knowledge(知识与推理)退出加权,第三轴改由 mainlineClosure(自主交付)承担;
@@ -19,14 +19,14 @@ window.MODELDIAL = {
   'methodUrl': 'https://modeldial.com/method',
   'apiUrl': 'https://modeldial.com/data/overview.json',
   'license': 'CC BY 4.0',
-  'batchId': 'overall-4cd60ca2d96787d09a0b85a8',
+  'batchId': 'overall-1f378b0aeeb4ef1282fc1f77',
   'batchRevision': 105,
-  'batchPublishedAt': '2026-12-28T07:47:08.054Z',
-  'publicationKey': 'sha256:799151b2f1fc1c9f2f3b6fb02bfc8fe4d6abb8f201f83b5170c133dd085f642e',
-  'viewKey': 'e94f20b254c991ae602cc49940e4397c4131a59f77571457aa89fa99423dc4e3',
+  'batchPublishedAt': '2026-12-29T13:27:13.997Z',
+  'publicationKey': 'sha256:83b5442cc48270d07c28d27ced6f7778b71c01d147c90c950a891a40af5cb42a',
+  'viewKey': '37f25b7c5a8732c284da553f3e0d27484b30dd7e561bd93dda6cff15cb17b7fb',
   'scorePolicy': 'five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130',
-  'updated': '2026-12-28',
-  'refreshedAt': '2026-12-29 20:54',
+  'updated': '2026-12-29',
+  'refreshedAt': '2026-12-30 05:25',
   'weights': {
     'backend': 0.25,
     'frontend': 0.2,
@@ -415,7 +415,7 @@ window.MODELDIAL = {
       'releaseDate': '2026-10-28',
       'isNew': false,
       'elapsedMs': 13652439,
-      'costUsd': 14.244061,
+      'costUsd': 14.559188,
       'tokens': null,
       'costCoverage': 'estimated',
       'configs': 1
@@ -3030,7 +3030,7 @@ window.MODELDIAL = {
       'releaseDate': '2026-10-28',
       'isNew': false,
       'elapsedMs': 13652439,
-      'costUsd': 14.244061,
+      'costUsd': 14.559188,
       'tokens': null,
       'costCoverage': 'estimated'
     },

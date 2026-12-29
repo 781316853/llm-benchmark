@@ -6,11 +6,11 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-29',
-  'refreshedAt': '2026-12-29 20:54',
+  'refreshedAt': '2026-12-30 05:25',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3672,
-    'afterMerge': 3638,
+    'afterToolDedupe': 3674,
+    'afterMerge': 3640,
     'needsZh': 2403,
     'translated': 2403,
     'untranslated': 0
@@ -2424,7 +2424,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 485,
+      'count': 487,
       'toolCount': 9,
       'multi': [],
       'tools': [
@@ -5094,6 +5094,20 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
           'items': [
             {
+              'key': '416612cc-35',
+              'text': '自动权限审查模式升级，提升判断准确性并降低对用户的打扰。 @Tuyixiang',
+              'date': '2026-12-29',
+              'version': '0.4.1-alpha.1',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1'
+            },
+            {
+              'key': 'e32e68fc-43',
+              'text': '五种会话模式简化为智能体模式，可在高级设置中单独开关聊天模式与传统模式。 @tianyicui',
+              'date': '2026-12-29',
+              'version': '0.4.1-alpha.1',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1'
+            },
+            {
               'key': 'afaac140-45',
               'text': '新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 @Magolor',
               'date': '2026-12-26',
@@ -5206,7 +5220,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4'
             }
           ],
-          'count': 16
+          'count': 18
         },
         {
           'id': 'qoder-cn',

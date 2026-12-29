@@ -14,7 +14,7 @@ window.CODINGPLAN = {
   'supplementUrl': 'https://realapipricing.com/data/points.json',
   'updated': '2026-12-29',
   'siteUpdated': '2026.12.23',
-  'refreshedAt': '2026-12-29 20:54',
+  'refreshedAt': '2026-12-30 05:25',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
@@ -22,7 +22,7 @@ window.CODINGPLAN = {
     'points': 2290,
     'aliasMatched': 17,
     'addedPlans': 77,
-    'rowsFromRealapi': 147,
+    'rowsFromRealapi': 149,
     'priceMismatch': 0,
     'skippedTiered': 23,
     'duplicates': 0,
@@ -32,12 +32,12 @@ window.CODINGPLAN = {
     'fromRealapi': 77,
     'plansRows': 2529,
     'realapi': {
-      'points': 489,
+      'points': 493,
       'plans': 94,
-      'rows': 377,
-      'fixed': 130,
+      'rows': 379,
+      'fixed': 132,
       'duplicates': 43,
-      'skipped': 34
+      'skipped': 36
     }
   },
   'presetTitle': '精选模型价格与用量',
@@ -11111,17 +11111,19 @@ window.CODINGPLAN = {
         {
           'm': 'Claude Opus 5.6',
           't': '',
-          'u': 0.06528782300884958,
+          'u': 0.0446,
           'q': [
             null,
             null,
-            2083.1,
+            3046,
             null
           ],
-          's': 'c',
-          'w': null,
+          's': 'r',
+          'w': 'anthropic',
           'b': 'Claude',
-          'p': null
+          'p': null,
+          'x': 1,
+          'd': '2026-09-22~2026-12-29'
         },
         {
           'm': 'Claude Opus 5.5',
@@ -11146,17 +11148,19 @@ window.CODINGPLAN = {
         {
           'm': 'Claude Sonnet 5.6',
           't': '',
-          'u': 0.04451442477876108,
+          'u': 0.0355,
           'q': [
             null,
             null,
-            3055.2,
+            3826,
             null
           ],
-          's': 'c',
-          'w': null,
+          's': 'r',
+          'w': 'anthropic',
           'b': 'Claude',
-          'p': null
+          'p': null,
+          'x': 1,
+          'd': '2026-12-06~2026-12-29'
         },
         {
           'm': 'Claude Sonnet 5.5',
