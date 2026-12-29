@@ -2,7 +2,7 @@
 // 官方榜:https://arena.ai/leaderboard/code(Cloudflare 防护,直连 403)
 // 官方数据集:https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset · config=webdev · split=latest · category=overall
 // 主抓源(2026-12-24 起):官方数据集 webdev/latest parquet;ModelScope / Hugging Face / hf-mirror 三源并行,按 leaderboard_publish_date 选最新批次
-// 批次:数据集批次 2026-12-23(官方 webdev/latest,category=overall)
+// 批次:数据集批次 2026-12-28(官方 webdev/latest,category=overall)
 // 回退源:https://llmbenchmark.ai/benchmarks/lmarena-webdev(仅自家 catalog,覆盖不全) → https://m.aitntnews.com/arena/code/(停在 2026-11-14),仅官方数据集三镜像全部失败时兜底,不混排
 // 说明:旧主源 llmbenchmark.ai 2026-12-24 自述 catalog 内仅 126 个模型有 WebDev 成绩,官方 overall 子集为 177 行;
 //      故改为官方为主。补充:Arena 官方公告转录的 ANNOUNCED 种子仅补缺,同名条目收录后按 seedKey 自动去重。
@@ -15,237 +15,237 @@ window.ARENA_WEBDEV = {
   'url': 'https://modelscope.cn/api/v1/datasets/lmarena-ai/leaderboard-dataset/resolve/master/webdev/latest-00000-of-00001.parquet',
   'fallbackUrl': 'https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/resolve/main/webdev/latest-00000-of-00001.parquet',
   'mirrorUrl': 'https://hf-mirror.com/datasets/lmarena-ai/leaderboard-dataset/resolve/main/webdev/latest-00000-of-00001.parquet',
-  'updated': '2026-12-23',
-  'datasetUpdated': '2026-12-23',
+  'updated': '2026-12-28',
+  'datasetUpdated': '2026-12-28',
   'version': 'overall',
   'metric': 'Elo score',
   'desc': 'LMArena Code Arena 前端竞技场:社区匿名盲测投票,衡量模型生成可交互 Web 应用的能力,Elo 评分(0-2000 区间)。',
   'stats': {
-    'models': 177
+    'models': 179
   },
   'models': [
     {
       'name': 'GPT-6.3 Astra (Max)',
       'org': 'openai',
-      'score': 1938.4,
-      'ci': 18.16,
-      'votes': 2226,
+      'score': 1936.1,
+      'ci': 17.98,
+      'votes': 2265,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Opus 5.6 (High)',
       'org': 'anthropic',
-      'score': 1852.91,
-      'ci': 20.67,
-      'votes': 1374,
+      'score': 1861.22,
+      'ci': 17.38,
+      'votes': 2070,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Opus 5.5 (Max)',
       'org': 'anthropic',
-      'score': 1819.51,
-      'ci': 9.41,
-      'votes': 6724,
+      'score': 1820.5,
+      'ci': 9.19,
+      'votes': 7073,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Fable 5.2 (xHigh)',
       'org': 'anthropic',
-      'score': 1815.09,
-      'ci': 11.82,
-      'votes': 3696,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'Kimi K3.2 Flash (Max)',
-      'org': 'moonshot',
-      'score': 1779.79,
-      'ci': 18.72,
-      'votes': 1421,
+      'score': 1815.86,
+      'ci': 11.38,
+      'votes': 4026,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-6.2 Astra (Max)',
       'org': 'openai',
-      'score': 1779.37,
-      'ci': 10.49,
-      'votes': 4516,
+      'score': 1778.41,
+      'ci': 10.42,
+      'votes': 4558,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'Kimi K3.2 Flash (Max)',
+      'org': 'moonshot',
+      'score': 1773.37,
+      'ci': 13.13,
+      'votes': 3204,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Sonnet 5.5 (xHigh)',
       'org': 'anthropic',
-      'score': 1770.91,
-      'ci': 8.15,
-      'votes': 8872,
+      'score': 1769.57,
+      'ci': 8.01,
+      'votes': 9210,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-6 Astra (Max)',
       'org': 'openai',
-      'score': 1765.93,
-      'ci': 7.43,
-      'votes': 11357,
+      'score': 1765.77,
+      'ci': 7.44,
+      'votes': 11313,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemini 4 Neon (xHigh)',
       'org': 'google',
-      'score': 1761.69,
-      'ci': 9.49,
-      'votes': 5166,
+      'score': 1760.75,
+      'ci': 9.21,
+      'votes': 5562,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemini 4 Carbon (High)',
       'org': 'google',
-      'score': 1758.41,
-      'ci': 9.57,
-      'votes': 5538,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'Gemini Helium (xHigh)',
-      'org': 'google',
-      'score': 1755.93,
-      'ci': 13.79,
-      'votes': 3114,
+      'score': 1758.66,
+      'ci': 9.31,
+      'votes': 5910,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-6.2 Sol (Max)',
       'org': 'openai',
-      'score': 1755.63,
-      'ci': 10.36,
-      'votes': 4559,
+      'score': 1756.16,
+      'ci': 10.35,
+      'votes': 4577,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'Gemini Helium (xHigh)',
+      'org': 'google',
+      'score': 1754.52,
+      'ci': 13.81,
+      'votes': 3092,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-6.1 Sol (Max)',
       'org': 'openai',
-      'score': 1750.07,
-      'ci': 8.16,
-      'votes': 8429,
+      'score': 1749.98,
+      'ci': 8.05,
+      'votes': 8703,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Fable 5.1 (Max)',
       'org': 'anthropic',
-      'score': 1742.27,
-      'ci': 7.01,
-      'votes': 12397,
+      'score': 1740.86,
+      'ci': 6.9,
+      'votes': 12741,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'MAI-Code-2.1',
       'org': 'microsoft-ai',
-      'score': 1741.6,
-      'ci': 19.54,
-      'votes': 1089,
+      'score': 1740.14,
+      'ci': 16.91,
+      'votes': 1477,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Qwen4-Max (xHigh)',
       'org': 'alibaba',
-      'score': 1735.85,
-      'ci': 11.54,
-      'votes': 3251,
+      'score': 1734.94,
+      'ci': 11.08,
+      'votes': 3586,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'MiniMax-M4',
       'org': 'minimax',
-      'score': 1731.68,
-      'ci': 11.83,
-      'votes': 3070,
+      'score': 1734.76,
+      'ci': 11.29,
+      'votes': 3445,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Muse Wonder Full (Max)',
       'org': 'meta',
-      'score': 1722.24,
-      'ci': 14.5,
-      'votes': 2021,
+      'score': 1721.96,
+      'ci': 14.54,
+      'votes': 2015,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Sonnet 5.5 (High)',
       'org': 'anthropic',
-      'score': 1709.95,
-      'ci': 7.21,
-      'votes': 10997,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'DeepSeek-V4.1-Flash-20261214 (Max)',
-      'org': 'deepseek',
-      'score': 1700.85,
-      'ci': 10.35,
-      'votes': 5538,
+      'score': 1710.38,
+      'ci': 7.09,
+      'votes': 11358,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemini 4 Hydrogen (xHigh)',
       'org': 'google',
-      'score': 1696.67,
-      'ci': 9.7,
-      'votes': 4712,
+      'score': 1697.15,
+      'ci': 9.41,
+      'votes': 5102,
       'src': 'lmarena-webdev'
     },
     {
-      'name': 'GPT-6.1 Terra (Max)',
-      'org': 'openai',
-      'score': 1693.89,
-      'ci': 8.21,
-      'votes': 7547,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'Claude Opus 5 (Max)',
-      'org': 'anthropic',
-      'score': 1691.88,
-      'ci': 6.1,
-      'votes': 19297,
+      'name': 'DeepSeek-V4.1-Flash-20261214 (Max)',
+      'org': 'deepseek',
+      'score': 1694.49,
+      'ci': 8.09,
+      'votes': 9552,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GLM-5.4 (Max)',
       'org': 'zai',
-      'score': 1691.74,
-      'ci': 10.31,
-      'votes': 3872,
+      'score': 1694.15,
+      'ci': 9.91,
+      'votes': 4326,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'GPT-6.1 Terra (Max)',
+      'org': 'openai',
+      'score': 1693.85,
+      'ci': 8.22,
+      'votes': 7520,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'Claude Opus 5 (Max)',
+      'org': 'anthropic',
+      'score': 1691.95,
+      'ci': 6.1,
+      'votes': 19221,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemini 4 Argon (High)',
       'org': 'google',
-      'score': 1684.13,
-      'ci': 7.96,
-      'votes': 7960,
+      'score': 1684.09,
+      'ci': 7.98,
+      'votes': 7923,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Kimi K3.1 Pro (Max)',
       'org': 'moonshot',
-      'score': 1681.56,
-      'ci': 7.92,
-      'votes': 8149,
+      'score': 1682.67,
+      'ci': 7.78,
+      'votes': 8486,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-6 Sol (Max)',
       'org': 'openai',
-      'score': 1673.77,
-      'ci': 7.17,
-      'votes': 10368,
+      'score': 1673.86,
+      'ci': 7.18,
+      'votes': 10318,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Seed-2.2-turbo',
       'org': 'bytedance',
-      'score': 1671.2,
-      'ci': 14.26,
-      'votes': 1905,
+      'score': 1670.73,
+      'ci': 13.15,
+      'votes': 2304,
       'src': 'lmarena-webdev'
     },
     {
@@ -253,685 +253,701 @@ window.ARENA_WEBDEV = {
       'org': 'alibaba',
       'score': 1670.69,
       'ci': 12.16,
-      'votes': 3334,
+      'votes': 3327,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Qwen3.8-Max (0902)',
       'org': 'alibaba',
-      'score': 1667.25,
-      'ci': 5.02,
-      'votes': 35485,
+      'score': 1668.04,
+      'ci': 4.96,
+      'votes': 36874,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Kimi K3 (Max)',
       'org': 'moonshot',
-      'score': 1659.45,
-      'ci': 5.37,
-      'votes': 25287,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'DeepSeek-V4.1-Flash-20261017 (Max)',
-      'org': 'deepseek',
-      'score': 1656.85,
-      'ci': 5.54,
-      'votes': 25621,
+      'score': 1658.45,
+      'ci': 5.31,
+      'votes': 25669,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Mistral 5 Flash (max)',
       'org': 'mistral',
-      'score': 1656.69,
-      'ci': 14.19,
-      'votes': 2290,
+      'score': 1657.89,
+      'ci': 13.2,
+      'votes': 2735,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'DeepSeek-V4.1-Flash-20261017 (Max)',
+      'org': 'deepseek',
+      'score': 1657.28,
+      'ci': 5.53,
+      'votes': 25560,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Opus 5 (High)',
       'org': 'anthropic',
-      'score': 1656.67,
-      'ci': 5.24,
-      'votes': 26490,
+      'score': 1656.72,
+      'ci': 5.25,
+      'votes': 26369,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Muse Ember 1.1 (Max)',
       'org': 'meta',
-      'score': 1652.46,
-      'ci': 11.11,
-      'votes': 3378,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'Hy4',
-      'org': 'tencent',
-      'score': 1651.94,
-      'ci': 8.61,
-      'votes': 6232,
+      'score': 1655.21,
+      'ci': 10.52,
+      'votes': 3850,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Muse Spark 1.3 (Max)',
       'org': 'meta',
-      'score': 1650.91,
-      'ci': 6.19,
-      'votes': 15806,
+      'score': 1652.21,
+      'ci': 6.15,
+      'votes': 16173,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'Hy4',
+      'org': 'tencent',
+      'score': 1651.34,
+      'ci': 8.38,
+      'votes': 6600,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Muse Wonder (Max)',
       'org': 'meta',
-      'score': 1644.13,
-      'ci': 7.53,
-      'votes': 9007,
+      'score': 1642.29,
+      'ci': 7.4,
+      'votes': 9452,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Grok 4.7 (xHigh)',
       'org': 'xai',
-      'score': 1640.74,
-      'ci': 6.93,
-      'votes': 11396,
+      'score': 1641.38,
+      'ci': 6.86,
+      'votes': 11704,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Inkling 2 Small',
       'org': 'thinky',
-      'score': 1638.66,
-      'ci': 17.56,
-      'votes': 1224,
+      'score': 1639.48,
+      'ci': 17.64,
+      'votes': 1215,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'MiMo-V2.6-Flash',
       'org': 'xiaomi',
-      'score': 1635.68,
-      'ci': 6.86,
-      'votes': 11915,
+      'score': 1635.65,
+      'ci': 6.82,
+      'votes': 12000,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'Hy4.1 Flash (High)',
+      'org': 'tencent',
+      'score': 1632.15,
+      'ci': 14.1,
+      'votes': 2254,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Hy4 preview',
       'org': 'tencent',
-      'score': 1630.98,
+      'score': 1630.7,
       'ci': 9.83,
-      'votes': 4527,
+      'votes': 4511,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Qwen3.8-Flash-Next',
       'org': 'alibaba',
-      'score': 1627.6,
-      'ci': 6.44,
-      'votes': 14337,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'Claude Fable 5 (High)',
-      'org': 'anthropic',
-      'score': 1625.4,
-      'ci': 5.98,
-      'votes': 16693,
+      'score': 1627.88,
+      'ci': 6.36,
+      'votes': 14713,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'MiMo-V2.6-Pro',
       'org': 'xiaomi',
-      'score': 1624.64,
-      'ci': 6.59,
-      'votes': 13389,
+      'score': 1626.65,
+      'ci': 6.55,
+      'votes': 13668,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'Claude Fable 5 (High)',
+      'org': 'anthropic',
+      'score': 1625.35,
+      'ci': 5.99,
+      'votes': 16652,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GLM-5.3 (Max)',
       'org': 'zai',
-      'score': 1619.96,
-      'ci': 6.15,
-      'votes': 16099,
+      'score': 1620.22,
+      'ci': 6.08,
+      'votes': 16461,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Grok 4.6 (High)',
       'org': 'xai',
-      'score': 1618.77,
-      'ci': 6.92,
-      'votes': 11965,
+      'score': 1618.72,
+      'ci': 6.93,
+      'votes': 11928,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Ernie 5.5 Flash Preview',
       'org': 'baidu',
-      'score': 1616.98,
-      'ci': 16.97,
-      'votes': 1345,
+      'score': 1617.57,
+      'ci': 17.02,
+      'votes': 1341,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Muse Spark 1.3 (xHigh)',
       'org': 'meta',
-      'score': 1616.85,
-      'ci': 6.22,
-      'votes': 15193,
+      'score': 1616.65,
+      'ci': 6.15,
+      'votes': 15596,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-5.6 Sol (xHigh, Codex Harness)',
       'org': 'openai',
-      'score': 1615.42,
+      'score': 1615.61,
       'ci': 5.72,
-      'votes': 18619,
+      'votes': 18543,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Ergo',
       'org': 'amazon',
-      'score': 1614.08,
-      'ci': 12.44,
-      'votes': 2549,
+      'score': 1612.34,
+      'ci': 11.7,
+      'votes': 2965,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GLM-5.3-Flash',
       'org': 'zai',
-      'score': 1612.31,
-      'ci': 5.68,
-      'votes': 27635,
+      'score': 1612.19,
+      'ci': 5.59,
+      'votes': 28325,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GLM-5.2 (Max)',
       'org': 'zai',
-      'score': 1608.1,
-      'ci': 5.88,
-      'votes': 17701,
+      'score': 1608.2,
+      'ci': 5.89,
+      'votes': 17633,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Mistral 5 Nano (max)',
       'org': 'mistral',
-      'score': 1607.05,
-      'ci': 14.17,
-      'votes': 2320,
+      'score': 1604.92,
+      'ci': 13.22,
+      'votes': 2808,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'U2 Flash',
       'org': 'unisound',
-      'score': 1603.59,
-      'ci': 16.53,
-      'votes': 1475,
+      'score': 1604.29,
+      'ci': 16.54,
+      'votes': 1473,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Haiku 5.5 (High)',
       'org': 'anthropic',
-      'score': 1594.84,
-      'ci': 6.5,
-      'votes': 13828,
+      'score': 1593.3,
+      'ci': 6.25,
+      'votes': 15478,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Qwen3.8-27B',
       'org': 'alibaba',
-      'score': 1590.53,
-      'ci': 5.76,
-      'votes': 23192,
+      'score': 1590.8,
+      'ci': 5.77,
+      'votes': 23091,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'Muse Glimmer 1.5 (xhigh)',
+      'org': 'meta',
+      'score': 1589.64,
+      'ci': 15.83,
+      'votes': 1847,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemini 3.7 Flash (High)',
       'org': 'google',
-      'score': 1589.45,
+      'score': 1589.41,
       'ci': 6.46,
-      'votes': 14328,
+      'votes': 14272,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemini 3.8 Flash (High)',
       'org': 'google',
-      'score': 1585.21,
-      'ci': 5.99,
-      'votes': 17487,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'Muse Ember 1.0 (Max)',
-      'org': 'meta',
-      'score': 1583.96,
-      'ci': 5.76,
-      'votes': 20570,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'DeepSeek-V4-Flash (High)',
-      'org': 'deepseek',
-      'score': 1582.01,
-      'ci': 9.43,
-      'votes': 4775,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'DeepSeek-V4-Pro (High, 20260813)',
-      'org': 'deepseek',
-      'score': 1581.68,
-      'ci': 9.54,
-      'votes': 4570,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'MiniMax-M3.1-Flash',
-      'org': 'minimax',
-      'score': 1581.61,
-      'ci': 7.78,
-      'votes': 8233,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'Step 5 Preview (High)',
-      'org': 'stepfun',
-      'score': 1581.25,
-      'ci': 7.32,
-      'votes': 9906,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'GPT-6 Luna (Max)',
-      'org': 'openai',
-      'score': 1580.69,
-      'ci': 5.35,
-      'votes': 37163,
+      'score': 1585.06,
+      'ci': 5.93,
+      'votes': 17884,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Hy4 Flash',
       'org': 'tencent',
-      'score': 1577.83,
-      'ci': 10.55,
-      'votes': 3986,
+      'score': 1583.8,
+      'ci': 10.15,
+      'votes': 4421,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'Step 5 Preview (High)',
+      'org': 'stepfun',
+      'score': 1582.25,
+      'ci': 7.29,
+      'votes': 10046,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'DeepSeek-V4-Flash (High)',
+      'org': 'deepseek',
+      'score': 1581.93,
+      'ci': 9.43,
+      'votes': 4769,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'MiniMax-M3.1-Flash',
+      'org': 'minimax',
+      'score': 1581.83,
+      'ci': 7.65,
+      'votes': 8612,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'DeepSeek-V4-Pro (High, 20260813)',
+      'org': 'deepseek',
+      'score': 1581.8,
+      'ci': 9.56,
+      'votes': 4550,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'GPT-6 Luna (Max)',
+      'org': 'openai',
+      'score': 1580.95,
+      'ci': 5.35,
+      'votes': 37005,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'Muse Ember 1.0 (Max)',
+      'org': 'meta',
+      'score': 1580.95,
+      'ci': 5.37,
+      'votes': 26397,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Mistral Large 4',
       'org': 'mistral',
-      'score': 1571.51,
-      'ci': 9.7,
-      'votes': 5011,
+      'score': 1574.71,
+      'ci': 9.37,
+      'votes': 5417,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Qwen4-35B-A3B',
       'org': 'alibaba',
-      'score': 1563.57,
+      'score': 1564.33,
       'ci': 18.95,
-      'votes': 1056,
+      'votes': 1054,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Inkling 2 Mini',
       'org': 'thinky',
-      'score': 1559.37,
-      'ci': 11.02,
-      'votes': 3626,
+      'score': 1560.81,
+      'ci': 10.48,
+      'votes': 4078,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Opus 4.7 (High)',
       'org': 'anthropic',
-      'score': 1557.46,
-      'ci': 5.81,
-      'votes': 17439,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'Claude Opus 4.7',
-      'org': 'anthropic',
-      'score': 1555.76,
-      'ci': 5.67,
-      'votes': 17773,
+      'score': 1557.67,
+      'ci': 5.82,
+      'votes': 17375,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Opus 4.8 (High)',
       'org': 'anthropic',
-      'score': 1555.62,
+      'score': 1555.88,
       'ci': 5.81,
-      'votes': 17806,
+      'votes': 17743,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'Claude Opus 4.7',
+      'org': 'anthropic',
+      'score': 1555.58,
+      'ci': 5.68,
+      'votes': 17706,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Grok 4.5',
       'org': 'xai',
-      'score': 1552.83,
-      'ci': 6.73,
-      'votes': 10662,
+      'score': 1552.77,
+      'ci': 6.74,
+      'votes': 10635,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Opus 4.6 (High)',
       'org': 'anthropic',
-      'score': 1546.47,
-      'ci': 5.54,
-      'votes': 18897,
+      'score': 1546.67,
+      'ci': 5.55,
+      'votes': 18838,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Muse Spark 1.1',
       'org': 'meta',
-      'score': 1541.19,
-      'ci': 7.7,
-      'votes': 7734,
+      'score': 1541.37,
+      'ci': 7.72,
+      'votes': 7710,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Sonnet 5 (High)',
       'org': 'anthropic',
-      'score': 1540.13,
+      'score': 1540.23,
       'ci': 5.81,
-      'votes': 16529,
+      'votes': 16467,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemini 3.6 Flash (High)',
       'org': 'google',
-      'score': 1538.17,
-      'ci': 7.6,
-      'votes': 8401,
+      'score': 1537.83,
+      'ci': 7.62,
+      'votes': 8378,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Opus 4.8',
       'org': 'anthropic',
-      'score': 1536.76,
-      'ci': 5.73,
-      'votes': 16752,
+      'score': 1536.79,
+      'ci': 5.74,
+      'votes': 16712,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Opus 4.6',
       'org': 'anthropic',
-      'score': 1536.68,
-      'ci': 5.41,
-      'votes': 20238,
+      'score': 1536.61,
+      'ci': 5.42,
+      'votes': 20174,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Muse Spark 1.2 (xHigh)',
       'org': 'meta',
-      'score': 1533.45,
-      'ci': 13.84,
-      'votes': 2097,
+      'score': 1533.71,
+      'ci': 13.86,
+      'votes': 2094,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Sonnet 4.6',
       'org': 'anthropic',
-      'score': 1522.14,
+      'score': 1522.33,
       'ci': 5.23,
-      'votes': 22398,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'GPT-5.6 Terra (xHigh, Codex Harness)',
-      'org': 'openai',
-      'score': 1520.92,
-      'ci': 6.08,
-      'votes': 15203,
+      'votes': 22336,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Muse Spark Open (Max)',
       'org': 'meta',
-      'score': 1520.92,
-      'ci': 13.06,
-      'votes': 2399,
+      'score': 1521.89,
+      'ci': 12.64,
+      'votes': 2566,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'GPT-5.6 Terra (xHigh, Codex Harness)',
+      'org': 'openai',
+      'score': 1520.91,
+      'ci': 6.09,
+      'votes': 15125,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-5.6 Luna (xHigh, Codex Harness)',
       'org': 'openai',
-      'score': 1519.72,
+      'score': 1519.81,
       'ci': 6.47,
-      'votes': 12042,
+      'votes': 12006,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Seed2.1 Pro Preview',
       'org': 'bytedance',
-      'score': 1517.57,
-      'ci': 5.26,
-      'votes': 20380,
+      'score': 1517.3,
+      'ci': 5.22,
+      'votes': 20706,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Qwen3.7-Max (20260517)',
       'org': 'alibaba',
-      'score': 1516.32,
+      'score': 1516.27,
       'ci': 7.43,
-      'votes': 8674,
+      'votes': 8665,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-5.5 (xHigh, Codex Harness)',
       'org': 'openai',
-      'score': 1512.36,
-      'ci': 6.02,
-      'votes': 15273,
+      'score': 1512.64,
+      'ci': 6.03,
+      'votes': 15216,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GLM-5.1',
       'org': 'zai',
-      'score': 1508.77,
-      'ci': 6.84,
-      'votes': 10439,
+      'score': 1508.96,
+      'ci': 6.85,
+      'votes': 10410,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Kimi K2.6',
       'org': 'moonshot',
-      'score': 1508.6,
+      'score': 1508.74,
       'ci': 7.3,
-      'votes': 9948,
+      'votes': 9932,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Hy3',
       'org': 'tencent',
-      'score': 1507.61,
-      'ci': 7.48,
-      'votes': 8153,
+      'score': 1508.37,
+      'ci': 7.34,
+      'votes': 8418,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemini 3.5 Flash (High)',
       'org': 'google',
-      'score': 1499.49,
-      'ci': 7.34,
-      'votes': 9063,
+      'score': 1499.62,
+      'ci': 7.35,
+      'votes': 9034,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Opus 4.5 (High, 32K, 20251101)',
       'org': 'anthropic',
-      'score': 1494.22,
+      'score': 1494.16,
       'ci': 8.4,
-      'votes': 10926,
+      'votes': 10918,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemini 3.5 Flash (Medium)',
       'org': 'google',
-      'score': 1490.68,
-      'ci': 6.71,
-      'votes': 11791,
+      'score': 1490.6,
+      'ci': 6.72,
+      'votes': 11748,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-5.5 (High, Codex Harness)',
       'org': 'openai',
-      'score': 1487.79,
+      'score': 1487.77,
       'ci': 5.97,
-      'votes': 17485,
+      'votes': 17419,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Spark-X2.6',
       'org': 'synlan',
-      'score': 1486.61,
-      'ci': 19.21,
-      'votes': 1161,
+      'score': 1486.32,
+      'ci': 19.28,
+      'votes': 1157,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'MiniMax-M3',
       'org': 'minimax',
-      'score': 1484.16,
+      'score': 1484.37,
       'ci': 5.42,
-      'votes': 20736,
+      'votes': 20702,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Qwen3.6-Max-Preview',
       'org': 'alibaba',
-      'score': 1481.49,
-      'ci': 12.58,
-      'votes': 2673,
+      'score': 1481.45,
+      'ci': 12.59,
+      'votes': 2669,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'MiMo-V2.5-Pro',
       'org': 'xiaomi',
-      'score': 1479.56,
+      'score': 1479.23,
       'ci': 5.27,
-      'votes': 21784,
+      'votes': 21742,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Kimi K2.7 Code',
       'org': 'moonshot',
-      'score': 1474.85,
+      'score': 1474.79,
       'ci': 9.49,
-      'votes': 4843,
+      'votes': 4832,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Opus 4.5 (20251101)',
       'org': 'anthropic',
-      'score': 1468.56,
-      'ci': 7.33,
-      'votes': 13270,
+      'score': 1468.81,
+      'ci': 7.34,
+      'votes': 13257,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'DeepSeek-V4-Pro Preview (High)',
       'org': 'deepseek',
-      'score': 1463.64,
+      'score': 1463.63,
       'ci': 6.38,
-      'votes': 12857,
+      'votes': 12832,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Qwen3.6-Plus',
       'org': 'alibaba',
-      'score': 1462.38,
+      'score': 1462.52,
       'ci': 5.64,
-      'votes': 18130,
+      'votes': 18113,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-5.4 (High, Codex Harness)',
       'org': 'openai',
-      'score': 1461.56,
-      'ci': 18.98,
-      'votes': 1328,
+      'score': 1461.96,
+      'ci': 19.01,
+      'votes': 1327,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-5.5 (Codex Harness)',
       'org': 'openai',
-      'score': 1455.99,
-      'ci': 5.94,
-      'votes': 15448,
+      'score': 1455.88,
+      'ci': 5.95,
+      'votes': 15386,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'DeepSeek-V4-Pro',
       'org': 'deepseek',
-      'score': 1448.61,
+      'score': 1448.8,
       'ci': 6.39,
-      'votes': 13675,
+      'votes': 13657,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemini 3.1 Pro Preview',
       'org': 'google',
-      'score': 1446.61,
+      'score': 1446.69,
       'ci': 5.14,
-      'votes': 23682,
+      'votes': 23632,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-5.4 (Medium, Codex Harness)',
       'org': 'openai',
-      'score': 1441.84,
-      'ci': 18.49,
-      'votes': 1350,
+      'score': 1442.38,
+      'ci': 18.52,
+      'votes': 1348,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemini 3 Pro',
       'org': 'google',
-      'score': 1441.48,
+      'score': 1441.58,
       'ci': 8.56,
-      'votes': 13918,
+      'votes': 13903,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemini 3 Flash',
       'org': 'google',
-      'score': 1440.3,
-      'ci': 8.72,
-      'votes': 10757,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'MiMo-V2.5',
-      'org': 'xiaomi',
-      'score': 1438.17,
-      'ci': 6.09,
-      'votes': 14488,
+      'score': 1440.6,
+      'ci': 8.73,
+      'votes': 10746,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Beam 1.0 501B A23B',
       'org': 'reflection',
-      'score': 1437.82,
-      'ci': 13.75,
-      'votes': 2445,
+      'score': 1438.54,
+      'ci': 13.74,
+      'votes': 2437,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'MiMo-V2.5',
+      'org': 'xiaomi',
+      'score': 1438.35,
+      'ci': 6.09,
+      'votes': 14458,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Kimi K2.5 (Thinking)',
       'org': 'moonshot',
-      'score': 1436.4,
+      'score': 1436.42,
       'ci': 5.3,
-      'votes': 19664,
+      'votes': 19645,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GLM-4.7',
       'org': 'zai',
-      'score': 1435.69,
-      'ci': 12.08,
-      'votes': 3970,
+      'score': 1435.92,
+      'ci': 12.1,
+      'votes': 3964,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemini 3.5 Flash-Lite',
       'org': 'google',
-      'score': 1435.27,
+      'score': 1435.29,
       'ci': 41.26,
       'votes': 230,
       'src': 'lmarena-webdev'
@@ -939,31 +955,31 @@ window.ARENA_WEBDEV = {
     {
       'name': 'GLM-5',
       'org': 'zai',
-      'score': 1434.97,
-      'ci': 8.23,
-      'votes': 7406,
+      'score': 1435.01,
+      'ci': 8.24,
+      'votes': 7398,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'MiMo-V2-Pro',
       'org': 'xiaomi',
-      'score': 1434.62,
-      'ci': 8.23,
-      'votes': 7140,
+      'score': 1434.69,
+      'ci': 8.24,
+      'votes': 7133,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'DeepSeek-V4-Flash Preview (High)',
       'org': 'deepseek',
-      'score': 1430.88,
-      'ci': 7.02,
-      'votes': 9905,
+      'score': 1430.8,
+      'ci': 7.03,
+      'votes': 9896,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-5.2',
       'org': 'openai',
-      'score': 1419.11,
+      'score': 1419.25,
       'ci': 22.78,
       'votes': 1071,
       'src': 'lmarena-webdev'
@@ -971,7 +987,7 @@ window.ARENA_WEBDEV = {
     {
       'name': 'GPT-5 (Medium)',
       'org': 'openai',
-      'score': 1417.57,
+      'score': 1417.67,
       'ci': 15.6,
       'votes': 3073,
       'src': 'lmarena-webdev'
@@ -979,247 +995,247 @@ window.ARENA_WEBDEV = {
     {
       'name': 'Inkling',
       'org': 'thinky',
-      'score': 1414.58,
-      'ci': 5.97,
-      'votes': 16913,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'Inkling-Small',
-      'org': 'thinky',
-      'score': 1407.42,
-      'ci': 9.2,
-      'votes': 5161,
+      'score': 1414.66,
+      'ci': 5.98,
+      'votes': 16869,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)',
       'org': 'nvidia',
-      'score': 1407.12,
-      'ci': 8.94,
-      'votes': 8525,
+      'score': 1408.86,
+      'ci': 8.79,
+      'votes': 8900,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'Inkling-Small',
+      'org': 'thinky',
+      'score': 1407.68,
+      'ci': 9.21,
+      'votes': 5147,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-5.3-Codex (Codex Harness)',
       'org': 'openai',
-      'score': 1406.36,
+      'score': 1406.24,
       'ci': 13.73,
-      'votes': 2621,
+      'votes': 2620,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Kimi K2.5 (Instant)',
       'org': 'moonshot',
-      'score': 1405.36,
+      'score': 1405.62,
       'ci': 12.16,
-      'votes': 3229,
+      'votes': 3231,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Qwen3.5-397B-A17B',
       'org': 'alibaba',
-      'score': 1400.29,
+      'score': 1400.25,
       'ci': 5.21,
-      'votes': 20688,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'MiniMax-M2.7',
-      'org': 'minimax',
-      'score': 1398.34,
-      'ci': 5.87,
-      'votes': 15586,
+      'votes': 20632,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-5.4',
       'org': 'openai',
-      'score': 1398.32,
-      'ci': 9.89,
-      'votes': 4585,
+      'score': 1398.58,
+      'ci': 9.91,
+      'votes': 4555,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'MiniMax-M2.7',
+      'org': 'minimax',
+      'score': 1398.56,
+      'ci': 5.87,
+      'votes': 15566,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-5.4 mini (High)',
       'org': 'openai',
-      'score': 1398.04,
-      'ci': 6.61,
-      'votes': 11720,
+      'score': 1398.06,
+      'ci': 6.62,
+      'votes': 11683,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-5.1 (Medium)',
       'org': 'openai',
-      'score': 1397.44,
-      'ci': 11.63,
-      'votes': 4874,
+      'score': 1397.64,
+      'ci': 11.65,
+      'votes': 4868,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Sonnet 4.5 (High, 32K, 20250929)',
       'org': 'anthropic',
-      'score': 1393.54,
+      'score': 1393.65,
       'ci': 7.84,
-      'votes': 13116,
+      'votes': 13108,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Opus 4.1 (20250805)',
       'org': 'anthropic',
-      'score': 1390.99,
-      'ci': 10.84,
-      'votes': 6859,
+      'score': 1391.26,
+      'ci': 10.85,
+      'votes': 6854,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'MiniMax-M2.5',
       'org': 'minimax',
-      'score': 1386.22,
+      'score': 1386.21,
       'ci': 8.43,
-      'votes': 7540,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'Claude Sonnet 4.5 (20250929)',
-      'org': 'anthropic',
-      'score': 1384.86,
-      'ci': 7.41,
-      'votes': 15544,
+      'votes': 7546,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemini 3 Flash (Minimal)',
       'org': 'google',
-      'score': 1384.84,
+      'score': 1384.87,
       'ci': 5.33,
-      'votes': 21835,
+      'votes': 21775,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'Claude Sonnet 4.5 (20250929)',
+      'org': 'anthropic',
+      'score': 1384.85,
+      'ci': 7.42,
+      'votes': 15538,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'MiniMax-M2.1 Preview',
       'org': 'minimax',
-      'score': 1384.05,
-      'ci': 9.64,
-      'votes': 7576,
+      'score': 1384.03,
+      'ci': 9.65,
+      'votes': 7567,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Grok 4.20 Beta (Reasoning, 0309)',
       'org': 'xai',
-      'score': 1376.55,
-      'ci': 6.15,
-      'votes': 15164,
+      'score': 1376.63,
+      'ci': 6.16,
+      'votes': 15123,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-5.3-Codex (Codex Harness)',
       'org': 'openai',
-      'score': 1371.37,
-      'ci': 11.4,
-      'votes': 3619,
+      'score': 1371.26,
+      'ci': 11.42,
+      'votes': 3612,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemma 4 31B',
       'org': 'google',
-      'score': 1371.07,
+      'score': 1370.85,
       'ci': 5.99,
-      'votes': 16386,
+      'votes': 16357,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Solar Pro 4',
       'org': 'upstage',
-      'score': 1369.82,
-      'ci': 10.52,
-      'votes': 4436,
+      'score': 1370.06,
+      'ci': 10.53,
+      'votes': 4422,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'DeepSeek-V3.2 (Thinking)',
       'org': 'deepseek',
-      'score': 1362.34,
+      'score': 1362.79,
       'ci': 9.19,
-      'votes': 6843,
+      'votes': 6838,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Qwen3.5-122B-A10B',
       'org': 'alibaba',
-      'score': 1360.47,
-      'ci': 7.73,
-      'votes': 8164,
-      'src': 'lmarena-webdev'
-    },
-    {
-      'name': 'Hy3 preview',
-      'org': 'tencent',
-      'score': 1357.94,
-      'ci': 17.5,
-      'votes': 1419,
+      'score': 1360.5,
+      'ci': 7.74,
+      'votes': 8153,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Qwen3.5-27B',
       'org': 'alibaba',
-      'score': 1357.76,
-      'ci': 8.11,
-      'votes': 7707,
+      'score': 1357.95,
+      'ci': 8.12,
+      'votes': 7684,
+      'src': 'lmarena-webdev'
+    },
+    {
+      'name': 'Hy3 preview',
+      'org': 'tencent',
+      'score': 1357.89,
+      'ci': 17.5,
+      'votes': 1419,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Grok 4.3',
       'org': 'xai',
-      'score': 1357.52,
-      'ci': 6.3,
-      'votes': 14572,
+      'score': 1357.39,
+      'ci': 6.31,
+      'votes': 14524,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemma 4 26B A4B',
       'org': 'google',
-      'score': 1357.43,
-      'ci': 17.03,
+      'score': 1356.92,
+      'ci': 17.04,
       'votes': 1481,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Muse Glimmer',
       'org': 'meta',
-      'score': 1351.91,
-      'ci': 15.76,
-      'votes': 1615,
+      'score': 1352,
+      'ci': 15.78,
+      'votes': 1612,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Laguna M.1',
       'org': 'poolside',
-      'score': 1349.86,
-      'ci': 9.37,
-      'votes': 5263,
+      'score': 1350,
+      'ci': 9.4,
+      'votes': 5244,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-5.1',
       'org': 'openai',
-      'score': 1342.71,
+      'score': 1342.84,
       'ci': 8.62,
-      'votes': 10590,
+      'votes': 10586,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GLM-4.6',
       'org': 'zai',
-      'score': 1341.72,
-      'ci': 10.91,
-      'votes': 6703,
+      'score': 1341.85,
+      'ci': 10.92,
+      'votes': 6696,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'GPT-5.2-Codex',
       'org': 'openai',
-      'score': 1339.18,
+      'score': 1339.24,
       'ci': 9.04,
       'votes': 6639,
       'src': 'lmarena-webdev'
@@ -1227,111 +1243,111 @@ window.ARENA_WEBDEV = {
     {
       'name': 'GPT-5.1-Codex',
       'org': 'openai',
-      'score': 1338.17,
-      'ci': 11.7,
-      'votes': 4955,
+      'score': 1338.59,
+      'ci': 11.71,
+      'votes': 4948,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'MiMo-V2-Flash (Non-Thinking)',
       'org': 'xiaomi',
-      'score': 1332.33,
-      'ci': 9.86,
-      'votes': 5615,
+      'score': 1332.53,
+      'ci': 9.87,
+      'votes': 5607,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Claude Haiku 4.5 (20251001)',
       'org': 'anthropic',
-      'score': 1330.09,
+      'score': 1330.13,
       'ci': 5.05,
-      'votes': 28560,
+      'votes': 28513,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'DeepSeek-V3.2',
       'org': 'deepseek',
-      'score': 1325.87,
-      'ci': 8.07,
-      'votes': 9272,
+      'score': 1326,
+      'ci': 8.08,
+      'votes': 9265,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Kimi K2 Thinking Turbo',
       'org': 'moonshot',
-      'score': 1322.12,
+      'score': 1322.34,
       'ci': 7.58,
-      'votes': 12954,
+      'votes': 12943,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Laguna XS.2',
       'org': 'poolside',
-      'score': 1303.76,
-      'ci': 10.78,
-      'votes': 4121,
+      'score': 1303.43,
+      'ci': 10.84,
+      'votes': 4097,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'MiniMax-M2',
       'org': 'minimax',
-      'score': 1298.76,
-      'ci': 11.03,
-      'votes': 6635,
+      'score': 1298.8,
+      'ci': 11.05,
+      'votes': 6624,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'MiMo-V2-Flash (Thinking)',
       'org': 'xiaomi',
-      'score': 1291.28,
-      'ci': 16.53,
-      'votes': 1662,
+      'score': 1291.33,
+      'ci': 16.54,
+      'votes': 1660,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Qwen3-Coder-480B-A35B-Instruct',
       'org': 'alibaba',
-      'score': 1274.42,
+      'score': 1274.79,
       'ci': 7.93,
-      'votes': 12586,
+      'votes': 12577,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'DeepSeek-V3.2-Exp',
       'org': 'deepseek',
-      'score': 1271.72,
-      'ci': 13.65,
-      'votes': 3927,
+      'score': 1271.77,
+      'ci': 13.66,
+      'votes': 3926,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Mistral Medium 3.5',
       'org': 'mistral',
-      'score': 1263.47,
-      'ci': 14.96,
-      'votes': 2253,
+      'score': 1263.01,
+      'ci': 15.02,
+      'votes': 2244,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'KAT-Coder-Pro V1',
       'org': 'kwaikat',
-      'score': 1256.72,
-      'ci': 19.59,
-      'votes': 1493,
+      'score': 1256.91,
+      'ci': 19.61,
+      'votes': 1492,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Gemini 3.1 Flash-Lite Preview',
       'org': 'google',
-      'score': 1256.35,
-      'ci': 6.93,
-      'votes': 14174,
+      'score': 1256.03,
+      'ci': 6.94,
+      'votes': 14145,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Qwen3.5-35B-A3B',
       'org': 'alibaba',
-      'score': 1252.64,
+      'score': 1252.71,
       'ci': 17.51,
       'votes': 1607,
       'src': 'lmarena-webdev'
@@ -1339,15 +1355,15 @@ window.ARENA_WEBDEV = {
     {
       'name': 'GPT-5.1-Codex-Mini',
       'org': 'openai',
-      'score': 1243.89,
-      'ci': 22.28,
+      'score': 1244.04,
+      'ci': 22.29,
       'votes': 1134,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Qwen3.5-Flash',
       'org': 'alibaba',
-      'score': 1242.43,
+      'score': 1242.51,
       'ci': 19.7,
       'votes': 1319,
       'src': 'lmarena-webdev'
@@ -1355,23 +1371,23 @@ window.ARENA_WEBDEV = {
     {
       'name': 'Grok 4.1 Fast (Reasoning)',
       'org': 'xai',
-      'score': 1241.53,
-      'ci': 11.22,
-      'votes': 5433,
+      'score': 1241.61,
+      'ci': 11.23,
+      'votes': 5430,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Trinity Large Thinking',
       'org': 'arcee-ai',
-      'score': 1236.44,
+      'score': 1236.79,
       'ci': 20.13,
-      'votes': 1340,
+      'votes': 1339,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Mistral Large 3',
       'org': 'mistral',
-      'score': 1233.73,
+      'score': 1233.93,
       'ci': 26.06,
       'votes': 814,
       'src': 'lmarena-webdev'
@@ -1379,7 +1395,7 @@ window.ARENA_WEBDEV = {
     {
       'name': 'Gemini 2.5 Pro',
       'org': 'google',
-      'score': 1226.96,
+      'score': 1227,
       'ci': 15.91,
       'votes': 2699,
       'src': 'lmarena-webdev'
@@ -1387,57 +1403,57 @@ window.ARENA_WEBDEV = {
     {
       'name': 'Grok 4.1 (Thinking)',
       'org': 'xai',
-      'score': 1216.43,
-      'ci': 24.98,
+      'score': 1216.57,
+      'ci': 24.99,
       'votes': 954,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Devstral 2',
       'org': 'mistral',
-      'score': 1194.72,
-      'ci': 20.89,
+      'score': 1195.8,
+      'ci': 20.88,
       'votes': 1172,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Granite 4.1 8B',
       'org': 'ibm',
-      'score': 1191.83,
+      'score': 1192.16,
       'ci': 18.6,
-      'votes': 1744,
+      'votes': 1742,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Mercury 2',
       'org': 'inception-ai',
-      'score': 1168.93,
-      'ci': 24.9,
-      'votes': 935,
+      'score': 1169.24,
+      'ci': 24.91,
+      'votes': 934,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Grok Code Fast 1',
       'org': 'xai',
-      'score': 1165.99,
-      'ci': 28.34,
+      'score': 1166,
+      'ci': 28.35,
       'votes': 776,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Grok 4 Fast (Reasoning)',
       'org': 'xai',
-      'score': 1158.62,
-      'ci': 27.47,
-      'votes': 740,
+      'score': 1158.19,
+      'ci': 27.53,
+      'votes': 739,
       'src': 'lmarena-webdev'
     },
     {
       'name': 'Devstral Medium (2507)',
       'org': 'mistral',
-      'score': 1073.8,
-      'ci': 30.57,
-      'votes': 833,
+      'score': 1072.13,
+      'ci': 30.62,
+      'votes': 832,
       'src': 'lmarena-webdev'
     }
   ]

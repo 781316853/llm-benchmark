@@ -19,7 +19,7 @@ window.PRICING = {
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'updated': '2026-12-29',
-  'refreshedAt': '2026-12-29 11:07',
+  'refreshedAt': '2026-12-29 20:54',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -27,13 +27,13 @@ window.PRICING = {
   },
   'formula': '综合成本(¥/百万token) = cacheHitRate×缓存输入价 + (1−cacheHitRate−outputRatio)×输入价 + outputRatio×输出价',
   'stats': {
-    'planModels': 3104,
-    'withPricing': 2314,
-    'comparable': 1497,
-    'models': 136,
+    'planModels': 3001,
+    'withPricing': 2208,
+    'comparable': 1337,
+    'models': 138,
     'unresolved': 14,
     'ranked': 47,
-    'supplemented': 2,
+    'supplemented': 0,
     'carriedOver': 1,
     'seeded': 0,
     'missingRanked': 1
@@ -253,15 +253,6 @@ window.PRICING = {
     {
       'id': 'Claude Opus 5.6',
       'slug': 'claude-opus-5-6',
-      'inputCnyPerM': 27.2,
-      'cacheCnyPerM': 1.36,
-      'outputCnyPerM': 136,
-      'costPerM': 3.196,
-      'priceSource': 'codingplan.fyi'
-    },
-    {
-      'id': 'Gemini 4 Carbon',
-      'slug': 'gemini-4-carbon',
       'inputCnyPerM': 27.2,
       'cacheCnyPerM': 1.36,
       'outputCnyPerM': 136,
@@ -523,6 +514,15 @@ window.PRICING = {
     {
       'id': 'Gemini 4 Argon',
       'slug': 'gemini-4-argon',
+      'inputCnyPerM': 13.6,
+      'cacheCnyPerM': 0.68,
+      'outputCnyPerM': 68,
+      'costPerM': 1.598,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'Gemini 4 Carbon',
+      'slug': 'gemini-4-carbon',
       'inputCnyPerM': 13.6,
       'cacheCnyPerM': 0.68,
       'outputCnyPerM': 68,
@@ -950,7 +950,7 @@ window.PRICING = {
       'cacheCnyPerM': 0.17,
       'outputCnyPerM': 4.08,
       'costPerM': 0.24616,
-      'priceSource': 'models.dev:mistral'
+      'priceSource': 'codingplan.fyi'
     },
     {
       'id': 'GPT-5.4 Nano',
@@ -1124,6 +1124,15 @@ window.PRICING = {
       'priceSource': 'codingplan.fyi'
     },
     {
+      'id': 'Mistral 5 Nano',
+      'slug': 'mistral-5-nano',
+      'inputCnyPerM': 0.714,
+      'cacheCnyPerM': 0.085,
+      'outputCnyPerM': 2.04,
+      'costPerM': 0.12308,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
       'id': 'nemotron-3-super',
       'slug': 'nemotron-3-super',
       'inputCnyPerM': 0.102,
@@ -1153,6 +1162,15 @@ window.PRICING = {
     {
       'id': 'SubQ Savant 1.4',
       'slug': 'subq-savant-1-4',
+      'inputCnyPerM': 0.68,
+      'cacheCnyPerM': 0.068,
+      'outputCnyPerM': 3.4,
+      'costPerM': 0.1122,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'SubQ Savant 1.5',
+      'slug': 'subq-savant-1-5',
       'inputCnyPerM': 0.68,
       'cacheCnyPerM': 0.068,
       'outputCnyPerM': 3.4,
@@ -1260,12 +1278,12 @@ window.PRICING = {
     },
     {
       'id': 'Muse Ember 1.1',
-      'slug': 'muse-ember-1.1',
+      'slug': 'muse-ember-1-1',
       'inputCnyPerM': 0.476,
       'cacheCnyPerM': 0.0136,
       'outputCnyPerM': 2.38,
       'costPerM': 0.04624,
-      'priceSource': 'models.dev:meta'
+      'priceSource': 'codingplan.fyi'
     }
   ]
 };

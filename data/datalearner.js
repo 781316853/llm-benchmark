@@ -208,6 +208,14 @@ window.DATALEARNER = {
       'license': '闭源'
     },
     {
+      'name': 'Claude Opus 5',
+      'score': 73.2,
+      'mode': '极高强度思考（工具）',
+      'date': '2026-07-24',
+      'params': '未知',
+      'license': '闭源'
+    },
+    {
       'name': 'SWE-2',
       'score': 73,
       'mode': '思考档位未公开（工具）',
@@ -236,6 +244,14 @@ window.DATALEARNER = {
       'score': 72.7,
       'mode': '最高（工具）',
       'date': '2026-06-26',
+      'params': '未知',
+      'license': '闭源'
+    },
+    {
+      'name': 'GPT-6.1 Sol',
+      'score': 72.3,
+      'mode': '最高（工具）',
+      'date': '2026-09-29',
       'params': '未知',
       'license': '闭源'
     },

@@ -12,11 +12,11 @@ window.FRONTIERCODE_AA = {
   'boardUrl': 'https://www.benchleader.com/zh/benchmarks/aa_frontiercode_20',
   'version': '2.0',
   'updated': '2026-12-29',
-  'refreshedAt': '2026-12-29 11:07',
-  'dataDate': '2026-12-28',
+  'refreshedAt': '2026-12-29 20:54',
+  'dataDate': '2026-12-29',
   'stats': {
     'tasks': 132,
-    'entries': 215,
+    'entries': 220,
     'models': 113
   },
   'desc': 'FrontierCode-AA 2.0(Artificial Analysis):Cognition FrontierCode 2.0 的 AA 复测版,132 道来自真实开源仓库的编程任务,以维护者是否愿意合并改动来评分,用于 AA Intelligence Index v5;本表每模型取最优档位,展开可看全部 model×档位配置,分数越高越好。',
@@ -233,7 +233,7 @@ window.FRONTIERCODE_AA = {
       'effort': 'max',
       'score': 30.3,
       'developer': 'Moonshot AI',
-      'configs': 1,
+      'configs': 5,
       'src': 'aggregate',
       'rank': 24
     },
@@ -269,7 +269,7 @@ window.FRONTIERCODE_AA = {
       'effort': 'max',
       'score': 28.4,
       'developer': 'DeepSeek',
-      'configs': 3,
+      'configs': 4,
       'src': 'aggregate',
       'rank': 28
     },
@@ -1012,19 +1012,19 @@ window.FRONTIERCODE_AA = {
       'rank': 110
     },
     {
-      'model': 'LFM3-VL-2B',
+      'model': 'K2 Horizon 0.9B',
       'effort': 'default',
       'score': 0,
-      'developer': 'Liquid AI',
+      'developer': 'MBZUAI',
       'configs': 1,
       'src': 'aggregate',
       'rank': 111
     },
     {
-      'model': 'K2 Horizon 0.9B',
+      'model': 'LFM3-VL-2B',
       'effort': 'default',
       'score': 0,
-      'developer': 'MBZUAI',
+      'developer': 'Liquid AI',
       'configs': 1,
       'src': 'aggregate',
       'rank': 112
@@ -1781,6 +1781,16 @@ window.FRONTIERCODE_AA = {
       'rank': 74
     },
     {
+      'key': 'kimi-k3-2-flash@xhigh',
+      'model': 'Kimi K3.2 Flash',
+      'effort': 'xhigh',
+      'score': 29.3,
+      'developer': 'Moonshot AI',
+      'modelId': 'kimi-k3-2-flash',
+      'src': 'aggregate',
+      'rank': 75
+    },
+    {
       'key': 'grok-4-7@xhigh',
       'model': 'Grok 4.7',
       'effort': 'xhigh',
@@ -1788,7 +1798,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'SpaceXSI',
       'modelId': 'grok-4-7',
       'src': 'aggregate',
-      'rank': 75
+      'rank': 76
     },
     {
       'key': 'claude-fable-5-1@medium',
@@ -1798,7 +1808,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Anthropic',
       'modelId': 'claude-fable-5-1',
       'src': 'aggregate',
-      'rank': 76
+      'rank': 77
     },
     {
       'key': 'ergo-1-0',
@@ -1808,7 +1818,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Amazon',
       'modelId': 'ergo-1-0',
       'src': 'aggregate',
-      'rank': 77
+      'rank': 78
     },
     {
       'key': 'deepseek-v4-1-flash-1214@max',
@@ -1818,7 +1828,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'DeepSeek',
       'modelId': 'deepseek-v4-1-flash-1214',
       'src': 'aggregate',
-      'rank': 78
+      'rank': 79
     },
     {
       'key': 'deepseek-v4-1-flash-1017@max',
@@ -1828,7 +1838,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'DeepSeek',
       'modelId': 'deepseek-v4-1-flash-1017',
       'src': 'aggregate',
-      'rank': 79
+      'rank': 80
     },
     {
       'key': 'glm-5-4@max',
@@ -1838,7 +1848,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Zhipu AI',
       'modelId': 'glm-5-4',
       'src': 'aggregate',
-      'rank': 80
+      'rank': 81
     },
     {
       'key': 'mistral-5-nano@max',
@@ -1848,7 +1858,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Mistral AI',
       'modelId': 'mistral-5-nano',
       'src': 'aggregate',
-      'rank': 81
+      'rank': 82
     },
     {
       'key': 'minimax-m4@medium',
@@ -1858,7 +1868,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'MiniMax',
       'modelId': 'minimax-m4',
       'src': 'aggregate',
-      'rank': 82
+      'rank': 83
     },
     {
       'key': 'minimax-m4@high',
@@ -1868,7 +1878,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'MiniMax',
       'modelId': 'minimax-m4',
       'src': 'aggregate',
-      'rank': 83
+      'rank': 84
     },
     {
       'key': 'muse-wonder@max',
@@ -1878,7 +1888,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Meta',
       'modelId': 'muse-wonder',
       'src': 'aggregate',
-      'rank': 84
+      'rank': 85
     },
     {
       'key': 'grok-4-7@high',
@@ -1888,7 +1898,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'SpaceXSI',
       'modelId': 'grok-4-7',
       'src': 'aggregate',
-      'rank': 85
+      'rank': 86
     },
     {
       'key': 'qwen3-8-flash-next',
@@ -1898,7 +1908,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Alibaba',
       'modelId': 'qwen3-8-flash-next',
       'src': 'aggregate',
-      'rank': 86
+      'rank': 87
     },
     {
       'key': 'muse-ember-1-1@xhigh',
@@ -1908,7 +1918,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Meta',
       'modelId': 'muse-ember-1-1',
       'src': 'aggregate',
-      'rank': 87
+      'rank': 88
     },
     {
       'key': 'muse-ember@max',
@@ -1918,7 +1928,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Meta',
       'modelId': 'muse-ember',
       'src': 'aggregate',
-      'rank': 88
+      'rank': 89
     },
     {
       'key': 'deepseek-v4-1-flash-1214@high',
@@ -1928,7 +1938,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'DeepSeek',
       'modelId': 'deepseek-v4-1-flash-1214',
       'src': 'aggregate',
-      'rank': 89
+      'rank': 90
     },
     {
       'key': 'gemini-4-neon@low',
@@ -1938,7 +1948,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Google',
       'modelId': 'gemini-4-neon',
       'src': 'aggregate',
-      'rank': 90
+      'rank': 91
     },
     {
       'key': 'muse-wonder@high',
@@ -1948,7 +1958,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Meta',
       'modelId': 'muse-wonder',
       'src': 'aggregate',
-      'rank': 91
+      'rank': 92
     },
     {
       'key': 'qwen4@xhigh',
@@ -1958,7 +1968,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Alibaba',
       'modelId': 'qwen4',
       'src': 'aggregate',
-      'rank': 92
+      'rank': 93
     },
     {
       'key': 'gpt-6-astra@low',
@@ -1968,7 +1978,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'OpenAI',
       'modelId': 'gpt-6-astra',
       'src': 'aggregate',
-      'rank': 93
+      'rank': 94
     },
     {
       'key': 'muse-glimmer-1-5@xhigh',
@@ -1978,7 +1988,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Meta',
       'modelId': 'muse-glimmer-1-5',
       'src': 'aggregate',
-      'rank': 94
+      'rank': 95
     },
     {
       'key': 'muse-ember-1-1@high',
@@ -1988,7 +1998,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Meta',
       'modelId': 'muse-ember-1-1',
       'src': 'aggregate',
-      'rank': 95
+      'rank': 96
     },
     {
       'key': 'gemini-4-argon@high',
@@ -1998,7 +2008,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Google',
       'modelId': 'gemini-4-argon',
       'src': 'aggregate',
-      'rank': 96
+      'rank': 97
     },
     {
       'key': 'kimi-k3-1-pro@max',
@@ -2008,7 +2018,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Moonshot AI',
       'modelId': 'kimi-k3-1-pro',
       'src': 'aggregate',
-      'rank': 97
+      'rank': 98
     },
     {
       'key': 'claude-sonnet-5-5@high',
@@ -2018,7 +2028,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Anthropic',
       'modelId': 'claude-sonnet-5-5',
       'src': 'aggregate',
-      'rank': 98
+      'rank': 99
     },
     {
       'key': 'inkling-2-small@xhigh',
@@ -2028,7 +2038,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Thinking Machines',
       'modelId': 'inkling-2-small',
       'src': 'aggregate',
-      'rank': 99
+      'rank': 100
     },
     {
       'key': 'gpt-6-luna@max',
@@ -2038,7 +2048,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'OpenAI',
       'modelId': 'gpt-6-luna',
       'src': 'aggregate',
-      'rank': 100
+      'rank': 101
     },
     {
       'key': 'deepseek-v4-1-flash-1214@low',
@@ -2048,7 +2058,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'DeepSeek',
       'modelId': 'deepseek-v4-1-flash-1214',
       'src': 'aggregate',
-      'rank': 101
+      'rank': 102
     },
     {
       'key': 'step-5',
@@ -2058,7 +2068,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'StepFun',
       'modelId': 'step-5',
       'src': 'aggregate',
-      'rank': 102
+      'rank': 103
     },
     {
       'key': 'gemini-4-argon@medium',
@@ -2068,7 +2078,17 @@ window.FRONTIERCODE_AA = {
       'developer': 'Google',
       'modelId': 'gemini-4-argon',
       'src': 'aggregate',
-      'rank': 103
+      'rank': 104
+    },
+    {
+      'key': 'kimi-k3-2-flash@high',
+      'model': 'Kimi K3.2 Flash',
+      'effort': 'high',
+      'score': 25,
+      'developer': 'Moonshot AI',
+      'modelId': 'kimi-k3-2-flash',
+      'src': 'aggregate',
+      'rank': 105
     },
     {
       'key': 'mistral-5-flash@max',
@@ -2078,7 +2098,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Mistral AI',
       'modelId': 'mistral-5-flash',
       'src': 'aggregate',
-      'rank': 104
+      'rank': 106
     },
     {
       'key': 'gpt-6-1-terra@low',
@@ -2088,7 +2108,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'OpenAI',
       'modelId': 'gpt-6-1-terra',
       'src': 'aggregate',
-      'rank': 105
+      'rank': 107
     },
     {
       'key': 'glm-5-4@high',
@@ -2098,7 +2118,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Zhipu AI',
       'modelId': 'glm-5-4',
       'src': 'aggregate',
-      'rank': 106
+      'rank': 108
     },
     {
       'key': 'mimo-v2-6-pro',
@@ -2108,7 +2128,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Xiaomi',
       'modelId': 'mimo-v2-6-pro',
       'src': 'aggregate',
-      'rank': 107
+      'rank': 109
     },
     {
       'key': 'gpt-5-6-terra@max',
@@ -2118,7 +2138,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'OpenAI',
       'modelId': 'gpt-5-6-terra',
       'src': 'aggregate',
-      'rank': 108
+      'rank': 110
     },
     {
       'key': 'ling-3-3-flash',
@@ -2128,7 +2148,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Ant Group',
       'modelId': 'ling-3-3-flash',
       'src': 'aggregate',
-      'rank': 109
+      'rank': 111
     },
     {
       'key': 'gemini-helium@medium',
@@ -2138,7 +2158,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Google',
       'modelId': 'gemini-helium',
       'src': 'aggregate',
-      'rank': 110
+      'rank': 112
     },
     {
       'key': 'qwen3-8-max-0902@xhigh',
@@ -2148,7 +2168,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Alibaba',
       'modelId': 'qwen3-8-max-0902',
       'src': 'aggregate',
-      'rank': 111
+      'rank': 113
     },
     {
       'key': 'gpt-6-3-astra@low',
@@ -2158,7 +2178,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'OpenAI',
       'modelId': 'gpt-6-3-astra',
       'src': 'aggregate',
-      'rank': 112
+      'rank': 114
     },
     {
       'key': 'claude-haiku-5-5@high',
@@ -2168,7 +2188,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Anthropic',
       'modelId': 'claude-haiku-5-5',
       'src': 'aggregate',
-      'rank': 113
+      'rank': 115
     },
     {
       'key': 'muse-spark-1-3@max',
@@ -2178,7 +2198,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Meta',
       'modelId': 'muse-spark-1-3',
       'src': 'aggregate',
-      'rank': 114
+      'rank': 116
     },
     {
       'key': 'minimax-m3',
@@ -2188,7 +2208,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'MiniMax',
       'modelId': 'minimax-m3',
       'src': 'aggregate',
-      'rank': 115
+      'rank': 117
     },
     {
       'key': 'claude-fable-5-1@low',
@@ -2198,7 +2218,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Anthropic',
       'modelId': 'claude-fable-5-1',
       'src': 'aggregate',
-      'rank': 116
+      'rank': 118
     },
     {
       'key': 'ernie-5-5-flash@high',
@@ -2208,7 +2228,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Baidu',
       'modelId': 'ernie-5-5-flash',
       'src': 'aggregate',
-      'rank': 117
+      'rank': 119
     },
     {
       'key': 'nex-n3-flash@max',
@@ -2218,7 +2238,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Nex-AGI',
       'modelId': 'nex-n3-flash',
       'src': 'aggregate',
-      'rank': 118
+      'rank': 120
     },
     {
       'key': 'minimax-m4@low',
@@ -2228,7 +2248,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'MiniMax',
       'modelId': 'minimax-m4',
       'src': 'aggregate',
-      'rank': 119
+      'rank': 121
     },
     {
       'key': 'muse-ember@xhigh',
@@ -2238,7 +2258,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Meta',
       'modelId': 'muse-ember',
       'src': 'aggregate',
-      'rank': 120
+      'rank': 122
     },
     {
       'key': 'grok-4-7@low',
@@ -2248,7 +2268,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'SpaceXSI',
       'modelId': 'grok-4-7',
       'src': 'aggregate',
-      'rank': 121
+      'rank': 123
     },
     {
       'key': 'glm-5-3@max',
@@ -2258,7 +2278,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Zhipu AI',
       'modelId': 'glm-5-3',
       'src': 'aggregate',
-      'rank': 122
+      'rank': 124
     },
     {
       'key': 'mimo-v2-6-flash',
@@ -2268,7 +2288,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Xiaomi',
       'modelId': 'mimo-v2-6-flash',
       'src': 'aggregate',
-      'rank': 123
+      'rank': 125
     },
     {
       'key': 'minimax-m3-1-flash@max',
@@ -2278,7 +2298,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'MiniMax',
       'modelId': 'minimax-m3-1-flash',
       'src': 'aggregate',
-      'rank': 124
+      'rank': 126
     },
     {
       'key': 'gpt-6-1-sol@low',
@@ -2288,7 +2308,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'OpenAI',
       'modelId': 'gpt-6-1-sol',
       'src': 'aggregate',
-      'rank': 125
+      'rank': 127
     },
     {
       'key': 'hy4-flash@high',
@@ -2298,7 +2318,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Tencent',
       'modelId': 'hy4-flash',
       'src': 'aggregate',
-      'rank': 126
+      'rank': 128
     },
     {
       'key': 'grok-4-6@xhigh',
@@ -2308,7 +2328,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'SpaceXSI',
       'modelId': 'grok-4-6',
       'src': 'aggregate',
-      'rank': 127
+      'rank': 129
     },
     {
       'key': 'reflection-beam-2-0-pre-rl-checkpoint',
@@ -2318,7 +2338,17 @@ window.FRONTIERCODE_AA = {
       'developer': 'Reflection',
       'modelId': 'reflection-beam-2-0-pre-rl-checkpoint',
       'src': 'aggregate',
-      'rank': 128
+      'rank': 130
+    },
+    {
+      'key': 'kimi-k3-2-flash@medium',
+      'model': 'Kimi K3.2 Flash',
+      'effort': 'medium',
+      'score': 18.9,
+      'developer': 'Moonshot AI',
+      'modelId': 'kimi-k3-2-flash',
+      'src': 'aggregate',
+      'rank': 131
     },
     {
       'key': 'gemini-3-8-flash@high',
@@ -2328,7 +2358,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Google',
       'modelId': 'gemini-3-8-flash',
       'src': 'aggregate',
-      'rank': 129
+      'rank': 132
     },
     {
       'key': 'gpt-6-luna@high',
@@ -2338,7 +2368,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'OpenAI',
       'modelId': 'gpt-6-luna',
       'src': 'aggregate',
-      'rank': 130
+      'rank': 133
     },
     {
       'key': 'joyai-vl@max',
@@ -2348,7 +2378,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Joy Future Academy',
       'modelId': 'joyai-vl',
       'src': 'aggregate',
-      'rank': 131
+      'rank': 134
     },
     {
       'key': 'gpt-6-luna@xhigh',
@@ -2358,7 +2388,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'OpenAI',
       'modelId': 'gpt-6-luna',
       'src': 'aggregate',
-      'rank': 132
+      'rank': 135
     },
     {
       'key': 'gpt-5-6-luna@max',
@@ -2368,7 +2398,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'OpenAI',
       'modelId': 'gpt-5-6-luna',
       'src': 'aggregate',
-      'rank': 133
+      'rank': 136
     },
     {
       'key': 'claude-sonnet-5@max',
@@ -2378,7 +2408,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Anthropic',
       'modelId': 'claude-sonnet-5',
       'src': 'aggregate',
-      'rank': 134
+      'rank': 137
     },
     {
       'key': 'ling-3-2-flash',
@@ -2388,7 +2418,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Ant Group',
       'modelId': 'ling-3-2-flash',
       'src': 'aggregate',
-      'rank': 135
+      'rank': 138
     },
     {
       'key': 'glm-5-3-flash@max',
@@ -2398,7 +2428,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Zhipu AI',
       'modelId': 'glm-5-3-flash',
       'src': 'aggregate',
-      'rank': 136
+      'rank': 139
     },
     {
       'key': 'ling-3-1-flash-1019',
@@ -2408,7 +2438,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Ant Group',
       'modelId': 'ling-3-1-flash-1019',
       'src': 'aggregate',
-      'rank': 137
+      'rank': 140
     },
     {
       'key': 'deepseek-v4-pro@max',
@@ -2418,7 +2448,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'DeepSeek',
       'modelId': 'deepseek-v4-pro',
       'src': 'aggregate',
-      'rank': 138
+      'rank': 141
     },
     {
       'key': 'qwen4-35b-a3b@low',
@@ -2428,7 +2458,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Alibaba',
       'modelId': 'qwen4-35b-a3b',
       'src': 'aggregate',
-      'rank': 139
+      'rank': 142
     },
     {
       'key': 'deepseek-v4-1-flash-1017@high',
@@ -2438,7 +2468,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'DeepSeek',
       'modelId': 'deepseek-v4-1-flash-1017',
       'src': 'aggregate',
-      'rank': 140
+      'rank': 143
     },
     {
       'key': 'solar-mini-4-5@max',
@@ -2448,7 +2478,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Upstage',
       'modelId': 'solar-mini-4-5',
       'src': 'aggregate',
-      'rank': 141
+      'rank': 144
     },
     {
       'key': 'deepseek-v4-pro@high',
@@ -2458,7 +2488,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'DeepSeek',
       'modelId': 'deepseek-v4-pro',
       'src': 'aggregate',
-      'rank': 142
+      'rank': 145
     },
     {
       'key': 'agnes-2-5-pro-theta',
@@ -2468,7 +2498,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Sapiens AI',
       'modelId': 'agnes-2-5-pro-theta',
       'src': 'aggregate',
-      'rank': 143
+      'rank': 146
     },
     {
       'key': 'gemini-3-8-flash@medium',
@@ -2478,7 +2508,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Google',
       'modelId': 'gemini-3-8-flash',
       'src': 'aggregate',
-      'rank': 144
+      'rank': 147
     },
     {
       'key': 'glm-5-4@low',
@@ -2488,7 +2518,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Zhipu AI',
       'modelId': 'glm-5-4',
       'src': 'aggregate',
-      'rank': 145
+      'rank': 148
     },
     {
       'key': 'claude-haiku-5-5@medium',
@@ -2498,7 +2528,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Anthropic',
       'modelId': 'claude-haiku-5-5',
       'src': 'aggregate',
-      'rank': 146
+      'rank': 149
     },
     {
       'key': 'qwen4-35b-a3b@xhigh',
@@ -2508,7 +2538,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Alibaba',
       'modelId': 'qwen4-35b-a3b',
       'src': 'aggregate',
-      'rank': 147
+      'rank': 150
     },
     {
       'key': 'qwen4-35b-a3b@high',
@@ -2518,7 +2548,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Alibaba',
       'modelId': 'qwen4-35b-a3b',
       'src': 'aggregate',
-      'rank': 148
+      'rank': 151
     },
     {
       'key': 'claude-opus-5-5@low',
@@ -2528,7 +2558,17 @@ window.FRONTIERCODE_AA = {
       'developer': 'Anthropic',
       'modelId': 'claude-opus-5-5',
       'src': 'aggregate',
-      'rank': 149
+      'rank': 152
+    },
+    {
+      'key': 'deepseek-v4-1-flash-1214@none',
+      'model': 'DeepSeek V4.1 Flash 1214',
+      'effort': 'none',
+      'score': 15.4,
+      'developer': 'DeepSeek',
+      'modelId': 'deepseek-v4-1-flash-1214',
+      'src': 'aggregate',
+      'rank': 153
     },
     {
       'key': 'inkling-2-mini',
@@ -2538,7 +2578,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Thinking Machines',
       'modelId': 'inkling-2-mini',
       'src': 'aggregate',
-      'rank': 150
+      'rank': 154
     },
     {
       'key': 'mistral-large-4-1029@high',
@@ -2548,7 +2588,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Mistral AI',
       'modelId': 'mistral-large-4-1029',
       'src': 'aggregate',
-      'rank': 151
+      'rank': 155
     },
     {
       'key': 'qwen3-8-27b@xhigh',
@@ -2558,7 +2598,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Alibaba',
       'modelId': 'qwen3-8-27b',
       'src': 'aggregate',
-      'rank': 152
+      'rank': 156
     },
     {
       'key': 'quasar-1-2-358b@max',
@@ -2568,7 +2608,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Multiverse Computing',
       'modelId': 'quasar-1-2-358b',
       'src': 'aggregate',
-      'rank': 153
+      'rank': 157
     },
     {
       'key': 'mistral-large-4',
@@ -2578,7 +2618,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Mistral AI',
       'modelId': 'mistral-large-4',
       'src': 'aggregate',
-      'rank': 154
+      'rank': 158
     },
     {
       'key': 'mistral-large-4-1029@medium',
@@ -2588,7 +2628,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Mistral AI',
       'modelId': 'mistral-large-4-1029',
       'src': 'aggregate',
-      'rank': 155
+      'rank': 159
     },
     {
       'key': 'gpt-6-luna@medium',
@@ -2598,7 +2638,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'OpenAI',
       'modelId': 'gpt-6-luna',
       'src': 'aggregate',
-      'rank': 156
+      'rank': 160
     },
     {
       'key': 'glm-5-3@low',
@@ -2608,7 +2648,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Zhipu AI',
       'modelId': 'glm-5-3',
       'src': 'aggregate',
-      'rank': 157
+      'rank': 161
     },
     {
       'key': 'qwen3-8-27b@low',
@@ -2618,7 +2658,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Alibaba',
       'modelId': 'qwen3-8-27b',
       'src': 'aggregate',
-      'rank': 158
+      'rank': 162
     },
     {
       'key': 'step-5-preview',
@@ -2628,7 +2668,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'StepFun',
       'modelId': 'step-5-preview',
       'src': 'aggregate',
-      'rank': 159
+      'rank': 163
     },
     {
       'key': 'k2-horizon-375b-a23b@high',
@@ -2638,7 +2678,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'MBZUAI',
       'modelId': 'k2-horizon-375b-a23b',
       'src': 'aggregate',
-      'rank': 160
+      'rank': 164
     },
     {
       'key': 'qwen3-8-27b@medium',
@@ -2648,7 +2688,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Alibaba',
       'modelId': 'qwen3-8-27b',
       'src': 'aggregate',
-      'rank': 161
+      'rank': 165
     },
     {
       'key': 'claude-sonnet-5-5@medium',
@@ -2658,7 +2698,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Anthropic',
       'modelId': 'claude-sonnet-5-5',
       'src': 'aggregate',
-      'rank': 162
+      'rank': 166
     },
     {
       'key': 'kimi-k3@low',
@@ -2668,7 +2708,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Moonshot AI',
       'modelId': 'kimi-k3',
       'src': 'aggregate',
-      'rank': 163
+      'rank': 167
     },
     {
       'key': 'nanbeige4-3-33b',
@@ -2678,7 +2718,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Nanbeige',
       'modelId': 'nanbeige4-3-33b',
       'src': 'aggregate',
-      'rank': 164
+      'rank': 168
     },
     {
       'key': 'deepseek-v4-pro@none',
@@ -2688,7 +2728,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'DeepSeek',
       'modelId': 'deepseek-v4-pro',
       'src': 'aggregate',
-      'rank': 165
+      'rank': 169
     },
     {
       'key': 'gemini-helium@low',
@@ -2698,7 +2738,17 @@ window.FRONTIERCODE_AA = {
       'developer': 'Google',
       'modelId': 'gemini-helium',
       'src': 'aggregate',
-      'rank': 166
+      'rank': 170
+    },
+    {
+      'key': 'kimi-k3-2-flash@low',
+      'model': 'Kimi K3.2 Flash',
+      'effort': 'low',
+      'score': 9.6,
+      'developer': 'Moonshot AI',
+      'modelId': 'kimi-k3-2-flash',
+      'src': 'aggregate',
+      'rank': 171
     },
     {
       'key': 'gemini-4-hydrogen@low',
@@ -2708,7 +2758,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Google',
       'modelId': 'gemini-4-hydrogen',
       'src': 'aggregate',
-      'rank': 167
+      'rank': 172
     },
     {
       'key': 'gemini-3-8-flash@low',
@@ -2718,7 +2768,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Google',
       'modelId': 'gemini-3-8-flash',
       'src': 'aggregate',
-      'rank': 168
+      'rank': 173
     },
     {
       'key': 'ling-3-2-air',
@@ -2728,7 +2778,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Ant Group',
       'modelId': 'ling-3-2-air',
       'src': 'aggregate',
-      'rank': 169
+      'rank': 174
     },
     {
       'key': 'claude-haiku-5-5@low',
@@ -2738,7 +2788,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Anthropic',
       'modelId': 'claude-haiku-5-5',
       'src': 'aggregate',
-      'rank': 170
+      'rank': 175
     },
     {
       'key': 'muse-spark-open@xhigh',
@@ -2748,7 +2798,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Meta',
       'modelId': 'muse-spark-open',
       'src': 'aggregate',
-      'rank': 171
+      'rank': 176
     },
     {
       'key': 'qwen4-35b-a3b@none',
@@ -2758,7 +2808,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Alibaba',
       'modelId': 'qwen4-35b-a3b',
       'src': 'aggregate',
-      'rank': 172
+      'rank': 177
     },
     {
       'key': 'claude-sonnet-5-5@low',
@@ -2768,7 +2818,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Anthropic',
       'modelId': 'claude-sonnet-5-5',
       'src': 'aggregate',
-      'rank': 173
+      'rank': 178
     },
     {
       'key': 'jt-4-1-flash-236b-a21b',
@@ -2778,7 +2828,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'China Mobile',
       'modelId': 'jt-4-1-flash-236b-a21b',
       'src': 'aggregate',
-      'rank': 174
+      'rank': 179
     },
     {
       'key': 'apodex-1-1',
@@ -2788,7 +2838,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Apodex',
       'modelId': 'apodex-1-1',
       'src': 'aggregate',
-      'rank': 175
+      'rank': 180
     },
     {
       'key': 'nemotron-3-5-super-vl-120b-a12b@high',
@@ -2798,7 +2848,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'NVIDIA',
       'modelId': 'nemotron-3-5-super-vl-120b-a12b',
       'src': 'aggregate',
-      'rank': 176
+      'rank': 181
     },
     {
       'key': 'deepseek-v4-1-flash-1017@none',
@@ -2808,7 +2858,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'DeepSeek',
       'modelId': 'deepseek-v4-1-flash-1017',
       'src': 'aggregate',
-      'rank': 177
+      'rank': 182
     },
     {
       'key': 'gemini-helium@minimal',
@@ -2818,7 +2868,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Google',
       'modelId': 'gemini-helium',
       'src': 'aggregate',
-      'rank': 178
+      'rank': 183
     },
     {
       'key': 'gemini-3-5-flash-lite@high',
@@ -2828,7 +2878,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Google',
       'modelId': 'gemini-3-5-flash-lite',
       'src': 'aggregate',
-      'rank': 179
+      'rank': 184
     },
     {
       'key': 'reflection-beam@max',
@@ -2838,7 +2888,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Reflection',
       'modelId': 'reflection-beam',
       'src': 'aggregate',
-      'rank': 180
+      'rank': 185
     },
     {
       'key': 'inkling-small',
@@ -2848,7 +2898,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Thinking Machines',
       'modelId': 'inkling-small',
       'src': 'aggregate',
-      'rank': 181
+      'rank': 186
     },
     {
       'key': 'k2-horizon-mova-36b-a4b',
@@ -2858,7 +2908,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'MBZUAI',
       'modelId': 'k2-horizon-mova-36b-a4b',
       'src': 'aggregate',
-      'rank': 182
+      'rank': 187
     },
     {
       'key': 'solar-pro4',
@@ -2868,7 +2918,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Upstage',
       'modelId': 'solar-pro4',
       'src': 'aggregate',
-      'rank': 183
+      'rank': 188
     },
     {
       'key': 'inkling@xhigh',
@@ -2878,7 +2928,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Thinking Machines',
       'modelId': 'inkling',
       'src': 'aggregate',
-      'rank': 184
+      'rank': 189
     },
     {
       'key': 'nanbeige4-3-3b',
@@ -2888,7 +2938,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Nanbeige',
       'modelId': 'nanbeige4-3-3b',
       'src': 'aggregate',
-      'rank': 185
+      'rank': 190
     },
     {
       'key': 'qwen3-8-27b@none',
@@ -2898,7 +2948,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Alibaba',
       'modelId': 'qwen3-8-27b',
       'src': 'aggregate',
-      'rank': 186
+      'rank': 191
     },
     {
       'key': 'inkling@high',
@@ -2908,7 +2958,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Thinking Machines',
       'modelId': 'inkling',
       'src': 'aggregate',
-      'rank': 187
+      'rank': 192
     },
     {
       'key': 'minicpm5-15b-a2-5b',
@@ -2918,7 +2968,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'OpenBMB',
       'modelId': 'minicpm5-15b-a2-5b',
       'src': 'aggregate',
-      'rank': 188
+      'rank': 193
     },
     {
       'key': 'k2-horizon-32b',
@@ -2928,7 +2978,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'MBZUAI',
       'modelId': 'k2-horizon-32b',
       'src': 'aggregate',
-      'rank': 189
+      'rank': 194
     },
     {
       'key': 'gpt-6-luna@low',
@@ -2938,7 +2988,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'OpenAI',
       'modelId': 'gpt-6-luna',
       'src': 'aggregate',
-      'rank': 190
+      'rank': 195
     },
     {
       'key': 'midm-k-3-0-pro@high',
@@ -2948,7 +2998,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'KT',
       'modelId': 'midm-k-3-0-pro',
       'src': 'aggregate',
-      'rank': 191
+      'rank': 196
     },
     {
       'key': 'mistral-medium-3-5@high',
@@ -2958,7 +3008,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Mistral AI',
       'modelId': 'mistral-medium-3-5',
       'src': 'aggregate',
-      'rank': 192
+      'rank': 197
     },
     {
       'key': 'gpt-6-luna@none',
@@ -2968,7 +3018,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'OpenAI',
       'modelId': 'gpt-6-luna',
       'src': 'aggregate',
-      'rank': 193
+      'rank': 198
     },
     {
       'key': 'inkling-small@high',
@@ -2978,7 +3028,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Thinking Machines',
       'modelId': 'inkling-small',
       'src': 'aggregate',
-      'rank': 194
+      'rank': 199
     },
     {
       'key': 'muse-glimmer@high',
@@ -2988,7 +3038,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Meta',
       'modelId': 'muse-glimmer',
       'src': 'aggregate',
-      'rank': 195
+      'rank': 200
     },
     {
       'key': 'k2-horizon-7b',
@@ -2998,7 +3048,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'MBZUAI',
       'modelId': 'k2-horizon-7b',
       'src': 'aggregate',
-      'rank': 196
+      'rank': 201
     },
     {
       'key': 'nemotron-3-ultra@thinking',
@@ -3008,7 +3058,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'NVIDIA',
       'modelId': 'nemotron-3-ultra',
       'src': 'aggregate',
-      'rank': 197
+      'rank': 202
     },
     {
       'key': 'k2-horizon-3-7b',
@@ -3018,7 +3068,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'MBZUAI',
       'modelId': 'k2-horizon-3-7b',
       'src': 'aggregate',
-      'rank': 198
+      'rank': 203
     },
     {
       'key': 'k-exaone-2-0',
@@ -3028,7 +3078,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'LG AI Research',
       'modelId': 'k-exaone-2-0',
       'src': 'aggregate',
-      'rank': 199
+      'rank': 204
     },
     {
       'key': 'gemini-3-1-flash-lite@high',
@@ -3038,7 +3088,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Google',
       'modelId': 'gemini-3-1-flash-lite',
       'src': 'aggregate',
-      'rank': 200
+      'rank': 205
     },
     {
       'key': 'claude-haiku-4-5@thinking',
@@ -3048,7 +3098,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Anthropic',
       'modelId': 'claude-haiku-4-5',
       'src': 'aggregate',
-      'rank': 201
+      'rank': 206
     },
     {
       'key': 'north-mini-code',
@@ -3058,7 +3108,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Cohere',
       'modelId': 'north-mini-code',
       'src': 'aggregate',
-      'rank': 202
+      'rank': 207
     },
     {
       'key': 'gemma-4-31b@thinking',
@@ -3068,7 +3118,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Google',
       'modelId': 'gemma-4-31b',
       'src': 'aggregate',
-      'rank': 203
+      'rank': 208
     },
     {
       'key': 'gpt-oss-120b@high',
@@ -3078,7 +3128,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'OpenAI',
       'modelId': 'gpt-oss-120b',
       'src': 'aggregate',
-      'rank': 204
+      'rank': 209
     },
     {
       'key': 'a-x-k2',
@@ -3088,7 +3138,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'SK Telecom',
       'modelId': 'a-x-k2',
       'src': 'aggregate',
-      'rank': 205
+      'rank': 210
     },
     {
       'key': 'gemma-4-26b-a4b@thinking',
@@ -3098,7 +3148,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Google',
       'modelId': 'gemma-4-26b-a4b',
       'src': 'aggregate',
-      'rank': 206
+      'rank': 211
     },
     {
       'key': 'gemma-4-12b@thinking',
@@ -3108,7 +3158,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Google',
       'modelId': 'gemma-4-12b',
       'src': 'aggregate',
-      'rank': 207
+      'rank': 212
     },
     {
       'key': 'command-a-plus',
@@ -3118,7 +3168,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Cohere',
       'modelId': 'command-a-plus',
       'src': 'aggregate',
-      'rank': 208
+      'rank': 213
     },
     {
       'key': 'mistral-small-4@thinking',
@@ -3128,7 +3178,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Mistral AI',
       'modelId': 'mistral-small-4',
       'src': 'aggregate',
-      'rank': 209
+      'rank': 214
     },
     {
       'key': 'nemotron-3-5-lightning',
@@ -3138,7 +3188,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'NVIDIA',
       'modelId': 'nemotron-3-5-lightning',
       'src': 'aggregate',
-      'rank': 210
+      'rank': 215
     },
     {
       'key': 'gemma-4-e4b@thinking',
@@ -3148,7 +3198,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Google',
       'modelId': 'gemma-4-e4b',
       'src': 'aggregate',
-      'rank': 211
+      'rank': 216
     },
     {
       'key': 'nemotron-3-nano-4b',
@@ -3158,17 +3208,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'NVIDIA',
       'modelId': 'nemotron-3-nano-4b',
       'src': 'aggregate',
-      'rank': 212
-    },
-    {
-      'key': 'lfm3-vl-2b',
-      'model': 'LFM3-VL-2B',
-      'effort': 'default',
-      'score': 0,
-      'developer': 'Liquid AI',
-      'modelId': 'lfm3-vl-2b',
-      'src': 'aggregate',
-      'rank': 213
+      'rank': 217
     },
     {
       'key': 'k2-horizon-0-9b',
@@ -3178,7 +3218,17 @@ window.FRONTIERCODE_AA = {
       'developer': 'MBZUAI',
       'modelId': 'k2-horizon-0-9b',
       'src': 'aggregate',
-      'rank': 214
+      'rank': 218
+    },
+    {
+      'key': 'lfm3-vl-2b',
+      'model': 'LFM3-VL-2B',
+      'effort': 'default',
+      'score': 0,
+      'developer': 'Liquid AI',
+      'modelId': 'lfm3-vl-2b',
+      'src': 'aggregate',
+      'rank': 219
     },
     {
       'key': 'lfm3-1-7b',
@@ -3188,7 +3238,7 @@ window.FRONTIERCODE_AA = {
       'developer': 'Liquid AI',
       'modelId': 'lfm3-1-7b',
       'src': 'aggregate',
-      'rank': 215
+      'rank': 220
     }
   ]
 };

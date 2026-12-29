@@ -4,10 +4,10 @@
 window.MODEL_MAP_AUTO = {
   'updated': '2026-12-29',
   'stats': {
-    'total': 586,
-    'knownVendor': 495,
-    'otherVendor': 91,
-    'skippedManual': 3126,
+    'total': 588,
+    'knownVendor': 505,
+    'otherVendor': 83,
+    'skippedManual': 3127,
     'skippedNonModel': 5
   },
   'canonical': [
@@ -764,9 +764,7 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'Mistral',
       'color': '#FF8A66',
       'aliases': [
-        'Devstral Small',
-        'Devstral Small 2505',
-        'devstral-small'
+        'Devstral Small'
       ],
       'auto': true
     },
@@ -1429,8 +1427,7 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'OpenAI',
       'color': '#35C7A4',
       'aliases': [
-        'GPT-Ada',
-        'gpt-ada'
+        'GPT-Ada'
       ],
       'auto': true
     },
@@ -2285,6 +2282,7 @@ window.MODEL_MAP_AUTO = {
       'aliases': [
         'HY4.1-flash',
         'Hy4.1 Flash',
+        'Hy4.1 Flash (High)',
         'Hy4.1 flash (high)',
         'hy4.1-flash',
         'hy4flash-dev'
@@ -2387,7 +2385,7 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'JT-4.1 Flash 236B A21B',
-      'vendor': '其他',
+      'vendor': 'China Mobile',
       'color': '#9298A1',
       'aliases': [
         'JT-4.1 Flash 236B A21B',
@@ -2437,7 +2435,7 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'JoyAI-VL Preview',
-      'vendor': '其他',
+      'vendor': 'Joy Future Academy',
       'color': '#9298A1',
       'aliases': [
         'JoyAI-VL Preview',
@@ -2747,7 +2745,7 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'LFM3-VL-2B',
-      'vendor': '其他',
+      'vendor': 'Liquid AI',
       'color': '#9298A1',
       'aliases': [
         'LFM3-VL-2B',
@@ -3063,8 +3061,8 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'Llama Nemotron Ultra 253B',
-      'vendor': 'Meta',
-      'color': '#6791F2',
+      'vendor': 'NVIDIA',
+      'color': '#9FD12C',
       'aliases': [
         'Llama Nemotron Ultra 253B',
         'Nemotron Ultra 253B',
@@ -3346,7 +3344,7 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'Mi:dm K 3.0 Pro',
-      'vendor': '其他',
+      'vendor': 'KT',
       'color': '#9298A1',
       'aliases': [
         'Mi:dm K 3.0 Pro',
@@ -3594,6 +3592,15 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Mistral 5 Flash Preview',
+      'vendor': 'MistralAI',
+      'color': '#9298A1',
+      'aliases': [
+        'Mistral 5 Flash Preview'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Mistral 5 Nano',
       'vendor': 'Mistral',
       'color': '#FF8A66',
@@ -3601,6 +3608,15 @@ window.MODEL_MAP_AUTO = {
         'Mistral 5 Nano',
         'Mistral 5 Nano (max)',
         'mistral-5-nano'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Mistral 5 Nano Preview',
+      'vendor': 'MistralAI',
+      'color': '#9298A1',
+      'aliases': [
+        'Mistral 5 Nano Preview'
       ],
       'auto': true
     },
@@ -4011,7 +4027,7 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'Nanbeige4.3-33B',
-      'vendor': '其他',
+      'vendor': 'Nanbeige',
       'color': '#9298A1',
       'aliases': [
         'Nanbeige4.3-33B',
@@ -4021,7 +4037,7 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'Nanbeige4.3-3B',
-      'vendor': '其他',
+      'vendor': 'Nanbeige',
       'color': '#9298A1',
       'aliases': [
         'Nanbeige4.3-3B',
@@ -4194,7 +4210,7 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'Nex N3-Flash-Preview',
-      'vendor': '其他',
+      'vendor': 'Nex-AGI',
       'color': '#9298A1',
       'aliases': [
         'Nex N3-Flash-Preview',
@@ -4297,20 +4313,16 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Olmo 3 7B Instruct',
-        'Olmo 3 7B Think',
-        'olmo-3-7b',
-        'olmo-3-7b-think'
+        'olmo-3-7b'
       ],
       'auto': true
     },
     {
-      'id': 'Olmo 3.1 32B Instruct',
+      'id': 'Olmo 3.1 32B Think',
       'vendor': '其他',
       'color': '#9298A1',
       'aliases': [
-        'Olmo 3.1 32B Instruct',
         'Olmo 3.1 32B Think',
-        'olmo-3-1-32b',
         'olmo-3-1-32b-think',
         'olmo-3.1-32b-think'
       ],
@@ -4568,7 +4580,7 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'Quasar 1.2 358B',
-      'vendor': '其他',
+      'vendor': 'Multiverse Computing',
       'color': '#9298A1',
       'aliases': [
         'Quasar 1.2 358B',
@@ -4703,17 +4715,6 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Qwen2.5 7B Instruct',
-      'vendor': 'Alibaba',
-      'color': '#FF9A3D',
-      'aliases': [
-        'Qwen2.5 7B Instruct',
-        'Qwen2.5-7B',
-        'qwen2-5-7b'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Qwen2.5 Coder 32B Instruct',
       'vendor': 'Alibaba',
       'color': '#FF9A3D',
@@ -4728,6 +4729,15 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Qwen2.5-3B'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Qwen2.5-7B',
+      'vendor': '阿里巴巴',
+      'color': '#9298A1',
+      'aliases': [
+        'Qwen2.5-7B'
       ],
       'auto': true
     },
@@ -4800,8 +4810,8 @@ window.MODEL_MAP_AUTO = {
     },
     {
       'id': 'Qwen3 30B A3B Instruct 2507',
-      'vendor': 'Alibaba',
-      'color': '#FF9A3D',
+      'vendor': '阿里巴巴',
+      'color': '#9298A1',
       'aliases': [
         'Qwen3 30B A3B Instruct 2507',
         'Qwen3-30B-A3B-2507',
@@ -4903,13 +4913,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Qwen3 VL 235B A22B Instruct',
+      'id': 'Qwen3 VL 235B A22B Thinking',
       'vendor': 'Alibaba',
       'color': '#FF9A3D',
       'aliases': [
-        'Qwen3 VL 235B A22B Instruct',
         'Qwen3 VL 235B A22B Thinking',
-        'qwen3-vl-235b-a22b',
         'qwen3-vl-235b-a22b-thinking'
       ],
       'auto': true
@@ -4920,32 +4928,26 @@ window.MODEL_MAP_AUTO = {
       'color': '#FF9A3D',
       'aliases': [
         'Qwen3 VL 30B A3B Instruct',
-        'Qwen3 VL 30B A3B Thinking',
-        'qwen3-vl-30b-a3b',
-        'qwen3-vl-30b-a3b-thinking'
+        'qwen3-vl-30b-a3b'
       ],
       'auto': true
     },
     {
-      'id': 'Qwen3 VL 32B Instruct',
+      'id': 'Qwen3 VL 32B Thinking',
       'vendor': 'Alibaba',
       'color': '#FF9A3D',
       'aliases': [
-        'Qwen3 VL 32B Instruct',
         'Qwen3 VL 32B Thinking',
-        'qwen3-vl-32b',
         'qwen3-vl-32b-thinking'
       ],
       'auto': true
     },
     {
-      'id': 'Qwen3 VL 8B Instruct',
+      'id': 'Qwen3 VL 8B Thinking',
       'vendor': 'Alibaba',
       'color': '#FF9A3D',
       'aliases': [
-        'Qwen3 VL 8B Instruct',
         'Qwen3 VL 8B Thinking',
-        'qwen3-vl-8b',
         'qwen3-vl-8b-thinking'
       ],
       'auto': true
@@ -4990,13 +4992,11 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Qwen3-Next 80B A3B Instruct',
+      'id': 'Qwen3-Next 80B A3B Thinking',
       'vendor': 'Alibaba',
       'color': '#FF9A3D',
       'aliases': [
-        'Qwen3-Next 80B A3B Instruct',
         'Qwen3-Next 80B A3B Thinking',
-        'qwen3-next-80b-a3b',
         'qwen3-next-80b-a3b-thinking'
       ],
       'auto': true

@@ -6,11 +6,11 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-29',
-  'refreshedAt': '2026-12-29 11:07',
+  'refreshedAt': '2026-12-29 20:54',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3661,
-    'afterMerge': 3627,
+    'afterToolDedupe': 3672,
+    'afterMerge': 3638,
     'needsZh': 2403,
     'translated': 2403,
     'untranslated': 0
@@ -56,7 +56,6 @@ window.CHANGELOG_MONTHLY = {
     '141d82f8-146': '自定义模型提供商现在可以动态获取和刷新短期 bearer token，而不再局限于配置或环境变量中的静态凭证',
     '142fb680-122': '添加了可配置的守护进程更新计划和codex app-server守护进程更新；保存的线程和活动目标可以在守护进程重新启动后恢复',
     '1441bdb4-140': '新增 CLAUDE_CODE_SUBAGENT_MODEL_FORCE，将 CLAUDE_CODE_SUBAGENT_MODEL（或主模型）应用于所有子 Agent，忽略按派生和代理定义指定的模型覆盖',
-    '144e93f9-41': '支持遵循 disable_paste_summary 设置',
     '1461a500-64': '终端支持远程服务器连接，并修复 GLIBC 兼容性',
     '1470252c-42': '支持在 Windows 上粘贴剪贴板图片（Ctrl+V）',
     '1470a428-176': '新增 --bare 标志用于脚本化 -p 调用——跳过钩子、LSP、插件同步和技能目录遍历；需要 ANTHROPIC_API_KEY 或通过 --settings 指定 apiKeyHelper（OAuth 和钥匙串认证被禁用）；自动记忆完全禁用',
@@ -174,7 +173,6 @@ window.CHANGELOG_MONTHLY = {
     '1f3483e4-59': 'TUI（终端用户界面）支持滚动加速',
     '1f554f57-39': '允许在自动补全中使用行号和范围',
     '1f8b2b0c-21': '为 grep 工具增加 ctx.abort',
-    '1fa7e144-30': '将 /mcp 设为 /status 命令的别名',
     '1fabecc0-268': '插件现在可以通过ctx.session.instructions.entry.put/list/remove附加和更新密钥会话说明。与编辑系统提示和破坏提示缓存不同，每个更改都会在下一步作为小更新添加。条目也在压缩和还原中存活，并且它们不会开始额外的模型回合',
     '1fc3a764-95': '为自定义响应兼容的模型提供程序配置实时Web访问和远程压缩功能',
     '1fd5b05c-60': '升级至 opentui 0.1.35，缓解内容消失和崩溃问题',
@@ -677,6 +675,7 @@ window.CHANGELOG_MONTHLY = {
     '4d843688-125': '新增用于输出模态、对话完成事件、原始回合项注入和符号链接感知文件系统元数据的实时与 app-server API',
     '4d8dd291-55': '在 Bedrock 中支持区域和 bearer token 配置',
     '4d9b20c8-88': '为 Slack MCP 发送消息工具调用新增紧凑的 Slack #channel 标题，带可点击的频道链接',
+    '4dd31490-136': '桌面版上更简洁的 Markdown 表格：表格现在使用平衡的列宽，通过柔和的边缘淡出效果摆脱狭窄的文字列，并在您调整窗格大小时实时重排。',
     '4df38564-96': '在 Ghostty、kitty 和 foot 的全屏模式下，为按钮和链接添加了手形指针，第三方提供商除外',
     '4e15f960-56': '在 Copilot 设备认证中添加 OAuth 轮询安全余量',
     '4e724358-105': '启用 features.image_generation_animation 以生成或编辑动画 GIF，并可选择帧数和时间控制。（ ）',
@@ -1106,6 +1105,7 @@ window.CHANGELOG_MONTHLY = {
     '78d04948-112': '添加了 customHeadersHelper，这是用于将 HTTP 标头添加到模型请求的命令的设置，适用于需要短时效令牌的网关',
     '790fbfc4-39': '为 bash 模式（!）新增文件路径实时自动补全',
     '79285f28-81': '添加了GPT-6 Sol和Luna ，包括Amazon Bedrock支持和旧型号的迁移提示',
+    '79555178-152': 'Web 获取进入代码模式：将独立的 webfetch 工具替换为代码模式中的 fetch()，仍受 webfetch 权限的控制，并默认启用“在探索中执行”。',
     '797b016c-121': '向Claude应用程序网关上游添加了一个可选组列表：只有列出的IdP组中的开发人员也会在故障转移时发送到该上游',
     '79a3cc5c-19': '优化 TUI 设计',
     '79aa1fde-122': '新增 ANTHROPIC_CUSTOM_MODEL_OPTION 环境变量，可在 /model 选择器中添加自定义条目，并可用 _NAME 和 _DESCRIPTION 后缀变量控制显示',
@@ -1177,6 +1177,7 @@ window.CHANGELOG_MONTHLY = {
     '81bfda8c-117': 'Wayland 和 Linux 浏览器修复：记住 Wayland 窗口大小、最大化和全屏状态，并在 umask 0002 下启动浏览器引擎',
     '81e0486c-100': '新增 CLAUDE_CODE_DISABLE_MOUSE_CLICKS，可在全屏模式下禁用鼠标点击/拖拽/悬停，同时保留滚轮滚动',
     '81e37aa5-94': '新增了 Claude Fable 5.2（claude-fable-5-2），现在是默认的 Fable 模型——100 万上下文，每百万个 token 8 美元/40 美元，每百万个 token 缓存读取 0.20 美元',
+    '81f13959-128': '从代码模式调用OpenCode：脚本现在可以使用fetch(\'opencode:///api/...\')调用允许列表中的OpenCode API路由，由新的opencode_api权限控制',
     '81fe72c0-148': '[Claude 标签] 改进了在管理员设置中向 Slack 频道或工作区添加插件和技能的功能：所有者和部分管理员现在可以在此处搜索组织的其他库。',
     '8226a77d-147': '新增 ConfigChange 钩子事件，当会话期间配置文件发生变化时触发，可支持企业安全审计并可选阻止设置变更',
     '8229e198-252': '实验性 Psychoscript GUI 插件：使用零编译纯 JavaScript (.js) 插件和 plugin.toml 清单扩展 OpenCode Desktop，采用与我们的内置浏览器、终端和审核插件相同的合约。使用 opencode plugin add 进行安装，批准权限，并使用 --plugin-hot 进行实时重载',
@@ -1305,7 +1306,6 @@ window.CHANGELOG_MONTHLY = {
     '8cddc038-39': 'task 工具支持恢复能力',
     '8cf1ec4a-83': '升级 opentui 至 0.1.42，修复 prompt extmarks 相关的部分中日韩字符与字素问题及字符损坏',
     '8d068128-98': '添加了自动模式检查对子 Agent的工具调用无应答的通知，该工具调用曾经在主视图中不留下任何内容',
-    '8d3f80b0-31': '支持作用域 npm 插件',
     '8d494fb0-70': '新增实验性 session.compacting 钩子，用于压缩前上下文注入',
     '8d4d77fc-53': '添加了“/”或“?”等标点符号作为模组按钮的热键',
     '8d557b44-41': '添加 vim 风格的逐行滚动快捷键',
@@ -1774,6 +1774,7 @@ window.CHANGELOG_MONTHLY = {
     'bc546810-46': '桌面客户端新增乐观提示提交',
     'bc61ca8-15': '上游存档',
     'bcaafacd-33': '在审查评论中新增文件提及',
+    'bcc502a0-174': '子 Agent和后台作业保持同步：子 Agent现在会在报告之前等待其后台工作完成，persistent: true使服务器保持运行，而压缩检查点则保留子 Agent和活动作业。',
     'bcf84214-27': '在应用中支持文本附件',
     'bd1cc136-57': '为 Google Vertex 提供商增加 OpenAI 兼容端点支持',
     'bd1f5e00-93': '添加/claude-api managed-agents-onboard以设置页面描述为蚂蚁应用文件的托管代理模式',
@@ -1900,7 +1901,6 @@ window.CHANGELOG_MONTHLY = {
     'c747e75c-28': '为应用添加模型变体支持',
     'c74920e7-61': '将% motion添加到vim模式：单独或使用d/c/y跳转到匹配的括号',
     'c7bea0b8-104': '将 .jj 和 .sl 加入 VCS 目录排除列表，使 Grep 和文件自动补全不会深入 Jujutsu 或 Sapling 元数据',
-    'c7cb24f0-41': '修正 history_next 快捷键说明',
     'c7dd01d8-61': '增加 Claude Code 风格的 --fork 标志，可在继续前复制会话',
     'c7e0ba18-125': '将行添加到模块的输入：终端中多行的文本字段，其中Enter提交， Shift + Enter或反斜杠在Enter开始新行之前',
     'c8147d23-67': '新增 opencode export --sanitize，用于对 PII 和机密对话数据进行脱敏',
@@ -2424,7 +2424,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 470,
+      'count': 485,
       'toolCount': 9,
       'multi': [],
       'tools': [
@@ -4619,6 +4619,34 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
           'items': [
             {
+              'key': '4dd31490-136',
+              'text': 'Cleaner Markdown tables on Desktop: Tables now use balanced column sizing, break out of narrow prose columns with soft edge fades, and reflow live as you resize panes',
+              'date': '2026-12-29',
+              'version': '2.7.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.7.0'
+            },
+            {
+              'key': '79555178-152',
+              'text': 'Web fetching moves into Code Mode: Replaced the standalone webfetch tool with fetch() inside Code Mode, still gated by the webfetch permission, and enabled execute on explore by default',
+              'date': '2026-12-29',
+              'version': '2.7.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.7.0'
+            },
+            {
+              'key': '81f13959-128',
+              'text': 'Call OpenCode from Code Mode: Scripts can now call allowlisted OpenCode API routes with fetch(\'opencode:///api/...\'), controlled by the new opencode_api permission',
+              'date': '2026-12-29',
+              'version': '2.7.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.7.0'
+            },
+            {
+              'key': 'bcc502a0-174',
+              'text': 'Subagents and background jobs stay in sync: Subagents now wait for their background work before reporting, persistent: true keeps servers running, and compaction checkpoints retain subagents and active jobs',
+              'date': '2026-12-29',
+              'version': '2.7.0',
+              'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.7.0'
+            },
+            {
               'key': '69f223ec-144',
               'text': 'Persistent mode on more models: The Persistent variant is now available on Responses API models that support it, keeping the agent working through a task to a verified result',
               'date': '2026-12-22',
@@ -4997,7 +5025,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v2.4.4'
             }
           ],
-          'count': 54
+          'count': 58
         },
         {
           'id': 'kimi-code',
@@ -5404,6 +5432,76 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://zcode.z.ai/changelog',
           'items': [
             {
+              'key': '1bab6340-19',
+              'text': '输入框光标移动更平滑，中文输入时保持可见',
+              'date': '2026-12-29',
+              'version': '4.2.3',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '31eb0750-23',
+              'text': '会话操作支持撤销与重做，远程和 WSL 会话同样适用',
+              'date': '2026-12-29',
+              'version': '4.2.3',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '4a26e84-26',
+              'text': '发给 AI 的图片更清晰了，截图和文档里的小字也更容易看清',
+              'date': '2026-12-29',
+              'version': '4.2.3',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': '8c5fa73c-27',
+              'text': '在消息或目标任意位置输入 /workflow 即可启用工作流',
+              'date': '2026-12-29',
+              'version': '4.2.3',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'a333bba8-20',
+              'text': '额度不足提示条新增「不再提示」，各窗口同步生效',
+              'date': '2026-12-29',
+              'version': '4.2.3',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'adc14f28-19',
+              'text': '多个文件预览自动排成卡片网格，布局自适应',
+              'date': '2026-12-29',
+              'version': '4.2.3',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'c3630c-28',
+              'text': '第三方工具返回的图片现在会直接展示给 AI，不再只给文件路径',
+              'date': '2026-12-29',
+              'version': '4.2.3',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'ca2d6fab-20',
+              'text': '新增静默轮提醒开关，默认开启，可在设置中关闭',
+              'date': '2026-12-29',
+              'version': '4.2.3',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'd6fc0d2c-22',
+              'text': '界面加载与状态切换新增平滑动画，长文字自动收起',
+              'date': '2026-12-29',
+              'version': '4.2.3',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
+              'key': 'f5073f64-19',
+              'text': '待办任务显示完成进度，点击可固定清单预览',
+              'date': '2026-12-29',
+              'version': '4.2.3',
+              'url': 'https://zcode.z.ai/changelog'
+            },
+            {
               'key': '1b6a70e0-20',
               'text': '可关闭工作流的自动继续，设置在重启后仍保留',
               'date': '2026-12-15',
@@ -5593,7 +5691,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://zcode.z.ai/changelog'
             }
           ],
-          'count': 27
+          'count': 37
         },
         {
           'id': 'workbuddy',
@@ -5602,6 +5700,13 @@ window.CHANGELOG_MONTHLY = {
           'status': 'ok',
           'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
           'items': [
+            {
+              'key': 'ff582280-23',
+              'text': '新增发送与换行快捷键变更提示，首次使用时给出说明',
+              'date': '2026-12-29',
+              'version': '5.14.2',
+              'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-2-版本发布-🚀-2026-12-29-灰度中'
+            },
             {
               'key': '1dbaeb44-34',
               'text': '新增灵感社区模板类灵感与 Buddy 应用关联能力，可基于模板快速复用创作',
@@ -5806,7 +5911,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-13-0-版本发布-🚀-2026-12-09-灰度中'
             }
           ],
-          'count': 29
+          'count': 30
         }
       ]
     },
@@ -27111,7 +27216,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2025-11',
       'label': '2025年11月',
-      'count': 215,
+      'count': 211,
       'toolCount': 2,
       'multi': [],
       'tools': [
@@ -28509,20 +28614,6 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.30'
             },
             {
-              'key': '144e93f9-41',
-              'text': 'Added respect for disable_paste_summary setting',
-              'date': '2025-11-04',
-              'version': '1.0.21',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.21'
-            },
-            {
-              'key': '1fa7e144-30',
-              'text': 'Made /mcp an alias for /status command',
-              'date': '2025-11-04',
-              'version': '1.0.21',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.21'
-            },
-            {
               'key': '3ef13784-56',
               'text': 'Added ability to interrupt running sessions from command palette',
               'date': '2025-11-04',
@@ -28530,28 +28621,14 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.23'
             },
             {
-              'key': '8d3f80b0-31',
-              'text': 'Added support for scoped npm plugins',
-              'date': '2025-11-04',
-              'version': '1.0.21',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.21'
-            },
-            {
               'key': '9f12ac6-43',
               'text': 'Added readline-style autocomplete keybinds to TUI',
               'date': '2025-11-04',
               'version': '1.0.23',
               'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.23'
-            },
-            {
-              'key': 'c7cb24f0-41',
-              'text': 'Corrected history_next keybinding description',
-              'date': '2025-11-04',
-              'version': '1.0.21',
-              'url': 'https://github.com/anomalyco/opencode/releases/tag/v1.0.21'
             }
           ],
-          'count': 204
+          'count': 200
         },
         {
           'id': 'traecode',
