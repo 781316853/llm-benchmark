@@ -1,4 +1,4 @@
-// 数据源:ProgramBench(cleanroom 程序重建·编码 Agent,更新于 2026-12-28)
+// 数据源:ProgramBench(cleanroom 程序重建·编码 Agent,更新于 2026-12-29)
 // 来源:https://programbench.com/(官方:https://programbench.com/) · 官方扩展页 https://programbench.com/extended/ · datalearner Almost 协议 https://www.datalearner.com/api/get-benchmark-detail/programbench?protocolCode=programbench-almost-resolved
 // 字段说明:model=模型名;effort=推理档位;agent=代理;score=Almost resolved(单个任务 ≥95% 隐藏行为测试通过即计为 Almost,取分任务通过率,%);src=数据来源渠道(official/datalearner/moonshot-official/tencent-official)
 // 口径:主指标只保留 Almost resolved;Fully Resolved 与 Raw Pass Rate 已不再入库(区分度低/口径混杂)。
@@ -9,11 +9,11 @@ window.PROGRAMBENCH = {
   'officialUrl': 'https://programbench.com/',
   'metric': 'almost',
   'metricLabel': 'Almost resolved (≥95%)',
-  'updated': '2026-12-28',
-  'refreshedAt': '2026-12-29 03:18',
+  'updated': '2026-12-29',
+  'refreshedAt': '2026-12-29 11:07',
   'stats': {
     'tasks': 200,
-    'entries': 56
+    'entries': 59
   },
   'desc': 'ProgramBench:仅给编译后二进制与文档,智能体需从零重建完整代码库并复现原程序行为(200 个真实开源项目任务,行为级隐藏测试,不联网、禁止反编译);主指标为 Almost resolved(单个任务 ≥95% 隐藏行为测试通过即计入,取分任务通过率),越高越好。',
   'models': [
@@ -354,12 +354,20 @@ window.PROGRAMBENCH = {
       'rank': 42
     },
     {
+      'model': 'Opus 4.7',
+      'effort': null,
+      'agent': null,
+      'score': 4.5,
+      'src': 'datalearner',
+      'rank': 43
+    },
+    {
       'model': 'Gemini 3.6 Flash',
       'effort': null,
       'agent': 'mini-SWE-agent',
       'score': 4,
       'src': 'official',
-      'rank': 43
+      'rank': 44
     },
     {
       'model': 'Muse Spark 1.1',
@@ -367,7 +375,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 4,
       'src': 'official',
-      'rank': 44
+      'rank': 45
     },
     {
       'model': 'Gemini 3.5 Flash',
@@ -375,7 +383,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 3,
       'src': 'official',
-      'rank': 45
+      'rank': 46
     },
     {
       'model': 'Beam',
@@ -383,7 +391,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 2.5,
       'src': 'datalearner',
-      'rank': 46
+      'rank': 47
     },
     {
       'model': 'Claude Opus 4.6',
@@ -391,7 +399,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 2.5,
       'src': 'official',
-      'rank': 47
+      'rank': 48
     },
     {
       'model': 'Muse Spark Open',
@@ -399,7 +407,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 2,
       'src': 'datalearner',
-      'rank': 48
+      'rank': 49
     },
     {
       'model': 'Claude Sonnet 4.6',
@@ -407,7 +415,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 1,
       'src': 'official',
-      'rank': 49
+      'rank': 50
     },
     {
       'model': 'Claude Haiku 4.5',
@@ -415,7 +423,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 0,
       'src': 'official',
-      'rank': 50
+      'rank': 51
     },
     {
       'model': 'Gemini 3 Flash',
@@ -423,7 +431,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 0,
       'src': 'official',
-      'rank': 51
+      'rank': 52
     },
     {
       'model': 'Gemini 3.1 Pro',
@@ -431,7 +439,15 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 0,
       'src': 'official',
-      'rank': 52
+      'rank': 53
+    },
+    {
+      'model': 'Gemini 3.1 Pro Preview',
+      'effort': null,
+      'agent': null,
+      'score': 0,
+      'src': 'datalearner',
+      'rank': 54
     },
     {
       'model': 'GPT 5 mini',
@@ -439,7 +455,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 0,
       'src': 'official',
-      'rank': 53
+      'rank': 55
     },
     {
       'model': 'GPT 5.4',
@@ -447,7 +463,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 0,
       'src': 'official',
-      'rank': 54
+      'rank': 56
     },
     {
       'model': 'GPT 5.4 mini',
@@ -455,7 +471,15 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 0,
       'src': 'official',
-      'rank': 55
+      'rank': 57
+    },
+    {
+      'model': 'Haiku 4.5',
+      'effort': null,
+      'agent': null,
+      'score': 0,
+      'src': 'datalearner',
+      'rank': 58
     },
     {
       'model': 'Nemotron 3 Ultra',
@@ -463,7 +487,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 0,
       'src': 'datalearner',
-      'rank': 56
+      'rank': 59
     }
   ]
 };

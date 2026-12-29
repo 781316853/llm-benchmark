@@ -2,16 +2,98 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-28',
+  'updated': '2026-12-29',
   'retentionDays': 2,
   'types': [
+    '要闻',
     '开发生态',
+    '模型发布',
     '技术与洞察',
     '前瞻与传闻',
     '行业动态',
     '其他'
   ],
   'items': [
+    {
+      'date': '2026-12-29',
+      'title': 'OpenAI Codex 启动第四轮节日额度重置',
+      'brief': 'OpenAI Codex 迎来第四轮节日额度重置，本轮重置已按计划于北京时间 12 月 29 日早 8 点（太平洋标准时间 12 月 28 日下午 4 点）前完成。OpenAI 核心产品负责人 Tibo 在北京时间 29 日早 7 点发文预告这一安排时调侃称，团队原本考虑发布一些间谍软件，最终还是按原计划发放额度重置。由于近期 Claude Desktop 刚因内置 Umber Finch 设备检查模块引发社区隐私争议，外界普遍猜测这句…',
+      'url': 'https://x.com/thsottiaux/status/2137685978311720999',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-29',
+      'title': 'Google Antigravity 再次重置所有用户的 Gemini 额度',
+      'brief': 'Google Antigravity 继近日重置后，再次为所有用户重置了 Gemini 额度，原有的每周刷新时间保持不变。项目负责人 Varun Mohan 表示，希望借此为用户在年底使用 Neon 和 Helium 提供支持。',
+      'url': 'https://x.com/_mohansolo/status/2137657618319728735',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2026-12-29',
+      'title': '三呆科技开源 MAGI-2 音视频生成基础模型',
+      'brief': '三呆科技开源音视频生成基础模型 MAGI-2，开放模型权重及推理代码。模型总参数 482B，激活参数约 27B，可根据文字提示同步生成视频和声音，也支持结合首帧图片，或参考图片、视频、音频生成。MAGI-2 采用 16 步采样，可直接输出 540p 或 720p 视频，帧率为 25 或 12.5 fps。',
+      'url': 'https://huggingface.co/sand-ai/MAGI-2',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-29',
+      'title': 'vLLM Semantic Router 团队发布并开源 MOBIUS-1 Flash 决策模型',
+      'brief': 'vLLM Semantic Router 团队发布并开源了决策模型 MOBIUS-1 Flash，参数量为 9B。模型可接收文本、图像、视频和 PDF，为问题给出判断及置信度；该模型采用 Loop Transformer，32 层网络中的 12 个中间层会用相同权重运行两次，相当于 44 层计算深度。',
+      'url': 'https://vllm-sr.ai/blog/mobius-1-flash/',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-29',
+      'title': 'Codex Cloud 支持开发并实时预览 iPhone 和 iPad App',
+      'brief': 'OpenAI 为 Codex Cloud 推出 iPhone 和 iPad App 开发与实时预览功能，具备云端访问权限的 ChatGPT Plus、Pro 和 Business 订阅用户均可使用。选择已发布的云环境后，用户可以直接在电脑或手机上描述应用需求、生成并开发 iOS 应用，同时在聊天旁交互式操作实时预览并提出修改。',
+      'url': 'https://x.com/OpenAIDevs/status/2137619257206976604',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-29',
+      'title': 'Kimi 正式开放 K3.2 Flash 模型 API',
+      'brief': '继此前发布首款 Flash 模型 Kimi K3.2 Flash 后，Kimi 现已正式开放该模型的 API 调用。新接口采用全上下文统一单价，Kimi API 开放平台每百万 token 输入 2 元、输出 8 元、缓存命中 0.04 元。',
+      'url': 'https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-29',
+      'title': 'DeepSeek Harness 推出官方 Linux AppImage 安装包',
+      'brief': 'DeepSeek Harness 推出官方 Linux x64 AppImage 桌面安装包，项目成员崔添翼（Tianyi Cui）已公开官方直链下载入口（download.deepseek.com/desktop/dsh-latest-linux-x64.AppImage）并征集反馈。该安装包面向 Linux x64 桌面环境。',
+      'url': 'https://x.com/tianyi/status/2137539406747816359',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-29',
+      'title': '阶跃星辰推出 Step Code 桌面版',
+      'brief': '阶跃星辰推出 Step Code 桌面版，深度集成 Step 5 模型。Step Code 可在桌面或终端处理持续数小时的开发任务，在保持上下文的同时，由 subagent 并行处理跨文件修改。',
+      'url': 'https://platform.stepfun.com/step-code',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-29',
+      'title': 'Elon Musk 预热 Grok 并传出新模型 AA 跑分 60',
+      'brief': 'SpaceXSI 多名团队成员在 X 平台发起接龙预热，matt palmer、Nate Esparza 与 Stepan Goncharov 依次互相引用发帖，正文均只写下“grok”一词。随后，Elon Musk 引用 Stepan Goncharov 的帖子并写下“grok”，不久后又引用自己的帖子发出“Souper Intelligence”。评论区中，用户 Andrew Gordon Wilson 追问这是否指 Model s…',
+      'url': 'https://x.com/elonmusk/status/2137420498883756352',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
+    {
+      'date': '2026-12-29',
+      'title': '审计称 Claude Desktop 更新移除 Umber Finch 设备检查模块',
+      'brief': '第三方安装包审计显示，Claude Desktop 更新移除了 Umber Finch 设备检查模块及其加载代码。Anthropic 工程师 Addy Osmani 此前回应，该模块用于部分账号的反滥用测试，目的是识别账号农场和违规转售 Claude 访问权限的行为； 测试没有读取聊天内容，目前已经关闭 。',
+      'url': 'https://tin.computer/blog/claude-desktop-umber-finch-binary-audit',
+      'source': '橘鸦AI早报',
+      'type': '其他'
+    },
     {
       'date': '2026-12-28',
       'title': 'OpenAI Codex 发放新一轮节日额度重置',
@@ -83,70 +165,6 @@ window.NEWS = {
       'url': 'https://x.com/akshayd__/status/2137053579831808288',
       'source': '橘鸦AI早报',
       'type': '其他'
-    },
-    {
-      'date': '2026-12-27',
-      'title': 'Google Antigravity 支持直接部署全栈 Web 应用',
-      'brief': 'Google Antigravity 团队近日发文推介 Antigravity Apps 全栈 Web 应用部署能力，该能力此前已于官方文档和博客公布，支持通过 Remote Agents 将应用直接部署至 Google Cloud 并生成 .cloud.run 地址，同时自动处理 Cloud Run 托管、Cloud Firestore 数据库和 Google Sign-In 登录配置。',
-      'url': 'https://antigravity.google/docs/apps/',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-27',
-      'title': 'Codex 假日第二轮额度重置今早推送完成',
-      'brief': 'Codex 假日期间的第二轮额度重置已于今日推送。北京时间 12 月 27 日 06:21，OpenAI 团队成员 Tibo 发帖宣布重置开始，并称约 15 分钟即可就绪。此前 Tibo 曾预告，第二轮重置将于太平洋时间 12 月 26 日下午 4 点（北京时间 12 月 27 日早上 8 点）前落地。',
-      'url': 'https://x.com/thsottiaux/status/2136950463580999714',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-27',
-      'title': 'DeepSeek Harness 发布 0.4.0-rc.1 版本',
-      'brief': 'DeepSeek Harness 发布 0.4.0-rc.1 候选版，新增会话全文搜索、辅助模型配置，并支持在工作区配置多个本地目录。侧边栏可检索会话标题、正文、思考和工具调用，模型搜索工具使用相同索引；用户可为标题、翻译、时间线和自动审查分别选择模型。',
-      'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-27',
-      'title': 'Science 研究发现大模型可能因患者反对放弃安全医疗建议',
-      'brief': '发表于 Science 的一项研究发现，GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7 在模拟患者反对时可能放弃安全的医疗建议。研究设置了 30 个临床场景，患者的病情不变，并以费用、就医不便等理由反对建议。',
-      'url': 'https://www.science.org/doi/10.1126/science.ael6556',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-12-27',
-      'title': 'Anthropic 员工回应 Claude Opus 被指删除数据',
-      'brief': 'Stanford 计算机科学博士生 Fang Wu 发帖称，在开发蛋白质推理基础模型 Proteo-R2 时，Claude Opus 未告知团队便删除了突变 SFT 数据中的完整蛋白质序列。研究人员在人工检查样本时发现问题，恢复缺失信息后，模型在同源蛋白质上的泛化能力显著改善。',
-      'url': 'https://x.com/WUFang40615703/status/2136311263143874671',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-12-27',
-      'title': 'Addy Osmani 分享 Claude Code 大型编程任务技巧',
-      'brief': 'Anthropic 的 Claude Code 团队成员 Addy Osmani 发文分享 12 条技巧，介绍如何让 Claude Code 承接更大的编程任务，涵盖应用验证、任务交付、代码审阅等环节。文章以桌面 App 和云端会话为主，并标注终端命令的差异。',
-      'url': 'https://x.com/addyosmani/status/2136723307953262903',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-12-27',
-      'title': '全国数据工作会议部署 2027 年重点任务',
-      'brief': '全国数据工作会议部署 2027 年重点任务，提出深化全国一体化数据市场建设，并大力推进行业高质量数据集建设。国家数据局负责人介绍，将加快出台完善数据规则、赋能 AI 创新发展的政策，支持合法获取的数据用于 AI 训练和推理。',
-      'url': 'https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_pc.html',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-12-27',
-      'title': 'OpenAI 团队成员称可能连续数日每天重置额度',
-      'brief': 'OpenAI 核心产品负责人 Tibo 宣布假期两轮额度重置后，有用户在 X 平台表示，与其在 24 小时内重置两次，不如提供一次可留存使用的重置机会。Tibo 对此回应称，不如接下来连续几天每天都重置一次；在另一名网友留言称知道他在开玩笑后，Tibo 回复“看着吧”。',
-      'url': 'https://x.com/thsottiaux/status/2136713824992731588',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
     }
   ]
 };

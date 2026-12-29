@@ -1,5 +1,5 @@
-// 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2026-12-28)
-// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2026-12-28
+// 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2026-12-29)
+// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2026-12-29
 // 用途:权威基准页章节标题旁标注榜单状态(Active/Near-saturated/Saturated/Retired),
 //   按 id 对齐站内榜单;仅作提示,不参与综合分与命中数。
 // 边界:本文件不含分数。leader/leader_score 属各发布方,站内不从目录取分。
@@ -11,9 +11,9 @@ window.BENCH_CATALOG = {
   'source': 'BenchLeader 基准目录',
   'url': 'https://www.benchleader.com/zh/benchmarks',
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
-  'asOf': '2026-12-28',
-  'updated': '2026-12-28',
-  'refreshedAt': '2026-12-29 03:18',
+  'asOf': '2026-12-29',
+  'updated': '2026-12-29',
+  'refreshedAt': '2026-12-29 11:07',
   'total': 371,
   'benchmarks': [
     {
@@ -246,7 +246,7 @@ window.BENCH_CATALOG = {
       'name': 'APEX-Agents',
       'publisher': 'Mercor',
       'status': 'Active',
-      'configs': 70,
+      'configs': 71,
       'lastResult': null,
       'url': 'https://www.benchleader.com/benchmarks/apex_agents',
       'inIndex': true,
@@ -290,7 +290,7 @@ window.BENCH_CATALOG = {
       'name': 'Epoch Capabilities Index',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Active',
-      'configs': 289,
+      'configs': 288,
       'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/epoch_eci'
     },
@@ -3463,7 +3463,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 195,
-      'lastResult': '2026-12-28',
+      'lastResult': '2026-12-29',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
         'design arena',
@@ -3478,7 +3478,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 85,
-      'lastResult': '2026-12-28',
+      'lastResult': '2026-12-29',
       'url': 'https://www.benchleader.com/benchmarks/designarena_agentic',
       'aliases': [
         'design arena',
@@ -3493,7 +3493,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 191,
-      'lastResult': '2026-12-28',
+      'lastResult': '2026-12-29',
       'url': 'https://www.benchleader.com/benchmarks/designarena_code',
       'aliases': [
         'design arena',
@@ -3585,8 +3585,8 @@ window.BENCH_CATALOG = {
       'name': 'LLM Chess',
       'publisher': 'LLM Chess',
       'status': 'Active',
-      'configs': 119,
-      'lastResult': '2026-12-21',
+      'configs': 121,
+      'lastResult': '2026-12-27',
       'url': 'https://www.benchleader.com/benchmarks/llmchess_elo',
       'aliases': [
         'llm chess',
@@ -3601,8 +3601,8 @@ window.BENCH_CATALOG = {
       'name': 'LLM Chess Game Duration',
       'publisher': 'LLM Chess',
       'status': 'Saturated',
-      'configs': 150,
-      'lastResult': '2026-12-21',
+      'configs': 152,
+      'lastResult': '2026-12-27',
       'url': 'https://www.benchleader.com/benchmarks/llmchess_duration',
       'aliases': [
         'llm chess',
