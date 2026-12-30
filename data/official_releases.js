@@ -6,16 +6,16 @@
 // 口径:HLE 只收无工具行;GPQA 只认 GPQA(Diamond),SuperGPQA / MMLU 等不入。
 // 注:图表为图片、或表格结构非常规的发布页无法解析,其分数仍按 official-seeds.js 人工转录(T2)补充。
 window.OFFICIAL_RELEASES = {
-  'updated': '2026-12-27',
-  'refreshedAt': '2026-12-27 09:45',
+  'updated': '2026-12-30',
+  'refreshedAt': '2026-12-30 20:06',
   'sources': [
     'qwen-official',
     'tencent-official',
     'minimax-official'
   ],
   'stats': {
-    'releases': 20,
-    'models': 10,
+    'releases': 21,
+    'models': 11,
     'gpqa': 40,
     'hle': 33
   },
@@ -77,6 +77,14 @@ window.OFFICIAL_RELEASES = {
       'url': 'https://qwen.ai/blog?id=qwen-image-2.1'
     },
     {
+      'model': 'Qwen-Image-3.5',
+      'vendor': 'Alibaba',
+      'src': 'qwen-official',
+      'date': '2026-12-30',
+      'title': 'Qwen-Image-3.5 正式发布：生编一体，百轮如初',
+      'url': 'https://qwen.ai/blog?id=qwen-image-3.5'
+    },
+    {
       'model': 'Qwen3.8-LiveTranslate',
       'vendor': 'Alibaba',
       'src': 'qwen-official',
@@ -102,6 +110,29 @@ window.OFFICIAL_RELEASES = {
     }
   ],
   'releases': [
+    {
+      'src': 'qwen-official',
+      'vendor': 'Alibaba',
+      'title': 'Qwen-Image-3.5 正式发布：生编一体，百轮如初',
+      'date': '2026-12-30',
+      'url': 'https://qwen.ai/blog?id=qwen-image-3.5',
+      'models': [
+        'Qwen-Image-3.5'
+      ],
+      'benchmarks': [],
+      'cover': 'https://img.alicdn.com/imgextra/i1/O1CN01MG8ZeZHseCJ29R4a_!!6000000000154-2-tps-1060-636.png',
+      'images': [
+        'https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/jingqi/qwen-image-3.5/blog/reference-01-85a0f4f3663f.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1830069819&Signature=wGQT2uEmgjh9L3FMdatvx%2BHHZfc%3D',
+        'https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/jingqi/qwen-image-3.5/blog/reference-02-c8b7eda0da03.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1830069819&Signature=17MlubTeKPrYMlGYW7M4M8lodkA%3D',
+        'https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/jingqi/qwen-image-3.5/blog/reference-03-2162d90527fb.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1830069819&Signature=58ChZ6wWZOB0nb9EvI7uv%2BpXdEc%3D',
+        'https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/jingqi/qwen-image-3.5/blog/reference-04-df5daf01d1cd.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1830069819&Signature=9CAwtJUzey7JmSm%2FY8LpGjLCoWk%3D',
+        'https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/jingqi/qwen-image-3.5/blog/reference-05-1c8e91107c08.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1830069819&Signature=g%2B2ntOtD4HMsd%2BnF74EfbKQxGoE%3D',
+        'https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/jingqi/qwen-image-3.5/blog/reference-06-a8d325445f9f.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1830069819&Signature=Osweq2v5wrBUhJ6DWk4xZBZDZjA%3D',
+        'https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/jingqi/qwen-image-3.5/blog/reference-07-4341843b0d9d.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1830069819&Signature=3%2BuBIMI8c%2BRUYIHn1QIlbr0k%2FKs%3D',
+        'https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/jingqi/qwen-image-3.5/blog/reference-08-0ce724dcaf2d.webp?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1830069819&Signature=4hJzKqqaUvxa7bSsiLD5IKDQsbw%3D'
+      ],
+      'scores': null
+    },
     {
       'src': 'minimax-official',
       'vendor': 'MiniMax',

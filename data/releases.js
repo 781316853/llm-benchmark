@@ -6,7 +6,7 @@
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
   'updated': '2026-12-30',
-  'refreshedAt': '2026-12-30 10:52',
+  'refreshedAt': '2026-12-30 20:06',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,10 +18,16 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 26,
-    'datedEntries': 504,
-    'latestDate': '2026-12-26'
+    'datedEntries': 505,
+    'latestDate': '2026-12-30'
   },
   'vendors': [
+    {
+      'vendor': 'Alibaba',
+      'date': '2026-12-30',
+      'model': 'Qwen-Image-3.5',
+      'src': 'Official'
+    },
     {
       'vendor': 'inclusionAI',
       'date': '2026-12-26',
@@ -92,12 +98,6 @@ window.RELEASES = {
       'vendor': 'OpenAI',
       'date': '2026-12-11',
       'model': 'GPT 6.3 Astra',
-      'src': 'ModelDial'
-    },
-    {
-      'vendor': 'Alibaba',
-      'date': '2026-12-04',
-      'model': 'Qwen4 35B A3B',
       'src': 'ModelDial'
     },
     {

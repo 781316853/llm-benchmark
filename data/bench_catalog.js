@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-30',
   'updated': '2026-12-30',
-  'refreshedAt': '2026-12-30 10:52',
+  'refreshedAt': '2026-12-30 20:06',
   'total': 371,
   'benchmarks': [
     {
@@ -345,7 +345,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Arena (LMArena)',
       'status': 'Active',
       'configs': 158,
-      'lastResult': '2026-12-28',
+      'lastResult': '2026-12-29',
       'url': 'https://www.benchleader.com/benchmarks/lmarena_webdev',
       'aliases': [
         'arena',
@@ -384,7 +384,7 @@ window.BENCH_CATALOG = {
       'name': 'LiveBench 2.0',
       'publisher': 'LiveBench',
       'status': 'Near-saturated',
-      'configs': 36,
+      'configs': 37,
       'lastResult': '2026-12-16',
       'url': 'https://www.benchleader.com/benchmarks/livebench2_global',
       'inIndex': true,
@@ -395,7 +395,7 @@ window.BENCH_CATALOG = {
       'name': 'LiveBench 2.0 Reasoning',
       'publisher': 'LiveBench',
       'status': 'Saturated',
-      'configs': 36,
+      'configs': 37,
       'lastResult': '2026-12-16',
       'url': 'https://www.benchleader.com/benchmarks/livebench2_reasoning'
     },
@@ -404,7 +404,7 @@ window.BENCH_CATALOG = {
       'name': 'LiveBench 2.0 Coding',
       'publisher': 'LiveBench',
       'status': 'Active',
-      'configs': 36,
+      'configs': 37,
       'lastResult': '2026-12-16',
       'url': 'https://www.benchleader.com/benchmarks/livebench2_coding'
     },
@@ -413,7 +413,7 @@ window.BENCH_CATALOG = {
       'name': 'LiveBench Long Agentic',
       'publisher': 'LiveBench',
       'status': 'Active',
-      'configs': 36,
+      'configs': 37,
       'lastResult': '2026-12-16',
       'url': 'https://www.benchleader.com/benchmarks/livebench_long_agentic'
     },
@@ -422,7 +422,7 @@ window.BENCH_CATALOG = {
       'name': 'LiveBench Browser',
       'publisher': 'LiveBench',
       'status': 'Saturated',
-      'configs': 36,
+      'configs': 37,
       'lastResult': '2026-12-16',
       'url': 'https://www.benchleader.com/benchmarks/livebench_browser'
     },
@@ -431,7 +431,7 @@ window.BENCH_CATALOG = {
       'name': 'LiveBench 2.0 Data Analysis',
       'publisher': 'LiveBench',
       'status': 'Near-saturated',
-      'configs': 36,
+      'configs': 37,
       'lastResult': '2026-12-16',
       'url': 'https://www.benchleader.com/benchmarks/livebench2_data'
     },
@@ -440,7 +440,7 @@ window.BENCH_CATALOG = {
       'name': 'LiveBench Research',
       'publisher': 'LiveBench',
       'status': 'Saturated',
-      'configs': 36,
+      'configs': 37,
       'lastResult': '2026-12-16',
       'url': 'https://www.benchleader.com/benchmarks/livebench_research'
     },
@@ -449,7 +449,7 @@ window.BENCH_CATALOG = {
       'name': 'LiveBench Design',
       'publisher': 'LiveBench',
       'status': 'Near-saturated',
-      'configs': 36,
+      'configs': 37,
       'lastResult': '2026-12-16',
       'url': 'https://www.benchleader.com/benchmarks/livebench_design'
     },
@@ -2841,7 +2841,7 @@ window.BENCH_CATALOG = {
       'name': 'DTBench',
       'publisher': 'Conceptual Reasoning Index',
       'status': 'Saturated',
-      'configs': 213,
+      'configs': 216,
       'lastResult': null,
       'url': 'https://www.benchleader.com/benchmarks/dtbench',
       'aliases': [
@@ -2902,7 +2902,7 @@ window.BENCH_CATALOG = {
       'name': 'ALE-Bench',
       'publisher': 'Sakana AI',
       'status': 'Active',
-      'configs': 156,
+      'configs': 157,
       'lastResult': null,
       'url': 'https://www.benchleader.com/benchmarks/ale_bench',
       'aliases': [
@@ -3477,7 +3477,7 @@ window.BENCH_CATALOG = {
       'name': 'Design Arena Agentic',
       'publisher': 'Design Arena',
       'status': 'Active',
-      'configs': 85,
+      'configs': 88,
       'lastResult': '2026-12-30',
       'url': 'https://www.benchleader.com/benchmarks/designarena_agentic',
       'aliases': [
@@ -3509,7 +3509,7 @@ window.BENCH_CATALOG = {
       'name': 'UGI (Uncensored General Intelligence)',
       'publisher': 'UGI Leaderboard',
       'status': 'Active',
-      'configs': 221,
+      'configs': 222,
       'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/ugi_score',
       'aliases': [
@@ -3525,7 +3525,7 @@ window.BENCH_CATALOG = {
       'name': 'UGI Willingness (W/10)',
       'publisher': 'UGI Leaderboard',
       'status': 'Active',
-      'configs': 221,
+      'configs': 222,
       'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/ugi_willingness',
       'aliases': [
@@ -3542,7 +3542,7 @@ window.BENCH_CATALOG = {
       'name': 'UGI NatInt',
       'publisher': 'UGI Leaderboard',
       'status': 'Active',
-      'configs': 221,
+      'configs': 222,
       'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/ugi_natint',
       'aliases': [
@@ -3556,7 +3556,7 @@ window.BENCH_CATALOG = {
       'name': 'UGI Writing',
       'publisher': 'UGI Leaderboard',
       'status': 'Active',
-      'configs': 215,
+      'configs': 216,
       'lastResult': '2026-12-11',
       'url': 'https://www.benchleader.com/benchmarks/ugi_writing',
       'aliases': [
@@ -3585,7 +3585,7 @@ window.BENCH_CATALOG = {
       'name': 'LLM Chess',
       'publisher': 'LLM Chess',
       'status': 'Active',
-      'configs': 121,
+      'configs': 122,
       'lastResult': '2026-12-27',
       'url': 'https://www.benchleader.com/benchmarks/llmchess_elo',
       'aliases': [
@@ -3601,7 +3601,7 @@ window.BENCH_CATALOG = {
       'name': 'LLM Chess Game Duration',
       'publisher': 'LLM Chess',
       'status': 'Saturated',
-      'configs': 152,
+      'configs': 153,
       'lastResult': '2026-12-27',
       'url': 'https://www.benchleader.com/benchmarks/llmchess_duration',
       'aliases': [
@@ -3616,7 +3616,7 @@ window.BENCH_CATALOG = {
       'name': 'BullshitBench v2',
       'publisher': 'BullshitBench',
       'status': 'Saturated',
-      'configs': 140,
+      'configs': 141,
       'lastResult': '2026-12-24',
       'url': 'https://www.benchleader.com/benchmarks/bullshitbench_v2',
       'aliases': [

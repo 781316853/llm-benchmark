@@ -12,7 +12,7 @@ window.FRONTIERCODE_AA = {
   'boardUrl': 'https://www.benchleader.com/zh/benchmarks/aa_frontiercode_20',
   'version': '2.0',
   'updated': '2026-12-30',
-  'refreshedAt': '2026-12-30 10:52',
+  'refreshedAt': '2026-12-30 20:06',
   'dataDate': '2026-12-30',
   'stats': {
     'tasks': 132,
@@ -1012,19 +1012,19 @@ window.FRONTIERCODE_AA = {
       'rank': 110
     },
     {
-      'model': 'K2 Horizon 0.9B',
+      'model': 'LFM3-VL-2B',
       'effort': 'default',
       'score': 0,
-      'developer': 'MBZUAI',
+      'developer': 'Liquid AI',
       'configs': 1,
       'src': 'aggregate',
       'rank': 111
     },
     {
-      'model': 'LFM3-VL-2B',
+      'model': 'K2 Horizon 0.9B',
       'effort': 'default',
       'score': 0,
-      'developer': 'Liquid AI',
+      'developer': 'MBZUAI',
       'configs': 1,
       'src': 'aggregate',
       'rank': 112
@@ -3211,22 +3211,22 @@ window.FRONTIERCODE_AA = {
       'rank': 217
     },
     {
-      'key': 'k2-horizon-0-9b',
-      'model': 'K2 Horizon 0.9B',
-      'effort': 'default',
-      'score': 0,
-      'developer': 'MBZUAI',
-      'modelId': 'k2-horizon-0-9b',
-      'src': 'aggregate',
-      'rank': 218
-    },
-    {
       'key': 'lfm3-vl-2b',
       'model': 'LFM3-VL-2B',
       'effort': 'default',
       'score': 0,
       'developer': 'Liquid AI',
       'modelId': 'lfm3-vl-2b',
+      'src': 'aggregate',
+      'rank': 218
+    },
+    {
+      'key': 'k2-horizon-0-9b',
+      'model': 'K2 Horizon 0.9B',
+      'effort': 'default',
+      'score': 0,
+      'developer': 'MBZUAI',
+      'modelId': 'k2-horizon-0-9b',
       'src': 'aggregate',
       'rank': 219
     },
