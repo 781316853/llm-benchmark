@@ -1,4 +1,4 @@
-// 数据源:BenchLeader 全站补充(T3 第三方聚合/镜像,抓取于 2026-12-29)
+// 数据源:BenchLeader 全站补充(T3 第三方聚合/镜像,抓取于 2026-12-30)
 // 来源:https://www.benchleader.com/zh/benchmarks
 // 字段:boards[]=每张 BenchLeader 榜单 -> { target=站内主数据源 id, id=BenchLeader slug, url, dataDate,
 //   rows:[{model, modelId, developer, effort, score(%,Elo 等源站原始值), extras, configs}] }
@@ -8,18 +8,18 @@
 window.BENCHLEADER_SUPP = {
   'source': 'BenchLeader 补充',
   'url': 'https://www.benchleader.com/zh/benchmarks',
-  'updated': '2026-12-29',
-  'refreshedAt': '2026-12-30 05:25',
+  'updated': '2026-12-30',
+  'refreshedAt': '2026-12-30 10:52',
   'stats': {
     'boards': 25,
-    'models': 623
+    'models': 616
   },
   'boards': [
     {
       'target': 'deepswe',
       'id': 'deepswe',
       'url': 'https://www.benchleader.com/zh/benchmarks/deepswe',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'DeepSeek V4 Pro 0424',
@@ -49,7 +49,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'frontiercode',
       'id': 'frontiercode_2',
       'url': 'https://www.benchleader.com/zh/benchmarks/frontiercode_2',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Mistral Large 4 Preview',
@@ -68,7 +68,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'frontiercode_v11',
       'id': 'frontiercode',
       'url': 'https://www.benchleader.com/zh/benchmarks/frontiercode',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Mistral Large 4 Preview',
@@ -109,7 +109,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'cursorbench',
       'id': 'cursorbench',
       'url': 'https://www.benchleader.com/zh/benchmarks/cursorbench',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Gemini 4 Neon',
@@ -161,7 +161,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'designarena',
       'id': 'designarena_code',
       'url': 'https://www.benchleader.com/zh/benchmarks/designarena_code',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Mistral Large 4 1029',
@@ -171,7 +171,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1340,
           'extras': {
             'Index': '–',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -183,7 +183,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1309,
           'extras': {
             'Index': '56.4',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -195,7 +195,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1286,
           'extras': {
             'Index': '61.0',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -207,7 +207,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1283,
           'extras': {
             'Index': '53.6',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -219,7 +219,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1273,
           'extras': {
             'Index': '61.6',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -231,7 +231,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1264,
           'extras': {
             'Index': '58.7',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 2
         },
@@ -243,7 +243,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1247,
           'extras': {
             'Index': '55.2',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -255,7 +255,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1231,
           'extras': {
             'Index': '–',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -267,7 +267,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1230,
           'extras': {
             'Index': '60.8',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -279,7 +279,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1209,
           'extras': {
             'Index': '–',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -291,7 +291,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1187,
           'extras': {
             'Index': '–',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -303,7 +303,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1184,
           'extras': {
             'Index': '42.4',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -315,7 +315,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1160,
           'extras': {
             'Index': '45.4',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -327,7 +327,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1139,
           'extras': {
             'Index': '48.3',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -339,7 +339,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1125,
           'extras': {
             'Index': '–',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -351,7 +351,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1110,
           'extras': {
             'Index': '39.2',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -363,7 +363,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1106,
           'extras': {
             'Index': '34.1',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -375,7 +375,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1094,
           'extras': {
             'Index': '32.3',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -387,7 +387,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1051,
           'extras': {
             'Index': '29.2',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -399,7 +399,7 @@ window.BENCHLEADER_SUPP = {
           'score': 1026,
           'extras': {
             'Index': '35.0',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -411,7 +411,7 @@ window.BENCHLEADER_SUPP = {
           'score': 970,
           'extras': {
             'Index': '41.5',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -423,7 +423,7 @@ window.BENCHLEADER_SUPP = {
           'score': 904,
           'extras': {
             'Index': '35.5',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         },
@@ -435,7 +435,7 @@ window.BENCHLEADER_SUPP = {
           'score': 874,
           'extras': {
             'Index': '–',
-            'Published': '2026-12-29'
+            'Published': '2026-12-30'
           },
           'configs': 1
         }
@@ -445,7 +445,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'vals_codemigration',
       'id': 'vals_code_migration',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_code_migration',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Mistral Large 4 Preview',
@@ -544,7 +544,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'vals_vibe_code',
       'id': 'vals_vibe_code_111',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_vibe_code_111',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Mistral Large 4 1029',
@@ -578,7 +578,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'vals_index',
       'id': 'vals_index',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_index',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Muse Glimmer 1.5',
@@ -612,7 +612,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'vals_finance_agent',
       'id': 'vals_finance_agent_21',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_finance_agent_21',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Muse Glimmer 1.5',
@@ -659,7 +659,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'vals_finance_index',
       'id': 'vals_finance_index',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_finance_index',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Muse Glimmer 1.5',
@@ -706,7 +706,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'vals_emb',
       'id': 'vals_emb_11',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_emb_11',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Muse Glimmer 1.5',
@@ -753,7 +753,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'vals_tax_agent',
       'id': 'vals_tax_agent',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_tax_agent',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Mistral Large 4 1029',
@@ -878,7 +878,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'programbench',
       'id': 'vals_programbench',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_programbench',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Claude Opus 5.6',
@@ -1302,7 +1302,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'gpqa_diamond',
       'id': 'gpqa_diamond',
       'url': 'https://www.benchleader.com/zh/benchmarks/gpqa_diamond',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Qwen4 Max',
@@ -2385,18 +2385,6 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
-          'model': 'Qwen2.5 7B Instruct',
-          'modelId': 'qwen2-5-7b',
-          'developer': 'Alibaba',
-          'effort': 'default',
-          'score': 35.48,
-          'extras': {
-            'Index': '27.5',
-            'Published': '2026-08-30'
-          },
-          'configs': 1
-        },
-        {
           'model': 'Claude 2',
           'modelId': 'claude-2',
           'developer': 'Anthropic',
@@ -2786,7 +2774,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'arc_agi_2',
       'id': 'arc_agi_2',
       'url': 'https://www.benchleader.com/zh/benchmarks/arc_agi_2',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Gemini 3.1 Pro',
@@ -2885,7 +2873,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'frontiermath_v2',
       'id': 'frontiermath_t1_3',
       'url': 'https://www.benchleader.com/zh/benchmarks/frontiermath_t1_3',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Muse Wonder',
@@ -3217,7 +3205,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'critpt',
       'id': 'aa_critpt',
       'url': 'https://www.benchleader.com/zh/benchmarks/aa_critpt',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Ling 3.1 Flash 1019',
@@ -4144,18 +4132,6 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
-          'model': 'Qwen3 VL 235B A22B Instruct',
-          'modelId': 'qwen3-vl-235b-a22b',
-          'developer': 'Alibaba',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '48.2',
-            'Model released': '2025-09-23'
-          },
-          'configs': 1
-        },
-        {
           'model': 'Qwen3-Next 80B A3B Thinking',
           'modelId': 'qwen3-next-80b-a3b-thinking',
           'developer': 'Alibaba',
@@ -4176,18 +4152,6 @@ window.BENCHLEADER_SUPP = {
           'extras': {
             'Index': '46.8',
             'Model released': '2026-04-29'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Qwen3-Next 80B A3B Instruct',
-          'modelId': 'qwen3-next-80b-a3b',
-          'developer': 'Alibaba',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '46.6',
-            'Model released': '2025-09-11'
           },
           'configs': 1
         },
@@ -4356,18 +4320,6 @@ window.BENCHLEADER_SUPP = {
           'extras': {
             'Index': '40.9',
             'Model released': '2025-09-17'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Olmo 3.1 32B Instruct',
-          'modelId': 'olmo-3-1-32b',
-          'developer': 'Ai2',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '40.7',
-            'Model released': '2026-01-13'
           },
           'configs': 1
         },
@@ -4816,18 +4768,6 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
-          'model': 'Devstral Small 2505',
-          'modelId': 'devstral-small',
-          'developer': 'Mistral AI',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '–',
-            'Model released': '2025-05-21'
-          },
-          'configs': 1
-        },
-        {
           'model': 'Devstral Small 2507',
           'modelId': 'devstral-small-2507',
           'developer': 'Mistral AI',
@@ -5040,18 +4980,6 @@ window.BENCHLEADER_SUPP = {
           'extras': {
             'Index': '–',
             'Model released': '2025-10-21'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Qwen3 VL 8B Instruct',
-          'modelId': 'qwen3-vl-8b',
-          'developer': 'Alibaba',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '–',
-            'Model released': '2025-10-14'
           },
           'configs': 1
         },
@@ -5332,18 +5260,6 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
-          'model': 'Qwen3 VL 32B Instruct',
-          'modelId': 'qwen3-vl-32b',
-          'developer': 'Alibaba',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '–',
-            'Model released': '2025-10-21'
-          },
-          'configs': 1
-        },
-        {
           'model': 'Solar Open 100B',
           'modelId': 'solar-open-100b',
           'developer': 'Upstage',
@@ -5541,7 +5457,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'arcagi3',
       'id': 'arc_agi_3',
       'url': 'https://www.benchleader.com/zh/benchmarks/arc_agi_3',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Gemini 3.1 Pro',
@@ -5561,7 +5477,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'lastexam',
       'id': 'kaggle_agents_last_exam',
       'url': 'https://www.benchleader.com/zh/benchmarks/kaggle_agents_last_exam',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Claude Fable 5.1',
@@ -5653,7 +5569,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'automationbench',
       'id': 'aa_automationbench',
       'url': 'https://www.benchleader.com/zh/benchmarks/aa_automationbench',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'GPT-6.3 Astra',
@@ -6213,7 +6129,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'tbench',
       'id': 'terminal_bench',
       'url': 'https://www.benchleader.com/zh/benchmarks/terminal_bench',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Mistral Large 4 Preview',
@@ -6249,7 +6165,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'tbscience',
       'id': 'vals_terminal_bench_science',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_terminal_bench_science',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'GPT-6.3 Astra',
@@ -6751,7 +6667,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'tbscience',
       'id': 'aa_terminalbench_science',
       'url': 'https://www.benchleader.com/zh/benchmarks/aa_terminalbench_science',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Gemini 4 Carbon',
@@ -7623,7 +7539,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'arena_webdev',
       'id': 'lmarena_webdev',
       'url': 'https://www.benchleader.com/zh/benchmarks/lmarena_webdev',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Qwen4 Max',
@@ -7748,7 +7664,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'arena_agent',
       'id': 'lmarena_agent',
       'url': 'https://www.benchleader.com/zh/benchmarks/lmarena_agent',
-      'dataDate': '2026-12-29',
+      'dataDate': '2026-12-30',
       'rows': [
         {
           'model': 'Qwen4 Max',

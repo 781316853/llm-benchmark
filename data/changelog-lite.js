@@ -2,8 +2,8 @@
 // 每个工具只保留最近 2 条(页面显示上限)+ entryCount(全量条数);
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
-  'updated': '2026-12-29',
-  'refreshedAt': '2026-12-30 05:25',
+  'updated': '2026-12-30',
+  'refreshedAt': '2026-12-30 10:52',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -14,7 +14,7 @@ window.CHANGELOG = {
       'kind': 'github',
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'stale',
-      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=3',
+      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=1',
       'lastOkAt': '2026-12-28 06:33',
       'entryCount': 142,
       'entries': [
@@ -56,7 +56,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 05:25',
+      'lastOkAt': '2026-12-30 10:52',
       'entryCount': 293,
       'entries': [
         {
@@ -89,7 +89,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 05:25',
+      'lastOkAt': '2026-12-30 10:52',
       'entryCount': 500,
       'entries': [
         {
@@ -134,7 +134,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 05:25',
+      'lastOkAt': '2026-12-30 10:52',
       'entryCount': 108,
       'entries': [
         {
@@ -170,7 +170,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 05:25',
+      'lastOkAt': '2026-12-30 10:52',
       'entryCount': 60,
       'entries': [
         {
@@ -212,7 +212,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 05:25',
+      'lastOkAt': '2026-12-30 10:52',
       'entryCount': 43,
       'entries': [
         {
@@ -257,7 +257,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 05:25',
+      'lastOkAt': '2026-12-30 10:52',
       'entryCount': 212,
       'entries': [
         {
@@ -334,9 +334,20 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 05:25',
-      'entryCount': 21,
+      'lastOkAt': '2026-12-30 10:52',
+      'entryCount': 22,
       'entries': [
+        {
+          'version': '4.2.4',
+          'title': '4.2.4',
+          'date': '2026-12-30',
+          'dateRaw': '发布于 2026年12月30日',
+          'tags': [
+            '问题修复'
+          ],
+          'url': 'https://zcode.z.ai/changelog',
+          'body': '问题修复\n- 修复了远程控制的相关问题'
+        },
         {
           'version': '4.2.3',
           'title': '4.2.3',
@@ -348,18 +359,6 @@ window.CHANGELOG = {
           ],
           'url': 'https://zcode.z.ai/changelog',
           'body': '新功能\n- 在消息或目标任意位置输入 /workflow 即可启用工作流。\n- 会话操作支持撤销与重做，远程和 WSL 会话同样适用。\n- 待办任务显示完成进度，点击可固定清单预览。\n- 多个文件预览自动排成卡片网格，布局自适应。\n- 输入框光标移动更平滑，中文输入时保持可见。\n- 额度不足提示条新增「不再提示」，各窗口同步生效。\n- 新增静默轮提醒开关，默认开启，可在设置中关闭。\n- 界面加载与状态切换新增平滑动画，长文字自动收起。\n- 发给 AI 的图片更清晰了，截图和文档里的小字也更容易看清。\n- 第三方工具返回的图片现在会直接展示给 AI，不再只给文件路径。\n问题修复\n- 修复注释草稿跨页丢失、多窗口撤销互相覆盖的问题。\n- 表格批注跟随横向滚动，差异预览按设置对长行换行。\n- 修复视频全屏进出时预览画面消失的问题。\n- 打开 Git 分支窗口时自动收起相关面板，对话框不再被关闭。\n- Git 目录与详情加载时显示加载状态，面板高度不再跳动。\n- 修复确认推送与实际推送分支不一致、代理设置丢失的问题。\n- 修复 Git 状态刷新与操作互相干扰、慢速磁盘下卡顿的问题。\n- 分支对比能区分「无变化」和「未加载」两种状态。\n- 后台任务仍在运行时不再提前推送完成通知。\n- 修复手动压缩会话后响应变慢的问题。\n- 上下文超限时自动压缩并重试，不再误报输出超限。\n- 自动清理超期未发送的草稿附件，释放磁盘空间。\n- 修复手机端无法上传二进制文件的问题，超限提示已本地化。\n- 修复辅助对话文件引用查错目录、失效候选干扰的问题。\n- 修复 macOS 文件关联过宽、覆盖其他程序打开方式的问题。\n- 修复被修改签名的 Mac 应用更新时反复重启，并提供官网下载入口。\n- 修复恢复历史会话后，之前处理失败的图片又变回原图的问题。\n- 个别无法压缩的图片现在会明确提示原因，不再默默出错。'
-        },
-        {
-          'version': '4.2.1',
-          'title': '4.2.1',
-          'date': '2026-12-15',
-          'dateRaw': '发布于 2026年12月15日',
-          'tags': [
-            '新功能',
-            '问题修复'
-          ],
-          'url': 'https://zcode.z.ai/changelog',
-          'body': '新功能\n- 会话操作支持撤销与重做，误归档、置顶可一键撤回\n- 工作流因用量上限暂停时会显示提醒卡片\n- 可关闭工作流的自动继续，设置在重启后仍保留\n- 已有资源包时额度提示不再显示购买入口\n问题修复\n- 修复 Windows 安装后文件默认打开方式被错误更改的问题\n- 修复团队套餐可能误用他人席位密钥的问题\n- 修复重复回复被拦截时请求未及时中止的问题\n- 修复会话进行中消息偶发停止刷新的问题\n- 修复模型不可用时需发送消息才能看到报错的问题\n- 修复电脑操作观察结果重复、中文乱码及多处过时提示的问题\n- 电脑操作填写网页表单后会明确提示结果是否已生效\n- 修复特定引号写法导致命令解析卡住无响应的问题\n- 修复日志导出和文件读取时中文被截断乱码的问题\n- 收紧命令权限，git 切换目录仅限当前仓库\n- 连接测试上报不再包含自定义的服务地址\n- 修复草稿目录缺失时新建任务失败的问题\n- 修复窄窗口下供应商菜单竖排、截断和遮挡的问题\n- 修复切换会话或重启后思考时长显示错误的问题\n- 修复大型工作流图部分子任务和箭头显示不全的问题\n- 修复工作流自动恢复后推理档位变化的问题\n- 修复设置中记忆目录与项目匹配错误的问题\n- 修复 Linux 版启动时子进程环境变量异常的问题'
         }
       ]
     },
@@ -371,7 +370,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 05:25',
+      'lastOkAt': '2026-12-30 10:52',
       'entryCount': 104,
       'entries': [
         {

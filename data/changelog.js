@@ -7,8 +7,8 @@
 //   h=英文原文哈希(仅已翻译条目携带):title/body 为中文译文,原文见 url 指向的源站页面
 // 同目录 changelog-monthly.js 由本模块派生:按月份汇总各工具的新增功能(单工具跨版本去重、同月跨工具合并)
 window.CHANGELOG = {
-  'updated': '2026-12-29',
-  'refreshedAt': '2026-12-30 05:25',
+  'updated': '2026-12-30',
+  'refreshedAt': '2026-12-30 10:52',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -19,7 +19,7 @@ window.CHANGELOG = {
       'kind': 'github',
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'stale',
-      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=3',
+      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=1',
       'lastOkAt': '2026-12-28 06:33',
       'entries': [
         {
@@ -1721,7 +1721,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 05:25',
+      'lastOkAt': '2026-12-30 10:52',
       'entries': [
         {
           'version': '2.1.358',
@@ -4372,7 +4372,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 05:25',
+      'lastOkAt': '2026-12-30 10:52',
       'entries': [
         {
           'version': '2.7.0',
@@ -10035,7 +10035,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 05:25',
+      'lastOkAt': '2026-12-30 10:52',
       'entries': [
         {
           'version': '2.11.0',
@@ -11405,7 +11405,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 05:25',
+      'lastOkAt': '2026-12-30 10:52',
       'entries': [
         {
           'version': '0.4.1-alpha.1',
@@ -12302,7 +12302,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 05:25',
+      'lastOkAt': '2026-12-30 10:52',
       'entries': [
         {
           'version': '0.6.12',
@@ -12941,7 +12941,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 05:25',
+      'lastOkAt': '2026-12-30 10:52',
       'entries': [
         {
           'version': '3.4.37',
@@ -15510,8 +15510,19 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 05:25',
+      'lastOkAt': '2026-12-30 10:52',
       'entries': [
+        {
+          'version': '4.2.4',
+          'title': '4.2.4',
+          'date': '2026-12-30',
+          'dateRaw': '发布于 2026年12月30日',
+          'tags': [
+            '问题修复'
+          ],
+          'url': 'https://zcode.z.ai/changelog',
+          'body': '问题修复\n- 修复了远程控制的相关问题'
+        },
         {
           'version': '4.2.3',
           'title': '4.2.3',
@@ -15773,7 +15784,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 05:25',
+      'lastOkAt': '2026-12-30 10:52',
       'entries': [
         {
           'version': '5.14.2',

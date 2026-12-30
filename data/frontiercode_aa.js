@@ -1,4 +1,4 @@
-// 数据源:FrontierCode-AA 2.0(Artificial Analysis 复测 · 生产级代码质量,抓取于 2026-12-29)
+// 数据源:FrontierCode-AA 2.0(Artificial Analysis 复测 · 生产级代码质量,抓取于 2026-12-30)
 // 来源:https://www.benchleader.com/zh/benchmarks/aa_frontiercode_20(官方:https://artificialanalysis.ai/evaluations/frontiercode-2-0)
 // 字段:models[]=模型级主榜(每模型取最优档位);configs[]=源站全表 model×档位配置
 //      score=FrontierCode-AA 2.0 分(%,0-100);effort=推理档位;configs=该模型配置数
@@ -11,9 +11,9 @@ window.FRONTIERCODE_AA = {
   'officialUrl': 'https://artificialanalysis.ai/evaluations/frontiercode-2-0',
   'boardUrl': 'https://www.benchleader.com/zh/benchmarks/aa_frontiercode_20',
   'version': '2.0',
-  'updated': '2026-12-29',
-  'refreshedAt': '2026-12-30 05:25',
-  'dataDate': '2026-12-29',
+  'updated': '2026-12-30',
+  'refreshedAt': '2026-12-30 10:52',
+  'dataDate': '2026-12-30',
   'stats': {
     'tasks': 132,
     'entries': 220,
