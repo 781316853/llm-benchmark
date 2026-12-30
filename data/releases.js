@@ -6,7 +6,7 @@
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
   'updated': '2026-12-30',
-  'refreshedAt': '2026-12-30 20:06',
+  'refreshedAt': '2026-12-31 07:39',
   'sources': [
     'Official',
     'ModelDial',
@@ -17,8 +17,8 @@ window.RELEASES = {
     'Agents\' Last Exam'
   ],
   'stats': {
-    'vendors': 26,
-    'datedEntries': 505,
+    'vendors': 27,
+    'datedEntries': 506,
     'latestDate': '2026-12-30'
   },
   'vendors': [
@@ -27,6 +27,12 @@ window.RELEASES = {
       'date': '2026-12-30',
       'model': 'Qwen-Image-3.5',
       'src': 'Official'
+    },
+    {
+      'vendor': 'China Telecom',
+      'date': '2026-12-30',
+      'model': 'Xing4.1-Flash',
+      'src': 'datalearner'
     },
     {
       'vendor': 'inclusionAI',

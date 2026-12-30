@@ -454,6 +454,8 @@ window.SEEN = {
     'llm|Kimi-K3.2-Flash (max)': '2026-12-24',
     'deepswe|Ling 3.3 Flash': '2026-12-26',
     'datalearner|Ling 3.3 Flash': '2026-12-26',
-    'llm|Coze-2.2-turbo (max)': '2026-12-28'
+    'llm|Coze-2.2-turbo (max)': '2026-12-28',
+    'deepswe|Xing4.1-Flash': '2026-12-30',
+    'datalearner|Xing4.1-Flash': '2026-12-30'
   }
 };

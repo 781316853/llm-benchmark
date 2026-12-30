@@ -184,6 +184,14 @@ window.DATALEARNER = {
       'license': '闭源'
     },
     {
+      'name': 'Xing4.1-Flash',
+      'score': 73.5,
+      'mode': '循环 K=1（工具）',
+      'date': '2026-12-30',
+      'params': '2850亿',
+      'license': '免费商用'
+    },
+    {
       'name': 'GPT-6 Astra',
       'score': 73.2,
       'mode': '最高（工具）',

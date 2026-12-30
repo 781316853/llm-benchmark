@@ -3,7 +3,7 @@
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
   'updated': '2026-12-30',
-  'refreshedAt': '2026-12-30 20:06',
+  'refreshedAt': '2026-12-31 07:39',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -14,7 +14,7 @@ window.CHANGELOG = {
       'kind': 'github',
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'stale',
-      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=1',
+      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=3',
       'lastOkAt': '2026-12-28 06:33',
       'entryCount': 142,
       'entries': [
@@ -56,7 +56,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 20:06',
+      'lastOkAt': '2026-12-31 07:39',
       'entryCount': 293,
       'entries': [
         {
@@ -89,7 +89,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 20:06',
+      'lastOkAt': '2026-12-31 07:39',
       'entryCount': 500,
       'entries': [
         {
@@ -134,31 +134,32 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 20:06',
-      'entryCount': 108,
+      'lastOkAt': '2026-12-31 07:39',
+      'entryCount': 110,
       'entries': [
         {
-          'version': '2.11.0',
-          'title': '2.11.0（2026-12-23）',
-          'date': '2026-12-23',
-          'dateRaw': '2026-12-23',
+          'version': '2.12.0',
+          'title': '2.12.0（2026-12-30）',
+          'date': '2026-12-30',
+          'dateRaw': '2026-12-30',
           'tags': [
+            '新功能',
             '优化',
             '修复'
           ],
-          'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-11-0-2026-12-23',
-          'body': '优化\n- 优化子智能体模型配置规则和交互，可用 /secondary-model 命令配置\n- kimi -p 新增 --stdin 和 --file 参数，支持从标准输入或 UTF-8 文件读取提示词\n- /plugins install 支持从 Git 仓库地址或 GitHub、GitLab 仓库子目录安装插件\n- kimi acp 支持在回合运行期间接收并插入后续消息\n- 后台 Bash 任务取消默认 10 分钟超时\n- theme = auto 时终端界面跟随终端深浅色切换自动更换主题\n- /goal resume 支持在回合或前台 ! 命令运行期间执行，待其结束后继续目标\n- config.toml 支持通过 [model_overrides] stream = false 开启非流式模型请求\n- 减少长会话大量工具流式输出时的内存占用\n- 实验性：新增“工具审批复核”，在“必要时询问”和“完全自动”模式下由独立模型审核 Bash 和 MCP 工具调用\n- 实验性：在 /lab 开启 New fullscreen renderer（Beta），提供弹窗式模型与状态面板并改进鼠标交互与图片预览\n修复\n- 修复 MCP 工具分页加载不全，以及回复丢失或结果异常时工具被重复调用的问题\n- 修复工具调用中断后触发压缩的会话在重开或分叉时丢失最新指令的问题\n- 修复网关返回非 JSON 错误页时报错为空及请求过大未自动精简图片重发的问题\n- 修复 Windows 下回复刚结束退出 CLI 偶发崩溃与 Alt+V 粘贴图片像素错位的问题\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub'
+          'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-12-0-2026-12-30',
+          'body': '新功能\n- 终端界面支持简体中文，可在 /settings 的 Language 中切换\n- 终端界面默认开启提示词预测\n优化\n- 全屏终端界面加载期间显示输入框并保留已输入的内容\n- 新会话直接用 Read 读取图片和视频，原指向 ReadMediaFile 的权限规则与 hook 匹配规则需改为 Read\n- 会话锁接管改为协作式交接请求，结束其他实例的后台任务前需经确认\n- /reload 不再重载 tui.toml 和插件，分别改用 /reload-tui 和 /plugins reload\n- 在 macOS 和 Linux 上，会话关闭或退出时停止通过 & 或 nohup 启动的后台进程\n修复\n- 修复使用 kimi acp 的编辑器中 /compact 在压缩完成前提前结束或忽略取消操作的问题\n- 修复在编辑器中通过 kimi acp 重开会话后工具卡片卡住、上下文用量缺失或消息过期的问题\n- 修复 kimi acp 编辑器中报错仅显示 Internal error 以及权限配置错误或 MCP 连接异常缺少告警的问题\n- 修复终端中 /undo 删除的会话内容超出所选提示词范围的问题\n- 修复 Windows 下更新、Shell 命令执行与停止、路径处理及并发登录刷新等多项兼容性问题\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub'
         },
         {
-          'version': '2.10.2',
-          'title': '2.10.2（2026-12-21）',
-          'date': '2026-12-21',
-          'dateRaw': '2026-12-21',
+          'version': '2.11.1',
+          'title': '2.11.1（2026-12-27）',
+          'date': '2026-12-27',
+          'dateRaw': '2026-12-27',
           'tags': [
-            '修复'
+            '优化'
           ],
-          'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-10-2-2026-12-21',
-          'body': '修复\n- 修复接近上下文窗口上限时回复被截断或反复重试空回复的问题。\n- 修复了一些已知问题，并做了若干细节优化。更详细的变更记录见 GitHub 。'
+          'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-11-1-2026-12-27',
+          'body': '优化\n- 优化提示词'
         }
       ]
     },
@@ -170,7 +171,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 20:06',
+      'lastOkAt': '2026-12-31 07:39',
       'entryCount': 60,
       'entries': [
         {
@@ -212,7 +213,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 20:06',
+      'lastOkAt': '2026-12-31 07:39',
       'entryCount': 44,
       'entries': [
         {
@@ -255,7 +256,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 20:06',
+      'lastOkAt': '2026-12-31 07:39',
       'entryCount': 212,
       'entries': [
         {
@@ -332,7 +333,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 20:06',
+      'lastOkAt': '2026-12-31 07:39',
       'entryCount': 22,
       'entries': [
         {
@@ -368,7 +369,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2026-12-30 20:06',
+      'lastOkAt': '2026-12-31 07:39',
       'entryCount': 104,
       'entries': [
         {

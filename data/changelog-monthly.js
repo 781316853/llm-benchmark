@@ -6,11 +6,11 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2026-12-30',
-  'refreshedAt': '2026-12-30 20:06',
+  'refreshedAt': '2026-12-31 07:39',
   'stats': {
     'months': 22,
-    'afterToolDedupe': 3674,
-    'afterMerge': 3640,
+    'afterToolDedupe': 3676,
+    'afterMerge': 3642,
     'needsZh': 2403,
     'translated': 2403,
     'untranslated': 0
@@ -2424,7 +2424,7 @@ window.CHANGELOG_MONTHLY = {
     {
       'month': '2026-12',
       'label': '2026年12月',
-      'count': 487,
+      'count': 489,
       'toolCount': 9,
       'multi': [],
       'tools': [
@@ -5035,6 +5035,20 @@ window.CHANGELOG_MONTHLY = {
           'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
           'items': [
             {
+              'key': 'ac724494-13',
+              'text': '终端界面默认开启提示词预测',
+              'date': '2026-12-30',
+              'version': '2.12.0',
+              'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-12-0-2026-12-30'
+            },
+            {
+              'key': 'e6467928-32',
+              'text': '终端界面支持简体中文，可在 /settings 的 Language 中切换',
+              'date': '2026-12-30',
+              'version': '2.12.0',
+              'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-12-0-2026-12-30'
+            },
+            {
               'key': '4bcaa704-31',
               'text': '新增 /workspace 斜杠命令，用于在个人空间与企业空间之间切换',
               'date': '2026-12-03',
@@ -5084,7 +5098,7 @@ window.CHANGELOG_MONTHLY = {
               'url': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html#_2-9-0-2026-12-03'
             }
           ],
-          'count': 7
+          'count': 9
         },
         {
           'id': 'deepseek-harness',
