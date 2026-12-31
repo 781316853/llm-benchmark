@@ -10,10 +10,10 @@ window.PROGRAMBENCH = {
   'metric': 'almost',
   'metricLabel': 'Almost resolved (≥95%)',
   'updated': '2026-12-31',
-  'refreshedAt': '2027-01-01 01:59',
+  'refreshedAt': '2027-01-01 07:49',
   'stats': {
     'tasks': 200,
-    'entries': 63
+    'entries': 64
   },
   'desc': 'ProgramBench:仅给编译后二进制与文档,智能体需从零重建完整代码库并复现原程序行为(200 个真实开源项目任务,行为级隐藏测试,不联网、禁止反编译);主指标为 Almost resolved(单个任务 ≥95% 隐藏行为测试通过即计入,取分任务通过率),越高越好。',
   'models': [
@@ -130,12 +130,20 @@ window.PROGRAMBENCH = {
       'rank': 14
     },
     {
+      'model': 'Muse Ember 1.1',
+      'effort': 'max',
+      'agent': 'mini-SWE-agent',
+      'score': 48,
+      'src': 'official',
+      'rank': 15
+    },
+    {
       'model': 'Gemini 4 Argon',
       'effort': 'high',
       'agent': 'mini-SWE-agent',
       'score': 47.22,
       'src': 'official',
-      'rank': 15
+      'rank': 16
     },
     {
       'model': 'Gemini 4 Neon',
@@ -143,7 +151,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 42.5,
       'src': 'official',
-      'rank': 16
+      'rank': 17
     },
     {
       'model': 'Gemini 4 Carbon',
@@ -151,7 +159,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 41.5,
       'src': 'official',
-      'rank': 17
+      'rank': 18
     },
     {
       'model': 'Gemini 4 Hydrogen',
@@ -159,7 +167,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 32.5,
       'src': 'official',
-      'rank': 18
+      'rank': 19
     },
     {
       'model': 'Kimi K3.1 Pro',
@@ -167,7 +175,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 31.5,
       'src': 'datalearner',
-      'rank': 19
+      'rank': 20
     },
     {
       'model': 'Qwen4-Max',
@@ -175,7 +183,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 31.5,
       'src': 'datalearner',
-      'rank': 20
+      'rank': 21
     },
     {
       'model': 'Claude Haiku 5.5',
@@ -183,7 +191,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 31,
       'src': 'official',
-      'rank': 21
+      'rank': 22
     },
     {
       'model': 'Hy4',
@@ -191,7 +199,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 30,
       'src': 'datalearner',
-      'rank': 22
+      'rank': 23
     },
     {
       'model': 'DeepSeek-V4.1-Flash-1017',
@@ -199,7 +207,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 29.1,
       'src': 'datalearner',
-      'rank': 23
+      'rank': 24
     },
     {
       'model': 'Qwen3.8-Max-0902',
@@ -207,7 +215,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 28,
       'src': 'datalearner',
-      'rank': 24
+      'rank': 25
     },
     {
       'model': 'Claude Sonnet 4.6',
@@ -215,7 +223,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 26.73,
       'src': 'official',
-      'rank': 25
+      'rank': 26
     },
     {
       'model': 'MiMo-V2.6-Pro',
@@ -223,7 +231,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 26.5,
       'src': 'datalearner',
-      'rank': 26
+      'rank': 27
     },
     {
       'model': 'MiMo-V2.6-Flash',
@@ -231,7 +239,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 26,
       'src': 'datalearner',
-      'rank': 27
+      'rank': 28
     },
     {
       'model': 'GLM-5.2',
@@ -239,7 +247,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 25.36,
       'src': 'official',
-      'rank': 28
+      'rank': 29
     },
     {
       'model': 'Muse Spark 1.3',
@@ -247,7 +255,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 25,
       'src': 'official',
-      'rank': 29
+      'rank': 30
     },
     {
       'model': 'Amazon Ergo',
@@ -255,7 +263,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 23.5,
       'src': 'datalearner',
-      'rank': 30
+      'rank': 31
     },
     {
       'model': 'Qwen3.8-Flash-Next',
@@ -263,7 +271,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 22,
       'src': 'datalearner',
-      'rank': 31
+      'rank': 32
     },
     {
       'model': 'Claude Opus 4.8',
@@ -271,7 +279,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 21.02,
       'src': 'official',
-      'rank': 32
+      'rank': 33
     },
     {
       'model': 'DeepSeek-V4.1-Flash',
@@ -279,7 +287,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 20.3,
       'src': 'datalearner',
-      'rank': 33
+      'rank': 34
     },
     {
       'model': 'GLM-5.3',
@@ -287,7 +295,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 19,
       'src': 'datalearner',
-      'rank': 34
+      'rank': 35
     },
     {
       'model': 'Hy4 preview',
@@ -295,7 +303,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 17.5,
       'src': 'datalearner',
-      'rank': 35
+      'rank': 36
     },
     {
       'model': 'Kimi K3',
@@ -303,7 +311,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 17.5,
       'src': 'datalearner',
-      'rank': 36
+      'rank': 37
     },
     {
       'model': 'INTELLECT-4',
@@ -311,7 +319,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 16.5,
       'src': 'datalearner',
-      'rank': 37
+      'rank': 38
     },
     {
       'model': 'GPT 6 Luna',
@@ -319,7 +327,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 16,
       'src': 'official',
-      'rank': 38
+      'rank': 39
     },
     {
       'model': 'Hy4 Flash',
@@ -327,7 +335,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 16,
       'src': 'datalearner',
-      'rank': 39
+      'rank': 40
     },
     {
       'model': 'GPT-5.6 Sol',
@@ -335,7 +343,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 15.5,
       'src': 'official',
-      'rank': 40
+      'rank': 41
     },
     {
       'model': 'GPT 5.5',
@@ -343,7 +351,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 13.5,
       'src': 'official',
-      'rank': 41
+      'rank': 42
     },
     {
       'model': 'GLM-5.3-Flash',
@@ -351,7 +359,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 13,
       'src': 'datalearner',
-      'rank': 42
+      'rank': 43
     },
     {
       'model': 'Mistral Large 4',
@@ -359,7 +367,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 12.7,
       'src': 'datalearner',
-      'rank': 43
+      'rank': 44
     },
     {
       'model': 'Inkling 2 Small',
@@ -367,7 +375,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 12.2,
       'src': 'datalearner',
-      'rank': 44
+      'rank': 45
     },
     {
       'model': 'Claude Opus 4.6',
@@ -375,7 +383,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 11.38,
       'src': 'official',
-      'rank': 45
+      'rank': 46
     },
     {
       'model': 'Claude Opus 4.7',
@@ -383,7 +391,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 10.96,
       'src': 'official',
-      'rank': 46
+      'rank': 47
     },
     {
       'model': 'Gemini 3.5 Flash',
@@ -391,7 +399,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 5.6,
       'src': 'official',
-      'rank': 47
+      'rank': 48
     },
     {
       'model': 'Gemini 3.7 Flash',
@@ -399,7 +407,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 5.5,
       'src': 'official',
-      'rank': 48
+      'rank': 49
     },
     {
       'model': 'Gemini 3.6 Flash',
@@ -407,7 +415,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 4.83,
       'src': 'official',
-      'rank': 49
+      'rank': 50
     },
     {
       'model': 'Muse Spark 1.2',
@@ -415,7 +423,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 4.5,
       'src': 'official',
-      'rank': 50
+      'rank': 51
     },
     {
       'model': 'Opus 4.7',
@@ -423,7 +431,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 4.5,
       'src': 'datalearner',
-      'rank': 51
+      'rank': 52
     },
     {
       'model': 'Muse Spark 1.1',
@@ -431,7 +439,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 4,
       'src': 'official',
-      'rank': 52
+      'rank': 53
     },
     {
       'model': 'Beam',
@@ -439,7 +447,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 2.5,
       'src': 'datalearner',
-      'rank': 53
+      'rank': 54
     },
     {
       'model': 'Muse Spark Open',
@@ -447,7 +455,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 2,
       'src': 'datalearner',
-      'rank': 54
+      'rank': 55
     },
     {
       'model': 'Gemini 3.1 Pro',
@@ -455,7 +463,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 1.51,
       'src': 'official',
-      'rank': 55
+      'rank': 56
     },
     {
       'model': 'Claude Haiku 4.5',
@@ -463,7 +471,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 0.8,
       'src': 'official',
-      'rank': 56
+      'rank': 57
     },
     {
       'model': 'GPT 5.4',
@@ -471,7 +479,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 0.33,
       'src': 'official',
-      'rank': 57
+      'rank': 58
     },
     {
       'model': 'Gemini 3 Flash',
@@ -479,7 +487,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 0.3,
       'src': 'official',
-      'rank': 58
+      'rank': 59
     },
     {
       'model': 'GPT 5.4 mini',
@@ -487,7 +495,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 0.04,
       'src': 'official',
-      'rank': 59
+      'rank': 60
     },
     {
       'model': 'GPT 5 mini',
@@ -495,7 +503,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 0.03,
       'src': 'official',
-      'rank': 60
+      'rank': 61
     },
     {
       'model': 'Gemini 3.1 Pro Preview',
@@ -503,7 +511,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 0,
       'src': 'datalearner',
-      'rank': 61
+      'rank': 62
     },
     {
       'model': 'Haiku 4.5',
@@ -511,7 +519,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 0,
       'src': 'datalearner',
-      'rank': 62
+      'rank': 63
     },
     {
       'model': 'Nemotron 3 Ultra',
@@ -519,7 +527,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 0,
       'src': 'datalearner',
-      'rank': 63
+      'rank': 64
     }
   ]
 };

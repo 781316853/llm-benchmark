@@ -11,7 +11,7 @@ window.CRITPT = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '2026',
   'updated': '2026-12-31',
-  'refreshedAt': '2027-01-01 01:59',
+  'refreshedAt': '2027-01-01 07:49',
   'dataDate': 'December 31, 2026',
   'scoreLabel': null,
   'stats': {
@@ -541,20 +541,6 @@ window.CRITPT = {
     },
     {
       'rank': 38,
-      'model': 'Muse Spark 1.2',
-      'org': 'Meta',
-      'score': 17.7,
-      'effort': null,
-      'harness': null,
-      'context': '1M',
-      'license': 'Proprietary',
-      'src': 'benchlm',
-      'confidence': 2,
-      'protocol': '未标注',
-      'protocolNote': '源站未标注 harness'
-    },
-    {
-      'rank': 39,
       'model': 'Grok 4.7',
       'org': 'xAI',
       'score': 17.7,
@@ -564,6 +550,20 @@ window.CRITPT = {
       'license': 'Proprietary',
       'src': 'benchlm',
       'confidence': 3,
+      'protocol': '未标注',
+      'protocolNote': '源站未标注 harness'
+    },
+    {
+      'rank': 39,
+      'model': 'Muse Spark 1.2',
+      'org': 'Meta',
+      'score': 17.7,
+      'effort': null,
+      'harness': null,
+      'context': '1M',
+      'license': 'Proprietary',
+      'src': 'benchlm',
+      'confidence': 2,
       'protocol': '未标注',
       'protocolNote': '源站未标注 harness'
     },

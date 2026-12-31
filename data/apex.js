@@ -11,7 +11,7 @@ window.APEX = {
   'url': 'https://www.mercor.com/apex/apex-v1-leaderboard/',
   'officialUrl': 'https://www.mercor.com/apex/apex-v1-leaderboard/',
   'updated': '2026-12-31',
-  'refreshedAt': '2027-01-01 01:59',
+  'refreshedAt': '2027-01-01 07:49',
   'stats': {
     'tasks': 400,
     'entries': 83
@@ -362,7 +362,7 @@ window.APEX = {
     },
     {
       'model': 'Grok 4.6',
-      'org': 'xAI',
+      'org': 'SpaceX',
       'score': 67.7,
       'pass1': 17.6,
       'meanErr': 2.5,
@@ -505,7 +505,7 @@ window.APEX = {
     },
     {
       'model': 'Grok 4.7',
-      'org': 'xAI',
+      'org': 'SpaceX',
       'score': 65.4,
       'pass1': 16.3,
       'meanErr': 2.6,
@@ -726,7 +726,7 @@ window.APEX = {
     },
     {
       'model': 'Grok 4.5',
-      'org': 'xAI',
+      'org': 'SpaceX',
       'score': 61.8,
       'pass1': 11.9,
       'meanErr': 2.5,
@@ -895,7 +895,7 @@ window.APEX = {
     },
     {
       'model': 'Grok 4.1',
-      'org': 'xAI',
+      'org': 'SpaceX',
       'score': 57.5,
       'pass1': 7.7,
       'meanErr': 2.6,
@@ -921,7 +921,7 @@ window.APEX = {
     },
     {
       'model': 'Grok 4',
-      'org': 'xAI',
+      'org': 'SpaceX',
       'score': 57.1,
       'pass1': 8.2,
       'meanErr': 2.7,
