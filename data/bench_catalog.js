@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2026-12-31',
   'updated': '2026-12-31',
-  'refreshedAt': '2026-12-31 09:12',
+  'refreshedAt': '2026-12-31 17:42',
   'total': 462,
   'benchmarks': [
     {
@@ -1329,7 +1329,7 @@ window.BENCH_CATALOG = {
       'name': 'SWE-bench Verified (bash only)',
       'publisher': 'SWE-bench',
       'status': 'Active',
-      'configs': 39,
+      'configs': 40,
       'lastResult': '2026-09-01',
       'url': 'https://www.benchleader.com/benchmarks/swe_bench_verified',
       'aliases': [
@@ -1354,7 +1354,7 @@ window.BENCH_CATALOG = {
       'name': 'SWE-bench Verified (any scaffold)',
       'publisher': 'SWE-bench',
       'status': 'Active',
-      'configs': 58,
+      'configs': 63,
       'lastResult': '2026-09-01',
       'url': 'https://www.benchleader.com/benchmarks/swe_bench_verified_any',
       'aliases': [
@@ -4955,7 +4955,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Kaggle',
       'status': 'Near-saturated',
       'configs': 16,
-      'lastResult': '2026-12-30',
+      'lastResult': '2026-12-31',
       'url': 'https://www.benchleader.com/benchmarks/kaggle_browsecomp',
       'aliases': [
         'browsecomp',

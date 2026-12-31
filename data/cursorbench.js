@@ -9,7 +9,7 @@ window.CURSORBENCH = {
   'officialUrl': 'https://cursor.com/cursorbench',
   'version': '4.1',
   'updated': '2026-12-31',
-  'refreshedAt': '2026-12-31 09:12',
+  'refreshedAt': '2026-12-31 17:42',
   'stats': {
     'entries': 106,
     'models': 25

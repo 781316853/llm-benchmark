@@ -8,11 +8,108 @@ window.NEWS = {
     '要闻',
     '开发生态',
     '模型发布',
+    '技术与洞察',
     '前瞻与传闻',
     '产品应用',
     '行业动态'
   ],
   'items': [
+    {
+      'date': '2026-12-31',
+      'title': 'Elon Musk 称新款 Grok 定名 Grok 5 并向少数用户开放 beta',
+      'brief': 'Elon Musk 发文表示，新款 Grok 模型目前在 Tesla 和 SpaceX 的部分实际工程基准测试中，已超过所有公开发布的前沿模型，且仍在持续提升，因此认为将其命名为 Grok 5 很合理。他同时表示， 目前已向少数选定用户开放 Grok 5 beta 的使用 ，以收集反馈，了解还有哪些有待打磨的细节问题。',
+      'url': 'https://x.com/elonmusk/status/2138440381725319215',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-31',
+      'title': '阿里巴巴发布图像生成与编辑模型 Qwen-Image-3.5',
+      'brief': '阿里巴巴发布图像生成与编辑一体化模型 Qwen-Image-3.5，支持文生图、图生图和多轮连续编辑，相比上一代在生成速度和指令遵循方面均有提升。阿里巴巴称，模型能将改动限定在指定区域，在超过 100 轮连续编辑后，其余区域仍能保持像素级一致，保留人物面貌、字迹与背景细节；千问官方公众号另称，该模型在 Arena 单图编辑盲测榜以 1481 分居国产模型第一、全球第二。',
+      'url': 'https://qwen.ai/blog?id=qwen-image-3.5',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-31',
+      'title': '阿里巴巴发布 Qwen-Audio-4 系列语音模型',
+      'brief': '阿里巴巴发布 Qwen-Audio-4 系列语音模型，包括用于实时交互的 Qwen-Audio-4-Live、语音合成的 Qwen-Audio-4-TTS 和语音识别的 Qwen-Audio-4-ASR。Live 支持全双工交互并能在连续对话中执行任务，TTS 支持 138 种语言和 24 种方言，ASR 可识别 153 种语言并实时区分说话人。',
+      'url': 'https://help.aliyun.com/zh/model-studio/qwen-audio-live',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-31',
+      'title': '三呆科技发布视频生成模型 MAGI-2.5',
+      'brief': '三呆科技发布视频生成模型 MAGI-2.5 并全面开放使用。新模型支持混合输入图片、视频和音频，单次参考素材上限从 20 个增至 70 个。在全能参考模式下，单次最多可使用 50 张图片、10 段视频和 10 段音频。',
+      'url': 'https://x.com/magiai_hq/status/2137963548823478397',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2026-12-31',
+      'title': 'OpenAI 昨日推送新一轮 Codex 用量额度重置',
+      'brief': 'OpenAI 于北京时间 12 月 30 日上午推送新一轮 Codex 用量额度重置，按计划在太平洋时间 18 点（即北京时间 12 月 30 日 10 点）前完成分发。',
+      'url': 'https://x.com/thsottiaux/status/2138086935554113935',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-31',
+      'title': 'Kimi 推出 Kimi 生命科学套件早期版',
+      'brief': 'Kimi 宣布推出 Kimi 生命科学套件，在 Kimi Work 和 Kimi.com 同步上线，科研人员安装后即可使用。套件集成约 20 个专业科研 Skills，连接 10+ 个生物医学数据库，由 Kimi 根据研究任务自动调用相关工具。',
+      'url': 'https://mp.weixin.qq.com/s/M2SNJ20hgfKIr2fEH6VJLA',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2026-12-31',
+      'title': 'OpenAI 介绍 GPT-6.3 Astra 制作空间音频的流程',
+      'brief': 'OpenAI 发布技术博客，介绍如何用 GPT-6.3 Astra 为 3D 场景制作空间音频。Astra 可以为各个声源编写提示词，调用音频模型生成声音，再借助音频理解能力试听、调整提示词并重新生成。',
+      'url': 'https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2026-12-31',
+      'title': 'Anthropic 确认发现并抵御了近期的网络攻击',
+      'brief': '据路透社援引知情人士报道，Anthropic 在 Google 遭遇入侵同期发现并挫败了针对自身系统的入侵尝试，目前没有迹象表明有内容被窃，源代码、客户和员工数据、模型及模型权重均未受影响；不过路透社未能确定两起事件是否由同一攻击者实施。',
+      'url': 'https://x.com/DarioAmodei/status/2138418069097906601',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-12-31',
+      'title': '美国政府明确后量子密码迁移重点',
+      'brief': '美国政府发布联合声明，明确后量子密码迁移重点，呼吁加快转向可抵御量子计算威胁的密码算法。',
+      'url': 'https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2026-12-31',
+      'title': '报道称 SpaceX 秘密蒸馏 Claude 超一年遭马斯克反驳',
+      'brief': '据《纽约时报》援引内部备忘录和多名知情人士报道，过去一年多来，SpaceX 工程师持续对比 Grok 与 Anthropic 模型的回答，有时直接将 Claude 的输出上传给 Grok，还专门启动项目收集 Claude 逐步完成编程任务的示例来蒸馏训练 Grok，原计划收集 100 万个示例（约合 5000 亿 token），最终在收集约 10 万个后叫停。',
+      'url': 'https://x.com/elonmusk/status/2138338069463912780',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
+    {
+      'date': '2026-12-31',
+      'title': 'Fireworks 疑似泄露 Kimi K3.2 Flash 参数量',
+      'brief': 'Fireworks 上线了月之暗面的多模态推理模型 Kimi K3.2 Flash，支持文本和图像输入，提供 100 万 token 上下文。用户可通过 Fireworks 的 serverless API 和 Nexus 调用。有用户称，Fireworks 页面此前显示该模型总参数量为 335B，但随后遭到移除。',
+      'url': 'https://fireworks.ai/models/fireworks/kimi-k3p2-flash',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
+    {
+      'date': '2026-12-31',
+      'title': '报道称字节 Seedance 收入增长放缓并披露 3.0 研发方向',
+      'brief': '《晚点 LatePost》独家报道称，受国内 AI 漫剧公司减产、广告主削减营销预算等影响，字节跳动视频生成模型 Seedance 近期收入增长放缓， 目前已有一半以上收入来自海外 。',
+      'url': 'https://mp.weixin.qq.com/s/RUAZOS9RDUhlirSf-TL_8w',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
     {
       'date': '2026-12-30',
       'title': 'Google 披露测试环境遭入侵致两款 Gemini 4 代码被窃',
@@ -26,30 +123,6 @@ window.NEWS = {
       'title': '字节跳动发布世界模型 SeedWorld 1.0 Preview',
       'brief': '字节跳动发布可编程世界模型 SeedWorld 1.0 Preview，目前面向受邀企业合作伙伴开放。模型可基于图像、视频、草图、三维几何体等素材，构建随时间变化的 4D 世界；用户能够独立控制视角、物体运动和事件，并通过键鼠、自然语言、拖拽轨迹等方式交互。',
       'url': 'https://seed.bytedance.com/zh/seedworld',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-30',
-      'title': '面壁智能正式开源 MiniCPM-o 5.5 权重',
-      'brief': '继此前开放 API 与线上体验后，OpenBMB 与面壁智能正式按 Apache-2.0 协议开源原生全双工全模态智能体模型 MiniCPM-o 5.5 的权重与代码，并同步上架 Hugging Face、GitHub 与 ModelScope。该模型采用 35B-A3B MoE 架构，依托 OmniAgent-Flow 机制在持续接收音视频流时同步完成语音对话、思考推理与工具调用，并支持通过 DuFlex 定制交互策略与通过 CPM-…',
-      'url': 'https://huggingface.co/openbmb/MiniCPM-o-5_5',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-30',
-      'title': '蚂蚁集团发布并开源语音模型 LLaDA3.0-Live',
-      'brief': '蚂蚁集团发布并开源中英双语全双工语音模型 LLaDA3.0-Live，支持在说话时持续听取用户输入，并根据打断调整回应。接入外部工具后，模型可将搜索等任务交给后台处理，用户能在任务执行时通过语音补充或修改要求。',
-      'url': 'https://github.com/inclusionAI/LLaDA3.0-Live',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-30',
-      'title': 'kevinzhow 发布并开源中文语音合成系统 mili-tts',
-      'brief': '开发者 kevinzhow 发布并开源中文语音合成系统 mili-tts，可在浏览器中运行。系统提供苏晴、林溪两个女声和陆川男声，每个声音的模型有 450 万个参数，Q8_0 文件为 5.1 MB；可选模型 mili-yomi-zh 用于判断多音字读音和预测停顿。',
-      'url': 'https://kevinzhow.github.io/mili-tts/',
       'source': '橘鸦AI早报',
       'type': '模型发布'
     },
@@ -90,14 +163,6 @@ window.NEWS = {
       'title': '五大科技公司 CEO 同意出席美众议院 AI 听证会',
       'brief': '美国众议院能源和商业委员会将于 2027 年 2 月 9 日举行 AI 安全听证会，传召五家前沿 AI 及科技企业负责人出席作证。据《纽约时报》报道，Anthropic CEO Dario Amodei、Google 和 Alphabet CEO Sundar Pichai、Meta CEO Mark Zuckerberg、OpenAI CEO Sam Altman 以及 SpaceX CEO Elon Musk 均已同意出席，预计议员…',
       'url': 'https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-12-30',
-      'title': 'Meta 首席 AI 官 Wang 回应 AI 取代工作言论',
-      'brief': 'Meta 首席 AI 官 Alexandr Wang 针对其在私人活动上的用语发文道歉。此前，《纽约时报》援引录音报道，Wang 称 AI 将取代人类劳动者，并用侮辱性词语形容人类。',
-      'url': 'https://x.com/alexandr_wang/status/2138041488231879045',
       'source': '橘鸦AI早报',
       'type': '行业动态'
     },

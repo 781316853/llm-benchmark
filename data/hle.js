@@ -13,10 +13,10 @@ window.HLE = {
   'officialUrl': 'https://lastexam.ai/',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'updated': '2026-12-31',
-  'refreshedAt': '2026-12-31 09:12',
+  'refreshedAt': '2026-12-31 17:42',
   'stats': {
     'tasks': 2500,
-    'entries': 291
+    'entries': 292
   },
   'desc': 'Humanity\'s Last Exam(HLE):CAIS 与 Scale AI 推出的前沿知识广度基准,2500 道由各领域专家撰写、无网络可检索解的问题(数学/科学/人文学科等),目的在衡量模型逼近人类专家知识天花板;得分越高越好。本表统一为无工具(闭卷)口径:厂商明确标注无工具的条目优先,AA 无工具复测仅补官方渠道未收录的模型;仅带工具分或未声明协议的模型不收录,表内分数可直接比较。',
   'models': [
@@ -1234,11 +1234,22 @@ window.HLE = {
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
+      'model': 'LLaDA3.0-Air-Preview',
+      'org': '蚂蚁集团',
+      'score': 27.34,
+      'license': '免费商用授权',
+      'mode': '循环 K=1（无工具）',
+      'protocol': '无工具',
+      'src': 'datalearner',
+      'rank': 120,
+      'protocolNote': '循环 K=1（无工具）'
+    },
+    {
       'model': 'GLM5',
       'score': 27.2,
       'sourceUrl': 'https://qwen.ai/blog?id=qwen3.6',
       'src': 'qwen-official',
-      'rank': 120,
+      'rank': 121,
       'protocol': '无工具',
       'protocolNote': '官方发布页表格自动解析(Qwen3.6-Plus：走向现实世界智能体),2026-04-02;HLE 仅取无工具行'
     },
@@ -1250,7 +1261,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 121,
+      'rank': 122,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1261,7 +1272,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 122,
+      'rank': 123,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1272,7 +1283,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 123,
+      'rank': 124,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1281,7 +1292,7 @@ window.HLE = {
       'score': 25.7,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 124,
+      'rank': 125,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1292,7 +1303,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 125,
+      'rank': 126,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1303,7 +1314,7 @@ window.HLE = {
       'mode': '思考模式 High（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 126,
+      'rank': 127,
       'protocolNote': '思考模式 High（无工具）'
     },
     {
@@ -1312,7 +1323,7 @@ window.HLE = {
       'score': 25.2,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 127,
+      'rank': 128,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1323,7 +1334,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 128,
+      'rank': 129,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1334,7 +1345,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 129,
+      'rank': 130,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1343,7 +1354,7 @@ window.HLE = {
       'score': 24.7,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 130,
+      'rank': 131,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1352,7 +1363,7 @@ window.HLE = {
       'score': 24.5,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 131,
+      'rank': 132,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1364,7 +1375,7 @@ window.HLE = {
       'protocol': '无工具',
       'src': 'datalearner',
       'sourceUrl': 'https://qwen.ai/blog?id=qwen3.6-27b',
-      'rank': 132,
+      'rank': 133,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1375,7 +1386,7 @@ window.HLE = {
       'mode': '极高强度思考（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 133,
+      'rank': 134,
       'protocolNote': '极高强度思考（无工具）'
     },
     {
@@ -1387,7 +1398,7 @@ window.HLE = {
       'protocol': '无工具',
       'src': 'datalearner',
       'sourceUrl': 'https://qwen.ai/blog?id=qwen3.6-27b',
-      'rank': 134,
+      'rank': 135,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1398,7 +1409,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 135,
+      'rank': 136,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1407,7 +1418,7 @@ window.HLE = {
       'score': 23.7,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 136,
+      'rank': 137,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1415,7 +1426,7 @@ window.HLE = {
       'score': 22.4,
       'sourceUrl': 'https://qwen.ai/blog?id=qwen3.6-35b-a3b',
       'src': 'qwen-official',
-      'rank': 137,
+      'rank': 138,
       'protocol': '无工具',
       'protocolNote': '官方发布页表格自动解析(Qwen3.6-35B-A3B：智能体编程利器，现已开源),2026-04-15;HLE 仅取无工具行'
     },
@@ -1425,7 +1436,7 @@ window.HLE = {
       'score': 22.1,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 138,
+      'rank': 139,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1436,7 +1447,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 139,
+      'rank': 140,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1447,7 +1458,7 @@ window.HLE = {
       'mode': '思考模式 High（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 140,
+      'rank': 141,
       'protocolNote': '思考模式 High（无工具）'
     },
     {
@@ -1456,7 +1467,7 @@ window.HLE = {
       'score': 22,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 141,
+      'rank': 142,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1467,7 +1478,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 142,
+      'rank': 143,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -1478,7 +1489,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 143,
+      'rank': 144,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1490,7 +1501,7 @@ window.HLE = {
       'protocol': '无工具',
       'src': 'datalearner',
       'sourceUrl': 'https://qwen.ai/blog?id=qwen3.6-27b',
-      'rank': 144,
+      'rank': 145,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1498,7 +1509,7 @@ window.HLE = {
       'score': 21.4,
       'sourceUrl': 'https://qwen.ai/blog?id=qwen3.6-35b-a3b',
       'src': 'qwen-official',
-      'rank': 145,
+      'rank': 146,
       'protocol': '无工具',
       'protocolNote': '官方发布页表格自动解析(Qwen3.6-35B-A3B：智能体编程利器，现已开源),2026-04-15;HLE 仅取无工具行'
     },
@@ -1508,7 +1519,7 @@ window.HLE = {
       'score': 21.4,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 146,
+      'rank': 147,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1519,7 +1530,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 147,
+      'rank': 148,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -1528,7 +1539,7 @@ window.HLE = {
       'score': 21,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 148,
+      'rank': 149,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1539,7 +1550,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 149,
+      'rank': 150,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1548,7 +1559,7 @@ window.HLE = {
       'score': 20.1,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 150,
+      'rank': 151,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1559,7 +1570,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 151,
+      'rank': 152,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1570,7 +1581,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 152,
+      'rank': 153,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1582,7 +1593,7 @@ window.HLE = {
       'protocol': '无工具',
       'src': 'datalearner',
       'sourceUrl': 'https://qwen.ai/blog?id=qwen3.6-27b',
-      'rank': 153,
+      'rank': 154,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1593,7 +1604,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 154,
+      'rank': 155,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1602,7 +1613,7 @@ window.HLE = {
       'score': 19.3,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 155,
+      'rank': 156,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1611,7 +1622,7 @@ window.HLE = {
       'score': 19.1,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 156,
+      'rank': 157,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1622,7 +1633,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 157,
+      'rank': 158,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -1631,7 +1642,7 @@ window.HLE = {
       'score': 18.8,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 158,
+      'rank': 159,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1640,7 +1651,7 @@ window.HLE = {
       'score': 18.7,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 159,
+      'rank': 160,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1649,7 +1660,7 @@ window.HLE = {
       'score': 18.6,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 160,
+      'rank': 161,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1660,7 +1671,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 161,
+      'rank': 162,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1671,7 +1682,7 @@ window.HLE = {
       'mode': '思考模式 High（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 162,
+      'rank': 163,
       'protocolNote': '思考模式 High（无工具）'
     },
     {
@@ -1682,7 +1693,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 163,
+      'rank': 164,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -1693,7 +1704,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 164,
+      'rank': 165,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1704,7 +1715,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 165,
+      'rank': 166,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1715,7 +1726,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 166,
+      'rank': 167,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1726,7 +1737,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 167,
+      'rank': 168,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1735,7 +1746,7 @@ window.HLE = {
       'score': 17.1,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 168,
+      'rank': 169,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1744,7 +1755,7 @@ window.HLE = {
       'score': 17.1,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 169,
+      'rank': 170,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1755,7 +1766,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 170,
+      'rank': 171,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1766,7 +1777,7 @@ window.HLE = {
       'mode': '循环 K=4（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 171,
+      'rank': 172,
       'protocolNote': '循环 K=4（无工具）'
     },
     {
@@ -1775,7 +1786,7 @@ window.HLE = {
       'score': 15.8,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 172,
+      'rank': 173,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1784,7 +1795,7 @@ window.HLE = {
       'score': 15.8,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 173,
+      'rank': 174,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1793,7 +1804,7 @@ window.HLE = {
       'score': 15.7,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 174,
+      'rank': 175,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1802,7 +1813,7 @@ window.HLE = {
       'score': 15,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 175,
+      'rank': 176,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1813,7 +1824,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 176,
+      'rank': 177,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1824,7 +1835,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 177,
+      'rank': 178,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1835,7 +1846,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 178,
+      'rank': 179,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1844,7 +1855,7 @@ window.HLE = {
       'score': 13.9,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 179,
+      'rank': 180,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1853,7 +1864,7 @@ window.HLE = {
       'score': 13.8,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 180,
+      'rank': 181,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1864,7 +1875,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 181,
+      'rank': 182,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1875,7 +1886,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 182,
+      'rank': 183,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1886,7 +1897,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 183,
+      'rank': 184,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1895,7 +1906,7 @@ window.HLE = {
       'score': 12.3,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 184,
+      'rank': 185,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1904,7 +1915,7 @@ window.HLE = {
       'score': 12,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 185,
+      'rank': 186,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1913,7 +1924,7 @@ window.HLE = {
       'score': 11.9,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 186,
+      'rank': 187,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1922,7 +1933,7 @@ window.HLE = {
       'score': 11.8,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 187,
+      'rank': 188,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1933,7 +1944,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 188,
+      'rank': 189,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1942,7 +1953,7 @@ window.HLE = {
       'score': 11.2,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 189,
+      'rank': 190,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1953,7 +1964,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 190,
+      'rank': 191,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -1962,7 +1973,7 @@ window.HLE = {
       'score': 11.1,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 191,
+      'rank': 192,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1973,7 +1984,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 192,
+      'rank': 193,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -1982,7 +1993,7 @@ window.HLE = {
       'score': 11,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 193,
+      'rank': 194,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -1993,7 +2004,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 194,
+      'rank': 195,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -2004,7 +2015,7 @@ window.HLE = {
       'mode': '循环 K=2（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 195,
+      'rank': 196,
       'protocolNote': '循环 K=2（无工具）'
     },
     {
@@ -2015,7 +2026,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 196,
+      'rank': 197,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -2026,7 +2037,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 197,
+      'rank': 198,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -2035,7 +2046,7 @@ window.HLE = {
       'score': 10.6,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 198,
+      'rank': 199,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2046,7 +2057,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 199,
+      'rank': 200,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -2055,7 +2066,7 @@ window.HLE = {
       'score': 10.3,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 200,
+      'rank': 201,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2064,7 +2075,7 @@ window.HLE = {
       'score': 9.9,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 201,
+      'rank': 202,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2073,7 +2084,7 @@ window.HLE = {
       'score': 9.9,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 202,
+      'rank': 203,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2084,7 +2095,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 203,
+      'rank': 204,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -2093,7 +2104,7 @@ window.HLE = {
       'score': 9.8,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 204,
+      'rank': 205,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2104,7 +2115,7 @@ window.HLE = {
       'mode': '扩展（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 205,
+      'rank': 206,
       'protocolNote': '扩展（无工具）'
     },
     {
@@ -2113,7 +2124,7 @@ window.HLE = {
       'score': 9.7,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 206,
+      'rank': 207,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2122,7 +2133,7 @@ window.HLE = {
       'score': 9.7,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 207,
+      'rank': 208,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2133,7 +2144,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 208,
+      'rank': 209,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -2142,7 +2153,7 @@ window.HLE = {
       'score': 9.5,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 209,
+      'rank': 210,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2151,7 +2162,7 @@ window.HLE = {
       'score': 9.3,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 210,
+      'rank': 211,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2162,7 +2173,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 211,
+      'rank': 212,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -2171,7 +2182,7 @@ window.HLE = {
       'score': 8.9,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 212,
+      'rank': 213,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2182,7 +2193,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 213,
+      'rank': 214,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -2190,7 +2201,7 @@ window.HLE = {
       'score': 8.7,
       'sourceUrl': 'https://qwen.ai/blog?id=qwen3.6-35b-a3b',
       'src': 'qwen-official',
-      'rank': 214,
+      'rank': 215,
       'protocol': '无工具',
       'protocolNote': '官方发布页表格自动解析(Qwen3.6-35B-A3B：智能体编程利器，现已开源),2026-04-15;HLE 仅取无工具行'
     },
@@ -2200,7 +2211,7 @@ window.HLE = {
       'score': 8.6,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 215,
+      'rank': 216,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2211,7 +2222,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 216,
+      'rank': 217,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -2220,7 +2231,7 @@ window.HLE = {
       'score': 8,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 217,
+      'rank': 218,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2231,7 +2242,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 218,
+      'rank': 219,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -2240,7 +2251,7 @@ window.HLE = {
       'score': 7.6,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 219,
+      'rank': 220,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2249,7 +2260,7 @@ window.HLE = {
       'score': 7.5,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 220,
+      'rank': 221,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2258,7 +2269,7 @@ window.HLE = {
       'score': 7.5,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 221,
+      'rank': 222,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2267,7 +2278,7 @@ window.HLE = {
       'score': 7.4,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 222,
+      'rank': 223,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2276,7 +2287,7 @@ window.HLE = {
       'score': 7.4,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 223,
+      'rank': 224,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2287,7 +2298,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 224,
+      'rank': 225,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -2296,7 +2307,7 @@ window.HLE = {
       'score': 7,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 225,
+      'rank': 226,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2307,7 +2318,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 226,
+      'rank': 227,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -2316,7 +2327,7 @@ window.HLE = {
       'score': 6.9,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 227,
+      'rank': 228,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2325,7 +2336,7 @@ window.HLE = {
       'score': 6.8,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 228,
+      'rank': 229,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2334,7 +2345,7 @@ window.HLE = {
       'score': 6.7,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 229,
+      'rank': 230,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2343,7 +2354,7 @@ window.HLE = {
       'score': 6.6,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 230,
+      'rank': 231,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2352,7 +2363,7 @@ window.HLE = {
       'score': 6.4,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 231,
+      'rank': 232,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2361,7 +2372,7 @@ window.HLE = {
       'score': 6.3,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 232,
+      'rank': 233,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2370,7 +2381,7 @@ window.HLE = {
       'score': 6.2,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 233,
+      'rank': 234,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2379,7 +2390,7 @@ window.HLE = {
       'score': 6.2,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 234,
+      'rank': 235,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2388,7 +2399,7 @@ window.HLE = {
       'score': 6.2,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 235,
+      'rank': 236,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2397,7 +2408,7 @@ window.HLE = {
       'score': 5.7,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 236,
+      'rank': 237,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2406,7 +2417,7 @@ window.HLE = {
       'score': 5.5,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 237,
+      'rank': 238,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2417,7 +2428,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 238,
+      'rank': 239,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -2426,7 +2437,7 @@ window.HLE = {
       'score': 5.4,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 239,
+      'rank': 240,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2437,7 +2448,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 240,
+      'rank': 241,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -2448,7 +2459,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 241,
+      'rank': 242,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -2459,7 +2470,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 242,
+      'rank': 243,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -2468,7 +2479,7 @@ window.HLE = {
       'score': 5.1,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 243,
+      'rank': 244,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2479,7 +2490,7 @@ window.HLE = {
       'mode': '思考模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 244,
+      'rank': 245,
       'protocolNote': '思考模式（无工具）'
     },
     {
@@ -2488,7 +2499,7 @@ window.HLE = {
       'score': 5,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 245,
+      'rank': 246,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2497,7 +2508,7 @@ window.HLE = {
       'score': 5,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 246,
+      'rank': 247,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2506,7 +2517,7 @@ window.HLE = {
       'score': 5,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 247,
+      'rank': 248,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2515,7 +2526,7 @@ window.HLE = {
       'score': 5,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 248,
+      'rank': 249,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2524,7 +2535,7 @@ window.HLE = {
       'score': 4.9,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 249,
+      'rank': 250,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2533,7 +2544,7 @@ window.HLE = {
       'score': 4.8,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 250,
+      'rank': 251,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2542,7 +2553,7 @@ window.HLE = {
       'score': 4.8,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 251,
+      'rank': 252,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2553,7 +2564,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 252,
+      'rank': 253,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -2562,7 +2573,7 @@ window.HLE = {
       'score': 4.6,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 253,
+      'rank': 254,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2571,7 +2582,7 @@ window.HLE = {
       'score': 4.6,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 254,
+      'rank': 255,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2580,7 +2591,7 @@ window.HLE = {
       'score': 4.6,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 255,
+      'rank': 256,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2589,7 +2600,7 @@ window.HLE = {
       'score': 4.6,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 256,
+      'rank': 257,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2598,7 +2609,7 @@ window.HLE = {
       'score': 4.6,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 257,
+      'rank': 258,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2609,7 +2620,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 258,
+      'rank': 259,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -2618,7 +2629,7 @@ window.HLE = {
       'score': 4.4,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 259,
+      'rank': 260,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2627,7 +2638,7 @@ window.HLE = {
       'score': 4.3,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 260,
+      'rank': 261,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2636,7 +2647,7 @@ window.HLE = {
       'score': 4.3,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 261,
+      'rank': 262,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2645,7 +2656,7 @@ window.HLE = {
       'score': 4.3,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 262,
+      'rank': 263,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2654,7 +2665,7 @@ window.HLE = {
       'score': 4.3,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 263,
+      'rank': 264,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2663,7 +2674,7 @@ window.HLE = {
       'score': 4.3,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 264,
+      'rank': 265,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2672,7 +2683,7 @@ window.HLE = {
       'score': 4.2,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 265,
+      'rank': 266,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2681,7 +2692,7 @@ window.HLE = {
       'score': 4.2,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 266,
+      'rank': 267,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2690,7 +2701,7 @@ window.HLE = {
       'score': 4.2,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 267,
+      'rank': 268,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2699,7 +2710,7 @@ window.HLE = {
       'score': 4.2,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 268,
+      'rank': 269,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2708,7 +2719,7 @@ window.HLE = {
       'score': 4.2,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 269,
+      'rank': 270,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2717,7 +2728,7 @@ window.HLE = {
       'score': 4.1,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 270,
+      'rank': 271,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2726,7 +2737,7 @@ window.HLE = {
       'score': 4.1,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 271,
+      'rank': 272,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2735,7 +2746,7 @@ window.HLE = {
       'score': 4,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 272,
+      'rank': 273,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2744,7 +2755,7 @@ window.HLE = {
       'score': 3.8,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 273,
+      'rank': 274,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2753,7 +2764,7 @@ window.HLE = {
       'score': 3.8,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 274,
+      'rank': 275,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2762,7 +2773,7 @@ window.HLE = {
       'score': 3.8,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 275,
+      'rank': 276,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2771,7 +2782,7 @@ window.HLE = {
       'score': 3.8,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 276,
+      'rank': 277,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2780,7 +2791,7 @@ window.HLE = {
       'score': 3.8,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 277,
+      'rank': 278,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2791,7 +2802,7 @@ window.HLE = {
       'mode': '常规模式（无工具） · Text only',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 278,
+      'rank': 279,
       'protocolNote': '常规模式（无工具） · Text only'
     },
     {
@@ -2802,7 +2813,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 279,
+      'rank': 280,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -2811,7 +2822,7 @@ window.HLE = {
       'score': 3.7,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 280,
+      'rank': 281,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2822,7 +2833,7 @@ window.HLE = {
       'mode': '常规模式（无工具）',
       'protocol': '无工具',
       'src': 'datalearner',
-      'rank': 281,
+      'rank': 282,
       'protocolNote': '常规模式（无工具）'
     },
     {
@@ -2831,7 +2842,7 @@ window.HLE = {
       'score': 3.6,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 282,
+      'rank': 283,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2840,7 +2851,7 @@ window.HLE = {
       'score': 3.6,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 283,
+      'rank': 284,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2849,7 +2860,7 @@ window.HLE = {
       'score': 3.6,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 284,
+      'rank': 285,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2858,7 +2869,7 @@ window.HLE = {
       'score': 3.6,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 285,
+      'rank': 286,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2867,7 +2878,7 @@ window.HLE = {
       'score': 3.5,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 286,
+      'rank': 287,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2876,7 +2887,7 @@ window.HLE = {
       'score': 3.3,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 287,
+      'rank': 288,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2885,7 +2896,7 @@ window.HLE = {
       'score': 3.2,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 288,
+      'rank': 289,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2894,7 +2905,7 @@ window.HLE = {
       'score': 3.1,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 289,
+      'rank': 290,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2903,7 +2914,7 @@ window.HLE = {
       'score': 2.9,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 290,
+      'rank': 291,
       'protocolNote': 'Artificial Analysis 无工具复测'
     },
     {
@@ -2912,7 +2923,7 @@ window.HLE = {
       'score': 2.8,
       'protocol': '无工具',
       'src': 'aa',
-      'rank': 291,
+      'rank': 292,
       'protocolNote': 'Artificial Analysis 无工具复测'
     }
   ]

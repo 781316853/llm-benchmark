@@ -9,10 +9,10 @@ window.BENCHLEADER_SUPP = {
   'source': 'BenchLeader 补充',
   'url': 'https://www.benchleader.com/zh/benchmarks',
   'updated': '2026-12-31',
-  'refreshedAt': '2026-12-31 09:12',
+  'refreshedAt': '2026-12-31 17:42',
   'stats': {
     'boards': 25,
-    'models': 622
+    'models': 615
   },
   'boards': [
     {
@@ -2534,19 +2534,6 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
-          'model': 'Qwen2.5 7B Instruct',
-          'modelId': 'qwen2-5-7b',
-          'developer': 'Alibaba',
-          'effort': 'default',
-          'score': 35.48,
-          'extras': {
-            'Index': '27.4',
-            'Margin (±)': '4.5',
-            'Published': '2026-08-30'
-          },
-          'configs': 1
-        },
-        {
           'model': 'Claude 2',
           'modelId': 'claude-2',
           'developer': 'Anthropic',
@@ -4443,19 +4430,6 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
-          'model': 'Qwen3 VL 235B A22B Instruct',
-          'modelId': 'qwen3-vl-235b-a22b',
-          'developer': 'Alibaba',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '48.2',
-            'Model released': '2025-09-23',
-            'Price /1M': '$$0.509'
-          },
-          'configs': 1
-        },
-        {
           'model': 'Qwen3-Next 80B A3B Thinking',
           'modelId': 'qwen3-next-80b-a3b-thinking',
           'developer': 'Alibaba',
@@ -4478,19 +4452,6 @@ window.BENCHLEADER_SUPP = {
             'Index': '46.8',
             'Model released': '2026-04-29',
             'Price /1M': '$$3.00'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Qwen3-Next 80B A3B Instruct',
-          'modelId': 'qwen3-next-80b-a3b',
-          'developer': 'Alibaba',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '46.7',
-            'Model released': '2025-09-11',
-            'Price /1M': '$$0.350'
           },
           'configs': 1
         },
@@ -4673,19 +4634,6 @@ window.BENCHLEADER_SUPP = {
             'Index': '40.9',
             'Model released': '2025-09-17',
             'Price /1M': '$$0.248'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Olmo 3.1 32B Instruct',
-          'modelId': 'olmo-3-1-32b',
-          'developer': 'Ai2',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '40.7',
-            'Model released': '2026-01-13',
-            'Price /1M': '–'
           },
           'configs': 1
         },
@@ -5171,19 +5119,6 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
-          'model': 'Devstral Small 2505',
-          'modelId': 'devstral-small',
-          'developer': 'Mistral AI',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '–',
-            'Model released': '2025-05-21',
-            'Price /1M': '–'
-          },
-          'configs': 1
-        },
-        {
           'model': 'Devstral Small 2507',
           'modelId': 'devstral-small-2507',
           'developer': 'Mistral AI',
@@ -5401,19 +5336,6 @@ window.BENCHLEADER_SUPP = {
             'Index': '–',
             'Model released': '2025-10-21',
             'Price /1M': '$$0.838'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Qwen3 VL 8B Instruct',
-          'modelId': 'qwen3-vl-8b',
-          'developer': 'Alibaba',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '–',
-            'Model released': '2025-10-14',
-            'Price /1M': '$$0.375'
           },
           'configs': 1
         },
@@ -5713,19 +5635,6 @@ window.BENCHLEADER_SUPP = {
             'Index': '–',
             'Model released': '2025-10-03',
             'Price /1M': '$$0.325'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Qwen3 VL 32B Instruct',
-          'modelId': 'qwen3-vl-32b',
-          'developer': 'Alibaba',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '–',
-            'Model released': '2025-10-21',
-            'Price /1M': '$$0.280'
           },
           'configs': 1
         },

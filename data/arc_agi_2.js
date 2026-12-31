@@ -13,8 +13,8 @@ window.ARC_AGI_2 = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': 'ARC-AGI-2',
   'updated': '2026-12-31',
-  'refreshedAt': '2026-12-31 09:12',
-  'dataDate': 'Captured 2026-12-30',
+  'refreshedAt': '2026-12-31 17:42',
+  'dataDate': 'Captured 2026-12-31',
   'scoreLabel': 'Semi-Private score',
   'stats': {
     'tasks': 120,

@@ -6,7 +6,7 @@
 // 字段:vendors[]={vendor=厂商, date=发布日期, model=canonical 模型名, src=数据来源}。
 window.RELEASES = {
   'updated': '2026-12-31',
-  'refreshedAt': '2026-12-31 09:12',
+  'refreshedAt': '2026-12-31 17:42',
   'sources': [
     'Official',
     'ModelDial',
@@ -18,7 +18,7 @@ window.RELEASES = {
   ],
   'stats': {
     'vendors': 27,
-    'datedEntries': 506,
+    'datedEntries': 508,
     'latestDate': '2026-12-30'
   },
   'vendors': [
@@ -36,9 +36,9 @@ window.RELEASES = {
     },
     {
       'vendor': 'inclusionAI',
-      'date': '2026-12-26',
-      'model': 'Ling 3.3 Flash',
-      'src': 'ModelDial'
+      'date': '2026-12-30',
+      'model': 'LLaDA3.0-Air-Preview',
+      'src': 'Terminal-Bench'
     },
     {
       'vendor': 'Tencent',

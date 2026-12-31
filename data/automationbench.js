@@ -16,16 +16,26 @@ window.AUTOMATIONBENCH = {
   'paperUrl': 'https://arxiv.org/abs/2604.18934',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'updated': '2026-12-31',
-  'refreshedAt': '2026-12-31 09:12',
+  'refreshedAt': '2026-12-31 17:42',
   'stats': {
     'tasks': 600,
     'domains': 6,
     'tools': 47,
-    'entries': 82,
+    'entries': 83,
     'unsourced': 6
   },
   'desc': 'AutomationBench(Zapier):跨应用业务工作流智能体基准,600 个公开任务分布在 47 个模拟 SaaS 工具、6 个业务域(销售/营销/运营/客服/财务/HR),把一个真实运营请求交给智能体、再按最终环境状态做确定性断言打分(不看回复文本、无 LLM-as-judge);主指标为严格全通过率 task_completed_correctly,越高越好。分数普遍偏低,主因是「宣称完成但环境状态错误」的假自信。',
   'models': [
+    {
+      'model': 'LLaDA3.0-Air-Preview',
+      'org': '蚂蚁集团',
+      'score': 68.76,
+      'license': '免费商用授权',
+      'effort': '循环 K=1（工具）',
+      'date': '2026-12-30',
+      'src': 'datalearner',
+      'rank': 1
+    },
     {
       'model': 'Agent-Venus-125BA6B',
       'org': '蚂蚁集团',
@@ -34,7 +44,7 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式（工具+联网）',
       'date': '2026-12-23',
       'src': 'datalearner',
-      'rank': 1
+      'rank': 2
     },
     {
       'model': 'Claude Opus 5.6',
@@ -43,7 +53,7 @@ window.AUTOMATIONBENCH = {
       'org': 'Anthropic',
       'effort': '未标注',
       'date': '2026-12-21',
-      'rank': 2
+      'rank': 3
     },
     {
       'model': 'MiniMax M3.1 Flash',
@@ -53,10 +63,10 @@ window.AUTOMATIONBENCH = {
       'effort': '最高（工具）',
       'date': '2026-10-19',
       'src': 'datalearner',
-      'rank': 3
+      'rank': 4
     },
     {
-      'rank': 4,
+      'rank': 5,
       'model': 'ERNIE 5.5 Flash Preview',
       'org': 'Baidu',
       'score': 61.9,
@@ -77,10 +87,10 @@ window.AUTOMATIONBENCH = {
       'size': '763B',
       'context': '1.0M',
       'cost': '$ 0.30 / $ 1.20',
-      'rank': 5
+      'rank': 6
     },
     {
-      'rank': 6,
+      'rank': 7,
       'model': 'Mistral Large 4',
       'org': 'Mistral AI',
       'score': 59.9,
@@ -98,7 +108,7 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式（工具+联网）',
       'date': '2026-12-23',
       'src': 'datalearner',
-      'rank': 7
+      'rank': 8
     },
     {
       'model': 'Gemini 4 Neon',
@@ -111,7 +121,7 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.0M',
       'cost': '$ 3.00 / $ 15.00',
-      'rank': 8
+      'rank': 9
     },
     {
       'model': 'Hy4',
@@ -121,7 +131,7 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式 High（工具）',
       'date': '2026-11-04',
       'src': 'datalearner',
-      'rank': 9
+      'rank': 10
     },
     {
       'model': 'Fugu Max v2',
@@ -131,7 +141,7 @@ window.AUTOMATIONBENCH = {
       'effort': '极高强度思考（工具）',
       'date': '2026-12-15',
       'src': 'datalearner',
-      'rank': 10
+      'rank': 11
     },
     {
       'model': 'DeepSeek-V4.1-Flash',
@@ -144,7 +154,7 @@ window.AUTOMATIONBENCH = {
       'size': '763B',
       'context': '1.0M',
       'cost': '$ 0.22 / $ 0.66',
-      'rank': 11
+      'rank': 12
     },
     {
       'model': 'Gemini 4 Carbon',
@@ -157,14 +167,14 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.0M',
       'cost': '$ 4.00 / $ 20.00',
-      'rank': 12
+      'rank': 13
     },
     {
       'model': 'Atria Dawn Preview',
       'org': 'Shanghai Artificial Intelligence Laboratory',
       'score': 53.8,
       'src': 'benchlm',
-      'rank': 13
+      'rank': 14
     },
     {
       'model': 'MiMo-V2.6-Pro',
@@ -174,14 +184,14 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式（工具）',
       'date': '2026-09-22',
       'src': 'datalearner',
-      'rank': 14
+      'rank': 15
     },
     {
       'model': 'Ling 3.1 Flash',
       'org': 'InclusionAI',
       'score': 52.5,
       'src': 'benchlm',
-      'rank': 15
+      'rank': 16
     },
     {
       'model': 'MiMo-V2.6-Flash',
@@ -191,7 +201,7 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式（工具）',
       'date': '2026-09-22',
       'src': 'datalearner',
-      'rank': 16
+      'rank': 17
     },
     {
       'model': 'Hy4 Flash',
@@ -201,10 +211,10 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式 High（工具）',
       'date': '2026-11-16',
       'src': 'datalearner',
-      'rank': 17
+      'rank': 18
     },
     {
-      'rank': 18,
+      'rank': 19,
       'model': 'Gemini Helium',
       'org': 'Google',
       'score': 52,
@@ -221,14 +231,14 @@ window.AUTOMATIONBENCH = {
       'org': 'Google DeepMind',
       'effort': 'xhigh',
       'date': '2026-12-18',
-      'rank': 19
+      'rank': 20
     },
     {
       'model': 'LongCat-2.5',
       'org': 'Meituan',
       'score': 51.8,
       'src': 'benchlm',
-      'rank': 20
+      'rank': 21
     },
     {
       'model': 'Claude Fable 5.2',
@@ -241,7 +251,7 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.0M',
       'cost': '$ 8.00 / $ 40.00',
-      'rank': 21
+      'rank': 22
     },
     {
       'model': 'Gemini 4 Argon',
@@ -254,7 +264,7 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.0M',
       'cost': '$ 4.00 / $ 20.00',
-      'rank': 22
+      'rank': 23
     },
     {
       'model': 'Gemini 4 Hydrogen',
@@ -264,7 +274,7 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式 High（工具）',
       'date': '2026-11-12',
       'src': 'datalearner',
-      'rank': 23
+      'rank': 24
     },
     {
       'model': 'Qwen3.8-Max-0902',
@@ -274,14 +284,14 @@ window.AUTOMATIONBENCH = {
       'effort': '极高强度思考（工具）',
       'date': '2026-09-02',
       'src': 'datalearner-unsourced',
-      'rank': 24
+      'rank': 25
     },
     {
       'model': 'Ultramarine 1 Flash',
       'org': 'Paper Instruments',
       'score': 50.2,
       'src': 'benchlm',
-      'rank': 25
+      'rank': 26
     },
     {
       'model': 'Claude Sonnet 5.6',
@@ -290,7 +300,7 @@ window.AUTOMATIONBENCH = {
       'org': 'Anthropic',
       'effort': '未标注',
       'date': '2026-12-21',
-      'rank': 26
+      'rank': 27
     },
     {
       'model': 'Qwen3.8-Flash-Next',
@@ -300,7 +310,7 @@ window.AUTOMATIONBENCH = {
       'effort': '最高（工具）',
       'date': '2026-08-26',
       'src': 'datalearner',
-      'rank': 27
+      'rank': 28
     },
     {
       'model': 'GLM-5.3-Flash',
@@ -313,7 +323,7 @@ window.AUTOMATIONBENCH = {
       'size': '320B',
       'context': '1.0M',
       'cost': '$ 0.15 / $ 0.50',
-      'rank': 28
+      'rank': 29
     },
     {
       'model': 'GLM-5.3',
@@ -326,7 +336,7 @@ window.AUTOMATIONBENCH = {
       'size': '753B',
       'context': '1.0M',
       'cost': '$ 1.20 / $ 4.00',
-      'rank': 29
+      'rank': 30
     },
     {
       'model': 'Claude Sonnet 5.5',
@@ -339,7 +349,7 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.0M',
       'cost': '$ 2.00 / $ 10.00',
-      'rank': 30
+      'rank': 31
     },
     {
       'model': 'Step 5 Preview',
@@ -349,7 +359,7 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式 High（工具）',
       'date': '2026-09-20',
       'src': 'datalearner',
-      'rank': 31
+      'rank': 32
     },
     {
       'model': 'Claude Opus 5.5',
@@ -362,7 +372,7 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.0M',
       'cost': '$ 4.00 / $ 20.00',
-      'rank': 32
+      'rank': 33
     },
     {
       'model': 'GPT-6 Astra',
@@ -375,7 +385,7 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.1M',
       'cost': '$ 10.00 / $ 50.00',
-      'rank': 33
+      'rank': 34
     },
     {
       'model': 'GPT-6.2 Sol',
@@ -385,10 +395,10 @@ window.AUTOMATIONBENCH = {
       'effort': '最高（工具）',
       'date': '2026-11-17',
       'src': 'datalearner',
-      'rank': 34
+      'rank': 35
     },
     {
-      'rank': 35,
+      'rank': 36,
       'model': 'LFM3-1.7B',
       'org': 'Liquid AI',
       'score': 41.3,
@@ -399,7 +409,7 @@ window.AUTOMATIONBENCH = {
       'src': 'llm-stats'
     },
     {
-      'rank': 36,
+      'rank': 37,
       'model': 'Beam 1.0',
       'org': 'Reflection AI',
       'score': 39.3,
@@ -417,7 +427,7 @@ window.AUTOMATIONBENCH = {
       'effort': '最高（工具）',
       'date': '2026-09-22',
       'src': 'datalearner',
-      'rank': 37
+      'rank': 38
     },
     {
       'model': 'Beam',
@@ -427,14 +437,14 @@ window.AUTOMATIONBENCH = {
       'effort': '思考档位未公开（工具）',
       'date': '2026-10-05',
       'src': 'datalearner',
-      'rank': 38
+      'rank': 39
     },
     {
       'model': 'Ripple-65B Preview',
       'org': 'Ricursive Intelligence',
       'score': 36.4,
       'src': 'benchlm',
-      'rank': 39
+      'rank': 40
     },
     {
       'model': 'GPT-6 Sol',
@@ -444,7 +454,7 @@ window.AUTOMATIONBENCH = {
       'effort': '极高强度思考（工具）',
       'date': '2026-09-22',
       'src': 'datalearner',
-      'rank': 40
+      'rank': 41
     },
     {
       'model': 'Hy4 preview',
@@ -457,7 +467,7 @@ window.AUTOMATIONBENCH = {
       'size': '770B',
       'context': '—',
       'cost': '—',
-      'rank': 41
+      'rank': 42
     },
     {
       'model': 'DeepSeek V4 Pro 0813',
@@ -470,7 +480,7 @@ window.AUTOMATIONBENCH = {
       'size': '1.6T',
       'context': '1.0M',
       'cost': '$ 1.30 / $ 2.60',
-      'rank': 42
+      'rank': 43
     },
     {
       'model': 'GPT-6.1 Sol',
@@ -480,7 +490,7 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式 Medium（工具）',
       'date': '2026-09-29',
       'src': 'datalearner',
-      'rank': 43
+      'rank': 44
     },
     {
       'model': 'Claude Fable 5.1',
@@ -493,7 +503,7 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.0M',
       'cost': '$ 10.00 / $ 50.00',
-      'rank': 44
+      'rank': 45
     },
     {
       'model': 'Gemini 3.7 Flash',
@@ -506,7 +516,7 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.0M',
       'cost': '$ 0.75 / $ 3.75',
-      'rank': 45
+      'rank': 46
     },
     {
       'model': 'Gemini 3.8 Flash',
@@ -516,7 +526,7 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式 Medium（工具）',
       'date': '2026-09-02',
       'src': 'datalearner',
-      'rank': 46
+      'rank': 47
     },
     {
       'model': 'GPT-5.6 Sol',
@@ -529,14 +539,14 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.1M',
       'cost': '$ 5.00 / $ 30.00',
-      'rank': 47
+      'rank': 48
     },
     {
       'model': 'LFM2.5-24B-A2B',
       'org': 'LiquidAI',
       'score': 27.69,
       'src': 'benchlm',
-      'rank': 48
+      'rank': 49
     },
     {
       'model': 'Qwen3.8-Max',
@@ -549,7 +559,7 @@ window.AUTOMATIONBENCH = {
       'size': '2.4T',
       'context': '1.0M',
       'cost': '$ 1.65 / $ 4.95',
-      'rank': 49
+      'rank': 50
     },
     {
       'model': 'Claude Opus 5',
@@ -562,7 +572,7 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.0M',
       'cost': '$ 5.00 / $ 25.00',
-      'rank': 50
+      'rank': 51
     },
     {
       'model': 'DeepSeek-V4-Flash-Vision-Exp',
@@ -575,10 +585,10 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.0M',
       'cost': '$ 0.44 / $ 1.32',
-      'rank': 51
+      'rank': 52
     },
     {
-      'rank': 52,
+      'rank': 53,
       'model': 'K2 Horizon 375B-A23B',
       'org': 'Institute of Foundation Models',
       'score': 25.3,
@@ -599,7 +609,7 @@ window.AUTOMATIONBENCH = {
       'size': '304B',
       'context': '1.0M',
       'cost': '$ 0.06 / $ 0.18',
-      'rank': 53
+      'rank': 54
     },
     {
       'model': 'GPT-5.6 Terra',
@@ -612,7 +622,7 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.1M',
       'cost': '$ 2.00 / $ 12.00',
-      'rank': 54
+      'rank': 55
     },
     {
       'model': 'Kimi K3',
@@ -625,7 +635,7 @@ window.AUTOMATIONBENCH = {
       'size': '2.8T',
       'context': '1.0M',
       'cost': '$ 2.85 / $ 14.25',
-      'rank': 55
+      'rank': 56
     },
     {
       'model': 'Muse Spark 1.3',
@@ -638,7 +648,7 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.0M',
       'cost': '$ 0.10 / $ 0.20',
-      'rank': 56
+      'rank': 57
     },
     {
       'model': 'DeepSeek-V4-Flash',
@@ -648,7 +658,7 @@ window.AUTOMATIONBENCH = {
       'effort': '最高（工具）',
       'date': '2026-04-24',
       'src': 'datalearner',
-      'rank': 57
+      'rank': 58
     },
     {
       'model': 'Claude Fable 5',
@@ -661,7 +671,7 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.0M',
       'cost': '$ 10.00 / $ 50.00',
-      'rank': 58
+      'rank': 59
     },
     {
       'model': 'GPT-5.6 Luna',
@@ -674,7 +684,7 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.1M',
       'cost': '$ 0.20 / $ 1.20',
-      'rank': 59
+      'rank': 60
     },
     {
       'model': 'Gemini 3.6 Flash',
@@ -684,7 +694,7 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式 High（工具）',
       'date': '2026-07-21',
       'src': 'datalearner',
-      'rank': 60
+      'rank': 61
     },
     {
       'model': 'Claude Opus 4.8',
@@ -694,7 +704,7 @@ window.AUTOMATIONBENCH = {
       'effort': '极高强度思考（工具）',
       'date': '2026-05-28',
       'src': 'datalearner',
-      'rank': 61
+      'rank': 62
     },
     {
       'model': 'GPT-5.5',
@@ -704,7 +714,7 @@ window.AUTOMATIONBENCH = {
       'effort': '极高强度思考（工具）',
       'date': '2026-04-23',
       'src': 'datalearner',
-      'rank': 62
+      'rank': 63
     },
     {
       'model': 'Opus 4.7',
@@ -714,7 +724,7 @@ window.AUTOMATIONBENCH = {
       'effort': '最高（工具）',
       'date': '2026-04-16',
       'src': 'datalearner',
-      'rank': 63
+      'rank': 64
     },
     {
       'model': 'Gemini 3.5 Flash',
@@ -724,7 +734,7 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式 High（工具）',
       'date': '2026-05-19',
       'src': 'datalearner',
-      'rank': 64
+      'rank': 65
     },
     {
       'model': 'DeepSeek-V4-Pro',
@@ -734,7 +744,7 @@ window.AUTOMATIONBENCH = {
       'effort': '极高强度思考（工具）',
       'date': '2026-08-13',
       'src': 'datalearner',
-      'rank': 65
+      'rank': 66
     },
     {
       'model': 'Claude Haiku 5.5',
@@ -744,7 +754,7 @@ window.AUTOMATIONBENCH = {
       'effort': '最高（工具）',
       'date': '2026-10-07',
       'src': 'datalearner',
-      'rank': 66
+      'rank': 67
     },
     {
       'model': 'GPT-5.4',
@@ -754,7 +764,7 @@ window.AUTOMATIONBENCH = {
       'effort': '极高强度思考（工具）',
       'date': '2026-03-05',
       'src': 'datalearner',
-      'rank': 67
+      'rank': 68
     },
     {
       'model': 'Claude Sonnet 5',
@@ -767,7 +777,7 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.0M',
       'cost': '$ 2.00 / $ 10.00',
-      'rank': 68
+      'rank': 69
     },
     {
       'model': 'Gemini 3.1 Pro Preview',
@@ -777,7 +787,7 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式 High（工具）',
       'date': '2026-02-20',
       'src': 'datalearner',
-      'rank': 69
+      'rank': 70
     },
     {
       'model': 'GLM-5.2',
@@ -787,7 +797,7 @@ window.AUTOMATIONBENCH = {
       'effort': '最高（工具）',
       'date': '2026-06-13',
       'src': 'datalearner',
-      'rank': 70
+      'rank': 71
     },
     {
       'model': 'GLM 5.1',
@@ -797,7 +807,7 @@ window.AUTOMATIONBENCH = {
       'effort': '最高（工具）',
       'date': '2026-03-27',
       'src': 'datalearner',
-      'rank': 71
+      'rank': 72
     },
     {
       'model': 'Claude Sonnet 4.6',
@@ -807,7 +817,7 @@ window.AUTOMATIONBENCH = {
       'effort': '最高（工具）',
       'date': '2026-02-17',
       'src': 'datalearner',
-      'rank': 72
+      'rank': 73
     },
     {
       'model': 'MiniMax M3',
@@ -817,7 +827,7 @@ window.AUTOMATIONBENCH = {
       'effort': '最高（工具）',
       'date': '2026-06-01',
       'src': 'datalearner',
-      'rank': 73
+      'rank': 74
     },
     {
       'model': 'Qwen3.6-Plus',
@@ -827,7 +837,7 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式 High（工具）',
       'date': '2026-04-01',
       'src': 'datalearner',
-      'rank': 74
+      'rank': 75
     },
     {
       'model': 'Gemini 3.5 Flash-Lite',
@@ -837,7 +847,7 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式 Medium（工具）',
       'date': '2026-07-21',
       'src': 'datalearner',
-      'rank': 75
+      'rank': 76
     },
     {
       'model': 'Qwen3.7-Plus',
@@ -847,7 +857,7 @@ window.AUTOMATIONBENCH = {
       'effort': '官方报告最高值（具体推理档位未注明）',
       'date': '2026-05-31',
       'src': 'datalearner',
-      'rank': 76
+      'rank': 77
     },
     {
       'model': 'Kimi K2.7 Code',
@@ -857,7 +867,7 @@ window.AUTOMATIONBENCH = {
       'effort': '官方报告最高值（具体推理档位未注明）',
       'date': '2026-06-12',
       'src': 'datalearner',
-      'rank': 77
+      'rank': 78
     },
     {
       'model': 'Kimi K2.6',
@@ -867,7 +877,7 @@ window.AUTOMATIONBENCH = {
       'effort': '官方报告最高值（具体推理档位未注明）',
       'date': '2026-04-20',
       'src': 'datalearner',
-      'rank': 78
+      'rank': 79
     },
     {
       'model': 'Gemma 4 31B',
@@ -877,7 +887,7 @@ window.AUTOMATIONBENCH = {
       'effort': '最高（工具）',
       'date': '2026-04-02',
       'src': 'datalearner',
-      'rank': 79
+      'rank': 80
     },
     {
       'model': 'Haiku 4.5',
@@ -887,7 +897,7 @@ window.AUTOMATIONBENCH = {
       'effort': '官方报告最高值（具体推理档位未注明）',
       'date': '2025-10-15',
       'src': 'datalearner',
-      'rank': 80
+      'rank': 81
     },
     {
       'model': 'MiniMax-M2.7',
@@ -897,7 +907,7 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式 High（工具）',
       'date': '2026-03-18',
       'src': 'datalearner',
-      'rank': 81
+      'rank': 82
     },
     {
       'model': 'GPT OSS 120B',
@@ -907,7 +917,7 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式 High（工具）',
       'date': '2025-08-06',
       'src': 'datalearner',
-      'rank': 82
+      'rank': 83
     }
   ]
 };
