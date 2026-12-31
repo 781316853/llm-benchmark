@@ -1,9 +1,9 @@
 // 数据质量报告(由 scripts/lib/quality-report.js 生成)
 // 三维交叉验证:一致性(跨源分数标准差)/ 完整性(必填字段齐全率)/ 时效性(数据新鲜度)
-// generatedAt=2026-12-30;overallScore 为各源完整性均权(0-1)
+// generatedAt=2026-12-31;overallScore 为各源完整性均权(0-1)
 // 注:前端暂不展示,仅供抓取端记录与 CI 日志溯源。
 window.QUALITY = {
-  'generatedAt': '2026-12-30',
+  'generatedAt': '2026-12-31',
   'overallScore': 0.974,
   'sources': [
     {
@@ -12,7 +12,7 @@ window.QUALITY = {
       'status': 'error',
       'modelCount': 36,
       'updated': '2026-11-13',
-      'ageDays': 47,
+      'ageDays': 48,
       'completeness': null,
       'fetchAttempts': 1,
       'errors': [
@@ -24,7 +24,7 @@ window.QUALITY = {
       'name': 'APEX-1',
       'status': 'ok',
       'modelCount': 83,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -35,7 +35,7 @@ window.QUALITY = {
       'name': 'ARC-AGI-2',
       'status': 'ok',
       'modelCount': 158,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -46,7 +46,7 @@ window.QUALITY = {
       'name': 'datalearner DeepSWE 榜',
       'status': 'ok',
       'modelCount': 135,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -57,7 +57,7 @@ window.QUALITY = {
       'name': 'ARC-AGI-3',
       'status': 'ok',
       'modelCount': 36,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -68,7 +68,7 @@ window.QUALITY = {
       'name': 'Agent Arena (LMArena)',
       'status': 'ok',
       'modelCount': 82,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -79,7 +79,7 @@ window.QUALITY = {
       'name': 'Code Arena WebDev (LMArena)',
       'status': 'ok',
       'modelCount': 180,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -90,7 +90,7 @@ window.QUALITY = {
       'name': '亿模亿样 模型效果对比',
       'status': 'ok',
       'modelCount': 115,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -101,7 +101,7 @@ window.QUALITY = {
       'name': 'AutomationBench',
       'status': 'ok',
       'modelCount': 82,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -112,7 +112,7 @@ window.QUALITY = {
       'name': 'BenchLeader 基准目录',
       'status': 'ok',
       'modelCount': 0,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': null,
       'fetchAttempts': 1,
@@ -123,7 +123,7 @@ window.QUALITY = {
       'name': 'BenchCAD',
       'status': 'ok',
       'modelCount': 17,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 0.824,
       'fetchAttempts': 1,
@@ -134,7 +134,7 @@ window.QUALITY = {
       'name': 'BenchCAD 2.1',
       'status': 'ok',
       'modelCount': 35,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -144,8 +144,8 @@ window.QUALITY = {
       'id': 'benchleader_supp',
       'name': 'BenchLeader 补充',
       'status': 'ok',
-      'modelCount': 615,
-      'updated': '2026-12-30',
+      'modelCount': 622,
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -156,7 +156,7 @@ window.QUALITY = {
       'name': 'CAD Arena',
       'status': 'ok',
       'modelCount': 13,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -167,7 +167,7 @@ window.QUALITY = {
       'name': 'CritPt',
       'status': 'ok',
       'modelCount': 215,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -178,7 +178,7 @@ window.QUALITY = {
       'name': 'CursorBench',
       'status': 'ok',
       'modelCount': 25,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -189,7 +189,7 @@ window.QUALITY = {
       'name': 'DeepSWE v1.1',
       'status': 'ok',
       'modelCount': 83,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -200,7 +200,7 @@ window.QUALITY = {
       'name': 'DeepSWE v1.0',
       'status': 'ok',
       'modelCount': 35,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -210,8 +210,8 @@ window.QUALITY = {
       'id': 'designarena',
       'name': 'DesignArena',
       'status': 'ok',
-      'modelCount': 225,
-      'updated': '2026-12-30',
+      'modelCount': 226,
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -222,7 +222,7 @@ window.QUALITY = {
       'name': 'FrontierCode',
       'status': 'ok',
       'modelCount': 41,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -234,7 +234,7 @@ window.QUALITY = {
       'status': 'error',
       'modelCount': 45,
       'updated': '2026-11-30',
-      'ageDays': 30,
+      'ageDays': 31,
       'completeness': null,
       'fetchAttempts': 1,
       'errors': [
@@ -246,7 +246,7 @@ window.QUALITY = {
       'name': 'FrontierCode-AA 2.0',
       'status': 'ok',
       'modelCount': 114,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -257,7 +257,7 @@ window.QUALITY = {
       'name': 'FrontierCS 2',
       'status': 'ok',
       'modelCount': 31,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -268,7 +268,7 @@ window.QUALITY = {
       'name': 'FrontierMath v2',
       'status': 'ok',
       'modelCount': 83,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -279,7 +279,7 @@ window.QUALITY = {
       'name': 'FrontierRSI',
       'status': 'ok',
       'modelCount': 18,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -290,7 +290,7 @@ window.QUALITY = {
       'name': 'FrontierSWE',
       'status': 'ok',
       'modelCount': 29,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -301,7 +301,7 @@ window.QUALITY = {
       'name': 'GPQA Diamond',
       'status': 'ok',
       'modelCount': 283,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -312,7 +312,7 @@ window.QUALITY = {
       'name': 'Humanity\'s Last Exam',
       'status': 'ok',
       'modelCount': 291,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -322,8 +322,8 @@ window.QUALITY = {
       'id': 'hle_diamond',
       'name': 'HLE-Diamond',
       'status': 'ok',
-      'modelCount': 150,
-      'updated': '2026-12-30',
+      'modelCount': 151,
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -334,7 +334,7 @@ window.QUALITY = {
       'name': 'Agents\' Last Exam v1.1',
       'status': 'ok',
       'modelCount': 43,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -345,7 +345,7 @@ window.QUALITY = {
       'name': 'Agents\' Last Exam v1.0',
       'status': 'ok',
       'modelCount': 46,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -356,7 +356,7 @@ window.QUALITY = {
       'name': 'llm2014',
       'status': 'ok',
       'modelCount': 166,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 0,
       'fetchAttempts': 1,
@@ -367,7 +367,7 @@ window.QUALITY = {
       'name': 'ModelDial 雷达',
       'status': 'ok',
       'modelCount': 76,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -378,7 +378,7 @@ window.QUALITY = {
       'name': 'NL2Repo-Bench',
       'status': 'ok',
       'modelCount': 70,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -389,7 +389,7 @@ window.QUALITY = {
       'name': 'AI 十项全能',
       'status': 'ok',
       'modelCount': 37,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -400,7 +400,7 @@ window.QUALITY = {
       'name': 'OSWorld 2.0',
       'status': 'ok',
       'modelCount': 75,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -411,7 +411,7 @@ window.QUALITY = {
       'name': 'Posttrain Bench v1.2',
       'status': 'ok',
       'modelCount': 29,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -422,7 +422,7 @@ window.QUALITY = {
       'name': 'ProgramBench',
       'status': 'ok',
       'modelCount': 63,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -433,7 +433,7 @@ window.QUALITY = {
       'name': 'Terminal-Bench',
       'status': 'ok',
       'modelCount': 119,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -444,7 +444,7 @@ window.QUALITY = {
       'name': 'Terminal-Bench 2.1',
       'status': 'ok',
       'modelCount': 91,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -455,7 +455,7 @@ window.QUALITY = {
       'name': 'Terminal-Bench 3.0',
       'status': 'ok',
       'modelCount': 12,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -464,22 +464,20 @@ window.QUALITY = {
     {
       'id': 'tbscience',
       'name': 'Terminal-Bench-Science 0.1',
-      'status': 'error',
+      'status': 'ok',
       'modelCount': 17,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
-      'completeness': null,
+      'completeness': 1,
       'fetchAttempts': 1,
-      'errors': [
-        'timeout https://www.explainx.ai/blog/terminal-bench-science-ai-scientific-research-benchmark-august-2026'
-      ]
+      'errors': []
     },
     {
       'id': 'vals_codemigration',
       'name': 'Code Migration',
       'status': 'ok',
       'modelCount': 79,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -490,7 +488,7 @@ window.QUALITY = {
       'name': 'Vals Index',
       'status': 'ok',
       'modelCount': 42,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -501,7 +499,7 @@ window.QUALITY = {
       'name': 'Finance Agent v2.1',
       'status': 'ok',
       'modelCount': 60,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -512,7 +510,7 @@ window.QUALITY = {
       'name': 'Vals Finance Index',
       'status': 'ok',
       'modelCount': 59,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -523,7 +521,7 @@ window.QUALITY = {
       'name': 'Excel Modeling Benchmark v1.1',
       'status': 'ok',
       'modelCount': 61,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -534,7 +532,7 @@ window.QUALITY = {
       'name': 'Tax Agent Bench',
       'status': 'ok',
       'modelCount': 105,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -545,7 +543,7 @@ window.QUALITY = {
       'name': 'Vibe Code Bench v1.1',
       'status': 'ok',
       'modelCount': 64,
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'completeness': 1,
       'fetchAttempts': 1,
@@ -553,6 +551,24 @@ window.QUALITY = {
     }
   ],
   'consistency': [
+    {
+      'canonId': 'Kimi K3.2 Flash',
+      'name': 'Kimi K3.2 Flash',
+      'vendor': 'Moonshot',
+      'sources': [
+        'designarena',
+        'gpqa_diamond',
+        'hle_diamond'
+      ],
+      'scores': {
+        'designarena': 1376,
+        'gpqa_diamond': 93.3,
+        'hle_diamond': 39.3
+      },
+      'mean': 502.9,
+      'stddev': 617.79,
+      'flag': 'alert'
+    },
     {
       'canonId': 'MiMo-V2.5-Pro',
       'name': 'mimo-v2-5-pro',
@@ -1623,7 +1639,7 @@ window.QUALITY = {
         'vals_tax_agent'
       ],
       'scores': {
-        'designarena': 1460,
+        'designarena': 1459,
         'hle_diamond': 69.3,
         'vals_index': 68.28,
         'vals_finance_agent': 65.01,
@@ -1631,8 +1647,8 @@ window.QUALITY = {
         'vals_emb': 76,
         'vals_tax_agent': 30.99
       },
-      'mean': 261.5,
-      'stddev': 489.46,
+      'mean': 261.4,
+      'stddev': 489.11,
       'flag': 'alert'
     },
     {
@@ -2060,13 +2076,13 @@ window.QUALITY = {
       ],
       'scores': {
         'deepswe_v10': 0,
-        'designarena': 1157,
+        'designarena': 1156,
         'gpqa_diamond': 73.3,
         'hle_diamond': 4.5,
         'vals_tax_agent': 5.86
       },
-      'mean': 248.1,
-      'stddev': 455.24,
+      'mean': 247.9,
+      'stddev': 454.84,
       'flag': 'alert'
     },
     {
@@ -2293,7 +2309,7 @@ window.QUALITY = {
         'vals_tax_agent'
       ],
       'scores': {
-        'designarena': 1437,
+        'designarena': 1436,
         'gpqa_diamond': 92.3,
         'hle_diamond': 30,
         'lastexam_v10': 66.4,
@@ -2303,8 +2319,8 @@ window.QUALITY = {
         'vals_emb': 73.61,
         'vals_tax_agent': 34.13
       },
-      'mean': 213.3,
-      'stddev': 433,
+      'mean': 213.2,
+      'stddev': 432.69,
       'flag': 'alert'
     },
     {
@@ -4258,6 +4274,24 @@ window.QUALITY = {
       'flag': 'alert'
     },
     {
+      'canonId': 'Xing4.1-Flash',
+      'name': 'Xing4.1-Flash',
+      'vendor': 'China Telecom',
+      'sources': [
+        'datalearner',
+        'deepswe_v11',
+        'hle_diamond'
+      ],
+      'scores': {
+        'datalearner': 73.5,
+        'deepswe_v11': 73.5,
+        'hle_diamond': 14.8
+      },
+      'mean': 53.9,
+      'stddev': 27.67,
+      'flag': 'alert'
+    },
+    {
       'canonId': 'Gemma 4 E4B',
       'name': 'Gemma 4 E4B',
       'vendor': 'Google',
@@ -4271,22 +4305,6 @@ window.QUALITY = {
       },
       'mean': 31.2,
       'stddev': 27.45,
-      'flag': 'alert'
-    },
-    {
-      'canonId': 'Kimi K3.2 Flash',
-      'name': 'Kimi K3.2 Flash',
-      'vendor': 'Moonshot',
-      'sources': [
-        'gpqa_diamond',
-        'hle_diamond'
-      ],
-      'scores': {
-        'gpqa_diamond': 93.3,
-        'hle_diamond': 39.3
-      },
-      'mean': 66.3,
-      'stddev': 27,
       'flag': 'alert'
     },
     {
@@ -4640,22 +4658,6 @@ window.QUALITY = {
       'flag': 'ok'
     },
     {
-      'canonId': 'Xing4.1-Flash',
-      'name': 'Xing4.1-Flash',
-      'vendor': '其他',
-      'sources': [
-        'datalearner',
-        'deepswe_v11'
-      ],
-      'scores': {
-        'datalearner': 73.5,
-        'deepswe_v11': 73.5
-      },
-      'mean': 73.5,
-      'stddev': 0,
-      'flag': 'ok'
-    },
-    {
       'canonId': 'MAI Code 2',
       'name': 'MAI Code 2',
       'vendor': '微软',
@@ -4853,9 +4855,9 @@ window.QUALITY = {
     },
     'benchleader_supp': {
       'rate': 1,
-      'total': 615,
-      'complete': 615,
-      'modelCount': 615,
+      'total': 622,
+      'complete': 622,
+      'modelCount': 622,
       'missingFields': {},
       'flag': 'ok'
     },
@@ -4901,9 +4903,9 @@ window.QUALITY = {
     },
     'designarena': {
       'rate': 1,
-      'total': 225,
-      'complete': 225,
-      'modelCount': 225,
+      'total': 226,
+      'complete': 226,
+      'modelCount': 226,
       'missingFields': {},
       'flag': 'ok'
     },
@@ -4973,9 +4975,9 @@ window.QUALITY = {
     },
     'hle_diamond': {
       'rate': 1,
-      'total': 150,
-      'complete': 150,
-      'modelCount': 150,
+      'total': 151,
+      'complete': 151,
+      'modelCount': 151,
       'missingFields': {},
       'flag': 'ok'
     },
@@ -5077,6 +5079,14 @@ window.QUALITY = {
       'missingFields': {},
       'flag': 'ok'
     },
+    'tbscience': {
+      'rate': 1,
+      'total': 17,
+      'complete': 17,
+      'modelCount': 17,
+      'missingFields': {},
+      'flag': 'ok'
+    },
     'vals_codemigration': {
       'rate': 1,
       'total': 79,
@@ -5137,139 +5147,139 @@ window.QUALITY = {
   'timeliness': {
     'aa_coding_agents': {
       'updated': '2026-11-13',
-      'ageDays': 47,
+      'ageDays': 48,
       'flag': 'alert',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'apex': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'arc_agi_2': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 14,
       'alertAgeDays': 30
     },
     'datalearner': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'arcagi3': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'arena_agent': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 7,
       'alertAgeDays': 14
     },
     'arena_webdev': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'arenaofbias': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'automationbench': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'bench_catalog': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'benchcad': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'benchcad21': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'benchleader_supp': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'cad_arena': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 14,
       'alertAgeDays': 30
     },
     'critpt': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 14,
       'alertAgeDays': 30
     },
     'cursorbench': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'deepswe_v11': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'deepswe_v10': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'designarena': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'frontiercode': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
@@ -5277,202 +5287,202 @@ window.QUALITY = {
     },
     'frontiercode_v11': {
       'updated': '2026-11-30',
-      'ageDays': 30,
+      'ageDays': 31,
       'flag': 'alert',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'frontiercode_aa': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'frontiercs': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'frontiermath_v2': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 14,
       'alertAgeDays': 30
     },
     'frontierrsi': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'frontierswe': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'gpqa_diamond': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'hle': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'hle_diamond': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'lastexam': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'lastexam_v10': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'llm2014': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'modeldial': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'nl2repo': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'octathlon': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 14,
       'alertAgeDays': 30
     },
     'osworld': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'posttrainbench': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'programbench': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'tbench': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'tbench_v21': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'tbench_v3': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'tbscience': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'vals_codemigration': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 14,
       'alertAgeDays': 30
     },
     'vals_index': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'vals_finance_agent': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'vals_finance_index': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'vals_emb': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'vals_tax_agent': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 3,
       'alertAgeDays': 7
     },
     'vals_vibe_code': {
-      'updated': '2026-12-30',
+      'updated': '2026-12-31',
       'ageDays': 0,
       'flag': 'ok',
       'warnAgeDays': 14,
@@ -5484,19 +5494,25 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'timeliness',
       'sourceId': 'aa_coding_agents',
-      'message': '数据已 47 天未更新(>7 天)'
+      'message': '数据已 48 天未更新(>7 天)'
     },
     {
       'level': 'error',
       'dimension': 'timeliness',
       'sourceId': 'frontiercode_v11',
-      'message': '数据已 30 天未更新(>7 天)'
+      'message': '数据已 31 天未更新(>7 天)'
     },
     {
       'level': 'warn',
       'dimension': 'completeness',
       'sourceId': 'llm2014',
       'message': '必填字段完整率 0.0%(低于 80%)'
+    },
+    {
+      'level': 'error',
+      'dimension': 'consistency',
+      'sourceId': 'designarena,gpqa_diamond,hle_diamond',
+      'message': 'Kimi K3.2 Flash 跨源分数标准差 617.79(>10)'
     },
     {
       'level': 'error',
@@ -5856,7 +5872,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'designarena,hle_diamond,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Claude Sonnet 5.6 跨源分数标准差 489.46(>10)'
+      'message': 'Claude Sonnet 5.6 跨源分数标准差 489.11(>10)'
     },
     {
       'level': 'error',
@@ -5976,7 +5992,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'deepswe_v10,designarena,gpqa_diamond,hle_diamond,vals_tax_agent',
-      'message': 'claude-haiku-4-5 跨源分数标准差 455.24(>10)'
+      'message': 'claude-haiku-4-5 跨源分数标准差 454.84(>10)'
     },
     {
       'level': 'error',
@@ -6036,7 +6052,7 @@ window.QUALITY = {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'designarena,gpqa_diamond,hle_diamond,lastexam_v10,vals_index,vals_finance_agent,vals_finance_index,vals_emb,vals_tax_agent',
-      'message': 'Muse Ember 1.1 跨源分数标准差 433(>10)'
+      'message': 'Muse Ember 1.1 跨源分数标准差 432.69(>10)'
     },
     {
       'level': 'error',
@@ -6455,14 +6471,14 @@ window.QUALITY = {
     {
       'level': 'error',
       'dimension': 'consistency',
-      'sourceId': 'gpqa_diamond,hle_diamond',
-      'message': 'Gemma 4 E4B 跨源分数标准差 27.45(>10)'
+      'sourceId': 'datalearner,deepswe_v11,hle_diamond',
+      'message': 'Xing4.1-Flash 跨源分数标准差 27.67(>10)'
     },
     {
       'level': 'error',
       'dimension': 'consistency',
       'sourceId': 'gpqa_diamond,hle_diamond',
-      'message': 'Kimi K3.2 Flash 跨源分数标准差 27(>10)'
+      'message': 'Gemma 4 E4B 跨源分数标准差 27.45(>10)'
     },
     {
       'level': 'error',

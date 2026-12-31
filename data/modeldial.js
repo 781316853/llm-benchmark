@@ -1,6 +1,6 @@
 // 数据源:ModelDial 雷达(源站快照 2026-12-31;第三方独立实测的综合能力榜)
 // 站点:https://modeldial.com/radar(口径说明 https://modeldial.com/method)
-// 接口:https://modeldial.com/data/overview.json(snapshot overall-2e2f9418fcde4dc34779cf9b,policy five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130)
+// 接口:https://modeldial.com/data/overview.json(snapshot overall-abfa7a369e9615040d7883db,policy five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130)
 // 授权:CC BY 4.0 · 用途:仅学习与对比展示
 // 综合分口径(v3 五轴):后端与测试 25% + 前端与交互 20% + 自主交付 25% + 视觉审美 15% + 可维护性 15%(五分项均 0-100);
 //   v3 起 knowledge(知识与推理)退出加权,第三轴改由 mainlineClosure(自主交付)承担;
@@ -19,14 +19,14 @@ window.MODELDIAL = {
   'methodUrl': 'https://modeldial.com/method',
   'apiUrl': 'https://modeldial.com/data/overview.json',
   'license': 'CC BY 4.0',
-  'batchId': 'overall-2e2f9418fcde4dc34779cf9b',
+  'batchId': 'overall-abfa7a369e9615040d7883db',
   'batchRevision': 105,
-  'batchPublishedAt': '2026-12-30T23:29:42.819Z',
-  'publicationKey': 'sha256:c4f5be43c6fc17728810106b0ce93a2c9e93ee98a448d7d17186abe5b9a4a3ac',
-  'viewKey': '1c98fc05b861e7f622156f0eb3b3e1d9624e63d8cb5d642cf5a54fa716773b42',
+  'batchPublishedAt': '2026-12-30T23:50:11.351Z',
+  'publicationKey': 'sha256:e65be809c6cc53cb55e886bf59d9085f474b62275bf86c43c75cdaa3235d9ca7',
+  'viewKey': 'd1ee63ae4169cb7390d6505c2ec66eebcdcf2f49e9a2688f80ee1155ed715e13',
   'scorePolicy': 'five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130',
   'updated': '2026-12-31',
-  'refreshedAt': '2026-12-31 07:39',
+  'refreshedAt': '2026-12-31 09:12',
   'weights': {
     'backend': 0.25,
     'frontend': 0.2,
@@ -2098,7 +2098,7 @@ window.MODELDIAL = {
       'isNew': false,
       'elapsedMs': 13742708,
       'costUsd': null,
-      'tokens': 129380004,
+      'tokens': 73257,
       'costCoverage': 'partial',
       'configs': 1
     },
@@ -5467,7 +5467,7 @@ window.MODELDIAL = {
       'isNew': false,
       'elapsedMs': 13742708,
       'costUsd': null,
-      'tokens': 129380004,
+      'tokens': 73257,
       'costCoverage': 'partial'
     },
     {

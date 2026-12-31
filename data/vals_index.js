@@ -9,7 +9,7 @@ window.VALSINDEX = {
   'officialUrl': 'https://www.vals.ai/benchmarks/vals_index',
   'version': '2.3',
   'updated': '2026-12-30',
-  'refreshedAt': '2026-12-31 07:39',
+  'refreshedAt': '2026-12-31 09:12',
   'stats': {
     'models': 42
   },

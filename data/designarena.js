@@ -1,4 +1,4 @@
-// 数据源:DesignArena(designarena.ai,指纹更新 2026-12-30)
+// 数据源:DesignArena(designarena.ai,指纹更新 2026-12-31)
 // 来源:https://www.designarena.ai/leaderboard?board=code&section=overall
 // 口径:匿名两两对比投票,Bradley-Terry 拟合 Elo(1200 起);board=allcategories
 // 字段:model=源站 displayName(取不到时回退 modelId);modelId=源站内部代号(如 arbela=MiniMax-M4);
@@ -8,11 +8,11 @@ window.DESIGNARENA = {
   'source': 'DesignArena',
   'url': 'https://www.designarena.ai/leaderboard?board=code&section=overall',
   'officialUrl': 'https://www.designarena.ai/leaderboard',
-  'updated': '2026-12-30',
-  'refreshedAt': '2026-12-31 07:39',
+  'updated': '2026-12-31',
+  'refreshedAt': '2026-12-31 09:12',
   'board': 'allcategories',
   'stats': {
-    'models': 225
+    'models': 226
   },
   'desc': 'DesignArena(designarena.ai):设计作品的人工投票竞技场——两个模型匿名生成同一设计任务(HTML/CSS 网页、3D、数据可视化等),由真实用户二选一,再按 Bradley-Terry 拟合 Elo 分(1200 起)。本表取 allcategories/models/public 总榜,与官网 leaderboard?board=code&section=overall 同口径。',
   'models': [
@@ -24,7 +24,7 @@ window.DESIGNARENA = {
       'battles': 5636,
       'wins': 3920,
       'losses': 1716,
-      'btStdErr': 5.2098,
+      'btStdErr': 5.2097,
       'avgGenerationTimeMs': 1320778,
       'src': 'official',
       'rank': 1
@@ -33,12 +33,12 @@ window.DESIGNARENA = {
       'modelId': 'claude-opus-5-6-max',
       'model': 'Claude Opus 5.6 (max)',
       'elo': 1503,
-      'winRate': 66,
-      'battles': 2388,
-      'wins': 1577,
-      'losses': 811,
-      'btStdErr': 7.7078,
-      'avgGenerationTimeMs': 715665,
+      'winRate': 66.1,
+      'battles': 2397,
+      'wins': 1584,
+      'losses': 813,
+      'btStdErr': 7.6949,
+      'avgGenerationTimeMs': 715956,
       'src': 'official',
       'rank': 2
     },
@@ -47,11 +47,11 @@ window.DESIGNARENA = {
       'model': 'Claude Fable 5.2',
       'elo': 1469,
       'winRate': 63.6,
-      'battles': 6040,
+      'battles': 6041,
       'wins': 3842,
-      'losses': 2198,
-      'btStdErr': 4.8156,
-      'avgGenerationTimeMs': 825685,
+      'losses': 2199,
+      'btStdErr': 4.8149,
+      'avgGenerationTimeMs': 825734,
       'src': 'official',
       'rank': 3
     },
@@ -63,7 +63,7 @@ window.DESIGNARENA = {
       'battles': 3853,
       'wins': 2530,
       'losses': 1323,
-      'btStdErr': 6.0436,
+      'btStdErr': 6.0435,
       'avgGenerationTimeMs': 375306,
       'src': 'official',
       'rank': 4
@@ -71,13 +71,13 @@ window.DESIGNARENA = {
     {
       'modelId': 'claude-sonnet-5-6',
       'model': 'Claude Sonnet 5.6',
-      'elo': 1460,
-      'winRate': 60.5,
-      'battles': 2696,
-      'wins': 1632,
-      'losses': 1064,
-      'btStdErr': 7.0758,
-      'avgGenerationTimeMs': 158855,
+      'elo': 1459,
+      'winRate': 60.4,
+      'battles': 2706,
+      'wins': 1634,
+      'losses': 1072,
+      'btStdErr': 7.0582,
+      'avgGenerationTimeMs': 158791,
       'src': 'official',
       'rank': 5
     },
@@ -86,11 +86,11 @@ window.DESIGNARENA = {
       'model': 'GPT-6.2 Astra',
       'elo': 1455,
       'winRate': 61.4,
-      'battles': 6178,
-      'wins': 3794,
+      'battles': 6180,
+      'wins': 3796,
       'losses': 2384,
-      'btStdErr': 4.7262,
-      'avgGenerationTimeMs': 357363,
+      'btStdErr': 4.7257,
+      'avgGenerationTimeMs': 357344,
       'src': 'official',
       'rank': 6
     },
@@ -112,11 +112,11 @@ window.DESIGNARENA = {
       'model': 'GPT-6 Astra (xhigh)',
       'elo': 1451,
       'winRate': 63.8,
-      'battles': 15856,
-      'wins': 10109,
-      'losses': 5747,
-      'btStdErr': 3.026,
-      'avgGenerationTimeMs': 564951,
+      'battles': 15858,
+      'wins': 10110,
+      'losses': 5748,
+      'btStdErr': 3.0258,
+      'avgGenerationTimeMs': 564956,
       'src': 'official',
       'rank': 8
     },
@@ -125,11 +125,11 @@ window.DESIGNARENA = {
       'model': 'GPT-6 Astra (max)',
       'elo': 1449,
       'winRate': 61.5,
-      'battles': 8745,
-      'wins': 5381,
+      'battles': 8748,
+      'wins': 5384,
       'losses': 3364,
-      'btStdErr': 3.9873,
-      'avgGenerationTimeMs': 1022564,
+      'btStdErr': 3.9868,
+      'avgGenerationTimeMs': 1022450,
       'src': 'official',
       'rank': 9
     },
@@ -138,11 +138,11 @@ window.DESIGNARENA = {
       'model': 'Muse Wonder (max)',
       'elo': 1444,
       'winRate': 61.8,
-      'battles': 12509,
+      'battles': 12511,
       'wins': 7733,
-      'losses': 4776,
-      'btStdErr': 3.368,
-      'avgGenerationTimeMs': 198336,
+      'losses': 4778,
+      'btStdErr': 3.3676,
+      'avgGenerationTimeMs': 198316,
       'src': 'official',
       'rank': 10
     },
@@ -151,24 +151,24 @@ window.DESIGNARENA = {
       'model': 'Claude Opus 5.5',
       'elo': 1442,
       'winRate': 60,
-      'battles': 13771,
-      'wins': 8265,
-      'losses': 5506,
-      'btStdErr': 3.1983,
-      'avgGenerationTimeMs': 351550,
+      'battles': 13779,
+      'wins': 8271,
+      'losses': 5508,
+      'btStdErr': 3.1975,
+      'avgGenerationTimeMs': 351528,
       'src': 'official',
       'rank': 11
     },
     {
       'modelId': 'muse-ember-1.1',
       'model': 'Muse Ember 1.1',
-      'elo': 1437,
-      'winRate': 60.9,
-      'battles': 3969,
+      'elo': 1436,
+      'winRate': 60.8,
+      'battles': 3971,
       'wins': 2415,
-      'losses': 1554,
-      'btStdErr': 5.8694,
-      'avgGenerationTimeMs': 240640,
+      'losses': 1556,
+      'btStdErr': 5.8671,
+      'avgGenerationTimeMs': 240582,
       'src': 'official',
       'rank': 12
     },
@@ -203,11 +203,11 @@ window.DESIGNARENA = {
       'model': 'Gemini 4 Carbon',
       'elo': 1430,
       'winRate': 59.6,
-      'battles': 5709,
-      'wins': 3402,
+      'battles': 5714,
+      'wins': 3407,
       'losses': 2307,
-      'btStdErr': 4.8598,
-      'avgGenerationTimeMs': 277738,
+      'btStdErr': 4.8583,
+      'avgGenerationTimeMs': 277795,
       'src': 'official',
       'rank': 15
     },
@@ -215,12 +215,12 @@ window.DESIGNARENA = {
       'modelId': 'gemini-helium',
       'model': 'Gemini Helium',
       'elo': 1427,
-      'winRate': 58.8,
-      'battles': 3102,
-      'wins': 1823,
-      'losses': 1279,
-      'btStdErr': 6.5235,
-      'avgGenerationTimeMs': 94360,
+      'winRate': 58.7,
+      'battles': 3107,
+      'wins': 1825,
+      'losses': 1282,
+      'btStdErr': 6.5172,
+      'avgGenerationTimeMs': 94372,
       'src': 'official',
       'rank': 16
     },
@@ -229,11 +229,11 @@ window.DESIGNARENA = {
       'model': 'Claude Sonnet 5.5',
       'elo': 1416,
       'winRate': 56.2,
-      'battles': 11220,
-      'wins': 6308,
-      'losses': 4912,
-      'btStdErr': 3.4808,
-      'avgGenerationTimeMs': 359276,
+      'battles': 11222,
+      'wins': 6309,
+      'losses': 4913,
+      'btStdErr': 3.4805,
+      'avgGenerationTimeMs': 359297,
       'src': 'official',
       'rank': 17
     },
@@ -242,11 +242,11 @@ window.DESIGNARENA = {
       'model': 'MiniMax-M4',
       'elo': 1415,
       'winRate': 54.5,
-      'battles': 5258,
-      'wins': 2865,
-      'losses': 2393,
-      'btStdErr': 4.9657,
-      'avgGenerationTimeMs': 1004124,
+      'battles': 5268,
+      'wins': 2870,
+      'losses': 2398,
+      'btStdErr': 4.9612,
+      'avgGenerationTimeMs': 1004278,
       'src': 'official',
       'rank': 18
     },
@@ -255,11 +255,11 @@ window.DESIGNARENA = {
       'model': 'GPT-6.1 Sol',
       'elo': 1412,
       'winRate': 55.4,
-      'battles': 14892,
-      'wins': 8255,
-      'losses': 6637,
-      'btStdErr': 3.0511,
-      'avgGenerationTimeMs': 229662,
+      'battles': 14899,
+      'wins': 8259,
+      'losses': 6640,
+      'btStdErr': 3.0504,
+      'avgGenerationTimeMs': 229724,
       'src': 'official',
       'rank': 19
     },
@@ -267,12 +267,12 @@ window.DESIGNARENA = {
       'modelId': 'washington',
       'model': 'Qwen4-Max',
       'elo': 1412,
-      'winRate': 54.4,
-      'battles': 4530,
-      'wins': 2463,
-      'losses': 2067,
-      'btStdErr': 5.3853,
-      'avgGenerationTimeMs': 657827,
+      'winRate': 54.3,
+      'battles': 4534,
+      'wins': 2464,
+      'losses': 2070,
+      'btStdErr': 5.3826,
+      'avgGenerationTimeMs': 657725,
       'src': 'official',
       'rank': 20
     },
@@ -294,11 +294,11 @@ window.DESIGNARENA = {
       'model': 'Kimi K3.1 Pro',
       'elo': 1409,
       'winRate': 57.8,
-      'battles': 10570,
-      'wins': 6108,
-      'losses': 4462,
-      'btStdErr': 3.5883,
-      'avgGenerationTimeMs': 1039884,
+      'battles': 10585,
+      'wins': 6115,
+      'losses': 4470,
+      'btStdErr': 3.5856,
+      'avgGenerationTimeMs': 1039149,
       'src': 'official',
       'rank': 22
     },
@@ -320,11 +320,11 @@ window.DESIGNARENA = {
       'model': 'Muse Spark 1.3 Max',
       'elo': 1405,
       'winRate': 57.6,
-      'battles': 37211,
-      'wins': 21440,
-      'losses': 15771,
-      'btStdErr': 2.0579,
-      'avgGenerationTimeMs': 271005,
+      'battles': 37217,
+      'wins': 21441,
+      'losses': 15776,
+      'btStdErr': 2.0576,
+      'avgGenerationTimeMs': 271014,
       'src': 'official',
       'rank': 24
     },
@@ -333,11 +333,11 @@ window.DESIGNARENA = {
       'model': 'Muse Spark 1.3 (xhigh)',
       'elo': 1403,
       'winRate': 57.4,
-      'battles': 44372,
-      'wins': 25452,
-      'losses': 18920,
-      'btStdErr': 1.9129,
-      'avgGenerationTimeMs': 188167,
+      'battles': 44376,
+      'wins': 25454,
+      'losses': 18922,
+      'btStdErr': 1.9128,
+      'avgGenerationTimeMs': 188158,
       'src': 'official',
       'rank': 25
     },
@@ -346,11 +346,11 @@ window.DESIGNARENA = {
       'model': 'GPT-5.6 Sol (xhigh)',
       'elo': 1393,
       'winRate': 58.3,
-      'battles': 15541,
-      'wins': 9065,
-      'losses': 6476,
-      'btStdErr': 2.9592,
-      'avgGenerationTimeMs': 275054,
+      'battles': 15551,
+      'wins': 9070,
+      'losses': 6481,
+      'btStdErr': 2.9582,
+      'avgGenerationTimeMs': 275013,
       'src': 'official',
       'rank': 26
     },
@@ -362,7 +362,7 @@ window.DESIGNARENA = {
       'battles': 2639,
       'wins': 1436,
       'losses': 1203,
-      'btStdErr': 7.0017,
+      'btStdErr': 7.0015,
       'avgGenerationTimeMs': 329157,
       'src': 'official',
       'rank': 27
@@ -385,11 +385,11 @@ window.DESIGNARENA = {
       'model': 'DeepSeek-V4.1-Flash (1214)',
       'elo': 1383,
       'winRate': 55.8,
-      'battles': 2960,
-      'wins': 1651,
-      'losses': 1309,
-      'btStdErr': 6.6027,
-      'avgGenerationTimeMs': 198863,
+      'battles': 2963,
+      'wins': 1653,
+      'losses': 1310,
+      'btStdErr': 6.5993,
+      'avgGenerationTimeMs': 199142,
       'src': 'official',
       'rank': 29
     },
@@ -398,11 +398,11 @@ window.DESIGNARENA = {
       'model': 'Gemini 4 Argon',
       'elo': 1383,
       'winRate': 53.2,
-      'battles': 20110,
-      'wins': 10705,
-      'losses': 9405,
-      'btStdErr': 2.6592,
-      'avgGenerationTimeMs': 190356,
+      'battles': 20115,
+      'wins': 10709,
+      'losses': 9406,
+      'btStdErr': 2.6589,
+      'avgGenerationTimeMs': 190374,
       'src': 'official',
       'rank': 30
     },
@@ -411,11 +411,11 @@ window.DESIGNARENA = {
       'model': 'Amazon Ergo',
       'elo': 1379,
       'winRate': 51.6,
-      'battles': 4839,
-      'wins': 2496,
-      'losses': 2343,
-      'btStdErr': 5.1516,
-      'avgGenerationTimeMs': 105612,
+      'battles': 4842,
+      'wins': 2498,
+      'losses': 2344,
+      'btStdErr': 5.15,
+      'avgGenerationTimeMs': 105658,
       'src': 'official',
       'rank': 31
     },
@@ -424,11 +424,11 @@ window.DESIGNARENA = {
       'model': 'MiniMax-M4-Highspeed',
       'elo': 1379,
       'winRate': 53.4,
-      'battles': 3120,
-      'wins': 1665,
-      'losses': 1455,
-      'btStdErr': 6.4215,
-      'avgGenerationTimeMs': 680716,
+      'battles': 3125,
+      'wins': 1668,
+      'losses': 1457,
+      'btStdErr': 6.4163,
+      'avgGenerationTimeMs': 681232,
       'src': 'official',
       'rank': 32
     },
@@ -437,26 +437,39 @@ window.DESIGNARENA = {
       'model': 'Gemini 4 Hydrogen',
       'elo': 1376,
       'winRate': 52.1,
-      'battles': 7180,
-      'wins': 3742,
+      'battles': 7183,
+      'wins': 3745,
       'losses': 3438,
-      'btStdErr': 4.2675,
-      'avgGenerationTimeMs': 93330,
+      'btStdErr': 4.2667,
+      'avgGenerationTimeMs': 93321,
       'src': 'official',
       'rank': 33
+    },
+    {
+      'modelId': 'kimi-k3.2-flash',
+      'model': 'Kimi K3.2 Flash',
+      'elo': 1376,
+      'winRate': 50.5,
+      'battles': 1118,
+      'wins': 565,
+      'losses': 553,
+      'btStdErr': 10.635,
+      'avgGenerationTimeMs': 631348,
+      'src': 'official',
+      'rank': 34
     },
     {
       'modelId': 'claude-opus-5',
       'model': 'Claude Opus 5',
       'elo': 1370,
       'winRate': 56.7,
-      'battles': 21284,
-      'wins': 12071,
-      'losses': 9213,
-      'btStdErr': 2.5397,
-      'avgGenerationTimeMs': 319400,
+      'battles': 21287,
+      'wins': 12072,
+      'losses': 9215,
+      'btStdErr': 2.5395,
+      'avgGenerationTimeMs': 319387,
       'src': 'official',
-      'rank': 34
+      'rank': 35
     },
     {
       'modelId': 'hampshire',
@@ -466,36 +479,36 @@ window.DESIGNARENA = {
       'battles': 35599,
       'wins': 19018,
       'losses': 16581,
-      'btStdErr': 2.0573,
+      'btStdErr': 2.0572,
       'avgGenerationTimeMs': 408959,
       'src': 'official',
-      'rank': 35
+      'rank': 36
     },
     {
       'modelId': 'step-5',
       'model': 'Step 5',
       'elo': 1368,
       'winRate': 52.4,
-      'battles': 3320,
+      'battles': 3321,
       'wins': 1740,
-      'losses': 1580,
-      'btStdErr': 6.2216,
-      'avgGenerationTimeMs': 412346,
+      'losses': 1581,
+      'btStdErr': 6.2205,
+      'avgGenerationTimeMs': 412311,
       'src': 'official',
-      'rank': 36
+      'rank': 37
     },
     {
       'modelId': 'muse-glimmer-1.5',
       'model': 'Muse Glimmer 1.5 (xhigh)',
       'elo': 1363,
       'winRate': 49.7,
-      'battles': 2538,
-      'wins': 1262,
-      'losses': 1276,
-      'btStdErr': 7.1089,
-      'avgGenerationTimeMs': 102850,
+      'battles': 2551,
+      'wins': 1267,
+      'losses': 1284,
+      'btStdErr': 7.0913,
+      'avgGenerationTimeMs': 102577,
       'src': 'official',
-      'rank': 37
+      'rank': 38
     },
     {
       'modelId': 'deepseek-v4-1-flash',
@@ -508,20 +521,20 @@ window.DESIGNARENA = {
       'btStdErr': 2.1458,
       'avgGenerationTimeMs': 142845,
       'src': 'official',
-      'rank': 38
+      'rank': 39
     },
     {
       'modelId': 'gpt-5.6-sol',
       'model': 'GPT-5.6 Sol (Medium)',
       'elo': 1360,
       'winRate': 56.2,
-      'battles': 29793,
+      'battles': 29795,
       'wins': 16746,
-      'losses': 13047,
-      'btStdErr': 2.1838,
-      'avgGenerationTimeMs': 132442,
+      'losses': 13049,
+      'btStdErr': 2.1837,
+      'avgGenerationTimeMs': 132440,
       'src': 'official',
-      'rank': 39
+      'rank': 40
     },
     {
       'modelId': 'muse-spark-1.2',
@@ -534,7 +547,7 @@ window.DESIGNARENA = {
       'btStdErr': 1.839,
       'avgGenerationTimeMs': 163504,
       'src': 'official',
-      'rank': 40
+      'rank': 41
     },
     {
       'modelId': 'colorado',
@@ -547,20 +560,20 @@ window.DESIGNARENA = {
       'btStdErr': 3.0339,
       'avgGenerationTimeMs': 341367,
       'src': 'official',
-      'rank': 41
+      'rank': 42
     },
     {
       'modelId': 'gpt-6.1-terra',
       'model': 'GPT-6.1 Terra',
       'elo': 1356,
       'winRate': 50.9,
-      'battles': 10756,
-      'wins': 5478,
+      'battles': 10757,
+      'wins': 5479,
       'losses': 5278,
-      'btStdErr': 3.5064,
-      'avgGenerationTimeMs': 144138,
+      'btStdErr': 3.5063,
+      'avgGenerationTimeMs': 144135,
       'src': 'official',
-      'rank': 42
+      'rank': 43
     },
     {
       'modelId': 'mistral-5-nano',
@@ -570,10 +583,10 @@ window.DESIGNARENA = {
       'battles': 2640,
       'wins': 1303,
       'losses': 1337,
-      'btStdErr': 6.9704,
+      'btStdErr': 6.9701,
       'avgGenerationTimeMs': 185607,
       'src': 'official',
-      'rank': 43
+      'rank': 44
     },
     {
       'modelId': 'claude-fable-5',
@@ -583,23 +596,23 @@ window.DESIGNARENA = {
       'battles': 18629,
       'wins': 10776,
       'losses': 7853,
-      'btStdErr': 2.7008,
+      'btStdErr': 2.7007,
       'avgGenerationTimeMs': 160215,
       'src': 'official',
-      'rank': 44
+      'rank': 45
     },
     {
       'modelId': 'gpt-6-sol',
       'model': 'GPT-6 Sol',
       'elo': 1354,
       'winRate': 52,
-      'battles': 11315,
-      'wins': 5881,
-      'losses': 5434,
-      'btStdErr': 3.417,
-      'avgGenerationTimeMs': 116246,
+      'battles': 11321,
+      'wins': 5885,
+      'losses': 5436,
+      'btStdErr': 3.4161,
+      'avgGenerationTimeMs': 116224,
       'src': 'official',
-      'rank': 45
+      'rank': 46
     },
     {
       'modelId': 'gemini-3.7-flash',
@@ -609,62 +622,62 @@ window.DESIGNARENA = {
       'battles': 68599,
       'wins': 36605,
       'losses': 31994,
-      'btStdErr': 1.5877,
+      'btStdErr': 1.5876,
       'avgGenerationTimeMs': 121605,
       'src': 'official',
-      'rank': 46
+      'rank': 47
     },
     {
       'modelId': 'muse-spark-open',
       'model': 'Muse Spark Open (xhigh)',
       'elo': 1349,
       'winRate': 49.8,
-      'battles': 8937,
-      'wins': 4451,
-      'losses': 4486,
-      'btStdErr': 3.8145,
-      'avgGenerationTimeMs': 136380,
+      'battles': 8943,
+      'wins': 4454,
+      'losses': 4489,
+      'btStdErr': 3.8133,
+      'avgGenerationTimeMs': 136409,
       'src': 'official',
-      'rank': 47
+      'rank': 48
     },
     {
       'modelId': 'snowhare',
       'model': 'MiniMax M3.1 Flash',
       'elo': 1349,
       'winRate': 51.4,
-      'battles': 7910,
+      'battles': 7915,
       'wins': 4068,
-      'losses': 3842,
-      'btStdErr': 4.066,
-      'avgGenerationTimeMs': 330912,
+      'losses': 3847,
+      'btStdErr': 4.0647,
+      'avgGenerationTimeMs': 330915,
       'src': 'official',
-      'rank': 48
+      'rank': 49
     },
     {
       'modelId': 'gemini-3.8-flash',
       'model': 'Gemini 3.8 Flash',
       'elo': 1345,
       'winRate': 49.8,
-      'battles': 43557,
-      'wins': 21681,
-      'losses': 21876,
-      'btStdErr': 1.9089,
-      'avgGenerationTimeMs': 111741,
+      'battles': 43561,
+      'wins': 21683,
+      'losses': 21878,
+      'btStdErr': 1.9088,
+      'avgGenerationTimeMs': 111742,
       'src': 'official',
-      'rank': 49
+      'rank': 50
     },
     {
       'modelId': 'deepseek-v4-1-flash-1017',
       'model': 'DeepSeek-V4.1-Flash (1017)',
       'elo': 1345,
-      'winRate': 48.8,
-      'battles': 10167,
-      'wins': 4956,
-      'losses': 5211,
-      'btStdErr': 3.6092,
-      'avgGenerationTimeMs': 244534,
+      'winRate': 48.7,
+      'battles': 10170,
+      'wins': 4957,
+      'losses': 5213,
+      'btStdErr': 3.6087,
+      'avgGenerationTimeMs': 244498,
       'src': 'official',
-      'rank': 50
+      'rank': 51
     },
     {
       'modelId': 'qwen3.8-max-preview',
@@ -674,23 +687,23 @@ window.DESIGNARENA = {
       'battles': 12880,
       'wins': 6677,
       'losses': 6203,
-      'btStdErr': 3.189,
+      'btStdErr': 3.1889,
       'avgGenerationTimeMs': 713009,
       'src': 'official',
-      'rank': 51
+      'rank': 52
     },
     {
       'modelId': 'glm-5.4',
       'model': 'GLM-5.4',
       'elo': 1341,
       'winRate': 49,
-      'battles': 4126,
-      'wins': 2021,
+      'battles': 4127,
+      'wins': 2022,
       'losses': 2105,
-      'btStdErr': 5.5753,
-      'avgGenerationTimeMs': 469054,
+      'btStdErr': 5.5746,
+      'avgGenerationTimeMs': 469037,
       'src': 'official',
-      'rank': 52
+      'rank': 53
     },
     {
       'modelId': 'mistral-large-4-oss',
@@ -700,10 +713,10 @@ window.DESIGNARENA = {
       'battles': 5807,
       'wins': 2706,
       'losses': 3101,
-      'btStdErr': 4.7229,
+      'btStdErr': 4.7228,
       'avgGenerationTimeMs': 557146,
       'src': 'official',
-      'rank': 53
+      'rank': 54
     },
     {
       'modelId': 'cortado',
@@ -716,7 +729,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.5643,
       'avgGenerationTimeMs': 376711,
       'src': 'official',
-      'rank': 54
+      'rank': 55
     },
     {
       'modelId': 'claude-haiku-5-5',
@@ -729,20 +742,20 @@ window.DESIGNARENA = {
       'btStdErr': 3.224,
       'avgGenerationTimeMs': 167073,
       'src': 'official',
-      'rank': 55
+      'rank': 56
     },
     {
       'modelId': 'inkling-2-mini',
       'model': 'Inkling 2 Mini',
       'elo': 1334,
       'winRate': 48.1,
-      'battles': 4647,
-      'wins': 2234,
-      'losses': 2413,
-      'btStdErr': 5.2678,
-      'avgGenerationTimeMs': 475756,
+      'battles': 4654,
+      'wins': 2237,
+      'losses': 2417,
+      'btStdErr': 5.264,
+      'avgGenerationTimeMs': 475888,
       'src': 'official',
-      'rank': 56
+      'rank': 57
     },
     {
       'modelId': 'claude-opus-4-6',
@@ -755,33 +768,33 @@ window.DESIGNARENA = {
       'btStdErr': 2.2944,
       'avgGenerationTimeMs': 190592,
       'src': 'official',
-      'rank': 57
+      'rank': 58
     },
     {
       'modelId': 'gemini-3.6-flash',
       'model': 'Gemini 3.6 Flash',
       'elo': 1332,
       'winRate': 52.1,
-      'battles': 37943,
-      'wins': 19759,
-      'losses': 18184,
-      'btStdErr': 1.9554,
-      'avgGenerationTimeMs': 76850,
+      'battles': 37946,
+      'wins': 19760,
+      'losses': 18186,
+      'btStdErr': 1.9553,
+      'avgGenerationTimeMs': 76854,
       'src': 'official',
-      'rank': 58
+      'rank': 59
     },
     {
       'modelId': 'grogu',
       'model': 'Grok 4.6',
       'elo': 1332,
       'winRate': 51.4,
-      'battles': 37709,
-      'wins': 19399,
-      'losses': 18310,
-      'btStdErr': 1.9709,
-      'avgGenerationTimeMs': 267386,
+      'battles': 37712,
+      'wins': 19400,
+      'losses': 18312,
+      'btStdErr': 1.9708,
+      'avgGenerationTimeMs': 267379,
       'src': 'official',
-      'rank': 59
+      'rank': 60
     },
     {
       'modelId': 'claude-opus-4-6-thinking',
@@ -791,10 +804,10 @@ window.DESIGNARENA = {
       'battles': 23516,
       'wins': 14198,
       'losses': 9318,
-      'btStdErr': 2.437,
+      'btStdErr': 2.4369,
       'avgGenerationTimeMs': 199453,
       'src': 'official',
-      'rank': 60
+      'rank': 61
     },
     {
       'modelId': 'glm-5.2',
@@ -807,20 +820,20 @@ window.DESIGNARENA = {
       'btStdErr': 1.7076,
       'avgGenerationTimeMs': 244246,
       'src': 'official',
-      'rank': 61
+      'rank': 62
     },
     {
       'modelId': 'hy4.1-flash',
       'model': 'Hy4.1 Flash',
       'elo': 1326,
       'winRate': 44.5,
-      'battles': 1829,
-      'wins': 814,
-      'losses': 1015,
-      'btStdErr': 8.3841,
-      'avgGenerationTimeMs': 141773,
+      'battles': 1839,
+      'wins': 819,
+      'losses': 1020,
+      'btStdErr': 8.3607,
+      'avgGenerationTimeMs': 141518,
       'src': 'official',
-      'rank': 62
+      'rank': 63
     },
     {
       'modelId': 'deca-2.6-ultra',
@@ -833,20 +846,20 @@ window.DESIGNARENA = {
       'btStdErr': 7.7276,
       'avgGenerationTimeMs': 322536,
       'src': 'official',
-      'rank': 63
+      'rank': 64
     },
     {
       'modelId': 'notebook',
       'model': 'GLM-5.3-Flash',
       'elo': 1322,
       'winRate': 48.3,
-      'battles': 27320,
+      'battles': 27321,
       'wins': 13202,
-      'losses': 14118,
-      'btStdErr': 2.2702,
-      'avgGenerationTimeMs': 456874,
+      'losses': 14119,
+      'btStdErr': 2.2701,
+      'avgGenerationTimeMs': 456895,
       'src': 'official',
-      'rank': 64
+      'rank': 65
     },
     {
       'modelId': 'claude-sonnet-5',
@@ -859,7 +872,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.2978,
       'avgGenerationTimeMs': 212821,
       'src': 'official',
-      'rank': 65
+      'rank': 66
     },
     {
       'modelId': 'claude-sonnet-4-6',
@@ -872,7 +885,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.3245,
       'avgGenerationTimeMs': 177042,
       'src': 'official',
-      'rank': 66
+      'rank': 67
     },
     {
       'modelId': 'evergreen',
@@ -885,7 +898,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.4642,
       'avgGenerationTimeMs': 196073,
       'src': 'official',
-      'rank': 67
+      'rank': 68
     },
     {
       'modelId': 'grok-4.7',
@@ -895,10 +908,10 @@ window.DESIGNARENA = {
       'battles': 4624,
       'wins': 2181,
       'losses': 2443,
-      'btStdErr': 5.2491,
+      'btStdErr': 5.249,
       'avgGenerationTimeMs': 766936,
       'src': 'official',
-      'rank': 68
+      'rank': 69
     },
     {
       'modelId': 'qwen3.7-max',
@@ -911,20 +924,20 @@ window.DESIGNARENA = {
       'btStdErr': 1.92,
       'avgGenerationTimeMs': 229064,
       'src': 'official',
-      'rank': 69
+      'rank': 70
     },
     {
       'modelId': 'yoda',
       'model': 'Grok 4.5',
       'elo': 1317,
       'winRate': 50.2,
-      'battles': 38803,
-      'wins': 19466,
-      'losses': 19337,
-      'btStdErr': 1.9343,
-      'avgGenerationTimeMs': 176778,
+      'battles': 38809,
+      'wins': 19468,
+      'losses': 19341,
+      'btStdErr': 1.9341,
+      'avgGenerationTimeMs': 176770,
       'src': 'official',
-      'rank': 70
+      'rank': 71
     },
     {
       'modelId': 'mimo-v2.5-pro',
@@ -937,7 +950,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.2107,
       'avgGenerationTimeMs': 328783,
       'src': 'official',
-      'rank': 71
+      'rank': 72
     },
     {
       'modelId': 'kimi-k2.6',
@@ -950,7 +963,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.0516,
       'avgGenerationTimeMs': 409303,
       'src': 'official',
-      'rank': 72
+      'rank': 73
     },
     {
       'modelId': 'deca-2.5-mini',
@@ -963,7 +976,7 @@ window.DESIGNARENA = {
       'btStdErr': 6.0784,
       'avgGenerationTimeMs': 103278,
       'src': 'official',
-      'rank': 73
+      'rank': 74
     },
     {
       'modelId': 'coconut',
@@ -976,46 +989,46 @@ window.DESIGNARENA = {
       'btStdErr': 2.0945,
       'avgGenerationTimeMs': 353781,
       'src': 'official',
-      'rank': 74
+      'rank': 75
     },
     {
       'modelId': 'gpt-6-luna',
       'model': 'GPT-6 Luna',
       'elo': 1312,
       'winRate': 47.3,
-      'battles': 11180,
-      'wins': 5283,
-      'losses': 5897,
-      'btStdErr': 3.4365,
-      'avgGenerationTimeMs': 89580,
+      'battles': 11183,
+      'wins': 5285,
+      'losses': 5898,
+      'btStdErr': 3.436,
+      'avgGenerationTimeMs': 89576,
       'src': 'official',
-      'rank': 75
+      'rank': 76
     },
     {
       'modelId': 'qwen3.7-plus',
       'model': 'Qwen3.7 Plus',
       'elo': 1311,
       'winRate': 49.3,
-      'battles': 20180,
+      'battles': 20182,
       'wins': 9954,
-      'losses': 10226,
-      'btStdErr': 2.5843,
-      'avgGenerationTimeMs': 271728,
+      'losses': 10228,
+      'btStdErr': 2.5842,
+      'avgGenerationTimeMs': 271724,
       'src': 'official',
-      'rank': 76
+      'rank': 77
     },
     {
       'modelId': 'hy4',
       'model': 'Hy4',
       'elo': 1311,
       'winRate': 46.5,
-      'battles': 5228,
+      'battles': 5229,
       'wins': 2432,
-      'losses': 2796,
-      'btStdErr': 4.9734,
-      'avgGenerationTimeMs': 229888,
+      'losses': 2797,
+      'btStdErr': 4.973,
+      'avgGenerationTimeMs': 229863,
       'src': 'official',
-      'rank': 77
+      'rank': 78
     },
     {
       'modelId': 'gemini-3.5-flash',
@@ -1028,7 +1041,7 @@ window.DESIGNARENA = {
       'btStdErr': 1.9368,
       'avgGenerationTimeMs': 82842,
       'src': 'official',
-      'rank': 78
+      'rank': 79
     },
     {
       'modelId': 'mistral-large-4-0',
@@ -1041,7 +1054,7 @@ window.DESIGNARENA = {
       'btStdErr': 5.3128,
       'avgGenerationTimeMs': 369536,
       'src': 'official',
-      'rank': 79
+      'rank': 80
     },
     {
       'modelId': 'deca-2.5-ultra-2',
@@ -1054,20 +1067,20 @@ window.DESIGNARENA = {
       'btStdErr': 5.9121,
       'avgGenerationTimeMs': 303958,
       'src': 'official',
-      'rank': 80
+      'rank': 81
     },
     {
       'modelId': 'ernie-5-5-flash-preview',
       'model': 'ERNIE 5.5 Flash Preview',
       'elo': 1308,
-      'winRate': 44.3,
-      'battles': 1662,
-      'wins': 736,
-      'losses': 926,
-      'btStdErr': 8.7826,
-      'avgGenerationTimeMs': 170028,
+      'winRate': 44.4,
+      'battles': 1666,
+      'wins': 739,
+      'losses': 927,
+      'btStdErr': 8.7704,
+      'avgGenerationTimeMs': 169967,
       'src': 'official',
-      'rank': 81
+      'rank': 82
     },
     {
       'modelId': 'glm-5-turbo',
@@ -1080,7 +1093,7 @@ window.DESIGNARENA = {
       'btStdErr': 1.805,
       'avgGenerationTimeMs': 367251,
       'src': 'official',
-      'rank': 82
+      'rank': 83
     },
     {
       'modelId': 'mimo-v2.5',
@@ -1093,46 +1106,46 @@ window.DESIGNARENA = {
       'btStdErr': 1.8086,
       'avgGenerationTimeMs': 231078,
       'src': 'official',
-      'rank': 83
+      'rank': 84
     },
     {
       'modelId': 'gpt-5.5',
       'model': 'GPT-5.5',
       'elo': 1303,
       'winRate': 52.1,
-      'battles': 37175,
+      'battles': 37177,
       'wins': 19377,
-      'losses': 17798,
-      'btStdErr': 1.9487,
-      'avgGenerationTimeMs': 139859,
+      'losses': 17800,
+      'btStdErr': 1.9486,
+      'avgGenerationTimeMs': 139858,
       'src': 'official',
-      'rank': 84
+      'rank': 85
     },
     {
       'modelId': 'qwen4-35b-a3b',
       'model': 'Qwen4-35B-A3B',
       'elo': 1300,
       'winRate': 44.2,
-      'battles': 3918,
-      'wins': 1733,
-      'losses': 2185,
-      'btStdErr': 5.7498,
-      'avgGenerationTimeMs': 127056,
+      'battles': 3923,
+      'wins': 1735,
+      'losses': 2188,
+      'btStdErr': 5.7461,
+      'avgGenerationTimeMs': 127077,
       'src': 'official',
-      'rank': 85
+      'rank': 86
     },
     {
       'modelId': 'claude-opus-4-8',
       'model': 'Claude Opus 4.8',
       'elo': 1297,
       'winRate': 51.7,
-      'battles': 34665,
-      'wins': 17930,
+      'battles': 34666,
+      'wins': 17931,
       'losses': 16735,
       'btStdErr': 2.0119,
-      'avgGenerationTimeMs': 112417,
+      'avgGenerationTimeMs': 112418,
       'src': 'official',
-      'rank': 86
+      'rank': 87
     },
     {
       'modelId': 'deca-2.6-pro',
@@ -1145,7 +1158,7 @@ window.DESIGNARENA = {
       'btStdErr': 9.2352,
       'avgGenerationTimeMs': 168741,
       'src': 'official',
-      'rank': 87
+      'rank': 88
     },
     {
       'modelId': 'hy4-direct',
@@ -1155,10 +1168,10 @@ window.DESIGNARENA = {
       'battles': 3427,
       'wins': 1476,
       'losses': 1951,
-      'btStdErr': 6.167,
+      'btStdErr': 6.1669,
       'avgGenerationTimeMs': 294048,
       'src': 'official',
-      'rank': 88
+      'rank': 89
     },
     {
       'modelId': 'kimi-k2.7-code',
@@ -1171,7 +1184,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.3868,
       'avgGenerationTimeMs': 289131,
       'src': 'official',
-      'rank': 89
+      'rank': 90
     },
     {
       'modelId': 'radon',
@@ -1184,7 +1197,7 @@ window.DESIGNARENA = {
       'btStdErr': 5.5743,
       'avgGenerationTimeMs': 171464,
       'src': 'official',
-      'rank': 90
+      'rank': 91
     },
     {
       'modelId': 'glm-5',
@@ -1197,7 +1210,7 @@ window.DESIGNARENA = {
       'btStdErr': 1.8072,
       'avgGenerationTimeMs': 197089,
       'src': 'official',
-      'rank': 91
+      'rank': 92
     },
     {
       'modelId': 'riftrunner',
@@ -1210,20 +1223,20 @@ window.DESIGNARENA = {
       'btStdErr': 2.4303,
       'avgGenerationTimeMs': 88669,
       'src': 'official',
-      'rank': 92
+      'rank': 93
     },
     {
       'modelId': 'minimax-m3',
       'model': 'MiniMax M3',
       'elo': 1286,
       'winRate': 49.5,
-      'battles': 29929,
-      'wins': 14819,
-      'losses': 15110,
-      'btStdErr': 2.1463,
-      'avgGenerationTimeMs': 137522,
+      'battles': 29932,
+      'wins': 14820,
+      'losses': 15112,
+      'btStdErr': 2.1462,
+      'avgGenerationTimeMs': 137513,
       'src': 'official',
-      'rank': 93
+      'rank': 94
     },
     {
       'modelId': 'claude-opus-4-5',
@@ -1236,7 +1249,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.0406,
       'avgGenerationTimeMs': 123057,
       'src': 'official',
-      'rank': 94
+      'rank': 95
     },
     {
       'modelId': 'deepseek-v4-pro',
@@ -1249,20 +1262,20 @@ window.DESIGNARENA = {
       'btStdErr': 2.2819,
       'avgGenerationTimeMs': 286038,
       'src': 'official',
-      'rank': 95
+      'rank': 96
     },
     {
       'modelId': 'gpt-5.6-terra',
       'model': 'GPT-5.6 Terra',
       'elo': 1282,
       'winRate': 47.9,
-      'battles': 69521,
-      'wins': 33310,
-      'losses': 36211,
-      'btStdErr': 1.5339,
-      'avgGenerationTimeMs': 58788,
+      'battles': 69523,
+      'wins': 33311,
+      'losses': 36212,
+      'btStdErr': 1.5338,
+      'avgGenerationTimeMs': 58789,
       'src': 'official',
-      'rank': 96
+      'rank': 97
     },
     {
       'modelId': 'kimi-k2.5',
@@ -1275,7 +1288,7 @@ window.DESIGNARENA = {
       'btStdErr': 1.8653,
       'avgGenerationTimeMs': 218004,
       'src': 'official',
-      'rank': 97
+      'rank': 98
     },
     {
       'modelId': 'qwen3.6-plus',
@@ -1288,7 +1301,7 @@ window.DESIGNARENA = {
       'btStdErr': 1.8402,
       'avgGenerationTimeMs': 272152,
       'src': 'official',
-      'rank': 98
+      'rank': 99
     },
     {
       'modelId': 'nex-n2-pro',
@@ -1301,7 +1314,7 @@ window.DESIGNARENA = {
       'btStdErr': 3.2955,
       'avgGenerationTimeMs': 381688,
       'src': 'official',
-      'rank': 99
+      'rank': 100
     },
     {
       'modelId': 'mercury-3',
@@ -1311,10 +1324,10 @@ window.DESIGNARENA = {
       'battles': 3753,
       'wins': 1683,
       'losses': 2070,
-      'btStdErr': 5.8756,
+      'btStdErr': 5.8755,
       'avgGenerationTimeMs': 55947,
       'src': 'official',
-      'rank': 100
+      'rank': 101
     },
     {
       'modelId': 'deepocto',
@@ -1327,7 +1340,7 @@ window.DESIGNARENA = {
       'btStdErr': 1.746,
       'avgGenerationTimeMs': 190727,
       'src': 'official',
-      'rank': 101
+      'rank': 102
     },
     {
       'modelId': 'hy4-flash',
@@ -1340,7 +1353,7 @@ window.DESIGNARENA = {
       'btStdErr': 5.3871,
       'avgGenerationTimeMs': 125186,
       'src': 'official',
-      'rank': 102
+      'rank': 103
     },
     {
       'modelId': 'gemini-3.1-pro-preview',
@@ -1353,20 +1366,20 @@ window.DESIGNARENA = {
       'btStdErr': 1.7864,
       'avgGenerationTimeMs': 97388,
       'src': 'official',
-      'rank': 103
+      'rank': 104
     },
     {
       'modelId': 'gpt-5.6-luna',
       'model': 'GPT-5.6 Luna',
       'elo': 1273,
       'winRate': 45.2,
-      'battles': 23946,
-      'wins': 10827,
-      'losses': 13119,
-      'btStdErr': 2.4037,
-      'avgGenerationTimeMs': 46092,
+      'battles': 23951,
+      'wins': 10831,
+      'losses': 13120,
+      'btStdErr': 2.4035,
+      'avgGenerationTimeMs': 46093,
       'src': 'official',
-      'rank': 104
+      'rank': 105
     },
     {
       'modelId': 'deepseek-v4-flash-0731',
@@ -1376,23 +1389,23 @@ window.DESIGNARENA = {
       'battles': 9435,
       'wins': 4389,
       'losses': 5046,
-      'btStdErr': 3.6984,
+      'btStdErr': 3.6983,
       'avgGenerationTimeMs': 243597,
       'src': 'official',
-      'rank': 105
+      'rank': 106
     },
     {
       'modelId': 'hy4-flash-direct',
       'model': 'Hy4 Flash (Direct)',
       'elo': 1272,
       'winRate': 39.8,
-      'battles': 2966,
-      'wins': 1180,
-      'losses': 1786,
-      'btStdErr': 6.7075,
-      'avgGenerationTimeMs': 122966,
+      'battles': 2970,
+      'wins': 1183,
+      'losses': 1787,
+      'btStdErr': 6.7017,
+      'avgGenerationTimeMs': 122982,
       'src': 'official',
-      'rank': 106
+      'rank': 107
     },
     {
       'modelId': 'glm-5v-turbo',
@@ -1405,20 +1418,20 @@ window.DESIGNARENA = {
       'btStdErr': 1.7071,
       'avgGenerationTimeMs': 205872,
       'src': 'official',
-      'rank': 107
+      'rank': 108
     },
     {
       'modelId': 'beam-1.0',
       'model': 'Beam 1.0 (max)',
       'elo': 1268,
-      'winRate': 41.5,
-      'battles': 5865,
-      'wins': 2437,
-      'losses': 3428,
-      'btStdErr': 4.7651,
+      'winRate': 41.6,
+      'battles': 5869,
+      'wins': 2439,
+      'losses': 3430,
+      'btStdErr': 4.7634,
       'avgGenerationTimeMs': 64394,
       'src': 'official',
-      'rank': 108
+      'rank': 109
     },
     {
       'modelId': 'hy3-direct',
@@ -1428,10 +1441,10 @@ window.DESIGNARENA = {
       'battles': 31121,
       'wins': 13930,
       'losses': 17191,
-      'btStdErr': 2.1285,
+      'btStdErr': 2.1284,
       'avgGenerationTimeMs': 230792,
       'src': 'official',
-      'rank': 109
+      'rank': 110
     },
     {
       'modelId': 'grok-4-20-beta-reasoning',
@@ -1444,7 +1457,7 @@ window.DESIGNARENA = {
       'btStdErr': 1.9892,
       'avgGenerationTimeMs': 103260,
       'src': 'official',
-      'rank': 110
+      'rank': 111
     },
     {
       'modelId': 'glm-4.7',
@@ -1454,10 +1467,10 @@ window.DESIGNARENA = {
       'battles': 46452,
       'wins': 25468,
       'losses': 20984,
-      'btStdErr': 1.7739,
+      'btStdErr': 1.7738,
       'avgGenerationTimeMs': 165292,
       'src': 'official',
-      'rank': 111
+      'rank': 112
     },
     {
       'modelId': 'lavender',
@@ -1470,7 +1483,7 @@ window.DESIGNARENA = {
       'btStdErr': 3.6661,
       'avgGenerationTimeMs': 163240,
       'src': 'official',
-      'rank': 112
+      'rank': 113
     },
     {
       'modelId': 'galapagos',
@@ -1483,7 +1496,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.6639,
       'avgGenerationTimeMs': 165610,
       'src': 'official',
-      'rank': 113
+      'rank': 114
     },
     {
       'modelId': 'deepmolt',
@@ -1496,7 +1509,7 @@ window.DESIGNARENA = {
       'btStdErr': 3.436,
       'avgGenerationTimeMs': 137631,
       'src': 'official',
-      'rank': 114
+      'rank': 115
     },
     {
       'modelId': 'grok-4-20-beta-non-reasoning',
@@ -1509,7 +1522,7 @@ window.DESIGNARENA = {
       'btStdErr': 1.9195,
       'avgGenerationTimeMs': 74562,
       'src': 'official',
-      'rank': 115
+      'rank': 116
     },
     {
       'modelId': 'deepseek-v4-flash',
@@ -1519,10 +1532,10 @@ window.DESIGNARENA = {
       'battles': 27927,
       'wins': 13668,
       'losses': 14259,
-      'btStdErr': 2.213,
+      'btStdErr': 2.2129,
       'avgGenerationTimeMs': 134116,
       'src': 'official',
-      'rank': 116
+      'rank': 117
     },
     {
       'modelId': 'inkling',
@@ -1535,7 +1548,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.6274,
       'avgGenerationTimeMs': 126197,
       'src': 'official',
-      'rank': 117
+      'rank': 118
     },
     {
       'modelId': 'minimax-m2.1',
@@ -1548,7 +1561,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.5732,
       'avgGenerationTimeMs': 120496,
       'src': 'official',
-      'rank': 118
+      'rank': 119
     },
     {
       'modelId': 'solar-mini4-5-preview',
@@ -1558,10 +1571,10 @@ window.DESIGNARENA = {
       'battles': 4092,
       'wins': 1460,
       'losses': 2632,
-      'btStdErr': 5.8201,
+      'btStdErr': 5.82,
       'avgGenerationTimeMs': 135561,
       'src': 'official',
-      'rank': 119
+      'rank': 120
     },
     {
       'modelId': 'gemini-3-flash-preview',
@@ -1574,7 +1587,7 @@ window.DESIGNARENA = {
       'btStdErr': 5.4028,
       'avgGenerationTimeMs': 34505,
       'src': 'official',
-      'rank': 120
+      'rank': 121
     },
     {
       'modelId': 'grok-4.3',
@@ -1584,10 +1597,10 @@ window.DESIGNARENA = {
       'battles': 44454,
       'wins': 18972,
       'losses': 25482,
-      'btStdErr': 1.8169,
+      'btStdErr': 1.8168,
       'avgGenerationTimeMs': 66510,
       'src': 'official',
-      'rank': 121
+      'rank': 122
     },
     {
       'modelId': 'claude-sonnet-4-5',
@@ -1597,10 +1610,10 @@ window.DESIGNARENA = {
       'battles': 44957,
       'wins': 23163,
       'losses': 21794,
-      'btStdErr': 1.7875,
+      'btStdErr': 1.7874,
       'avgGenerationTimeMs': 98414,
       'src': 'official',
-      'rank': 122
+      'rank': 123
     },
     {
       'modelId': 'claude-sonnet-4-5-thinking',
@@ -1613,20 +1626,20 @@ window.DESIGNARENA = {
       'btStdErr': 1.8098,
       'avgGenerationTimeMs': 93814,
       'src': 'official',
-      'rank': 123
+      'rank': 124
     },
     {
       'modelId': 'deca-2.6-mini',
       'model': 'Deca 2.6 Mini',
       'elo': 1224,
       'winRate': 34.7,
-      'battles': 2890,
+      'battles': 2892,
       'wins': 1004,
-      'losses': 1886,
-      'btStdErr': 6.9623,
-      'avgGenerationTimeMs': 237863,
+      'losses': 1888,
+      'btStdErr': 6.9611,
+      'avgGenerationTimeMs': 237735,
       'src': 'official',
-      'rank': 124
+      'rank': 125
     },
     {
       'modelId': 'qwen3.5-397b-a17b',
@@ -1639,7 +1652,7 @@ window.DESIGNARENA = {
       'btStdErr': 4.0498,
       'avgGenerationTimeMs': 136010,
       'src': 'official',
-      'rank': 125
+      'rank': 126
     },
     {
       'modelId': 'solar-pro4-direct',
@@ -1649,10 +1662,10 @@ window.DESIGNARENA = {
       'battles': 14075,
       'wins': 5463,
       'losses': 8612,
-      'btStdErr': 3.1357,
+      'btStdErr': 3.1356,
       'avgGenerationTimeMs': 279223,
       'src': 'official',
-      'rank': 126
+      'rank': 127
     },
     {
       'modelId': 'gpt-5.4-low',
@@ -1665,7 +1678,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.5495,
       'avgGenerationTimeMs': 85842,
       'src': 'official',
-      'rank': 127
+      'rank': 128
     },
     {
       'modelId': 'glm-4.7-flash',
@@ -1678,20 +1691,20 @@ window.DESIGNARENA = {
       'btStdErr': 3.3774,
       'avgGenerationTimeMs': 150359,
       'src': 'official',
-      'rank': 128
+      'rank': 129
     },
     {
       'modelId': 'step-3.7-flash',
       'model': 'Step 3.7 Flash',
       'elo': 1220,
       'winRate': 41,
-      'battles': 31725,
+      'battles': 31727,
       'wins': 13011,
-      'losses': 18714,
-      'btStdErr': 2.1246,
-      'avgGenerationTimeMs': 112809,
+      'losses': 18716,
+      'btStdErr': 2.1245,
+      'avgGenerationTimeMs': 112805,
       'src': 'official',
-      'rank': 129
+      'rank': 130
     },
     {
       'modelId': 'gpt-5.4-none',
@@ -1704,7 +1717,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.4195,
       'avgGenerationTimeMs': 75342,
       'src': 'official',
-      'rank': 130
+      'rank': 131
     },
     {
       'modelId': 'claude-3.7-sonnet',
@@ -1717,7 +1730,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.9921,
       'avgGenerationTimeMs': 117118,
       'src': 'official',
-      'rank': 131
+      'rank': 132
     },
     {
       'modelId': 'hy3',
@@ -1730,7 +1743,7 @@ window.DESIGNARENA = {
       'btStdErr': 5.707,
       'avgGenerationTimeMs': 132051,
       'src': 'official',
-      'rank': 132
+      'rank': 133
     },
     {
       'modelId': 'deepseek-v3p1-thinking',
@@ -1743,7 +1756,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.8898,
       'avgGenerationTimeMs': 197612,
       'src': 'official',
-      'rank': 133
+      'rank': 134
     },
     {
       'modelId': 'claude-opus-4-1-20250805-thinking',
@@ -1756,7 +1769,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.9309,
       'avgGenerationTimeMs': 104680,
       'src': 'official',
-      'rank': 134
+      'rank': 135
     },
     {
       'modelId': 'deepseek-v3p2-exp',
@@ -1769,7 +1782,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.6526,
       'avgGenerationTimeMs': 198001,
       'src': 'official',
-      'rank': 135
+      'rank': 136
     },
     {
       'modelId': 'gpt-5.1-high',
@@ -1779,10 +1792,10 @@ window.DESIGNARENA = {
       'battles': 15708,
       'wins': 8292,
       'losses': 7416,
-      'btStdErr': 2.9003,
+      'btStdErr': 2.9002,
       'avgGenerationTimeMs': 166119,
       'src': 'official',
-      'rank': 136
+      'rank': 137
     },
     {
       'modelId': 'rockhopper',
@@ -1795,7 +1808,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.2313,
       'avgGenerationTimeMs': 173799,
       'src': 'official',
-      'rank': 137
+      'rank': 138
     },
     {
       'modelId': 'qwen3.5-plus-02-15',
@@ -1808,7 +1821,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.7165,
       'avgGenerationTimeMs': 131088,
       'src': 'official',
-      'rank': 138
+      'rank': 139
     },
     {
       'modelId': 'mumble',
@@ -1818,10 +1831,10 @@ window.DESIGNARENA = {
       'battles': 28275,
       'wins': 14003,
       'losses': 14272,
-      'btStdErr': 2.2038,
+      'btStdErr': 2.2037,
       'avgGenerationTimeMs': 167654,
       'src': 'official',
-      'rank': 139
+      'rank': 140
     },
     {
       'modelId': 'gpt-5-high',
@@ -1834,7 +1847,7 @@ window.DESIGNARENA = {
       'btStdErr': 3.1498,
       'avgGenerationTimeMs': 164234,
       'src': 'official',
-      'rank': 140
+      'rank': 141
     },
     {
       'modelId': 'glm-4.6',
@@ -1847,7 +1860,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.814,
       'avgGenerationTimeMs': 109267,
       'src': 'official',
-      'rank': 141
+      'rank': 142
     },
     {
       'modelId': 'claude-opus-4-1-20250805',
@@ -1857,10 +1870,10 @@ window.DESIGNARENA = {
       'battles': 39306,
       'wins': 19737,
       'losses': 19569,
-      'btStdErr': 1.9003,
+      'btStdErr': 1.9002,
       'avgGenerationTimeMs': 105213,
       'src': 'official',
-      'rank': 142
+      'rank': 143
     },
     {
       'modelId': 'glm-4.5',
@@ -1873,7 +1886,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.6342,
       'avgGenerationTimeMs': 141532,
       'src': 'official',
-      'rank': 143
+      'rank': 144
     },
     {
       'modelId': 'macaroni',
@@ -1886,7 +1899,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.3357,
       'avgGenerationTimeMs': 166907,
       'src': 'official',
-      'rank': 144
+      'rank': 145
     },
     {
       'modelId': 'gpt-5',
@@ -1899,7 +1912,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.0798,
       'avgGenerationTimeMs': 119309,
       'src': 'official',
-      'rank': 145
+      'rank': 146
     },
     {
       'modelId': 'deepseek-v3p2',
@@ -1912,7 +1925,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.1902,
       'avgGenerationTimeMs': 183661,
       'src': 'official',
-      'rank': 146
+      'rank': 147
     },
     {
       'modelId': 'claude-opus-4',
@@ -1925,7 +1938,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.8582,
       'avgGenerationTimeMs': 88592,
       'src': 'official',
-      'rank': 147
+      'rank': 148
     },
     {
       'modelId': 'gpt-5.1-medium',
@@ -1938,7 +1951,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.5481,
       'avgGenerationTimeMs': 136201,
       'src': 'official',
-      'rank': 148
+      'rank': 149
     },
     {
       'modelId': 'mimo-v2-flash',
@@ -1951,7 +1964,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.0145,
       'avgGenerationTimeMs': 62238,
       'src': 'official',
-      'rank': 149
+      'rank': 150
     },
     {
       'modelId': 'muse-glimmer-30b',
@@ -1964,7 +1977,7 @@ window.DESIGNARENA = {
       'btStdErr': 5.167,
       'avgGenerationTimeMs': 82235,
       'src': 'official',
-      'rank': 150
+      'rank': 151
     },
     {
       'modelId': 'gpt-5.1-low',
@@ -1974,10 +1987,10 @@ window.DESIGNARENA = {
       'battles': 21674,
       'wins': 11120,
       'losses': 10554,
-      'btStdErr': 2.4985,
+      'btStdErr': 2.4984,
       'avgGenerationTimeMs': 113783,
       'src': 'official',
-      'rank': 151
+      'rank': 152
     },
     {
       'modelId': 'gemini-2.5-pro',
@@ -1990,7 +2003,7 @@ window.DESIGNARENA = {
       'btStdErr': 4.3478,
       'avgGenerationTimeMs': 74226,
       'src': 'official',
-      'rank': 152
+      'rank': 153
     },
     {
       'modelId': 'gpt-5.1-codex',
@@ -2003,7 +2016,7 @@ window.DESIGNARENA = {
       'btStdErr': 7.9574,
       'avgGenerationTimeMs': 73469,
       'src': 'official',
-      'rank': 153
+      'rank': 154
     },
     {
       'modelId': 'flint',
@@ -2016,7 +2029,7 @@ window.DESIGNARENA = {
       'btStdErr': 7.8761,
       'avgGenerationTimeMs': 152170,
       'src': 'official',
-      'rank': 154
+      'rank': 155
     },
     {
       'modelId': 'honeycomb',
@@ -2029,7 +2042,7 @@ window.DESIGNARENA = {
       'btStdErr': 5.5183,
       'avgGenerationTimeMs': 152056,
       'src': 'official',
-      'rank': 155
+      'rank': 156
     },
     {
       'modelId': 'gpt-5.1-none',
@@ -2042,20 +2055,20 @@ window.DESIGNARENA = {
       'btStdErr': 2.4932,
       'avgGenerationTimeMs': 108189,
       'src': 'official',
-      'rank': 156
+      'rank': 157
     },
     {
       'modelId': 'nemotron-3.5-super-vl',
       'model': 'Nemotron 3.5 Super VL',
       'elo': 1187,
       'winRate': 30.7,
-      'battles': 6295,
+      'battles': 6297,
       'wins': 1932,
-      'losses': 4363,
-      'btStdErr': 4.8933,
-      'avgGenerationTimeMs': 153726,
+      'losses': 4365,
+      'btStdErr': 4.8929,
+      'avgGenerationTimeMs': 153722,
       'src': 'official',
-      'rank': 157
+      'rank': 158
     },
     {
       'modelId': 'v0-1.5-lg',
@@ -2068,7 +2081,7 @@ window.DESIGNARENA = {
       'btStdErr': 10.9644,
       'avgGenerationTimeMs': 66623,
       'src': 'official',
-      'rank': 158
+      'rank': 159
     },
     {
       'modelId': 'gpt-5.3-codex',
@@ -2081,7 +2094,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.964,
       'avgGenerationTimeMs': 52383,
       'src': 'official',
-      'rank': 159
+      'rank': 160
     },
     {
       'modelId': 'qwen3-coder-480b-a35b-instruct',
@@ -2094,7 +2107,7 @@ window.DESIGNARENA = {
       'btStdErr': 8.3623,
       'avgGenerationTimeMs': 62022,
       'src': 'official',
-      'rank': 160
+      'rank': 161
     },
     {
       'modelId': 'mistral-large-2512',
@@ -2107,7 +2120,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.1545,
       'avgGenerationTimeMs': 110062,
       'src': 'official',
-      'rank': 161
+      'rank': 162
     },
     {
       'modelId': 'claude-sonnet-4',
@@ -2120,20 +2133,20 @@ window.DESIGNARENA = {
       'btStdErr': 2.7837,
       'avgGenerationTimeMs': 72960,
       'src': 'official',
-      'rank': 162
+      'rank': 163
     },
     {
       'modelId': 'nemotron-3-ultra-550b-a55b',
       'model': 'Nemotron 3 Ultra',
       'elo': 1183,
       'winRate': 34.8,
-      'battles': 26588,
-      'wins': 9262,
-      'losses': 17326,
-      'btStdErr': 2.3652,
-      'avgGenerationTimeMs': 129407,
+      'battles': 26591,
+      'wins': 9264,
+      'losses': 17327,
+      'btStdErr': 2.365,
+      'avgGenerationTimeMs': 129402,
       'src': 'official',
-      'rank': 163
+      'rank': 164
     },
     {
       'modelId': 'deepseek-reasoner-r1',
@@ -2146,7 +2159,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.7508,
       'avgGenerationTimeMs': 88823,
       'src': 'official',
-      'rank': 164
+      'rank': 165
     },
     {
       'modelId': 'glm-4.5-air',
@@ -2159,7 +2172,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.7945,
       'avgGenerationTimeMs': 121235,
       'src': 'official',
-      'rank': 165
+      'rank': 166
     },
     {
       'modelId': 'claude-sonnet-4-thinking',
@@ -2172,7 +2185,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.874,
       'avgGenerationTimeMs': 71459,
       'src': 'official',
-      'rank': 166
+      'rank': 167
     },
     {
       'modelId': 'agi-01-swift',
@@ -2182,10 +2195,10 @@ window.DESIGNARENA = {
       'battles': 1243,
       'wins': 472,
       'losses': 771,
-      'btStdErr': 10.3276,
+      'btStdErr': 10.3275,
       'avgGenerationTimeMs': 59648,
       'src': 'official',
-      'rank': 167
+      'rank': 168
     },
     {
       'modelId': 'minimax-m2-stable',
@@ -2198,7 +2211,7 @@ window.DESIGNARENA = {
       'btStdErr': 3.4953,
       'avgGenerationTimeMs': 121494,
       'src': 'official',
-      'rank': 168
+      'rank': 169
     },
     {
       'modelId': 'solar-mini4',
@@ -2211,7 +2224,7 @@ window.DESIGNARENA = {
       'btStdErr': 5.369,
       'avgGenerationTimeMs': 203869,
       'src': 'official',
-      'rank': 169
+      'rank': 170
     },
     {
       'modelId': 'aescoder-4b',
@@ -2224,7 +2237,7 @@ window.DESIGNARENA = {
       'btStdErr': 1.9171,
       'avgGenerationTimeMs': 55763,
       'src': 'official',
-      'rank': 170
+      'rank': 171
     },
     {
       'modelId': 'mistral-medium-3.5',
@@ -2237,7 +2250,7 @@ window.DESIGNARENA = {
       'btStdErr': 3.5107,
       'avgGenerationTimeMs': 61019,
       'src': 'official',
-      'rank': 171
+      'rank': 172
     },
     {
       'modelId': 'mistral-medium-2508',
@@ -2250,7 +2263,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.2594,
       'avgGenerationTimeMs': 113873,
       'src': 'official',
-      'rank': 172
+      'rank': 173
     },
     {
       'modelId': 'trinity-large-thinking',
@@ -2260,15 +2273,15 @@ window.DESIGNARENA = {
       'battles': 12626,
       'wins': 5064,
       'losses': 7562,
-      'btStdErr': 3.2728,
+      'btStdErr': 3.2727,
       'avgGenerationTimeMs': 85102,
       'src': 'official',
-      'rank': 173
+      'rank': 174
     },
     {
       'modelId': 'claude-haiku-4-5',
       'model': 'Claude Haiku 4.5',
-      'elo': 1157,
+      'elo': 1156,
       'winRate': 44.9,
       'battles': 34924,
       'wins': 15689,
@@ -2276,7 +2289,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.0208,
       'avgGenerationTimeMs': 48013,
       'src': 'official',
-      'rank': 174
+      'rank': 175
     },
     {
       'modelId': 'gpt-5-mini',
@@ -2289,7 +2302,7 @@ window.DESIGNARENA = {
       'btStdErr': 1.984,
       'avgGenerationTimeMs': 128633,
       'src': 'official',
-      'rank': 175
+      'rank': 176
     },
     {
       'modelId': 'deepseek-v3p1',
@@ -2302,7 +2315,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.5938,
       'avgGenerationTimeMs': 45755,
       'src': 'official',
-      'rank': 176
+      'rank': 177
     },
     {
       'modelId': 'qwen3-max',
@@ -2315,7 +2328,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.0755,
       'avgGenerationTimeMs': 107996,
       'src': 'official',
-      'rank': 177
+      'rank': 178
     },
     {
       'modelId': 'deepseek-chat',
@@ -2328,7 +2341,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.6635,
       'avgGenerationTimeMs': 74101,
       'src': 'official',
-      'rank': 178
+      'rank': 179
     },
     {
       'modelId': 'intellect-3',
@@ -2338,10 +2351,10 @@ window.DESIGNARENA = {
       'battles': 30897,
       'wins': 13156,
       'losses': 17741,
-      'btStdErr': 2.1437,
+      'btStdErr': 2.1436,
       'avgGenerationTimeMs': 78565,
       'src': 'official',
-      'rank': 179
+      'rank': 180
     },
     {
       'modelId': 'gemini-2.5-flash-preview-09-2025',
@@ -2354,7 +2367,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.6597,
       'avgGenerationTimeMs': 45744,
       'src': 'official',
-      'rank': 180
+      'rank': 181
     },
     {
       'modelId': 'grok-4-fast-non-reasoning',
@@ -2367,7 +2380,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.0031,
       'avgGenerationTimeMs': 45100,
       'src': 'official',
-      'rank': 181
+      'rank': 182
     },
     {
       'modelId': 'kimi-k2-0905-preview',
@@ -2380,7 +2393,7 @@ window.DESIGNARENA = {
       'btStdErr': 9.1616,
       'avgGenerationTimeMs': 194078,
       'src': 'official',
-      'rank': 182
+      'rank': 183
     },
     {
       'modelId': 'gpt-5.1-codex-mini',
@@ -2393,7 +2406,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.0841,
       'avgGenerationTimeMs': 47768,
       'src': 'official',
-      'rank': 183
+      'rank': 184
     },
     {
       'modelId': 'grok-4-1-fast-non-reasoning',
@@ -2406,7 +2419,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.09,
       'avgGenerationTimeMs': 34507,
       'src': 'official',
-      'rank': 184
+      'rank': 185
     },
     {
       'modelId': 'grok-4-1-fast-reasoning',
@@ -2416,10 +2429,10 @@ window.DESIGNARENA = {
       'battles': 30448,
       'wins': 12478,
       'losses': 17970,
-      'btStdErr': 2.1726,
+      'btStdErr': 2.1725,
       'avgGenerationTimeMs': 64500,
       'src': 'official',
-      'rank': 185
+      'rank': 186
     },
     {
       'modelId': 'kimi-k2-turbo-preview',
@@ -2432,7 +2445,7 @@ window.DESIGNARENA = {
       'btStdErr': 7.7965,
       'avgGenerationTimeMs': 38975,
       'src': 'official',
-      'rank': 186
+      'rank': 187
     },
     {
       'modelId': 'gpt-5-nano',
@@ -2445,7 +2458,7 @@ window.DESIGNARENA = {
       'btStdErr': 4.4288,
       'avgGenerationTimeMs': 90828,
       'src': 'official',
-      'rank': 187
+      'rank': 188
     },
     {
       'modelId': 'gemini-2.5-flash-lite-preview-09-2025',
@@ -2458,7 +2471,7 @@ window.DESIGNARENA = {
       'btStdErr': 4.367,
       'avgGenerationTimeMs': 13276,
       'src': 'official',
-      'rank': 188
+      'rank': 189
     },
     {
       'modelId': 'gemini-3.1-flash-lite-preview',
@@ -2471,7 +2484,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.51,
       'avgGenerationTimeMs': 5820,
       'src': 'official',
-      'rank': 189
+      'rank': 190
     },
     {
       'modelId': 'mistral-medium-2505',
@@ -2484,7 +2497,7 @@ window.DESIGNARENA = {
       'btStdErr': 4.554,
       'avgGenerationTimeMs': 74134,
       'src': 'official',
-      'rank': 190
+      'rank': 191
     },
     {
       'modelId': 'ministral-14b-2512',
@@ -2497,7 +2510,7 @@ window.DESIGNARENA = {
       'btStdErr': 7.3465,
       'avgGenerationTimeMs': 81901,
       'src': 'official',
-      'rank': 191
+      'rank': 192
     },
     {
       'modelId': 'gemini-2.5-flash',
@@ -2510,7 +2523,7 @@ window.DESIGNARENA = {
       'btStdErr': 4.3716,
       'avgGenerationTimeMs': 74573,
       'src': 'official',
-      'rank': 192
+      'rank': 193
     },
     {
       'modelId': 'v0-1.5-md',
@@ -2523,7 +2536,7 @@ window.DESIGNARENA = {
       'btStdErr': 3.5201,
       'avgGenerationTimeMs': 43300,
       'src': 'official',
-      'rank': 193
+      'rank': 194
     },
     {
       'modelId': 'grok-3',
@@ -2533,10 +2546,10 @@ window.DESIGNARENA = {
       'battles': 26429,
       'wins': 10615,
       'losses': 15814,
-      'btStdErr': 2.3294,
+      'btStdErr': 2.3293,
       'avgGenerationTimeMs': 45222,
       'src': 'official',
-      'rank': 194
+      'rank': 195
     },
     {
       'modelId': 'ministral-8b-2512',
@@ -2549,7 +2562,7 @@ window.DESIGNARENA = {
       'btStdErr': 7.2983,
       'avgGenerationTimeMs': 52881,
       'src': 'official',
-      'rank': 195
+      'rank': 196
     },
     {
       'modelId': 'grok-4-fast-reasoning',
@@ -2562,7 +2575,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.0287,
       'avgGenerationTimeMs': 26206,
       'src': 'official',
-      'rank': 196
+      'rank': 197
     },
     {
       'modelId': 'qwen3-235b-a22b-instruct-2507',
@@ -2575,7 +2588,7 @@ window.DESIGNARENA = {
       'btStdErr': 4.4177,
       'avgGenerationTimeMs': 53703,
       'src': 'official',
-      'rank': 197
+      'rank': 198
     },
     {
       'modelId': 'kimi-k2-0711-preview',
@@ -2588,7 +2601,7 @@ window.DESIGNARENA = {
       'btStdErr': 9.9564,
       'avgGenerationTimeMs': 60043,
       'src': 'official',
-      'rank': 198
+      'rank': 199
     },
     {
       'modelId': 'magistral-medium-2509',
@@ -2598,10 +2611,10 @@ window.DESIGNARENA = {
       'battles': 5830,
       'wins': 2360,
       'losses': 3470,
-      'btStdErr': 4.7848,
+      'btStdErr': 4.7847,
       'avgGenerationTimeMs': 91885,
       'src': 'official',
-      'rank': 199
+      'rank': 200
     },
     {
       'modelId': 'qwen3-235B-a22B-thinking-2507',
@@ -2614,7 +2627,7 @@ window.DESIGNARENA = {
       'btStdErr': 4.6763,
       'avgGenerationTimeMs': 112557,
       'src': 'official',
-      'rank': 200
+      'rank': 201
     },
     {
       'modelId': 'gpt-4.1',
@@ -2627,7 +2640,7 @@ window.DESIGNARENA = {
       'btStdErr': 8.8747,
       'avgGenerationTimeMs': 72709,
       'src': 'official',
-      'rank': 201
+      'rank': 202
     },
     {
       'modelId': 'gpt-o3',
@@ -2640,7 +2653,7 @@ window.DESIGNARENA = {
       'btStdErr': 9.9949,
       'avgGenerationTimeMs': 52243,
       'src': 'official',
-      'rank': 202
+      'rank': 203
     },
     {
       'modelId': 'grok-4',
@@ -2653,7 +2666,7 @@ window.DESIGNARENA = {
       'btStdErr': 2.5165,
       'avgGenerationTimeMs': 63672,
       'src': 'official',
-      'rank': 203
+      'rank': 204
     },
     {
       'modelId': 'devstral-medium-2507',
@@ -2666,7 +2679,7 @@ window.DESIGNARENA = {
       'btStdErr': 4.3943,
       'avgGenerationTimeMs': 24732,
       'src': 'official',
-      'rank': 204
+      'rank': 205
     },
     {
       'modelId': 'ministral-3b-2512',
@@ -2679,7 +2692,7 @@ window.DESIGNARENA = {
       'btStdErr': 6.8918,
       'avgGenerationTimeMs': 36312,
       'src': 'official',
-      'rank': 205
+      'rank': 206
     },
     {
       'modelId': 'codestral-2508',
@@ -2692,7 +2705,7 @@ window.DESIGNARENA = {
       'btStdErr': 4.533,
       'avgGenerationTimeMs': 17509,
       'src': 'official',
-      'rank': 206
+      'rank': 207
     },
     {
       'modelId': 'mercury-2',
@@ -2702,10 +2715,10 @@ window.DESIGNARENA = {
       'battles': 24470,
       'wins': 4807,
       'losses': 19663,
-      'btStdErr': 2.8932,
+      'btStdErr': 2.8931,
       'avgGenerationTimeMs': 5981,
       'src': 'official',
-      'rank': 207
+      'rank': 208
     },
     {
       'modelId': 'qwen3-235b-a22b',
@@ -2718,7 +2731,7 @@ window.DESIGNARENA = {
       'btStdErr': 5.2059,
       'avgGenerationTimeMs': 77995,
       'src': 'official',
-      'rank': 208
+      'rank': 209
     },
     {
       'modelId': 'grok-code-fast-1',
@@ -2731,7 +2744,7 @@ window.DESIGNARENA = {
       'btStdErr': 5.6774,
       'avgGenerationTimeMs': 16741,
       'src': 'official',
-      'rank': 209
+      'rank': 210
     },
     {
       'modelId': 'gpt-4.1-mini',
@@ -2744,7 +2757,7 @@ window.DESIGNARENA = {
       'btStdErr': 9.3799,
       'avgGenerationTimeMs': 71382,
       'src': 'official',
-      'rank': 210
+      'rank': 211
     },
     {
       'modelId': 'magistral-small-2509',
@@ -2757,7 +2770,7 @@ window.DESIGNARENA = {
       'btStdErr': 4.7097,
       'avgGenerationTimeMs': 34560,
       'src': 'official',
-      'rank': 211
+      'rank': 212
     },
     {
       'modelId': 'gpt-o4-mini',
@@ -2770,7 +2783,7 @@ window.DESIGNARENA = {
       'btStdErr': 8.3171,
       'avgGenerationTimeMs': 38874,
       'src': 'official',
-      'rank': 212
+      'rank': 213
     },
     {
       'modelId': 'olmo-3.1-32b-think',
@@ -2780,10 +2793,10 @@ window.DESIGNARENA = {
       'battles': 15676,
       'wins': 4131,
       'losses': 11545,
-      'btStdErr': 3.258,
+      'btStdErr': 3.2579,
       'avgGenerationTimeMs': 128720,
       'src': 'official',
-      'rank': 213
+      'rank': 214
     },
     {
       'modelId': 'gpt-4.1-nano',
@@ -2796,7 +2809,7 @@ window.DESIGNARENA = {
       'btStdErr': 8.6672,
       'avgGenerationTimeMs': 24224,
       'src': 'official',
-      'rank': 214
+      'rank': 215
     },
     {
       'modelId': 'gpt-oss-120b',
@@ -2809,7 +2822,7 @@ window.DESIGNARENA = {
       'btStdErr': 5.2818,
       'avgGenerationTimeMs': 24085,
       'src': 'official',
-      'rank': 215
+      'rank': 216
     },
     {
       'modelId': 'qwen3-30b-a3b',
@@ -2822,7 +2835,7 @@ window.DESIGNARENA = {
       'btStdErr': 7.4975,
       'avgGenerationTimeMs': 28824,
       'src': 'official',
-      'rank': 216
+      'rank': 217
     },
     {
       'modelId': 'grok-3-mini',
@@ -2835,7 +2848,7 @@ window.DESIGNARENA = {
       'btStdErr': 4.5133,
       'avgGenerationTimeMs': 23920,
       'src': 'official',
-      'rank': 217
+      'rank': 218
     },
     {
       'modelId': 'llama-3.1-nemotron-ultra-253b',
@@ -2848,7 +2861,7 @@ window.DESIGNARENA = {
       'btStdErr': 7.0674,
       'avgGenerationTimeMs': 32149,
       'src': 'official',
-      'rank': 218
+      'rank': 219
     },
     {
       'modelId': 'mistral-small-2506',
@@ -2861,7 +2874,7 @@ window.DESIGNARENA = {
       'btStdErr': 10.6603,
       'avgGenerationTimeMs': 16966,
       'src': 'official',
-      'rank': 219
+      'rank': 220
     },
     {
       'modelId': 'llama-4-maverick',
@@ -2874,7 +2887,7 @@ window.DESIGNARENA = {
       'btStdErr': 9.4368,
       'avgGenerationTimeMs': 13055,
       'src': 'official',
-      'rank': 220
+      'rank': 221
     },
     {
       'modelId': 'mistral-large-2411',
@@ -2887,7 +2900,7 @@ window.DESIGNARENA = {
       'btStdErr': 10.7628,
       'avgGenerationTimeMs': 32598,
       'src': 'official',
-      'rank': 221
+      'rank': 222
     },
     {
       'modelId': 'gpt-4o',
@@ -2900,7 +2913,7 @@ window.DESIGNARENA = {
       'btStdErr': 9.31,
       'avgGenerationTimeMs': 14190,
       'src': 'official',
-      'rank': 222
+      'rank': 223
     },
     {
       'modelId': 'codestral-2-2501',
@@ -2913,7 +2926,7 @@ window.DESIGNARENA = {
       'btStdErr': 10.5985,
       'avgGenerationTimeMs': 6132,
       'src': 'official',
-      'rank': 223
+      'rank': 224
     },
     {
       'modelId': 'devstral-small-2507',
@@ -2926,7 +2939,7 @@ window.DESIGNARENA = {
       'btStdErr': 11.5439,
       'avgGenerationTimeMs': 6866,
       'src': 'official',
-      'rank': 224
+      'rank': 225
     },
     {
       'modelId': 'llama-4-scout',
@@ -2939,7 +2952,7 @@ window.DESIGNARENA = {
       'btStdErr': 11.5914,
       'avgGenerationTimeMs': 11984,
       'src': 'official',
-      'rank': 225
+      'rank': 226
     }
   ]
 };

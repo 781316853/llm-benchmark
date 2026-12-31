@@ -1,5 +1,5 @@
-// 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2026-12-30)
-// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2026-12-30
+// 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2026-12-31)
+// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2026-12-31
 // 用途:权威基准页章节标题旁标注榜单状态(Active/Near-saturated/Saturated/Retired),
 //   按 id 对齐站内榜单;仅作提示,不参与综合分与命中数。
 // 边界:本文件不含分数。leader/leader_score 属各发布方,站内不从目录取分。
@@ -11,9 +11,9 @@ window.BENCH_CATALOG = {
   'source': 'BenchLeader 基准目录',
   'url': 'https://www.benchleader.com/zh/benchmarks',
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
-  'asOf': '2026-12-30',
-  'updated': '2026-12-30',
-  'refreshedAt': '2026-12-31 07:39',
+  'asOf': '2026-12-31',
+  'updated': '2026-12-31',
+  'refreshedAt': '2026-12-31 09:12',
   'total': 462,
   'benchmarks': [
     {
@@ -555,8 +555,8 @@ window.BENCH_CATALOG = {
       'name': 'AA Progress Index v1',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 513,
-      'lastResult': '2026-12-25',
+      'configs': 514,
+      'lastResult': '2026-12-30',
       'url': 'https://www.benchleader.com/benchmarks/aa_progress_index',
       'aliases': [
         'progress index',
@@ -1148,8 +1148,8 @@ window.BENCH_CATALOG = {
       'name': 'HiL-Bench',
       'publisher': 'Scale AI SEAL',
       'status': 'Active',
-      'configs': 41,
-      'lastResult': '2026-11-30',
+      'configs': 42,
+      'lastResult': '2026-12-30',
       'url': 'https://www.benchleader.com/benchmarks/scale_hil',
       'inIndex': true,
       'weight': 0.5
@@ -1329,8 +1329,8 @@ window.BENCH_CATALOG = {
       'name': 'SWE-bench Verified (bash only)',
       'publisher': 'SWE-bench',
       'status': 'Active',
-      'configs': 40,
-      'lastResult': '2026-02-26',
+      'configs': 39,
+      'lastResult': '2026-09-01',
       'url': 'https://www.benchleader.com/benchmarks/swe_bench_verified',
       'aliases': [
         'swebench',
@@ -1345,8 +1345,8 @@ window.BENCH_CATALOG = {
       'name': 'SWE-bench Multilingual (bash only)',
       'publisher': 'SWE-bench',
       'status': 'Active',
-      'configs': 13,
-      'lastResult': '2026-02-20',
+      'configs': 14,
+      'lastResult': '2026-09-02',
       'url': 'https://www.benchleader.com/benchmarks/swe_bench_multilingual'
     },
     {
@@ -1354,8 +1354,8 @@ window.BENCH_CATALOG = {
       'name': 'SWE-bench Verified (any scaffold)',
       'publisher': 'SWE-bench',
       'status': 'Active',
-      'configs': 59,
-      'lastResult': '2026-02-19',
+      'configs': 58,
+      'lastResult': '2026-09-01',
       'url': 'https://www.benchleader.com/benchmarks/swe_bench_verified_any',
       'aliases': [
         'swebench',
@@ -4216,7 +4216,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 196,
-      'lastResult': '2026-12-30',
+      'lastResult': '2026-12-31',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
         'design arena',
@@ -4231,7 +4231,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 58,
-      'lastResult': '2026-12-30',
+      'lastResult': '2026-12-31',
       'url': 'https://www.benchleader.com/benchmarks/designarena_code_video',
       'aliases': [
         'design arena',
@@ -4260,8 +4260,8 @@ window.BENCH_CATALOG = {
       'name': 'Design Arena Code',
       'publisher': 'Design Arena',
       'status': 'Active',
-      'configs': 191,
-      'lastResult': '2026-12-30',
+      'configs': 192,
+      'lastResult': '2026-12-31',
       'url': 'https://www.benchleader.com/benchmarks/designarena_code',
       'aliases': [
         'design arena',

@@ -2,7 +2,7 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-30',
+  'updated': '2026-12-31',
   'retentionDays': 2,
   'types': [
     '要闻',
@@ -10,8 +10,7 @@ window.NEWS = {
     '模型发布',
     '前瞻与传闻',
     '产品应用',
-    '行业动态',
-    '其他'
+    '行业动态'
   ],
   'items': [
     {
@@ -109,78 +108,6 @@ window.NEWS = {
       'url': 'https://x.com/elonmusk/status/2137710054447194571',
       'source': '橘鸦AI早报',
       'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-29',
-      'title': 'OpenAI Codex 启动第四轮节日额度重置',
-      'brief': 'OpenAI Codex 迎来第四轮节日额度重置，本轮重置已按计划于北京时间 12 月 29 日早 8 点（太平洋标准时间 12 月 28 日下午 4 点）前完成。OpenAI 核心产品负责人 Tibo 在北京时间 29 日早 7 点发文预告这一安排时调侃称，团队原本考虑发布一些间谍软件，最终还是按原计划发放额度重置。由于近期 Claude Desktop 刚因内置 Umber Finch 设备检查模块引发社区隐私争议，外界普遍猜测这句…',
-      'url': 'https://x.com/thsottiaux/status/2137685978311720999',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-29',
-      'title': 'Google Antigravity 再次重置所有用户的 Gemini 额度',
-      'brief': 'Google Antigravity 继近日重置后，再次为所有用户重置了 Gemini 额度，原有的每周刷新时间保持不变。项目负责人 Varun Mohan 表示，希望借此为用户在年底使用 Neon 和 Helium 提供支持。',
-      'url': 'https://x.com/_mohansolo/status/2137657618319728735',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-29',
-      'title': '三呆科技开源 MAGI-2 音视频生成基础模型',
-      'brief': '三呆科技开源音视频生成基础模型 MAGI-2，开放模型权重及推理代码。模型总参数 482B，激活参数约 27B，可根据文字提示同步生成视频和声音，也支持结合首帧图片，或参考图片、视频、音频生成。MAGI-2 采用 16 步采样，可直接输出 540p 或 720p 视频，帧率为 25 或 12.5 fps。',
-      'url': 'https://huggingface.co/sand-ai/MAGI-2',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-29',
-      'title': 'Codex Cloud 支持开发并实时预览 iPhone 和 iPad App',
-      'brief': 'OpenAI 为 Codex Cloud 推出 iPhone 和 iPad App 开发与实时预览功能，具备云端访问权限的 ChatGPT Plus、Pro 和 Business 订阅用户均可使用。选择已发布的云环境后，用户可以直接在电脑或手机上描述应用需求、生成并开发 iOS 应用，同时在聊天旁交互式操作实时预览并提出修改。',
-      'url': 'https://x.com/OpenAIDevs/status/2137619257206976604',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-29',
-      'title': 'Kimi 正式开放 K3.2 Flash 模型 API',
-      'brief': '继此前发布首款 Flash 模型 Kimi K3.2 Flash 后，Kimi 现已正式开放该模型的 API 调用。新接口采用全上下文统一单价，Kimi API 开放平台每百万 token 输入 2 元、输出 8 元、缓存命中 0.04 元。',
-      'url': 'https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-29',
-      'title': 'DeepSeek Harness 推出官方 Linux AppImage 安装包',
-      'brief': 'DeepSeek Harness 推出官方 Linux x64 AppImage 桌面安装包，项目成员崔添翼（Tianyi Cui）已公开官方直链下载入口（download.deepseek.com/desktop/dsh-latest-linux-x64.AppImage）并征集反馈。该安装包面向 Linux x64 桌面环境。',
-      'url': 'https://x.com/tianyi/status/2137539406747816359',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-29',
-      'title': '阶跃星辰推出 Step Code 桌面版',
-      'brief': '阶跃星辰推出 Step Code 桌面版，深度集成 Step 5 模型。Step Code 可在桌面或终端处理持续数小时的开发任务，在保持上下文的同时，由 subagent 并行处理跨文件修改。',
-      'url': 'https://platform.stepfun.com/step-code',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-29',
-      'title': 'Elon Musk 预热 Grok 并传出新模型 AA 跑分 60',
-      'brief': 'SpaceXSI 多名团队成员在 X 平台发起接龙预热，matt palmer、Nate Esparza 与 Stepan Goncharov 依次互相引用发帖，正文均只写下“grok”一词。随后，Elon Musk 引用 Stepan Goncharov 的帖子并写下“grok”，不久后又引用自己的帖子发出“Souper Intelligence”。评论区中，用户 Andrew Gordon Wilson 追问这是否指 Model s…',
-      'url': 'https://x.com/elonmusk/status/2137420498883756352',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-29',
-      'title': '审计称 Claude Desktop 更新移除 Umber Finch 设备检查模块',
-      'brief': '第三方安装包审计显示，Claude Desktop 更新移除了 Umber Finch 设备检查模块及其加载代码。Anthropic 工程师 Addy Osmani 此前回应，该模块用于部分账号的反滥用测试，目的是识别账号农场和违规转售 Claude 访问权限的行为； 测试没有读取聊天内容，目前已经关闭 。',
-      'url': 'https://tin.computer/blog/claude-desktop-umber-finch-binary-audit',
-      'source': '橘鸦AI早报',
-      'type': '其他'
     }
   ]
 };
