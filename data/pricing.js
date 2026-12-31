@@ -19,7 +19,7 @@ window.PRICING = {
   'supplementUrl': 'https://models.dev/api.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'updated': '2026-12-31',
-  'refreshedAt': '2026-12-31 17:42',
+  'refreshedAt': '2027-01-01 01:59',
   'usdToCnyRate': 6.8,
   'workload': {
     'cacheHitRate': 0.95,
@@ -27,9 +27,9 @@ window.PRICING = {
   },
   'formula': '综合成本(¥/百万token) = cacheHitRate×缓存输入价 + (1−cacheHitRate−outputRatio)×输入价 + outputRatio×输出价',
   'stats': {
-    'planModels': 3001,
-    'withPricing': 2208,
-    'comparable': 1337,
+    'planModels': 2968,
+    'withPricing': 2177,
+    'comparable': 1340,
     'models': 138,
     'unresolved': 14,
     'ranked': 47,
@@ -253,6 +253,24 @@ window.PRICING = {
     {
       'id': 'Claude Opus 5.6',
       'slug': 'claude-opus-5-6',
+      'inputCnyPerM': 27.2,
+      'cacheCnyPerM': 1.36,
+      'outputCnyPerM': 136,
+      'costPerM': 3.196,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'Gemini 4 Argon',
+      'slug': 'gemini-4-argon',
+      'inputCnyPerM': 27.2,
+      'cacheCnyPerM': 1.36,
+      'outputCnyPerM': 136,
+      'costPerM': 3.196,
+      'priceSource': 'codingplan.fyi'
+    },
+    {
+      'id': 'Gemini 4 Carbon',
+      'slug': 'gemini-4-carbon',
       'inputCnyPerM': 27.2,
       'cacheCnyPerM': 1.36,
       'outputCnyPerM': 136,
@@ -505,24 +523,6 @@ window.PRICING = {
     {
       'id': 'GPT-6.2 Sol',
       'slug': 'gpt-6-2-sol',
-      'inputCnyPerM': 13.6,
-      'cacheCnyPerM': 0.68,
-      'outputCnyPerM': 68,
-      'costPerM': 1.598,
-      'priceSource': 'codingplan.fyi'
-    },
-    {
-      'id': 'Gemini 4 Argon',
-      'slug': 'gemini-4-argon',
-      'inputCnyPerM': 13.6,
-      'cacheCnyPerM': 0.68,
-      'outputCnyPerM': 68,
-      'costPerM': 1.598,
-      'priceSource': 'codingplan.fyi'
-    },
-    {
-      'id': 'Gemini 4 Carbon',
-      'slug': 'gemini-4-carbon',
       'inputCnyPerM': 13.6,
       'cacheCnyPerM': 0.68,
       'outputCnyPerM': 68,

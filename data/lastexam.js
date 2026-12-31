@@ -14,13 +14,13 @@ window.LASTEXAM = {
   'officialUrl': 'https://agents-last-exam.org/leaderboard',
   'version': 'v1.1',
   'updated': '2026-12-31',
-  'refreshedAt': '2026-12-31 17:42',
+  'refreshedAt': '2027-01-01 01:59',
   'stats': {
     'tasks': 122,
-    'entries': 43,
+    'entries': 44,
     'channels': {
       'official': 20,
-      'datalearner': 24,
+      'datalearner': 25,
       'llmStats': 36
     }
   },
@@ -511,6 +511,20 @@ window.LASTEXAM = {
       'version': 'v1.1'
     },
     {
+      'model': 'Xing4.1-Flash',
+      'org': 'China Telecom',
+      'score': 34.9,
+      'pass': null,
+      'harness': null,
+      'effort': '思考模式（工具）',
+      'size': '2850.000',
+      'license': '免费商用授权',
+      'date': '2026-12-30',
+      'src': 'datalearner',
+      'rank': 32,
+      'version': 'v1.1'
+    },
+    {
       'model': 'DeepSeek V4.1 Flash',
       'org': 'DeepSeek',
       'score': 31.8,
@@ -520,7 +534,7 @@ window.LASTEXAM = {
       'cost': '$ 0.22 / $ 0.66',
       'license': null,
       'src': 'llm-stats',
-      'rank': 32,
+      'rank': 33,
       'version': 'v1.1'
     },
     {
@@ -533,7 +547,7 @@ window.LASTEXAM = {
       'cost': '$ 0.43 / $ 0.87',
       'license': null,
       'src': 'llm-stats',
-      'rank': 33,
+      'rank': 34,
       'version': 'v1.1'
     },
     {
@@ -549,7 +563,7 @@ window.LASTEXAM = {
       'src': 'datalearner',
       'context': '1.0M',
       'cost': '$ 0.28 / $ 1.13',
-      'rank': 34,
+      'rank': 35,
       'version': 'v1.1'
     },
     {
@@ -565,7 +579,7 @@ window.LASTEXAM = {
       'src': 'datalearner',
       'context': '1.0M',
       'cost': '$ 1.65 / $ 4.95',
-      'rank': 35,
+      'rank': 36,
       'version': 'v1.1'
     },
     {
@@ -578,7 +592,7 @@ window.LASTEXAM = {
       'cost': '$ 0.14 / $ 0.28',
       'license': null,
       'src': 'llm-stats',
-      'rank': 36,
+      'rank': 37,
       'version': 'v1.1'
     },
     {
@@ -591,7 +605,7 @@ window.LASTEXAM = {
       'cost': '$ 0.44 / $ 1.32',
       'license': null,
       'src': 'llm-stats',
-      'rank': 37,
+      'rank': 38,
       'version': 'v1.1'
     },
     {
@@ -609,7 +623,7 @@ window.LASTEXAM = {
       'size': '—',
       'context': '1.1M',
       'cost': '$ 0.20 / $ 1.20',
-      'rank': 38,
+      'rank': 39,
       'version': 'v1.1'
     },
     {
@@ -622,7 +636,7 @@ window.LASTEXAM = {
       'cost': '$ 0.75 / $ 3.75',
       'license': null,
       'src': 'llm-stats',
-      'rank': 39,
+      'rank': 40,
       'version': 'v1.1'
     },
     {
@@ -635,7 +649,7 @@ window.LASTEXAM = {
       'cost': '$ 0.15 / $ 0.50',
       'license': null,
       'src': 'llm-stats',
-      'rank': 40,
+      'rank': 41,
       'version': 'v1.1'
     },
     {
@@ -648,7 +662,7 @@ window.LASTEXAM = {
       'cost': '$ 1.30 / $ 2.60',
       'license': null,
       'src': 'llm-stats',
-      'rank': 41,
+      'rank': 42,
       'version': 'v1.1'
     },
     {
@@ -661,7 +675,7 @@ window.LASTEXAM = {
       'cost': '$ 0.06 / $ 0.18',
       'license': null,
       'src': 'llm-stats',
-      'rank': 42,
+      'rank': 43,
       'version': 'v1.1'
     },
     {
@@ -674,7 +688,7 @@ window.LASTEXAM = {
       'cost': '—',
       'license': null,
       'src': 'llm-stats',
-      'rank': 43,
+      'rank': 44,
       'version': 'v1.1'
     }
   ]
