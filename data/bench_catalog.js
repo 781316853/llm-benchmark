@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2027-01-01',
   'updated': '2027-01-01',
-  'refreshedAt': '2027-01-02 00:51',
+  'refreshedAt': '2027-01-02 07:55',
   'total': 462,
   'benchmarks': [
     {
@@ -3063,8 +3063,8 @@ window.BENCH_CATALOG = {
       'name': 'MirrorCode',
       'publisher': 'Epoch AI Benchmarking Hub',
       'status': 'Saturated',
-      'configs': 50,
-      'lastResult': '2026-12-14',
+      'configs': 52,
+      'lastResult': '2026-12-21',
       'url': 'https://www.benchleader.com/benchmarks/mirrorcode',
       'aliases': [
         'mirror code'

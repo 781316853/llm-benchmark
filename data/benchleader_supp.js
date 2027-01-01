@@ -9,10 +9,10 @@ window.BENCHLEADER_SUPP = {
   'source': 'BenchLeader 补充',
   'url': 'https://www.benchleader.com/zh/benchmarks',
   'updated': '2027-01-01',
-  'refreshedAt': '2027-01-02 00:51',
+  'refreshedAt': '2027-01-02 07:55',
   'stats': {
     'boards': 25,
-    'models': 618
+    'models': 624
   },
   'boards': [
     {
@@ -264,23 +264,10 @@ window.BENCHLEADER_SUPP = {
           'modelId': 'deepseek-v4-flash-0420',
           'developer': 'DeepSeek',
           'effort': 'default',
-          'score': 1248,
+          'score': 1247,
           'extras': {
             'Index': '55.2',
             'Cost per task': '–',
-            'Time per task': '2 min'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Solar Mini 4.5',
-          'modelId': 'solar-mini-4-5',
-          'developer': 'Upstage',
-          'effort': 'default',
-          'score': 1231,
-          'extras': {
-            'Index': '51.9',
-            'Cost per task': '$$0.012',
             'Time per task': '2 min'
           },
           'configs': 1
@@ -295,6 +282,19 @@ window.BENCHLEADER_SUPP = {
             'Index': '60.9',
             'Cost per task': '–',
             'Time per task': '35 s'
+          },
+          'configs': 1
+        },
+        {
+          'model': 'Solar Mini 4.5',
+          'modelId': 'solar-mini-4-5',
+          'developer': 'Upstage',
+          'effort': 'default',
+          'score': 1230,
+          'extras': {
+            'Index': '51.9',
+            'Cost per task': '$$0.012',
+            'Time per task': '2 min'
           },
           'configs': 1
         },
@@ -429,19 +429,6 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
-          'model': 'Codestral 25.08',
-          'modelId': 'codestral-2508',
-          'developer': 'Mistral AI',
-          'effort': 'default',
-          'score': 1048,
-          'extras': {
-            'Index': '–',
-            'Cost per task': '–',
-            'Time per task': '18 s'
-          },
-          'configs': 1
-        },
-        {
           'model': 'Magistral Small 1.2',
           'modelId': 'magistral-small-1-2',
           'developer': 'Mistral AI',
@@ -485,7 +472,7 @@ window.BENCHLEADER_SUPP = {
           'modelId': 'codestral-2501',
           'developer': 'Mistral AI',
           'effort': 'default',
-          'score': 875,
+          'score': 874,
           'extras': {
             'Index': '–',
             'Cost per task': '–',
@@ -2547,6 +2534,19 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
+          'model': 'Qwen2.5 7B Instruct',
+          'modelId': 'qwen2-5-7b',
+          'developer': 'Alibaba',
+          'effort': 'default',
+          'score': 35.48,
+          'extras': {
+            'Index': '27.5',
+            'Margin (±)': '4.5',
+            'Published': '2026-08-30'
+          },
+          'configs': 1
+        },
+        {
           'model': 'Claude 2',
           'modelId': 'claude-2',
           'developer': 'Anthropic',
@@ -4443,6 +4443,19 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
+          'model': 'Qwen3 VL 235B A22B Instruct',
+          'modelId': 'qwen3-vl-235b-a22b',
+          'developer': 'Alibaba',
+          'effort': 'default',
+          'score': 0,
+          'extras': {
+            'Index': '48.2',
+            'Model released': '2025-09-23',
+            'Price /1M': '$$0.509'
+          },
+          'configs': 1
+        },
+        {
           'model': 'Qwen3-Next 80B A3B Thinking',
           'modelId': 'qwen3-next-80b-a3b-thinking',
           'developer': 'Alibaba',
@@ -4465,6 +4478,19 @@ window.BENCHLEADER_SUPP = {
             'Index': '46.7',
             'Model released': '2026-04-29',
             'Price /1M': '$$3.00'
+          },
+          'configs': 1
+        },
+        {
+          'model': 'Qwen3-Next 80B A3B Instruct',
+          'modelId': 'qwen3-next-80b-a3b',
+          'developer': 'Alibaba',
+          'effort': 'default',
+          'score': 0,
+          'extras': {
+            'Index': '46.7',
+            'Model released': '2025-09-11',
+            'Price /1M': '$$0.350'
           },
           'configs': 1
         },
@@ -4660,6 +4686,19 @@ window.BENCHLEADER_SUPP = {
             'Index': '40.7',
             'Model released': '2026-02-03',
             'Price /1M': '$$0.483'
+          },
+          'configs': 1
+        },
+        {
+          'model': 'Olmo 3.1 32B Instruct',
+          'modelId': 'olmo-3-1-32b',
+          'developer': 'Ai2',
+          'effort': 'default',
+          'score': 0,
+          'extras': {
+            'Index': '40.7',
+            'Model released': '2026-01-13',
+            'Price /1M': '–'
           },
           'configs': 1
         },
@@ -5132,6 +5171,19 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
+          'model': 'Devstral Small 2505',
+          'modelId': 'devstral-small',
+          'developer': 'Mistral AI',
+          'effort': 'default',
+          'score': 0,
+          'extras': {
+            'Index': '–',
+            'Model released': '2025-05-21',
+            'Price /1M': '–'
+          },
+          'configs': 1
+        },
+        {
           'model': 'Devstral Small 2507',
           'modelId': 'devstral-small-2507',
           'developer': 'Mistral AI',
@@ -5349,6 +5401,19 @@ window.BENCHLEADER_SUPP = {
             'Index': '–',
             'Model released': '2025-10-21',
             'Price /1M': '$$0.838'
+          },
+          'configs': 1
+        },
+        {
+          'model': 'Qwen3 VL 8B Instruct',
+          'modelId': 'qwen3-vl-8b',
+          'developer': 'Alibaba',
+          'effort': 'default',
+          'score': 0,
+          'extras': {
+            'Index': '–',
+            'Model released': '2025-10-14',
+            'Price /1M': '$$0.375'
           },
           'configs': 1
         },
@@ -5648,6 +5713,19 @@ window.BENCHLEADER_SUPP = {
             'Index': '–',
             'Model released': '2025-10-03',
             'Price /1M': '$$0.325'
+          },
+          'configs': 1
+        },
+        {
+          'model': 'Qwen3 VL 32B Instruct',
+          'modelId': 'qwen3-vl-32b',
+          'developer': 'Alibaba',
+          'effort': 'default',
+          'score': 0,
+          'extras': {
+            'Index': '–',
+            'Model released': '2025-10-21',
+            'Price /1M': '$$0.280'
           },
           'configs': 1
         },

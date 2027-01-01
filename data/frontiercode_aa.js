@@ -12,7 +12,7 @@ window.FRONTIERCODE_AA = {
   'boardUrl': 'https://www.benchleader.com/zh/benchmarks/aa_frontiercode_20',
   'version': '2.0',
   'updated': '2027-01-01',
-  'refreshedAt': '2027-01-02 00:51',
+  'refreshedAt': '2027-01-02 07:55',
   'dataDate': '2027-01-01',
   'stats': {
     'tasks': 132,
