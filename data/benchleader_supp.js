@@ -9,10 +9,10 @@ window.BENCHLEADER_SUPP = {
   'source': 'BenchLeader 补充',
   'url': 'https://www.benchleader.com/zh/benchmarks',
   'updated': '2027-01-01',
-  'refreshedAt': '2027-01-01 15:25',
+  'refreshedAt': '2027-01-02 00:51',
   'stats': {
     'boards': 25,
-    'models': 624
+    'models': 618
   },
   'boards': [
     {
@@ -28,7 +28,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 62.83,
           'extras': {
-            'Index': '60.7',
+            'Index': '60.6',
             'Cost per task': '$$0.241',
             'Tokens per task': '106k'
           },
@@ -41,7 +41,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 11.73,
           'extras': {
-            'Index': '63.2',
+            'Index': '63.1',
             'Cost per task': '$$2.14',
             'Tokens per task': '28k'
           },
@@ -128,7 +128,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'xhigh',
           'score': 65.4,
           'extras': {
-            'Index': '78.4',
+            'Index': '78.3',
             'Cost per task': '$$10.67',
             'Price /1M': '$$6.00'
           },
@@ -141,7 +141,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 61.5,
           'extras': {
-            'Index': '77.2',
+            'Index': '77.1',
             'Cost per task': '$$8.52',
             'Price /1M': '$$8.00'
           },
@@ -167,7 +167,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 56.5,
           'extras': {
-            'Index': '71.1',
+            'Index': '71.0',
             'Cost per task': '$$9.14',
             'Price /1M': '$$8.00'
           },
@@ -188,7 +188,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 1340,
           'extras': {
-            'Index': '57.5',
+            'Index': '57.4',
             'Cost per task': '$$0.096',
             'Time per task': '9 min'
           },
@@ -201,7 +201,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 1309,
           'extras': {
-            'Index': '54.9',
+            'Index': '55.0',
             'Cost per task': '$$0.058',
             'Time per task': '6 min'
           },
@@ -214,7 +214,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 1286,
           'extras': {
-            'Index': '61.1',
+            'Index': '61.0',
             'Cost per task': '–',
             'Time per task': '89 s'
           },
@@ -240,7 +240,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 1273,
           'extras': {
-            'Index': '61.6',
+            'Index': '61.5',
             'Cost per task': '$$0.143',
             'Time per task': '97 s'
           },
@@ -253,7 +253,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'thinking',
           'score': 1264,
           'extras': {
-            'Index': '58.8',
+            'Index': '58.7',
             'Cost per task': '$$0.078',
             'Time per task': '103 s'
           },
@@ -266,7 +266,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 1248,
           'extras': {
-            'Index': '55.3',
+            'Index': '55.2',
             'Cost per task': '–',
             'Time per task': '2 min'
           },
@@ -279,7 +279,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 1231,
           'extras': {
-            'Index': '51.8',
+            'Index': '51.9',
             'Cost per task': '$$0.012',
             'Time per task': '2 min'
           },
@@ -303,9 +303,9 @@ window.BENCHLEADER_SUPP = {
           'modelId': 'qwen3-5-plus',
           'developer': 'Alibaba',
           'effort': 'default',
-          'score': 1210,
+          'score': 1209,
           'extras': {
-            'Index': '57.7',
+            'Index': '57.6',
             'Cost per task': '–',
             'Time per task': '2 min'
           },
@@ -316,7 +316,7 @@ window.BENCHLEADER_SUPP = {
           'modelId': 'nemotron-3-5-super-vl-120b-a12b',
           'developer': 'NVIDIA',
           'effort': 'default',
-          'score': 1187,
+          'score': 1186,
           'extras': {
             'Index': '48.3',
             'Cost per task': '$$0.0064',
@@ -344,7 +344,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 1160,
           'extras': {
-            'Index': '45.5',
+            'Index': '45.4',
             'Cost per task': '–',
             'Time per task': '114 s'
           },
@@ -357,7 +357,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 1139,
           'extras': {
-            'Index': '48.4',
+            'Index': '48.3',
             'Cost per task': '–',
             'Time per task': '3 min'
           },
@@ -396,7 +396,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 1106,
           'extras': {
-            'Index': '34.1',
+            'Index': '34.0',
             'Cost per task': '–',
             'Time per task': '82 s'
           },
@@ -429,13 +429,26 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
+          'model': 'Codestral 25.08',
+          'modelId': 'codestral-2508',
+          'developer': 'Mistral AI',
+          'effort': 'default',
+          'score': 1048,
+          'extras': {
+            'Index': '–',
+            'Cost per task': '–',
+            'Time per task': '18 s'
+          },
+          'configs': 1
+        },
+        {
           'model': 'Magistral Small 1.2',
           'modelId': 'magistral-small-1-2',
           'developer': 'Mistral AI',
           'effort': 'default',
           'score': 1026,
           'extras': {
-            'Index': '35.0',
+            'Index': '34.9',
             'Cost per task': '–',
             'Time per task': '35 s'
           },
@@ -448,7 +461,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 970,
           'extras': {
-            'Index': '41.6',
+            'Index': '41.5',
             'Cost per task': '–',
             'Time per task': '32 s'
           },
@@ -461,7 +474,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 904,
           'extras': {
-            'Index': '35.6',
+            'Index': '35.5',
             'Cost per task': '–',
             'Time per task': '33 s'
           },
@@ -509,7 +522,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 26.2,
           'extras': {
-            'Index': '60.7',
+            'Index': '60.6',
             'Margin (±)': '7.9',
             'Cost per task': '$$1.07',
             'Time per task': '29 min'
@@ -523,7 +536,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 17.31,
           'extras': {
-            'Index': '63.2',
+            'Index': '63.1',
             'Margin (±)': '7.7',
             'Cost per task': '$$1.61',
             'Time per task': '12 min'
@@ -537,7 +550,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 14.47,
           'extras': {
-            'Index': '48.9',
+            'Index': '48.8',
             'Margin (±)': '7.9',
             'Cost per task': '$$0.416',
             'Time per task': '27 min'
@@ -551,7 +564,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 6.39,
           'extras': {
-            'Index': '58.2',
+            'Index': '58.1',
             'Margin (±)': '2.1',
             'Cost per task': '$$0.340',
             'Time per task': '5 min'
@@ -579,7 +592,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'thinking',
           'score': 0.31,
           'extras': {
-            'Index': '58.8',
+            'Index': '58.7',
             'Margin (±)': '0.2',
             'Cost per task': '$$0.289',
             'Time per task': '6 min'
@@ -601,7 +614,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 63.74,
           'extras': {
-            'Index': '53.0',
+            'Index': '53.1',
             'Margin (±)': '7.9',
             'Cost per task': '$$11.72',
             'Time per task': '50 min'
@@ -651,7 +664,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 54.58,
           'extras': {
-            'Index': '53.0',
+            'Index': '53.1',
             'Margin (±)': '2.5',
             'Cost per task': '$$3.71',
             'Time per task': '48 min'
@@ -687,7 +700,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 61.72,
           'extras': {
-            'Index': '53.0',
+            'Index': '53.1',
             'Margin (±)': '4.0',
             'Cost per task': '$$0.353',
             'Time per task': '6 min'
@@ -737,7 +750,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 56.98,
           'extras': {
-            'Index': '53.0',
+            'Index': '53.1',
             'Margin (±)': '2.8',
             'Cost per task': '$$0.563',
             'Time per task': '16 min'
@@ -801,7 +814,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 68.67,
           'extras': {
-            'Index': '53.0',
+            'Index': '53.1',
             'Margin (±)': '4.8',
             'Cost per task': '$$0.833',
             'Time per task': '23 min'
@@ -823,7 +836,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 30.67,
           'extras': {
-            'Index': '53.0',
+            'Index': '53.1',
             'Margin (±)': '6.5',
             'Cost per task': '$$0.503',
             'Time per task': '17 min'
@@ -865,7 +878,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 25.17,
           'extras': {
-            'Index': '60.7',
+            'Index': '60.6',
             'Margin (±)': '6.0',
             'Cost per task': '$$0.719',
             'Time per task': '21 min'
@@ -879,7 +892,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 11.84,
           'extras': {
-            'Index': '58.2',
+            'Index': '58.1',
             'Margin (±)': '4.6',
             'Cost per task': '$$0.101',
             'Time per task': '101 s'
@@ -893,7 +906,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 9.3,
           'extras': {
-            'Index': '63.2',
+            'Index': '63.1',
             'Margin (±)': '4.1',
             'Cost per task': '$$0.302',
             'Time per task': '101 s'
@@ -907,7 +920,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'thinking',
           'score': 6.95,
           'extras': {
-            'Index': '58.8',
+            'Index': '58.7',
             'Margin (±)': '3.4',
             'Cost per task': '$$0.119',
             'Time per task': '89 s'
@@ -921,7 +934,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 4.97,
           'extras': {
-            'Index': '48.9',
+            'Index': '48.8',
             'Margin (±)': '2.8',
             'Cost per task': '$$0.070',
             'Time per task': '4 min'
@@ -957,7 +970,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 2,
           'extras': {
-            'Index': '67.7',
+            'Index': '67.6',
             'Margin (±)': '1.9',
             'Cost per task': '$$75.68',
             'Time per task': '2.6 h'
@@ -971,7 +984,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 2,
           'extras': {
-            'Index': '67.6',
+            'Index': '67.5',
             'Margin (±)': '1.9',
             'Cost per task': '$$11.67',
             'Time per task': '46 min'
@@ -1027,7 +1040,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 0.5,
           'extras': {
-            'Index': '64.7',
+            'Index': '64.6',
             'Margin (±)': '1.0',
             'Cost per task': '$$5.38',
             'Time per task': '34 min'
@@ -1041,7 +1054,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'xhigh',
           'score': 0.5,
           'extras': {
-            'Index': '60.6',
+            'Index': '60.5',
             'Margin (±)': '1.0',
             'Cost per task': '$$46.49',
             'Time per task': '3.6 h'
@@ -1055,7 +1068,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0.5,
           'extras': {
-            'Index': '53.5',
+            'Index': '53.4',
             'Margin (±)': '1.0',
             'Cost per task': '$$0.479',
             'Time per task': '29 min'
@@ -1111,7 +1124,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 0,
           'extras': {
-            'Index': '60.7',
+            'Index': '60.6',
             'Margin (±)': '–',
             'Cost per task': '–',
             'Time per task': '63 min'
@@ -1181,7 +1194,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 0,
           'extras': {
-            'Index': '57.9',
+            'Index': '57.8',
             'Margin (±)': '–',
             'Cost per task': '$$0.356',
             'Time per task': '4 min'
@@ -1195,7 +1208,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '57.5',
+            'Index': '57.4',
             'Margin (±)': '–',
             'Cost per task': '–',
             'Time per task': '80 min'
@@ -1209,7 +1222,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '57.1',
+            'Index': '57.0',
             'Margin (±)': '–',
             'Cost per task': '–',
             'Time per task': '66 min'
@@ -1251,24 +1264,10 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '55.5',
+            'Index': '55.4',
             'Margin (±)': '–',
             'Cost per task': '–',
             'Time per task': '24 min'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Inkling',
-          'modelId': 'inkling',
-          'developer': 'Thinking Machines',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '52.1',
-            'Margin (±)': '–',
-            'Cost per task': '$$4.14',
-            'Time per task': '46 min'
           },
           'configs': 1
         },
@@ -1283,6 +1282,20 @@ window.BENCHLEADER_SUPP = {
             'Margin (±)': '–',
             'Cost per task': '$$0.337',
             'Time per task': '7 min'
+          },
+          'configs': 1
+        },
+        {
+          'model': 'Inkling',
+          'modelId': 'inkling',
+          'developer': 'Thinking Machines',
+          'effort': 'default',
+          'score': 0,
+          'extras': {
+            'Index': '52.0',
+            'Margin (±)': '–',
+            'Cost per task': '$$4.14',
+            'Time per task': '46 min'
           },
           'configs': 1
         },
@@ -1396,7 +1409,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 93.88,
           'extras': {
-            'Index': '77.0',
+            'Index': '76.9',
             'Margin (±)': '3.2',
             'Published': '–'
           },
@@ -1435,7 +1448,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'xhigh',
           'score': 92.74,
           'extras': {
-            'Index': '60.6',
+            'Index': '60.5',
             'Margin (±)': '3.0',
             'Published': '2026-09-22'
           },
@@ -1474,7 +1487,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 90.91,
           'extras': {
-            'Index': '61.5',
+            'Index': '61.4',
             'Margin (±)': '3.1',
             'Published': '2026-08-24'
           },
@@ -1500,7 +1513,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 90.59,
           'extras': {
-            'Index': '77.2',
+            'Index': '77.1',
             'Margin (±)': '3.8',
             'Published': '2026-09-22'
           },
@@ -1526,7 +1539,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 90.15,
           'extras': {
-            'Index': '53.0',
+            'Index': '53.1',
             'Margin (±)': '3.6',
             'Published': '2026-11-02'
           },
@@ -1565,7 +1578,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 89.39,
           'extras': {
-            'Index': '58.2',
+            'Index': '58.1',
             'Margin (±)': '4.3',
             'Published': '2026-08-06'
           },
@@ -1591,7 +1604,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 88.83,
           'extras': {
-            'Index': '57.9',
+            'Index': '57.8',
             'Margin (±)': '3.8',
             'Published': '2026-06-17'
           },
@@ -1669,7 +1682,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 84.85,
           'extras': {
-            'Index': '57.7',
+            'Index': '57.6',
             'Margin (±)': '5.0',
             'Published': '2026-08-07'
           },
@@ -1682,7 +1695,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 84.22,
           'extras': {
-            'Index': '54.5',
+            'Index': '54.4',
             'Margin (±)': '4.1',
             'Published': '2025-11-11'
           },
@@ -1695,7 +1708,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 83.84,
           'extras': {
-            'Index': '55.7',
+            'Index': '55.6',
             'Margin (±)': '5.1',
             'Published': '2025-03-31'
           },
@@ -1721,7 +1734,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 83.33,
           'extras': {
-            'Index': '42.9',
+            'Index': '42.8',
             'Margin (±)': '5.2',
             'Published': '2026-08-07'
           },
@@ -1747,7 +1760,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 82.32,
           'extras': {
-            'Index': '50.8',
+            'Index': '50.7',
             'Margin (±)': '5.3',
             'Published': '2026-08-07'
           },
@@ -1786,7 +1799,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'thinking',
           'score': 79.73,
           'extras': {
-            'Index': '47.7',
+            'Index': '47.6',
             'Margin (±)': '5.2',
             'Published': '2025-05-26'
           },
@@ -1838,7 +1851,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 76.77,
           'extras': {
-            'Index': '47.0',
+            'Index': '46.9',
             'Margin (±)': '5.9',
             'Published': '2025-02-13'
           },
@@ -1864,7 +1877,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 71.53,
           'extras': {
-            'Index': '44.6',
+            'Index': '44.5',
             'Margin (±)': '5.4',
             'Published': '2026-08-30'
           },
@@ -1916,7 +1929,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 65.66,
           'extras': {
-            'Index': '40.4',
+            'Index': '40.3',
             'Margin (±)': '6.6',
             'Published': '2025-02-07'
           },
@@ -1942,7 +1955,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 64.14,
           'extras': {
-            'Index': '39.3',
+            'Index': '39.2',
             'Margin (±)': '5.4',
             'Published': '2025-02-06'
           },
@@ -2033,7 +2046,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 56.12,
           'extras': {
-            'Index': '41.9',
+            'Index': '41.8',
             'Margin (±)': '5.5',
             'Published': '2025-04-01'
           },
@@ -2046,7 +2059,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 56.06,
           'extras': {
-            'Index': '33.3',
+            'Index': '33.2',
             'Margin (±)': '5.1',
             'Published': '2025-01-31'
           },
@@ -2059,7 +2072,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 56.06,
           'extras': {
-            'Index': '30.1',
+            'Index': '30.0',
             'Margin (±)': '6.9',
             'Published': '2026-08-06'
           },
@@ -2072,7 +2085,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 54.04,
           'extras': {
-            'Index': '43.4',
+            'Index': '43.3',
             'Margin (±)': '5.4',
             'Published': '2025-01-27'
           },
@@ -2111,7 +2124,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 51.33,
           'extras': {
-            'Index': '35.6',
+            'Index': '35.5',
             'Margin (±)': '5.3',
             'Published': '2025-02-25'
           },
@@ -2124,7 +2137,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 50.32,
           'extras': {
-            'Index': '43.5',
+            'Index': '43.4',
             'Margin (±)': '5.5',
             'Published': '2025-01-27'
           },
@@ -2150,7 +2163,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 49.02,
           'extras': {
-            'Index': '33.2',
+            'Index': '33.1',
             'Margin (±)': '5.1',
             'Published': '2025-01-27'
           },
@@ -2163,7 +2176,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 48.11,
           'extras': {
-            'Index': '42.3',
+            'Index': '42.2',
             'Margin (±)': '5.3',
             'Published': '2025-04-07'
           },
@@ -2176,7 +2189,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 47.89,
           'extras': {
-            'Index': '35.8',
+            'Index': '35.7',
             'Margin (±)': '5.2',
             'Published': '2025-02-05'
           },
@@ -2189,7 +2202,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 47.6,
           'extras': {
-            'Index': '35.0',
+            'Index': '34.9',
             'Margin (±)': '5.1',
             'Published': '2026-08-30'
           },
@@ -2215,7 +2228,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 47.44,
           'extras': {
-            'Index': '33.8',
+            'Index': '33.7',
             'Margin (±)': '5.6',
             'Published': '2025-01-27'
           },
@@ -2254,7 +2267,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 47.16,
           'extras': {
-            'Index': '34.2',
+            'Index': '34.1',
             'Margin (±)': '5.2',
             'Published': '2025-01-27'
           },
@@ -2267,7 +2280,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 46.59,
           'extras': {
-            'Index': '38.2',
+            'Index': '38.1',
             'Margin (±)': '5.2',
             'Published': '2025-02-27'
           },
@@ -2306,7 +2319,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 45.86,
           'extras': {
-            'Index': '38.7',
+            'Index': '38.6',
             'Margin (±)': '5.1',
             'Published': '2025-01-27'
           },
@@ -2371,7 +2384,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 42.27,
           'extras': {
-            'Index': '38.2',
+            'Index': '38.1',
             'Margin (±)': '5.3',
             'Published': '2025-01-27'
           },
@@ -2397,7 +2410,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 41.04,
           'extras': {
-            'Index': '24.4',
+            'Index': '24.3',
             'Margin (±)': '4.5',
             'Published': '2025-01-27'
           },
@@ -2410,7 +2423,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 40.78,
           'extras': {
-            'Index': '33.1',
+            'Index': '33.0',
             'Margin (±)': '5.0',
             'Published': '2025-01-27'
           },
@@ -2423,7 +2436,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 40.59,
           'extras': {
-            'Index': '30.6',
+            'Index': '30.5',
             'Margin (±)': '4.7',
             'Published': '2025-01-27'
           },
@@ -2436,7 +2449,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 40.56,
           'extras': {
-            'Index': '32.2',
+            'Index': '32.1',
             'Margin (±)': '5.1',
             'Published': '2025-01-27'
           },
@@ -2449,7 +2462,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 40.37,
           'extras': {
-            'Index': '28.0',
+            'Index': '27.9',
             'Margin (±)': '4.7',
             'Published': '2025-01-27'
           },
@@ -2501,7 +2514,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 36.49,
           'extras': {
-            'Index': '33.2',
+            'Index': '33.1',
             'Margin (±)': '4.7',
             'Published': '2025-01-27'
           },
@@ -2527,22 +2540,9 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 35.73,
           'extras': {
-            'Index': '34.9',
+            'Index': '34.8',
             'Margin (±)': '4.6',
             'Published': '2025-10-23'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Qwen2.5 7B Instruct',
-          'modelId': 'qwen2-5-7b',
-          'developer': 'Alibaba',
-          'effort': 'default',
-          'score': 35.48,
-          'extras': {
-            'Index': '27.5',
-            'Margin (±)': '4.5',
-            'Published': '2026-08-30'
           },
           'configs': 1
         },
@@ -2644,7 +2644,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 32.89,
           'extras': {
-            'Index': '27.5',
+            'Index': '27.4',
             'Margin (±)': '6.4',
             'Published': '2025-01-27'
           },
@@ -2657,7 +2657,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 31.98,
           'extras': {
-            'Index': '28.8',
+            'Index': '28.7',
             'Margin (±)': '3.9',
             'Published': '2025-01-27'
           },
@@ -2670,7 +2670,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 30.74,
           'extras': {
-            'Index': '29.5',
+            'Index': '29.4',
             'Margin (±)': '4.0',
             'Published': '2025-01-27'
           },
@@ -2696,7 +2696,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 30.59,
           'extras': {
-            'Index': '19.4',
+            'Index': '19.3',
             'Margin (±)': '3.8',
             'Published': '2025-01-27'
           },
@@ -2722,7 +2722,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 28.82,
           'extras': {
-            'Index': '30.9',
+            'Index': '30.8',
             'Margin (±)': '3.9',
             'Published': '2025-01-27'
           },
@@ -2735,7 +2735,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 28.28,
           'extras': {
-            'Index': '24.1',
+            'Index': '24.0',
             'Margin (±)': '3.6',
             'Published': '2026-08-30'
           },
@@ -2787,7 +2787,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 27.15,
           'extras': {
-            'Index': '26.4',
+            'Index': '26.3',
             'Margin (±)': '4.1',
             'Published': '2025-01-27'
           },
@@ -2813,7 +2813,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 26.33,
           'extras': {
-            'Index': '22.0',
+            'Index': '21.9',
             'Margin (±)': '3.9',
             'Published': '2025-01-27'
           },
@@ -2826,7 +2826,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 26.07,
           'extras': {
-            'Index': '26.7',
+            'Index': '26.6',
             'Margin (±)': '3.3',
             'Published': '2025-01-27'
           },
@@ -2904,7 +2904,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 19.95,
           'extras': {
-            'Index': '17.1',
+            'Index': '17.0',
             'Margin (±)': '3.0',
             'Published': '2026-08-28'
           },
@@ -2917,7 +2917,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 15.18,
           'extras': {
-            'Index': '7.7',
+            'Index': '7.6',
             'Margin (±)': '2.0',
             'Published': '2025-01-27'
           },
@@ -2956,7 +2956,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 9.28,
           'extras': {
-            'Index': '23.6',
+            'Index': '23.5',
             'Margin (±)': '2.1',
             'Published': '2026-08-28'
           },
@@ -2977,7 +2977,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 77.1,
           'extras': {
-            'Index': '61.6',
+            'Index': '61.5',
             'Cost per task': '$$0.938',
             'Model released': '2026-02-19'
           },
@@ -3016,7 +3016,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 1.3,
           'extras': {
-            'Index': '46.5',
+            'Index': '46.4',
             'Cost per task': '$$0.0044',
             'Model released': '2025-07-25'
           },
@@ -3029,7 +3029,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 1.1,
           'extras': {
-            'Index': '45.9',
+            'Index': '45.8',
             'Cost per task': '$$0.052',
             'Model released': '2025-05-28'
           },
@@ -3042,7 +3042,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'thinking',
           'score': 0.9,
           'extras': {
-            'Index': '47.7',
+            'Index': '47.6',
             'Cost per task': '$$0.360',
             'Model released': '2025-02-24'
           },
@@ -3055,7 +3055,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '35.8',
+            'Index': '35.7',
             'Cost per task': '$$0.080',
             'Model released': '2024-11-20'
           },
@@ -3245,7 +3245,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 55.79,
           'extras': {
-            'Index': '58.2',
+            'Index': '58.1',
             'Margin (±)': '5.8',
             'Published': '2026-06-12'
           },
@@ -3258,7 +3258,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 55.44,
           'extras': {
-            'Index': '58.0',
+            'Index': '57.9',
             'Margin (±)': '5.8',
             'Published': '2026-06-10'
           },
@@ -3271,7 +3271,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 45.26,
           'extras': {
-            'Index': '60.7',
+            'Index': '60.6',
             'Margin (±)': '5.8',
             'Published': '2026-06-17'
           },
@@ -3284,7 +3284,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'thinking',
           'score': 44.91,
           'extras': {
-            'Index': '58.8',
+            'Index': '58.7',
             'Margin (±)': '5.8',
             'Published': '2026-07-13'
           },
@@ -3336,7 +3336,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 18.95,
           'extras': {
-            'Index': '50.3',
+            'Index': '50.2',
             'Margin (±)': '4.6',
             'Published': '2026-08-30'
           },
@@ -3375,7 +3375,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0.7,
           'extras': {
-            'Index': '38.2',
+            'Index': '38.1',
             'Margin (±)': '1.0',
             'Published': '2026-08-27'
           },
@@ -3435,7 +3435,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 26,
           'extras': {
-            'Index': '56.9',
+            'Index': '57.0',
             'Model released': '2026-10-22',
             'Price /1M': '$$0.450'
           },
@@ -3500,7 +3500,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 15.43,
           'extras': {
-            'Index': '57.3',
+            'Index': '57.2',
             'Model released': '2026-08-26',
             'Price /1M': '$$0.238'
           },
@@ -3552,7 +3552,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 12.86,
           'extras': {
-            'Index': '60.7',
+            'Index': '60.6',
             'Model released': '2026-04-24',
             'Price /1M': '$$1.93'
           },
@@ -3565,7 +3565,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'medium',
           'score': 11.14,
           'extras': {
-            'Index': '49.7',
+            'Index': '49.8',
             'Model released': '2026-10-29',
             'Price /1M': '$$1.05'
           },
@@ -3578,7 +3578,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 10.57,
           'extras': {
-            'Index': '54.9',
+            'Index': '55.0',
             'Model released': '2026-10-06',
             'Price /1M': '$$1.05'
           },
@@ -3630,7 +3630,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 7.14,
           'extras': {
-            'Index': '60.7',
+            'Index': '60.6',
             'Model released': '2026-04-24',
             'Price /1M': '$$0.142'
           },
@@ -3643,7 +3643,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'thinking',
           'score': 6.57,
           'extras': {
-            'Index': '58.8',
+            'Index': '58.7',
             'Model released': '2026-04-07',
             'Price /1M': '$$1.56'
           },
@@ -3695,7 +3695,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 5.14,
           'extras': {
-            'Index': '60.6',
+            'Index': '60.5',
             'Model released': '2025-09-23',
             'Price /1M': '$$3.44'
           },
@@ -3721,7 +3721,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 3.71,
           'extras': {
-            'Index': '56.1',
+            'Index': '56.0',
             'Model released': '2026-04-22',
             'Price /1M': '$$0.140'
           },
@@ -3734,7 +3734,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'xhigh',
           'score': 3.71,
           'extras': {
-            'Index': '45.9',
+            'Index': '45.8',
             'Model released': '2026-05-08',
             'Price /1M': '–'
           },
@@ -3747,7 +3747,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'thinking',
           'score': 3.14,
           'extras': {
-            'Index': '49.0',
+            'Index': '49.1',
             'Model released': '2026-03-11',
             'Price /1M': '$$0.491'
           },
@@ -3812,7 +3812,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 2.47,
           'extras': {
-            'Index': '53.2',
+            'Index': '53.1',
             'Model released': '2026-02-02',
             'Price /1M': '$$0.150'
           },
@@ -3877,7 +3877,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'thinking',
           'score': 1.43,
           'extras': {
-            'Index': '54.9',
+            'Index': '54.8',
             'Model released': '2025-09-29',
             'Price /1M': '$$0.315'
           },
@@ -3890,7 +3890,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 1.43,
           'extras': {
-            'Index': '45.9',
+            'Index': '45.8',
             'Model released': '2025-05-28',
             'Price /1M': '$$0.913'
           },
@@ -3968,7 +3968,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0.86,
           'extras': {
-            'Index': '50.2',
+            'Index': '50.1',
             'Model released': '2025-10-26',
             'Price /1M': '$$0.525'
           },
@@ -3994,7 +3994,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'thinking',
           'score': 0.86,
           'extras': {
-            'Index': '45.1',
+            'Index': '45.0',
             'Model released': '2025-12-15',
             'Price /1M': '$$0.088'
           },
@@ -4014,30 +4014,30 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
-          'model': 'Grok 3 mini',
-          'modelId': 'grok-3-mini',
-          'developer': 'SpaceXSI',
-          'effort': 'high',
-          'score': 0.57,
-          'extras': {
-            'Index': '47.4',
-            'Model released': '2025-02-19',
-            'Price /1M': '–'
-          },
-          'configs': 1
-        },
-        {
           'model': 'Qwen3.5-9B',
           'modelId': 'qwen3-5-9b',
           'developer': 'Alibaba',
           'effort': 'none',
           'score': 0.57,
           'extras': {
-            'Index': '45.5',
+            'Index': '45.4',
             'Model released': '2026-03-02',
             'Price /1M': '$$0.151'
           },
           'configs': 2
+        },
+        {
+          'model': 'Grok 3 mini',
+          'modelId': 'grok-3-mini',
+          'developer': 'SpaceXSI',
+          'effort': 'high',
+          'score': 0.57,
+          'extras': {
+            'Index': '47.3',
+            'Model released': '2025-02-19',
+            'Price /1M': '–'
+          },
+          'configs': 1
         },
         {
           'model': 'Ling-1T',
@@ -4098,7 +4098,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0.29,
           'extras': {
-            'Index': '52.4',
+            'Index': '52.3',
             'Model released': '2025-12-23',
             'Price /1M': '$$0.525'
           },
@@ -4150,7 +4150,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0.29,
           'extras': {
-            'Index': '43.7',
+            'Index': '43.6',
             'Model released': '2025-11-27',
             'Price /1M': '–'
           },
@@ -4176,7 +4176,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0.29,
           'extras': {
-            'Index': '39.9',
+            'Index': '39.8',
             'Model released': '2025-09-18',
             'Price /1M': '–'
           },
@@ -4202,7 +4202,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0.29,
           'extras': {
-            'Index': '35.0',
+            'Index': '34.9',
             'Model released': '2025-09-17',
             'Price /1M': '$$0.750'
           },
@@ -4423,7 +4423,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '50.0',
+            'Index': '49.9',
             'Model released': '2025-07-25',
             'Price /1M': '–'
           },
@@ -4436,22 +4436,9 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '48.4',
+            'Index': '48.3',
             'Model released': '2025-09-05',
             'Price /1M': '$$1.07'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Qwen3 VL 235B A22B Instruct',
-          'modelId': 'qwen3-vl-235b-a22b',
-          'developer': 'Alibaba',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '48.3',
-            'Model released': '2025-09-23',
-            'Price /1M': '$$0.509'
           },
           'configs': 1
         },
@@ -4462,7 +4449,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '48.1',
+            'Index': '48.0',
             'Model released': '2025-09-11',
             'Price /1M': '$$0.413'
           },
@@ -4478,19 +4465,6 @@ window.BENCHLEADER_SUPP = {
             'Index': '46.7',
             'Model released': '2026-04-29',
             'Price /1M': '$$3.00'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Qwen3-Next 80B A3B Instruct',
-          'modelId': 'qwen3-next-80b-a3b',
-          'developer': 'Alibaba',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '46.7',
-            'Model released': '2025-09-11',
-            'Price /1M': '$$0.350'
           },
           'configs': 1
         },
@@ -4527,7 +4501,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '46.5',
+            'Index': '46.4',
             'Model released': '2025-07-21',
             'Price /1M': '$$0.385'
           },
@@ -4540,7 +4514,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'thinking',
           'score': 0,
           'extras': {
-            'Index': '46.4',
+            'Index': '46.3',
             'Model released': '2025-09-25',
             'Price /1M': '$$0.175'
           },
@@ -4553,7 +4527,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '46.2',
+            'Index': '46.1',
             'Model released': '2025-07-22',
             'Price /1M': '$$0.631'
           },
@@ -4579,7 +4553,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '45.5',
+            'Index': '45.4',
             'Model released': '2025-08-12',
             'Price /1M': '–'
           },
@@ -4605,7 +4579,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '44.6',
+            'Index': '44.5',
             'Model released': '2025-08-20',
             'Price /1M': '$$0.300'
           },
@@ -4618,7 +4592,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '44.0',
+            'Index': '44.1',
             'Model released': '2026-09-03',
             'Price /1M': '–'
           },
@@ -4644,7 +4618,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '42.2',
+            'Index': '42.1',
             'Model released': '2025-12-12',
             'Price /1M': '–'
           },
@@ -4657,7 +4631,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '41.3',
+            'Index': '41.2',
             'Model released': '2025-11-20',
             'Price /1M': '–'
           },
@@ -4670,7 +4644,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '41.0',
+            'Index': '40.9',
             'Model released': '2025-09-17',
             'Price /1M': '$$0.248'
           },
@@ -4683,22 +4657,9 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '40.8',
+            'Index': '40.7',
             'Model released': '2026-02-03',
             'Price /1M': '$$0.483'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Olmo 3.1 32B Instruct',
-          'modelId': 'olmo-3-1-32b',
-          'developer': 'Ai2',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '40.8',
-            'Model released': '2026-01-13',
-            'Price /1M': '–'
           },
           'configs': 1
         },
@@ -4735,22 +4696,9 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '37.1',
+            'Index': '37.0',
             'Model released': '2024-09-19',
             'Price /1M': '$$0.480'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Devstral 2',
-          'modelId': 'devstral-2',
-          'developer': 'Mistral AI',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '36.9',
-            'Model released': '2025-12-09',
-            'Price /1M': '$$0.800'
           },
           'configs': 1
         },
@@ -4768,13 +4716,26 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
+          'model': 'Devstral 2',
+          'modelId': 'devstral-2',
+          'developer': 'Mistral AI',
+          'effort': 'default',
+          'score': 0,
+          'extras': {
+            'Index': '36.8',
+            'Model released': '2025-12-09',
+            'Price /1M': '$$0.800'
+          },
+          'configs': 1
+        },
+        {
           'model': 'Nova Premier',
           'modelId': 'nova-premier',
           'developer': 'Amazon',
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '36.4',
+            'Index': '36.3',
             'Model released': '2025-04-30',
             'Price /1M': '$$5.00'
           },
@@ -4787,7 +4748,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '35.8',
+            'Index': '35.7',
             'Model released': '2024-11-20',
             'Price /1M': '$$4.38'
           },
@@ -4800,7 +4761,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '35.8',
+            'Index': '35.7',
             'Model released': '2026-04-29',
             'Price /1M': '–'
           },
@@ -4813,7 +4774,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '35.6',
+            'Index': '35.5',
             'Model released': '2024-11-18',
             'Price /1M': '–'
           },
@@ -4826,7 +4787,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '35.5',
+            'Index': '35.4',
             'Model released': '2025-09-22',
             'Price /1M': '$$0.114'
           },
@@ -4865,7 +4826,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '34.2',
+            'Index': '34.1',
             'Model released': '2025-12-11',
             'Price /1M': '–'
           },
@@ -4878,7 +4839,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'thinking',
           'score': 0,
           'extras': {
-            'Index': '33.6',
+            'Index': '33.5',
             'Model released': '2025-03-18',
             'Price /1M': '–'
           },
@@ -4904,7 +4865,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '32.7',
+            'Index': '32.6',
             'Model released': '2025-01-20',
             'Price /1M': '$$0.875'
           },
@@ -4917,7 +4878,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '32.5',
+            'Index': '32.4',
             'Model released': '2025-08-06',
             'Price /1M': '–'
           },
@@ -4930,7 +4891,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '32.2',
+            'Index': '32.1',
             'Model released': '2024-04-18',
             'Price /1M': '$$1.18'
           },
@@ -4943,22 +4904,9 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '32.2',
+            'Index': '32.1',
             'Model released': '2025-08-06',
             'Price /1M': '–'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Nova Lite',
-          'modelId': 'nova-lite',
-          'developer': 'Amazon',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '31.3',
-            'Model released': '2024-12-03',
-            'Price /1M': '$$0.105'
           },
           'configs': 1
         },
@@ -4972,6 +4920,19 @@ window.BENCHLEADER_SUPP = {
             'Index': '31.3',
             'Model released': '2025-06-26',
             'Price /1M': '–'
+          },
+          'configs': 1
+        },
+        {
+          'model': 'Nova Lite',
+          'modelId': 'nova-lite',
+          'developer': 'Amazon',
+          'effort': 'default',
+          'score': 0,
+          'extras': {
+            'Index': '31.2',
+            'Model released': '2024-12-03',
+            'Price /1M': '$$0.105'
           },
           'configs': 1
         },
@@ -5047,7 +5008,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '26.7',
+            'Index': '26.6',
             'Model released': '2024-04-18',
             'Price /1M': '$$0.100'
           },
@@ -5060,7 +5021,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '24.1',
+            'Index': '24.0',
             'Model released': '2025-09-22',
             'Price /1M': '–'
           },
@@ -5086,7 +5047,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '23.6',
+            'Index': '23.5',
             'Model released': '2025-05-29',
             'Price /1M': '$$0.068'
           },
@@ -5138,7 +5099,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '17.2',
+            'Index': '17.1',
             'Model released': '2023-09-27',
             'Price /1M': '$$0.162'
           },
@@ -5151,7 +5112,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '17.1',
+            'Index': '17.0',
             'Model released': '2025-03-13',
             'Price /1M': '–'
           },
@@ -5166,19 +5127,6 @@ window.BENCHLEADER_SUPP = {
           'extras': {
             'Index': '–',
             'Model released': '2025-11-18',
-            'Price /1M': '–'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Devstral Small 2505',
-          'modelId': 'devstral-small',
-          'developer': 'Mistral AI',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '–',
-            'Model released': '2025-05-21',
             'Price /1M': '–'
           },
           'configs': 1
@@ -5401,19 +5349,6 @@ window.BENCHLEADER_SUPP = {
             'Index': '–',
             'Model released': '2025-10-21',
             'Price /1M': '$$0.838'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'Qwen3 VL 8B Instruct',
-          'modelId': 'qwen3-vl-8b',
-          'developer': 'Alibaba',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '–',
-            'Model released': '2025-10-14',
-            'Price /1M': '$$0.375'
           },
           'configs': 1
         },
@@ -5717,19 +5652,6 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
-          'model': 'Qwen3 VL 32B Instruct',
-          'modelId': 'qwen3-vl-32b',
-          'developer': 'Alibaba',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '–',
-            'Model released': '2025-10-21',
-            'Price /1M': '$$0.280'
-          },
-          'configs': 1
-        },
-        {
           'model': 'Solar Open 100B',
           'modelId': 'solar-open-100b',
           'developer': 'Upstage',
@@ -5952,7 +5874,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0.4,
           'extras': {
-            'Index': '61.6',
+            'Index': '61.5',
             'Run cost': '$$2213.53',
             'Model released': '2026-03-05'
           },
@@ -5999,7 +5921,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'xhigh',
           'score': 55.66,
           'extras': {
-            'Index': '67.6',
+            'Index': '67.5',
             'Published': '2026-11-22',
             'Price /1M': '$$11.25'
           },
@@ -6025,7 +5947,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 52.68,
           'extras': {
-            'Index': '64.2',
+            'Index': '64.1',
             'Published': '2026-11-22',
             'Price /1M': '$$10.00'
           },
@@ -6038,7 +5960,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 51.4,
           'extras': {
-            'Index': '68.6',
+            'Index': '68.5',
             'Published': '2026-11-22',
             'Price /1M': '$$10.00'
           },
@@ -6051,7 +5973,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 44.56,
           'extras': {
-            'Index': '63.2',
+            'Index': '63.1',
             'Published': '2026-11-22',
             'Price /1M': '$$4.50'
           },
@@ -6072,7 +5994,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 88.05,
           'extras': {
-            'Index': '–',
+            'Index': '78.8',
             'Cost per task': '$$0.649',
             'Tokens per task': '17k',
             'Time per task': '2 min',
@@ -6165,7 +6087,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '–',
             'Cost per task': '$$0.087',
             'Tokens per task': '55k',
-            'Time per task': '6 min',
+            'Time per task': '7 min',
             'Model released': '2026-12-21'
           },
           'configs': 1
@@ -6282,10 +6204,10 @@ window.BENCHLEADER_SUPP = {
           'effort': 'xhigh',
           'score': 68.67,
           'extras': {
-            'Index': '60.6',
+            'Index': '60.5',
             'Cost per task': '$$0.900',
             'Tokens per task': '26k',
-            'Time per task': '6 min',
+            'Time per task': '7 min',
             'Model released': '2026-09-21'
           },
           'configs': 3
@@ -6297,10 +6219,10 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 68.33,
           'extras': {
-            'Index': '51.8',
+            'Index': '51.9',
             'Cost per task': '$$0.152',
             'Tokens per task': '80k',
-            'Time per task': '6 min',
+            'Time per task': '8 min',
             'Model released': '2026-12-08'
           },
           'configs': 1
@@ -6327,7 +6249,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 66.05,
           'extras': {
-            'Index': '56.9',
+            'Index': '57.0',
             'Cost per task': '–',
             'Tokens per task': '40k',
             'Time per task': '–',
@@ -6342,7 +6264,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 63.96,
           'extras': {
-            'Index': '69.3',
+            'Index': '69.4',
             'Cost per task': '$$0.205',
             'Tokens per task': '16k',
             'Time per task': '4 min',
@@ -6357,7 +6279,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 63.26,
           'extras': {
-            'Index': '62.8',
+            'Index': '62.9',
             'Cost per task': '$$0.234',
             'Tokens per task': '18k',
             'Time per task': '111 s',
@@ -6372,10 +6294,10 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 61.44,
           'extras': {
-            'Index': '61.7',
+            'Index': '61.8',
             'Cost per task': '$$0.014',
             'Tokens per task': '21k',
-            'Time per task': '72 s',
+            'Time per task': '73 s',
             'Model released': '2026-12-08'
           },
           'configs': 3
@@ -6390,7 +6312,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '60.9',
             'Cost per task': '$$0.021',
             'Tokens per task': '20k',
-            'Time per task': '46 s',
+            'Time per task': '49 s',
             'Model released': '2026-11-09'
           },
           'configs': 2
@@ -6402,7 +6324,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 58.8,
           'extras': {
-            'Index': '53.0',
+            'Index': '53.1',
             'Cost per task': '$$0.169',
             'Tokens per task': '25k',
             'Time per task': '4 min',
@@ -6435,7 +6357,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '66.6',
             'Cost per task': '$$0.866',
             'Tokens per task': '19k',
-            'Time per task': '77 s',
+            'Time per task': '79 s',
             'Model released': '2026-10-12'
           },
           'configs': 2
@@ -6450,7 +6372,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '57.9',
             'Cost per task': '$$0.183',
             'Tokens per task': '18k',
-            'Time per task': '85 s',
+            'Time per task': '94 s',
             'Model released': '2026-12-18'
           },
           'configs': 1
@@ -6462,10 +6384,10 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 54.49,
           'extras': {
-            'Index': '53.7',
+            'Index': '53.8',
             'Cost per task': '$$0.123',
             'Tokens per task': '29k',
-            'Time per task': '4 min',
+            'Time per task': '5 min',
             'Model released': '2026-12-05'
           },
           'configs': 1
@@ -6477,7 +6399,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'xhigh',
           'score': 49.11,
           'extras': {
-            'Index': '52.1',
+            'Index': '52.2',
             'Cost per task': '$$0.014',
             'Tokens per task': '24k',
             'Time per task': '4 min',
@@ -6495,7 +6417,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '–',
             'Cost per task': '$$0.023',
             'Tokens per task': '32k',
-            'Time per task': '3 min',
+            'Time per task': '4 min',
             'Model released': '2026-10-07'
           },
           'configs': 1
@@ -6570,7 +6492,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '56.3',
             'Cost per task': '$$0.016',
             'Tokens per task': '19k',
-            'Time per task': '2 min',
+            'Time per task': '117 s',
             'Model released': '2026-11-07'
           },
           'configs': 1
@@ -6615,7 +6537,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '48.3',
             'Cost per task': '$$0.079',
             'Tokens per task': '21k',
-            'Time per task': '57 s',
+            'Time per task': '59 s',
             'Model released': '2026-10-15'
           },
           'configs': 1
@@ -6630,7 +6552,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '46.7',
             'Cost per task': '$$0.436',
             'Tokens per task': '16k',
-            'Time per task': '108 s',
+            'Time per task': '109 s',
             'Model released': '2026-04-29'
           },
           'configs': 1
@@ -6660,7 +6582,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '52.8',
             'Cost per task': '$$0.185',
             'Tokens per task': '10k',
-            'Time per task': '61 s',
+            'Time per task': '63 s',
             'Model released': '2026-06-04'
           },
           'configs': 1
@@ -6687,7 +6609,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'thinking',
           'score': 3.87,
           'extras': {
-            'Index': '45.9',
+            'Index': '46.0',
             'Cost per task': '$$0.080',
             'Tokens per task': '33k',
             'Time per task': '3 min',
@@ -6705,7 +6627,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '39.6',
             'Cost per task': '–',
             'Tokens per task': '4k',
-            'Time per task': '17 s',
+            'Time per task': '16 s',
             'Model released': '2026-06-09'
           },
           'configs': 1
@@ -6732,10 +6654,10 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0.55,
           'extras': {
-            'Index': '45.6',
+            'Index': '45.7',
             'Cost per task': '–',
             'Tokens per task': '9k',
-            'Time per task': '54 s',
+            'Time per task': '52 s',
             'Model released': '2026-05-20'
           },
           'configs': 1
@@ -6777,10 +6699,10 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0.05,
           'extras': {
-            'Index': '30.0',
+            'Index': '30.1',
             'Cost per task': '$$0.030',
             'Tokens per task': '14k',
-            'Time per task': '45 s',
+            'Time per task': '46 s',
             'Model released': '2026-10-27'
           },
           'configs': 1
@@ -6868,7 +6790,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'xhigh',
           'score': 68.57,
           'extras': {
-            'Index': '78.4',
+            'Index': '78.3',
             'Margin (±)': '11.0',
             'Cost per task': '$$13.74',
             'Time per task': '73 min'
@@ -6924,7 +6846,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 50,
           'extras': {
-            'Index': '77.2',
+            'Index': '77.1',
             'Margin (±)': '11.8',
             'Cost per task': '$$19.12',
             'Time per task': '2.5 h'
@@ -6952,7 +6874,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 48.57,
           'extras': {
-            'Index': '71.1',
+            'Index': '71.0',
             'Margin (±)': '11.8',
             'Cost per task': '$$44.90',
             'Time per task': '106 min'
@@ -6994,7 +6916,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 31.43,
           'extras': {
-            'Index': '67.6',
+            'Index': '67.5',
             'Margin (±)': '11.0',
             'Cost per task': '$$5.82',
             'Time per task': '82 min'
@@ -7064,7 +6986,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'xhigh',
           'score': 11.43,
           'extras': {
-            'Index': '60.6',
+            'Index': '60.5',
             'Margin (±)': '7.5',
             'Cost per task': '$$17.04',
             'Time per task': '93 min'
@@ -7106,7 +7028,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 7.14,
           'extras': {
-            'Index': '65.0',
+            'Index': '64.9',
             'Margin (±)': '6.1',
             'Cost per task': '$$7.19',
             'Time per task': '80 min'
@@ -7120,7 +7042,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 5.71,
           'extras': {
-            'Index': '63.7',
+            'Index': '63.6',
             'Margin (±)': '5.5',
             'Cost per task': '$$3.80',
             'Time per task': '61 min'
@@ -7134,7 +7056,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 5.71,
           'extras': {
-            'Index': '63.0',
+            'Index': '62.9',
             'Margin (±)': '5.5',
             'Cost per task': '$$4.39',
             'Time per task': '112 min'
@@ -7148,7 +7070,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 5.71,
           'extras': {
-            'Index': '59.6',
+            'Index': '59.5',
             'Margin (±)': '5.5',
             'Cost per task': '$$4.25',
             'Time per task': '2.5 h'
@@ -7246,7 +7168,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 2.86,
           'extras': {
-            'Index': '63.2',
+            'Index': '63.1',
             'Margin (±)': '3.9',
             'Cost per task': '$$5.91',
             'Time per task': '44 min'
@@ -7274,7 +7196,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 2.86,
           'extras': {
-            'Index': '58.1',
+            'Index': '58.0',
             'Margin (±)': '3.9',
             'Cost per task': '$$5.55',
             'Time per task': '2.5 h'
@@ -7288,7 +7210,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 2.86,
           'extras': {
-            'Index': '57.3',
+            'Index': '57.2',
             'Margin (±)': '3.9',
             'Cost per task': '$$0.524',
             'Time per task': '3.5 h'
@@ -7316,7 +7238,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 1.43,
           'extras': {
-            'Index': '53.5',
+            'Index': '53.4',
             'Margin (±)': '2.8',
             'Cost per task': '–',
             'Time per task': '78 min'
@@ -7380,7 +7302,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 78.57,
           'extras': {
-            'Index': '–',
+            'Index': '78.8',
             'Cost per task': '$$16.72',
             'Tokens per task': '128k',
             'Time per task': '18 min',
@@ -7395,10 +7317,10 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 65.71,
           'extras': {
-            'Index': '77.2',
+            'Index': '77.1',
             'Cost per task': '$$19.63',
             'Tokens per task': '275k',
-            'Time per task': '62 min',
+            'Time per task': '60 min',
             'Model released': '2026-10-28'
           },
           'configs': 3
@@ -7410,7 +7332,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 58.1,
           'extras': {
-            'Index': '69.3',
+            'Index': '69.4',
             'Cost per task': '$$2.83',
             'Tokens per task': '138k',
             'Time per task': '32 min',
@@ -7473,7 +7395,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '–',
             'Cost per task': '$$2.63',
             'Tokens per task': '641k',
-            'Time per task': '75 min',
+            'Time per task': '76 min',
             'Model released': '2026-12-21'
           },
           'configs': 1
@@ -7500,7 +7422,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'xhigh',
           'score': 30,
           'extras': {
-            'Index': '61.4',
+            'Index': '61.5',
             'Cost per task': '$$0.223',
             'Tokens per task': '290k',
             'Time per task': '17 min',
@@ -7518,7 +7440,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '62.7',
             'Cost per task': '$$18.31',
             'Tokens per task': '120k',
-            'Time per task': '18 min',
+            'Time per task': '19 min',
             'Model released': '2026-12-02'
           },
           'configs': 3
@@ -7548,7 +7470,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '62.3',
             'Cost per task': '$$1.76',
             'Tokens per task': '183k',
-            'Time per task': '15 min',
+            'Time per task': '14 min',
             'Model released': '2026-12-17'
           },
           'configs': 1
@@ -7560,7 +7482,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 23.33,
           'extras': {
-            'Index': '52.5',
+            'Index': '52.6',
             'Cost per task': '–',
             'Tokens per task': '117k',
             'Time per task': '–',
@@ -7575,7 +7497,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 22.86,
           'extras': {
-            'Index': '62.8',
+            'Index': '62.9',
             'Cost per task': '$$4.64',
             'Tokens per task': '124k',
             'Time per task': '13 min',
@@ -7605,10 +7527,10 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 19.52,
           'extras': {
-            'Index': '53.7',
+            'Index': '53.8',
             'Cost per task': '$$11.71',
             'Tokens per task': '333k',
-            'Time per task': '49 min',
+            'Time per task': '51 min',
             'Model released': '2026-12-05'
           },
           'configs': 1
@@ -7623,7 +7545,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '58.4',
             'Cost per task': '$$1.45',
             'Tokens per task': '232k',
-            'Time per task': '13 min',
+            'Time per task': '12 min',
             'Model released': '2026-12-17'
           },
           'configs': 1
@@ -7638,7 +7560,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '57.9',
             'Cost per task': '$$8.61',
             'Tokens per task': '161k',
-            'Time per task': '13 min',
+            'Time per task': '14 min',
             'Model released': '2026-12-18'
           },
           'configs': 1
@@ -7665,7 +7587,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 13.33,
           'extras': {
-            'Index': '54.5',
+            'Index': '54.6',
             'Cost per task': '$$1.84',
             'Tokens per task': '195k',
             'Time per task': '15 min',
@@ -7713,7 +7635,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '–',
             'Cost per task': '$$0.284',
             'Tokens per task': '276k',
-            'Time per task': '30 min',
+            'Time per task': '31 min',
             'Model released': '2026-10-07'
           },
           'configs': 1
@@ -7725,10 +7647,10 @@ window.BENCHLEADER_SUPP = {
           'effort': 'xhigh',
           'score': 5.24,
           'extras': {
-            'Index': '52.1',
+            'Index': '52.2',
             'Cost per task': '$$0.428',
             'Tokens per task': '393k',
-            'Time per task': '68 min',
+            'Time per task': '67 min',
             'Model released': '2026-12-04'
           },
           'configs': 4
@@ -7740,10 +7662,10 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 4.76,
           'extras': {
-            'Index': '54.9',
+            'Index': '55.0',
             'Cost per task': '$$6.83',
             'Tokens per task': '368k',
-            'Time per task': '55 min',
+            'Time per task': '56 min',
             'Model released': '2026-10-06'
           },
           'configs': 1
@@ -7755,7 +7677,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 4.29,
           'extras': {
-            'Index': '56.9',
+            'Index': '57.0',
             'Cost per task': '–',
             'Tokens per task': '539k',
             'Time per task': '–',
@@ -7770,7 +7692,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 4.29,
           'extras': {
-            'Index': '53.0',
+            'Index': '53.1',
             'Cost per task': '$$5.11',
             'Tokens per task': '209k',
             'Time per task': '33 min',
@@ -7785,7 +7707,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'high',
           'score': 4.29,
           'extras': {
-            'Index': '49.8',
+            'Index': '49.9',
             'Cost per task': '$$0.170',
             'Tokens per task': '88k',
             'Time per task': '12 min',
@@ -7803,7 +7725,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '56.3',
             'Cost per task': '$$0.522',
             'Tokens per task': '570k',
-            'Time per task': '62 min',
+            'Time per task': '60 min',
             'Model released': '2026-11-07'
           },
           'configs': 1
@@ -7845,10 +7767,10 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 3.33,
           'extras': {
-            'Index': '57.4',
+            'Index': '57.5',
             'Cost per task': '$$1.50',
             'Tokens per task': '302k',
-            'Time per task': '35 min',
+            'Time per task': '38 min',
             'Model released': '2026-10-19'
           },
           'configs': 1
@@ -7860,10 +7782,10 @@ window.BENCHLEADER_SUPP = {
           'effort': 'max',
           'score': 3.33,
           'extras': {
-            'Index': '51.8',
+            'Index': '51.9',
             'Cost per task': '$$2.77',
             'Tokens per task': '438k',
-            'Time per task': '36 min',
+            'Time per task': '46 min',
             'Model released': '2026-12-08'
           },
           'configs': 1
@@ -7878,7 +7800,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '63.8',
             'Cost per task': '$$4.54',
             'Tokens per task': '150k',
-            'Time per task': '14 min',
+            'Time per task': '15 min',
             'Model released': '2026-10-15'
           },
           'configs': 1
@@ -7908,7 +7830,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '57.4',
             'Cost per task': '$$4.01',
             'Tokens per task': '193k',
-            'Time per task': '21 min',
+            'Time per task': '23 min',
             'Model released': '2026-06-01'
           },
           'configs': 1
@@ -7953,7 +7875,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '54.3',
             'Cost per task': '–',
             'Tokens per task': '14k',
-            'Time per task': '103 s',
+            'Time per task': '88 s',
             'Model released': '2026-09-03'
           },
           'configs': 1
@@ -7980,7 +7902,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '53.5',
+            'Index': '53.4',
             'Cost per task': '$$0.377',
             'Tokens per task': '62k',
             'Time per task': '7 min',
@@ -7998,7 +7920,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '52.8',
             'Cost per task': '$$5.86',
             'Tokens per task': '114k',
-            'Time per task': '11 min',
+            'Time per task': '12 min',
             'Model released': '2026-06-04'
           },
           'configs': 1
@@ -8013,7 +7935,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '52.0',
             'Cost per task': '$$1.06',
             'Tokens per task': '47k',
-            'Time per task': '2 min',
+            'Time per task': '3 min',
             'Model released': '2026-07-21'
           },
           'configs': 1
@@ -8028,7 +7950,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '51.7',
             'Cost per task': '$$0.172',
             'Tokens per task': '16k',
-            'Time per task': '48 s',
+            'Time per task': '49 s',
             'Model released': '2026-03-03'
           },
           'configs': 1
@@ -8118,7 +8040,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '48.3',
             'Cost per task': '$$0.762',
             'Tokens per task': '163k',
-            'Time per task': '7 min',
+            'Time per task': '8 min',
             'Model released': '2026-10-15'
           },
           'configs': 1
@@ -8163,7 +8085,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '46.6',
             'Cost per task': '$$0.425',
             'Tokens per task': '98k',
-            'Time per task': '7 min',
+            'Time per task': '6 min',
             'Model released': '2025-08-05'
           },
           'configs': 1
@@ -8205,7 +8127,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'thinking',
           'score': 0,
           'extras': {
-            'Index': '45.9',
+            'Index': '46.0',
             'Cost per task': '$$0.270',
             'Tokens per task': '295k',
             'Time per task': '30 min',
@@ -8235,10 +8157,10 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '45.6',
+            'Index': '45.7',
             'Cost per task': '–',
             'Tokens per task': '59k',
-            'Time per task': '6 min',
+            'Time per task': '5 min',
             'Model released': '2026-05-20'
           },
           'configs': 1
@@ -8265,7 +8187,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '44.0',
+            'Index': '44.1',
             'Cost per task': '–',
             'Tokens per task': '142k',
             'Time per task': '–',
@@ -8280,7 +8202,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 0,
           'extras': {
-            'Index': '43.4',
+            'Index': '43.5',
             'Cost per task': '–',
             'Tokens per task': '100k',
             'Time per task': '–',
@@ -8298,7 +8220,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '41.3',
             'Cost per task': '$$0.060',
             'Tokens per task': '91k',
-            'Time per task': '15 min',
+            'Time per task': '13 min',
             'Model released': '2026-08-25'
           },
           'configs': 1
@@ -8394,6 +8316,21 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
+          'model': 'LFM3-VL-2B',
+          'modelId': 'lfm3-vl-2b',
+          'developer': 'Liquid AI',
+          'effort': 'default',
+          'score': 0,
+          'extras': {
+            'Index': '30.1',
+            'Cost per task': '$$0.171',
+            'Tokens per task': '58k',
+            'Time per task': '3 min',
+            'Model released': '2026-10-27'
+          },
+          'configs': 1
+        },
+        {
           'model': 'K2 Horizon 0.9B',
           'modelId': 'k2-horizon-0-9b',
           'developer': 'MBZUAI',
@@ -8405,21 +8342,6 @@ window.BENCHLEADER_SUPP = {
             'Tokens per task': '30k',
             'Time per task': '–',
             'Model released': '2026-09-03'
-          },
-          'configs': 1
-        },
-        {
-          'model': 'LFM3-VL-2B',
-          'modelId': 'lfm3-vl-2b',
-          'developer': 'Liquid AI',
-          'effort': 'default',
-          'score': 0,
-          'extras': {
-            'Index': '30.0',
-            'Cost per task': '$$0.171',
-            'Tokens per task': '58k',
-            'Time per task': '3 min',
-            'Model released': '2026-10-27'
           },
           'configs': 1
         },
@@ -8478,7 +8400,7 @@ window.BENCHLEADER_SUPP = {
             'Index': '–',
             'Cost per task': '–',
             'Tokens per task': '174k',
-            'Time per task': '28 min',
+            'Time per task': '25 min',
             'Model released': '2026-12-03'
           },
           'configs': 1
@@ -8526,7 +8448,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 1574.5,
           'extras': {
-            'Index': '57.5',
+            'Index': '57.4',
             'Margin (±)': '9',
             'Votes': '5512',
             'Price /1M': '$$1.05'
@@ -8582,7 +8504,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': 1446.7,
           'extras': {
-            'Index': '61.6',
+            'Index': '61.5',
             'Margin (±)': '5',
             'Votes': '23633',
             'Price /1M': '$$4.50'
@@ -8610,7 +8532,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'thinking',
           'score': 1376.6,
           'extras': {
-            'Index': '58.8',
+            'Index': '58.7',
             'Margin (±)': '6',
             'Votes': '15143',
             'Price /1M': '$$1.56'
@@ -8662,7 +8584,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': -7.7,
           'extras': {
-            'Index': '57.5',
+            'Index': '57.4',
             'Margin (±)': '2.1',
             'Sessions': '7671',
             'Cost per task': '$$0.403',
@@ -8677,7 +8599,7 @@ window.BENCHLEADER_SUPP = {
           'effort': 'default',
           'score': -10.9,
           'extras': {
-            'Index': '61.6',
+            'Index': '61.5',
             'Margin (±)': '3.2',
             'Sessions': '46447',
             'Cost per task': '$$0.502',

@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2027-01-01',
   'updated': '2027-01-01',
-  'refreshedAt': '2027-01-01 15:25',
+  'refreshedAt': '2027-01-02 00:51',
   'total': 462,
   'benchmarks': [
     {
@@ -4402,7 +4402,7 @@ window.BENCH_CATALOG = {
       'name': 'MineBench',
       'publisher': 'MineBench',
       'status': 'Active',
-      'configs': 82,
+      'configs': 83,
       'lastResult': null,
       'url': 'https://www.benchleader.com/benchmarks/minebench',
       'aliases': [
@@ -4742,8 +4742,8 @@ window.BENCH_CATALOG = {
       'name': 'AA Cyber Index',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 31,
-      'lastResult': '2026-12-18',
+      'configs': 32,
+      'lastResult': '2026-12-31',
       'url': 'https://www.benchleader.com/benchmarks/aa_cyber_index'
     },
     {
@@ -4751,8 +4751,8 @@ window.BENCH_CATALOG = {
       'name': 'CWE-Bench (AA)',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 31,
-      'lastResult': '2026-12-18',
+      'configs': 32,
+      'lastResult': '2026-12-31',
       'url': 'https://www.benchleader.com/benchmarks/aa_cwe_bench',
       'inIndex': true,
       'weight': 0.5
@@ -4762,8 +4762,8 @@ window.BENCH_CATALOG = {
       'name': 'DeepsecBench (AA)',
       'publisher': 'Artificial Analysis',
       'status': 'Active',
-      'configs': 34,
-      'lastResult': '2026-12-22',
+      'configs': 35,
+      'lastResult': '2026-12-31',
       'url': 'https://www.benchleader.com/benchmarks/aa_deepsec_bench',
       'inIndex': true,
       'weight': 0.5
@@ -4773,8 +4773,8 @@ window.BENCH_CATALOG = {
       'name': 'CyberGym end-to-end (AA)',
       'publisher': 'Artificial Analysis',
       'status': 'Near-saturated',
-      'configs': 31,
-      'lastResult': '2026-12-18',
+      'configs': 32,
+      'lastResult': '2026-12-31',
       'url': 'https://www.benchleader.com/benchmarks/aa_cybergym_e2e'
     },
     {

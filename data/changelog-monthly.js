@@ -6,11 +6,11 @@
 //   multi[].sources[]=同月宣布同一功能的各工具(含各自 url);zh{} = key -> 中文译文(缺失时前端显示源文本并标「原文」)
 window.CHANGELOG_MONTHLY = {
   'updated': '2027-01-01',
-  'refreshedAt': '2027-01-01 15:25',
+  'refreshedAt': '2027-01-02 00:51',
   'stats': {
-    'months': 22,
-    'afterToolDedupe': 3676,
-    'afterMerge': 3642,
+    'months': 23,
+    'afterToolDedupe': 3679,
+    'afterMerge': 3645,
     'needsZh': 2403,
     'translated': 2403,
     'untranslated': 0
@@ -2421,6 +2421,46 @@ window.CHANGELOG_MONTHLY = {
     'ffe04204-29': '为应用增加技能斜杠命令'
   },
   'months': [
+    {
+      'month': '2027-01',
+      'label': '2027年1月',
+      'count': 3,
+      'toolCount': 1,
+      'multi': [],
+      'tools': [
+        {
+          'id': 'deepseek-harness',
+          'name': 'DeepSeek Harness',
+          'vendor': 'DeepSeek',
+          'status': 'ok',
+          'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
+          'items': [
+            {
+              'key': '326289b4-35',
+              'text': '网页搜索支持以文搜图和以图搜图，并在搜索结果中展示略缩图。 @LegGasai',
+              'date': '2027-01-01',
+              'version': '0.4.1-alpha.2',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2'
+            },
+            {
+              'key': '4595da58-26',
+              'text': '新增侧栏文件编辑及保存功能（仅 UTF-8 编码）。 @yudshj',
+              'date': '2027-01-01',
+              'version': '0.4.1-alpha.2',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2'
+            },
+            {
+              'key': 'ba1a45bc-33',
+              'text': '新增会话删除功能，同时清理关联子代理、侧边对话及定时任务。 @sjw1231',
+              'date': '2027-01-01',
+              'version': '0.4.1-alpha.2',
+              'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2'
+            }
+          ],
+          'count': 3
+        }
+      ]
+    },
     {
       'month': '2026-12',
       'label': '2026年12月',

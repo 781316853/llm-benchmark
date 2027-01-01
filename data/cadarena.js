@@ -14,7 +14,7 @@ window.CADARENA = {
   'reportUrl': 'https://normal.ai/research/cadarena',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'updated': '2027-01-01',
-  'refreshedAt': '2027-01-01 15:25',
+  'refreshedAt': '2027-01-02 00:51',
   'sourceUpdated': null,
   'stats': {
     'parts': 18,

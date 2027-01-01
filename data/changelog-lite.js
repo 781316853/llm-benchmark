@@ -3,7 +3,7 @@
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
   'updated': '2027-01-01',
-  'refreshedAt': '2027-01-01 15:25',
+  'refreshedAt': '2027-01-02 00:51',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -14,7 +14,7 @@ window.CHANGELOG = {
       'kind': 'github',
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'stale',
-      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=3',
+      'error': 'aborted',
       'lastOkAt': '2026-12-28 06:33',
       'entryCount': 142,
       'entries': [
@@ -56,7 +56,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-01 15:25',
+      'lastOkAt': '2027-01-02 00:51',
       'entryCount': 293,
       'entries': [
         {
@@ -89,7 +89,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-01 15:25',
+      'lastOkAt': '2027-01-02 00:51',
       'entryCount': 500,
       'entries': [
         {
@@ -134,7 +134,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-01 15:25',
+      'lastOkAt': '2027-01-02 00:51',
       'entryCount': 110,
       'entries': [
         {
@@ -171,9 +171,26 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-01 15:25',
-      'entryCount': 60,
+      'lastOkAt': '2027-01-02 00:51',
+      'entryCount': 61,
       'entries': [
+        {
+          'version': '0.4.1-alpha.2',
+          'title': 'v0.4.1-alpha.2',
+          'date': '2027-01-01',
+          'dateRaw': '2027-01-01T09:59:37Z',
+          'tags': [
+            '新增功能',
+            'New Features',
+            '体验优化',
+            '问题修复',
+            '其他变更',
+            'Improvements'
+          ],
+          'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2',
+          'body': '新增功能\n\n- 网页搜索支持以文搜图和以图搜图，并在搜索结果中展示略缩图。 @LegGasai\n- 新增会话删除功能，同时清理关联子代理、侧边对话及定时任务。 @sjw1231\n- 新增侧栏文件编辑及保存功能（仅 UTF-8 编码）。 @yudshj\n\n### 体验优化\n\n- 输入框针对长草稿场景支持展开与收起带高度过渡，并适配移动端键盘。 @xlubai\n\n### 问题修复\n\n- 修复 MCP 服务器使用说明超过长度上限时导致连接失败的问题。 @grllll\n- 修复 Windows 中文输入法替换选区时误删选区后文字的问题。 @std4453\n- 修正归档仍有后台任务的会话的确认弹窗界面内容布局显示问题。 @turtle2099, @Tuyixiang, @lxc902\n- 修复 Computer Use 在 Windows 平台激活最小化或位于其他虚拟桌面的窗口时容易失败的问题。 @CreatixChu\n\n### 其他变更\n\n- 同步 Cordis 上游多项调整：新增 fiber.setInject()，以及 fiber.settle() / fiber.snapshot / Fiber.then，Fiber.await() 按原始抛出值拒绝并在释放时清除失败，ctx.get() 移除 strict 参数并与属性访问一致，修改部分类型。相关技术细节见 cordis 上游 cordiverse/cordis#277 (https://github.com/cordiverse/cordis/pull/277)、cordiverse/cordis#307 (https://github.com/cordiverse/cordis/pull/307)、cordiverse/cordis#332 (https://github.com/cordiverse/cordis/pull/332)、cordiverse/cordis#398 (https://github.com/cordiverse/cordis/pull/398)、cordiverse/cordis#400 (https://github.com/cordiverse/cordis/pull/400)、cordiverse/cordis#401 (https://github.com/cordiverse/cordis/pull/401)、cordiverse/cordis#410 (https://github.com/cordiverse/cordis/pull/410)、cordiverse/cordis#415 (https://github.com/cordiverse/cordis/pull/415)、cordiverse/cordis#428 (https://github.com/cordiverse/cordis/pull/428)、cordiverse/cordis#443 (https://github.com/cordiverse/cordis/pull/443)、cordiverse/cordis#451 (https://github.com/cordiverse/cordis/pull/451)、cordiverse/cordis#452 (https://github.com/cordiverse/cordis/pull/452)、cordiverse/cordis#463 (https://github.com/cordiverse/cordis/pull/463)、cordiverse/cordis#466 (https://github.com/cordiverse/cordis/pull/466)、cordiverse/cordis#467 (https://github.com/cordiverse/cordis/pull/467)、cordiverse/cordis#475 (https://github.com/cordiverse/cordis/pull/475)、cordiverse/cordis#503 (https://github.com/cordiverse/cordis/pull/503)、cordiverse/cordis#527 (https://github.com/cordiverse/cordis/pull/527)，请按升级指南适配。 @shigma, @imccyu\n- Session 新增插件校验事件 session/before-append，插件可在日志写入前拒绝追加。 @shigma\n\nNew Features\n\n- Web search now supports image search by text or by an existing image, and displays thumbnails in search results. by @LegGasai\n- Added session deletion with cleanup of related subagents, side conversations, and scheduled tasks. by @sjw1231\n- Added in-place editing and saving for sidebar files (UTF-8 only). by @yudshj\n\n### Improvements\n\n- The composer now supports expanding and collapsing long drafts with height transitions and mobile keyboard support. by @xlubai\n\n### Bug Fixes\n\n- Fixed MCP servers failing to connect when their instructions exceed the size limit. by @grllll\n- Fixed Windows Chinese IMEs deleting text after a selection when replacing the selected text. by @std4453\n- Fixed the confirmation dialog layout when archiving a session with active background jobs. by @turtle2099, @Tuyixiang, @lxc902\n- Fixed Computer Use on Windows failing to activate minimized windows or windows on another virtual desktop. by @CreatixChu\n\n### Chores\n\n- Synced several Cordis upstream changes: added fiber.setInject(), plus fiber.settle() / fiber.snapshot / Fiber.then, Fiber.await() now rejects with the original thrown value and clears failures on dispose, ctx.get() drops its strict parameter and matches property access, and several types changed. See the upstream Cordis PRs cordiverse/cordis#277 (https://github.com/cordiverse/cordis/pull/277), cordiverse/cordis#307 (https://github.com/cordiverse/cordis/pull/307), cordiverse/cordis#332 (https://github.com/cordiverse/cordis/pull/332), cordiverse/cordis#398 (https://github.com/cordiverse/cordis/pull/398), cordiverse/cordis#400 (https://github.com/cordiverse/cordis/pull/400), cordiverse/cordis#401 (https://github.com/cordiverse/cordis/pull/401), cordiverse/cordis#410 (https://github.com/cordiverse/cordis/pull/410), cordiverse/cordis#415 (https://github.com/cordiverse/cordis/pull/415), cordiverse/cordis#428 (https://github.com/cordiverse/cordis/pull/428), cordiverse/cordis#443 (https://github.com/cordiverse/cordis/pull/443), cordiverse/cordis#451 (https://github.com/cordiverse/cordis/pull/451), cordiverse/cordis#452 (https://github.com/cordiverse/cordis/pull/452), cordiverse/cordis#463 (https://github.com/cordiverse/cordis/pull/463), cordiverse/cordis#466 (https://github.com/cordiverse/cordis/pull/466), cordiverse/cordis#467 (https://github.com/cordiverse/cordis/pull/467), cordiverse/cordis#475 (https://github.com/cordiverse/cordis/pull/475), cordiverse/cordis#503 (https://github.com/cordiverse/cordis/pull/503), and cordiverse/cordis#527 (https://github.com/cordiverse/cordis/pull/527) for technical details, and follow the upgrade guide to adapt. by @shigma, @imccyu\n- Added the session/before-append plugin validation event, letting plugins reject appends before the session log is written. by @shigma\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.4.1-alpha.1...dsh-v0.4.1-alpha.2',
+          'h': 'b25044c0'
+        },
         {
           'version': '0.4.1-alpha.1',
           'title': 'v0.4.1-alpha.1',
@@ -190,18 +207,6 @@ window.CHANGELOG = {
           'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1',
           'body': '新增功能\n\n- 自动权限审查模式升级，提升判断准确性并降低对用户的打扰。 @Tuyixiang\n- 五种会话模式简化为智能体模式，可在高级设置中单独开关聊天模式与传统模式。 @tianyicui\n\n### 体验优化\n\n- 对话 Markdown 排版提升短回复可读性，收紧标题、链接与段落间距，改进嵌套列表缩进。 @xlubai\n- 改进对话失败提示，错误码显示本地化原因，原始错误收进可展开的详情。 @LegGasai\n- 子智能体支持按提供方选择模型、单独授权父模型并锁定默认项。 @yudshj\n- 自动电脑操作 Computer Use 支持在 Agent 预设维度开关，极简模式默认不提供。 @CreatixChu\n- 侧栏预览针对普通文本改用代码查看器打开并支持文件内查找、复制和行号定位，迁移见升级指南。 @yudshj\n\n### 问题修复\n\n- 修复空闲且已有保留队列时发送新消息错显为对话气泡、无法编辑或删除的问题。 @liukx0205\n- 修复低版本会话可能无法迁移继续对话的问题，迁移时保留原有权限预设、沙箱模式与审批策略。 @tianyicui\n- 修复窄标题栏隐藏会话预设标签的问题，保留预设图标并支持点击或悬停查看名称与描述。 @turtle2099, @LegGasai, @Tuyixiang, @mektpoy\n- 修复选中聊天文本时「引用文本」悬浮胶囊被一起选中的问题。 @yudshj\n- 修复 Computer Use 使用时 Windows 部分窗口静止时误报 WINDOW_CHANGED，导致无法按截图坐标点击的问题。 @CreatixChu\n- 修复桌面端向后台网页发送输入时抢占主窗口焦点的问题，后台输入不再影响主窗口编辑。 @07akioni\n- Windows 客户端添加的工作区或文件夹若在进程安装目录内会进行二次确认。 @LegGasai\n- 修复 Linux AppImage 在 `workspace-write` 沙箱中无法启动工具子进程的问题，只读挂载 AppImage 运行目录。 @turtle2099, @07akioni, @oraluben, @winewill\n- 修复 Linux Python SDK 运行时无法启用 Landlock 沙箱的问题。 @koalazf99\n\n### 其他变更\n\n- Cordis 包名称解析机制对 cordis 和 @deepseek-ai/cordis 支持重定向加载到相同模块实例。 @shigma\n- 同步 Cordis 上游多项调整：`ctx.use()` 代替 `ctx.plugin()`，生命周期迁移至 `id` / `isLive` / `isReady` / `isDisposed` API，`FiberError` 代替 `CordisError`，`ctx.serial()` / `ctx.bail()` 调整终止判断，`fiber.signal` 调整终止时机，请按升级指南迁移。 @shigma\n- 调整 deepseekAccount 模块，分拆通知与聊天记录导出接口，请按升级指南迁移。 @LegGasai\n- 调整 `ctx.agentPresets.recompose()` 改用 `ctx.agentPresets.select(agent, id)`，请按升级指南迁移。 @CreatixChu\n- Bash 与 PowerShell 共用 `@deepseek-ai/dsh-shell-local` 单次命令生命周期，并修正取消与超时判定，请按升级指南迁移。 @tianyicui\n- 更新 `writeText` 与 `writeBytes` API 要求显式创建模式 `FsWriteOptions`，SSH 协议升级至 4，请按升级指南迁移。 @tianyicui\n- 升级 pi-ai 适配器与 OAR 运行时至 1.12.0，配置迁移见升级指南。 @LegGasai\n- 工具调用界面扩展接口新增 `tool.call.annotation` 附属位。 @Tuyixiang\n- 插件管理（实验性）分组添加会话搜索插件。 @tianyicui\n\nNew Features\n\n- Upgraded Auto Review mode for more accurate decisions and fewer interruptions to users. by @Tuyixiang\n- Five session modes are simplified to Agent Mode; Chat Mode and Traditional Mode can be toggled independently in Advanced settings. by @tianyicui\n\n### Improvements\n\n- Tuned Markdown typography to improve short-reply readability with tighter heading, link, and paragraph spacing and clearer nested list indentation. by @xlubai\n- Improved failed-turn messages to show localized causes by error code, with raw errors moved into expandable details. by @LegGasai\n- Subagents can now select models by provider, allow the parent model separately, and lock the default selection. by @yudshj\n- Computer Use can now be enabled or disabled per agent preset; Minimal mode does not include it by default. by @CreatixChu\n- Sidebar preview now opens plain text in the code viewer with in-file find, copy, and line navigation; see the upgrade guide to migrate. by @yudshj\n\n### Bug Fixes\n\n- Fixed an issue where sending a new message while idle with a preserved queue showed it as a chat bubble that could not be edited or deleted. by @liukx0205\n- Fixed an issue where older Sessions could fail to migrate and continue; migration now preserves the original permission preset, sandbox mode, and approval policy. by @tianyicui\n- Fixed the session preset label disappearing on narrow title rows; the preset icon now stays visible with its name and description shown on tap or hover. by @turtle2099, @LegGasai, @Tuyixiang, @mektpoy\n- Fixed the “Quote text” floating pill being included when selecting chat text. by @yudshj\n- Fixed Computer Use on Windows false WINDOW_CHANGED reports for some static windows, which prevented clicking by screenshot coordinates. by @CreatixChu\n- Fixed background web page input stealing focus from the main window in Desktop, so background input no longer interrupts editing in the main window. by @07akioni\n- Windows now asks for confirmation before a workspace or folder is added inside the app installation directory. by @LegGasai\n- Fixed tool subprocesses failing to start under the workspace-write sandbox in Linux AppImages by mounting the AppImage runtime directory read-only. by @turtle2099, @07akioni, @oraluben, @winewill\n- Fixed the Linux Python SDK runtime being unable to enable the Landlock sandbox. by @koalazf99\n\n### Chores\n\n- Cordis package name resolution now supports redirecting cordis and @deepseek-ai/cordis to the same module instance. by @shigma\n- Synced several Cordis upstream changes: `ctx.use()` replaces `ctx.plugin()`, the lifecycle moves to the `id` / `isLive` / `isReady` / `isDisposed` APIs, `FiberError` replaces `CordisError`, `ctx.serial()` / `ctx.bail()` change termination rules, and `fiber.signal` changes abort timing; follow the upgrade guide to migrate. by @shigma\n- Adjusted the deepseekAccount module by splitting out the notification and chat history export interfaces; follow the upgrade guide to migrate. by @LegGasai\n- Use `ctx.agentPresets.select(agent, id)` instead of `ctx.agentPresets.recompose()`; follow the upgrade guide to migrate. by @CreatixChu\n- Bash and PowerShell now share the `@deepseek-ai/dsh-shell-local` one-shot command lifecycle, and cancellation and timeout handling is fixed; follow the upgrade guide to migrate. by @tianyicui\n- The `writeText` and `writeBytes` APIs now require an explicit creation mode via `FsWriteOptions`, and SSH moves to protocol 4; follow the upgrade guide to migrate. by @tianyicui\n- Upgraded the pi-ai adapter and OAR runtime to 1.12.0; see the upgrade guide for configuration migration. by @LegGasai\n- Added a `tool.call.annotation` accessory slot to the tool-call UI extension APIs. by @Tuyixiang\n- Added the Session search plugin to the Experimental section in Plugins. by @tianyicui\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/release/dsh-0.4.0...dsh-v0.4.1-alpha.1',
           'h': 'a5771718'
-        },
-        {
-          'version': '0.4.0-rc.2',
-          'title': 'v0.4.0-rc.2',
-          'date': '2026-12-29',
-          'dateRaw': '2026-12-29T11:27:05Z',
-          'tags': [
-            '问题修复',
-            'Bug Fixes'
-          ],
-          'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.2',
-          'body': '问题修复\n\n- write、apply_patch 等工具新建文件操作改为使用 0644 权限代替原有造成读取限制的 0600 权限。 @tianyicui\n- 修复已结束、手动停止的轮次在特定结果下可能不显示分叉按钮的问题。 @liukx0205\n\nBug Fixes\n\n- New files created via write, apply_patch, and similar tools now use 0644 instead of the previous restrictive 0600 permissions. by @tianyicui\n- Fixed the fork button not showing on some completed or manually stopped turns. by @liukx0205\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.4.0-rc.1...dsh-v0.4.0-rc.2'
         }
       ]
     },
@@ -213,9 +218,25 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-01 15:25',
-      'entryCount': 44,
+      'lastOkAt': '2027-01-02 00:51',
+      'entryCount': 45,
       'entries': [
+        {
+          'version': '0.6.14',
+          'title': '日常优化',
+          'date': '2026-12-31',
+          'dateRaw': '2026年12月31日',
+          'tags': [
+            '日常优化',
+            '优化',
+            'PDF 多处提问',
+            'Office 文档',
+            '电脑操控',
+            '修复'
+          ],
+          'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
+          'body': '日常优化\n优化\n- PDF 多处提问 ：支持选中多段文字或框选多个区域，分别提问，一次发送。\n- Office 文档 ：本机 Word、Excel 和 PPT 文件发生保存冲突时，可将当前修改另存为副本。\n- 电脑操控 ：加强 macOS 录制过程中对敏感输入的保护。\n修复\n- 修复 Excel 原件被移动或删除后仍提示可以另存的问题。\n- 修复首次登录时无法读取或修改代理设置的问题。\n- 修复重启 Qoder 后部分计划无法预览的问题。\n- 修复代码审阅时横向滚动条不显示的问题。\n- 修复审阅长文件时末尾内容显示为空白的问题。\n2026年12月29日'
+        },
         {
           'version': '0.6.13',
           'title': '日常优化',
@@ -229,22 +250,6 @@ window.CHANGELOG = {
           ],
           'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
           'body': '日常优化\n优化\n- Qoder Bot ：模型服务繁忙或请求受限时，会提示具体原因并建议稍后重试。\n修复\n- 修复部分任务等待审批时仍显示「运行中」、无法处理审批请求的问题。\n- 修复部分后台任务状态和子智能体执行记录无法加载的问题。\n- 修复「任务监控」中部分工具调用记录无法显示的问题。\n- 修复企业可信云电脑自动登录失败后，部分用户无法手动输入账号和密码的问题。\n- 修复窗口高度不足时，企业可信云电脑登录按钮被遮挡的问题。\n2026年12月23日'
-        },
-        {
-          'version': '0.6.12',
-          'title': 'Qoder Bot 语音输入',
-          'date': '2026-12-23',
-          'dateRaw': '2026年12月23日',
-          'tags': [
-            '功能',
-            '优化',
-            '远程会话',
-            'ZIP 附件',
-            'Qoder Bot 对话',
-            '修复'
-          ],
-          'url': 'https://docs.qoder.cn/product-overview/qoder-update-log',
-          'body': 'Qoder Bot 语音输入\n功能\n- Qoder Bot 语音输入 ：在主对话中点击麦克风或长按输入框，即可将语音转为文字，编辑后发送。\n优化\n- 远程会话 ：受管 SSH 和 WSL 任务执行期间，也可向上翻阅历史消息。\n- ZIP 附件 ：本机任务中需要复制的单个 ZIP 附件大小上限提高至 500 MiB。\n- Qoder Bot 对话 ：支持宽屏布局，优化多图排列和消息发送动效。\n修复\n- 修复网络恢复后，Qoder Bot 仍显示连接已断开的问题。\n- 修复 Forge（Beta）未使用当前阶段所选模型的问题。\n- 修复关闭文件预览时，侧边任务也从界面消失的问题。\n- 修复部分大文件无法拖入对话的问题。\n2026年12月18日'
         }
       ]
     },
@@ -256,7 +261,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-01 15:25',
+      'lastOkAt': '2027-01-02 00:51',
       'entryCount': 212,
       'entries': [
         {
@@ -333,7 +338,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-01 15:25',
+      'lastOkAt': '2027-01-02 00:51',
       'entryCount': 22,
       'entries': [
         {
@@ -369,7 +374,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-01 15:25',
+      'lastOkAt': '2027-01-02 00:51',
       'entryCount': 104,
       'entries': [
         {

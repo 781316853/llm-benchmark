@@ -1,4 +1,4 @@
-// 数据源:ModelDial 订阅额度(源站 2026-12-23;https://modeldial.com/subscriptions?period=week&view=catalog)
+// 数据源:ModelDial 订阅额度(源站 2027-01-01;https://modeldial.com/subscriptions?period=week&view=catalog)
 // 抓取方式:订阅页 HTML → Next.js chunk 内嵌数据(套餐记录 + 第三方平台目录);页面结构变更会 fail-soft 保留旧文件。
 // 字段:plans[]={slug/alias 可合并到的 codingplan slug/name/nameEn/platform/platformEn/fee/currency/feeCny/dm/legacy/models[]};
 //   models[]={m 模型名/mEn 英文名/t 档位/u ¥每亿/q 四档月额度(仅 95% 单值)/s=m/w 实测|estimate/d 数据日期/a API 等值(USD/月)}。
@@ -11,8 +11,8 @@ window.MODELDIAL_SUBS = {
   'host': 'modeldial.com',
   'license': '见源站;引用请标注 ModelDial',
   'updated': '2027-01-01',
-  'sourceUpdated': '2026-12-23',
-  'refreshedAt': '2027-01-01 15:25',
+  'sourceUpdated': '2027-01-01',
+  'refreshedAt': '2027-01-02 00:51',
   'usdToCnyRate': 6.8,
   'monthlyFactorWeek': 4.333,
   'cacheRatios': [
@@ -23,18 +23,18 @@ window.MODELDIAL_SUBS = {
   ],
   'stats': {
     'platforms': 21,
-    'plans': 69,
-    'rows': 168,
-    'measuredRows': 19,
-    'estimatedRows': 149,
-    'firstPartyPlans': 35,
+    'plans': 73,
+    'rows': 172,
+    'measuredRows': 22,
+    'estimatedRows': 150,
+    'firstPartyPlans': 39,
     'thirdPartyPlans': 34,
-    'aliasedPlans': 49,
-    'appendedPlans': 20,
+    'aliasedPlans': 46,
+    'appendedPlans': 27,
     'skippedRecords': {
-      'archived': 21,
-      'historical': 75,
-      'missingPrice': 4,
+      'archived': 22,
+      'historical': 78,
+      'missingPrice': 3,
       'otherGroup': 43,
       'noQuota': 10,
       'mixed': 0
@@ -46,6 +46,12 @@ window.MODELDIAL_SUBS = {
       'name': 'MiMo',
       'nameEn': 'MiMo',
       'plans': 8,
+      'firstParty': true
+    },
+    {
+      'name': 'Grok',
+      'nameEn': 'Grok',
+      'plans': 7,
       'firstParty': true
     },
     {
@@ -107,12 +113,6 @@ window.MODELDIAL_SUBS = {
       'nameEn': 'Google Antigravity',
       'plans': 3,
       'firstParty': false
-    },
-    {
-      'name': 'Grok',
-      'nameEn': 'Grok',
-      'plans': 3,
-      'firstParty': true
     },
     {
       'name': 'Ollama',
@@ -1113,16 +1113,51 @@ window.MODELDIAL_SUBS = {
       ]
     },
     {
-      'slug': 'md-grok-supergrok',
-      'alias': 'ra-xai-grok-supergrok',
-      'name': 'SuperGrok',
-      'nameEn': 'SuperGrok',
+      'slug': 'md-grok-plus-sharing-on',
+      'alias': null,
+      'name': 'Plus · 共享数据开',
+      'nameEn': 'Plus · Sharing ON',
       'platform': 'Grok',
       'platformEn': 'Grok',
       'status': 'open',
       'billing': 'subscription',
       'origin': 'modeldial',
-      'legacy': 1,
+      'legacy': 0,
+      'fee': 8,
+      'currency': 'USD',
+      'feeCny': 54.4,
+      'dm': 0,
+      'models': [
+        {
+          'm': 'Grok 4.7',
+          'mEn': 'Grok 4.7',
+          't': '',
+          's': 'm',
+          'w': 'estimate',
+          'd': '2027-01-01',
+          'a': 85,
+          'q': [
+            null,
+            null,
+            72.3,
+            null
+          ],
+          'u': 75.24,
+          'b': 'Grok'
+        }
+      ]
+    },
+    {
+      'slug': 'md-grok-premium-sharing-off',
+      'alias': null,
+      'name': 'Premium · 共享数据关',
+      'nameEn': 'Premium · Sharing OFF',
+      'platform': 'Grok',
+      'platformEn': 'Grok',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'modeldial',
+      'legacy': 0,
       'fee': 30,
       'currency': 'USD',
       'feeCny': 204,
@@ -1134,30 +1169,65 @@ window.MODELDIAL_SUBS = {
           't': '',
           's': 'm',
           'w': 'measured',
-          'd': '',
-          'a': 196.1,
+          'd': '2027-01-01',
+          'a': 224.16,
           'q': [
             null,
             null,
-            485.3,
+            343.2,
             null
           ],
-          'u': 42.04,
+          'u': 59.44,
           'b': 'Grok'
         }
       ]
     },
     {
-      'slug': 'md-grok-supergrok-plus',
-      'alias': 'ra-xai-grok-supergrok-plus',
-      'name': 'SuperGrok Plus',
-      'nameEn': 'SuperGrok Plus',
+      'slug': 'md-grok-premium-sharing-on',
+      'alias': null,
+      'name': 'Premium · 共享数据开',
+      'nameEn': 'Premium · Sharing ON',
       'platform': 'Grok',
       'platformEn': 'Grok',
       'status': 'open',
       'billing': 'subscription',
       'origin': 'modeldial',
-      'legacy': 1,
+      'legacy': 0,
+      'fee': 30,
+      'currency': 'USD',
+      'feeCny': 204,
+      'dm': 0,
+      'models': [
+        {
+          'm': 'Grok 4.7',
+          'mEn': 'Grok 4.7',
+          't': '',
+          's': 'm',
+          'w': 'measured',
+          'd': '2027-01-01',
+          'a': 610.67,
+          'q': [
+            null,
+            null,
+            1089.4,
+            null
+          ],
+          'u': 18.73,
+          'b': 'Grok'
+        }
+      ]
+    },
+    {
+      'slug': 'md-grok-super-sharing-off',
+      'alias': null,
+      'name': 'Super · 共享数据关',
+      'nameEn': 'Super · Sharing OFF',
+      'platform': 'Grok',
+      'platformEn': 'Grok',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'modeldial',
+      'legacy': 0,
       'fee': 100,
       'currency': 'USD',
       'feeCny': 680,
@@ -1169,33 +1239,33 @@ window.MODELDIAL_SUBS = {
           't': '',
           's': 'm',
           'w': 'measured',
-          'd': '',
-          'a': 524.76,
+          'd': '2027-01-01',
+          'a': 768.43,
           'q': [
             null,
             null,
-            1273.4,
+            1197.7,
             null
           ],
-          'u': 53.4,
+          'u': 56.78,
           'b': 'Grok'
         }
       ]
     },
     {
-      'slug': 'md-grok-supergrok-heavy',
-      'alias': 'ra-xai-grok-supergrok-heavy',
-      'name': 'SuperGrok Heavy',
-      'nameEn': 'SuperGrok Heavy',
+      'slug': 'md-grok-super-sharing-on',
+      'alias': null,
+      'name': 'Super · 共享数据开',
+      'nameEn': 'Super · Sharing ON',
       'platform': 'Grok',
       'platformEn': 'Grok',
       'status': 'open',
       'billing': 'subscription',
       'origin': 'modeldial',
-      'legacy': 1,
-      'fee': 300,
+      'legacy': 0,
+      'fee': 100,
       'currency': 'USD',
-      'feeCny': 2040,
+      'feeCny': 680,
       'dm': 0,
       'models': [
         {
@@ -1204,15 +1274,85 @@ window.MODELDIAL_SUBS = {
           't': '',
           's': 'm',
           'w': 'measured',
-          'd': '',
-          'a': 1735.5,
+          'd': '2027-01-01',
+          'a': 2309.58,
           'q': [
             null,
             null,
-            3973.8,
+            3687.7,
             null
           ],
-          'u': 51.34,
+          'u': 18.44,
+          'b': 'Grok'
+        }
+      ]
+    },
+    {
+      'slug': 'md-grok-ultra-sharing-off',
+      'alias': null,
+      'name': 'Ultra · 共享数据关',
+      'nameEn': 'Ultra · Sharing OFF',
+      'platform': 'Grok',
+      'platformEn': 'Grok',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'modeldial',
+      'legacy': 0,
+      'fee': 200,
+      'currency': 'USD',
+      'feeCny': 1360,
+      'dm': 0,
+      'models': [
+        {
+          'm': 'Grok 4.7',
+          'mEn': 'Grok 4.7',
+          't': '',
+          's': 'm',
+          'w': 'measured',
+          'd': '2027-01-01',
+          'a': 2392.76,
+          'q': [
+            null,
+            null,
+            3926.6,
+            null
+          ],
+          'u': 34.64,
+          'b': 'Grok'
+        }
+      ]
+    },
+    {
+      'slug': 'md-grok-ultra-sharing-on',
+      'alias': null,
+      'name': 'Ultra · 共享数据开',
+      'nameEn': 'Ultra · Sharing ON',
+      'platform': 'Grok',
+      'platformEn': 'Grok',
+      'status': 'open',
+      'billing': 'subscription',
+      'origin': 'modeldial',
+      'legacy': 0,
+      'fee': 200,
+      'currency': 'USD',
+      'feeCny': 1360,
+      'dm': 0,
+      'models': [
+        {
+          'm': 'Grok 4.7',
+          'mEn': 'Grok 4.7',
+          't': '',
+          's': 'm',
+          'w': 'measured',
+          'd': '2027-01-01',
+          'a': 4441.88,
+          'q': [
+            null,
+            null,
+            7504.9,
+            null
+          ],
+          'u': 18.12,
           'b': 'Grok'
         }
       ]
@@ -4087,10 +4227,10 @@ window.MODELDIAL_SUBS = {
           'q': [
             null,
             null,
-            247,
+            72.3,
             null
           ],
-          'u': 22.02,
+          'u': 75.24,
           'b': 'Grok'
         },
         {
@@ -4139,10 +4279,10 @@ window.MODELDIAL_SUBS = {
           'q': [
             null,
             null,
-            866.7,
+            1089.4,
             null
           ],
-          'u': 23.54,
+          'u': 18.73,
           'b': 'Grok'
         },
         {
@@ -4191,10 +4331,10 @@ window.MODELDIAL_SUBS = {
           'q': [
             null,
             null,
-            3033.3,
+            3687.7,
             null
           ],
-          'u': 22.42,
+          'u': 18.44,
           'b': 'Grok'
         },
         {
@@ -4243,10 +4383,10 @@ window.MODELDIAL_SUBS = {
           'q': [
             null,
             null,
-            6933.3,
+            7504.9,
             null
           ],
-          'u': 19.62,
+          'u': 18.12,
           'b': 'Grok'
         },
         {

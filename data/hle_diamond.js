@@ -15,7 +15,7 @@ window.HLE_DIAMOND = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '1.0',
   'updated': '2027-01-01',
-  'refreshedAt': '2027-01-01 15:25',
+  'refreshedAt': '2027-01-02 00:51',
   'dataDate': 'October 5, 2026 source observation',
   'scoreLabel': 'Accuracy without tools at high reasoning effort',
   'stats': {
@@ -719,7 +719,7 @@ window.HLE_DIAMOND = {
       'context': '1M',
       'license': 'Proprietary',
       'src': 'benchlm',
-      'overallScore': 64.3,
+      'overallScore': 64.4,
       'confidence': 3,
       'srcLabel': 'Inkling 2 Small',
       'srcUrl': 'https://lastexam.ai/blog/hle-diamond',
