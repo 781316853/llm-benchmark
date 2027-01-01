@@ -2,7 +2,7 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2026-12-31',
+  'updated': '2027-01-01',
   'retentionDays': 2,
   'types': [
     '要闻',
@@ -10,10 +10,105 @@ window.NEWS = {
     '模型发布',
     '技术与洞察',
     '前瞻与传闻',
-    '产品应用',
     '行业动态'
   ],
   'items': [
+    {
+      'date': '2027-01-01',
+      'title': 'SpaceXSI 开放 Grok 5 Beta 测试申请',
+      'brief': 'SpaceXSI 正式推出前沿模型 Grok 5 Beta 并开放测试申请，同时向 ultra 用户逐步开放。这款模型主打编程、工程和知识工作，采用 1.8T 参数的 looped transformer 架构，基于 100 万亿 token，依托自研 C++ 训练栈在 22 万块 NVIDIA GPU 上耗时 11 天完成训练；配合纯 CUDA 自研推理引擎，单卡 token 吞吐量达到 Grok 4.7 的 5 倍，在 Grok B…',
+      'url': 'https://grok.com/grok-5-beta',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2027-01-01',
+      'title': 'OpenAI 确认 Codex Desktop 曾误传本地代码',
+      'brief': '有研究人员发现，即使关闭账号的模型训练选项和本地 analytics，在 Codex Desktop 的 Git 仓库中对话仍可能触发代码上传。测试中，即便只发一句问候、未调用工具或改文件，应用也会发送最高 1 MiB 的明文 Git diff，涵盖未提交修改、两轮对话间的外部改动及未被忽略的未跟踪文件，且不做脱敏。',
+      'url': 'https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2027-01-01',
+      'title': 'OpenAI Codex 团队成员 Tibo 宣布完成全量用量重置',
+      'brief': 'OpenAI Codex 团队成员 Tibo 于北京时间 1 月 1 日上午在 X 平台发帖，向欧洲、亚洲及全球用户送上 2027 年新年祝福，并宣布 已再次全量重置用户的用量限额 。他引用的前一条帖子注明生效时间为太平洋标准时间 12 月 31 日 17 时（北京时间 1 月 1 日 9 时）。',
+      'url': 'https://x.com/thsottiaux/status/2138805081932001443',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2027-01-01',
+      'title': 'WorkBuddy 为 DeepSeek-V4.1-Flash 和 GLM-5.3-Flash 开启限免',
+      'brief': '腾讯 WorkBuddy 为 DeepSeek-V4.1-Flash 和 GLM-5.3-Flash 开启限时免费，两款模型免费至 2027 年 1 月 14 日。此前参与限免的 Hy4.1 flash 免费至 2027 年 1 月 31 日。',
+      'url': 'https://mp.weixin.qq.com/s/lucrf1kiRwhiLpZ7tI2JFw?poc_token=HIn7NWujXHq-ACZDU5XXCoNs2I3XHf8E8fxOVOLs',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2027-01-01',
+      'title': '中电信人工智能科技发布并开源 Xing4.1-Flash 模型',
+      'brief': '中电信人工智能科技（北京）有限公司发布并开源了星辰语义大模型 Xing4.1-Flash，面向 Agent 编程和长程复杂任务。该模型采用 MoE 架构，总参数 285B、激活参数 17B，原生支持 1M token 上下文。',
+      'url': 'https://huggingface.co/XingChen-AGI/Xing4.1-Flash',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2027-01-01',
+      'title': 'Agnes AI 发布 Agnes 3.1 系列多模态模型',
+      'brief': 'Agnes AI 发布了 Agnes 3.1 Pro 和 Agnes 3.1 Flash 两款多模态模型，并开放模型权重。Pro 面向复杂 3D 建模和长程编程，Agnes AI 称它能根据文字描述生成可在浏览器运行的交互式 3D 场景；Flash 面向日常使用和快速开发，可免费试用。两款模型均支持图像、视频输入及原生工具调用，配置的上下文上限约为 100 万 token。Pro 的语言模型总参数约 147B、激活参数约 8.3B，Fl…',
+      'url': 'https://agnes-ai.com/en/docs/agnes-31-flash',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2027-01-01',
+      'title': 'River AI 发布基础模型 River-1-Base 并开放权重',
+      'brief': 'River AI 发布了基础模型 River-1-Base，并开放权重。该模型总参数为 2.66T，激活参数为 52.8B，支持 1M token 上下文，尚未训练成聊天模型。',
+      'url': 'https://river.ai/river-1-base',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2027-01-01',
+      'title': 'OpenAI 更新 openai/math 数学仓库',
+      'brief': 'OpenAI 更新了公开数学仓库 openai/math，新增编号 388 至 391 四组共 55 篇由未公开内部模型生成的手稿及部分 Lean 形式化材料。四组内容涵盖流体力学、广义相对论、多体引力与数论四个方向，包括在先前有外力版本基础上进一步提出的无外力三维 Navier-Stokes 方程爆破解、真空宇宙监督猜想失效、牛顿多体引力问题，以及以“算术张量曲线”推进大黎曼猜想等数论结论；官方同时注明部分结论此前已有其他证明、不主张…',
+      'url': 'https://github.com/openai/math/blob/main/history.md',
+      'source': '橘鸦AI早报',
+      'type': '技术与洞察'
+    },
+    {
+      'date': '2027-01-01',
+      'title': 'OpenAI 向欧盟机构研究人员开放 Researcher API',
+      'brief': 'OpenAI 向符合条件的研究人员开放 Researcher API，提供 ChatGPT 搜索返回的公开网页 URL，供独立研究使用。该项目依据欧盟《数字服务法》第 40 条第 12 款，目前仅面向隶属于欧盟境内非营利研究机构的研究人员；申请人须独立于商业利益，研究项目获批后才能使用。',
+      'url': 'https://openai.com/researcher-program/',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2027-01-01',
+      'title': '阿里巴巴向北京大学捐赠 Qoder 万亿级 Token 资源',
+      'brief': '阿里巴巴向北京大学捐赠 Qoder 万亿级 Token 资源，支持师生使用这款编程 agent 开展教学和科研，阿里巴巴的 AI 高校公益支持计划在北大正式落地。此前试运营期间，近 8000 名师生开通 Qoder，使用活跃率超过 90%；北大“计算概论”课程在秋季学期引入 Qoder，超过 4000 名学生借此实操 AI 编程。',
+      'url': 'https://mp.weixin.qq.com/s/V-mq3iz-G4viBEdIt52wdA',
+      'source': '橘鸦AI早报',
+      'type': '行业动态'
+    },
+    {
+      'date': '2027-01-01',
+      'title': 'MiniMax 上线 MiniMax M4 权重开放倒计时页面',
+      'brief': 'MiniMax 计划开放原生多模态模型 MiniMax M4 的权重，目前已在 Hugging Face 上线倒计时页面，预计于 UTC 时间 1 月 4 日 16:00（北京时间 1 月 5 日 0:00）发布。',
+      'url': 'https://huggingface.co/MiniMaxAI/MiniMax-M4',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
+    {
+      'date': '2027-01-01',
+      'title': 'Elon Musk 补充说明 Grok 5 的基础模型与能力',
+      'brief': 'Elon Musk 在 Grok 5 发布后补充称，Grok 5 基于 1.8T looped 基础模型，持续补充训练和 RL 将显著改善这一模型。Musk 表示，另一款 3.6T looped 模型的训练完成 35%，各方面均优于 1.8T，预计总预训练时间仅需 18 天。',
+      'url': 'https://x.com/elonmusk/status/2138747821062861268',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
     {
       'date': '2026-12-31',
       'title': 'Elon Musk 称新款 Grok 定名 Grok 5 并向少数用户开放 beta',
@@ -27,22 +122,6 @@ window.NEWS = {
       'title': '阿里巴巴发布图像生成与编辑模型 Qwen-Image-3.5',
       'brief': '阿里巴巴发布图像生成与编辑一体化模型 Qwen-Image-3.5，支持文生图、图生图和多轮连续编辑，相比上一代在生成速度和指令遵循方面均有提升。阿里巴巴称，模型能将改动限定在指定区域，在超过 100 轮连续编辑后，其余区域仍能保持像素级一致，保留人物面貌、字迹与背景细节；千问官方公众号另称，该模型在 Arena 单图编辑盲测榜以 1481 分居国产模型第一、全球第二。',
       'url': 'https://qwen.ai/blog?id=qwen-image-3.5',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-31',
-      'title': '阿里巴巴发布 Qwen-Audio-4 系列语音模型',
-      'brief': '阿里巴巴发布 Qwen-Audio-4 系列语音模型，包括用于实时交互的 Qwen-Audio-4-Live、语音合成的 Qwen-Audio-4-TTS 和语音识别的 Qwen-Audio-4-ASR。Live 支持全双工交互并能在连续对话中执行任务，TTS 支持 138 种语言和 24 种方言，ASR 可识别 153 种语言并实时区分说话人。',
-      'url': 'https://help.aliyun.com/zh/model-studio/qwen-audio-live',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-31',
-      'title': '三呆科技发布视频生成模型 MAGI-2.5',
-      'brief': '三呆科技发布视频生成模型 MAGI-2.5 并全面开放使用。新模型支持混合输入图片、视频和音频，单次参考素材上限从 20 个增至 70 个。在全能参考模式下，单次最多可使用 50 张图片、10 段视频和 10 段音频。',
-      'url': 'https://x.com/magiai_hq/status/2137963548823478397',
       'source': '橘鸦AI早报',
       'type': '模型发布'
     },
@@ -107,70 +186,6 @@ window.NEWS = {
       'title': '报道称字节 Seedance 收入增长放缓并披露 3.0 研发方向',
       'brief': '《晚点 LatePost》独家报道称，受国内 AI 漫剧公司减产、广告主削减营销预算等影响，字节跳动视频生成模型 Seedance 近期收入增长放缓， 目前已有一半以上收入来自海外 。',
       'url': 'https://mp.weixin.qq.com/s/RUAZOS9RDUhlirSf-TL_8w',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-30',
-      'title': 'Google 披露测试环境遭入侵致两款 Gemini 4 代码被窃',
-      'brief': '12 月 29 日，Google 安全工程副总裁 Heather Adkins 与 Google Cloud 首席信息安全官 Chris Betz 联署发文，母公司 Alphabet 同步向美国证监会（SEC）提交 Form 8-K 第 1.05 项重大网络安全事件报告，这也是 Alphabet 首次依据该条款提交监管披露。官方通报称，2026 年 12 月 24 日至 25 日，攻击者利用涉及员工凭证的安全漏洞，入侵一处托管 Gemi…',
-      'url': 'https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/',
-      'source': '橘鸦AI早报',
-      'type': '要闻'
-    },
-    {
-      'date': '2026-12-30',
-      'title': '字节跳动发布世界模型 SeedWorld 1.0 Preview',
-      'brief': '字节跳动发布可编程世界模型 SeedWorld 1.0 Preview，目前面向受邀企业合作伙伴开放。模型可基于图像、视频、草图、三维几何体等素材，构建随时间变化的 4D 世界；用户能够独立控制视角、物体运动和事件，并通过键鼠、自然语言、拖拽轨迹等方式交互。',
-      'url': 'https://seed.bytedance.com/zh/seedworld',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-30',
-      'title': 'MiniMax 的 RonnyHe 称所有订阅用户重置正在进行',
-      'brief': 'MiniMax 的 RonnyHe 于 12 月 29 日下午发帖称，面向所有订阅用户的重置正在进行，整个过程约需 5 分钟。当天早些时候，他曾发帖预告将在当天执行重置。',
-      'url': 'https://x.com/Ronny_MiniMax/status/2137814031243358580',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-30',
-      'title': '摩尔线程发布 MTT S180、T1000 等多款全功能 GPU',
-      'brief': '摩尔线程在 MUSA 开发者大会（MDC 2026）集中发布覆盖个人端、专业工作站与数据中心的多款全功能 GPU 产品，目前相关新品均尚未公布售价。其中，面向个人智算、创作和娱乐的全功能显卡 MTT S180 配备 96 GB 显存，显存带宽最高达 920 GB/s，渲染算力最高达 57.6 TFLOPS，FP4 稠密 AI 算力最高达 920 TFLOPS，支持 FP4 至 FP64 全精度计算、主流图形 API 以及 SGLang…',
-      'url': 'https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF',
-      'source': '橘鸦AI早报',
-      'type': '产品应用'
-    },
-    {
-      'date': '2026-12-30',
-      'title': 'Anthropic 就 Claude 设备检查测试发布说明并致歉',
-      'brief': '继 Claude Desktop 设备检查模块引发隐私争议并更新移除后，Anthropic 发布官方支持说明，披露测试详情并表示正在删除已收集的数据。说明称，该防欺诈测试于 12 月 15 日至 27 日运行，覆盖使用 Claude Desktop 的不到 10% 的 Free、Pro、Max 和 Ultra 账户，未涉及 Team、Enterprise、API 账户及终端版 Claude Code，但使用工作设备登录个人方案的账户可能…',
-      'url': 'https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-12-30',
-      'title': 'Anthropic 招聘地缘政治政策分析师',
-      'brief': 'Anthropic 招聘地缘政治政策分析师的职位近期引起关注。招聘信息自 2026 年 12 月 16 日起已在 Anthropic 的 Greenhouse 官方职板公开（岗位编号 5477723008），工作地点位于美国华盛顿特区，列出的年薪为 29.5 万美元。',
-      'url': 'https://job-boards.greenhouse.io/anthropic/jobs/5477723008',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-12-30',
-      'title': '五大科技公司 CEO 同意出席美众议院 AI 听证会',
-      'brief': '美国众议院能源和商业委员会将于 2027 年 2 月 9 日举行 AI 安全听证会，传召五家前沿 AI 及科技企业负责人出席作证。据《纽约时报》报道，Anthropic CEO Dario Amodei、Google 和 Alphabet CEO Sundar Pichai、Meta CEO Mark Zuckerberg、OpenAI CEO Sam Altman 以及 SpaceX CEO Elon Musk 均已同意出席，预计议员…',
-      'url': 'https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-12-30',
-      'title': 'Elon Musk 称下一款 Grok 模型仅在内部进行 beta 测试',
-      'brief': '继 SpaceXSI 团队预热并传出新款 Grok 即将发布的消息后，外界出现关于该模型将于 12 月 29 日发布的预测。Elon Musk 于 12 月 29 日发文回复澄清，称 SpaceXSI 的下一款 Grok 模型目前仅在 SpaceX、Tesla 和可信合作伙伴内部进行 beta 测试，未提及公开发布时间。此前爆料新模型即将发布的博主 PM（@icedritual）随后引用 Musk 的回复，发帖写下“oops!”。',
-      'url': 'https://x.com/elonmusk/status/2137710054447194571',
       'source': '橘鸦AI早报',
       'type': '前瞻与传闻'
     }

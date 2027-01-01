@@ -1,4 +1,4 @@
-// 数据源:ProgramBench(cleanroom 程序重建·编码 Agent,更新于 2026-12-31)
+// 数据源:ProgramBench(cleanroom 程序重建·编码 Agent,更新于 2027-01-01)
 // 来源:https://programbench.com/(官方:https://programbench.com/) · 官方扩展页 https://programbench.com/extended/ · datalearner Almost 协议 https://www.datalearner.com/api/get-benchmark-detail/programbench?protocolCode=programbench-almost-resolved
 // 字段说明:model=模型名;effort=推理档位;agent=代理;score=Almost resolved(单个任务 ≥95% 隐藏行为测试通过即计为 Almost,取分任务通过率,%);src=数据来源渠道(official/datalearner/moonshot-official/tencent-official)
 // 口径:主指标只保留 Almost resolved;Fully Resolved 与 Raw Pass Rate 已不再入库(区分度低/口径混杂)。
@@ -9,8 +9,8 @@ window.PROGRAMBENCH = {
   'officialUrl': 'https://programbench.com/',
   'metric': 'almost',
   'metricLabel': 'Almost resolved (≥95%)',
-  'updated': '2026-12-31',
-  'refreshedAt': '2027-01-01 07:49',
+  'updated': '2027-01-01',
+  'refreshedAt': '2027-01-01 15:25',
   'stats': {
     'tasks': 200,
     'entries': 64
@@ -170,7 +170,7 @@ window.PROGRAMBENCH = {
       'rank': 19
     },
     {
-      'model': 'Kimi K3.1 Pro',
+      'model': 'Qwen4-Max',
       'effort': null,
       'agent': null,
       'score': 31.5,
@@ -178,20 +178,12 @@ window.PROGRAMBENCH = {
       'rank': 20
     },
     {
-      'model': 'Qwen4-Max',
-      'effort': null,
-      'agent': null,
-      'score': 31.5,
-      'src': 'datalearner',
-      'rank': 21
-    },
-    {
       'model': 'Claude Haiku 5.5',
       'effort': 'max',
       'agent': 'mini-SWE-agent',
       'score': 31,
       'src': 'official',
-      'rank': 22
+      'rank': 21
     },
     {
       'model': 'Hy4',
@@ -199,7 +191,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 30,
       'src': 'datalearner',
-      'rank': 23
+      'rank': 22
     },
     {
       'model': 'DeepSeek-V4.1-Flash-1017',
@@ -207,7 +199,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 29.1,
       'src': 'datalearner',
-      'rank': 24
+      'rank': 23
     },
     {
       'model': 'Qwen3.8-Max-0902',
@@ -215,7 +207,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 28,
       'src': 'datalearner',
-      'rank': 25
+      'rank': 24
     },
     {
       'model': 'Claude Sonnet 4.6',
@@ -223,7 +215,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 26.73,
       'src': 'official',
-      'rank': 26
+      'rank': 25
     },
     {
       'model': 'MiMo-V2.6-Pro',
@@ -231,7 +223,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 26.5,
       'src': 'datalearner',
-      'rank': 27
+      'rank': 26
     },
     {
       'model': 'MiMo-V2.6-Flash',
@@ -239,7 +231,7 @@ window.PROGRAMBENCH = {
       'agent': null,
       'score': 26,
       'src': 'datalearner',
-      'rank': 28
+      'rank': 27
     },
     {
       'model': 'GLM-5.2',
@@ -247,7 +239,7 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 25.36,
       'src': 'official',
-      'rank': 29
+      'rank': 28
     },
     {
       'model': 'Muse Spark 1.3',
@@ -255,6 +247,14 @@ window.PROGRAMBENCH = {
       'agent': 'mini-SWE-agent',
       'score': 25,
       'src': 'official',
+      'rank': 29
+    },
+    {
+      'model': 'Kimi K3.1 Pro',
+      'effort': null,
+      'agent': null,
+      'score': 24.1,
+      'src': 'datalearner',
       'rank': 30
     },
     {

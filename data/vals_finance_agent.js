@@ -9,7 +9,7 @@ window.VALSFINANCEAGENT = {
   'officialUrl': 'https://www.vals.ai/benchmarks/fabv2-1',
   'version': '2.1',
   'updated': '2026-12-31',
-  'refreshedAt': '2027-01-01 07:49',
+  'refreshedAt': '2027-01-01 15:25',
   'stats': {
     'models': 61
   },

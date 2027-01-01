@@ -1,4 +1,4 @@
-// 数据源:AutomationBench(Zapier 跨应用业务工作流智能体基准,更新于 2026-12-31)
+// 数据源:AutomationBench(Zapier 跨应用业务工作流智能体基准,更新于 2027-01-01)
 // 主渠道:https://www.datalearner.com/benchmarks/automation-bench(厂商官方发布成绩转录)
 // 补充:https://llm-stats.com/benchmarks/automationbench(官方:https://zapier.com/benchmarks)
 // 补充:https://benchlm.ai/benchmarks/automationbench(benchlm 镜像)
@@ -15,8 +15,8 @@ window.AUTOMATIONBENCH = {
   'repoUrl': 'https://github.com/zapier/AutomationBench',
   'paperUrl': 'https://arxiv.org/abs/2604.18934',
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
-  'updated': '2026-12-31',
-  'refreshedAt': '2027-01-01 07:49',
+  'updated': '2027-01-01',
+  'refreshedAt': '2027-01-01 15:25',
   'stats': {
     'tasks': 600,
     'domains': 6,
@@ -241,19 +241,6 @@ window.AUTOMATIONBENCH = {
       'rank': 21
     },
     {
-      'model': 'Claude Fable 5.2',
-      'org': 'Anthropic',
-      'score': 51.45,
-      'license': '不开源',
-      'effort': '最高（工具）',
-      'date': '2026-11-09',
-      'src': 'datalearner',
-      'size': '—',
-      'context': '1.0M',
-      'cost': '$ 8.00 / $ 40.00',
-      'rank': 22
-    },
-    {
       'model': 'Gemini 4 Argon',
       'org': 'Google DeepMind',
       'score': 51.3,
@@ -264,7 +251,7 @@ window.AUTOMATIONBENCH = {
       'size': '—',
       'context': '1.0M',
       'cost': '$ 4.00 / $ 20.00',
-      'rank': 23
+      'rank': 22
     },
     {
       'model': 'Gemini 4 Hydrogen',
@@ -274,7 +261,7 @@ window.AUTOMATIONBENCH = {
       'effort': '思考模式 High（工具）',
       'date': '2026-11-12',
       'src': 'datalearner',
-      'rank': 24
+      'rank': 23
     },
     {
       'model': 'Qwen3.8-Max-0902',
@@ -284,14 +271,14 @@ window.AUTOMATIONBENCH = {
       'effort': '极高强度思考（工具）',
       'date': '2026-09-02',
       'src': 'datalearner-unsourced',
-      'rank': 25
+      'rank': 24
     },
     {
       'model': 'Ultramarine 1 Flash',
       'org': 'Paper Instruments',
       'score': 50.2,
       'src': 'benchlm',
-      'rank': 26
+      'rank': 25
     },
     {
       'model': 'Claude Sonnet 5.6',
@@ -300,7 +287,7 @@ window.AUTOMATIONBENCH = {
       'org': 'Anthropic',
       'effort': '未标注',
       'date': '2026-12-21',
-      'rank': 27
+      'rank': 26
     },
     {
       'model': 'Qwen3.8-Flash-Next',
@@ -310,7 +297,7 @@ window.AUTOMATIONBENCH = {
       'effort': '最高（工具）',
       'date': '2026-08-26',
       'src': 'datalearner',
-      'rank': 28
+      'rank': 27
     },
     {
       'model': 'GLM-5.3-Flash',
@@ -323,7 +310,7 @@ window.AUTOMATIONBENCH = {
       'size': '320B',
       'context': '1.0M',
       'cost': '$ 0.15 / $ 0.50',
-      'rank': 29
+      'rank': 28
     },
     {
       'model': 'GLM-5.3',
@@ -336,6 +323,19 @@ window.AUTOMATIONBENCH = {
       'size': '753B',
       'context': '1.0M',
       'cost': '$ 1.20 / $ 4.00',
+      'rank': 29
+    },
+    {
+      'model': 'Claude Fable 5.2',
+      'org': 'Anthropic',
+      'score': 47.95,
+      'license': '不开源',
+      'effort': '极高强度思考（工具）',
+      'date': '2026-11-09',
+      'src': 'datalearner',
+      'size': '—',
+      'context': '1.0M',
+      'cost': '$ 8.00 / $ 40.00',
       'rank': 30
     },
     {

@@ -1,4 +1,4 @@
-// 数据源:FrontierSWE v2(Epoch AI 官方 · 超长周期软件工程评测,更新于 2026-12-31)
+// 数据源:FrontierSWE v2(Epoch AI 官方 · 超长周期软件工程评测,更新于 2027-01-01)
 // 来源:https://www.frontierswe.com/(方法学:https://www.frontierswe.com/blog/v2)
 // 补充参考:https://epoch.ai/benchmarks/frontierswe
 // 字段:score=mean@5(%);best/worst=每任务五次试验的最优/最差均值(%);
@@ -12,15 +12,28 @@ window.FRONTIERSWE = {
   'blogUrl': 'https://www.frontierswe.com/blog/v2',
   'epochUrl': 'https://epoch.ai/benchmarks/frontierswe',
   'version': 'v2',
-  'updated': '2026-12-31',
-  'refreshedAt': '2027-01-01 07:49',
+  'updated': '2027-01-01',
+  'refreshedAt': '2027-01-01 15:25',
   'stats': {
     'tasks': 34,
-    'entries': 29,
+    'entries': 30,
     'trialsPerTask': 5
   },
   'desc': 'FrontierSWE v2(Epoch AI):34 个来自真实技术领域的超长周期软件工程任务(实现 / 性能优化 / 科学计算 / 视觉推理 / AI 研究),每任务 5 次试验、单次最长 20 小时;所有模型在基准自带的极简 agent harness「proximus」内以最高推理强度运行。主指标 mean@5 = 每任务五次试验均值再跨任务平均,分数越高越好。',
   'models': [
+    {
+      'model': 'Grok 5',
+      'harness': 'proximus',
+      'vendor': 'xai',
+      'score': 71.9,
+      'best': 78.1,
+      'worst': 61.7,
+      'costUsd': 241.85,
+      'durationS': 30818,
+      'costCaveat': null,
+      'src': 'official',
+      'rank': 1
+    },
     {
       'model': 'Claude Fable 5.2',
       'harness': 'proximus',
@@ -32,7 +45,7 @@ window.FRONTIERSWE = {
       'durationS': 58864,
       'costCaveat': null,
       'src': 'official',
-      'rank': 1
+      'rank': 2
     },
     {
       'model': 'GPT-6 Astra',
@@ -45,7 +58,7 @@ window.FRONTIERSWE = {
       'durationS': 43563,
       'costCaveat': null,
       'src': 'official',
-      'rank': 2
+      'rank': 3
     },
     {
       'model': 'Gemini 4 Neon',
@@ -58,7 +71,7 @@ window.FRONTIERSWE = {
       'durationS': 45528,
       'costCaveat': null,
       'src': 'official',
-      'rank': 3
+      'rank': 4
     },
     {
       'model': 'Claude Opus 5.5',
@@ -71,7 +84,7 @@ window.FRONTIERSWE = {
       'durationS': 50754,
       'costCaveat': null,
       'src': 'official',
-      'rank': 4
+      'rank': 5
     },
     {
       'model': 'Claude Sonnet 5.5',
@@ -84,7 +97,7 @@ window.FRONTIERSWE = {
       'durationS': 57824,
       'costCaveat': null,
       'src': 'official',
-      'rank': 5
+      'rank': 6
     },
     {
       'model': 'Gemini 4 Carbon',
@@ -97,7 +110,7 @@ window.FRONTIERSWE = {
       'durationS': 45713,
       'costCaveat': null,
       'src': 'official',
-      'rank': 6
+      'rank': 7
     },
     {
       'model': 'Claude Fable 5.1',
@@ -110,7 +123,7 @@ window.FRONTIERSWE = {
       'durationS': 41828,
       'costCaveat': null,
       'src': 'official',
-      'rank': 7
+      'rank': 8
     },
     {
       'model': 'Gemini Helium',
@@ -123,7 +136,7 @@ window.FRONTIERSWE = {
       'durationS': 46803,
       'costCaveat': null,
       'src': 'official',
-      'rank': 8
+      'rank': 9
     },
     {
       'model': 'Gemini 4 Argon',
@@ -136,7 +149,7 @@ window.FRONTIERSWE = {
       'durationS': 38485,
       'costCaveat': 'Cache hit rate is much lower due to a non-production setting.',
       'src': 'official',
-      'rank': 9
+      'rank': 10
     },
     {
       'model': 'Gemini 4 Hydrogen',
@@ -149,7 +162,7 @@ window.FRONTIERSWE = {
       'durationS': 37539,
       'costCaveat': null,
       'src': 'official',
-      'rank': 10
+      'rank': 11
     },
     {
       'model': 'Claude Opus 5',
@@ -162,7 +175,7 @@ window.FRONTIERSWE = {
       'durationS': 57847,
       'costCaveat': null,
       'src': 'official',
-      'rank': 11
+      'rank': 12
     },
     {
       'model': 'Claude Fable 5',
@@ -175,7 +188,7 @@ window.FRONTIERSWE = {
       'durationS': 56966,
       'costCaveat': null,
       'src': 'official',
-      'rank': 12
+      'rank': 13
     },
     {
       'model': 'Claude Haiku 5.5',
@@ -188,7 +201,7 @@ window.FRONTIERSWE = {
       'durationS': 44111,
       'costCaveat': null,
       'src': 'official',
-      'rank': 13
+      'rank': 14
     },
     {
       'model': 'Muse Wonder',
@@ -201,7 +214,7 @@ window.FRONTIERSWE = {
       'durationS': 41028,
       'costCaveat': null,
       'src': 'official',
-      'rank': 14
+      'rank': 15
     },
     {
       'model': 'GPT-5.6 Sol',
@@ -214,7 +227,7 @@ window.FRONTIERSWE = {
       'durationS': 30950,
       'costCaveat': null,
       'src': 'official',
-      'rank': 15
+      'rank': 16
     },
     {
       'model': 'GLM-5.3',
@@ -227,7 +240,7 @@ window.FRONTIERSWE = {
       'durationS': 61327,
       'costCaveat': null,
       'src': 'official',
-      'rank': 16
+      'rank': 17
     },
     {
       'model': 'Grok 4.7',
@@ -240,7 +253,7 @@ window.FRONTIERSWE = {
       'durationS': 43429,
       'costCaveat': null,
       'src': 'official',
-      'rank': 17
+      'rank': 18
     },
     {
       'model': 'Kimi K3',
@@ -253,7 +266,7 @@ window.FRONTIERSWE = {
       'durationS': 66053,
       'costCaveat': null,
       'src': 'official',
-      'rank': 18
+      'rank': 19
     },
     {
       'model': 'Muse Spark 1.3',
@@ -266,7 +279,7 @@ window.FRONTIERSWE = {
       'durationS': 61074,
       'costCaveat': null,
       'src': 'official',
-      'rank': 19
+      'rank': 20
     },
     {
       'model': 'Grok 4.6',
@@ -279,7 +292,7 @@ window.FRONTIERSWE = {
       'durationS': 49798,
       'costCaveat': null,
       'src': 'official',
-      'rank': 20
+      'rank': 21
     },
     {
       'model': 'Inkling 2 Small',
@@ -292,7 +305,7 @@ window.FRONTIERSWE = {
       'durationS': 50670,
       'costCaveat': null,
       'src': 'official',
-      'rank': 21
+      'rank': 22
     },
     {
       'model': 'Gemini 3.7 Flash',
@@ -305,7 +318,7 @@ window.FRONTIERSWE = {
       'durationS': 28594,
       'costCaveat': null,
       'src': 'official',
-      'rank': 22
+      'rank': 23
     },
     {
       'model': 'Gemini 3.8 Flash',
@@ -318,7 +331,7 @@ window.FRONTIERSWE = {
       'durationS': 25855,
       'costCaveat': null,
       'src': 'official',
-      'rank': 23
+      'rank': 24
     },
     {
       'model': 'GLM-5.3 Flash',
@@ -331,7 +344,7 @@ window.FRONTIERSWE = {
       'durationS': 58705,
       'costCaveat': null,
       'src': 'official',
-      'rank': 24
+      'rank': 25
     },
     {
       'model': 'Qwen3.8-Max-0902',
@@ -344,7 +357,7 @@ window.FRONTIERSWE = {
       'durationS': 69988,
       'costCaveat': null,
       'src': 'official',
-      'rank': 25
+      'rank': 26
     },
     {
       'model': 'Qwen3.8-Max',
@@ -357,7 +370,7 @@ window.FRONTIERSWE = {
       'durationS': 66740,
       'costCaveat': null,
       'src': 'official',
-      'rank': 26
+      'rank': 27
     },
     {
       'model': 'DeepSeek V4 Flash Vision Exp',
@@ -370,7 +383,7 @@ window.FRONTIERSWE = {
       'durationS': 53396,
       'costCaveat': null,
       'src': 'official',
-      'rank': 27
+      'rank': 28
     },
     {
       'model': 'Muse Spark 1.2',
@@ -383,7 +396,7 @@ window.FRONTIERSWE = {
       'durationS': 16517,
       'costCaveat': null,
       'src': 'official',
-      'rank': 28
+      'rank': 29
     },
     {
       'model': 'Inkling',
@@ -396,7 +409,7 @@ window.FRONTIERSWE = {
       'durationS': 4186,
       'costCaveat': null,
       'src': 'official',
-      'rank': 29
+      'rank': 30
     }
   ]
 };

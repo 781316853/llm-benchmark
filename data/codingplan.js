@@ -1,4 +1,4 @@
-// 数据源:套餐与月价 codingplan.fyi(开源 MIT);额度补充 realapipricing.com(开源 MIT,https://github.com/Fei2411/real-api-pricing),更新于 2026-12-31
+// 数据源:套餐与月价 codingplan.fyi(开源 MIT);额度补充 realapipricing.com(开源 MIT,https://github.com/Fei2411/real-api-pricing),更新于 2027-01-01
 // 来源:https://www.codingplan.fyi/plans.json(内嵌 planModels)、config.json、models.json、platforms.json;补充:https://realapipricing.com/data/points.json
 // 字段说明:groups[]=精选模型分组比价行(旧视图);plans[]=全部在售/受限套餐目录
 //   (slug/name/platform/status/billing/origin/fee/currency/feeCny/models[]);
@@ -12,9 +12,9 @@ window.CODINGPLAN = {
   'url': 'https://www.codingplan.fyi/plans.json',
   'officialUrl': 'https://www.codingplan.fyi/?view=usage',
   'supplementUrl': 'https://realapipricing.com/data/points.json',
-  'updated': '2026-12-31',
+  'updated': '2027-01-01',
   'siteUpdated': '2026.12.23',
-  'refreshedAt': '2027-01-01 07:49',
+  'refreshedAt': '2027-01-01 15:25',
   'usdToCnyRate': 6.8,
   'stats': {
     'groups': 2,
@@ -30,12 +30,12 @@ window.CODINGPLAN = {
     'plans': 201,
     'fromCodingplan': 124,
     'fromRealapi': 77,
-    'plansRows': 2498,
+    'plansRows': 2501,
     'realapi': {
-      'points': 493,
+      'points': 496,
       'plans': 94,
-      'rows': 379,
-      'fixed': 132,
+      'rows': 382,
+      'fixed': 119,
       'duplicates': 43,
       'skipped': 36
     }
@@ -67,7 +67,7 @@ window.CODINGPLAN = {
       'url': 'https://realapipricing.com/',
       'repo': 'https://github.com/Fei2411/real-api-pricing',
       'license': 'MIT',
-      'generatedAt': '2026-12-29'
+      'generatedAt': '2027-01-01'
     }
   ],
   'groups': [
@@ -45305,69 +45305,81 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6 Astra',
           't': '',
-          'u': 0.8553,
+          'u': 0.9598,
           'q': [
-            null,
-            null,
-            159,
-            null
+            22.9,
+            41,
+            141.7,
+            181.2
           ],
           's': 'r',
           'w': 'measured',
           'b': 'ChatGPT',
-          'p': null,
-          'x': 1,
+          'p': [
+            68,
+            6.8,
+            340
+          ],
           'd': '2026-09-11'
         },
         {
           'm': 'GPT-6 Sol',
           't': '',
-          'u': 0.1236,
+          'u': 0.1388,
           'q': [
-            null,
-            null,
-            1100,
-            null
+            158.5,
+            283.7,
+            980,
+            1253.5
           ],
           's': 'r',
           'w': 'standard',
           'b': 'ChatGPT',
-          'p': null,
-          'x': 1,
+          'p': [
+            13.6,
+            1.36,
+            68
+          ],
           'd': '2026-09-24'
         },
         {
           'm': 'GPT-6 Luna',
           't': '',
-          'u': 0.0148,
+          'u': 0.0166,
           'q': [
-            null,
-            null,
-            9203,
-            null
+            1326.3,
+            2373.4,
+            8199,
+            10487.1
           ],
           's': 'r',
           'w': 'standard',
           'b': 'ChatGPT',
-          'p': null,
-          'x': 1,
+          'p': [
+            0.68,
+            0.068,
+            3.4
+          ],
           'd': '2026-09-27~2026-09-28'
         },
         {
           'm': 'GPT-6.1 Sol',
           't': '',
-          'u': 0.0897,
+          'u': 0.107,
           'q': [
-            null,
-            null,
-            1516,
-            null
+            146.4,
+            274,
+            1270.9,
+            1878.3
           ],
           's': 'r',
           'w': 'standard',
           'b': 'ChatGPT',
-          'p': null,
-          'x': 1,
+          'p': [
+            13.6,
+            0.68,
+            68
+          ],
           'd': '2026-11-09'
         },
         {
@@ -45379,6 +45391,26 @@ window.CODINGPLAN = {
             114,
             529,
             781.8
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'ChatGPT',
+          'p': [
+            54.4,
+            2.72,
+            272
+          ],
+          'd': '2026-12-27'
+        },
+        {
+          'm': 'GPT-6.2 Astra',
+          't': '',
+          'u': 0.7727,
+          'q': [
+            20.3,
+            38,
+            176,
+            260.2
           ],
           's': 'r',
           'w': 'standard',
@@ -45505,6 +45537,26 @@ window.CODINGPLAN = {
           'd': '2026-12-27'
         },
         {
+          'm': 'GPT-6.2 Astra',
+          't': '',
+          'u': 0.3855,
+          'q': [
+            203.2,
+            380.3,
+            1763.8,
+            2606.8
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'ChatGPT',
+          'p': [
+            54.4,
+            2.72,
+            272
+          ],
+          'd': '2026-12-27'
+        },
+        {
           'm': 'GPT 5.6 Terra',
           't': '',
           'u': 0.0638,
@@ -45547,18 +45599,21 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6 Astra',
           't': '',
-          'u': 0.3736,
+          'u': 0.4194,
           'q': [
-            null,
-            null,
-            1820,
-            null
+            262.3,
+            469.4,
+            1621.5,
+            2074
           ],
           's': 'r',
           'w': 'measured',
           'b': 'ChatGPT',
-          'p': null,
-          'x': 1,
+          'p': [
+            68,
+            6.8,
+            340
+          ],
           'd': '2026-07-30~2026-10-30'
         }
       ]
@@ -45618,18 +45673,21 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6 Astra',
           't': '',
-          'u': 0.3568,
+          'u': 0.4005,
           'q': [
-            null,
-            null,
-            3812,
-            null
+            549.4,
+            983.1,
+            3396.1,
+            4343.9
           ],
           's': 'r',
           'w': 'measured',
           'b': 'ChatGPT',
-          'p': null,
-          'x': 1,
+          'p': [
+            68,
+            6.8,
+            340
+          ],
           'd': '2026-09-07~2026-09-21'
         },
         {
@@ -45641,6 +45699,26 @@ window.CODINGPLAN = {
             2282.1,
             10585.2,
             15644.8
+          ],
+          's': 'r',
+          'w': 'standard',
+          'b': 'ChatGPT',
+          'p': [
+            54.4,
+            2.72,
+            272
+          ],
+          'd': '2026-12-27'
+        },
+        {
+          'm': 'GPT-6.2 Astra',
+          't': '',
+          'u': 0.3854,
+          'q': [
+            406.5,
+            760.7,
+            3528.4,
+            5214.9
           ],
           's': 'r',
           'w': 'standard',
@@ -45709,18 +45787,21 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6 Astra',
           't': '',
-          'u': 2.5,
+          'u': 2.8059,
           'q': [
-            null,
-            null,
-            544,
-            null
+            78.4,
+            140.3,
+            484.7,
+            619.9
           ],
           's': 'r',
           'w': 'standard',
           'b': 'ChatGPT',
-          'p': null,
-          'x': 1,
+          'p': [
+            68,
+            6.8,
+            340
+          ],
           'd': '2026-11-20~2026-11-21'
         },
         {
@@ -45826,18 +45907,21 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6.1 Sol',
           't': '',
-          'u': 0.3349,
+          'u': 0.3995,
           'q': [
-            null,
-            null,
-            4061,
-            null
+            392.2,
+            734,
+            3404.3,
+            5031.6
           ],
           's': 'r',
           'w': 'standard',
           'b': 'ChatGPT',
-          'p': null,
-          'x': 1,
+          'p': [
+            13.6,
+            0.68,
+            68
+          ],
           'd': '2026-11-20~2026-11-21'
         }
       ]
@@ -46102,52 +46186,61 @@ window.CODINGPLAN = {
         {
           'm': 'GPT-6 Astra',
           't': '',
-          'u': 1.346,
+          'u': 1.5108,
           'q': [
-            null,
-            null,
-            1010.4,
-            null
+            145.6,
+            260.6,
+            900.2,
+            1151.4
           ],
           's': 'r',
           'w': 'anthropic',
           'b': 'ChatGPT',
-          'p': null,
-          'x': 1,
+          'p': [
+            68,
+            6.8,
+            340
+          ],
           'd': '2026-09-29'
         },
         {
           'm': 'GPT-6 Sol',
           't': '',
-          'u': 0.2692,
+          'u': 0.3022,
           'q': [
-            null,
-            null,
-            5052,
-            null
+            728.1,
+            1302.9,
+            4500.9,
+            5756.9
           ],
           's': 'r',
           'w': 'anthropic',
           'b': 'ChatGPT',
-          'p': null,
-          'x': 1,
+          'p': [
+            13.6,
+            1.36,
+            68
+          ],
           'd': '2026-09-29'
         },
         {
           'm': 'GPT-6 Luna',
           't': '',
-          'u': 0.0135,
+          'u': 0.0151,
           'q': [
-            null,
-            null,
-            101040,
-            null
+            14561.6,
+            26057.7,
+            90017.5,
+            115138.6
           ],
           's': 'r',
           'w': 'anthropic',
           'b': 'ChatGPT',
-          'p': null,
-          'x': 1,
+          'p': [
+            0.68,
+            0.068,
+            3.4
+          ],
           'd': '2026-09-29'
         },
         {

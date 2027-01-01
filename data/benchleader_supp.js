@@ -1,4 +1,4 @@
-// 数据源:BenchLeader 全站补充(T3 第三方聚合/镜像,抓取于 2026-12-31)
+// 数据源:BenchLeader 全站补充(T3 第三方聚合/镜像,抓取于 2027-01-01)
 // 来源:https://www.benchleader.com/zh/benchmarks
 // 字段:boards[]=每张 BenchLeader 榜单 -> { target=站内主数据源 id, id=BenchLeader slug, url, dataDate,
 //   rows:[{model, modelId, developer, effort, score(%,Elo 等源站原始值), extras, configs}] }
@@ -8,18 +8,18 @@
 window.BENCHLEADER_SUPP = {
   'source': 'BenchLeader 补充',
   'url': 'https://www.benchleader.com/zh/benchmarks',
-  'updated': '2026-12-31',
-  'refreshedAt': '2027-01-01 07:49',
+  'updated': '2027-01-01',
+  'refreshedAt': '2027-01-01 15:25',
   'stats': {
     'boards': 25,
-    'models': 618
+    'models': 624
   },
   'boards': [
     {
       'target': 'deepswe',
       'id': 'deepswe',
       'url': 'https://www.benchleader.com/zh/benchmarks/deepswe',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'DeepSeek V4 Pro 0424',
@@ -53,7 +53,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'frontiercode',
       'id': 'frontiercode_2',
       'url': 'https://www.benchleader.com/zh/benchmarks/frontiercode_2',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Mistral Large 4 Preview',
@@ -75,7 +75,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'frontiercode_v11',
       'id': 'frontiercode',
       'url': 'https://www.benchleader.com/zh/benchmarks/frontiercode',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Mistral Large 4 Preview',
@@ -119,7 +119,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'cursorbench',
       'id': 'cursorbench',
       'url': 'https://www.benchleader.com/zh/benchmarks/cursorbench',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Gemini 4 Neon',
@@ -179,7 +179,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'designarena',
       'id': 'designarena_code',
       'url': 'https://www.benchleader.com/zh/benchmarks/designarena_code',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Mistral Large 4 1029',
@@ -429,19 +429,6 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
-          'model': 'Codestral 25.08',
-          'modelId': 'codestral-2508',
-          'developer': 'Mistral AI',
-          'effort': 'default',
-          'score': 1048,
-          'extras': {
-            'Index': '–',
-            'Cost per task': '–',
-            'Time per task': '18 s'
-          },
-          'configs': 1
-        },
-        {
           'model': 'Magistral Small 1.2',
           'modelId': 'magistral-small-1-2',
           'developer': 'Mistral AI',
@@ -499,7 +486,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'vals_codemigration',
       'id': 'vals_code_migration',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_code_migration',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Mistral Large 4 Preview',
@@ -605,7 +592,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'vals_vibe_code',
       'id': 'vals_vibe_code_111',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_vibe_code_111',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Mistral Large 4 1029',
@@ -641,7 +628,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'vals_index',
       'id': 'vals_index',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_index',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Muse Glimmer 1.5',
@@ -677,7 +664,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'vals_finance_agent',
       'id': 'vals_finance_agent_21',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_finance_agent_21',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Muse Glimmer 1.5',
@@ -727,7 +714,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'vals_finance_index',
       'id': 'vals_finance_index',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_finance_index',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Muse Glimmer 1.5',
@@ -777,7 +764,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'vals_emb',
       'id': 'vals_emb_11',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_emb_11',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Muse Glimmer 1.5',
@@ -827,7 +814,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'vals_tax_agent',
       'id': 'vals_tax_agent',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_tax_agent',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Mistral Large 4 1029',
@@ -961,7 +948,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'programbench',
       'id': 'vals_programbench',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_programbench',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Claude Fable 5',
@@ -1361,7 +1348,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'gpqa_diamond',
       'id': 'gpqa_diamond',
       'url': 'https://www.benchleader.com/zh/benchmarks/gpqa_diamond',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Qwen4 Max',
@@ -2547,6 +2534,19 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
+          'model': 'Qwen2.5 7B Instruct',
+          'modelId': 'qwen2-5-7b',
+          'developer': 'Alibaba',
+          'effort': 'default',
+          'score': 35.48,
+          'extras': {
+            'Index': '27.5',
+            'Margin (±)': '4.5',
+            'Published': '2026-08-30'
+          },
+          'configs': 1
+        },
+        {
           'model': 'Claude 2',
           'modelId': 'claude-2',
           'developer': 'Anthropic',
@@ -2968,7 +2968,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'arc_agi_2',
       'id': 'arc_agi_2',
       'url': 'https://www.benchleader.com/zh/benchmarks/arc_agi_2',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Gemini 3.1 Pro',
@@ -3067,7 +3067,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'frontiermath_v2',
       'id': 'frontiermath_t1_3',
       'url': 'https://www.benchleader.com/zh/benchmarks/frontiermath_t1_3',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Muse Wonder',
@@ -3426,7 +3426,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'critpt',
       'id': 'aa_critpt',
       'url': 'https://www.benchleader.com/zh/benchmarks/aa_critpt',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Ling 3.1 Flash 1019',
@@ -4443,6 +4443,19 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
+          'model': 'Qwen3 VL 235B A22B Instruct',
+          'modelId': 'qwen3-vl-235b-a22b',
+          'developer': 'Alibaba',
+          'effort': 'default',
+          'score': 0,
+          'extras': {
+            'Index': '48.3',
+            'Model released': '2025-09-23',
+            'Price /1M': '$$0.509'
+          },
+          'configs': 1
+        },
+        {
           'model': 'Qwen3-Next 80B A3B Thinking',
           'modelId': 'qwen3-next-80b-a3b-thinking',
           'developer': 'Alibaba',
@@ -4465,6 +4478,19 @@ window.BENCHLEADER_SUPP = {
             'Index': '46.7',
             'Model released': '2026-04-29',
             'Price /1M': '$$3.00'
+          },
+          'configs': 1
+        },
+        {
+          'model': 'Qwen3-Next 80B A3B Instruct',
+          'modelId': 'qwen3-next-80b-a3b',
+          'developer': 'Alibaba',
+          'effort': 'default',
+          'score': 0,
+          'extras': {
+            'Index': '46.7',
+            'Model released': '2025-09-11',
+            'Price /1M': '$$0.350'
           },
           'configs': 1
         },
@@ -4660,6 +4686,19 @@ window.BENCHLEADER_SUPP = {
             'Index': '40.8',
             'Model released': '2026-02-03',
             'Price /1M': '$$0.483'
+          },
+          'configs': 1
+        },
+        {
+          'model': 'Olmo 3.1 32B Instruct',
+          'modelId': 'olmo-3-1-32b',
+          'developer': 'Ai2',
+          'effort': 'default',
+          'score': 0,
+          'extras': {
+            'Index': '40.8',
+            'Model released': '2026-01-13',
+            'Price /1M': '–'
           },
           'configs': 1
         },
@@ -5132,6 +5171,19 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
+          'model': 'Devstral Small 2505',
+          'modelId': 'devstral-small',
+          'developer': 'Mistral AI',
+          'effort': 'default',
+          'score': 0,
+          'extras': {
+            'Index': '–',
+            'Model released': '2025-05-21',
+            'Price /1M': '–'
+          },
+          'configs': 1
+        },
+        {
           'model': 'Devstral Small 2507',
           'modelId': 'devstral-small-2507',
           'developer': 'Mistral AI',
@@ -5349,6 +5401,19 @@ window.BENCHLEADER_SUPP = {
             'Index': '–',
             'Model released': '2025-10-21',
             'Price /1M': '$$0.838'
+          },
+          'configs': 1
+        },
+        {
+          'model': 'Qwen3 VL 8B Instruct',
+          'modelId': 'qwen3-vl-8b',
+          'developer': 'Alibaba',
+          'effort': 'default',
+          'score': 0,
+          'extras': {
+            'Index': '–',
+            'Model released': '2025-10-14',
+            'Price /1M': '$$0.375'
           },
           'configs': 1
         },
@@ -5652,6 +5717,19 @@ window.BENCHLEADER_SUPP = {
           'configs': 1
         },
         {
+          'model': 'Qwen3 VL 32B Instruct',
+          'modelId': 'qwen3-vl-32b',
+          'developer': 'Alibaba',
+          'effort': 'default',
+          'score': 0,
+          'extras': {
+            'Index': '–',
+            'Model released': '2025-10-21',
+            'Price /1M': '$$0.280'
+          },
+          'configs': 1
+        },
+        {
           'model': 'Solar Open 100B',
           'modelId': 'solar-open-100b',
           'developer': 'Upstage',
@@ -5865,7 +5943,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'arcagi3',
       'id': 'arc_agi_3',
       'url': 'https://www.benchleader.com/zh/benchmarks/arc_agi_3',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Gemini 3.1 Pro',
@@ -5886,7 +5964,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'lastexam',
       'id': 'kaggle_agents_last_exam',
       'url': 'https://www.benchleader.com/zh/benchmarks/kaggle_agents_last_exam',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Claude Fable 5.1',
@@ -5910,7 +5988,7 @@ window.BENCHLEADER_SUPP = {
           'extras': {
             'Index': '64.8',
             'Published': '2026-11-22',
-            'Price /1M': '$$1.50'
+            'Price /1M': '$$3.00'
           },
           'configs': 1
         },
@@ -5985,7 +6063,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'automationbench',
       'id': 'aa_automationbench',
       'url': 'https://www.benchleader.com/zh/benchmarks/aa_automationbench',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Grok 5',
@@ -6713,7 +6791,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'tbench',
       'id': 'terminal_bench',
       'url': 'https://www.benchleader.com/zh/benchmarks/terminal_bench',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Mistral Large 4 Preview',
@@ -6753,7 +6831,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'tbscience',
       'id': 'vals_terminal_bench_science',
       'url': 'https://www.benchleader.com/zh/benchmarks/vals_terminal_bench_science',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'GPT-6.3 Astra',
@@ -7293,7 +7371,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'tbscience',
       'id': 'aa_terminalbench_science',
       'url': 'https://www.benchleader.com/zh/benchmarks/aa_terminalbench_science',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Grok 5',
@@ -8411,7 +8489,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'arena_webdev',
       'id': 'lmarena_webdev',
       'url': 'https://www.benchleader.com/zh/benchmarks/lmarena_webdev',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Qwen4 Max',
@@ -8545,7 +8623,7 @@ window.BENCHLEADER_SUPP = {
       'target': 'arena_agent',
       'id': 'lmarena_agent',
       'url': 'https://www.benchleader.com/zh/benchmarks/lmarena_agent',
-      'dataDate': '2026-12-31',
+      'dataDate': '2027-01-01',
       'rows': [
         {
           'model': 'Qwen4 Max',
