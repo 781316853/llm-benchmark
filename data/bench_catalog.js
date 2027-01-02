@@ -1,5 +1,5 @@
-// 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2027-01-01)
-// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2027-01-01
+// 数据源:BenchLeader 基准目录(榜单状态元数据,更新于 2027-01-02)
+// 来源:https://www.benchleader.com/data/benchmarks.json · 目录页:https://www.benchleader.com/zh/benchmarks · 目录数据日期 2027-01-02
 // 用途:权威基准页章节标题旁标注榜单状态(Active/Near-saturated/Saturated/Retired),
 //   按 id 对齐站内榜单;仅作提示,不参与综合分与命中数。
 // 边界:本文件不含分数。leader/leader_score 属各发布方,站内不从目录取分。
@@ -11,9 +11,9 @@ window.BENCH_CATALOG = {
   'source': 'BenchLeader 基准目录',
   'url': 'https://www.benchleader.com/zh/benchmarks',
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
-  'asOf': '2027-01-01',
-  'updated': '2027-01-01',
-  'refreshedAt': '2027-01-02 07:55',
+  'asOf': '2027-01-02',
+  'updated': '2027-01-02',
+  'refreshedAt': '2027-01-02 14:54',
   'total': 462,
   'benchmarks': [
     {
@@ -2588,8 +2588,8 @@ window.BENCH_CATALOG = {
       'name': 'AI4Sci-Bench',
       'publisher': 'Scale AI SEAL',
       'status': 'Active',
-      'configs': 9,
-      'lastResult': '2026-12-23',
+      'configs': 11,
+      'lastResult': '2027-01-02',
       'url': 'https://www.benchleader.com/benchmarks/scale_ai4sci'
     },
     {
@@ -4216,7 +4216,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 196,
-      'lastResult': '2027-01-01',
+      'lastResult': '2027-01-02',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
         'design arena',
@@ -4231,7 +4231,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 58,
-      'lastResult': '2027-01-01',
+      'lastResult': '2027-01-02',
       'url': 'https://www.benchleader.com/benchmarks/designarena_code_video',
       'aliases': [
         'design arena',
@@ -4246,7 +4246,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 89,
-      'lastResult': '2027-01-01',
+      'lastResult': '2027-01-02',
       'url': 'https://www.benchleader.com/benchmarks/designarena_agentic',
       'aliases': [
         'design arena',
@@ -4261,7 +4261,7 @@ window.BENCH_CATALOG = {
       'publisher': 'Design Arena',
       'status': 'Active',
       'configs': 192,
-      'lastResult': '2027-01-01',
+      'lastResult': '2027-01-02',
       'url': 'https://www.benchleader.com/benchmarks/designarena_code',
       'aliases': [
         'design arena',

@@ -2,7 +2,7 @@
 // 来源:「橘鸦AI早报」官方 RSS https://daily.juya.uk/rss.xml(每日整篇早报拆成逐条);仅保留最近 2 天
 // 字段说明:date=新闻日期(UTC);title=标题;brief=简要;url=详情链接;source=来源;type=新闻类型(早报正文分类)
 window.NEWS = {
-  'updated': '2027-01-01',
+  'updated': '2027-01-02',
   'retentionDays': 2,
   'types': [
     '要闻',
@@ -13,6 +13,46 @@ window.NEWS = {
     '行业动态'
   ],
   'items': [
+    {
+      'date': '2027-01-02',
+      'title': 'Anthropic 工程负责人就 Claude 隐私事件致歉',
+      'brief': 'Anthropic 工程负责人 Rahul Patil 通过官方账号发帖，就 Claude 近期的两起隐私事件以及沟通迟缓向用户公开致歉，并重点说明了未来几天到几周内的整改安排。',
+      'url': 'https://x.com/AnthropicAI/status/2138823724597948788',
+      'source': '橘鸦AI早报',
+      'type': '要闻'
+    },
+    {
+      'date': '2027-01-02',
+      'title': 'Google Antigravity 重置所有 Gemini 额度',
+      'brief': '北京时间 1 月 2 日早上，Google Antigravity 负责人 Varun Mohan 在 X 上发帖宣布，Antigravity 上的所有 Gemini 额度都已重置。他随后在回复用户时补充， 这次重置不会改变原有的每周刷新时间 。',
+      'url': 'https://x.com/_mohansolo/status/2139131737057951781',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2027-01-02',
+      'title': 'DeepSeek Harness 发布 v0.4.1-alpha.2 更新',
+      'brief': 'DeepSeek Harness 发布 v0.4.1-alpha.2，网页搜索新增以文搜图和以图搜图，搜索结果会显示缩略图。新版本支持删除会话，同时清理关联的 subagent、侧边对话和定时任务；用户也能在侧栏编辑并保存 UTF-8 文件。',
+      'url': 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2',
+      'source': '橘鸦AI早报',
+      'type': '开发生态'
+    },
+    {
+      'date': '2027-01-02',
+      'title': 'Arcee AI 发布 Neo-Flash-Base 和 Neo-Lite-Base',
+      'brief': 'Arcee AI 发布第二代预训练语言模型 Neo-Flash-Base 和 Neo-Lite-Base，并以 OpenMDW 1.1 许可证开放权重。Neo-Flash-Base 总参数 426B，单次运行全部模型层时激活参数 7.04B，通过循环运行中间层将有效深度从 48 层提高到 96 层；Neo-Lite-Base 总参数 206B、激活参数 4.07B，此前用于内部研究。',
+      'url': 'https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base',
+      'source': '橘鸦AI早报',
+      'type': '模型发布'
+    },
+    {
+      'date': '2027-01-02',
+      'title': '用户称调用 Gemini 4 Neon 疑似被静默切换至轻量模型',
+      'brief': '针对近期用户反映 Gemini 4 Neon 表现变弱的质疑，两位开发者分别排查 Google Antigravity 日志和 Gemini API 抓包后称， 调用 Neon 时后台疑似在无提示的情况下切换到了更轻量的模型 。',
+      'url': 'https://x.com/Enigmatograph/status/2138716699830755676',
+      'source': '橘鸦AI早报',
+      'type': '前瞻与传闻'
+    },
     {
       'date': '2027-01-01',
       'title': 'SpaceXSI 开放 Grok 5 Beta 测试申请',
@@ -106,86 +146,6 @@ window.NEWS = {
       'title': 'Elon Musk 补充说明 Grok 5 的基础模型与能力',
       'brief': 'Elon Musk 在 Grok 5 发布后补充称，Grok 5 基于 1.8T looped 基础模型，持续补充训练和 RL 将显著改善这一模型。Musk 表示，另一款 3.6T looped 模型的训练完成 35%，各方面均优于 1.8T，预计总预训练时间仅需 18 天。',
       'url': 'https://x.com/elonmusk/status/2138747821062861268',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-31',
-      'title': 'Elon Musk 称新款 Grok 定名 Grok 5 并向少数用户开放 beta',
-      'brief': 'Elon Musk 发文表示，新款 Grok 模型目前在 Tesla 和 SpaceX 的部分实际工程基准测试中，已超过所有公开发布的前沿模型，且仍在持续提升，因此认为将其命名为 Grok 5 很合理。他同时表示， 目前已向少数选定用户开放 Grok 5 beta 的使用 ，以收集反馈，了解还有哪些有待打磨的细节问题。',
-      'url': 'https://x.com/elonmusk/status/2138440381725319215',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-31',
-      'title': '阿里巴巴发布图像生成与编辑模型 Qwen-Image-3.5',
-      'brief': '阿里巴巴发布图像生成与编辑一体化模型 Qwen-Image-3.5，支持文生图、图生图和多轮连续编辑，相比上一代在生成速度和指令遵循方面均有提升。阿里巴巴称，模型能将改动限定在指定区域，在超过 100 轮连续编辑后，其余区域仍能保持像素级一致，保留人物面貌、字迹与背景细节；千问官方公众号另称，该模型在 Arena 单图编辑盲测榜以 1481 分居国产模型第一、全球第二。',
-      'url': 'https://qwen.ai/blog?id=qwen-image-3.5',
-      'source': '橘鸦AI早报',
-      'type': '模型发布'
-    },
-    {
-      'date': '2026-12-31',
-      'title': 'OpenAI 昨日推送新一轮 Codex 用量额度重置',
-      'brief': 'OpenAI 于北京时间 12 月 30 日上午推送新一轮 Codex 用量额度重置，按计划在太平洋时间 18 点（即北京时间 12 月 30 日 10 点）前完成分发。',
-      'url': 'https://x.com/thsottiaux/status/2138086935554113935',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-31',
-      'title': 'Kimi 推出 Kimi 生命科学套件早期版',
-      'brief': 'Kimi 宣布推出 Kimi 生命科学套件，在 Kimi Work 和 Kimi.com 同步上线，科研人员安装后即可使用。套件集成约 20 个专业科研 Skills，连接 10+ 个生物医学数据库，由 Kimi 根据研究任务自动调用相关工具。',
-      'url': 'https://mp.weixin.qq.com/s/M2SNJ20hgfKIr2fEH6VJLA',
-      'source': '橘鸦AI早报',
-      'type': '开发生态'
-    },
-    {
-      'date': '2026-12-31',
-      'title': 'OpenAI 介绍 GPT-6.3 Astra 制作空间音频的流程',
-      'brief': 'OpenAI 发布技术博客，介绍如何用 GPT-6.3 Astra 为 3D 场景制作空间音频。Astra 可以为各个声源编写提示词，调用音频模型生成声音，再借助音频理解能力试听、调整提示词并重新生成。',
-      'url': 'https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better',
-      'source': '橘鸦AI早报',
-      'type': '技术与洞察'
-    },
-    {
-      'date': '2026-12-31',
-      'title': 'Anthropic 确认发现并抵御了近期的网络攻击',
-      'brief': '据路透社援引知情人士报道，Anthropic 在 Google 遭遇入侵同期发现并挫败了针对自身系统的入侵尝试，目前没有迹象表明有内容被窃，源代码、客户和员工数据、模型及模型权重均未受影响；不过路透社未能确定两起事件是否由同一攻击者实施。',
-      'url': 'https://x.com/DarioAmodei/status/2138418069097906601',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-12-31',
-      'title': '美国政府明确后量子密码迁移重点',
-      'brief': '美国政府发布联合声明，明确后量子密码迁移重点，呼吁加快转向可抵御量子计算威胁的密码算法。',
-      'url': 'https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition',
-      'source': '橘鸦AI早报',
-      'type': '行业动态'
-    },
-    {
-      'date': '2026-12-31',
-      'title': '报道称 SpaceX 秘密蒸馏 Claude 超一年遭马斯克反驳',
-      'brief': '据《纽约时报》援引内部备忘录和多名知情人士报道，过去一年多来，SpaceX 工程师持续对比 Grok 与 Anthropic 模型的回答，有时直接将 Claude 的输出上传给 Grok，还专门启动项目收集 Claude 逐步完成编程任务的示例来蒸馏训练 Grok，原计划收集 100 万个示例（约合 5000 亿 token），最终在收集约 10 万个后叫停。',
-      'url': 'https://x.com/elonmusk/status/2138338069463912780',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-31',
-      'title': 'Fireworks 疑似泄露 Kimi K3.2 Flash 参数量',
-      'brief': 'Fireworks 上线了月之暗面的多模态推理模型 Kimi K3.2 Flash，支持文本和图像输入，提供 100 万 token 上下文。用户可通过 Fireworks 的 serverless API 和 Nexus 调用。有用户称，Fireworks 页面此前显示该模型总参数量为 335B，但随后遭到移除。',
-      'url': 'https://fireworks.ai/models/fireworks/kimi-k3p2-flash',
-      'source': '橘鸦AI早报',
-      'type': '前瞻与传闻'
-    },
-    {
-      'date': '2026-12-31',
-      'title': '报道称字节 Seedance 收入增长放缓并披露 3.0 研发方向',
-      'brief': '《晚点 LatePost》独家报道称，受国内 AI 漫剧公司减产、广告主削减营销预算等影响，字节跳动视频生成模型 Seedance 近期收入增长放缓， 目前已有一半以上收入来自海外 。',
-      'url': 'https://mp.weixin.qq.com/s/RUAZOS9RDUhlirSf-TL_8w',
       'source': '橘鸦AI早报',
       'type': '前瞻与传闻'
     }

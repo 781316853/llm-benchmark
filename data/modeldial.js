@@ -23,10 +23,10 @@ window.MODELDIAL = {
   'batchRevision': 105,
   'batchPublishedAt': '2026-12-30T23:50:11.351Z',
   'publicationKey': 'sha256:e65be809c6cc53cb55e886bf59d9085f474b62275bf86c43c75cdaa3235d9ca7',
-  'viewKey': 'f8bc2a2365c7d5c84f94e6459940adcccaf06d318d821eb284a866e9eff70359',
+  'viewKey': '467822e4e72189c0e8e99cdcc182388c32c1259fc72fa561a8a60afd9952ddbc',
   'scorePolicy': 'five-axis-b25-f20-mc25-a15-m15-backend7-sql25-gorm20-mainline-c2c3-cube-once-half-up-20261130',
   'updated': '2026-12-31',
-  'refreshedAt': '2027-01-02 07:55',
+  'refreshedAt': '2027-01-02 14:54',
   'weights': {
     'backend': 0.25,
     'frontend': 0.2,
@@ -1227,9 +1227,9 @@ window.MODELDIAL = {
       'releaseDate': '2026-11-23',
       'isNew': false,
       'elapsedMs': 8830180,
-      'costUsd': null,
-      'tokens': 81297,
-      'costCoverage': 'partial',
+      'costUsd': 34.128776,
+      'tokens': 117485531,
+      'costCoverage': 'complete',
       'configs': 1
     },
     {
@@ -2098,7 +2098,7 @@ window.MODELDIAL = {
       'isNew': false,
       'elapsedMs': 13742708,
       'costUsd': null,
-      'tokens': 73257,
+      'tokens': 129380004,
       'costCoverage': 'partial',
       'configs': 1
     },
@@ -4290,9 +4290,9 @@ window.MODELDIAL = {
       'releaseDate': '2026-11-23',
       'isNew': false,
       'elapsedMs': 8830180,
-      'costUsd': null,
-      'tokens': 81297,
-      'costCoverage': 'partial'
+      'costUsd': 34.128776,
+      'tokens': 117485531,
+      'costCoverage': 'complete'
     },
     {
       'rank': 73,
@@ -5467,7 +5467,7 @@ window.MODELDIAL = {
       'isNew': false,
       'elapsedMs': 13742708,
       'costUsd': null,
-      'tokens': 73257,
+      'tokens': 129380004,
       'costCoverage': 'partial'
     },
     {

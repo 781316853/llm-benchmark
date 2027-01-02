@@ -6,16 +6,16 @@
 // 口径:HLE 只收无工具行;GPQA 只认 GPQA(Diamond),SuperGPQA / MMLU 等不入。
 // 注:图表为图片、或表格结构非常规的发布页无法解析,其分数仍按 official-seeds.js 人工转录(T2)补充。
 window.OFFICIAL_RELEASES = {
-  'updated': '2026-12-30',
-  'refreshedAt': '2026-12-30 20:06',
+  'updated': '2027-01-02',
+  'refreshedAt': '2027-01-02 14:54',
   'sources': [
     'qwen-official',
     'tencent-official',
     'minimax-official'
   ],
   'stats': {
-    'releases': 21,
-    'models': 11,
+    'releases': 19,
+    'models': 10,
     'gpqa': 40,
     'hle': 33
   },
@@ -59,14 +59,6 @@ window.OFFICIAL_RELEASES = {
       'date': '2026-12-03',
       'title': 'MiniMax M4: The Intelligence Frontier Under Compute Constraints',
       'url': 'https://www.minimax.io/blog/m4'
-    },
-    {
-      'model': 'Qwen-Drive-1.0',
-      'vendor': 'Alibaba',
-      'src': 'qwen-official',
-      'date': '2026-09-03',
-      'title': 'Qwen-Drive-1.0：迈向自动驾驶视觉-语言基础模型的初步探索',
-      'url': 'https://qwen.ai/blog?id=qwen-drive-1.0'
     },
     {
       'model': 'Qwen-Image-2.1',
@@ -486,47 +478,6 @@ window.OFFICIAL_RELEASES = {
           'Claude-Opus-4.6': 40
         }
       }
-    },
-    {
-      'src': 'qwen-official',
-      'vendor': 'Alibaba',
-      'title': 'E-Commerce Bench：长程经营，多维评估',
-      'date': '2026-09-03',
-      'url': 'https://qwen.ai/blog?id=e-commerce-bench',
-      'models': [],
-      'benchmarks': [],
-      'cover': 'https://img.alicdn.com/imgextra/i1/O1CN01QlThshCJ7uE3E9bs_!!6000000000358-2-tps-1590-954.png',
-      'images': [
-        'https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/EC-Bench/banner.jpg#center',
-        'https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/EC-Bench/fig1_overview.png',
-        'https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/EC-Bench/fig2_demand_model.png',
-        'https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/EC-Bench/fig3_negotiation_kernel.png',
-        'https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/EC-Bench/fig4_final_assets.png',
-        'https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/EC-Bench/fig5_balance_all18.png',
-        'https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/EC-Bench/fig6_bankruptcy.png',
-        'https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/EC-Bench/fig7_seven_axes.png'
-      ],
-      'scores': null
-    },
-    {
-      'src': 'qwen-official',
-      'vendor': 'Alibaba',
-      'title': 'Qwen-Drive-1.0：迈向自动驾驶视觉-语言基础模型的初步探索',
-      'date': '2026-09-03',
-      'url': 'https://qwen.ai/blog?id=qwen-drive-1.0',
-      'models': [
-        'Qwen-Drive-1.0'
-      ],
-      'benchmarks': [
-        'MMMU-Pro'
-      ],
-      'cover': 'https://img.alicdn.com/imgextra/i2/O1CN01BEtEP74nVrF3E9bs_!!6000000002925-2-tps-1590-954.png',
-      'images': [
-        'https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/Qwen-Drive/blog_banner.png',
-        'https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/Qwen-Drive/qwendrive_overview.png',
-        'https://qianwen-res.oss-accelerate-overseas.aliyuncs.com/Qwen-Drive/intro.png'
-      ],
-      'scores': null
     }
   ],
   'scores': {
