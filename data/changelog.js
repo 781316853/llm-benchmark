@@ -8,7 +8,7 @@
 // 同目录 changelog-monthly.js 由本模块派生:按月份汇总各工具的新增功能(单工具跨版本去重、同月跨工具合并)
 window.CHANGELOG = {
   'updated': '2027-01-02',
-  'refreshedAt': '2027-01-02 14:54',
+  'refreshedAt': '2027-01-02 23:37',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -19,7 +19,7 @@ window.CHANGELOG = {
       'kind': 'github',
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'stale',
-      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=3',
+      'error': 'aborted',
       'lastOkAt': '2026-12-28 06:33',
       'entries': [
         {
@@ -1721,7 +1721,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-02 14:54',
+      'lastOkAt': '2027-01-02 23:37',
       'entries': [
         {
           'version': '2.1.358',
@@ -4372,7 +4372,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-02 14:54',
+      'lastOkAt': '2027-01-02 23:37',
       'entries': [
         {
           'version': '2.7.0',
@@ -10035,7 +10035,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-02 14:54',
+      'lastOkAt': '2027-01-02 23:37',
       'entries': [
         {
           'version': '2.12.0',
@@ -11429,7 +11429,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-02 14:54',
+      'lastOkAt': '2027-01-02 23:37',
       'entries': [
         {
           'version': '0.4.1-alpha.2',
@@ -12343,7 +12343,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-02 14:54',
+      'lastOkAt': '2027-01-02 23:37',
       'entries': [
         {
           'version': '0.6.14',
@@ -13012,7 +13012,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-02 14:54',
+      'lastOkAt': '2027-01-02 23:37',
       'entries': [
         {
           'version': '3.4.37',
@@ -15581,7 +15581,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-02 14:54',
+      'lastOkAt': '2027-01-02 23:37',
       'entries': [
         {
           'version': '4.2.4',
@@ -15855,8 +15855,17 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-02 14:54',
+      'lastOkAt': '2027-01-02 23:37',
       'entries': [
+        {
+          'version': '5.14.3',
+          'title': '5.14.3 版本发布 🚀（2027-01-02）[灰度中]',
+          'date': '2027-01-02',
+          'dateRaw': '2027-01-02',
+          'tags': [],
+          'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-3-版本发布-🚀-2027-01-02-灰度中',
+          'body': '- 优化语音输入后的划词选择体验，开麦输入内容也可正常划词操作\n- 修复 Windows 沙箱环境下偶现的启动失败问题\n- 修复模型输出长时间无响应时被错误提示为网络超时的问题，避免任务被误判失败\n- 修复插件连接失败需手动重连才能恢复的问题'
+        },
         {
           'version': '5.14.2',
           'title': '5.14.2 版本发布 🚀（2026-12-29）[灰度中]',

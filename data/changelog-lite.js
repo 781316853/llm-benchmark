@@ -3,7 +3,7 @@
 // 全量历史见同目录 changelog.js(抓取端合并基线,页面不加载)。
 window.CHANGELOG = {
   'updated': '2027-01-02',
-  'refreshedAt': '2027-01-02 14:54',
+  'refreshedAt': '2027-01-02 23:37',
   'uiWindowDays': 14,
   'desc': '10 个 Agent 工具的官方更新日志汇总(仅正式版;DeepSeek Harness 尚处开发者预览期,按官方 Release 收录预发布版);每个工具展示最近 2 条更新,早于 14 天的条目仍保留并标注「超出窗口」',
   'tools': [
@@ -14,7 +14,7 @@ window.CHANGELOG = {
       'kind': 'github',
       'changelogUrl': 'https://github.com/openai/codex/releases',
       'status': 'stale',
-      'error': 'HTTP 504 https://api.github.com/repos/openai/codex/releases?per_page=100&page=3',
+      'error': 'aborted',
       'lastOkAt': '2026-12-28 06:33',
       'entryCount': 142,
       'entries': [
@@ -56,7 +56,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anthropics/claude-code/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-02 14:54',
+      'lastOkAt': '2027-01-02 23:37',
       'entryCount': 293,
       'entries': [
         {
@@ -89,7 +89,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/anomalyco/opencode/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-02 14:54',
+      'lastOkAt': '2027-01-02 23:37',
       'entryCount': 500,
       'entries': [
         {
@@ -134,7 +134,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.kimi.com/code/docs/kimi-code-cli/changelog.html',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-02 14:54',
+      'lastOkAt': '2027-01-02 23:37',
       'entryCount': 110,
       'entries': [
         {
@@ -171,7 +171,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://github.com/deepseek-ai/deepseek-harness/releases',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-02 14:54',
+      'lastOkAt': '2027-01-02 23:37',
       'entryCount': 61,
       'entries': [
         {
@@ -218,7 +218,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.qoder.cn/product-overview/qoder-update-log',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-02 14:54',
+      'lastOkAt': '2027-01-02 23:37',
       'entryCount': 45,
       'entries': [
         {
@@ -261,7 +261,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://docs.trae.cn/ide_changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-02 14:54',
+      'lastOkAt': '2027-01-02 23:37',
       'entryCount': 212,
       'entries': [
         {
@@ -338,7 +338,7 @@ window.CHANGELOG = {
       'changelogUrl': 'https://zcode.z.ai/changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-02 14:54',
+      'lastOkAt': '2027-01-02 23:37',
       'entryCount': 22,
       'entries': [
         {
@@ -374,9 +374,18 @@ window.CHANGELOG = {
       'changelogUrl': 'https://www.codebuddy.cn/docs/workbuddy/Changelog',
       'status': 'ok',
       'error': '',
-      'lastOkAt': '2027-01-02 14:54',
-      'entryCount': 104,
+      'lastOkAt': '2027-01-02 23:37',
+      'entryCount': 105,
       'entries': [
+        {
+          'version': '5.14.3',
+          'title': '5.14.3 版本发布 🚀（2027-01-02）[灰度中]',
+          'date': '2027-01-02',
+          'dateRaw': '2027-01-02',
+          'tags': [],
+          'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-3-版本发布-🚀-2027-01-02-灰度中',
+          'body': '- 优化语音输入后的划词选择体验，开麦输入内容也可正常划词操作\n- 修复 Windows 沙箱环境下偶现的启动失败问题\n- 修复模型输出长时间无响应时被错误提示为网络超时的问题，避免任务被误判失败\n- 修复插件连接失败需手动重连才能恢复的问题'
+        },
         {
           'version': '5.14.2',
           'title': '5.14.2 版本发布 🚀（2026-12-29）[灰度中]',
@@ -385,15 +394,6 @@ window.CHANGELOG = {
           'tags': [],
           'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-2-版本发布-🚀-2026-12-29-灰度中',
           'body': '- 新增发送与换行快捷键变更提示，首次使用时给出说明\n- 优化桌面 Buddy 快捷输入体验，并更新桌宠形象\n- 优化联网搜索与网页读取的响应速度\n- 优化表格处理能力与效率，支持直接操作本地表格文件并导出 JSON / CSV\n- 优化创建灵感页时 Buddy 应用列表的加载速度\n- 优化企业状态异常时的提示文案，避免被误解为个人账号不可用\n- 优化鸿蒙 PC 上灵感口令的剪贴板识别时机，减少不必要的系统访问提示\n- 优化发现页 Tab 选中样式，去除冗余的勾选图标\n- 修复 Windows 升级后浏览器能力激活失败、无法使用浏览器操作的问题\n- 修复企业未配置工作模式或在首页选择快捷入口后，会话初始化失败、模型不可用的问题\n- 修复模型列表更新后新模型消失或无法使用、进行中的会话发送失败的问题\n- 修复图片过大重试后会话卡住、无法停止也无法继续发送的问题\n- 修复携带 HTML 附件发起云端任务后提示附件未上传、无法预览的问题\n- 修复会话中「加载更多提问」一直处于加载中，以及短会话误显示提问目录的问题\n- 修复定时任务使用免费模型触发限频后提示异常且无法自动消失，以及云电脑模式下额度提示气泡偏移到窗口左上角的问题\n- 修复个人助理生成 PPT 失败，以及搜索大管家后跳转到错误助理的问题\n- 修复桌面 Buddy 发送消息后输入框未清空，以及 Windows 下开启桌宠出现大面积灰色背景的问题\n- 修复长会话多轮对话后内存占用持续增长的问题\n- 修复专家团成员后台运行时刷新历史，任务被误报中断的问题\n- 修复导航模式下自建菜单免登链接打不开或跳回登录页的问题\n- 修复对话中 Ardot 链接未按产物方式打开的问题\n- 修复独立窗口和内置浏览器中应用唤起链接无法跳转、授权回调失败的问题\n- 修复分组或定时任务中新建任务进入受限模式时未弹出工作区信任提醒的问题\n- 修复云电脑模式下插件内连接器已连接仍提示未连接的问题\n- 修复移动端插话提示失败但实际已插入成功，以及移动端产物下载加速失效的问题\n- 修复侧栏和 Dock 未读数与消息列表不一致的问题\n- 修复部分普通会话被误归入个人助理、在侧栏中被隔离的问题\n- 修复 macOS 访达右键出现两个「用 WorkBuddy 打开」，以及自动更新后右键打开菜单丢失的问题\n- 修复安装在 NAS 网络盘或映射盘时自动更新反复失败的问题\n- 修复 Windows 网络共享路径下文件操作被误报为安全策略拦截的问题\n- 修复在微信 / 企业微信中打开会话分享页时图表配色变黑的问题\n- 修复个人版「个人中心」入口跳转到企业管理后台的问题\n- 修复表格编辑未保存时再次预览偶现报错的问题\n- 修复导出的 Visio 文件中嵌入对象异常的问题\n- 修复 ima 结合版知识库样式异常，以及 ima 标签页右键菜单未置灰「复制链接」「在外部浏览器打开」的问题'
-        },
-        {
-          'version': '5.14.1',
-          'title': '5.14.1 版本发布 🚀（2026-12-25）[灰度中]',
-          'date': '2026-12-25',
-          'dateRaw': '2026-12-25',
-          'tags': [],
-          'url': 'https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-1-版本发布-🚀-2026-12-25-灰度中',
-          'body': '- 优化定时任务列表加载，减少卡顿等待\n- 优化项目与频道合并后的项目列表刷新，避免反复刷新导致的卡顿\n- 修复 macOS 菜单栏图标悬停提示遮挡其他应用浮条的问题\n- 修复首次连接连接器时卡在「正在连接」状态、需再次点击才能连接成功的问题\n- 修复文档打印失败时没有提示的问题\n- 修复 Linux 沙箱环境下回退/还原失败的问题\n- 修复安装升级时客户端安装包重复下载的问题\n- 修复 PC 端分享任务对话到微信时卡片标题带多余前缀、未直接显示任务标题的问题'
         }
       ]
     }

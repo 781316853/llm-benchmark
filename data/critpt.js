@@ -11,8 +11,8 @@ window.CRITPT = {
   'channelPolicy': '渠道优先级:基准官方实测榜 > 厂商官方发布(论文/发布页)> 第三方聚合与镜像;低层级仅补缺失模型与字段,不覆盖高层级分数',
   'version': '2026',
   'updated': '2027-01-02',
-  'refreshedAt': '2027-01-02 14:54',
-  'dataDate': 'January 1, 2027',
+  'refreshedAt': '2027-01-02 23:37',
+  'dataDate': 'January 2, 2027',
   'scoreLabel': null,
   'stats': {
     'tasks': null,

@@ -422,23 +422,22 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Codestral 25.08',
-      'vendor': 'Mistral',
-      'color': '#FF8A66',
-      'aliases': [
-        'Codestral 25.08',
-        'Codestral 2508',
-        'codestral-2508'
-      ],
-      'auto': true
-    },
-    {
       'id': 'Codestral 2501',
       'vendor': 'Mistral',
       'color': '#FF8A66',
       'aliases': [
         'Codestral 2501',
         'codestral-2501'
+      ],
+      'auto': true
+    },
+    {
+      'id': 'Codestral 2508',
+      'vendor': 'Mistral',
+      'color': '#FF8A66',
+      'aliases': [
+        'Codestral 2508',
+        'codestral-2508'
       ],
       'auto': true
     },
@@ -765,7 +764,9 @@ window.MODEL_MAP_AUTO = {
       'vendor': 'Mistral',
       'color': '#FF8A66',
       'aliases': [
-        'Devstral Small'
+        'Devstral Small',
+        'Devstral Small 2505',
+        'devstral-small'
       ],
       'auto': true
     },
@@ -4355,11 +4356,13 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Olmo 3.1 32B Think',
+      'id': 'Olmo 3.1 32B Instruct',
       'vendor': '其他',
       'color': '#9298A1',
       'aliases': [
+        'Olmo 3.1 32B Instruct',
         'Olmo 3.1 32B Think',
+        'olmo-3-1-32b',
         'olmo-3-1-32b-think',
         'olmo-3.1-32b-think'
       ],
@@ -4752,6 +4755,17 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
+      'id': 'Qwen2.5 7B Instruct',
+      'vendor': 'Alibaba',
+      'color': '#FF9A3D',
+      'aliases': [
+        'Qwen2.5 7B Instruct',
+        'Qwen2.5-7B',
+        'qwen2-5-7b'
+      ],
+      'auto': true
+    },
+    {
       'id': 'Qwen2.5 Coder 32B Instruct',
       'vendor': 'Alibaba',
       'color': '#FF9A3D',
@@ -4766,15 +4780,6 @@ window.MODEL_MAP_AUTO = {
       'color': '#9298A1',
       'aliases': [
         'Qwen2.5-3B'
-      ],
-      'auto': true
-    },
-    {
-      'id': 'Qwen2.5-7B',
-      'vendor': '阿里巴巴',
-      'color': '#9298A1',
-      'aliases': [
-        'Qwen2.5-7B'
       ],
       'auto': true
     },
@@ -4950,11 +4955,13 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Qwen3 VL 235B A22B Thinking',
+      'id': 'Qwen3 VL 235B A22B Instruct',
       'vendor': 'Alibaba',
       'color': '#FF9A3D',
       'aliases': [
+        'Qwen3 VL 235B A22B Instruct',
         'Qwen3 VL 235B A22B Thinking',
+        'qwen3-vl-235b-a22b',
         'qwen3-vl-235b-a22b-thinking'
       ],
       'auto': true
@@ -4970,21 +4977,25 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Qwen3 VL 32B Thinking',
+      'id': 'Qwen3 VL 32B Instruct',
       'vendor': 'Alibaba',
       'color': '#FF9A3D',
       'aliases': [
+        'Qwen3 VL 32B Instruct',
         'Qwen3 VL 32B Thinking',
+        'qwen3-vl-32b',
         'qwen3-vl-32b-thinking'
       ],
       'auto': true
     },
     {
-      'id': 'Qwen3 VL 8B Thinking',
+      'id': 'Qwen3 VL 8B Instruct',
       'vendor': 'Alibaba',
       'color': '#FF9A3D',
       'aliases': [
+        'Qwen3 VL 8B Instruct',
         'Qwen3 VL 8B Thinking',
+        'qwen3-vl-8b',
         'qwen3-vl-8b-thinking'
       ],
       'auto': true
@@ -5029,11 +5040,13 @@ window.MODEL_MAP_AUTO = {
       'auto': true
     },
     {
-      'id': 'Qwen3-Next 80B A3B Thinking',
+      'id': 'Qwen3-Next 80B A3B Instruct',
       'vendor': 'Alibaba',
       'color': '#FF9A3D',
       'aliases': [
+        'Qwen3-Next 80B A3B Instruct',
         'Qwen3-Next 80B A3B Thinking',
+        'qwen3-next-80b-a3b',
         'qwen3-next-80b-a3b-thinking'
       ],
       'auto': true

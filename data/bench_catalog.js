@@ -13,7 +13,7 @@ window.BENCH_CATALOG = {
   'dataUrl': 'https://www.benchleader.com/data/benchmarks.json',
   'asOf': '2027-01-02',
   'updated': '2027-01-02',
-  'refreshedAt': '2027-01-02 14:54',
+  'refreshedAt': '2027-01-02 23:37',
   'total': 462,
   'benchmarks': [
     {
@@ -4215,7 +4215,7 @@ window.BENCH_CATALOG = {
       'name': 'Design Arena Website',
       'publisher': 'Design Arena',
       'status': 'Active',
-      'configs': 196,
+      'configs': 197,
       'lastResult': '2027-01-02',
       'url': 'https://www.benchleader.com/benchmarks/designarena_website',
       'aliases': [
